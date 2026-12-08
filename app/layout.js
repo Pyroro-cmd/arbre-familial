@@ -1,0 +1,20 @@
+import { Young_Serif, Hanken_Grotesk } from 'next/font/google';
+import 'maplibre-gl/dist/maplibre-gl.css';
+import './globals.css';
+
+const display = Young_Serif({ subsets: ['latin'], weight: '400', variable: '--font-display', display: 'swap' });
+const ui = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-ui', display: 'swap' });
+
+export const metadata = {
+  title: 'Carole & Olivier, arbre des familles van Hille et Certain',
+  description: "Arbre généalogique interactif de Carole van Hille et Olivier Certain : roue, carte des lieux, lignées et récits.",
+};
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#E6EBF1' };
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="fr" className={`${display.variable} ${ui.variable}`}>
+      <body>{children}</body>
+    </html>
+  );
+}

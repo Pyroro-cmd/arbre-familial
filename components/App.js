@@ -1,0 +1,266 @@
+'use client';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import dynamic from 'next/dynamic';
+import Wheel from './Wheel';
+import Fiche from './Fiche';
+import Lignees from './Lignees';
+import Recits from './Recits';
+import Constellation from './Constellation';
+import { buildModel, searchPeople, years, relation } from '@/lib/model';
+import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
+
+const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
+
+const VIEWS = [
+  ['roue', 'Roue'],
+  ['carte', 'Carte'],
+  ['lignees', 'Lignées'],
+  ['recits', 'Récits'],
+  ['ciel', 'Constellation'],
+];
+const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
+
+async function loadData() {
+  const j = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+  const [wheels, voyages] = await Promise.all([j('/data/wheels.json'), j('/data/voyages.json')]);
+  let base;
+  try {
+    base = await j('/api/arbre');
+    if (base.error) throw new Error(base.error);
+  } catch (e) {
+    const [people, geo, notices, frise, ciel, allies] = await Promise.all(
+      ['people', 'geo', 'notices', 'frise', 'ciel', 'allies'].map((n) => j(`/data/${n}.json`)));
+    base = { people, geo, notices, frise, ciel, allies, source: 'fichiers' };
+  }
+  return { ...base, wheels, voyages };
+}
+
+function readHash() {
+  if (typeof window === 'undefined') return {};
+  return Object.fromEntries(new URLSearchParams(window.location.hash.slice(1)));
+}
+
+export default function App() {
+  const [raw, setRaw] = useState(null);
+  const [err, setErr] = useState(null);
+  const [view, setView] = useState('roue');
+  const [selected, setSelected] = useState(null);
+  const [wheelView, setWheelView] = useState('full'); // full | synth
+  const [direct, setDirect] = useState(false);
+  const [side, setSide] = useState('both');
+  const [colorMode, setColorMode] = useState('branches');
+  const [q, setQ] = useState('');
+  const [qOpen, setQOpen] = useState(false);
+  const [qi, setQi] = useState(0);
+  const [mapReq, setMapReq] = useState({});
+  const [noticeReq, setNoticeReq] = useState(null);
+  const [font, setFont] = useState('sans-serif');
+  const [showKey, setShowKey] = useState(true);
+  const wheelRef = useRef(null);
+  const pendingFocus = useRef(null);
+
+  useEffect(() => {
+    loadData().then(setRaw).catch((e) => setErr(String(e)));
+    setFont(getComputedStyle(document.body).fontFamily);
+    const h = readHash();
+    if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
+    if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
+  }, []);
+  const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
+
+  // lien partageable
+  useEffect(() => {
+    const h = new URLSearchParams();
+    if (view !== 'roue') h.set('v', view);
+    if (selected) h.set('p', selected);
+    const s = h.toString();
+    window.history.replaceState(null, '', s ? '#' + s : window.location.pathname);
+  }, [view, selected]);
+
+  const vkey = wheelView === 'synth' ? 'synth' : direct ? 'direct' : 'full';
+
+  // centrer une personne dans la roue après changement de vue
+  useEffect(() => {
+    if (!model || view !== 'roue' || !pendingFocus.current) return;
+    const id = pendingFocus.current;
+    const t = setTimeout(() => {
+      if (wheelRef.current && wheelRef.current.focus(id)) pendingFocus.current = null;
+    }, 120);
+    return () => clearTimeout(t);
+  });
+
+  const inWheel = useCallback((id) => {
+    if (!model) return false;
+    return model.wheels[vkey].w.some((w) => w[0] === id) || id === 'carole' || id === 'olivier';
+  }, [model, vkey]);
+
+  const openPerson = useCallback((id, { focus = true } = {}) => {
+    if (!model || !model.P[id]) return;
+    setSelected(id);
+    if (!focus) return;
+    if (view === 'roue') {
+      // si la personne n'est pas dans la vue actuelle, passer à la vue complète
+      const inCur = model.wheels[vkey].w.some((w) => w[0] === id);
+      const inFull = model.wheels.full.w.some((w) => w[0] === id);
+      if (!inCur && inFull) { setWheelView('full'); setDirect(false); setSide('both'); }
+      if (!inCur && inFull) pendingFocus.current = id;
+      else if (wheelRef.current) wheelRef.current.focus(id);
+    }
+  }, [model, view, vkey]);
+
+  const results = useMemo(() => (model && q.length > 1 ? searchPeople(model, q) : []), [model, q]);
+  const choose = (id) => {
+    setQ('');
+    setQOpen(false);
+    if (view === 'carte' || view === 'ciel' || view === 'lignees' || view === 'recits') {
+      setSelected(id);
+      if (view !== 'carte') { setView('roue'); pendingFocus.current = id; }
+      return;
+    }
+    openPerson(id);
+  };
+
+  if (err) return <div className="loading">Impossible de charger l'arbre. {err}</div>;
+  if (!model) return <div className="loading"><span className="spin" />Chargement de l'arbre…</div>;
+
+  const P = model.P;
+  const ancCount = Object.values(P).filter((p) => p.anc).length;
+
+  return (
+    <div className={'app view-' + view + (selected ? ' has-fiche' : '')}>
+      <header className="top">
+        <div className="brand">
+          <h1>Carole &amp; Olivier</h1>
+          <p>{Object.keys(P).length.toLocaleString('fr-FR')} personnes, dont {ancCount.toLocaleString('fr-FR')} ancêtres</p>
+        </div>
+        <div className="search" role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
+          <input
+            type="search" value={q} placeholder="Chercher une personne, un lieu, un métier"
+            aria-label="Chercher une personne"
+            onChange={(e) => { setQ(e.target.value); setQOpen(true); setQi(0); }}
+            onFocus={() => setQOpen(true)}
+            onBlur={() => setTimeout(() => setQOpen(false), 150)}
+            onKeyDown={(e) => {
+              if (e.key === 'ArrowDown') { e.preventDefault(); setQi(Math.min(qi + 1, results.length - 1)); }
+              if (e.key === 'ArrowUp') { e.preventDefault(); setQi(Math.max(qi - 1, 0)); }
+              if (e.key === 'Enter' && results[qi]) choose(results[qi]);
+              if (e.key === 'Escape') setQOpen(false);
+            }}
+          />
+          {qOpen && results.length > 0 && (
+            <ul className="results" role="listbox">
+              {results.map((id, i) => {
+                const p = P[id];
+                const br = BRANCHES[model.branchOf[id]];
+                return (
+                  <li key={id} role="option" aria-selected={i === qi}>
+                    <button className={i === qi ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(id)}>
+                      <i style={{ background: br ? br.c : '#C5CCD6' }} />
+                      <span className="r-name">{p.n}</span>
+                      <span className="r-sub">{[years(p), p.job].filter(Boolean).join(', ')}</span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          {qOpen && q.length > 1 && results.length === 0 && <div className="results empty">Aucune personne ne correspond. Essayez un nom de famille ou un lieu.</div>}
+        </div>
+        <nav className="tabs" aria-label="Vues">
+          {VIEWS.map(([k, t]) => (
+            <button key={k} className={view === k ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => { setView(k); if (k === 'roue' && selected) pendingFocus.current = selected; }}>{t}</button>
+          ))}
+        </nav>
+      </header>
+
+      <main className="stage">
+        {view === 'roue' && (
+          <>
+            <Wheel ref={wheelRef} model={model} view={vkey} side={side} colorMode={colorMode} selected={selected}
+              onSelect={(id) => setSelected(id)} fontFamily={font} />
+            <div className="wheel-tools">
+              <div className="tool">
+                <span>Générations</span>
+                <div className="seg">
+                  <button className={wheelView === 'full' ? 'on' : ''} onClick={() => setWheelView('full')}>Toutes</button>
+                  <button className={wheelView === 'synth' ? 'on' : ''} onClick={() => setWheelView('synth')}>5</button>
+                </div>
+              </div>
+              <div className="tool">
+                <span>Côté</span>
+                <div className="seg">
+                  <button className={side === 'both' ? 'on' : ''} onClick={() => setSide('both')}>Les deux</button>
+                  <button className={side === 'c' ? 'on' : ''} onClick={() => setSide('c')}>Carole</button>
+                  <button className={side === 'o' ? 'on' : ''} onClick={() => setSide('o')}>Olivier</button>
+                </div>
+              </div>
+              <div className="tool">
+                <span>Couleurs</span>
+                <div className="seg">
+                  <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')}>Branches</button>
+                  <button className={colorMode === 'familles' ? 'on' : ''} onClick={() => setColorMode('familles')}>Noms</button>
+                </div>
+              </div>
+              <label className={'check' + (wheelView === 'synth' ? ' off' : '')}>
+                <input type="checkbox" checked={direct} disabled={wheelView === 'synth'} onChange={(e) => setDirect(e.target.checked)} />
+                Ancêtres seulement
+              </label>
+              <div className="zoom">
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>
+              </div>
+            </div>
+            <div className={'legend' + (showKey ? '' : ' closed')}>
+              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer la légende' : 'Légende'}</button>
+              {showKey && (
+                <>
+                  {colorMode === 'branches' ? (
+                    <div className="legend-items">
+                      {BRANCH_ORDER.map((k) => (
+                        <button key={k} onClick={() => openPerson(GP_OF[k])} title={BRANCHES[k].qui}>
+                          <i style={{ background: BRANCHES[k].c }} />{BRANCHES[k].nom}
+                        </button>
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="legend-items">
+                      {FAMILY_ORDER.map((k) => <span key={k}><i style={{ background: FAMILLES[k].c }} />{FAMILLES[k].nom}</span>)}
+                      <span><i style={{ background: ALLIED }} />Alliées</span>
+                      <span><i style={{ background: OTHER }} />Autres</span>
+                    </div>
+                  )}
+                  <p className="legend-key">
+                    <span><i className="k-full" />ancêtre</span>
+                    <span><i className="k-pale" />frère ou sœur</span>
+                    <span><i className="k-ref" />déjà dessiné ailleurs</span>
+                    <span><i className="k-star" />à savoir</span>
+                    <span><i className="k-thread" />fil vers Carole ou Olivier</span>
+                  </p>
+                </>
+              )}
+            </div>
+          </>
+        )}
+        {view === 'carte' && (
+          <MapView model={model} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} onOpen={(id) => setSelected(id)} />
+        )}
+        {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} />}
+        {view === 'recits' && (
+          <Recits model={model} openIndex={noticeReq} onOpen={(id) => setSelected(id)}
+            onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setView('carte'); }}
+            onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setView('carte'); }} />
+        )}
+        {view === 'ciel' && <Constellation model={model} selected={selected} onOpen={(id) => setSelected(id)} fontFamily={font} />}
+      </main>
+
+      {selected && P[selected] && (
+        <Fiche model={model} id={selected} inWheel={inWheel(selected)}
+          onOpen={(id) => openPerson(id)}
+          onClose={() => setSelected(null)}
+          onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setView('carte'); }}
+          onNotice={(i) => { setNoticeReq(i); setView('recits'); }} />
+      )}
+    </div>
+  );
+}

@@ -1,0 +1,509 @@
+'use client';
+import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
+import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
+import { years, relation, pathToRoot } from '@/lib/model';
+
+const TAU = Math.PI * 2;
+const RAD = Math.PI / 180;
+
+function remap(a, s, side) {
+  // a : angle de départ (degrés), s : ouverture. Une seule moitié = redéployée sur 360°.
+  if (side === 'c') return [(a - 90) * 2 + 90, s * 2];
+  if (side === 'o') {
+    let x = a < 90 ? a + 360 : a;
+    return [(x - 270) * 2 + 270, s * 2];
+  }
+  return [a, s];
+}
+
+const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
+  const canvasRef = useRef(null);
+  const wrapRef = useRef(null);
+  const st = useRef({ s: 0.03, tx: 0, ty: 0, w: 800, h: 600, dpr: 1, dirty: true, pulse: null, anim: null });
+  const [hover, setHover] = useState(null);
+
+  const P = model.P;
+  const data = model.wheels[view];
+
+  // Cases à dessiner (avec angles remappés selon le côté)
+  const items = useMemo(() => {
+    const out = [];
+    for (const row of data.w) {
+      const [id, r0, r1, a0, s, kind, br, ring, lines] = row;
+      const mid = (a0 + s / 2) % 360;
+      const isC = mid >= 90 && mid < 270;
+      if (side === 'c' && !isC) continue;
+      if (side === 'o' && isC) continue;
+      const [b0, bs] = remap(a0, s, side);
+      const p = P[id];
+      const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p };
+      w.col = wedgeColor(colorMode, w, p);
+      w.mid = (b0 + bs / 2) * RAD;
+      w.rm = (r0 + r1) / 2;
+      w.star = !!(p && (p.an || model.noticesBy[id]));
+      out.push(w);
+    }
+    return out;
+  }, [data, side, colorMode, P, model.noticesBy]);
+
+  const centerR = data.rings[0];
+  // rayon de cadrage : celui qui contient 97 % des cases (les rayons isolés débordent)
+  const maxR = useMemo(() => {
+    const r = data.w.map((w) => w[2]).sort((a, b) => a - b);
+    return r[Math.floor(r.length * 0.97)] || data.rings[data.rings.length - 1];
+  }, [data]);
+
+  // Mise en page des étiquettes (unités du dessin)
+  const measure = useRef(null);
+  const layouts = useMemo(() => {
+    if (typeof document === 'undefined') return new Map();
+    if (!measure.current) measure.current = document.createElement('canvas').getContext('2d');
+    const m = measure.current;
+    const cache = new Map();
+    const width = (t, bold) => {
+      const k = (bold ? 'b' : 'r') + t;
+      if (cache.has(k)) return cache.get(k);
+      m.font = `${bold ? 600 : 400} 100px ${fontFamily}`;
+      const v = m.measureText(t).width / 100;
+      cache.set(k, v);
+      return v;
+    };
+    const res = new Map();
+    for (const w of items) {
+      const L = w.r1 - w.r0;
+      const H = w.rm * w.s * RAD;
+      let lines = w.lines.length ? w.lines : [[w.p ? w.p.n : w.id, 1]];
+      if (w.kind === 2) lines = [['↺ ' + (w.p ? w.p.n : ''), 1], ['déjà dans la roue', 0]];
+      const fit = (ls) => {
+        const mw = Math.max(...ls.map(([t, b]) => width(t, b) * (b ? 1 : 0.86)));
+        return Math.min((H * 0.86) / (ls.length * 1.18), (L * 0.86) / mw);
+      };
+      let fs = fit(lines);
+      const names = lines.filter((l) => l[1]);
+      if (names.length && names.length < lines.length) {
+        const fn = fit(names);
+        if (fs < fn * 0.62) { lines = names; fs = fn; }
+      }
+      res.set(w, { fs: Math.min(fs, L * 0.32), lines });
+    }
+    return res;
+  }, [items, fontFamily]);
+
+  // index par anneau pour la recherche de case sous le pointeur
+  const byId = useMemo(() => {
+    const m = new Map();
+    for (const w of items) {
+      if (!m.has(w.id) || (m.get(w.id).kind === 2 && w.kind !== 2)) m.set(w.id, w);
+    }
+    return m;
+  }, [items]);
+
+  const thread = useMemo(() => {
+    if (!selected) return null;
+    const path = pathToRoot(model, selected);
+    if (!path) return null;
+    return path;
+  }, [selected, model]);
+
+  // ---- rendu ----
+  const draw = () => {
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext('2d');
+    const S = st.current;
+    const { s, tx, ty, w: W, h: H, dpr } = S;
+    const cx = W / 2 + tx, cy = H / 2 + ty;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.setTransform(dpr * s, 0, 0, dpr * s, dpr * cx, dpr * cy);
+    const px = 1 / s; // un pixel écran en unités du dessin
+    // vue écran en coordonnées du dessin
+    const vx0 = -cx / s, vy0 = -cy / s, vx1 = (W - cx) / s, vy1 = (H - cy) / s;
+    const visible = (w) => {
+      const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
+      const pad = Math.max(w.r1 - w.r0, w.rm * w.s * RAD);
+      return x + pad > vx0 && x - pad < vx1 && y + pad > vy0 && y - pad < vy1;
+    };
+    // cases
+    for (const w of items) {
+      if (!visible(w)) continue;
+      const a0 = w.a0 * RAD, a1 = (w.a0 + w.s) * RAD;
+      ctx.beginPath();
+      ctx.arc(0, 0, w.r1, a0, a1);
+      ctx.arc(0, 0, w.r0, a1, a0, true);
+      ctx.closePath();
+      ctx.fillStyle = w.col.fill;
+      ctx.fill();
+      if (w.kind === 2) {
+        ctx.setLineDash([5 * px, 4 * px]);
+        ctx.strokeStyle = w.col.stroke;
+        ctx.lineWidth = 1.4 * px;
+        ctx.stroke();
+        ctx.setLineDash([]);
+      } else {
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = Math.min(1.2 * px, 12);
+        ctx.stroke();
+      }
+    }
+    // centre
+    const drawHalf = (from, to, fill) => {
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.arc(0, 0, centerR, from, to);
+      ctx.closePath();
+      ctx.fillStyle = fill;
+      ctx.fill();
+    };
+    if (side === 'both') {
+      drawHalf(Math.PI / 2, Math.PI * 1.5, BRANCHES.c.c);
+      drawHalf(-Math.PI / 2, Math.PI / 2, BRANCHES.o.c);
+    } else drawHalf(0, TAU, side === 'c' ? BRANCHES.c.c : BRANCHES.o.c);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const cf = centerR * (side === 'both' ? 0.17 : 0.26);
+    const nameAt = (t1, t2, x) => {
+      ctx.font = `400 ${cf}px ${fontFamily}`;
+      ctx.fillText(t1, x, -cf * 0.55);
+      ctx.font = `400 ${cf * 0.8}px ${fontFamily}`;
+      ctx.fillText(t2, x, cf * 0.6);
+    };
+    if (side !== 'o') nameAt('Carole', 'van Hille', side === 'both' ? -centerR * 0.47 : 0);
+    if (side !== 'c') nameAt('Olivier', 'Certain', side === 'both' ? centerR * 0.47 : 0);
+
+    // étiquettes
+    const minPx = 6.5, maxPx = 24;
+    for (const w of items) {
+      const lay = layouts.get(w);
+      if (!lay) continue;
+      let fs = lay.fs;
+      if (fs * s < minPx || !visible(w)) continue;
+      if (fs * s > maxPx) fs = maxPx / s;
+      const left = Math.cos(w.mid) < -0.0001;
+      ctx.save();
+      ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
+      ctx.rotate(left ? w.mid + Math.PI : w.mid);
+      ctx.fillStyle = w.kind === 2 ? '#3A4459' : w.col.ink;
+      const n = lay.lines.length;
+      const lh = fs * 1.18;
+      lay.lines.forEach(([t, b], i) => {
+        const f = b ? fs : fs * 0.86;
+        ctx.font = `${b ? 600 : 400} ${f}px ${fontFamily}`;
+        ctx.fillText(t, 0, (i - (n - 1) / 2) * lh);
+      });
+      ctx.restore();
+    }
+    // repères « à savoir »
+    for (const w of items) {
+      if (!w.star || w.kind === 2) continue;
+      if (w.rm * w.s * RAD * s < 18 || (w.r1 - w.r0) * s < 18 || !visible(w)) continue;
+      const r = w.r1 - 8 * px;
+      const x = Math.cos(w.mid) * r, y = Math.sin(w.mid) * r;
+      ctx.beginPath();
+      ctx.arc(x, y, 4.5 * px, 0, TAU);
+      ctx.fillStyle = '#FFD23F';
+      ctx.fill();
+      ctx.lineWidth = 1.5 * px;
+      ctx.strokeStyle = '#1B2436';
+      ctx.stroke();
+    }
+    // fil rouge
+    if (thread && selected) {
+      const pts = [];
+      for (const id of thread) {
+        if (id === 'carole' || id === 'olivier') {
+          const x = side === 'both' ? (id === 'carole' ? -centerR * 0.47 : centerR * 0.47) : 0;
+          if (side === 'both' || (side === 'c') === (id === 'carole')) pts.push([x, 0]);
+          continue;
+        }
+        const w = byId.get(id);
+        if (w) pts.push([Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm]);
+      }
+      if (pts.length > 1) {
+        ctx.lineJoin = 'round';
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+        ctx.strokeStyle = 'rgba(255,255,255,0.95)';
+        ctx.lineWidth = 8 * px;
+        ctx.stroke();
+        ctx.strokeStyle = THREAD;
+        ctx.lineWidth = 3.5 * px;
+        ctx.stroke();
+        for (const [x, y] of pts) {
+          ctx.beginPath();
+          ctx.arc(x, y, 4.5 * px, 0, TAU);
+          ctx.fillStyle = THREAD;
+          ctx.fill();
+          ctx.lineWidth = 2 * px;
+          ctx.strokeStyle = '#fff';
+          ctx.stroke();
+        }
+      }
+    }
+    // case choisie
+    const sel = selected && byId.get(selected);
+    if (sel) {
+      const a0 = sel.a0 * RAD, a1 = (sel.a0 + sel.s) * RAD;
+      ctx.beginPath();
+      ctx.arc(0, 0, sel.r1, a0, a1);
+      ctx.arc(0, 0, sel.r0, a1, a0, true);
+      ctx.closePath();
+      ctx.lineWidth = 3 * px;
+      ctx.strokeStyle = THREAD;
+      ctx.stroke();
+      // halo de recherche
+      const pl = S.pulse;
+      if (pl && pl.id === selected) {
+        const k = (performance.now() - pl.t) / 1600;
+        if (k < 0) S.dirty = true;
+        else if (k < 1) {
+          const x = Math.cos(sel.mid) * sel.rm, y = Math.sin(sel.mid) * sel.rm;
+          const rr = (20 + 70 * k) * px;
+          ctx.beginPath();
+          ctx.arc(x, y, rr, 0, TAU);
+          ctx.strokeStyle = `rgba(224,17,43,${1 - k})`;
+          ctx.lineWidth = 4 * px;
+          ctx.stroke();
+          S.dirty = true;
+        } else S.pulse = null;
+      }
+    }
+    // case survolée
+    if (hover && hover.w && hover.w.id !== selected) {
+      const h = hover.w;
+      const a0 = h.a0 * RAD, a1 = (h.a0 + h.s) * RAD;
+      ctx.beginPath();
+      ctx.arc(0, 0, h.r1, a0, a1);
+      ctx.arc(0, 0, h.r0, a1, a0, true);
+      ctx.closePath();
+      ctx.lineWidth = 2 * px;
+      ctx.strokeStyle = '#141B2B';
+      ctx.stroke();
+    }
+  };
+
+  const fit = () => {
+    const S = st.current;
+    S.s = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
+    S.tx = 0;
+    S.ty = 0;
+    S.dirty = true;
+  };
+
+  const fnRef = useRef({});
+  // boucle d'animation
+  useEffect(() => {
+    let raf;
+    const loop = () => {
+      const S = st.current;
+      if (S.anim) {
+        const k = Math.min(1, (performance.now() - S.anim.t0) / S.anim.ms);
+        const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        const { from, to } = S.anim;
+        // interpolation logarithmique de l'échelle
+        S.s = Math.exp(Math.log(from.s) + (Math.log(to.s) - Math.log(from.s)) * e);
+        S.tx = from.tx + (to.tx - from.tx) * e;
+        S.ty = from.ty + (to.ty - from.ty) * e;
+        S.dirty = true;
+        if (k >= 1) S.anim = null;
+      }
+      if (S.dirty) {
+        S.dirty = false;
+        fnRef.current.draw && fnRef.current.draw();
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, []);
+
+  useEffect(() => {
+    st.current.dirty = true;
+  }, [items, layouts, selected, hover, thread]);
+
+  // taille
+  useEffect(() => {
+    const el = wrapRef.current;
+    const ro = new ResizeObserver(() => {
+      const r = el.getBoundingClientRect();
+      const S = st.current;
+      const first = S.w === 800 && S.h === 600;
+      S.w = r.width;
+      S.h = r.height;
+      S.dpr = Math.min(2, window.devicePixelRatio || 1);
+      const c = canvasRef.current;
+      c.width = Math.round(r.width * S.dpr);
+      c.height = Math.round(r.height * S.dpr);
+      c.style.width = r.width + 'px';
+      c.style.height = r.height + 'px';
+      if (first) fit();
+      S.dirty = true;
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => { fit(); /* nouvelle vue : on recadre */ // eslint-disable-next-line
+  }, [view, side]);
+
+  const toWorld = (sx, sy) => {
+    const S = st.current;
+    return [(sx - S.w / 2 - S.tx) / S.s, (sy - S.h / 2 - S.ty) / S.s];
+  };
+  const hit = (sx, sy) => {
+    const [x, y] = toWorld(sx, sy);
+    const r = Math.hypot(x, y);
+    if (r < centerR) {
+      if (side === 'c') return { id: 'carole' };
+      if (side === 'o') return { id: 'olivier' };
+      return { id: x < 0 ? 'carole' : 'olivier' };
+    }
+    let a = Math.atan2(y, x) / RAD;
+    for (const w of items) {
+      if (r < w.r0 || r >= w.r1) continue;
+      const d = (((a - w.a0) % 360) + 360) % 360;
+      if (d < w.s) return { id: w.id, w };
+    }
+    return null;
+  };
+
+  const zoomAt = (sx, sy, f) => {
+    const S = st.current;
+    const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
+    const ns = Math.min(Math.max(S.s * f, fitS * 0.6), fitS * 120);
+    const k = ns / S.s;
+    const ox = sx - S.w / 2, oy = sy - S.h / 2;
+    S.tx = ox - (ox - S.tx) * k;
+    S.ty = oy - (oy - S.ty) * k;
+    S.s = ns;
+    S.anim = null;
+    S.dirty = true;
+  };
+
+  useImperativeHandle(ref, () => ({
+    zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
+    fit: () => {
+      const S = st.current;
+      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
+      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
+    },
+    focus: (id) => {
+      const w = byId.get(id);
+      const S = st.current;
+      if (!w) return false;
+      const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
+      const thick = Math.max(w.r1 - w.r0, Math.min(w.rm * w.s * RAD, (w.r1 - w.r0) * 3));
+      const ns = Math.min(Math.min(S.w, S.h) * 0.2 / thick, (Math.min(S.w, S.h) / (2 * maxR)) * 120);
+      // laisser la place à la fiche à droite sur grand écran
+      const shift = S.w > 900 ? -S.w * 0.16 : 0;
+      const to = { s: ns, tx: -x * ns + shift, ty: -y * ns };
+      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 900 };
+      S.pulse = { id, t: performance.now() + 700 };
+      return true;
+    },
+    has: (id) => byId.has(id),
+  }), [byId, maxR]);
+
+  fnRef.current = { draw, hit, zoomAt, onSelect, onHover, setHover };
+  // ---- interactions ----
+  useEffect(() => {
+    const c = canvasRef.current;
+    const F = () => fnRef.current;
+    const ptrs = new Map();
+    let moved = 0, last = null, pinch = null;
+    const pos = (e) => {
+      const r = c.getBoundingClientRect();
+      return [e.clientX - r.left, e.clientY - r.top];
+    };
+    const down = (e) => {
+      c.setPointerCapture(e.pointerId);
+      ptrs.set(e.pointerId, pos(e));
+      moved = 0;
+      last = pos(e);
+      if (ptrs.size === 2) {
+        const [a, b] = [...ptrs.values()];
+        pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]) };
+      }
+    };
+    const move = (e) => {
+      const p = pos(e);
+      if (!ptrs.size) {
+        const h = F().hit(p[0], p[1]);
+        F().setHover(h && h.w ? { ...h, x: p[0], y: p[1] } : null);
+        F().onHover && F().onHover(h && h.w ? h.id : null);
+        c.style.cursor = h ? 'pointer' : 'grab';
+        return;
+      }
+      ptrs.set(e.pointerId, p);
+      const S = st.current;
+      if (ptrs.size === 2 && pinch) {
+        const [a, b] = [...ptrs.values()];
+        const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        F().zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, d / pinch.d);
+        pinch.d = d;
+        moved += 10;
+        return;
+      }
+      const dx = p[0] - last[0], dy = p[1] - last[1];
+      moved += Math.abs(dx) + Math.abs(dy);
+      S.tx += dx;
+      S.ty += dy;
+      S.anim = null;
+      S.dirty = true;
+      last = p;
+      F().setHover(null);
+      c.style.cursor = 'grabbing';
+    };
+    const up = (e) => {
+      const p = pos(e);
+      ptrs.delete(e.pointerId);
+      if (ptrs.size < 2) pinch = null;
+      if (ptrs.size === 0 && moved < 6) {
+        const h = F().hit(p[0], p[1]);
+        F().onSelect(h ? h.id : null);
+      }
+      c.style.cursor = 'grab';
+    };
+    const wheel = (e) => {
+      e.preventDefault();
+      const p = pos(e);
+      F().zoomAt(p[0], p[1], Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0022)));
+    };
+    const leave = () => F().setHover(null);
+    c.addEventListener('pointerdown', down);
+    c.addEventListener('pointermove', move);
+    c.addEventListener('pointerup', up);
+    c.addEventListener('pointercancel', up);
+    c.addEventListener('pointerleave', leave);
+    c.addEventListener('wheel', wheel, { passive: false });
+    return () => {
+      c.removeEventListener('pointerdown', down);
+      c.removeEventListener('pointermove', move);
+      c.removeEventListener('pointerup', up);
+      c.removeEventListener('pointercancel', up);
+      c.removeEventListener('pointerleave', leave);
+      c.removeEventListener('wheel', wheel);
+    };
+  }, []);
+
+  const hp = hover && P[hover.id];
+  const hrel = useMemo(() => (hover ? relation(model, hover.id).text : ''), [hover, model]);
+  return (
+    <div ref={wrapRef} className="wheel-wrap">
+      <canvas ref={canvasRef} className="wheel" role="img" aria-label="Roue généalogique de Carole van Hille et Olivier Certain" />
+      {hp && (
+        <div className="tip" style={{ left: Math.min(hover.x + 16, st.current.w - 300), top: hover.y + 16 }}>
+          <strong>{hp.n}</strong>
+          {years(hp) && <span className="tip-y">{years(hp)}</span>}
+          {hrel && <span className="tip-r">{hrel}</span>}
+          {hp.an && <span className="tip-a">{hp.an.length > 160 ? hp.an.slice(0, 157).replace(/\s\S*$/, '') + '…' : hp.an}</span>}
+        </div>
+      )}
+    </div>
+  );
+});
+
+export default Wheel;

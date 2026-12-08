@@ -1,0 +1,26 @@
+[
+ {"id":"wibaux","titre":"Pierre Wibaux, fils d'Achille, de Roubaix au Montana","annee":1858,"pid":"wibb_sib1",
+  "etapes":[
+   {"ll":[50.69,3.18],"n":"Roubaix","t":"Naissance, 12 janvier 1858","y":1858},
+   {"ll":[53.0,-1.8],"n":"Angleterre","t":"Deux ans dans les filatures, vers 1880 (ville inconnue)","y":1880},
+   {"ll":[41.88,-87.63],"n":"Chicago","t":"Apprentissage aux Stock Yards (1883), mort le 21 mars 1913","y":1883},
+   {"ll":[46.91,-103.52],"n":"Medora","t":"Dakota : rencontre du marquis de Morès","y":1883},
+   {"ll":[46.99,-104.19],"n":"Beaver Creek (Wibaux)","t":"Ranch W Bar en 1883, près de Mingusville, aujourd'hui Wibaux (Montana). Ses cendres y reposent.","y":1883}]},
+ {"id":"canterbury","titre":"Catherine Desreumaux, d'Halluin à Canterbury","annee":1649,"pid":"fv_desreumaux1590",
+  "etapes":[
+   {"ll":[50.78,3.13],"n":"Halluin","t":"Naissance vers 1590","y":1590},
+   {"ll":[51.28,1.08],"n":"Canterbury","t":"Morte après 1649 (date du départ inconnue)","y":1649}]},
+ {"id":"smyrne","titre":"Les Dagoty, de Marseille à Smyrne","annee":1690,"pid":"jacques_fabien",
+  "note":"Route maritime figurée : l'itinéraire réel n'est pas connu.",
+  "etapes":[
+   {"ll":[43.3,5.37],"n":"Marseille","t":"Port de Jacques Dagoty, capitaine navigant","y":1680},
+   {"ll":[38.7,7.3],"cache":true},{"ll":[36.35,13.0],"cache":true},{"ll":[36.0,22.9],"cache":true},
+   {"ll":[38.42,27.14],"n":"Smyrne","t":"Naissance de Marie-Madeleine Dagoty vers 1690","y":1690},
+   {"ll":[36.0,22.9],"cache":true},{"ll":[36.35,13.0],"cache":true},{"ll":[38.7,7.3],"cache":true},
+   {"ll":[43.3,5.37],"n":"Marseille","t":"Retour : Jacques-Fabien, fils de Marie-Madeleine, y naît en 1711","y":1711}]},
+ {"id":"florence","titre":"Les Gautier-Dagoty, de Paris à Florence puis Bordeaux","annee":1775,"pid":"pe_dagoty",
+  "etapes":[
+   {"ll":[48.86,2.35],"n":"Paris","t":"Naissance d'Édouard Gautier-Dagoty (1744)","y":1744},
+   {"ll":[43.77,11.25],"n":"Florence","t":"Naissance de Pierre-Édouard (1775), mort d'Édouard (1783)","y":1775},
+   {"ll":[44.86,-0.28],"n":"Cadarsac (Gironde)","t":"Vers 1805, Pierre-Édouard Dagoty, peintre miniaturiste, s'installe en Gironde et devient maire de Cadarsac","y":1805}]}
+]
