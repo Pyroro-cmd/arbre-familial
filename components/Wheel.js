@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
-import { years, relation, pathToRoot } from '@/lib/model';
+import { years, relation, pathToRoot, splitName } from '@/lib/model';
 
 const TAU = Math.PI * 2;
 const RAD = Math.PI / 180;
@@ -72,19 +72,33 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     for (const w of items) {
       const L = w.r1 - w.r0;
       const H = w.rm * w.s * RAD;
-      let lines = w.lines.length ? w.lines : [[w.p ? w.p.n : w.id, 1]];
-      if (w.kind === 2) lines = [['↺ ' + (w.p ? w.p.n : ''), 1], ['déjà dans la roue', 0]];
       const fit = (ls) => {
         const mw = Math.max(...ls.map(([t, b]) => width(t, b) * (b ? 1 : 0.86)));
         return Math.min((H * 0.86) / (ls.length * 1.18), (L * 0.86) / mw);
       };
-      let fs = fit(lines);
-      const names = lines.filter((l) => l[1]);
-      if (names.length && names.length < lines.length) {
-        const fn = fit(names);
-        if (fs < fn * 0.62) { lines = names; fs = fn; }
+      const nm = splitName(w.p ? w.p.n : w.id);
+      const extras = (w.lines || []).filter((l) => !l[1]);
+      // Toujours prénom + NOM. On essaie du plus complet au plus court et on garde
+      // la version la plus riche qui reste lisible.
+      const variants = [];
+      if (w.kind === 2) {
+        variants.push([['↺ ' + nm.first, 1], [nm.sur, 1], ['déjà dans la roue', 0]]);
+        variants.push([['↺ ' + nm.first, 1], [nm.sur, 1]]);
+        variants.push([['↺ ' + nm.first + ' ' + nm.sur, 1]]);
+      } else if (nm.sur) {
+        variants.push([[nm.given, 1], [nm.sur, 1], ...extras]);
+        variants.push([[nm.given, 1], [nm.sur, 1]]);
+        variants.push([[nm.first, 1], [nm.sur, 1]]);
+        variants.push([[nm.first + ' ' + nm.sur, 1]]);
+      } else {
+        variants.push([[nm.given, 1], ...extras], [[nm.given, 1]]);
       }
-      res.set(w, { fs: Math.min(fs, L * 0.32), lines });
+      const sized = variants.map((ls) => ({ ls: ls.filter((l) => l[0]), fs: 0 }));
+      sized.forEach((v) => { v.fs = fit(v.ls); });
+      const best = Math.max(...sized.map((v) => v.fs));
+      // une version plus complète est gardée si elle reste à au moins 70 % de la taille maximale
+      const pick = sized.find((v, i) => v.fs >= best * (i === 0 && sized.length > 2 ? 0.62 : 0.7)) || sized[sized.length - 1];
+      res.set(w, { fs: Math.min(pick.fs, L * 0.32), lines: pick.ls });
     }
     return res;
   }, [items, fontFamily]);
@@ -159,7 +173,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       drawHalf(Math.PI / 2, Math.PI * 1.5, BRANCHES.c.c);
       drawHalf(-Math.PI / 2, Math.PI / 2, BRANCHES.o.c);
     } else drawHalf(0, TAU, side === 'c' ? BRANCHES.c.c : BRANCHES.o.c);
-    ctx.fillStyle = '#FFFFFF';
+    ctx.fillStyle = '#141B2B';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     const cf = centerR * (side === 'both' ? 0.17 : 0.26);

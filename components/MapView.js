@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD } from '@/lib/colors';
+import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD, deep } from '@/lib/colors';
 import { contextAt } from '@/lib/model';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
@@ -76,17 +76,17 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
       map.on('load', () => {
         const empty = { type: 'FeatureCollection', features: [] };
         ['places', 'moves', 'cradles', 'route', 'stops', 'life'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
-        map.addLayer({ id: 'moves', type: 'line', source: 'moves', paint: { 'line-color': ['get', 'c'], 'line-width': 1.6, 'line-opacity': 0.55 } });
-        map.addLayer({ id: 'cradles', type: 'circle', source: 'cradles', paint: { 'circle-color': ['get', 'c'], 'circle-opacity': 0.18, 'circle-radius': ['get', 'r'], 'circle-stroke-color': ['get', 'c'], 'circle-stroke-width': 2 } });
+        map.addLayer({ id: 'moves', type: 'line', source: 'moves', paint: { 'line-color': ['get', 'd'], 'line-width': 1.6, 'line-opacity': 0.5 } });
+        map.addLayer({ id: 'cradles', type: 'circle', source: 'cradles', paint: { 'circle-color': ['get', 'c'], 'circle-opacity': 0.35, 'circle-radius': ['get', 'r'], 'circle-stroke-color': ['get', 'd'], 'circle-stroke-width': 1.5 } });
         map.addLayer({ id: 'places', type: 'circle', source: 'places', paint: {
-          'circle-color': ['get', 'c'], 'circle-radius': ['get', 'r'], 'circle-opacity': 0.85,
-          'circle-stroke-color': '#FFFFFF', 'circle-stroke-width': 1.2 } });
+          'circle-color': ['get', 'c'], 'circle-radius': ['get', 'r'], 'circle-opacity': 0.9,
+          'circle-stroke-color': ['get', 'd'], 'circle-stroke-width': 1 } });
         map.addLayer({ id: 'places-label', type: 'symbol', source: 'places', filter: ['>=', ['get', 'n'], 6], layout: {
           'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-allow-overlap': false },
           paint: { 'text-color': '#141B2B', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6 } });
         map.addLayer({ id: 'cradles-label', type: 'symbol', source: 'cradles', layout: {
           'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-allow-overlap': true },
-          paint: { 'text-color': ['get', 'c'], 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
+          paint: { 'text-color': ['get', 'd'], 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
         map.addLayer({ id: 'life', type: 'line', source: 'life', paint: { 'line-color': THREAD, 'line-width': 3 } });
         map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round' }, paint: { 'line-color': THREAD, 'line-width': 3, 'line-dasharray': [2, 1.5] } });
         map.addLayer({ id: 'stops', type: 'circle', source: 'stops', paint: { 'circle-color': THREAD, 'circle-radius': 6, 'circle-stroke-color': '#fff', 'circle-stroke-width': 2 } });
@@ -131,19 +131,19 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     const features = Object.entries(byPl).map(([name, o]) => {
       const br = dominant(o.br);
       return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] },
-        properties: { name, n: o.n, c: (BRANCHES[br] || BRANCHES.c).c, r: Math.min(26, 3.5 + Math.sqrt(o.n) * 2.2) } };
+        properties: { name, n: o.n, c: (BRANCHES[br] || BRANCHES.c).c, d: deep((BRANCHES[br] || BRANCHES.c).c), r: Math.min(26, 3.5 + Math.sqrt(o.n) * 2.2) } };
     });
     map.getSource('places').setData({ type: 'FeatureCollection', features });
     // migrations
     const mv = mode === 'migrations' ? geo.moves.filter((m) => m.y <= year && geo.places[m.f] && geo.places[m.to] && m.f !== m.to)
       .filter((m) => branches.has(model.branchOf[m.id]) || !BRANCH_ORDER.includes(model.branchOf[m.id]))
       .map((m) => ({ type: 'Feature', geometry: { type: 'LineString', coordinates: [[geo.places[m.f][1], geo.places[m.f][0]], [geo.places[m.to][1], geo.places[m.to][0]]] },
-        properties: { c: (BRANCHES[model.branchOf[m.id]] || BRANCHES.c).c } })) : [];
+        properties: { d: deep((BRANCHES[model.branchOf[m.id]] || BRANCHES.c).c) } })) : [];
     map.getSource('moves').setData({ type: 'FeatureCollection', features: mv });
     // berceaux
     const cr = mode === 'berceaux' ? cradles.filter((c) => c.key.startsWith('b:') && branches.has(c.key.slice(2))).map((c) => ({
       type: 'Feature', geometry: { type: 'Point', coordinates: [c.ll[1], c.ll[0]] },
-      properties: { c: c.c, r: 16 + Math.sqrt(c.top[0][1]) * 3.2, label: `${c.nom.replace('Branche ', '')} : ${c.place}`, name: c.place } })) : [];
+      properties: { c: c.c, d: deep(c.c), r: 16 + Math.sqrt(c.top[0][1]) * 3.2, label: `${c.nom.replace('Branche ', '')} : ${c.place}`, name: c.place } })) : [];
     map.getSource('cradles').setData({ type: 'FeatureCollection', features: cr });
   }, [ready, evs, year, branches, mode, focusPerson, cradles, geo, model.branchOf]);
 
