@@ -51,7 +51,7 @@ export default function App() {
   const [wheelView, setWheelView] = useState('full'); // full | synth
   const [direct, setDirect] = useState(false);
   const [side, setSide] = useState('both');
-  const [colorMode, setColorMode] = useState('branches');
+  const [colorMode, setColorMode] = useState('lignees');
   const [q, setQ] = useState('');
   const [qOpen, setQOpen] = useState(false);
   const [qi, setQi] = useState(0);
@@ -204,8 +204,8 @@ export default function App() {
               <div className="tool">
                 <span>Couleurs</span>
                 <div className="seg">
+                  <button className={colorMode === 'lignees' ? 'on' : ''} onClick={() => setColorMode('lignees')}>Lignées</button>
                   <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')}>Branches</button>
-                  <button className={colorMode === 'familles' ? 'on' : ''} onClick={() => setColorMode('familles')}>Noms</button>
                 </div>
               </div>
               <label className={'check' + (wheelView === 'synth' ? ' off' : '')}>
@@ -232,11 +232,16 @@ export default function App() {
                       ))}
                     </div>
                   ) : (
-                    <div className="legend-items">
-                      {FAMILY_ORDER.map((k) => <span key={k}><i style={{ background: FAMILLES[k].c }} />{FAMILLES[k].nom}</span>)}
-                      <span><i style={{ background: ALLIED }} />Alliées</span>
-                      <span><i style={{ background: OTHER }} />Autres</span>
-                    </div>
+                    <>
+                      <p className="legend-note">Une couleur par lignée (même nom de père en fils) sur 3 générations ou plus. En gris, les lignées plus courtes.</p>
+                      <div className="legend-items lin-list">
+                        {model.lineage.list.map((l) => (
+                          <button key={l.id} onClick={() => openPerson(l.id)} title={`Plus ancien connu : ${model.P[l.id].n}`}>
+                            <i style={{ background: l.c }} />{l.nom} <small>{l.gens}</small>
+                          </button>
+                        ))}
+                      </div>
+                    </>
                   )}
                   <p className="legend-key">
                     <span><i className="k-full" />ancêtre</span>

@@ -16,6 +16,8 @@ function remap(a, s, side) {
   return [a, s];
 }
 
+const FS = 13; // taille unique du texte dans la roue, en pixels
+
 const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
@@ -37,14 +39,15 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const [b0, bs] = remap(a0, s, side);
       const p = P[id];
       const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p };
-      w.col = wedgeColor(colorMode, w, p);
+      w.lin = model.lineage ? model.lineage.of(id) : null;
+      w.col = wedgeColor(colorMode, w, p, w.lin);
       w.mid = (b0 + bs / 2) * RAD;
       w.rm = (r0 + r1) / 2;
       w.star = !!(p && (p.an || model.noticesBy[id]));
       out.push(w);
     }
     return out;
-  }, [data, side, colorMode, P, model.noticesBy]);
+  }, [data, side, colorMode, P, model.noticesBy, model.lineage]);
 
   const centerR = data.rings[0];
   // rayon de cadrage : celui qui contient 97 % des cases (les rayons isolés débordent)
@@ -53,55 +56,40 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     return r[Math.floor(r.length * 0.97)] || data.rings[data.rings.length - 1];
   }, [data]);
 
-  // Mise en page des étiquettes (unités du dessin)
+  // Étiquettes : une seule taille de texte partout (FS pixels à l'écran), pour ne pas
+  // créer de hiérarchie. À chaque image, on garde la version la plus complète qui tient.
   const measure = useRef(null);
-  const layouts = useMemo(() => {
-    if (typeof document === 'undefined') return new Map();
-    if (!measure.current) measure.current = document.createElement('canvas').getContext('2d');
-    const m = measure.current;
+  const widthOf = useMemo(() => {
     const cache = new Map();
-    const width = (t, bold) => {
+    return (t, bold) => {
+      if (typeof document === 'undefined') return t.length * 0.55;
+      if (!measure.current) measure.current = document.createElement('canvas').getContext('2d');
       const k = (bold ? 'b' : 'r') + t;
-      if (cache.has(k)) return cache.get(k);
-      m.font = `${bold ? 600 : 400} 100px ${fontFamily}`;
-      const v = m.measureText(t).width / 100;
-      cache.set(k, v);
+      let v = cache.get(k);
+      if (v === undefined) {
+        measure.current.font = `${bold ? 600 : 400} 100px ${fontFamily}`;
+        v = measure.current.measureText(t).width / 100;
+        cache.set(k, v);
+      }
       return v;
     };
+  }, [fontFamily]);
+  const layouts = useMemo(() => {
     const res = new Map();
     for (const w of items) {
-      const L = w.r1 - w.r0;
-      const H = w.rm * w.s * RAD;
-      const fit = (ls) => {
-        const mw = Math.max(...ls.map(([t, b]) => width(t, b) * (b ? 1 : 0.86)));
-        return Math.min((H * 0.86) / (ls.length * 1.18), (L * 0.86) / mw);
-      };
       const nm = splitName(w.p ? w.p.n : w.id);
-      const extras = (w.lines || []).filter((l) => !l[1]);
-      // Toujours prénom + NOM. On essaie du plus complet au plus court et on garde
-      // la version la plus riche qui reste lisible.
-      const variants = [];
-      if (w.kind === 2) {
-        variants.push([['↺ ' + nm.first, 1], [nm.sur, 1], ['déjà dans la roue', 0]]);
-        variants.push([['↺ ' + nm.first, 1], [nm.sur, 1]]);
-        variants.push([['↺ ' + nm.first + ' ' + nm.sur, 1]]);
-      } else if (nm.sur) {
-        variants.push([[nm.given, 1], [nm.sur, 1], ...extras]);
-        variants.push([[nm.given, 1], [nm.sur, 1]]);
-        variants.push([[nm.first, 1], [nm.sur, 1]]);
-        variants.push([[nm.first + ' ' + nm.sur, 1]]);
-      } else {
-        variants.push([[nm.given, 1], ...extras], [[nm.given, 1]]);
-      }
-      const sized = variants.map((ls) => ({ ls: ls.filter((l) => l[0]), fs: 0 }));
-      sized.forEach((v) => { v.fs = fit(v.ls); });
-      const best = Math.max(...sized.map((v) => v.fs));
-      // une version plus complète est gardée si elle reste à au moins 70 % de la taille maximale
-      const pick = sized.find((v, i) => v.fs >= best * (i === 0 && sized.length > 2 ? 0.62 : 0.7)) || sized[sized.length - 1];
-      res.set(w, { fs: Math.min(pick.fs, L * 0.32), lines: pick.ls });
+      const extras = (w.lines || []).filter((l) => !l[1]).map((l) => l[0]);
+      const pre = w.kind === 2 ? '↺ ' : '';
+      const ini = nm.first ? nm.first[0] + '. ' : '';
+      // du plus complet au plus court ; le nom seul n'est gardé que pour les ancêtres
+      const sets = nm.sur
+        ? [[pre + nm.given, nm.sur], [pre + nm.given + ' ' + nm.sur], [pre + nm.first, nm.sur], [pre + nm.first + ' ' + nm.sur],
+          [pre + ini + nm.sur], ...(w.kind === 0 ? [[nm.sur]] : [])]
+        : [[pre + nm.given], [pre + nm.first]];
+      res.set(w, { sets, extras: w.kind === 2 ? ['déjà dans la roue'] : extras });
     }
     return res;
-  }, [items, fontFamily]);
+  }, [items]);
 
   // index par anneau pour la recherche de case sous le pointeur
   const byId = useMemo(() => {
@@ -176,34 +164,41 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     ctx.fillStyle = '#141B2B';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    const cf = centerR * (side === 'both' ? 0.17 : 0.26);
+    const fs = FS * px, lh = FS * 1.25 * px;
+    ctx.font = `600 ${fs}px ${fontFamily}`;
+    const half = centerR * s * (side === 'both' ? 0.9 : 1.7); // largeur disponible au centre, en pixels
     const nameAt = (t1, t2, x) => {
-      ctx.font = `400 ${cf}px ${fontFamily}`;
-      ctx.fillText(t1, x, -cf * 0.55);
-      ctx.font = `400 ${cf * 0.8}px ${fontFamily}`;
-      ctx.fillText(t2, x, cf * 0.6);
+      if (widthOf(t2, true) * FS <= half) {
+        ctx.fillText(t1, x, -lh / 2);
+        ctx.fillText(t2, x, lh / 2);
+      } else if (widthOf(t1, true) * FS <= half) ctx.fillText(t1, x, 0);
     };
-    if (side !== 'o') nameAt('Carole', 'van Hille', side === 'both' ? -centerR * 0.47 : 0);
-    if (side !== 'c') nameAt('Olivier', 'Certain', side === 'both' ? centerR * 0.47 : 0);
+    if (side !== 'o') nameAt('Carole', 'van HILLE', side === 'both' ? -centerR * 0.47 : 0);
+    if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
 
-    // étiquettes
-    const minPx = 6.5, maxPx = 24;
+    // étiquettes, toutes à FS pixels
     for (const w of items) {
       const lay = layouts.get(w);
-      if (!lay) continue;
-      let fs = lay.fs;
-      if (fs * s < minPx || !visible(w)) continue;
-      if (fs * s > maxPx) fs = maxPx / s;
+      if (!lay || !visible(w)) continue;
+      const room = (w.r1 - w.r0) * s * 0.9 - 4; // longueur disponible, en pixels
+      const maxLines = Math.floor((w.rm * w.s * RAD * s * 0.92) / (FS * 1.25));
+      if (maxLines < 1 || room < FS * 2) continue;
+      const fits = (t, b) => widthOf(t, b) * FS <= room;
+      const name = lay.sets.find((ls) => ls.length <= maxLines && ls.every((t) => fits(t, true)));
+      if (!name) continue;
+      const lines = name.map((t) => [t, 1]);
+      for (const t of lay.extras) {
+        if (lines.length >= maxLines) break;
+        if (fits(t, false)) lines.push([t, 0]);
+      }
       const left = Math.cos(w.mid) < -0.0001;
       ctx.save();
       ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
       ctx.rotate(left ? w.mid + Math.PI : w.mid);
-      ctx.fillStyle = w.kind === 2 ? '#3A4459' : w.col.ink;
-      const n = lay.lines.length;
-      const lh = fs * 1.18;
-      lay.lines.forEach(([t, b], i) => {
-        const f = b ? fs : fs * 0.86;
-        ctx.font = `${b ? 600 : 400} ${f}px ${fontFamily}`;
+      ctx.fillStyle = w.col.ink;
+      const n = lines.length;
+      lines.forEach(([t, b], i) => {
+        ctx.font = `${b ? 600 : 400} ${fs}px ${fontFamily}`;
         ctx.fillText(t, 0, (i - (n - 1) / 2) * lh);
       });
       ctx.restore();
@@ -212,8 +207,10 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     for (const w of items) {
       if (!w.star || w.kind === 2) continue;
       if (w.rm * w.s * RAD * s < 18 || (w.r1 - w.r0) * s < 18 || !visible(w)) continue;
+      // dans un coin extérieur de la case, pour ne pas couvrir le texte
       const r = w.r1 - 8 * px;
-      const x = Math.cos(w.mid) * r, y = Math.sin(w.mid) * r;
+      const a = w.a0 * RAD + Math.min((9 * px) / r, (w.s * RAD) / 2);
+      const x = Math.cos(a) * r, y = Math.sin(a) * r;
       ctx.beginPath();
       ctx.arc(x, y, 4.5 * px, 0, TAU);
       ctx.fillStyle = '#FFD23F';
@@ -302,8 +299,12 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   // Le bouton « Tout voir » montre ensuite la roue entière.
   const fit = () => {
     const S = st.current;
-    const k = Math.min(Math.min(S.w, S.h) >= 700 ? 5 : 4, data.rings.length - 1);
-    const R = Math.min(maxR, data.rings[k] || maxR);
+    // on garde des anneaux d'au moins ~78 px de large, pour que prénom et NOM tiennent
+    const ring = data.rings[2] - data.rings[1];
+    const want = (ring * Math.min(S.w, S.h)) / (2 * 78);
+    let R = data.rings[Math.min(2, data.rings.length - 1)];
+    for (let k = 2; k <= 5 && k < data.rings.length; k++) if (data.rings[k] <= want) R = data.rings[k];
+    R = Math.min(maxR, R);
     S.s = (Math.min(S.w, S.h) / (2 * R)) * 0.98;
     S.tx = 0;
     S.ty = 0;
@@ -518,6 +519,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
           <strong>{hp.n}</strong>
           {years(hp) && <span className="tip-y">{years(hp)}</span>}
           {hrel && <span className="tip-r">{hrel}</span>}
+          {hover.w && hover.w.lin && <span className="tip-y">Lignée {hover.w.lin.nom}, {hover.w.lin.gens} générations</span>}
           {hp.an && <span className="tip-a">{hp.an.length > 160 ? hp.an.slice(0, 157).replace(/\s\S*$/, '') + '…' : hp.an}</span>}
         </div>
       )}
