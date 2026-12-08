@@ -1,0 +1,120 @@
+{
+  "_info": "Faits, titres, œuvres et documents trouvés dans des sources publiques le 8 décembre 2026. k : fonction, fait, oeuvre, document, verifier.",
+  "pf1735": {
+    "an": "Un paysan à l'Assemblée : il prête le serment du Jeu de paume, vote l'abolition des privilèges la nuit du 4 août, et écrit près de cinq cents lettres à sa femme restée à la ferme.",
+    "items": [
+      {"k": "fonction", "t": "Député du tiers état du bailliage de Lille aux États généraux, puis à l'Assemblée constituante, de mai 1789 à septembre 1791.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "fait", "t": "Il prête le serment du Jeu de paume, vote l'abolition des privilèges dans la nuit du 4 août et la Déclaration des droits de l'homme. Il ne prend jamais la parole en séance.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "fait", "t": "Membre du club des Jacobins, il rejoint les Feuillants en 1791. Après la fuite du roi à Varennes, il le traite d'imbécile dans une lettre du 23 juin 1791.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "fonction", "t": "Administrateur du directoire du district de Lille en 1792 et 1793, après avoir été élu à l'unanimité maire de Linselles.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "document", "t": "Près de 500 lettres à sa femme Angélique Delputte, conservées dans la famille et publiées en 1998 par Jean-Pierre Jessenne et Edna Hindie Lemay : « Député-paysan et fermière de Flandre en 1789 ». C'est la seule correspondance connue d'un député fermier de 1789.", "s": "OpenEdition Books (accès libre)", "u": "https://books.openedition.org/irhis/2534"},
+      {"k": "document", "t": "Notice du livre de correspondance à la Bibliothèque nationale de France.", "s": "Catalogue de la BnF", "u": "https://catalogue.bnf.fr/ark:/12148/cb36699599j"},
+      {"k": "document", "t": "Un portrait gravé par Le Vachez le représente ; dans une lettre, il dit ne pas se reconnaître dans ce portrait officiel.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "fait", "t": "Son grand-père tenait déjà le bail de la ferme des Wattines, à Linselles, en 1705.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "fait", "t": "France Inter lui a consacré une fiction radiophonique, « 1789 : Pierre-François Lepoutre, paysan et député des États généraux » (Autant en emporte l'histoire, 6 octobre 2019).", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"},
+      {"k": "verifier", "t": "Date de décès : 16 juillet 1801 dans l'arbre, 14 juillet selon Wikipédia, 18 juillet selon Geneastar.", "s": "Geneastar", "u": "https://en.geneastar.org/genealogy/lepoutrep"}
+    ]
+  },
+  "jacques_fabien": {
+    "an": "Pionnier de l'image scientifique en couleurs : ses planches d'anatomie grandeur nature, imprimées avec quatre plaques, sont aujourd'hui exposées au Metropolitan Museum de New York.",
+    "items": [
+      {"k": "fonction", "t": "Graveur privilégié du roi : il obtient une licence royale pour sa gravure en couleurs à quatre plaques (manière noire), dérivée du procédé à trois couleurs de son maître Jacob Christoph Le Blon, auquel il ajoute une plaque noire.", "s": "Metropolitan Museum of Art", "u": "https://www.metmuseum.org/art/collection/search/349069"},
+      {"k": "fait", "t": "Il fonde le premier journal scientifique illustré français.", "s": "Metropolitan Museum of Art", "u": "https://www.metmuseum.org/toah/works-of-art/28.52.2"},
+      {"k": "oeuvre", "t": "« Myologie complète en couleur et grandeur naturelle » (1746), avec l'anatomiste Duverney : 20 planches en couleurs. Un exemplaire est exposé au Met (galerie 099), un autre est numérisé et libre de droits à la Wellcome Collection.", "s": "Wellcome Collection", "u": "https://wellcomecollection.org/works/xzk952y4"},
+      {"k": "oeuvre", "t": "« Anatomie de la tête » (1748) et « Anatomie générale des viscères » ; avec ses fils, deux recueils de portraits d'hommes et de femmes célèbres (1770 et 1772).", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"},
+      {"k": "oeuvre", "t": "Plusieurs planches de la Myologie sont décrites au département des Estampes de la BnF.", "s": "Catalogue de la BnF", "u": "https://catalogue.bnf.fr/ark:/12148/cb44559716d"},
+      {"k": "fonction", "t": "Membre de l'Académie des sciences, arts et belles-lettres de Dijon.", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"},
+      {"k": "verifier", "t": "Naissance 1711 selon l'arbre et Wikipédia, 1716 selon le Met. Décès le 30 décembre 1785 selon l'arbre, le 25 janvier 1786 selon Wikipédia.", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"}
+    ]
+  },
+  "edo_sib1": {
+    "items": [
+      {"k": "titre", "t": "Chevalier de l'ordre de Saint-Jean-de-Latran, d'où son surnom de « Chevalier Dagoty ».", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Jean-Baptiste_Andr%C3%A9_Gautier-Dagoty"},
+      {"k": "oeuvre", "t": "Portrait en pied de Marie-Antoinette, 1775, huile sur toile de 160 × 128 cm, conservé au château de Versailles. La reine l'avait commandé pour sa mère, l'impératrice Marie-Thérèse.", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Portrait_of_Marie_Antoinette_(Gautier-Dagoty)"},
+      {"k": "oeuvre", "t": "Gouache montrant la reine dans sa chambre, entourée de chanteurs, au château de Versailles.", "s": "Google Arts & Culture", "u": "https://artsandculture.google.com/asset/cAF3-5s0Re6PTg"},
+      {"k": "oeuvre", "t": "Estampe en couleurs de Jean-François Janinet d'après son portrait de la reine (1777), au British Museum.", "s": "Google Arts & Culture", "u": "https://artsandculture.google.com/asset/AQGXZnZVI83JuQ"}
+    ]
+  },
+  "pe_dagoty": {
+    "items": [
+      {"k": "fonction", "t": "Maire de Cadarsac (Gironde) de 1846 à 1848, où il se retire à 70 ans.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "titre", "t": "Décoré de l'ordre du Lys.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "fait", "t": "Élève de l'Académie des beaux-arts de Florence : deuxième prix pour une étude de nu et premier prix de peinture (deuxième classe) pour « L'ombre de Samuel apparaissant à Saül ».", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "fait", "t": "Surnommé « l'Isabey bordelais », il est le miniaturiste le plus réputé de Bordeaux en son temps. Il passe par Venise en 1800 avant Paris, Toulouse, puis Bordeaux vers 1806.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "oeuvre", "t": "Le musée des Arts décoratifs et du Design de Bordeaux conserve ses portraits de sa fille Émilie Cuginaud et de son gendre Nicolas-Jules Cuginaud (1845, huile sur toile).", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "oeuvre", "t": "Il expose « Diane au repos » et le portrait de sa femme à la Société philomathique de Bordeaux en 1844. Ses miniatures figurent dans la collection de la Tansey Miniatures Foundation.", "s": "Tansey Miniatures Foundation", "u": "https://tansey-miniatures.com/en/collection/11465/artist"},
+      {"k": "document", "t": "Un portrait de lui au pastel est passé en vente chez Drouot. Il venait de sa fille Émilie Cuginaud, puis de la famille Bouchard (Antoine Bouchard, 1872-1939).", "s": "Gazette Drouot", "u": "https://drouot.com/en/l/25001568-ecole-francaise-de-la-fin-du-x"},
+      {"k": "fait", "t": "Inhumé au cimetière de la Chartreuse à Bordeaux, puis transféré au cimetière de Caudéran.", "s": "Wikipédia", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"}
+    ]
+  },
+  "emgd_sib0": {
+    "an": "Peintre comme son père : Julia Dagoty fait des portraits à ses côtés à Bordeaux dans les années 1830.",
+    "items": [
+      {"k": "fait", "t": "Portraitiste, elle travaille avec son père Pierre-Édouard Dagoty à Bordeaux dans les années 1830 ; un dessin signé « Julia Dagoty » et daté de 1830 est passé dans le commerce d'art.", "s": "Proantic", "u": "https://www.proantic.com/en/649570-portrait-of-a-man-drawing-signed-julia-dagoty-dated-1830.html"}
+    ]
+  },
+  "cuginaud_nj": {
+    "an": "Maire de Talence et modèle de son beau-père : son portrait peint en 1845 par Pierre-Édouard Dagoty est au musée des Arts décoratifs de Bordeaux.",
+    "items": [
+      {"k": "fonction", "t": "Maire de Talence de 1866 à 1868.", "s": "Wikipédia, article Pierre-Édouard Dagoty", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "oeuvre", "t": "Son portrait (1845, huile sur toile) par son beau-père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.", "s": "Wikipédia, article Pierre-Édouard Dagoty", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"}
+    ]
+  },
+  "emilie_gd": {
+    "items": [
+      {"k": "oeuvre", "t": "Son portrait (1845, huile sur toile) par son père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.", "s": "Wikipédia, article Pierre-Édouard Dagoty", "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"},
+      {"k": "document", "t": "Elle possédait un portrait au pastel de son père, resté dans la famille Bouchard puis vendu chez Drouot.", "s": "Gazette Drouot", "u": "https://drouot.com/en/l/25001568-ecole-francaise-de-la-fin-du-x"}
+    ]
+  },
+  "morelot_t_sib0": {
+    "an": "Un doyen poète : à la tête de la faculté de droit de Dijon pendant vingt-cinq ans, il rédigeait parfois ses rapports officiels en vers.",
+    "items": [
+      {"k": "fonction", "t": "Doyen de la faculté de droit de Dijon de 1841 à 1866, après y avoir été professeur suppléant dès 1817.", "s": "Revue d'histoire des facultés de droit (1993)", "u": "https://univ-droit.fr/docs/recherche/rhfd/pdf/014-1993/14-1993-p007-042.pdf"},
+      {"k": "fait", "t": "Il rédigeait parfois en vers les rapports annuels de la faculté.", "s": "Revue d'histoire des facultés de droit (1993)", "u": "https://univ-droit.fr/docs/recherche/rhfd/pdf/014-1993/14-1993-p007-042.pdf"},
+      {"k": "document", "t": "Une biographie lui est consacrée : Jean-Pierre Marque, « Université, doctrine et idéologie : le doyen Morelot, civiliste dijonnais (1786-1875) », Dijon, 1982.", "s": "OpenEdition Books", "u": "https://books.openedition.org/putc/8774"},
+      {"k": "document", "t": "Son dossier de carrière est cité sous le n° 21362 dans les sources sur la faculté de droit de Dijon.", "s": "OpenEdition Books", "u": "https://books.openedition.org/putc/8774"}
+    ]
+  },
+  "michel1691": {
+    "an": "Le fondateur : marchand de drap venu du Dauphiné, il s'installe à Beaune en 1731 et crée la maison qui deviendra Bouchard Père & Fils.",
+    "items": [
+      {"k": "fait", "t": "Marchand de drap originaire du Dauphiné, il s'installe à Beaune en 1731 : c'est la date de fondation retenue pour Bouchard Père & Fils.", "s": "Bouchard Père & Fils", "u": "https://bouchard-pereetfils.com/en/the-domaine"},
+      {"k": "fait", "t": "Il prend son fils Joseph comme associé en 1746 et lui cède toute l'affaire en 1750.", "s": "Bouchard Père & Fils", "u": "https://bouchard-pereetfils.com/en/the-domaine"},
+      {"k": "verifier", "t": "Naissance en 1691 selon l'arbre, en 1692 selon la maison Bouchard.", "s": "Bouchard Père & Fils", "u": "https://bouchard-pereetfils.com/en/the-domaine"}
+    ]
+  },
+  "joseph1720": {
+    "items": [
+      {"k": "verifier", "t": "Ses premières vignes (1775) sont situées à Volnay, Les Caillerets, selon une page de la maison Bouchard, et à Pommard, Les Combes, selon une autre.", "s": "Bouchard Père & Fils", "u": "https://bouchard-pereetfils.com/en/le-domaine"}
+    ]
+  },
+  "apj": {
+    "an": "La vigne de l'Enfant Jésus : en 1791, à la vente des biens du clergé, il achète aux enchères cette vigne des Carmélites, toujours propriété de la maison.",
+    "items": [
+      {"k": "fait", "t": "Sous sa direction, la maison prend le nom de Bouchard Père et Fils (1785 selon Wikipédia ; 1811 selon d'autres sources).", "s": "Wikipédia (anglais)", "u": "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"},
+      {"k": "fait", "t": "En 1791, lors de la vente des biens nationaux, il acquiert la « Vigne de l'Enfant Jésus » (3,91 ha au cœur de Beaune Grèves), ancienne propriété des Carmélites, ainsi que des parcelles du Clos Saint-Landry et des Teurons.", "s": "Bouchard Père & Fils", "u": "https://medias.bouchard-pereetfils.com/files/default/user-1/bpf-t2sheets-en-beaune-les-greves-vej-67507fa0f39b9405533061.pdf"}
+    ]
+  },
+  "bernard": {
+    "an": "Châtelain de Beaune : en 1820, il achète le château de Beaune, forteresse royale de Louis XI, dont les souterrains deviennent les caves de la maison.",
+    "items": [
+      {"k": "fait", "t": "En 1820, il devient propriétaire du château de Beaune, forteresse construite sur ordre de Louis XI ; la famille transforme ses galeries souterraines en caves de vieillissement.", "s": "Bouchard Père & Fils", "u": "https://bouchard-pereetfils.com/en/le-domaine"}
+    ]
+  },
+  "pp": {
+    "items": [
+      {"k": "fait", "t": "Le 1er septembre 1793, bourgmestre de Dixmude, il est parrain du septième fils d'un cordonnier de la ville, selon la coutume : la ville offre aux parents trois fois sept livres parisis et promet à l'enfant la première charge de mesureur de grains. Ce fut le dernier septième fils à avoir le bourgmestre pour parrain.", "s": "Biekorf (1988), DBNL", "u": "https://dbnl.org/tekst/_bie001198801_01/_bie001198801_01_0089.php"}
+    ]
+  },
+  "emilia_vh": {
+    "items": [
+      {"k": "document", "t": "Un extrait de son acte de naissance (21 mai 1781, Dixmude) a été recopié de l'ancien registre de baptêmes par le maire Theodoor Peellaert.", "s": "Biekorf, DBNL", "u": "https://dbnl.org/tekst/_bie001200301_01/_bie001200301_01_0144.php"},
+      {"k": "verifier", "t": "Cette source nomme ses parents « Pieter-Cornelis van Hille » et « Maria-Cecilia Cadock », alors que l'arbre indique Pierre Philippe van Hille et Marie-Caroline Cadock.", "s": "Biekorf, DBNL", "u": "https://dbnl.org/tekst/_bie001200301_01/_bie001200301_01_0144.php"}
+    ]
+  },
+  "renynghe_cl": {
+    "items": [
+      {"k": "verifier", "t": "La liste des élus de la circonscription d'Ypres le donne élu représentant (catholique) dès l'élection de 1845 ; l'arbre indique 1847.", "s": "Wikipédia (anglais), circonscription d'Ypres", "u": "https://en.wikipedia.org/wiki/Ypres_(Chamber_of_Representatives_constituency)"}
+    ]
+  }
+}

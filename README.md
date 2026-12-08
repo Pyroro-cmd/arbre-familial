@@ -32,3 +32,8 @@ La photo apparaît sur le site au plus tard 10 minutes après.
 ## Variables d'environnement (Vercel)
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY` (clé publique « publishable »)
+
+## Archives et faits
+Chaque fiche peut avoir une section « Archives et faits » (colonne `archives` de la table `persons`) :
+fonctions, titres, faits, œuvres, documents et points à vérifier, chacun avec sa source.
+Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).

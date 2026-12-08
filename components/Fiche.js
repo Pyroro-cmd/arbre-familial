@@ -4,6 +4,15 @@ import { years, relation, contextAt, firstYear } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 
+const ARC_KINDS = [
+  ['fonction', 'Fonctions et mandats'],
+  ['titre', 'Titres et distinctions'],
+  ['fait', 'Faits'],
+  ['oeuvre', 'Œuvres'],
+  ['document', 'Documents et archives'],
+  ['verifier', 'À vérifier'],
+];
+
 function Chips({ list, P, onOpen }) {
   if (!list || !list.length) return null;
   return (
@@ -107,6 +116,28 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {p.ch.length > 0 && (<section><h3>Enfants</h3><Chips list={p.ch} P={P} onOpen={onOpen} /></section>)}
       {p.sib.length > 0 && (<section><h3>Frères et sœurs</h3><Chips list={p.sib} P={P} onOpen={onOpen} /></section>)}
 
+      {p.arc && p.arc.length > 0 && (
+        <section className="archives">
+          <h3>Archives et faits</h3>
+          {ARC_KINDS.map(([k, label]) => {
+            const items = p.arc.filter((a) => a.k === k);
+            if (!items.length) return null;
+            return (
+              <div key={k} className={'arc arc-' + k}>
+                <h4>{label}</h4>
+                <ul>
+                  {items.map((a, i) => (
+                    <li key={i}>
+                      {a.t}{' '}
+                      {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : <small>{a.s}</small>}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </section>
+      )}
       {notices.length > 0 && (
         <section>
           <h3>Récits</h3>

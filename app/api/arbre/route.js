@@ -36,7 +36,7 @@ export async function GET() {
         n: r.name, b: r.birth || '', d: r.death || '', note: r.note || '', sp: r.spouse_text || '',
         spl: r.spouses || [], par: r.parents || [], ch: r.children || [], sib: r.siblings || [],
         unc: r.uncertain || '', src: r.sources || [], line: r.line, gen: r.gen, direct: r.direct, an: r.anecdote || '',
-        imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null,
+        imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null, arc: r.archives || [],
       };
     }
     const A = Object.fromEntries(assets.map((a) => [a.key, a.value]));

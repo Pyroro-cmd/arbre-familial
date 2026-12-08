@@ -287,3 +287,11 @@ a { color: #1F4FA3; }
 
 .sent { margin: 4px 0 0; padding: 8px 12px; background: #E3F3E8; border-radius: 9px; font-size: 14px; }
 .preview { max-height: 180px; max-width: 100%; object-fit: contain; border-radius: 8px; justify-self: start; }
+
+.archives .arc { margin-top: 10px; }
+.archives h4 { margin: 0 0 4px; font-size: 14px; font-weight: 700; }
+.archives ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14.5px; }
+.archives a, .archives small { font-size: 12.5px; color: #1F4FA3; white-space: nowrap; }
+.archives a::before, .archives small::before { content: '('; }
+.archives a::after, .archives small::after { content: ')'; }
+.arc-verifier { background: #FFF6D1; border-radius: 9px; padding: 8px 10px; }
