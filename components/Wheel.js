@@ -298,9 +298,13 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     }
   };
 
+  // Cadrage d'ouverture : les premières générations, assez grandes pour lire prénom et NOM.
+  // Le bouton « Tout voir » montre ensuite la roue entière.
   const fit = () => {
     const S = st.current;
-    S.s = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
+    const k = Math.min(Math.min(S.w, S.h) >= 700 ? 5 : 4, data.rings.length - 1);
+    const R = Math.min(maxR, data.rings[k] || maxR);
+    S.s = (Math.min(S.w, S.h) / (2 * R)) * 0.98;
     S.tx = 0;
     S.ty = 0;
     S.dirty = true;
