@@ -284,3 +284,6 @@ a { color: #1F4FA3; }
   .recits-list.has-open { display: none; }
   .recit { position: absolute; inset: 0; background: var(--bg); }
 }
+
+.sent { margin: 4px 0 0; padding: 8px 12px; background: #E3F3E8; border-radius: 9px; font-size: 14px; }
+.preview { max-height: 180px; max-width: 100%; object-fit: contain; border-radius: 8px; justify-self: start; }

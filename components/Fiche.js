@@ -33,9 +33,13 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
   const [form, setForm] = useState(false);
+  const [photoForm, setPhotoForm] = useState(false);
+  const [photoSent, setPhotoSent] = useState(false);
   const [corr, setCorr] = useState([]);
   useEffect(() => {
     setForm(false);
+    setPhotoForm(false);
+    setPhotoSent(false);
     setCorr([]);
     if (!supabase || !id) return;
     supabase.from('corrections').select('id,kind,message,author,created_at,status').eq('person_id', id).order('created_at', { ascending: false })
@@ -94,7 +98,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       <div className="actions">
         {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
         <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
+        {!p.photo && !photoSent && <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>}
       </div>
+      {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
 
       {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}
       {p.par.length > 0 && (<section><h3>Parents</h3><Chips list={p.par} P={P} onOpen={onOpen} /></section>)}
@@ -111,6 +117,12 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </ul>
         </section>
       )}
+      <section>
+        <h3>Chercher dans les archives</h3>
+        <ul className="links">
+          {archiveLinks(p).map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
+        </ul>
+      </section>
       {p.dec && p.dec.length > 0 && (
         <section>
           <h3>Distinctions</h3>
@@ -133,6 +145,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </ul>
         </section>
       )}
+      {photoForm && <PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} />}
       {form && <CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} />}
     </aside>
   );
@@ -179,6 +192,70 @@ function CorrectionForm({ id, name, onDone }) {
         <div className="modal-actions">
           <button type="button" onClick={() => onDone(null)}>Annuler</button>
           <button type="submit" className="primary">Envoyer</button>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+// Liens de recherche dans les bases généalogiques et archives publiques
+function archiveLinks(p) {
+  const parts = p.n.replace(/«[^»]*»/g, ' ').replace(/\(.*?\)/g, ' ').trim().split(/\s+/);
+  const particle = /^(van|de|du|des|der|le|la|d')$/i;
+  let i = parts.length - 1;
+  while (i > 0 && particle.test(parts[i - 1])) i--;
+  const nom = parts.slice(i).join(' ');
+  const prenom = parts.slice(0, i)[0] || '';
+  const e = encodeURIComponent;
+  const out = [
+    ['Geneanet : arbres et relevés', `https://www.geneanet.org/fonds/individus/?nom=${e(nom)}&prenom=${e(prenom)}`],
+    ['FamilySearch : actes numérisés', `https://www.familysearch.org/search/record/results?q.givenName=${e(prenom)}&q.surname=${e(nom)}`],
+  ];
+  const d = firstYear(p.d), b = firstYear(p.b);
+  if (d && d >= 1914 && d <= 1921) out.push(['Mémoire des hommes : morts pour la France', 'https://www.memoiredeshommes.sga.defense.gouv.fr/fr/arkotheque/client/mdh/base_morts_pour_la_france_premiere_guerre/']);
+  if (/Belgique|Dixmude|Diksmuide|Poperinge|Ypres|Ieper|Furnes|Bruges|Courtrai|Gand|Beerst|Ichtegem|Aartrijke|Zedelgem/i.test((p.b || '') + (p.d || ''))) out.push(['Archives de l\'État en Belgique', 'https://search.arch.be/']);
+  if (b && b >= 1800) out.push(['Base Léonore : Légion d\'honneur', 'https://www.leonore.archives-nationales.culture.gouv.fr/']);
+  return out;
+}
+
+function PhotoForm({ id, name, onDone }) {
+  const [file, setFile] = useState(null);
+  const [author, setAuthor] = useState('');
+  const [note, setNote] = useState('');
+  const [state, setState] = useState('');
+  const send = async (ev) => {
+    ev.preventDefault();
+    if (!supabase) { setState("L'envoi n'est pas configuré sur ce site."); return; }
+    if (!file) { setState('Choisissez une image.'); return; }
+    if (file.size > 8 * 1024 * 1024) { setState("L'image dépasse 8 Mo. Choisissez une version plus légère."); return; }
+    setState('Envoi…');
+    const ext = (file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const path = `${id}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
+    const up = await supabase.storage.from('propositions').upload(path, file, { contentType: file.type, upsert: false });
+    if (up.error) { setState("Échec de l'envoi : " + up.error.message); return; }
+    const { error } = await supabase.from('photo_proposals').insert({ person_id: id, path, author: author.trim() || null, note: note.trim() || null });
+    if (error) { setState("Échec de l'envoi : " + error.message); return; }
+    onDone(true);
+  };
+  return (
+    <div className="modal" role="dialog" aria-label="Envoyer une photo">
+      <form onSubmit={send} className="modal-card">
+        <h3>Une photo de {name}</h3>
+        <p className="state">Elle s'affichera sur la fiche après validation.</p>
+        <label>Image (JPG, PNG, WEBP, 8 Mo au plus)
+          <input type="file" accept="image/jpeg,image/png,image/webp,image/heic" onChange={(e) => setFile(e.target.files[0] || null)} />
+        </label>
+        {file && <img className="preview" src={URL.createObjectURL(file)} alt="Aperçu de la photo choisie" />}
+        <label>Ce qu'on y voit (date, lieu, occasion)
+          <input value={note} onChange={(e) => setNote(e.target.value)} />
+        </label>
+        <label>Votre nom
+          <input value={author} onChange={(e) => setAuthor(e.target.value)} />
+        </label>
+        {state && <p className="state">{state}</p>}
+        <div className="modal-actions">
+          <button type="button" onClick={() => onDone(false)}>Annuler</button>
+          <button type="submit" className="primary">Envoyer la photo</button>
         </div>
       </form>
     </div>

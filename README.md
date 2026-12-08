@@ -19,10 +19,13 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 - `archive/artefact-original.zip` : l'artefact d'origine complet, avec ses outils Python.
 - `scripts/` : préparation des données depuis l'artefact et chargement dans Supabase.
 
-## Ajouter une photo à une fiche
-1. Supabase > Storage > `portraits` : déposer l'image (par exemple `pierre-philippe.jpg`).
-2. Copier son URL publique.
-3. Supabase > Table Editor > `persons` : coller l'URL dans `photo_url` de la personne.
+## Photos
+Tout le monde peut envoyer une photo depuis une fiche (bouton « Envoyer une photo »).
+Elle reste invisible tant qu'elle n'est pas validée.
+
+Pour valider : Supabase > Table Editor > `photo_proposals`. La colonne `path` donne le fichier,
+visible dans Storage > `propositions`. Mettre `status` à `validée` : la photo est alors posée
+sur la fiche automatiquement. Pour refuser : `refusée`.
 
 La photo apparaît sur le site au plus tard 10 minutes après.
 
