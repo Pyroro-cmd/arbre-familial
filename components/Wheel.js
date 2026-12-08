@@ -399,7 +399,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const ns = Math.min(Math.min(S.w, S.h) * 0.2 / thick, (Math.min(S.w, S.h) / (2 * maxR)) * 120);
       // laisser la place à la fiche à droite sur grand écran
       const shift = S.w > 900 ? -S.w * 0.16 : 0;
-      const to = { s: ns, tx: -x * ns + shift, ty: -y * ns };
+      const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
+      const to = { s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 900 };
       S.pulse = { id, t: performance.now() + 700 };
       return true;

@@ -56,12 +56,14 @@ export default function App() {
   const [noticeReq, setNoticeReq] = useState(null);
   const [font, setFont] = useState('sans-serif');
   const [showKey, setShowKey] = useState(true);
+  const [tools, setTools] = useState(true);
   const wheelRef = useRef(null);
   const pendingFocus = useRef(null);
 
   useEffect(() => {
     loadData().then(setRaw).catch((e) => setErr(String(e)));
     setFont(getComputedStyle(document.body).fontFamily);
+    if (window.innerWidth < 760) { setTools(false); setShowKey(false); }
     const h = readHash();
     if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
@@ -178,7 +180,9 @@ export default function App() {
           <>
             <Wheel ref={wheelRef} model={model} view={vkey} side={side} colorMode={colorMode} selected={selected}
               onSelect={(id) => setSelected(id)} fontFamily={font} />
-            <div className="wheel-tools">
+            <div className={'wheel-tools' + (tools ? '' : ' closed')}>
+              <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools}>{tools ? 'Fermer les réglages' : 'Réglages'}</button>
+              {tools && (<>
               <div className="tool">
                 <span>Générations</span>
                 <div className="seg">
@@ -210,6 +214,7 @@ export default function App() {
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
                 <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>
               </div>
+              </>)}
             </div>
             <div className={'legend' + (showKey ? '' : ' closed')}>
               <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer la légende' : 'Légende'}</button>
