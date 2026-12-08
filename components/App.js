@@ -22,17 +22,20 @@ const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', 
 
 async function loadData() {
   const j = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
-  const [wheels, voyages] = await Promise.all([j('/data/wheels.json'), j('/data/voyages.json')]);
+  // Données calculées depuis l'artefact (roues, voyages, frise, constellation, familles alliées) :
+  // toujours lues dans les fichiers, régénérés à chaque intégration.
+  const [wheels, voyages, frise, ciel, allies] = await Promise.all(
+    ['wheels', 'voyages', 'frise', 'ciel', 'allies'].map((n) => j(`/data/${n}.json`)));
   let base;
   try {
     base = await j('/api/arbre');
     if (base.error) throw new Error(base.error);
   } catch (e) {
-    const [people, geo, notices, frise, ciel, allies] = await Promise.all(
-      ['people', 'geo', 'notices', 'frise', 'ciel', 'allies'].map((n) => j(`/data/${n}.json`)));
-    base = { people, geo, notices, frise, ciel, allies, source: 'fichiers' };
+    const [people, geo, notices] = await Promise.all(
+      ['people', 'geo', 'notices'].map((n) => j(`/data/${n}.json`)));
+    base = { people, geo, notices, source: 'fichiers' };
   }
-  return { ...base, wheels, voyages };
+  return { ...base, wheels, voyages, frise, ciel, allies };
 }
 
 function readHash() {
