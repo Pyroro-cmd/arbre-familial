@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Wheel from './Wheel';
+import Tree from './Tree';
 import Fiche from './Fiche';
 import Lignees from './Lignees';
 import Recits from './Recits';
@@ -49,6 +50,8 @@ export default function App() {
   const [view, setView] = useState('roue');
   const [selected, setSelected] = useState(null);
   const [wheelView, setWheelView] = useState('full'); // full | synth
+  const [shape, setShape] = useState('cercle'); // cercle | arbre
+  const [treeGens, setTreeGens] = useState(3); // 3 | 5 | 'all'
   const [direct, setDirect] = useState(false);
   const [side, setSide] = useState('both');
   const [colorMode, setColorMode] = useState('lignees');
@@ -70,6 +73,7 @@ export default function App() {
     const h = readHash();
     if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
+    if (h.f === 'arbre') { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
 
@@ -77,10 +81,11 @@ export default function App() {
   useEffect(() => {
     const h = new URLSearchParams();
     if (view !== 'roue') h.set('v', view);
+    if (view === 'roue' && shape === 'arbre') h.set('f', 'arbre');
     if (selected) h.set('p', selected);
     const s = h.toString();
     window.history.replaceState(null, '', s ? '#' + s : window.location.pathname);
-  }, [view, selected]);
+  }, [view, selected, shape]);
 
   const vkey = wheelView === 'synth' ? 'synth' : direct ? 'direct' : 'full';
 
@@ -103,7 +108,11 @@ export default function App() {
     if (!model || !model.P[id]) return;
     setSelected(id);
     if (!focus) return;
-    if (view === 'roue') {
+    if (view === 'roue' && shape === 'arbre') {
+      // personne au-delà des générations affichées : on affiche tout l'arbre
+      if (wheelRef.current && wheelRef.current.has(id)) wheelRef.current.focus(id);
+      else if (model.wheels.full.w.some((w) => w[0] === id)) { setTreeGens('all'); setSide('both'); pendingFocus.current = id; }
+    } else if (view === 'roue') {
       // si la personne n'est pas dans la vue actuelle, passer à la vue complète
       const inCur = model.wheels[vkey].w.some((w) => w[0] === id);
       const inFull = model.wheels.full.w.some((w) => w[0] === id);
@@ -111,7 +120,7 @@ export default function App() {
       if (!inCur && inFull) pendingFocus.current = id;
       else if (wheelRef.current) wheelRef.current.focus(id);
     }
-  }, [model, view, vkey]);
+  }, [model, view, vkey, shape]);
 
   const results = useMemo(() => (model && q.length > 1 ? searchPeople(model, q) : []), [model, q]);
   const choose = (id) => {
@@ -181,17 +190,37 @@ export default function App() {
       <main className="stage">
         {view === 'roue' && (
           <>
-            <Wheel ref={wheelRef} model={model} view={vkey} side={side} colorMode={colorMode} selected={selected}
-              onSelect={(id) => setSelected(id)} fontFamily={font} />
+            {shape === 'arbre' ? (
+              <Tree ref={wheelRef} model={model} gens={treeGens} side={side} colorMode={colorMode} selected={selected}
+                onSelect={(id) => setSelected(id)} fontFamily={font} />
+            ) : (
+              <Wheel ref={wheelRef} model={model} view={vkey} side={side} colorMode={colorMode} selected={selected}
+                onSelect={(id) => setSelected(id)} fontFamily={font} />
+            )}
             <div className={'wheel-tools' + (tools ? '' : ' closed')}>
               <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools}>{tools ? 'Fermer les réglages' : 'Réglages'}</button>
               {tools && (<>
               <div className="tool">
-                <span>Générations</span>
+                <span>Forme</span>
                 <div className="seg">
-                  <button className={wheelView === 'full' ? 'on' : ''} onClick={() => setWheelView('full')}>Toutes</button>
-                  <button className={wheelView === 'synth' ? 'on' : ''} onClick={() => setWheelView('synth')}>5</button>
+                  <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Cercle</button>
+                  <button className={shape === 'arbre' ? 'on' : ''} onClick={() => { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }}>Arbre</button>
                 </div>
+              </div>
+              <div className="tool">
+                <span>Générations</span>
+                {shape === 'arbre' ? (
+                  <div className="seg">
+                    {[[3, '3'], [5, '5'], ['all', 'Toutes']].map(([k, t]) => (
+                      <button key={k} className={treeGens === k ? 'on' : ''} onClick={() => setTreeGens(k)}>{t}</button>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="seg">
+                    <button className={wheelView === 'full' ? 'on' : ''} onClick={() => setWheelView('full')}>Toutes</button>
+                    <button className={wheelView === 'synth' ? 'on' : ''} onClick={() => setWheelView('synth')}>5</button>
+                  </div>
+                )}
               </div>
               <div className="tool">
                 <span>Côté</span>
@@ -208,10 +237,10 @@ export default function App() {
                   <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')}>Branches</button>
                 </div>
               </div>
-              <label className={'check' + (wheelView === 'synth' ? ' off' : '')}>
+              {shape === 'cercle' && <label className={'check' + (wheelView === 'synth' ? ' off' : '')}>
                 <input type="checkbox" checked={direct} disabled={wheelView === 'synth'} onChange={(e) => setDirect(e.target.checked)} />
                 Ancêtres seulement
-              </label>
+              </label>}
               <div className="zoom">
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
