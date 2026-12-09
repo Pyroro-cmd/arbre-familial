@@ -40,14 +40,14 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const items = useMemo(() => {
     const out = [];
     for (const row of data.w) {
-      const [id, r0, r1, a0, s, kind, br, ring, lines] = row;
+      const [id, r0, r1, a0, s, kind, br, ring, lines, grp] = row;
       const mid = (a0 + s / 2) % 360;
       const isC = mid >= 90 && mid < 270;
       if (side === 'c' && !isC) continue;
       if (side === 'o' && isC) continue;
       const [b0, bs] = remap(a0, s, side);
       const p = P[id];
-      const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p };
+      const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p, blk: grp ? grp[0] : -1, anc: grp ? !!grp[1] : kind !== 1, up: grp ? grp[2] : -1 };
       w.lin = model.lineage ? model.lineage.of(id) : null;
       w.col = wedgeColor(colorMode, w, p, w.lin);
       w.mid = (b0 + bs / 2) * RAD;
@@ -123,18 +123,58 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
         const two = fitOf([[words.slice(0, cut).join(' '), 1], [words.slice(cut).join(' '), 1], ...lines.slice(1)]);
         if (two.f > best.f * 1.08) best = two;
       }
-      res.set(w, { lines: best.lines, f: best.f > 0 ? best.f : 0, arc: best.arc });
+      const one = fitOf(lines);
+      res.set(w, { lines: best.lines, f: best.f > 0 ? best.f : 0, arc: best.arc, one });
     }
-    // plus grande taille de référence : celle qui convient à la plupart des noms de l'anneau
-    // le plus proche du centre (les noms courts comme « Éric » ne grossissent plus)
+    // Tailles harmonisées :
+    // 1. échelle fixe de tailles, la plus grande réglée sur le premier anneau ;
+    // 2. les deux parents d'une même personne ont la même taille (Bernadette = Gérard Émile) :
+    //    la plus grande qui tient dans les deux cases ;
+    // 3. dans une fratrie, frères et sœurs prennent une seule taille, celle de l'ancêtre si elle
+    //    tient chez au moins les trois quarts d'entre eux, sinon la suivante qui tient ; ceux qui
+    //    manquent encore de place (nom très long, fratrie nombreuse) descendent seuls.
     const inner = Math.min(...items.map((w) => w.ring));
     const fits = items.filter((w) => w.ring === inner && w.kind !== 2).map((w) => res.get(w).f).filter((f) => f > 0).sort((a, b) => a - b);
     const top = fits.length ? fits[Math.floor(fits.length * 0.3)] : 0;
     if (top > 0) {
-      for (const lay of res.values()) {
+      const lvl = new Map(); // case -> rang dans l'échelle (0 = la plus grande)
+      for (const w of items) {
+        const f = res.get(w).f;
+        lvl.set(w, !(f > 0) ? 99 : f >= top ? 0 : Math.ceil(Math.log(f / top) / Math.log(STEP) - 1e-9));
+      }
+      const members = new Map();
+      for (const w of items) {
+        if (w.blk < 0) continue;
+        if (!members.has(w.blk)) members.set(w.blk, []);
+        members.get(w.blk).push(w);
+      }
+      // 2. couples de parents
+      const couple = new Map();
+      for (const ws of members.values()) {
+        const a = ws.find((w) => w.anc);
+        if (!a || a.up < 0) continue;
+        couple.set(a.up, Math.max(couple.get(a.up) ?? 0, lvl.get(a)));
+      }
+      for (const ws of members.values()) {
+        const a = ws.find((w) => w.anc);
+        if (a && a.up >= 0) lvl.set(a, couple.get(a.up));
+      }
+      // 3. fratries
+      for (const ws of members.values()) {
+        const a = ws.find((w) => w.anc);
+        const sibs = ws.filter((w) => !w.anc);
+        if (!sibs.length) continue;
+        const ks = sibs.map((w) => lvl.get(w)).sort((x, y) => x - y);
+        let k = ks[Math.min(ks.length - 1, Math.floor((ks.length - 1) * 0.75))];
+        if (a) k = Math.max(k, lvl.get(a));
+        for (const w of sibs) lvl.set(w, Math.max(lvl.get(w), k));
+      }
+      for (const w of items) {
+        const lay = res.get(w);
         if (!(lay.f > 0)) continue;
-        const k = lay.f >= top ? 0 : Math.ceil(Math.log(lay.f / top) / Math.log(STEP) - 1e-9);
-        lay.f = top * STEP ** k;
+        lay.f = top * STEP ** lvl.get(w);
+        // si la taille finale tient sur une ligne, le nom reste sur une ligne
+        if (lay.one && lay.one.f >= lay.f) { lay.lines = lay.one.lines; lay.arc = lay.one.arc; }
       }
     }
     res.top = top;
