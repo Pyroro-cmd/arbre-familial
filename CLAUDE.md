@@ -64,6 +64,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- Roue : 3 ou 4 tailles de texte au plus à l'écran, pas une taille par case (choix de Nils,
+  9 décembre 2026).
 - Roue : fratries rangées comme sur l'ancien site, parents au-dessus de toute la fratrie
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
@@ -122,6 +124,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
   suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait.
+- Tailles du texte de la roue : une échelle fixe (`STEP` = 0,75 entre deux tailles). La plus
+  grande est réglée sur les prénoms du premier anneau (30e centile des cases qui y tiennent) ;
+  chaque case prend la plus grande taille de l'échelle qui tient, ses dates, fonction et
+  conjoint la taille suivante. Un nom long passe sur deux lignes si le texte y gagne (comme sur
+  l'ancien site). En zoomant fort, le plafond (17 px) tombe aussi sur l'échelle. À l'écran on
+  ne voit donc que 3 ou 4 tailles.
 - Disposition de la roue (`lib/wheelLayout.js`, `buildFratries`), comme sur l'ancien site :
   une personne et ses frères et sœurs forment un bloc sur le même anneau, et les deux parents
   s'étendent au-dessus de tout le bloc (donc au-dessus de tous leurs enfants). Bloc du père :
@@ -158,6 +166,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : roue, tailles de texte homogènes (échelle de quelques tailles de
+  référence au lieu d'une taille par case : Éric, Roselyne, Germaine ne sont plus énormes) ;
+  noms longs sur deux lignes (parents de Carole lisibles).
 - 2026-12-09, Nils : roue, fratries présentées comme sur l'ancien site (parents au-dessus de
   toute la fratrie, frères et sœurs lisibles à côté de l'ancêtre) ; l'arbre ancien garde
   l'ancienne géométrie.

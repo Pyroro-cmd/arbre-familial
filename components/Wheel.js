@@ -19,7 +19,12 @@ function remap(a, s, side) {
 
 const FS = 14; // taille normale du texte au centre de la roue, en pixels
 const FMAX = 17; // taille maximale d'un nom à l'écran quand on zoome fort
-const DK = 0.82; // dates, fonction et conjoint : un peu plus petits que le nom
+// Tailles de référence : une échelle fixe où chaque taille vaut 0,75 fois la précédente.
+// La plus grande est réglée sur les prénoms du premier anneau ; chaque case prend la plus
+// grande taille de l'échelle qui tient, et ses dates, fonction et conjoint la taille suivante.
+// À l'écran, on ne voit donc que 3 ou 4 tailles à la fois.
+const STEP = 0.75;
+const DK = STEP; // dates, fonction et conjoint : une taille de l'échelle en dessous du nom
 const GREEK = 2.2; // en dessous (pixels), le texte est figuré par un trait fin, invisible sinon
 
 const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
@@ -90,21 +95,49 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       if (!lines[0][1] && w.p) lines = [[(w.kind === 2 ? '↺ ' : '') + w.p.n, 1], ...lines];
       const len = (w.r1 - w.r0) * 0.9; // longueur disponible le long du rayon
       const thick = w.rm * w.s * RAD * 0.9; // épaisseur disponible
-      let wmax = 0;
-      for (const [t, b] of lines) wmax = Math.max(wmax, b ? widthOf(t, true) : widthOf(t, false) * DK);
-      wmax = Math.max(wmax, 0.01);
-      const hUnits = 1.18 * (1 + (lines.length - 1) * DK); // hauteur du bloc pour une taille 1
-      // texte le long du rayon (cases fines) ou le long de l'arc (cases larges près du centre) :
-      // on garde le sens qui donne le plus grand texte
-      const fRad = Math.min(len / wmax, thick / hUnits);
       const sr = Math.min(w.s * RAD, Math.PI * 0.95);
       const chord = 2 * w.r0 * Math.sin(sr / 2) * 0.88; // largeur droite au bord intérieur
       const sag = w.r1 * (1 - Math.cos(sr / 2)); // la courbure mange un peu de hauteur
-      const fArc = Math.min(chord / wmax, Math.max(0, (w.r1 - w.r0) * 0.88 - sag) / hUnits);
-      const arc = fArc > fRad * 1.15;
-      const f = arc ? fArc : fRad;
-      res.set(w, { lines, f: f > 0 ? f : 0, arc });
+      const fitOf = (ls) => {
+        let wmax = 0;
+        for (const [t, b] of ls) wmax = Math.max(wmax, b ? widthOf(t, true) : widthOf(t, false) * DK);
+        wmax = Math.max(wmax, 0.01);
+        const nb = ls.filter(([, b], i) => i === 0 || b).length; // lignes à la taille du nom
+        const hUnits = 1.18 * (nb + (ls.length - nb) * DK); // hauteur du bloc pour une taille 1
+        // texte le long du rayon (cases fines) ou le long de l'arc (cases larges près du centre) :
+        // on garde le sens qui donne le plus grand texte
+        const fRad = Math.min(len / wmax, thick / hUnits);
+        const fArc = Math.min(chord / wmax, Math.max(0, (w.r1 - w.r0) * 0.88 - sag) / hUnits);
+        const arc = fArc > fRad * 1.15;
+        return { lines: ls, f: arc ? fArc : fRad, arc };
+      };
+      // comme sur l'ancien site, un nom long peut passer sur deux lignes si le texte y gagne
+      let best = fitOf(lines);
+      const words = lines[0][0].split(' ');
+      if (words.length >= 2) {
+        let cut = 1, gap = Infinity;
+        for (let i = 1; i < words.length; i++) {
+          const d = Math.abs(widthOf(words.slice(0, i).join(' '), true) - widthOf(words.slice(i).join(' '), true));
+          if (d < gap) { gap = d; cut = i; }
+        }
+        const two = fitOf([[words.slice(0, cut).join(' '), 1], [words.slice(cut).join(' '), 1], ...lines.slice(1)]);
+        if (two.f > best.f * 1.08) best = two;
+      }
+      res.set(w, { lines: best.lines, f: best.f > 0 ? best.f : 0, arc: best.arc });
     }
+    // plus grande taille de référence : celle qui convient à la plupart des noms de l'anneau
+    // le plus proche du centre (les noms courts comme « Éric » ne grossissent plus)
+    const inner = Math.min(...items.map((w) => w.ring));
+    const fits = items.filter((w) => w.ring === inner && w.kind !== 2).map((w) => res.get(w).f).filter((f) => f > 0).sort((a, b) => a - b);
+    const top = fits.length ? fits[Math.floor(fits.length * 0.3)] : 0;
+    if (top > 0) {
+      for (const lay of res.values()) {
+        if (!(lay.f > 0)) continue;
+        const k = lay.f >= top ? 0 : Math.ceil(Math.log(lay.f / top) / Math.log(STEP) - 1e-9);
+        lay.f = top * STEP ** k;
+      }
+    }
+    res.top = top;
     return res;
   }, [items, widthOf]);
 
@@ -195,10 +228,14 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
 
     // étiquettes : nom complet, dates, fonction et conjoint sur chaque case, quel que soit le zoom.
     // La taille vient de la case (voir layouts) ; on la plafonne seulement quand on zoome fort.
+    // plafond quand on zoome fort : la plus grande taille de l'échelle qui reste sous FMAX
+    // pixels, pour ne pas créer une taille de plus
+    const top = layouts.top || 0;
+    const capW = top > 0 && top * s > FMAX ? top * STEP ** Math.ceil(Math.log(FMAX / (top * s)) / Math.log(STEP)) : top > 0 ? top : FMAX * px;
     for (const w of items) {
       const lay = layouts.get(w);
       if (!lay || !lay.f || !visible(w)) continue;
-      const f = Math.min(lay.f, FMAX * px); // taille du nom, en unités du dessin
+      const f = Math.min(lay.f, capW); // taille du nom, en unités du dessin
       const fpx = f * s; // la même, en pixels
       const { lines } = lay;
       const n = lines.length;
