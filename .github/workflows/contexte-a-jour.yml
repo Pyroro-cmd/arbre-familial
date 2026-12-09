@@ -1,0 +1,39 @@
+# Vérifie que chaque envoi qui modifie le site met aussi à jour CLAUDE.md (le contexte partagé).
+name: Contexte à jour
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  claude-md:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: CLAUDE.md modifié avec le code ?
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            RANGE="$BASE...$HEAD"
+          elif [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            RANGE="origin/main...$AFTER"
+          else
+            RANGE="$BEFORE..$AFTER"
+          fi
+          FILES=$(git diff --name-only $RANGE || true)
+          echo "Fichiers modifiés :"; echo "$FILES"
+          [ -z "$FILES" ] && exit 0
+          AUTRES=$(echo "$FILES" | grep -v '^CLAUDE.md$' || true)
+          if [ -n "$AUTRES" ] && ! echo "$FILES" | grep -q '^CLAUDE.md$'; then
+            echo "::error::Le code a changé mais CLAUDE.md n'a pas été mis à jour. Ajoutez une ligne au Journal (règle 5 de CLAUDE.md)."
+            exit 1
+          fi
+          echo "CLAUDE.md est à jour."

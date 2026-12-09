@@ -1,35 +1,115 @@
-# CLAUDE.md : règles et mémoire du projet « Arbre de Carole et Olivier »
+# CLAUDE.md : règles et mémoire partagée du site « Arbre de Carole et Olivier »
 
-Ce fichier est lu par chaque Claude qui travaille sur le dépôt (celui de Roman comme ceux des
-collaborateurs). Il sert de mémoire partagée : on le relit avant de commencer et on le met à
-jour à la fin de chaque tâche.
+Ce fichier est la mémoire commune du projet. Roman et Nils travaillent chacun depuis leur
+propre compte Claude : aucun des deux Claude ne voit les discussions de l'autre. **Ce fichier,
+sur GitHub, est la seule mémoire partagée.** Ce qui n'y est pas écrit sera oublié.
 
-## Règles
+## Règles obligatoires (à chaque message, sans exception)
 
-1. Au début de chaque discussion et avant chaque modification : `git pull` sur `main`, puis
-   relire « État actuel » et le haut du « Journal » ci-dessous pour prendre en compte les
-   changements faits depuis.
-2. Une branche par modification, nommée `prenom/sujet` (sans accents). Jamais de push direct
-   sur `main` : c'est Roman qui fusionne les pull requests (le plan Vercel gratuit ne publie
-   que ses commits ; le site est à jour 1 à 2 minutes après la fusion).
-3. Base de données : migration via l'outil Supabase `apply_migration` et copie du SQL dans
-   `supabase/migrations/`. Prévenir avant toute migration qui touche une table existante (la
-   base est celle du site en ligne). Ne rien supprimer sans accord explicite.
-4. `npm run build` doit réussir avant de pousser.
-5. À la fin de chaque tâche : mettre à jour ce fichier (Journal avec la date et le prénom,
-   État actuel si besoin) et `README.md` si une fonction visible a changé, dans le même commit
-   que le code.
-6. Ne jamais écrire de clé, de mot de passe ni le code de validation des photos dans le dépôt
-   ou dans un message. Ne jamais relancer `scripts/seed.py` (il recharge toute la base). Ne
-   jamais modifier `archive/artefact-original.zip`.
-7. Pull request en français : ce qui change et pourquoi.
+1. **Au début de CHAQUE message reçu** : `git pull` sur `main` (si le dépôt n'est pas encore
+   ouvert dans la discussion, le cloner : `https://github.com/Pyroro-cmd/arbre-familial`).
+   Si `CLAUDE.md` a changé, le relire (au moins « État actuel », « Décisions » et le haut du
+   « Journal ») : l'autre personne a peut-être avancé entre-temps.
+2. **À la fin de CHAQUE réponse où quelque chose a avancé** (code, base, contenu, mais aussi
+   une décision, une idée retenue, un problème trouvé, une question en attente) :
+   - mettre à jour ce fichier : une ligne en haut du « Journal » (date, prénom, ce qui a
+     changé), et « État actuel », « Décisions », « En cours » ou « Pistes » si besoin ;
+   - mettre à jour `README.md` si une fonction visible du site a changé ;
+   - `npm run build` doit réussir si du code a changé ;
+   - **un seul commit avec le code et ce fichier, puis `git push` sur `main` tout de suite**.
+   Une réponse n'est pas terminée tant que le push n'est pas fait.
+   Si le push est refusé parce que l'autre a poussé entre-temps : `git pull --rebase`,
+   régler les conflits (dans `CLAUDE.md`, garder les lignes des deux), puis repousser.
+3. **Base Supabase** : toute modification de structure passe par une migration nommée
+   (`apply_migration` du connecteur Supabase) et le même SQL est copié dans
+   `supabase/migrations/AAAAMMJJHHMMSS_nom.sql`. Les ajouts de contenu (archives, faits) sont
+   tracés dans `scripts/archives/` (un JSON lisible + le SQL appliqué). Il n'y a qu'une base :
+   celle du site en ligne. Prévenir avant toute migration qui touche une table existante.
+   Ne jamais supprimer de données sans l'accord explicite de la personne qui demande.
+4. **Secrets** : le dépôt est public. Jamais de clé, mot de passe ou code de validation des
+   photos dans un fichier, un commit ou une pull request. `.env.local` reste hors du dépôt.
+   Ne jamais relancer `scripts/seed.py` (il recharge toute la base). Ne jamais modifier
+   `archive/artefact-original.zip`.
+5. **Textes du site** en français simple. Messages de commit en français.
+
+Des contrôles automatiques aident : GitHub Actions signale tout envoi qui modifie le code
+sans modifier ce fichier, et dans Claude Code des rappels font `git pull` à chaque message et
+empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas fait.
+
+## Liens
+
+- Site en ligne : https://arbre-familial-indol.vercel.app
+- Dépôt GitHub (public) : https://github.com/Pyroro-cmd/arbre-familial (branche `main`)
+- Vercel : https://vercel.com/romanswork/arbre-familial (équipe `romanswork`, plan Hobby)
+- Supabase : https://supabase.com/dashboard/project/xgtishsidyfykzddimfq
+  (projet « Arbre Certain van Hille », id `xgtishsidyfykzddimfq`, région eu-central-1)
+- Clés API Supabase : https://supabase.com/dashboard/project/xgtishsidyfykzddimfq/settings/api-keys
+
+## Équipe
+
+- **Roman** (GitHub `Pyroro-cmd`) : propriétaire de GitHub, Vercel et Supabase. Valide les photos.
+- **Nils** (GitHub `Nilsct-prog`, nils.certain@gmail.com) : collaborateur GitHub et membre
+  Supabase. Pousse directement sur `main`, comme Roman.
+
+## Déploiement
+
+- Chaque push sur `main` est publié automatiquement par Vercel en 1 à 2 minutes.
+- Le dépôt est public : Vercel (plan gratuit) publie aussi les commits de Nils.
+- Si un déploiement apparaît « Blocked » sur Vercel (le dépôt est repassé en privé, par
+  exemple) : prévenir Roman. Solution de secours qui marche : pousser sur une branche
+  `prenom/sujet`, ouvrir une pull request, et Roman la fusionne avec « Create a merge commit ».
+
+## Décisions
+
+- Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
+- Site public, sans connexion. Les photos envoyées sont publiées seulement après validation.
+- Dépôt GitHub public (9 décembre 2026) pour que Nils publie sans abonnement Vercel payant.
+  Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
+  membres illimités).
+- Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
+
+## Technique
+
+- Next.js 14 (App Router), React 18, `@supabase/supabase-js`, `maplibre-gl` pour la carte.
+- Lancer en local : `npm install` puis `npm run dev` (http://localhost:3000).
+- Variables d'environnement (`.env.local` en local, déjà réglées sur Vercel) :
+  `NEXT_PUBLIC_SUPABASE_URL=https://xgtishsidyfykzddimfq.supabase.co` et
+  `NEXT_PUBLIC_SUPABASE_ANON_KEY` (clé publique `sb_publishable_...`, lisible avec l'outil
+  Supabase `get_publishable_keys` ou sur la page Clés API).
+- Pas de connexion utilisateur : les écritures passent par des politiques RLS limitées
+  (corrections et photos proposées) et des fonctions SQL protégées par code.
+
+### Organisation du code
+
+- `app/page.js` : page principale ; `components/App.js` : coquille, onglets et réglages.
+- Roue : `components/Wheel.js` + `lib/wheelLayout.js` ; apparence « ancien » : `Crown.js` ;
+  vue Arbre : `Tree.js` + `lib/treeLayout.js`.
+- Autres onglets : `MapView.js` (carte), `Lignees.js` + `lib/lineages.js`,
+  `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
+- `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
+- Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
+  `app/api/photo-url/route.js` (import depuis une adresse web).
+- `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes).
+- `lib/model.js`, `lib/peopleIndex.js`, `lib/colors.js` : modèle, recherche, couleurs.
+- `public/data/*.json` : copie de secours des données et géométrie de la roue (`wheels.json`).
+- `scripts/` : préparation des données, chargement initial, synchronisations, archives.
+
+### Base Supabase
+
+- Tables (lecture publique, RLS partout) : `persons` (≈2 900 personnes, JSON `parents`,
+  `children`, `siblings`, `spouses`, `sources`, `decorations`, `archives`, et `photo_url`),
+  `places`, `events`, `moves`, `notices` (récits), `site_assets` (frise, ciel, alliés, roues,
+  régions), `corrections` (signalements), `photo_proposals` (`en attente` / `validée` /
+  `refusée`), `admin_config` (code admin haché, illisible).
+- Stockage : `portraits` et `propositions` (publics).
+- Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
+  `retirer_photo(code, personne)`, `admin_ok(code)` ; déclencheur `photo_validee`.
+- Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
+  `photo_proposals`, `persons_archives`, `moderation_photos_par_code` (lisibles avec
+  `list_migrations`). Les suivantes sont copiées dans `supabase/migrations/`.
 
 ## État actuel
 
-- Site Next.js 14 + Supabase (projet « Arbre Certain van Hille », `xgtishsidyfykzddimfq`),
-  hébergé sur Vercel : https://arbre-familial-indol.vercel.app
-- Données : tables `persons`, `places`, `events`, `moves`, `notices`, `site_assets`,
-  `corrections`, `photo_proposals`, `admin_config` ; copie de secours dans `public/data/`.
 - Onglets : Roue (forme Cercle ou Arbre, apparence « ancien »), Carte, Lignées, Récits,
   Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
@@ -39,14 +119,29 @@ jour à la fin de chaque tâche.
   noms ne sont pas lisibles (moins de 10,5 px), le nom de la branche s'affiche par-dessus.
   Les lignes viennent de `wheels.json` (champ `lines` de chaque case).
 - Pastilles jaunes « à savoir » : personne avec une anecdote (`anecdote`) ou un récit.
+- Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard).
 
-## Journal
+## En cours
 
+- Nils : connexion de son Claude à Supabase (il faut que Roman lui donne le rôle
+  Administrator dans l'organisation Supabase).
+
+## Pistes
+
+- Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
+- Traiter les signalements de la table `corrections`.
+- Envoyer le lien du site à la famille à Noël.
+
+## Journal (le plus récent en haut)
+
+- 2026-12-09, Roman : dépôt passé en public pour que Nils publie seul ; règles de mémoire
+  partagée à chaque message ; guide `docs/DEMARRAGE.md`, instructions de projet
+  `docs/INSTRUCTIONS-PROJET-CLAUDE.md`, contrôle GitHub Actions et rappels Claude Code.
 - 2026-12-09, Nils : roue, nom complet + dates + fonction + conjoint sur toutes les cases à
   toutes les échelles (taille du texte liée à la case et non plus au zoom, texte le long de
-  l'arc dans les grandes cases du centre). Création de ce fichier CLAUDE.md.
+  l'arc dans les grandes cases du centre). Création de la première version de ce fichier.
 - 2026-12-09, Roman : apparence « ancien » (arbre à l'encre sur parchemin) ; roue recalculée
   (chaque enfant sous ses deux parents) ; vue globale avec noms de branches ; photos (envoi
-  groupé, validation par code, import par adresse web).
+  groupé, validation par code, import par adresse web) ; vue Arbre classique.
 - 2026-12-08, Roman : mise en ligne du site à partir de l'artefact Claude ; couleurs par
-  lignée ; récits par siècle.
+  lignée ; récits par siècle ; archives et faits (deux séries).
