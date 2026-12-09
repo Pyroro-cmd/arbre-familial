@@ -16,8 +16,11 @@ function remap(a, s, side) {
   return [a, s];
 }
 
-const FS = 14; // taille normale du texte dans la roue, en pixels
-const FMIN = 10.5; // jamais plus petit : en dessous, on ne pourrait pas lire
+const FS = 14; // taille normale du texte au centre de la roue, en pixels
+const FMIN = 10.5; // en dessous, un nom n'est plus lisible : le nom de la branche s'affiche par-dessus
+const FMAX = 17; // taille maximale d'un nom à l'écran quand on zoome fort
+const DK = 0.82; // dates, fonction et conjoint : un peu plus petits que le nom
+const GREEK = 2.2; // en dessous (pixels), le texte est figuré par un trait fin, invisible sinon
 
 const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
   const canvasRef = useRef(null);
@@ -75,22 +78,35 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       return v;
     };
   }, [fontFamily]);
+  // Comme sur l'ancien site : chaque case porte toutes ses lignes (nom complet, dates, fonction,
+  // conjoint). La taille du texte est calculée une fois pour toutes sur la case elle-même, en
+  // unités du dessin : elle suit donc le zoom, et rien n'est jamais caché.
   const layouts = useMemo(() => {
     const res = new Map();
     for (const w of items) {
-      const nm = splitName(w.p ? w.p.n : w.id);
-      const extras = (w.lines || []).filter((l) => !l[1]).map((l) => l[0]);
-      const pre = w.kind === 2 ? '↺ ' : '';
-      const ini = nm.first ? nm.first[0] + '. ' : '';
-      // du plus complet au plus court ; le nom seul n'est gardé que pour les ancêtres
-      const sets = nm.sur
-        ? [[pre + nm.given, nm.sur], [pre + nm.given + ' ' + nm.sur], [pre + nm.first, nm.sur], [pre + nm.first + ' ' + nm.sur],
-          [pre + ini + nm.sur], ...(w.kind === 0 ? [[nm.sur]] : [])]
-        : [[pre + nm.given], [pre + nm.first]];
-      res.set(w, { sets, extras: w.kind === 2 ? ['déjà dans la roue'] : extras });
+      let lines = (w.lines || []).filter((l) => l && l[0]);
+      if (!lines.length) lines = [[w.p ? w.p.n : w.id, 1]];
+      // si la première ligne n'est pas le nom (cas rare), on le remet en tête
+      if (!lines[0][1] && w.p) lines = [[(w.kind === 2 ? '↺ ' : '') + w.p.n, 1], ...lines];
+      const len = (w.r1 - w.r0) * 0.9; // longueur disponible le long du rayon
+      const thick = w.rm * w.s * RAD * 0.9; // épaisseur disponible
+      let wmax = 0;
+      for (const [t, b] of lines) wmax = Math.max(wmax, b ? widthOf(t, true) : widthOf(t, false) * DK);
+      wmax = Math.max(wmax, 0.01);
+      const hUnits = 1.18 * (1 + (lines.length - 1) * DK); // hauteur du bloc pour une taille 1
+      // texte le long du rayon (cases fines) ou le long de l'arc (cases larges près du centre) :
+      // on garde le sens qui donne le plus grand texte
+      const fRad = Math.min(len / wmax, thick / hUnits);
+      const sr = Math.min(w.s * RAD, Math.PI * 0.95);
+      const chord = 2 * w.r0 * Math.sin(sr / 2) * 0.88; // largeur droite au bord intérieur
+      const sag = w.r1 * (1 - Math.cos(sr / 2)); // la courbure mange un peu de hauteur
+      const fArc = Math.min(chord / wmax, Math.max(0, (w.r1 - w.r0) * 0.88 - sag) / hUnits);
+      const arc = fArc > fRad * 1.15;
+      const f = arc ? fArc : fRad;
+      res.set(w, { lines, f: f > 0 ? f : 0, arc });
     }
     return res;
-  }, [items]);
+  }, [items, widthOf]);
 
   // index par anneau pour la recherche de case sous le pointeur
   const byId = useMemo(() => {
@@ -178,40 +194,52 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
 
     const shown = new Set();
-    // étiquettes : prénom et NOM partout. Taille normale (FS) quand ça tient ; sinon le texte
-    // est un peu réduit plutôt que caché, jusqu'à 6 px.
+    // étiquettes : nom complet, dates, fonction et conjoint sur chaque case, quel que soit le zoom.
+    // La taille vient de la case (voir layouts) ; on la plafonne seulement quand on zoome fort.
     for (const w of items) {
       const lay = layouts.get(w);
-      if (!lay || !visible(w)) continue;
-      const room = (w.r1 - w.r0) * s * 0.9 - 3; // longueur disponible, en pixels
-      const across = w.rm * w.s * RAD * s * 0.94; // épaisseur disponible, en pixels
-      if (room < 12 || across < 5) continue;
-      const kOf = (ls) => Math.min(1, ...ls.map((t) => room / (widthOf(t, true) * FS)), across / (ls.length * FS * 1.2));
-      const cand = lay.sets.map((ls) => ({ ls, f: FS * kOf(ls) }));
-      // prénom en entier d'abord (même un peu plus petit), l'initiale seulement en dernier recours
-      const full = cand.slice(0, 4);
-      const pick = full.find((c) => c.f >= 12) || full.find((c) => c.f >= FMIN)
-        || cand.reduce((a, c) => (c.f > a.f ? c : a), cand[0]);
-      if (!pick || pick.f < FMIN) continue;
-      shown.add(w);
-      const f = pick.f;
-      const lines = pick.ls.map((t) => [t, 1]);
-      if (f >= FS) {
-        for (const t of lay.extras) {
-          if ((lines.length + 1) * FS * 1.2 > across) break;
-          if (widthOf(t, false) * FS <= room) lines.push([t, 0]);
-        }
-      }
-      const fsw = f * px, lhw = f * 1.2 * px;
-      const left = Math.cos(w.mid) < -0.0001;
-      ctx.save();
-      ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
-      ctx.rotate(left ? w.mid + Math.PI : w.mid);
-      ctx.fillStyle = w.col.ink;
+      if (!lay || !lay.f || !visible(w)) continue;
+      const f = Math.min(lay.f, FMAX * px); // taille du nom, en unités du dessin
+      const fpx = f * s; // la même, en pixels
+      if (fpx >= FMIN) shown.add(w);
+      const { lines } = lay;
       const n = lines.length;
+      const lh = f * 1.18;
+      // positions verticales : le nom puis les lignes plus petites, bloc centré dans la case
+      const hs = lines.map(([, b], i) => (i === 0 || b ? lh : lh * DK));
+      const total = hs.reduce((a, b) => a + b, 0);
+      ctx.save();
+      if (lay.arc) {
+        // bloc droit centré dans la case, posé perpendiculairement au rayon, jamais à l'envers
+        const rc = (w.r0 + w.r1) / 2 - (w.r1 * (1 - Math.cos(Math.min(w.s * RAD, Math.PI * 0.95) / 2))) / 2;
+        ctx.translate(Math.cos(w.mid) * rc, Math.sin(w.mid) * rc);
+        ctx.rotate(Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2);
+      } else {
+        const left = Math.cos(w.mid) < -0.0001;
+        ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
+        ctx.rotate(left ? w.mid + Math.PI : w.mid);
+      }
+      if (fpx < GREEK) {
+        // trop petit pour être tracé lettre à lettre : un trait de la longueur du texte
+        ctx.globalAlpha = 0.45;
+        ctx.fillStyle = w.col.ink;
+        let y = -total / 2;
+        lines.forEach(([t, b], i) => {
+          const k = i === 0 || b ? 1 : DK;
+          const tw = (b ? widthOf(t, true) : widthOf(t, false)) * f * k;
+          ctx.fillRect(-tw / 2, y + hs[i] * 0.3, tw, Math.max(f * k * 0.45, 0.6 * px));
+          y += hs[i];
+        });
+        ctx.restore();
+        continue;
+      }
+      ctx.fillStyle = w.col.ink;
+      let y = -total / 2;
       lines.forEach(([t, b], i) => {
-        ctx.font = `${b ? 600 : 400} ${fsw}px ${fontFamily}`;
-        ctx.fillText(t, 0, (i - (n - 1) / 2) * lhw);
+        const k = i === 0 || b ? 1 : DK;
+        ctx.font = `${b ? 600 : 400} ${f * k}px ${fontFamily}`;
+        ctx.fillText(t, 0, y + hs[i] / 2);
+        y += hs[i];
       });
       ctx.restore();
     }
