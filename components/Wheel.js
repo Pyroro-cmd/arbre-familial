@@ -2,7 +2,7 @@
 import { renderFrame } from '@/lib/canvasFrame';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
-import { years, relation, pathToRoot, splitName } from '@/lib/model';
+import { years, relation, pathToRoot } from '@/lib/model';
 
 const TAU = Math.PI * 2;
 const RAD = Math.PI / 180;
@@ -18,7 +18,6 @@ function remap(a, s, side) {
 }
 
 const FS = 14; // taille normale du texte au centre de la roue, en pixels
-const FMIN = 10.5; // en dessous, un nom n'est plus lisible : le nom de la branche s'affiche par-dessus
 const FMAX = 17; // taille maximale d'un nom à l'écran quand on zoome fort
 const DK = 0.82; // dates, fonction et conjoint : un peu plus petits que le nom
 const GREEK = 2.2; // en dessous (pixels), le texte est figuré par un trait fin, invisible sinon
@@ -194,7 +193,6 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     if (side !== 'o') nameAt('Carole', 'van HILLE', side === 'both' ? -centerR * 0.47 : 0);
     if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
 
-    const shown = new Set();
     // étiquettes : nom complet, dates, fonction et conjoint sur chaque case, quel que soit le zoom.
     // La taille vient de la case (voir layouts) ; on la plafonne seulement quand on zoome fort.
     for (const w of items) {
@@ -202,7 +200,6 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       if (!lay || !lay.f || !visible(w)) continue;
       const f = Math.min(lay.f, FMAX * px); // taille du nom, en unités du dessin
       const fpx = f * s; // la même, en pixels
-      if (fpx >= FMIN) shown.add(w);
       const { lines } = lay;
       const n = lines.length;
       const lh = f * 1.18;
@@ -244,80 +241,6 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       });
       ctx.restore();
     }
-    // Vue globale : là où les noms ne tiennent plus, le nom de la branche s'écrit à l'extérieur
-    // de la roue, au bout de la branche (juste après son ancêtre le plus lointain), pour ne
-    // jamais cacher les noms des cases.
-    {
-      const outer = maxR;
-      const parentsOf = (w) => ((P[w.id] && P[w.id].par) || []).map((x) => byId.get(x.id)).filter((p) => p && p.kind === 0 && p.r0 >= w.r1 - 1);
-      const regions = [];
-      // bout de la branche : le bord extérieur le plus lointain parmi les cases de son secteur
-      const tipOf = (w) => {
-        let r = w.r1;
-        const a0 = w.a0, a1 = w.a0 + w.s;
-        for (const v of items) {
-          if (v.r1 <= r || v.r0 < w.r0) continue;
-          const m = v.a0 + v.s / 2;
-          if (m >= a0 && m <= a1) r = v.r1;
-        }
-        return r;
-      };
-      const size = (w) => {
-        const rMid = (w.r0 + outer) / 2;
-        return { rMid, along: (outer - w.r0) * s, across: rMid * w.s * RAD * s }; // en pixels
-      };
-      // on descend vers les branches plus fines tant que chacune garde assez de place pour son nom
-      const walk = (w, depth) => {
-        if (depth > 40) return;
-        const ps = parentsOf(w);
-        if (shown.has(w)) { ps.forEach((p) => walk(p, depth + 1)); return; }
-        if (ps.length && ps.every((p) => size(p).across >= 40)) { ps.forEach((p) => walk(p, depth + 1)); return; }
-        const z = size(w);
-        if (z.across >= 14) regions.push({ w, ...z });
-      };
-      const starts = (side === 'o' ? ['olivier'] : side === 'c' ? ['carole'] : ['carole', 'olivier'])
-        .flatMap((r) => ((P[r] && P[r].par) || []).map((x) => byId.get(x.id)).filter(Boolean));
-      starts.forEach((w) => walk(w, 0));
-      // les plus grandes branches d'abord ; une étiquette qui en chevaucherait une autre est omise
-      const labels = regions
-        .map(({ w, across }) => {
-          const nm = splitName(w.p ? w.p.n : w.id);
-          const t = nm.sur || (w.p ? w.p.n : '');
-          return { w, t, f: across >= 44 ? 15 : 12.5, tip: tipOf(w) };
-        })
-        .filter((l) => l.t)
-        .sort((a, b) => b.w.s - a.w.s);
-      const placed = [];
-      ctx.textBaseline = 'middle';
-      for (const { w, t, f, tip } of labels) {
-        const gap = 10 * px;
-        const r0 = tip + gap;
-        const len = (widthOf(t, true) * f + 6) * px;
-        const half = ((f * 0.75) * px) / r0; // demi-hauteur de l'étiquette, en angle
-        const a = w.mid;
-        const hit = placed.some((q) => Math.abs(Math.atan2(Math.sin(a - q.a), Math.cos(a - q.a))) < half + q.half
-          && r0 < q.r1 && r0 + len > q.r0);
-        if (hit) continue;
-        placed.push({ a, half, r0, r1: r0 + len });
-        const left = Math.cos(a) < -0.0001;
-        ctx.save();
-        ctx.rotate(left ? a + Math.PI : a);
-        // trait fin qui relie le bout de la branche à son nom
-        ctx.strokeStyle = 'rgba(17,26,46,0.35)';
-        ctx.lineWidth = 1 * px;
-        ctx.beginPath();
-        ctx.moveTo(left ? -tip : tip, 0);
-        ctx.lineTo(left ? -(r0 - 2 * px) : r0 - 2 * px, 0);
-        ctx.stroke();
-        ctx.fillStyle = '#111A2E';
-        ctx.font = `700 ${f * px}px ${fontFamily}`;
-        ctx.textAlign = left ? 'right' : 'left';
-        ctx.fillText(t, left ? -r0 : r0, 0);
-        ctx.restore();
-      }
-      ctx.textAlign = 'center';
-    }
-
     // repères « à savoir »
     for (const w of items) {
       if (!w.star || w.kind === 2) continue;
@@ -507,7 +430,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
     const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
-    const ns = Math.min(Math.max(S.s * f, fitS * 0.6), fitS * 120);
+    const ns = Math.min(Math.max(S.s * f, fitS * 0.8), fitS * 120);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
     S.tx = ox - (ox - S.tx) * k;
@@ -521,8 +444,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
       const S = st.current;
-      // marge autour de la roue pour les noms de branches écrits à l'extérieur
-      const to = { s: Math.max(Math.min(S.w, S.h) / 2 - 110, Math.min(S.w, S.h) * 0.3) / maxR, tx: 0, ty: 0 };
+      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
     },
     home: () => {

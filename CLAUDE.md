@@ -64,6 +64,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
 - Site public, sans connexion. Les photos envoyées sont publiées seulement après validation.
 - Dépôt GitHub public (9 décembre 2026) pour que Nils publie sans abonnement Vercel payant.
@@ -119,12 +120,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
   suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait.
-- Noms de branches de la roue : écrits à l'extérieur, au bout de chaque branche (après son
-  ancêtre le plus lointain), reliés par un trait fin, sans cadre blanc sur les cases. Ils
-  apparaissent là où les noms des cases ne sont pas lisibles (moins de 10,5 px) : grandes
-  familles en vue globale, branches plus fines en zoomant ; une étiquette qui en chevauche une
-  autre est omise. « Vue globale » laisse une marge autour de la roue pour ces noms.
-  Les lignes viennent de `wheels.json` (champ `lines` de chaque case).
+- Roue sans noms de branches (supprimés le 9 décembre 2026 : ni sur les cases, ni autour du
+  cercle, jugés pas jolis) : seuls les noms des personnes sont écrits.
 - Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
   vite), part de la couronne proportionnelle au nombre d'ancêtres de chaque côté, branches qui
   rayonnent depuis le centre de la couronne, touffes de feuillage au bout des branches.
@@ -150,6 +147,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : roue, noms des branches supprimés (jugés pas jolis autour du
+  cercle) ; « Vue globale » cadre de nouveau la roue au plus près.
 - 2026-12-09, Nils : roue, noms des branches déplacés à l'extérieur, au bout de chaque
   branche, tout autour du cercle (ils ne cachent plus les noms des cases) ; marge autour de la
   roue en « Vue globale ».
