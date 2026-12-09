@@ -33,7 +33,7 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
   // nœuds de la couronne
   const T = useMemo(() => {
     const max = gens === 'all' ? Infinity : gens;
-    const rows = model.wheelGeo.full.w.filter((r) => r[7] + 2 <= max);
+    const rows = model.wheelGeo.couronne.w.filter((r) => r[7] + 2 <= max);
     const nodes = [];
     // chaque côté reçoit une part de la couronne proportionnelle à son nombre d'ancêtres
     let wc = 0, wo = 0;

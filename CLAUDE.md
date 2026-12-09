@@ -64,6 +64,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- Roue : fratries rangées comme sur l'ancien site, parents au-dessus de toute la fratrie
+  (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
 - Site public, sans connexion. Les photos envoyées sont publiées seulement après validation.
@@ -120,6 +122,15 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
   suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait.
+- Disposition de la roue (`lib/wheelLayout.js`, `buildFratries`), comme sur l'ancien site :
+  une personne et ses frères et sœurs forment un bloc sur le même anneau, et les deux parents
+  s'étendent au-dessus de tout le bloc (donc au-dessus de tous leurs enfants). Bloc du père :
+  frères et sœurs puis lui ; bloc de la mère : elle puis ses frères et sœurs. Place de chaque
+  case proportionnelle à la hauteur de son texte, ancêtre 2,2 fois plus large qu'un frère ou
+  une sœur (constantes `S_MIN` et `ANC_W` de l'ancien outil `ops.py`). Un frère ou une sœur qui
+  est aussi un ancêtre ailleurs (cousins mariés) devient un renvoi « déjà présent(e) ».
+  L'arbre ancien (`Crown.js`) garde l'ancienne règle (chacun exactement sous la jonction de ses
+  parents, frères et sœurs à côté) via `wheelGeo.couronne` (`layout: 'jonction'`).
 - Roue sans noms de branches (supprimés le 9 décembre 2026 : ni sur les cases, ni autour du
   cercle, jugés pas jolis) : seuls les noms des personnes sont écrits.
 - Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
@@ -147,6 +158,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : roue, fratries présentées comme sur l'ancien site (parents au-dessus de
+  toute la fratrie, frères et sœurs lisibles à côté de l'ancêtre) ; l'arbre ancien garde
+  l'ancienne géométrie.
 - 2026-12-09, Nils : roue, noms des branches supprimés (jugés pas jolis autour du
   cercle) ; « Vue globale » cadre de nouveau la roue au plus près.
 - 2026-12-09, Nils : roue, noms des branches déplacés à l'extérieur, au bout de chaque
