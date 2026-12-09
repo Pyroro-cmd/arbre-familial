@@ -51,7 +51,7 @@ export default function App() {
   const [selected, setSelected] = useState(null);
   const [wheelView, setWheelView] = useState('full'); // full | synth
   const [shape, setShape] = useState('cercle'); // cercle | arbre
-  const [treeGens, setTreeGens] = useState(3); // 3 | 5 | 'all'
+  const [treeGens, setTreeGens] = useState('all'); // 3 | 5 | 'all'
   const [direct, setDirect] = useState(false);
   const [side, setSide] = useState('both');
   const [colorMode, setColorMode] = useState('lignees');
@@ -244,7 +244,7 @@ export default function App() {
               <div className="zoom">
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
-                <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Recentrer</button>
               </div>
               </>)}
             </div>

@@ -10,7 +10,7 @@ import { layoutTree } from '@/lib/treeLayout';
 const HW = 124, HH = 64; // case horizontale
 const VW = 58, VH = 150; // case verticale
 const GAPX = 8, GAPY = 44;
-const FS = 13; // taille du texte à l'échelle 1
+const FS = 14; // taille du texte à l'échelle 1
 
 const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, onSelect, fontFamily }, ref) {
   const canvasRef = useRef(null);
@@ -21,7 +21,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   const P = model.P;
 
   const roots = side === 'c' ? ['carole'] : side === 'o' ? ['olivier'] : ['carole', 'olivier'];
-  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens), [P, side, gens]); // eslint-disable-line
+  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens, 1, gens === 'all' ? 'pere' : 'centre'), [P, side, gens]); // eslint-disable-line
 
   // couleurs des cases
   const colorOf = useMemo(() => {
@@ -259,7 +259,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       else if (n.ref) lines.unshift(['↺', 1]);
       const across = (vert ? BW : BH) - 6; // place pour les lignes
       if (lab.y && wid(lab.y, false) <= len && (lines.length + 1) * FS * 1.22 <= across) lines.push([lab.y, 0]);
-      const k = Math.min(1, ...lines.map(([t, b]) => len / wid(t, b)), across / (lines.length * FS * 1.22));
+      const k = Math.max(0.8, Math.min(1, ...lines.map(([t, b]) => len / wid(t, b)), across / (lines.length * FS * 1.22)));
       ctx.save();
       ctx.translate(x, ty);
       if (vert) ctx.rotate(-Math.PI / 2);
@@ -314,7 +314,12 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       S.s = 1;
       const xs = L.roots.map((r) => r.x * G.u);
       const span = Math.max(...xs) - Math.min(...xs) + HW;
-      S.tx = span < S.w - 20 ? -((Math.min(...xs) + Math.max(...xs)) / 2) : -xs[0];
+      if (span < S.w - 20) S.tx = -((Math.min(...xs) + Math.max(...xs)) / 2);
+      else {
+        // Carole vers la gauche de l'écran : ses ancêtres s'étendent vers la droite et vers le haut
+        const target = Math.min(S.w / 2, HW / 2 + 260);
+        S.tx = target - S.w / 2 - xs[0];
+      }
       S.ty = S.h / 2 - G.bottom - 40;
     }
     S.dirty = true;
@@ -387,8 +392,9 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
 
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
-    const lo = Math.min(fitScale() * 0.8, 0.5);
-    const ns = Math.min(Math.max(S.s * f, lo), 3);
+    // on ne dézoome pas en dessous d'une taille lisible : on parcourt l'arbre en le faisant glisser
+    const lo = Math.max(0.9, Math.min(fitScale(), 1));
+    const ns = Math.min(Math.max(S.s * f, lo), 2.2);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
     S.tx = ox - (ox - S.tx) * k;
@@ -402,9 +408,11 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
       const S = st.current;
-      const [cx, cy] = center();
-      const s = Math.min(fitScale() * 0.96, 1.25);
-      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s, tx: cx * s, ty: cy * s }, t0: performance.now(), ms: 600 };
+      const from = { s: S.s, tx: S.tx, ty: S.ty };
+      fit();
+      const to = { s: S.s, tx: S.tx, ty: S.ty };
+      Object.assign(S, from);
+      S.anim = { from, to, t0: performance.now(), ms: 600 };
     },
     focus: (id) => {
       const n = L.byId.get(id);

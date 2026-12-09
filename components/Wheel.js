@@ -16,7 +16,8 @@ function remap(a, s, side) {
   return [a, s];
 }
 
-const FS = 13; // taille unique du texte dans la roue, en pixels
+const FS = 14; // taille normale du texte dans la roue, en pixels
+const FMIN = 10.5; // jamais plus petit : en dessous, on ne pourrait pas lire
 
 const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
   const canvasRef = useRef(null);
@@ -188,9 +189,9 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const cand = lay.sets.map((ls) => ({ ls, f: FS * kOf(ls) }));
       // prénom en entier d'abord (même un peu plus petit), l'initiale seulement en dernier recours
       const full = cand.slice(0, 4);
-      const pick = full.find((c) => c.f >= 10.5) || full.find((c) => c.f >= 6)
+      const pick = full.find((c) => c.f >= 12) || full.find((c) => c.f >= FMIN)
         || cand.reduce((a, c) => (c.f > a.f ? c : a), cand[0]);
-      if (!pick || pick.f < 6) continue;
+      if (!pick || pick.f < FMIN) continue;
       const f = pick.f;
       const lines = pick.ls.map((t) => [t, 1]);
       if (f >= FS) {
@@ -315,6 +316,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     for (let k = 2; k <= 5 && k < data.rings.length; k++) if (data.rings[k] <= want) R = data.rings[k];
     R = Math.min(maxR, R);
     S.s = (Math.min(S.w, S.h) / (2 * R)) * 0.98;
+    S.minS = S.s * 0.97; // on ne dézoome jamais au point de rendre les noms illisibles
     S.tx = 0;
     S.ty = 0;
     S.dirty = true;
@@ -401,7 +403,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
     const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
-    const ns = Math.min(Math.max(S.s * f, fitS * 0.6), fitS * 120);
+    const ns = Math.min(Math.max(S.s * f, S.minS || fitS), fitS * 120);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
     S.tx = ox - (ox - S.tx) * k;
@@ -415,7 +417,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
       const S = st.current;
-      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
+      const to = { s: S.minS ? S.minS / 0.97 : (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
     },
     focus: (id) => {
