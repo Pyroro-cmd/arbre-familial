@@ -157,7 +157,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
   constellation ne redessine plus quand rien ne bouge.
 - Pastilles jaunes « à savoir » : personne avec une anecdote (`anecdote`) ou un récit.
-- Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard).
+- Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
+  puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
 
 ## En cours
 
@@ -165,12 +166,24 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Registres matricules militaires (Archives des Côtes-d'Armor, `sallevirtuelle.cotesdarmor.fr`) :
+  exploitables (parents, signalement, grades, citations, décorations). Le site n'est pas
+  joignable depuis l'espace de travail de Claude (liste blanche réseau) : l'ouvrir dans le
+  navigateur intégré, agrandir l'image (1968 × 3042) et la lire par morceaux. Code « degré
+  d'instruction » : 0 illettré … 4 brevet de l'enseignement primaire, 5 bachelier ou plus.
+- Théophile Pennehouat : le registre confirme ses parents ; la mention « frère très probable »
+  du champ `uncertain` pourrait être retirée (à valider par Nils), et la date de décès (12 ou
+  14 avril 1915) reste à trancher.
 - Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
 - Traiter les signalements de la table `corrections`.
 - Envoyer le lien du site à la famille à Noël.
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : archives, registre matricule de Théophile Pennehouat (Côtes-d'Armor,
+  Guingamp classe 1914 n° 87) : parents confirmés, signalement, grades, citation et croix de
+  guerre, écart sur la date de décès (6 éléments ajoutés à `persons.archives` et à la copie de
+  secours `public/data/people.json`).
 - 2026-12-09, Nils : roue, tailles harmonisées par couple de parents (Bernadette = Gérard
   Émile, François Certain = Monique Pennehouat) et par fratrie (une seule taille pour les
   frères et sœurs, sauf ceux qui manquent de place).
