@@ -1,5 +1,6 @@
 'use client';
-import { useMemo, useState, useEffect } from 'react';
+import { useMemo, useState, useEffect, Fragment } from 'react';
+import { keyYear, century, MARQUANTS } from '@/lib/recits';
 
 function Figure({ f }) {
   if (!f) return null;
@@ -48,7 +49,23 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
     N.forEach((n) => (c[n.th] = (c[n.th] || 0) + 1));
     return Object.entries(c).sort((a, b) => b[1] - a[1]);
   }, [N]);
-  const list = useMemo(() => N.map((n, i) => [i, n]).filter(([, n]) => !theme || n.th === theme).sort((a, b) => (a[1].a || 0) - (b[1].a || 0)), [N, theme]);
+  const [only, setOnly] = useState(false); // seulement les plus marquants
+  // liste en ordre chronologique, rangée par siècle ; les récits de vue d'ensemble à la fin
+  const groups = useMemo(() => {
+    const rows = N.map((n, i) => ({ i, n, y: keyYear(n), star: MARQUANTS.has(n.t) }))
+      .filter((r) => (!theme || r.n.th === theme) && (!only || r.star));
+    const dated = rows.filter((r) => r.y != null).sort((a, b) => a.y - b.y || (a.n.a || 0) - (b.n.a || 0));
+    const out = [];
+    for (const r of dated) {
+      const c = century(r.y);
+      if (!out.length || out[out.length - 1].h !== c) out.push({ h: c, rows: [] });
+      out[out.length - 1].rows.push(r);
+    }
+    const wide = rows.filter((r) => r.y == null).sort((a, b) => (a.n.a || 0) - (b.n.a || 0));
+    if (wide.length) out.push({ h: 'Sur plusieurs siècles', rows: wide });
+    return out;
+  }, [N, theme, only]);
+  const count = groups.reduce((k, g) => k + g.rows.length, 0);
   const n = cur != null ? N[cur] : null;
   const P = model.P;
 
@@ -57,26 +74,43 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
       <div className={'recits-list' + (n ? ' has-open' : '')}>
         <header>
           <h2>Récits</h2>
-          <p>{N.length} histoires tirées de l'arbre, de la plus ancienne à la plus récente. Chacune indique sa fiabilité.</p>
-          <div className="themes">
-            <button className={!theme ? 'on' : ''} onClick={() => setTheme('')}>Tous</button>
-            {themes.map(([t, k]) => (
-              <button key={t} className={theme === t ? 'on' : ''} onClick={() => setTheme(t)}>{t} <small>{k}</small></button>
-            ))}
+          <p>{N.length} histoires tirées de l'arbre, dans l'ordre chronologique. Chacune indique sa fiabilité.</p>
+          <div className="seg recits-seg">
+            <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
+            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}>★ Les plus marquants</button>
           </div>
+          <label className="theme-pick">
+            <span>Thème</span>
+            <select value={theme} onChange={(e) => setTheme(e.target.value)}>
+              <option value="">Tous les thèmes</option>
+              {themes.map(([t, k]) => <option key={t} value={t}>{t} ({k})</option>)}
+            </select>
+          </label>
         </header>
-        <ol>
-          {list.map(([i, x]) => (
-            <li key={i}>
-              <button className={cur === i ? 'on' : ''} onClick={() => setCur(i)}>
-                <span className="r-p">{x.p}</span>
-                <span className="r-t">{x.t}</span>
-                <span className="r-th">{x.th}</span>
-              </button>
-            </li>
-          ))}
-        </ol>
+        {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
+        {groups.map((g) => (
+          <Fragment key={g.h}>
+            <h3 className="r-cent">{g.h}</h3>
+            <ol>
+              {g.rows.map(({ i, n: x, star }) => (
+                <li key={i}>
+                  <button className={cur === i ? 'on' : ''} onClick={() => setCur(i)}>
+                    <span className="r-p">{x.p}</span>
+                    <span className="r-t">{star && <span className="r-star" aria-label="Récit marquant">★ </span>}{x.t}</span>
+                    <span className="r-th">{x.th}</span>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </Fragment>
+        ))}
       </div>
+      {!n && (
+        <div className="recit-empty">
+          <p>Choisissez un récit dans la liste.</p>
+          <p>Les récits marqués d'une étoile sont les plus marquants.</p>
+        </div>
+      )}
       {n && (
         <article className="recit">
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit">×</button>

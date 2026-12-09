@@ -215,6 +215,14 @@ a { color: #1F4FA3; }
 .recits-list { overflow-y: auto; background: var(--paper); border-right: 1px solid var(--line); padding: 20px; }
 .recits-list header h2, .recit h2 { margin: 0; font: 400 30px/1.15 var(--display); }
 .recits-list header p { color: var(--mute); margin: 6px 0 12px; }
+.recits-seg { display: flex; width: 100%; margin: 0 0 10px; }
+.theme-pick { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 14px; font-weight: 600; color: var(--mute); }
+.theme-pick select { flex: 1; font: 600 14px var(--ui); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 9px; padding: 7px 10px; }
+.recit-empty { display: grid; place-content: center; text-align: center; color: var(--mute); padding: 40px; }
+.recit-empty p { margin: 4px 0; }
+.r-cent { font: 600 14px/1.3 var(--ui); color: var(--mute); margin: 16px 10px 4px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.r-star { color: #C99A00; }
+.r-empty { color: var(--mute); padding: 10px; }
 .themes { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 14px; }
 .themes button { border: 1px solid var(--line); background: #fff; border-radius: 16px; padding: 3px 10px; font-size: 13px; font-weight: 600; }
 .themes button small { color: var(--mute); font-weight: 400; }
@@ -286,6 +294,7 @@ a { color: #1F4FA3; }
   .gen { grid-template-columns: 52px 1fr; gap: 22px; }
   .gen::before { left: 58px; }
   .recits-list.has-open { display: none; }
+  .recit-empty { display: none; }
   .recit { position: absolute; inset: 0; background: var(--bg); }
 }
 
