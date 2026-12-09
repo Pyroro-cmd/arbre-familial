@@ -62,6 +62,15 @@ export default function PhotosEnvoi() {
     });
     setItems((cur) => cur.concat(next));
   };
+  const [link, setLink] = useState('');
+  const addUrl = (u) => {
+    const url = String(u || '').trim();
+    if (!/^https?:\/\//i.test(url)) return;
+    const fname = decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || 'image');
+    const guess = preset || findPeople(index, fileQuery(fname), 1)[0] || null;
+    setItems((cur) => cur.concat({ key: url + Math.random(), remote: url, file: { name: fname }, url, who: guess, note: '', err: '', state: '' }));
+    setLink('');
+  };
   const upd = (key, patch) => setItems((cur) => cur.map((x) => (x.key === key ? { ...x, ...patch } : x)));
   const ready = items.filter((x) => !x.err && x.who && x.state !== 'envoyée');
 
@@ -71,6 +80,14 @@ export default function PhotosEnvoi() {
     try { localStorage.setItem('photo-auteur', author); } catch (e) { /* rien */ }
     for (const x of ready) {
       upd(x.key, { state: 'envoi' });
+      if (x.remote) {
+        const r = await fetch('/api/photo-url', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url: x.remote, person_id: x.who.id, author: author.trim(), note: x.note.trim() }),
+        }).then((res) => res.json()).catch(() => ({ error: "Échec de l'envoi." }));
+        upd(x.key, r.ok ? { state: 'envoyée' } : { state: 'erreur', err: r.error || "Échec de l'envoi." });
+        continue;
+      }
       const ext = (x.file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
       const path = `${x.who.id}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
       const up = await supabase.storage.from('propositions').upload(path, x.file, { contentType: x.file.type, upsert: false });
@@ -97,12 +114,23 @@ export default function PhotosEnvoi() {
             className={'drop' + (drag ? ' on' : '')}
             onDragOver={(e) => { e.preventDefault(); setDrag(true); }}
             onDragLeave={() => setDrag(false)}
-            onDrop={(e) => { e.preventDefault(); setDrag(false); add(e.dataTransfer.files); }}
+            onDrop={(e) => {
+              e.preventDefault();
+              setDrag(false);
+              if (e.dataTransfer.files.length) add(e.dataTransfer.files);
+              else addUrl(e.dataTransfer.getData('text/uri-list') || e.dataTransfer.getData('text/plain'));
+            }}
           >
             <input type="file" multiple accept="image/jpeg,image/png,image/webp" onChange={(e) => { add(e.target.files); e.target.value = ''; }} />
             <strong>Choisir des photos</strong>
-            <span>ou les glisser ici. JPG, PNG ou WEBP, 8 Mo au plus par photo.</span>
+            <span>ou les glisser ici, depuis votre ordinateur ou depuis une autre page web. JPG, PNG ou WEBP, 8 Mo au plus.</span>
           </label>
+          <form className="ph-link" onSubmit={(e) => { e.preventDefault(); addUrl(link); }}>
+            <label>Ou coller l'adresse d'une image trouvée en ligne
+              <input type="url" value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://…/portrait.jpg" />
+            </label>
+            <button type="submit" disabled={!/^https?:\/\//i.test(link)}>Ajouter</button>
+          </form>
 
           {items.length > 0 && (
             <ul className="ph-list">

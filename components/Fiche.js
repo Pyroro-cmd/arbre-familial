@@ -253,6 +253,12 @@ function archiveLinks(p) {
   if (d && d >= 1914 && d <= 1921) out.push(['Mémoire des hommes : morts pour la France', 'https://www.memoiredeshommes.sga.defense.gouv.fr/fr/arkotheque/client/mdh/base_morts_pour_la_france_premiere_guerre/']);
   if (/Belgique|Dixmude|Diksmuide|Poperinge|Ypres|Ieper|Furnes|Bruges|Courtrai|Gand|Beerst|Ichtegem|Aartrijke|Zedelgem/i.test((p.b || '') + (p.d || ''))) out.push(['Archives de l\'État en Belgique', 'https://search.arch.be/']);
   if (b && b >= 1800) out.push(['Base Léonore : Légion d\'honneur', 'https://www.leonore.archives-nationales.culture.gouv.fr/']);
+  // recherche d'images, seulement pour les personnes décédées
+  if (d || (b && b < 1920)) {
+    const q = e(`"${prenom} ${nom}"${b ? ' ' + b : ''}`);
+    out.push(['Chercher une photo : Wikimedia Commons', `https://commons.wikimedia.org/w/index.php?search=${e(prenom + ' ' + nom)}&title=Special:MediaSearch&type=image`]);
+    out.push(['Chercher une photo : Google Images', `https://www.google.com/search?tbm=isch&q=${q}`]);
+  }
   return out;
 }
 
