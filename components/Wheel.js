@@ -177,6 +177,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     if (side !== 'o') nameAt('Carole', 'van HILLE', side === 'both' ? -centerR * 0.47 : 0);
     if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
 
+    const shown = new Set();
     // étiquettes : prénom et NOM partout. Taille normale (FS) quand ça tient ; sinon le texte
     // est un peu réduit plutôt que caché, jusqu'à 6 px.
     for (const w of items) {
@@ -192,6 +193,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const pick = full.find((c) => c.f >= 12) || full.find((c) => c.f >= FMIN)
         || cand.reduce((a, c) => (c.f > a.f ? c : a), cand[0]);
       if (!pick || pick.f < FMIN) continue;
+      shown.add(w);
       const f = pick.f;
       const lines = pick.ls.map((t) => [t, 1]);
       if (f >= FS) {
@@ -213,6 +215,52 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       });
       ctx.restore();
     }
+    // Vue globale : là où les noms ne tiennent plus, le nom de la branche s'écrit sur toute
+    // la zone de ses ancêtres (du cercle de la personne jusqu'au bord de la roue).
+    {
+      const outer = maxR;
+      const parentsOf = (w) => ((P[w.id] && P[w.id].par) || []).map((x) => byId.get(x.id)).filter((p) => p && p.kind === 0 && p.r0 >= w.r1 - 1);
+      const regions = [];
+      const size = (w) => {
+        const rMid = (w.r0 + outer) / 2;
+        return { rMid, along: (outer - w.r0) * s, across: rMid * w.s * RAD * s }; // en pixels
+      };
+      // on descend vers les branches plus fines tant que chacune garde assez de place pour son nom
+      const walk = (w, depth) => {
+        if (depth > 40) return;
+        const ps = parentsOf(w);
+        if (shown.has(w)) { ps.forEach((p) => walk(p, depth + 1)); return; }
+        if (ps.length && ps.every((p) => { const z = size(p); return z.across >= 46 && z.along >= 110; })) { ps.forEach((p) => walk(p, depth + 1)); return; }
+        const z = size(w);
+        if (z.along >= 70 && z.across >= 22) regions.push({ w, ...z });
+      };
+      const starts = (side === 'o' ? ['olivier'] : side === 'c' ? ['carole'] : ['carole', 'olivier'])
+        .flatMap((r) => ((P[r] && P[r].par) || []).map((x) => byId.get(x.id)).filter(Boolean));
+      starts.forEach((w) => walk(w, 0));
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (const { w, rMid, along, across } of regions) {
+        const nm = splitName(w.p ? w.p.n : w.id);
+        const t = nm.sur || (w.p ? w.p.n : '');
+        const big = across >= 44 && along >= 140;
+        const f = big ? 16 : 13;
+        if (widthOf(t, true) * f > along * 0.85) continue;
+        const left = Math.cos(w.mid) < -0.0001;
+        ctx.save();
+        ctx.translate(Math.cos(w.mid) * rMid, Math.sin(w.mid) * rMid);
+        ctx.rotate(left ? w.mid + Math.PI : w.mid);
+        const tw = widthOf(t, true) * f + 14;
+        ctx.beginPath();
+        ctx.roundRect((-tw / 2) * px, (-f * 0.85) * px, tw * px, f * 1.7 * px, 6 * px);
+        ctx.fillStyle = 'rgba(255,255,255,0.88)';
+        ctx.fill();
+        ctx.fillStyle = '#111A2E';
+        ctx.font = `700 ${f * px}px ${fontFamily}`;
+        ctx.fillText(t, 0, 0);
+        ctx.restore();
+      }
+    }
+
     // repères « à savoir »
     for (const w of items) {
       if (!w.star || w.kind === 2) continue;
@@ -403,7 +451,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
     const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
-    const ns = Math.min(Math.max(S.s * f, S.minS || fitS), fitS * 120);
+    const ns = Math.min(Math.max(S.s * f, fitS * 0.8), fitS * 120);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
     S.tx = ox - (ox - S.tx) * k;
@@ -417,7 +465,12 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
       const S = st.current;
-      const to = { s: S.minS ? S.minS / 0.97 : (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
+      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
+      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
+    },
+    home: () => {
+      const S = st.current;
+      const to = { s: S.minS ? S.minS / 0.97 : S.s, tx: 0, ty: 0 };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
     },
     focus: (id) => {

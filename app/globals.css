@@ -68,9 +68,9 @@ a { color: #1F4FA3; }
 .check { display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; }
 .check.off { opacity: 0.45; }
 .check input { width: 17px; height: 17px; accent-color: var(--ink); }
-.zoom { display: flex; gap: 6px; }
+.zoom { display: flex; flex-wrap: wrap; gap: 6px; }
 .zoom button { min-width: 38px; height: 36px; border: 1px solid var(--line); background: #fff; border-radius: 9px; font-weight: 700; font-size: 17px; }
-.zoom button:last-child { flex: 1; font-size: 14px; }
+.zoom button:nth-child(n+3) { flex: 1; font-size: 14px; }
 
 .legend { position: absolute; left: 16px; bottom: 16px; z-index: 10; background: rgba(255, 255, 255, 0.94); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; max-width: min(640px, calc(100vw - 32px)); }
 .legend.closed { padding: 4px 6px; }

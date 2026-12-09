@@ -244,7 +244,8 @@ export default function App() {
               <div className="zoom">
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
-                <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Recentrer</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.fit()}>Vue globale</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
               </div>
               </>)}
             </div>

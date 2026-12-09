@@ -21,7 +21,8 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   const P = model.P;
 
   const roots = side === 'c' ? ['carole'] : side === 'o' ? ['olivier'] : ['carole', 'olivier'];
-  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens, 1, gens === 'all' ? 'pere' : 'centre'), [P, side, gens]); // eslint-disable-line
+  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens, 1, 'centre', true), [P, side, gens]); // eslint-disable-line
+  const all = useMemo(() => L.nodes.concat(L.sibs), [L]);
 
   // couleurs des cases
   const colorOf = useMemo(() => {
@@ -44,6 +45,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   const thread = useMemo(() => {
     const set = new Set();
     let n = selected && L.byId.get(selected);
+    if (n && n.sib) { set.add(n); n = n.sibOf; }
     while (n) { set.add(n); n = n.child; }
     return set;
   }, [selected, L]);
@@ -98,7 +100,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   // Géométrie : largeur d'une colonne (u), orientation et hauteur de chaque rangée.
   const G = useMemo(() => {
     const byGen = [];
-    L.nodes.forEach((n) => (byGen[n.gen] ||= []).push(n.x));
+    all.forEach((n) => (byGen[n.gen] ||= []).push(n.x));
     const dmin = byGen.map((xs) => {
       const v = xs.slice().sort((a, b) => a - b);
       let m = Infinity;
@@ -114,7 +116,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
     let y = 0;
     rows.forEach((r, g) => { r.y = g === 0 ? 0 : y - GAPY - r.h / 2; y = r.y - r.h / 2; });
     return { u, rows, top: y, bottom: rows[0].h / 2 };
-  }, [L, vw]);
+  }, [L, all, vw]);
   const pos = (n) => [n.x * G.u, G.rows[n.gen].y];
   const dim = (n) => G.rows[n.gen];
 
@@ -142,18 +144,22 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
     ctx.strokeStyle = '#A9B4C4';
     ctx.beginPath();
     for (const n of L.nodes) {
-      if (!n.kids.length) continue;
+      if (!n.kids.length && !n.sibs.length) continue;
       const [x, y] = pos(n);
-      const d = dim(n), kd = G.rows[n.gen + 1];
-      const ky = kd.y;
-      if ((x < x0 && n.kids[n.kids.length - 1].x * G.u < x0) || (x > x1 && n.kids[0].x * G.u > x1) || ky > y1 || y < y0) continue;
+      const d = dim(n);
+      // la fratrie (la personne et ses frères et sœurs) pend à une même barre, reliée aux parents
+      const gx = [x, ...n.sibs.map((b) => b.x * G.u)];
+      const kxs = n.kids.map((k) => k.x * G.u);
+      const lo = Math.min(...gx, ...kxs), hi = Math.max(...gx, ...kxs);
+      if (hi < x0 || lo > x1 || y - d.h / 2 - GAPY > y1 || y + d.h / 2 < y0 - GAPY) continue;
       const midY = y - d.h / 2 - GAPY / 2;
-      ctx.moveTo(x, y - d.h / 2);
-      ctx.lineTo(x, midY);
-      const xs = n.kids.map((k) => k.x * G.u);
-      ctx.moveTo(Math.min(x, ...xs), midY);
-      ctx.lineTo(Math.max(x, ...xs), midY);
-      for (const kx of xs) { ctx.moveTo(kx, midY); ctx.lineTo(kx, ky + kd.h / 2); }
+      for (const gxx of gx) { ctx.moveTo(gxx, y - d.h / 2); ctx.lineTo(gxx, midY); }
+      ctx.moveTo(lo, midY);
+      ctx.lineTo(hi, midY);
+      if (n.kids.length) {
+        const kd = G.rows[n.gen + 1];
+        for (const kx of kxs) { ctx.moveTo(kx, midY); ctx.lineTo(kx, kd.y + kd.h / 2); }
+      }
     }
     // Carole et Olivier reliés en bas
     if (L.roots.length === 2) {
@@ -173,6 +179,15 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       ctx.lineJoin = 'round';
       ctx.beginPath();
       let n = L.byId.get(selected);
+      if (n && n.sib) {
+        const [x, y] = pos(n), [ax] = pos(n.sibOf);
+        const midY = y - dim(n).h / 2 - GAPY / 2;
+        ctx.moveTo(x, y - dim(n).h / 2);
+        ctx.lineTo(x, midY);
+        ctx.lineTo(ax, midY);
+        ctx.lineTo(ax, y - dim(n).h / 2);
+        n = n.sibOf;
+      }
       while (n && n.child) {
         const [x, y] = pos(n), [cx, cy] = pos(n.child);
         const cd = dim(n.child);
@@ -188,13 +203,12 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
 
     // cases
     const fpx = Math.min(FS * s, 17); // taille du texte à l'écran
-    const showText = fpx >= 4.5;
-    const lh = fpx * 1.22 * px;
-    for (const n of L.nodes) {
+    const showText = fpx >= 9;
+    for (const n of all) {
       if (!vis(n)) continue;
       const [x, y] = pos(n);
       const { w: BW, h: BH, v: vert } = dim(n);
-      const base = colorOf(n.id);
+      const base = n.sib ? mix(colorOf(n.sibOf.id), '#FFFFFF', 0.6) : colorOf(n.id);
       const onThread = thread.has(n);
       const isSel = n.id === selected;
       ctx.beginPath();
@@ -271,6 +285,96 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
         ctx.fillText(t, 0, (i - (lines.length - 1) / 2) * FS * 1.22 * k);
       });
       ctx.restore();
+    }
+
+    // Vue globale : quand les noms ne tiennent plus dans les cases, on écrit le nom de chaque
+    // branche sur sa zone, aussi finement que la place le permet.
+    if (!showText) {
+      const labels = [];
+      const wpx = (n) => (n.ext[1] - n.ext[0] + 1) * G.u * s;
+      const walk = (n) => {
+        const ks = n.kids.filter((k) => !k.ref && k.ext && wpx(k) >= 150);
+        if (ks.length && n.kids.every((k) => k.ref || wpx(k) >= 150)) ks.forEach(walk);
+        else if (wpx(n) >= 80) labels.push(n);
+      };
+      L.roots.forEach((r) => r.kids.forEach((k) => !k.ref && walk(k)));
+      ctx.setTransform(S.dpr, 0, 0, S.dpr, 0, 0);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (const n of labels) {
+        const cx = ((n.ext[0] + n.ext[1]) / 2) * G.u * s + S.w / 2 + S.tx;
+        const top = G.rows[Math.min(n.ext[2], G.rows.length - 1)].y, bot = G.rows[n.gen].y;
+        const cy = ((top + bot) / 2) * s + S.h / 2 + S.ty;
+        if (cx < -100 || cx > S.w + 100 || cy < -40 || cy > S.h + 40) continue;
+        const nm = splitName(P[n.id].n);
+        const t1 = nm.sur || P[n.id].n;
+        const t2 = 'branche de ' + nm.first;
+        ctx.font = `700 16px ${fontFamily}`;
+        const w1 = ctx.measureText(t1).width;
+        ctx.font = `400 13px ${fontFamily}`;
+        const w2 = ctx.measureText(t2).width;
+        const bw = Math.max(w1, w2) + 22;
+        ctx.beginPath();
+        ctx.roundRect(cx - bw / 2, cy - 24, bw, 48, 10);
+        ctx.fillStyle = 'rgba(255,255,255,0.92)';
+        ctx.fill();
+        ctx.strokeStyle = colorOf(n.id);
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        ctx.fillStyle = '#111A2E';
+        ctx.font = `700 16px ${fontFamily}`;
+        ctx.fillText(t1, cx, cy - 8);
+        ctx.font = `400 13px ${fontFamily}`;
+        ctx.fillStyle = '#3A4459';
+        ctx.fillText(t2, cx, cy + 12);
+      }
+      ctx.setTransform(S.dpr, 0, 0, S.dpr, 0, 0);
+      ctx.translate(S.w / 2 + S.tx, S.h / 2 + S.ty);
+      ctx.scale(s, s);
+    }
+
+    // Repères au bord de l'écran : les parents d'une personne visible, quand ils sont hors champ.
+    S.chips = [];
+    if (showText) {
+      const sx0 = (-S.w / 2 - S.tx) / s, sx1 = (S.w / 2 - S.tx) / s;
+      const sy0 = (-S.h / 2 - S.ty) / s, sy1 = (S.h / 2 - S.ty) / s;
+      const want = new Map();
+      for (const n of L.nodes) {
+        const [x, y] = pos(n);
+        if (x < sx0 || x > sx1 || y < sy0 || y > sy1) continue;
+        for (const k of n.kids) {
+          const [kx, ky] = pos(k);
+          if (kx >= sx0 && kx <= sx1) continue;
+          if (ky < sy0 - 20 || ky > sy1 + 20) continue;
+          want.set(k, kx < sx0 ? 'L' : 'R');
+        }
+      }
+      ctx.setTransform(S.dpr, 0, 0, S.dpr, 0, 0);
+      ctx.font = `600 13px ${fontFamily}`;
+      ctx.textBaseline = 'middle';
+      const used = { L: [], R: [] };
+      for (const [k, sd] of want) {
+        const nm = splitName(P[k.id].n);
+        const t = sd === 'L' ? `← ${nm.first} ${nm.sur}` : `${nm.first} ${nm.sur} →`;
+        const tw = ctx.measureText(t).width + 20;
+        let cy = Math.min(Math.max(pos(k)[1] * s + S.h / 2 + S.ty, 70), S.h - 60);
+        while (used[sd].some((u) => Math.abs(u - cy) < 34)) cy += 34;
+        used[sd].push(cy);
+        const cx = sd === 'L' ? 8 : S.w - 8 - tw;
+        ctx.beginPath();
+        ctx.roundRect(cx, cy - 15, tw, 30, 15);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.strokeStyle = colorOf(k.id);
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+        ctx.fillStyle = '#111A2E';
+        ctx.textAlign = 'center';
+        ctx.fillText(t, cx + tw / 2, cy);
+        S.chips.push({ x: cx, y: cy - 15, w: tw, h: 30, n: k });
+      }
+      ctx.translate(S.w / 2 + S.tx, S.h / 2 + S.ty);
+      ctx.scale(s, s);
     }
 
     // repère animé après une recherche
@@ -382,7 +486,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   };
   const hit = (sx, sy) => {
     const [x, y] = toWorld(sx, sy);
-    for (const n of L.nodes) {
+    for (const n of all) {
       const [nx, ny] = pos(n);
       const d = dim(n);
       if (Math.abs(x - nx) <= d.w / 2 && Math.abs(y - ny) <= d.h / 2) return n;
@@ -392,8 +496,8 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
 
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
-    // on ne dézoome pas en dessous d'une taille lisible : on parcourt l'arbre en le faisant glisser
-    const lo = Math.max(0.9, Math.min(fitScale(), 1));
+    // on peut dézoomer jusqu'à voir tout l'arbre ; les noms de branches prennent alors le relais
+    const lo = Math.min(fitScale() * 0.9, 0.8);
     const ns = Math.min(Math.max(S.s * f, lo), 2.2);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
@@ -407,6 +511,12 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   useImperativeHandle(ref, () => ({
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
+      const S = st.current;
+      const [cx, cy] = center();
+      const s = Math.min(fitScale() * 0.96, 1.2);
+      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s, tx: cx * s, ty: cy * s }, t0: performance.now(), ms: 700 };
+    },
+    home: () => {
       const S = st.current;
       const from = { s: S.s, tx: S.tx, ty: S.ty };
       fit();
@@ -429,7 +539,13 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
     has: (id) => L.byId.has(id),
   }), [L, G]); // eslint-disable-line
 
-  fnRef.current = { draw, hit, zoomAt, onSelect, setHover, fit };
+  // glisser jusqu'à une personne, sans changer le zoom
+  const panTo = (n) => {
+    const S = st.current;
+    const [x, y] = pos(n);
+    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s: S.s, tx: -x * S.s, ty: -y * S.s }, t0: performance.now(), ms: 650 };
+  };
+  fnRef.current = { draw, hit, zoomAt, onSelect, setHover, fit, panTo };
 
   useEffect(() => {
     const c = canvasRef.current;
@@ -453,9 +569,10 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
     const move = (e) => {
       const p = at(e);
       if (!ptrs.size) {
-        const h = F().hit(p[0], p[1]);
+        const onChip = (st.current.chips || []).some((q) => p[0] >= q.x && p[0] <= q.x + q.w && p[1] >= q.y && p[1] <= q.y + q.h);
+        const h = onChip ? null : F().hit(p[0], p[1]);
         F().setHover(h ? { n: h, x: p[0], y: p[1] } : null);
-        c.style.cursor = h ? 'pointer' : 'grab';
+        c.style.cursor = h || onChip ? 'pointer' : 'grab';
         return;
       }
       ptrs.set(e.pointerId, p);
@@ -483,6 +600,8 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       ptrs.delete(e.pointerId);
       if (ptrs.size < 2) pinch = null;
       if (ptrs.size === 0 && moved < 6) {
+        const chip = (st.current.chips || []).find((c) => p[0] >= c.x && p[0] <= c.x + c.w && p[1] >= c.y && p[1] <= c.y + c.h);
+        if (chip) { F().panTo(chip.n); return; }
         const h = F().hit(p[0], p[1]);
         F().onSelect(h ? h.id : null);
       }
