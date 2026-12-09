@@ -64,6 +64,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- Pas de pastilles « à savoir » sur la roue (choix de Nils, 9 décembre 2026 : jugées pas
+  jolies).
 - Roue : 3 ou 4 tailles de texte au plus à l'écran, pas une taille par case ; mêmes tailles
   pour les deux parents d'une personne et dans une fratrie quand la place le permet (choix de
   Nils, 9 décembre 2026).
@@ -156,7 +158,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   après l'arrêt. Mesuré en glissant sur la roue : de 29 à 57 images par seconde. Les
   géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
   constellation ne redessine plus quand rien ne bouge.
-- Pastilles jaunes « à savoir » : personne avec une anecdote (`anecdote`) ou un récit.
+- Pastilles jaunes « à savoir » (personne avec une anecdote `anecdote` ou un récit) : retirées
+  de la roue le 9 décembre 2026 ; elles restent dans la vue Arbre (`Tree.js`), et la légende
+  ne les mentionne que pour cette vue.
 - Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
   puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
 
@@ -179,6 +183,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : roue, pastilles jaunes « à savoir » supprimées (légende adaptée) ;
+  elles restent dans la vue Arbre.
 - 2026-12-09, Nils : Théophile Pennehouat, « frère très probable de Paul » remplacé par « frère
   de Paul » (parents nommés par le registre matricule), avec l'accord de Nils.
 - 2026-12-09, Nils : archives, registre matricule de Théophile Pennehouat (Côtes-d'Armor,

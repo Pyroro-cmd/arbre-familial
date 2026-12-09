@@ -287,7 +287,7 @@ export default function App() {
                     <span><i className="k-full" />ancêtre</span>
                     <span><i className="k-pale" />frère ou sœur</span>
                     <span><i className="k-ref" />déjà dessiné ailleurs</span>
-                    <span><i className="k-star" />à savoir</span>
+                    {shape === 'arbre' && <span><i className="k-star" />à savoir</span>}
                     <span><i className="k-thread" />fil vers Carole ou Olivier</span>
                   </p>
                 </>

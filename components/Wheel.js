@@ -52,7 +52,6 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       w.col = wedgeColor(colorMode, w, p, w.lin);
       w.mid = (b0 + bs / 2) * RAD;
       w.rm = (r0 + r1) / 2;
-      w.star = !!(p && (p.an || model.noticesBy[id]));
       out.push(w);
     }
     return out;
@@ -318,22 +317,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       });
       ctx.restore();
     }
-    // repères « à savoir »
-    for (const w of items) {
-      if (!w.star || w.kind === 2) continue;
-      if (w.rm * w.s * RAD * s < 18 || (w.r1 - w.r0) * s < 18 || !visible(w)) continue;
-      // dans un coin extérieur de la case, pour ne pas couvrir le texte
-      const r = w.r1 - 8 * px;
-      const a = w.a0 * RAD + Math.min((9 * px) / r, (w.s * RAD) / 2);
-      const x = Math.cos(a) * r, y = Math.sin(a) * r;
-      ctx.beginPath();
-      ctx.arc(x, y, 4.5 * px, 0, TAU);
-      ctx.fillStyle = '#FFD23F';
-      ctx.fill();
-      ctx.lineWidth = 1.5 * px;
-      ctx.strokeStyle = '#1B2436';
-      ctx.stroke();
-    }
+    // pas de pastilles « à savoir » sur la roue (jugées pas jolies, 9 décembre 2026) :
+    // l'anecdote et les récits restent dans la fiche
     // fil rouge
     if (thread && selected) {
       const pts = [];
