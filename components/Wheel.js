@@ -26,7 +26,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const [hover, setHover] = useState(null);
 
   const P = model.P;
-  const data = model.wheels[view];
+  const data = model.wheelGeo[view];
 
   // Cases à dessiner (avec angles remappés selon le côté)
   const items = useMemo(() => {
