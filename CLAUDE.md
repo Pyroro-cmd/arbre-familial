@@ -144,6 +144,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : test du premier push direct sur `main` (cette ligne), vérification du
+  déploiement Vercel en cours.
 - 2026-12-09, Roman : onglet « Roue » renommé « Arbre » (formes Roue, Arbre, Ancien) ; arbre
   ancien plus complet (dôme, branches rayonnantes, feuillage, étiquettes compactes plus
   nombreuses, Carole et Olivier toujours lisibles) ; fluidité (image figée pendant les
