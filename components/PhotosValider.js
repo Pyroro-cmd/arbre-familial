@@ -1,0 +1,64 @@
+'use client';
+// Validation des photos proposées, réservée à qui a le code de l'administrateur.
+import { useEffect, useState } from 'react';
+import { supabase } from '@/lib/supabase';
+
+const BASE = (process.env.NEXT_PUBLIC_SUPABASE_URL || '') + '/storage/v1/object/public/propositions/';
+
+export default function PhotosValider() {
+  const [code, setCode] = useState('');
+  const [list, setList] = useState(null);
+  const [msg, setMsg] = useState('');
+
+  const load = async (c) => {
+    if (!supabase) { setMsg("La base n'est pas configurée sur ce site."); return; }
+    const { data, error } = await supabase.rpc('photos_en_attente', { code: c });
+    if (error) { setList(null); setMsg(error.message.includes('Code incorrect') ? 'Code incorrect.' : 'Erreur : ' + error.message); return; }
+    try { sessionStorage.setItem('code-photos', c); } catch (e) { /* rien */ }
+    setMsg('');
+    setList(data);
+  };
+  useEffect(() => {
+    try { const c = sessionStorage.getItem('code-photos'); if (c) { setCode(c); load(c); } } catch (e) { /* rien */ }
+  }, []);
+
+  const decide = async (x, decision) => {
+    const { error } = await supabase.rpc('moderer_photo', { code, proposition: x.id, decision });
+    if (error) { setMsg('Erreur : ' + error.message); return; }
+    setList((cur) => cur.filter((y) => y.id !== x.id));
+    setMsg(decision === 'validée' ? `Photo de ${x.person_name} validée. Elle apparaîtra sur le site d'ici 2 minutes.` : 'Photo refusée.');
+  };
+
+  return (
+    <main className="photos-page">
+      <a className="back" href="/">Retour à l'arbre</a>
+      <h1>Valider les photos</h1>
+      {!list && (
+        <form className="code-form" onSubmit={(e) => { e.preventDefault(); load(code.trim()); }}>
+          <label>Code de validation <input type="password" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="current-password" /></label>
+          <button className="primary" type="submit">Ouvrir</button>
+        </form>
+      )}
+      {msg && <p className="lead" role="status">{msg}</p>}
+      {list && list.length === 0 && <p className="lead">Aucune photo en attente.</p>}
+      {list && list.length > 0 && (
+        <ul className="ph-list">
+          {list.map((x) => (
+            <li key={x.id}>
+              <a href={BASE + x.path} target="_blank" rel="noreferrer"><img src={BASE + x.path} alt={`Photo proposée pour ${x.person_name}`} /></a>
+              <div className="ph-body">
+                <a href={`/#p=${x.person_id}`} target="_blank" rel="noreferrer"><strong>{x.person_name || x.person_id}</strong></a>
+                {x.note && <p>{x.note}</p>}
+                <p className="ph-file">Envoyée {x.author ? `par ${x.author} ` : ''}le {new Date(x.created_at).toLocaleDateString('fr-FR')}</p>
+                <div className="ph-actions">
+                  <button className="primary" onClick={() => decide(x, 'validée')}>Valider</button>
+                  <button onClick={() => decide(x, 'refusée')}>Refuser</button>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      )}
+    </main>
+  );
+}

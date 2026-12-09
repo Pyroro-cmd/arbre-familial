@@ -37,3 +37,16 @@ La photo apparaît sur le site au plus tard 10 minutes après.
 Chaque fiche peut avoir une section « Archives et faits » (colonne `archives` de la table `persons`) :
 fonctions, titres, faits, œuvres, documents et points à vérifier, chacun avec sa source.
 Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).
+
+
+## Photos : envoi et validation depuis le site
+
+- `/photos` : envoi de plusieurs photos d'un coup. Un fichier nommé d'après la personne (« Emile Rabourdin 1831.jpg ») est rapproché de sa fiche ; sinon on la choisit dans la liste.
+- `/photos/valider` : liste des photos en attente, avec Valider ou Refuser. Protégée par un code (gardé hors du dépôt, haché dans la table `admin_config`).
+- Fonctions SQL : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`, `retirer_photo(code, personne)`.
+- Pour changer le code : `update admin_config set hash = extensions.crypt('nouveau-code', extensions.gen_salt('bf')) where key = 'photos';`
+- Une photo validée apparaît sur le site en 2 minutes au plus (cache de `/api/arbre`).
+
+## Vue Arbre
+
+Réglages de l'onglet Roue, « Forme » : Cercle (roue) ou Arbre (Carole et Olivier en bas, ancêtres au-dessus, 3, 5 ou toutes les générations). Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.

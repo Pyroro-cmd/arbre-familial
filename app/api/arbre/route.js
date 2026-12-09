@@ -1,7 +1,7 @@
-// Données de l'arbre lues dans Supabase (mises en cache 10 minutes).
+// Données de l'arbre lues dans Supabase (mises en cache 2 minutes).
 import { createClient } from '@supabase/supabase-js';
 
-export const revalidate = 600;
+export const revalidate = 120;
 
 async function all(sb, table, cols, order) {
   const out = [];

@@ -145,7 +145,7 @@ export default function App() {
       <header className="top">
         <div className="brand">
           <h1>Carole &amp; Olivier</h1>
-          <p>{Object.keys(P).length.toLocaleString('fr-FR')} personnes, dont {ancCount.toLocaleString('fr-FR')} ancêtres</p>
+          <p>{Object.keys(P).length.toLocaleString('fr-FR')} personnes, dont {ancCount.toLocaleString('fr-FR')} ancêtres. <a className="send-photos" href="/photos">Envoyer des photos</a></p>
         </div>
         <div className="search" role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
           <input

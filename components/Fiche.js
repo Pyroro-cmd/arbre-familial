@@ -67,9 +67,15 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
     <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
       <button className="close" onClick={onClose} aria-label="Fermer la fiche">×</button>
       <div className="fiche-head">
-        <div className="portrait" style={{ '--b': br ? br.c : '#8D99AB' }}>
-          {p.photo ? <img src={p.photo} alt={`Portrait de ${p.n}`} /> : <span>{initials}</span>}
-        </div>
+        {p.photo ? (
+          <div className="portrait" style={{ '--b': br ? br.c : '#8D99AB' }}>
+            <img src={p.photo} alt={`Portrait de ${p.n}`} />
+          </div>
+        ) : (
+          <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
+            <span>{initials}<small>+ photo</small></span>
+          </button>
+        )}
         <div>
           <h2>{p.n}</h2>
           {years(p) && <p className="dates">{years(p)}</p>}
@@ -108,6 +114,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
         <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
         {!p.photo && !photoSent && <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>}
+        <a className="btn-link" href={`/photos?p=${id}`}>Envoyer plusieurs photos</a>
       </div>
       {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
 
