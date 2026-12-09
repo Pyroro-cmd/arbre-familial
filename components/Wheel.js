@@ -176,21 +176,30 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     if (side !== 'o') nameAt('Carole', 'van HILLE', side === 'both' ? -centerR * 0.47 : 0);
     if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
 
-    // étiquettes, toutes à FS pixels
+    // étiquettes : prénom et NOM partout. Taille normale (FS) quand ça tient ; sinon le texte
+    // est un peu réduit plutôt que caché, jusqu'à 6 px.
     for (const w of items) {
       const lay = layouts.get(w);
       if (!lay || !visible(w)) continue;
-      const room = (w.r1 - w.r0) * s * 0.9 - 4; // longueur disponible, en pixels
-      const maxLines = Math.floor((w.rm * w.s * RAD * s * 0.92) / (FS * 1.25));
-      if (maxLines < 1 || room < FS * 2) continue;
-      const fits = (t, b) => widthOf(t, b) * FS <= room;
-      const name = lay.sets.find((ls) => ls.length <= maxLines && ls.every((t) => fits(t, true)));
-      if (!name) continue;
-      const lines = name.map((t) => [t, 1]);
-      for (const t of lay.extras) {
-        if (lines.length >= maxLines) break;
-        if (fits(t, false)) lines.push([t, 0]);
+      const room = (w.r1 - w.r0) * s * 0.9 - 3; // longueur disponible, en pixels
+      const across = w.rm * w.s * RAD * s * 0.94; // épaisseur disponible, en pixels
+      if (room < 12 || across < 5) continue;
+      const kOf = (ls) => Math.min(1, ...ls.map((t) => room / (widthOf(t, true) * FS)), across / (ls.length * FS * 1.2));
+      const cand = lay.sets.map((ls) => ({ ls, f: FS * kOf(ls) }));
+      // prénom en entier d'abord (même un peu plus petit), l'initiale seulement en dernier recours
+      const full = cand.slice(0, 4);
+      const pick = full.find((c) => c.f >= 10.5) || full.find((c) => c.f >= 6)
+        || cand.reduce((a, c) => (c.f > a.f ? c : a), cand[0]);
+      if (!pick || pick.f < 6) continue;
+      const f = pick.f;
+      const lines = pick.ls.map((t) => [t, 1]);
+      if (f >= FS) {
+        for (const t of lay.extras) {
+          if ((lines.length + 1) * FS * 1.2 > across) break;
+          if (widthOf(t, false) * FS <= room) lines.push([t, 0]);
+        }
       }
+      const fsw = f * px, lhw = f * 1.2 * px;
       const left = Math.cos(w.mid) < -0.0001;
       ctx.save();
       ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
@@ -198,8 +207,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       ctx.fillStyle = w.col.ink;
       const n = lines.length;
       lines.forEach(([t, b], i) => {
-        ctx.font = `${b ? 600 : 400} ${fs}px ${fontFamily}`;
-        ctx.fillText(t, 0, (i - (n - 1) / 2) * lh);
+        ctx.font = `${b ? 600 : 400} ${fsw}px ${fontFamily}`;
+        ctx.fillText(t, 0, (i - (n - 1) / 2) * lhw);
       });
       ctx.restore();
     }
