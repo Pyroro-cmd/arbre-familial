@@ -14,7 +14,7 @@ import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
 
 const VIEWS = [
-  ['roue', 'Roue'],
+  ['roue', 'Arbre'],
   ['carte', 'Carte'],
   ['lignees', 'Lignées'],
   ['recits', 'Récits'],
@@ -212,19 +212,11 @@ export default function App() {
               <div className="tool">
                 <span>Forme</span>
                 <div className="seg">
-                  <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Cercle</button>
-                  <button className={shape === 'arbre' ? 'on' : ''} onClick={() => { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }}>Arbre</button>
+                  <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Roue</button>
+                  <button className={shape === 'arbre' && look !== 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('moderne'); if (window.innerWidth < 1700) setShowKey(false); }}>Arbre</button>
+                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); if (window.innerWidth < 1700) setShowKey(false); }}>Ancien</button>
                 </div>
               </div>
-              {shape === 'arbre' && (
-                <div className="tool">
-                  <span>Apparence</span>
-                  <div className="seg">
-                    <button className={look === 'moderne' ? 'on' : ''} onClick={() => setLook('moderne')}>Moderne</button>
-                    <button className={look === 'ancien' ? 'on' : ''} onClick={() => setLook('ancien')}>Ancien</button>
-                  </div>
-                </div>
-              )}
               <div className="tool">
                 <span>Générations</span>
                 {shape === 'arbre' ? (

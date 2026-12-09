@@ -1,4 +1,5 @@
 'use client';
+import { renderFrame } from '@/lib/canvasFrame';
 // Arbre classique : Carole et Olivier en bas, les ancêtres au-dessus, génération par génération.
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { BRANCHES, THREAD, mix } from '@/lib/colors';
@@ -444,17 +445,14 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
         S.dirty = true;
         if (k >= 1) S.anim = null;
       }
-      if (S.dirty) {
-        S.dirty = false;
-        fnRef.current.draw && fnRef.current.draw();
-      }
+      renderFrame(S, canvasRef.current, () => fnRef.current.draw && fnRef.current.draw(), null);
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
   }, []);
 
-  useEffect(() => { st.current.dirty = true; }, [L, G, selected, hover, thread, colorOf]);
+  useEffect(() => { st.current.dirty = true; st.current.content = true; }, [L, G, selected, hover, thread, colorOf]);
 
   useEffect(() => {
     const el = wrapRef.current;
@@ -473,6 +471,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       setVw(Math.round(r.width));
       if (first) fnRef.current.fit();
       S.dirty = true;
+      S.content = true;
     });
     ro.observe(el);
     return () => ro.disconnect();

@@ -1,4 +1,5 @@
 'use client';
+import { renderFrame } from '@/lib/canvasFrame';
 // Apparence « ancien » : un véritable arbre dessiné à l'encre sur parchemin.
 // Carole et Olivier au pied, sur le tronc ; leurs ancêtres s'étalent dans la couronne,
 // génération après génération, chaque enfant à la fourche de ses deux parents.
@@ -19,7 +20,8 @@ const rnd = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return
 const RAD = Math.PI / 180;
 
 // rayon d'une génération dans la couronne
-const radiusOf = (g) => (g <= 0 ? 330 : 330 + g * 230 + Math.max(0, g - 5) * 60);
+// croissance de moins en moins rapide : la couronne reste un dôme même pour 19 générations
+const radiusOf = (g) => (g <= 0 ? 330 : 330 + 255 * g ** 0.86);
 
 const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontFamily }, ref) {
   const canvasRef = useRef(null);
@@ -33,11 +35,15 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     const max = gens === 'all' ? Infinity : gens;
     const rows = model.wheelGeo.full.w.filter((r) => r[7] + 2 <= max);
     const nodes = [];
+    // chaque côté reçoit une part de la couronne proportionnelle à son nombre d'ancêtres
+    let wc = 0, wo = 0;
+    for (const r of rows) { if (r[5] === 1) continue; let m = r[3] + r[4] / 2; if (m < 90) m += 360; if (m <= 270) wc++; else wo++; }
+    const shareC = 180 * Math.min(0.72, Math.max(0.28, wc / Math.max(1, wc + wo)));
     const angle = (a) => {
       // angle de la roue (90 à 450) -> angle de la couronne (180° à gauche, 0° à droite)
       let x = a;
       if (x < 90) x += 360;
-      return x <= 270 ? 180 - ((x - 90) / 180) * 90 : 90 - ((x - 270) / 180) * 90;
+      return x <= 270 ? 180 - ((x - 90) / 180) * shareC : 180 - shareC - ((x - 270) / 180) * (180 - shareC);
     };
     for (const r of rows) {
       const [id, , , a0, span, kind, , ring] = r;
@@ -89,7 +95,9 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     nodes.forEach((n) => { top = Math.min(top, n.y); left = Math.min(left, n.x); right = Math.max(right, n.x); });
     // branches dessinées de l'extérieur vers le tronc
     const branches = nodes.filter((n) => n.child).sort((a, b) => a.w - b.w);
-    return { nodes, roots, byId, branches, top, left, right };
+    // bouts de branches : on y met une touffe de feuillage
+    const tips = nodes.filter((n) => !n.root && n.kind !== 1 && !(kids.get(n) || []).length);
+    return { nodes, roots, byId, branches, tips, top, left, right };
   }, [model, P, gens]);
 
   const thread = useMemo(() => {
@@ -117,6 +125,7 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     };
   }, [fontFamily]);
   const paper = useRef(null);
+  const tags = useRef(new Map()); // étiquettes déjà mesurées
   const leavesOf = useMemo(() => {
     const cache = new Map();
     return (n) => {
@@ -131,10 +140,21 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     };
   }, []);
 
+  // direction « vers l'extérieur » d'un point de la couronne (centre de la couronne en 0, -180)
+  const dir = (n) => {
+    if (n.root) return [0, -1];
+    const dx = n.x, dy = n.y + 180, l = Math.hypot(dx, dy) || 1;
+    return [dx / l, dy / l];
+  };
   const curve = (a, b) => {
-    // de l'enfant (a) vers le parent (b) : part vers le haut puis s'incline vers le parent
-    const dy = Math.max(40, (a.y - b.y) * 0.6);
-    return [a.x, a.y, a.x, a.y - dy, b.x, b.y + dy * 0.35, b.x, b.y];
+    // de l'enfant (a) vers le parent (b) : la branche part dans le sens de la croissance
+    // (vers l'extérieur de la couronne) puis rejoint le parent en douceur
+    const d = Math.hypot(b.x - a.x, b.y - a.y);
+    const [ax, ay] = dir(a), [bx, by] = dir(b);
+    const k1 = d * 0.42, k2 = d * 0.3;
+    // un léger balancement, propre à chaque branche, pour un tracé moins rigide
+    const sway = (((hash(b.id + a.id) % 1000) / 1000) - 0.5) * 0.35 * d;
+    return [a.x, a.y, a.x + ax * k1 - ay * sway, a.y + ay * k1 + ax * sway, b.x - bx * k2 + by * sway * 0.5, b.y - by * k2 - bx * sway * 0.5, b.x, b.y];
   };
   const onCurve = (c, t) => {
     const u = 1 - t;
@@ -265,6 +285,18 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
         leaves.push([lx, ly, a + sd * ang, sz, col, w]);
       }
     }
+    // touffes de feuillage au bout des branches : elles dessinent la couronne vue de loin
+    for (const n of T.tips) {
+      if (!vis(n.x, n.y)) continue;
+      const r = rnd(hash(n.id + 'tip' + n.g));
+      const [dx, dy] = dir(n);
+      const m = s < 0.35 ? 3 : 5;
+      for (let i = 0; i < m; i++) {
+        const a = Math.atan2(dy, dx) + (r() - 0.5) * 2.4;
+        const off = 6 + r() * 22;
+        leaves.push([n.x + Math.cos(a) * off, n.y + Math.sin(a) * off, a + (r() - 0.5), 16 + r() * 12, LEAF[Math.floor(r() * LEAF.length)], 0]);
+      }
+    }
     // brindilles des frères et sœurs
     for (const n of T.nodes) {
       if (n.kind !== 1 || !n.sibOf || !vis(n.x, n.y)) continue;
@@ -326,31 +358,56 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     }
 
     // étiquettes : en entier quand la place le permet, sinon une feuille repère
-    // Étiquettes à taille fixe à l'écran. On les pose par ordre de priorité (Carole et Olivier,
-    // puis les générations proches, puis les grandes branches) et on saute celles qui en
-    // chevaucheraient une autre : jamais de texte superposé.
-    const tw = S.w < 700 ? TW * 0.82 : TW, th = S.w < 700 ? TH * 0.86 : TH;
+    // Étiquettes à taille fixe à l'écran, compactes (« Prénom NOM » et dates), ajustées au texte.
+    // On les pose par ordre de priorité (Carole et Olivier, la personne choisie, les générations
+    // proches, les grandes branches) en sautant celles qui en chevaucheraient une autre.
+    const k = S.w < 700 ? 0.9 : 1;
+    const fs = FS * k;
+    const tagOf = (n) => {
+      let t = tags.current.get(n);
+      if (!t) {
+        const p = P[n.id];
+        const nm = splitName(p.n);
+        const first = nm.given && widthOf(nm.given + ' ' + nm.sur, false) * FS < 190 ? nm.given : nm.first;
+        const l1 = nm.sur ? (first ? first + ' ' + nm.sur : nm.sur) : p.n;
+        const l2 = years(p);
+        const w = Math.max(64, widthOf(l1, false) * FS, l2 ? widthOf(l2, true) * FS * 0.86 : 0) + 18;
+        t = { l1, l2, w, h: l2 ? 38 : 24 };
+        tags.current.set(n, t);
+      }
+      return t;
+    };
     const placed = [];
-    const free = (cx, cy, w, h) => placed.every((r) => Math.abs(r[0] - cx) * 2 >= r[2] + w + 4 || Math.abs(r[1] - cy) * 2 >= r[3] + h + 4);
+    const free = (cx, cy, w, h) => placed.every((r) => Math.abs(r[0] - cx) * 2 >= r[2] + w + 6 || Math.abs(r[1] - cy) * 2 >= r[3] + h + 4);
+    // Carole et Olivier côte à côte au pied, sans se recouvrir
+    const rootPos = new Map();
+    {
+      const [c, o] = T.roots;
+      const tc = tagOf(c), to = tagOf(o);
+      const mid = ((c.x + o.x) / 2) * s;
+      rootPos.set(c, [Math.min(c.x * s, mid - (tc.w * k) / 2 - 5), c.y * s]);
+      rootPos.set(o, [Math.max(o.x * s, mid + (to.w * k) / 2 + 5), o.y * s]);
+    }
     const cand = T.nodes.filter((n) => vis(n.x, n.y))
       .sort((a, b) => (b.root - a.root) || ((b.id === selected) - (a.id === selected)) || (a.kind === 1) - (b.kind === 1) || a.g - b.g || b.w - a.w);
     const show = new Set();
     for (const n of cand) {
-      if (placed.length > 260) break;
-      if (!n.root && n.g > 2 && n.room * s < tw * 0.45) continue;
-      const w = n.kind === 1 ? tw * 0.86 : tw, h = n.kind === 1 ? th * 0.86 : th;
-      const cx = n.x * s, cy = n.y * s;
+      if (placed.length > 520) break;
+      const t = tagOf(n);
+      const w = t.w * k, h = t.h * k;
+      if (!n.root && n.g > 2 && n.room * s < w * 0.35) continue;
+      const [cx, cy] = rootPos.get(n) || [n.x * s, n.y * s];
       if (n.root || n.id === selected || free(cx, cy, w, h)) { placed.push([cx, cy, w, h]); show.add(n); }
     }
     S.shown = show;
+    S.rootPos = rootPos;
     const labels = [];
     for (const n of T.nodes) {
       if (!vis(n.x, n.y)) continue;
-      const fits = show.has(n);
       const sel = n.id === selected, onT = thread.has(n);
-      if (!fits && !sel) {
-        // repère : une petite baie / feuille
-        const r = Math.max(4, Math.min(10, n.room * 0.25));
+      if (!show.has(n) && !sel) {
+        // repère : une petite baie
+        const r = Math.max(3.5, Math.min(9, n.room * 0.22));
         ctx.beginPath();
         ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
         ctx.fillStyle = n.kind === 1 ? '#A3B884' : onT ? C.thread : '#6B8A55';
@@ -360,47 +417,44 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
       }
       labels.push(n);
     }
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
     for (const n of labels) {
       const p = P[n.id];
-      const nm = splitName(p.n);
-      const y = years(p);
-      const w = n.kind === 1 ? tw * 0.86 : tw, h = n.kind === 1 ? th * 0.86 : th;
-      const fs = FS * (tw / TW);
+      const t = tagOf(n);
+      const w = t.w * k * (n.kind === 1 ? 0.92 : 1), h = t.h * k * (n.kind === 1 ? 0.92 : 1);
+      const rp = rootPos.get(n);
       ctx.save();
-      ctx.translate(n.x, n.y);
+      if (rp) { ctx.translate(rp[0] * px, rp[1] * px); } else ctx.translate(n.x, n.y);
       ctx.scale(px, px);
       ctx.rotate(((hash(n.id) % 7) - 3) * 0.008);
-      ctx.shadowColor = 'rgba(60,40,20,0.28)';
-      ctx.shadowBlur = 6;
+      ctx.shadowColor = 'rgba(60,40,20,0.25)';
+      ctx.shadowBlur = 5;
       ctx.shadowOffsetY = 2;
       ctx.beginPath();
       ctx.rect(-w / 2, -h / 2, w, h);
       ctx.fillStyle = n.kind === 1 ? C.cardSib : C.card;
       ctx.fill();
       ctx.shadowColor = 'transparent';
-      ctx.strokeStyle = n.id === selected ? '#2A1E14' : thread.has(n) ? C.thread : C.line;
-      ctx.lineWidth = n.id === selected || thread.has(n) ? 2.4 : 1.1;
+      const sel = n.id === selected, onT = thread.has(n);
+      ctx.strokeStyle = sel ? '#2A1E14' : onT ? C.thread : C.line;
+      ctx.lineWidth = sel || onT ? 2.4 : 1;
       ctx.stroke();
-      ctx.beginPath();
-      ctx.rect(-w / 2 + 3, -h / 2 + 3, w - 6, h - 6);
-      ctx.strokeStyle = 'rgba(107,88,67,0.4)';
-      ctx.lineWidth = 0.6;
-      ctx.stroke();
-      // texte : prénom, NOM, années, réduits un peu s'il le faut, jamais coupés
-      const first = widthOf(nm.given, false) * fs <= w - 12 ? nm.given : nm.first;
-      const lines = [[first, 0], [nm.sur, 0], [y, 1]].filter((l) => l[0]);
-      const k = Math.min(1, ...lines.map(([t, it]) => (w - 10) / (widthOf(t, it) * fs)));
       ctx.fillStyle = C.ink;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      const lh = fs * 1.08 * k * (n.kind === 1 ? 0.86 : 1);
-      lines.forEach(([t, it], i) => {
-        ctx.font = `${it ? 'italic ' : ''}400 ${fs * k * (it ? 0.86 : 1) * (n.kind === 1 ? 0.9 : 1)}px ${fontFamily}`;
-        ctx.fillText(t, 0, (i - (lines.length - 1) / 2) * lh);
-      });
+      const f = fs * (n.kind === 1 ? 0.92 : 1);
+      if (t.l2) {
+        ctx.font = `400 ${f}px ${fontFamily}`;
+        ctx.fillText(t.l1, 0, -h * 0.2);
+        ctx.font = `italic 400 ${f * 0.86}px ${fontFamily}`;
+        ctx.fillStyle = '#5A4A3A';
+        ctx.fillText(t.l2, 0, h * 0.24);
+      } else {
+        ctx.font = `400 ${f}px ${fontFamily}`;
+        ctx.fillText(t.l1, 0, 1);
+      }
       if (n.kind !== 1 && (p.an || (model.noticesBy[n.id] || []).length)) {
         ctx.beginPath();
-        ctx.arc(w / 2 - 7, -h / 2 + 7, 4, 0, Math.PI * 2);
+        ctx.arc(w / 2 - 6, -h / 2 + 6, 3.5, 0, Math.PI * 2);
         ctx.fillStyle = C.seal;
         ctx.fill();
       }
@@ -459,16 +513,14 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
         S.dirty = true;
         if (k >= 1) S.anim = null;
       }
-      if (S.dirty) {
-        S.dirty = false;
-        fnRef.current.draw && fnRef.current.draw();
-      }
+      renderFrame(S, canvasRef.current, () => fnRef.current.draw && fnRef.current.draw(), '#F1E8D3');
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
   }, []);
-  useEffect(() => { st.current.dirty = true; }, [T, selected, hover, thread, fontFamily]);
+  useEffect(() => { tags.current = new Map(); }, [fontFamily, T]);
+  useEffect(() => { st.current.dirty = true; st.current.content = true; }, [T, selected, hover, thread, fontFamily]);
   useEffect(() => {
     const el = wrapRef.current;
     const ro = new ResizeObserver(() => {
@@ -485,6 +537,7 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
       c.style.height = r.height + 'px';
       if (first) fnRef.current.fit();
       S.dirty = true;
+      S.content = true;
     });
     ro.observe(el);
     return () => ro.disconnect();
@@ -500,9 +553,12 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
     const S = st.current;
     let best = null, bd = Infinity;
     for (const n of T.nodes) {
-      const big = S.shown ? S.shown.has(n) : n.root;
-      const rx = (big ? TW / 2 : 12) / S.s, ry = (big ? TH / 2 : 12) / S.s;
-      const dx = Math.abs(x - n.x), dy = Math.abs(y - n.y);
+      const big = S.shown && S.shown.has(n);
+      const t = big && tags.current.get(n);
+      const rp = S.rootPos && S.rootPos.get(n);
+      const nx = rp ? rp[0] / S.s : n.x, ny = rp ? rp[1] / S.s : n.y;
+      const rx = (t ? t.w / 2 : 12) / S.s, ry = (t ? t.h / 2 : 12) / S.s;
+      const dx = Math.abs(x - nx), dy = Math.abs(y - ny);
       if (dx <= rx && dy <= ry && dx + dy < bd) { bd = dx + dy; best = n; }
     }
     return best;
@@ -532,7 +588,7 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
       const S = st.current;
       if (!n) return false;
       // assez près pour lire son étiquette
-      const need = n.root ? S.s : Math.min(2.5, (TW * 1.1) / Math.max(n.room, 1));
+      const need = n.root ? S.s : Math.min(2.5, 150 / Math.max(n.room, 1));
       const s = Math.max(S.s, need, (TH + 10) / 230);
       const shift = S.w > 900 ? -S.w * 0.16 : 0;
       const shiftY = S.w < 760 ? -S.h * 0.27 : 0;

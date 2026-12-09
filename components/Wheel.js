@@ -1,4 +1,5 @@
 'use client';
+import { renderFrame } from '@/lib/canvasFrame';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
 import { years, relation, pathToRoot, splitName } from '@/lib/model';
@@ -415,10 +416,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
         S.dirty = true;
         if (k >= 1) S.anim = null;
       }
-      if (S.dirty) {
-        S.dirty = false;
-        fnRef.current.draw && fnRef.current.draw();
-      }
+      renderFrame(S, canvasRef.current, () => fnRef.current.draw && fnRef.current.draw(), null);
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
@@ -427,6 +425,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
 
   useEffect(() => {
     st.current.dirty = true;
+    st.current.content = true;
   }, [items, layouts, selected, hover, thread]);
 
   // taille
@@ -446,6 +445,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       c.style.height = r.height + 'px';
       if (first) fit();
       S.dirty = true;
+      S.content = true;
     });
     ro.observe(el);
     return () => ro.disconnect();

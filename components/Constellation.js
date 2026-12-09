@@ -36,8 +36,13 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
       return Object.fromEntries(proj.map((q) => [q.p.id, q]));
     };
     let raf;
+    let lastKey = '';
     const draw = () => {
       if (st.auto && !st.drag) st.ry += 0.0016;
+      // rien n'a bougé depuis la dernière image : on ne redessine pas
+      const key = [st.rx, st.ry, st.z, st.w, st.h, st.hover, selected].join('|');
+      if (key === lastKey) { raf = requestAnimationFrame(draw); return; }
+      lastKey = key;
       const m = project();
       const ctx = c.getContext('2d');
       ctx.setTransform(st.dpr, 0, 0, st.dpr, 0, 0);

@@ -110,14 +110,24 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## État actuel
 
-- Onglets : Roue (forme Cercle ou Arbre, apparence « ancien »), Carte, Lignées, Récits,
-  Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
+- Onglets : Arbre (formes Roue, Arbre et Ancien, au choix dans les réglages), Carte, Lignées,
+  Récits, Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
   suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait ; là où les
   noms ne sont pas lisibles (moins de 10,5 px), le nom de la branche s'affiche par-dessus.
   Les lignes viennent de `wheels.json` (champ `lines` de chaque case).
+- Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
+  vite), part de la couronne proportionnelle au nombre d'ancêtres de chaque côté, branches qui
+  rayonnent depuis le centre de la couronne, touffes de feuillage au bout des branches.
+  Étiquettes compactes à taille fixe à l'écran (« Prénom NOM » et dates), posées par priorité
+  sans jamais se chevaucher ; sinon une baie marque la personne.
+- Fluidité (`lib/canvasFrame.js`) : pendant un glisser ou un zoom, la roue, l'arbre et l'arbre
+  ancien déplacent l'image de la dernière vue au lieu de tout redessiner ; vue nette 150 ms
+  après l'arrêt. Mesuré en glissant sur la roue : de 29 à 57 images par seconde. Les
+  géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
+  constellation ne redessine plus quand rien ne bouge.
 - Pastilles jaunes « à savoir » : personne avec une anecdote (`anecdote`) ou un récit.
 - Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard).
 
@@ -134,6 +144,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Roman : onglet « Roue » renommé « Arbre » (formes Roue, Arbre, Ancien) ; arbre
+  ancien plus complet (dôme, branches rayonnantes, feuillage, étiquettes compactes plus
+  nombreuses, Carole et Olivier toujours lisibles) ; fluidité (image figée pendant les
+  mouvements, calculs à la demande, constellation au repos).
 - 2026-12-09, Roman : dépôt confirmé public ; Nils est Administrator sur Supabase et a déjà
   sa discussion Claude. Reste à tester son premier push direct.
 

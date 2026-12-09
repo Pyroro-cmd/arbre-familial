@@ -50,4 +50,4 @@ Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le 
 
 ## Vue Arbre
 
-Réglages de l'onglet Roue, « Forme » : Cercle (roue) ou Arbre (Carole et Olivier en bas, ancêtres au-dessus, 3, 5 ou toutes les générations). Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.
+Réglages de l'onglet Arbre, « Forme » : Roue, Arbre (Carole et Olivier en bas, ancêtres au-dessus, 3, 5 ou toutes les générations) ou Ancien (arbre dessiné à l'encre sur parchemin, `components/Crown.js`). Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.
