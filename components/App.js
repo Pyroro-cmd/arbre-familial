@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Wheel from './Wheel';
 import Tree from './Tree';
+import Crown from './Crown';
 import Fiche from './Fiche';
 import Lignees from './Lignees';
 import Recits from './Recits';
@@ -61,6 +62,8 @@ export default function App() {
   const [mapReq, setMapReq] = useState({});
   const [noticeReq, setNoticeReq] = useState(null);
   const [font, setFont] = useState('sans-serif');
+  const [oldFont, setOldFont] = useState('serif');
+  const [look, setLook] = useState('moderne'); // apparence de l'arbre : moderne | ancien
   const [showKey, setShowKey] = useState(true);
   const [tools, setTools] = useState(true);
   const wheelRef = useRef(null);
@@ -69,10 +72,12 @@ export default function App() {
   useEffect(() => {
     loadData().then(setRaw).catch((e) => setErr(String(e)));
     setFont(getComputedStyle(document.body).fontFamily);
+    setOldFont((getComputedStyle(document.documentElement).getPropertyValue('--font-old') || 'serif').trim() + ', Georgia, serif');
     if (window.innerWidth < 760) { setTools(false); setShowKey(false); }
     const h = readHash();
     if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
+    if (h.f === 'ancien') { setShape('arbre'); setLook('ancien'); if (window.innerWidth < 1700) setShowKey(false); }
     if (h.f === 'arbre') { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
@@ -81,11 +86,11 @@ export default function App() {
   useEffect(() => {
     const h = new URLSearchParams();
     if (view !== 'roue') h.set('v', view);
-    if (view === 'roue' && shape === 'arbre') h.set('f', 'arbre');
+    if (view === 'roue' && shape === 'arbre') h.set('f', look === 'ancien' ? 'ancien' : 'arbre');
     if (selected) h.set('p', selected);
     const s = h.toString();
     window.history.replaceState(null, '', s ? '#' + s : window.location.pathname);
-  }, [view, selected, shape]);
+  }, [view, selected, shape, look]);
 
   const vkey = wheelView === 'synth' ? 'synth' : direct ? 'direct' : 'full';
 
@@ -191,8 +196,12 @@ export default function App() {
         {view === 'roue' && (
           <>
             {shape === 'arbre' ? (
-              <Tree ref={wheelRef} model={model} gens={treeGens} side={side} colorMode={colorMode} selected={selected}
-                onSelect={(id) => setSelected(id)} fontFamily={font} />
+              look === 'ancien' ? (
+                <Crown ref={wheelRef} model={model} gens={treeGens} selected={selected} onSelect={(id) => setSelected(id)} fontFamily={oldFont} />
+              ) : (
+                <Tree ref={wheelRef} model={model} gens={treeGens} side={side} colorMode={colorMode} selected={selected}
+                  onSelect={(id) => setSelected(id)} fontFamily={font} />
+              )
             ) : (
               <Wheel ref={wheelRef} model={model} view={vkey} side={side} colorMode={colorMode} selected={selected}
                 onSelect={(id) => setSelected(id)} fontFamily={font} />
@@ -207,6 +216,15 @@ export default function App() {
                   <button className={shape === 'arbre' ? 'on' : ''} onClick={() => { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }}>Arbre</button>
                 </div>
               </div>
+              {shape === 'arbre' && (
+                <div className="tool">
+                  <span>Apparence</span>
+                  <div className="seg">
+                    <button className={look === 'moderne' ? 'on' : ''} onClick={() => setLook('moderne')}>Moderne</button>
+                    <button className={look === 'ancien' ? 'on' : ''} onClick={() => setLook('ancien')}>Ancien</button>
+                  </div>
+                </div>
+              )}
               <div className="tool">
                 <span>Générations</span>
                 {shape === 'arbre' ? (

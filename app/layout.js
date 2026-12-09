@@ -1,8 +1,9 @@
-import { Young_Serif, Hanken_Grotesk } from 'next/font/google';
+import { Young_Serif, Hanken_Grotesk, IM_Fell_English } from 'next/font/google';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './globals.css';
 
 const display = Young_Serif({ subsets: ['latin'], weight: '400', variable: '--font-display', display: 'swap' });
+const old = IM_Fell_English({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], variable: '--font-old', display: 'swap' });
 const ui = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-ui', display: 'swap' });
 
 export const metadata = {
@@ -13,7 +14,7 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fr" className={`${display.variable} ${ui.variable}`}>
+    <html lang="fr" className={`${display.variable} ${ui.variable} ${old.variable}`}>
       <body>{children}</body>
     </html>
   );
