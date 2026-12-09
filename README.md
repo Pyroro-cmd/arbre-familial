@@ -4,7 +4,8 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-- **Roue** : 2 901 personnes, avec le fil rouge entre la personne choisie et Carole ou Olivier,
+- **Roue** : 2 901 personnes, chacune avec son nom complet, ses dates, sa fonction et son conjoint
+  écrits dans sa case (lisibles en zoomant, comme sur l'ancien site), avec le fil rouge entre la personne choisie et Carole ou Olivier,
   la recherche qui centre la personne trouvée, les couleurs par branche (grand-parent) ou par nom.
 - **Carte** : lieux, berceaux des familles, déplacements, lecture chronologique, voyages remarquables.
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
