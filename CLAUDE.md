@@ -118,8 +118,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
-  suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait ; là où les
-  noms ne sont pas lisibles (moins de 10,5 px), le nom de la branche s'affiche par-dessus.
+  suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait.
+- Noms de branches de la roue : écrits à l'extérieur, au bout de chaque branche (après son
+  ancêtre le plus lointain), reliés par un trait fin, sans cadre blanc sur les cases. Ils
+  apparaissent là où les noms des cases ne sont pas lisibles (moins de 10,5 px) : grandes
+  familles en vue globale, branches plus fines en zoomant ; une étiquette qui en chevauche une
+  autre est omise. « Vue globale » laisse une marge autour de la roue pour ces noms.
   Les lignes viennent de `wheels.json` (champ `lines` de chaque case).
 - Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
   vite), part de la couronne proportionnelle au nombre d'ancêtres de chaque côté, branches qui
@@ -146,6 +150,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-09, Nils : roue, noms des branches déplacés à l'extérieur, au bout de chaque
+  branche, tout autour du cercle (ils ne cachent plus les noms des cases) ; marge autour de la
+  roue en « Vue globale ».
 - 2026-12-09, Nils : premier push direct sur `main` réussi (commit 27df431, ligne de test) ;
   Vercel l'a publié (« Deployment has completed », donc Ready et non Blocked) et le contrôle
   GitHub `claude-md` est passé.

@@ -244,12 +244,24 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       });
       ctx.restore();
     }
-    // Vue globale : là où les noms ne tiennent plus, le nom de la branche s'écrit sur toute
-    // la zone de ses ancêtres (du cercle de la personne jusqu'au bord de la roue).
+    // Vue globale : là où les noms ne tiennent plus, le nom de la branche s'écrit à l'extérieur
+    // de la roue, au bout de la branche (juste après son ancêtre le plus lointain), pour ne
+    // jamais cacher les noms des cases.
     {
       const outer = maxR;
       const parentsOf = (w) => ((P[w.id] && P[w.id].par) || []).map((x) => byId.get(x.id)).filter((p) => p && p.kind === 0 && p.r0 >= w.r1 - 1);
       const regions = [];
+      // bout de la branche : le bord extérieur le plus lointain parmi les cases de son secteur
+      const tipOf = (w) => {
+        let r = w.r1;
+        const a0 = w.a0, a1 = w.a0 + w.s;
+        for (const v of items) {
+          if (v.r1 <= r || v.r0 < w.r0) continue;
+          const m = v.a0 + v.s / 2;
+          if (m >= a0 && m <= a1) r = v.r1;
+        }
+        return r;
+      };
       const size = (w) => {
         const rMid = (w.r0 + outer) / 2;
         return { rMid, along: (outer - w.r0) * s, across: rMid * w.s * RAD * s }; // en pixels
@@ -259,35 +271,51 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
         if (depth > 40) return;
         const ps = parentsOf(w);
         if (shown.has(w)) { ps.forEach((p) => walk(p, depth + 1)); return; }
-        if (ps.length && ps.every((p) => { const z = size(p); return z.across >= 46 && z.along >= 110; })) { ps.forEach((p) => walk(p, depth + 1)); return; }
+        if (ps.length && ps.every((p) => size(p).across >= 40)) { ps.forEach((p) => walk(p, depth + 1)); return; }
         const z = size(w);
-        if (z.along >= 70 && z.across >= 22) regions.push({ w, ...z });
+        if (z.across >= 14) regions.push({ w, ...z });
       };
       const starts = (side === 'o' ? ['olivier'] : side === 'c' ? ['carole'] : ['carole', 'olivier'])
         .flatMap((r) => ((P[r] && P[r].par) || []).map((x) => byId.get(x.id)).filter(Boolean));
       starts.forEach((w) => walk(w, 0));
-      ctx.textAlign = 'center';
+      // les plus grandes branches d'abord ; une étiquette qui en chevaucherait une autre est omise
+      const labels = regions
+        .map(({ w, across }) => {
+          const nm = splitName(w.p ? w.p.n : w.id);
+          const t = nm.sur || (w.p ? w.p.n : '');
+          return { w, t, f: across >= 44 ? 15 : 12.5, tip: tipOf(w) };
+        })
+        .filter((l) => l.t)
+        .sort((a, b) => b.w.s - a.w.s);
+      const placed = [];
       ctx.textBaseline = 'middle';
-      for (const { w, rMid, along, across } of regions) {
-        const nm = splitName(w.p ? w.p.n : w.id);
-        const t = nm.sur || (w.p ? w.p.n : '');
-        const big = across >= 44 && along >= 140;
-        const f = big ? 16 : 13;
-        if (widthOf(t, true) * f > along * 0.85) continue;
-        const left = Math.cos(w.mid) < -0.0001;
+      for (const { w, t, f, tip } of labels) {
+        const gap = 10 * px;
+        const r0 = tip + gap;
+        const len = (widthOf(t, true) * f + 6) * px;
+        const half = ((f * 0.75) * px) / r0; // demi-hauteur de l'étiquette, en angle
+        const a = w.mid;
+        const hit = placed.some((q) => Math.abs(Math.atan2(Math.sin(a - q.a), Math.cos(a - q.a))) < half + q.half
+          && r0 < q.r1 && r0 + len > q.r0);
+        if (hit) continue;
+        placed.push({ a, half, r0, r1: r0 + len });
+        const left = Math.cos(a) < -0.0001;
         ctx.save();
-        ctx.translate(Math.cos(w.mid) * rMid, Math.sin(w.mid) * rMid);
-        ctx.rotate(left ? w.mid + Math.PI : w.mid);
-        const tw = widthOf(t, true) * f + 14;
+        ctx.rotate(left ? a + Math.PI : a);
+        // trait fin qui relie le bout de la branche à son nom
+        ctx.strokeStyle = 'rgba(17,26,46,0.35)';
+        ctx.lineWidth = 1 * px;
         ctx.beginPath();
-        ctx.roundRect((-tw / 2) * px, (-f * 0.85) * px, tw * px, f * 1.7 * px, 6 * px);
-        ctx.fillStyle = 'rgba(255,255,255,0.88)';
-        ctx.fill();
+        ctx.moveTo(left ? -tip : tip, 0);
+        ctx.lineTo(left ? -(r0 - 2 * px) : r0 - 2 * px, 0);
+        ctx.stroke();
         ctx.fillStyle = '#111A2E';
         ctx.font = `700 ${f * px}px ${fontFamily}`;
-        ctx.fillText(t, 0, 0);
+        ctx.textAlign = left ? 'right' : 'left';
+        ctx.fillText(t, left ? -r0 : r0, 0);
         ctx.restore();
       }
+      ctx.textAlign = 'center';
     }
 
     // repères « à savoir »
@@ -479,7 +507,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
     const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
-    const ns = Math.min(Math.max(S.s * f, fitS * 0.8), fitS * 120);
+    const ns = Math.min(Math.max(S.s * f, fitS * 0.6), fitS * 120);
     const k = ns / S.s;
     const ox = sx - S.w / 2, oy = sy - S.h / 2;
     S.tx = ox - (ox - S.tx) * k;
@@ -493,7 +521,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => {
       const S = st.current;
-      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
+      // marge autour de la roue pour les noms de branches écrits à l'extérieur
+      const to = { s: Math.max(Math.min(S.w, S.h) / 2 - 110, Math.min(S.w, S.h) * 0.3) / maxR, tx: 0, ty: 0 };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
     },
     home: () => {
