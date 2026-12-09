@@ -54,7 +54,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## Déploiement
 
 - Chaque push sur `main` est publié automatiquement par Vercel en 1 à 2 minutes.
-- Le dépôt est public : Vercel (plan gratuit) publie aussi les commits de Nils.
+- Le dépôt est public : Vercel (plan gratuit) publie aussi les commits de Nils (vérifié le
+  9 décembre 2026 avec son premier push direct).
+- Pour vérifier un déploiement sans ouvrir Vercel :
+  `gh api repos/Pyroro-cmd/arbre-familial/commits/<commit>/status` (ligne « Vercel »).
 - Si un déploiement apparaît « Blocked » sur Vercel (le dépôt est repassé en privé, par
   exemple) : prévenir Roman. Solution de secours qui marche : pousser sur une branche
   `prenom/sujet`, ouvrir une pull request, et Roman la fusionne avec « Create a merge commit ».
@@ -133,8 +136,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Nils : premier push direct sur `main` à faire, puis vérifier sur Vercel que le
-  déploiement est « Ready » (et non « Blocked »).
+- Rien en cours.
 
 ## Pistes
 
@@ -144,8 +146,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
-- 2026-12-09, Nils : test du premier push direct sur `main` (cette ligne), vérification du
-  déploiement Vercel en cours.
+- 2026-12-09, Nils : premier push direct sur `main` réussi (commit 27df431, ligne de test) ;
+  Vercel l'a publié (« Deployment has completed », donc Ready et non Blocked) et le contrôle
+  GitHub `claude-md` est passé.
 - 2026-12-09, Roman : onglet « Roue » renommé « Arbre » (formes Roue, Arbre, Ancien) ; arbre
   ancien plus complet (dôme, branches rayonnantes, feuillage, étiquettes compactes plus
   nombreuses, Carole et Olivier toujours lisibles) ; fluidité (image figée pendant les
