@@ -123,8 +123,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Nils : connexion de son Claude à Supabase (il faut que Roman lui donne le rôle
-  Administrator dans l'organisation Supabase).
+- Nils : premier push direct sur `main` à faire, puis vérifier sur Vercel que le
+  déploiement est « Ready » (et non « Blocked »).
 
 ## Pistes
 
@@ -133,6 +133,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Envoyer le lien du site à la famille à Noël.
 
 ## Journal (le plus récent en haut)
+
+- 2026-12-09, Roman : dépôt confirmé public ; Nils est Administrator sur Supabase et a déjà
+  sa discussion Claude. Reste à tester son premier push direct.
 
 - 2026-12-09, Roman : dépôt passé en public pour que Nils publie seul ; règles de mémoire
   partagée à chaque message ; guide `docs/DEMARRAGE.md`, instructions de projet
