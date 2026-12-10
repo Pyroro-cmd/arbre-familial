@@ -2,7 +2,7 @@
 
 Proposé le 10 décembre 2026 (Roman, avec Claude), d'après les messages de Nils du 9 décembre
 (étape 2 : bases publiques ; étape 3 : état civil manuscrit ; dispenses de consanguinité).
-Statut : **proposé, à valider** (voir « Questions à trancher » en bas).
+Statut : **validé par Roman le 10 décembre 2026** (décisions en section 6).
 
 ## 1. Ce que disent nos données (comptes faits le 10 décembre 2026 sur `people.json`)
 
@@ -50,10 +50,35 @@ ont dû demander une dispense** (si l'arbre est juste) :
 | Guillebert de Courouble et Peronne Delecourt | 2 | 1510 |
 | Bernadette van Hille et Gérard Émile van Hille | 2 | XXe siècle |
 
-À vérifier en priorité, car probablement des **erreurs de l'arbre** (les époux y apparaissent
-comme frère et sœur) : Peronne Delecourt et Guillebeert du Courouble ; Guillebert de Courouble
-et Péronne Facon ; Antoine Dillies et Marie Dupret. Les deux Pierre Delebecque mariés à deux
-sœurs Delespaul sont peut-être une seule personne en double.
+### Vérification des 3 couples « frère et sœur » (10 décembre 2026, sur la source en ligne)
+
+Les trois viennent de l'arbre Geneanet de J.-H. Favre (favrejhas), ascendance de Germaine
+Lepoutre, vers 1500 à 1560, jamais vérifiés sur actes.
+
+1. **Peronne Delecourt et Guillebeert du Courouble : erreur de NOTRE import.** La source a
+   deux Peronne Delecourt (1505-1542) : n° 1 (fille de Jehan Delecourt et Jehane Willant,
+   mariée à Guillebert de Courouble et à Guillebert Facon) et n° 3 (fille de Jean Delecourt,
+   mère inconnue, mariée à Guillebeert du Courouble). Notre import les a fusionnées en une
+   seule (`fv_delecourt1505`). De plus, Guillebeert du Courouble (1510-1556, `fv_ducouroubl1510`)
+   et Guillebert de Courouble (vers 1510-après 1560, `fv_decouroubl1510`) sont très
+   probablement le même homme saisi deux fois (même nom, même année, même épouse, père
+   « Jehan de Courouble », mère « Jehan(n)e Willant »). Une fois le doublon retiré, Guillebert
+   et Peronne sont **cousins germains** (leurs mères, Jehane et Jehanne Willant, sont sœurs,
+   filles de Guillebert Willant) : dispense du 2e degré probable.
+2. **Guillebert de Courouble (vers 1535) et Péronne Facon : erreur de la source.** Sur la
+   fiche de Peronne Delecourt n° 1, l'auteur a réuni deux familles venues de deux arbres
+   différents (Facon d'après la généalogie van Hoegaerden). Péronne Facon y devient la
+   demi-sœur de son mari, ce qui est impossible. Correction proposée : Péronne Facon garde
+   son père Guillebert Facon, mère inconnue.
+3. **Antoine Dillies et Marie Dupret : erreur de la source.** Chrétienne Dubois, née vers
+   1545, y est mère de Marie Dupret née en 1557 (à 12 ans) et d'Antoine Dillies. Deux arbres
+   différents ont été réunis. Hypothèse : Chrétienne est la mère de Marie, veuve d'André
+   Dupret († 1573), remariée à Andrieu Dillies, dont Antoine serait le fils d'un premier
+   mariage (donc demi-frère par alliance, sans lien de sang). Pas de correction sûre sans acte.
+
+Le doublon possible de Pierre Delebecque (marié à Philippine puis à Marie Delespaul) vient de
+deux listes différentes de la même source (ascendances de Germaine Lepoutre et de Germaine
+Leman) : à vérifier sur les registres de Roubaix.
 
 ## 2. Le principe : une « moissonneuse » qui travaille seule, et un clic pour valider
 
@@ -66,8 +91,9 @@ GitHub Actions, chaque nuit  ──►  un « connecteur » par source (Gallica,
         ▼
 Table « trouvailles » + images dans un stockage PRIVÉ (« documents »)
         │   score de correspondance (nom, prénom, année ± 1, lieu)
-        ├── score très sûr + source officielle structurée  ──►  ajouté tout seul
-        └── sinon  ──►  page /trouvailles : Valider / Rejeter / Pas la bonne personne
+        └── tout est ajouté tout seul sur la fiche, avec son indice de confiance
+            (« sûr » 80 à 100, « probable » 50 à 79, « à vérifier » moins de 50)
+            et un bouton « Ce n'est pas la bonne personne » pour retirer
                                 │
                                 ▼
                  persons.archives  +  export JSON/SQL dans scripts/archives/ (règle 3)
@@ -82,51 +108,86 @@ sites d'archives (liste blanche réseau). Les machines de GitHub, si. Elles sont
 un dépôt public. La clé Supabase d'écriture (`service_role`) va dans les **secrets GitHub**,
 jamais dans un fichier (le dépôt est public).
 
-La seule action humaine qui reste : **un clic par trouvaille douteuse, et la validation de
-chaque nouvelle personne** avant qu'elle entre dans l'arbre (sinon une erreur se propage à
-toute sa branche).
+Décision de Roman : automatiser au maximum, même quand la source n'est pas sûre, en
+affichant l'indice de confiance. Seule exception proposée : **une nouvelle personne** (un
+parent trouvé dans un acte) entre dans l'arbre avec le badge « à vérifier », mais la
+moissonneuse ne cherche ses propres ancêtres que si sa confiance est au moins « probable ».
+Sinon une erreur se propagerait à toute une branche, nuit après nuit.
 
-## 3. Les images : automatiques et privées
+## 3. Les images : automatiques, stockées chez nous, visibles sans code
 
-Décision de Roman (10 décembre 2026) : nous sommes responsables de ces images, elles ne sont
-pas publiées publiquement.
+Décisions de Roman (10 décembre 2026) :
+- pas de code famille : les images s'affichent directement sur la fiche, sans connexion ni
+  bouton ; le lien du site n'est partagé qu'avec la famille ;
+- les textes tirés des archives restent publics ;
+- les images peuvent être stockées dans notre base.
 
-- **Récupération sans main humaine** : le connecteur télécharge l'image lui-même. Quand le site
-  le permet, il passe par IIIF (Gallica, certaines archives) et ne prend que la zone utile
-  (l'acte ou l'article, pas toute la page). Pour un registre, Claude repère le cadre de l'acte
-  sur la page et l'image est recadrée automatiquement.
-- **Stockage privé** : nouveau compartiment Supabase `documents`, **non public**. Chemin :
-  `documents/<id personne>/<source>-<identifiant>.jpg`, plus une vignette.
-- **Affichage réservé à la famille** : sur la fiche, les images apparaissent après avoir tapé
-  une fois un « code famille » (différent du code admin, haché dans `admin_config`). Le
-  serveur Vercel crée alors des liens temporaires (valables 1 heure) ; aucun lien permanent,
-  pas d'indexation par les moteurs de recherche.
-- Chaque image garde sa source, sa cote et sa date de récupération (Gallica demande de citer
-  la source). Retrait possible d'une image à tout moment par le code admin.
-- **Photos de famille** : la page `/photos` (envoi groupé) existe déjà. Ajout prévu : Claude
-  propose la personne à partir du nom du fichier ou de l'écriture au dos de la photo, il
-  suffit de confirmer.
-- Personnes peut-être vivantes (sans décès et nées après 1925, 3 aujourd'hui) : exclues de la
-  moissonneuse.
+Mise en œuvre :
+- **Récupération sans main humaine** : le connecteur télécharge l'image lui-même (IIIF quand
+  le site le permet, pour ne garder que l'acte ou l'article), la réduit (format WebP, environ
+  150 Ko) et la range dans un compartiment Supabase **public** `documents` :
+  `documents/<id personne>/<source>-<identifiant>.webp`.
+- **Pas d'indexation** : balise `noindex` et `robots.txt` pour que Google et les autres
+  moteurs ne listent ni le site ni les images. Limite honnête : toute personne qui a le lien
+  voit tout, comme aujourd'hui pour le reste du site.
+- **Droits** : chaque image garde sa source, sa cote, sa licence et sa date de récupération,
+  affichées sous l'image. Gallica : usage non commercial libre en citant la source.
+  Wikimedia Commons : licences libres, crédit obligatoire. Archives départementales : les
+  conditions changent d'un département à l'autre ; si un service interdit la republication,
+  on garde le lien et la transcription, sans l'image.
+- **Place** : le plan gratuit de Supabase donne 1 Go de fichiers, soit plusieurs milliers
+  d'images à 150 Ko. On surveille la page « Usage ».
+
+### Une image représentative pour chaque personne
+
+Ordre de priorité des personnes : d'abord les lignées directes les plus proches (générations
+0 à 6, environ 190 personnes), puis les personnalités notables (trouvées par Wikidata,
+Léonore, la presse, les décorations), puis le reste.
+
+Pour chaque personne, la moissonneuse prend **la meilleure image disponible**, dans cet ordre :
+1. un portrait : photo de famille (`/photos`), Wikidata/Wikimedia Commons pour les notables,
+   Gallica (presse, photos d'agence), dossier Léonore ;
+2. l'acte qui la concerne, recadré, avec **sa signature** quand elle existe (étape D) ;
+3. son lieu : l'église de son baptême ou de son mariage, ou sa commune (Wikimedia Commons, cartes
+   postales anciennes de Gallica) ;
+4. son métier : une planche ancienne libre de droits (par exemple l'Encyclopédie de Diderot
+   sur Gallica) pour un tisserand, un laboureur, un meunier…
+
+La fiche montre l'image choisie avec une étiquette claire : « Portrait », « Signature »,
+« Son village », « Son métier ».
+
+### Geneanet
+
+Ses conditions d'utilisation encadrent l'usage des robots, et le site refuse les lectures
+automatiques (vérifié le 10 décembre 2026). Les photos qu'on y trouve appartiennent à ceux
+qui les ont déposées. Solution retenue : **recherche assistée**. Dans une discussion Claude,
+Claude ouvre les fiches Geneanet une par une dans le navigateur, comme une personne, en
+commençant par la liste prioritaire. Il note les photos trouvées et qui les a déposées.
+Roman choisit, puis l'import par adresse web (déjà présent sur le site) range l'image chez
+nous. Pour les photos de famille déposées par des cousins, on peut aussi leur écrire.
 
 ## 4. Les étapes, en petits objectifs
 
 Chaque étape a un objectif chiffré et un test. On ne passe à la suivante que si le test est bon.
 
 ### Étape A : les fondations (1 ou 2 soirées)
-1. Migration Supabase : nouvelle table `trouvailles` et nouveau compartiment privé `documents`
-   (rien de changé dans les tables existantes).
-2. Fonctions SQL protégées par code : `trouvailles_a_verifier`, `valider_trouvaille`,
-   `rejeter_trouvaille` (même modèle que `moderer_photo`).
-3. Page `/trouvailles` (comme `/photos/valider`) et images privées sur la fiche (code famille).
-4. **Test** : y mettre à la main l'image du registre matricule de Théophile Pennehouat et
-   vérifier toute la chaîne (stockage privé, validation, affichage avec le code).
+1. Migration Supabase : nouvelle table `trouvailles` et nouveau compartiment public
+   `documents` (rien de changé dans les tables existantes).
+2. Ajout automatique dans `persons.archives`, avec deux nouveaux champs par élément :
+   `img` (chemin de l'image) et `conf` (indice de confiance de 0 à 100).
+3. Fiche : image affichée directement, avec sa source et un badge de confiance (« sûr »,
+   « probable », « à vérifier ») ; bouton « Ce n'est pas la bonne personne » qui retire
+   l'élément (code admin), et `noindex` sur tout le site.
+4. **Test** : l'image du registre matricule de Théophile Pennehouat, rangée chez nous et
+   affichée sur sa fiche.
 
 ### Étape B : la moissonneuse et Gallica (presse, concours, Journal officiel)
 1. `scripts/moisson/` : un tronc commun (liste des personnes, score, écriture dans
    `trouvailles`, mémoire des recherches déjà faites pour ne pas les refaire) et un premier
    connecteur Gallica (API de recherche SRU + IIIF pour l'image de l'article).
-2. Workflow GitHub Actions `moisson.yml` : chaque nuit et à la demande.
+2. Workflow GitHub Actions `moisson.yml` : chaque nuit et à la demande. Gratuit et sans
+   limite de minutes pour un dépôt public (machines standard). Il tourne à côté des autres
+   actions, qui restent possibles (jusqu'à 20 en même temps sur le plan gratuit).
 3. **Test** : les 336 personnes de l'époque visée ; objectif au moins 8 trouvailles sur 10
    justes parmi les 20 premières validées. Sinon on resserre le score.
 
@@ -142,10 +203,11 @@ Un connecteur par source, dans cet ordre (du plus simple au plus difficile) :
 5. **Brevets d'invention** et **concours** : seulement si des noms ressortent de la presse.
 
 ### Étape D : l'état civil et les registres paroissiaux (lecture des écritures à la main)
-1. **Test de lecture d'abord** : 10 actes déjà connus (date et lieu dans l'arbre), lus par
-   Claude (image). Objectif : 9 sur 10 avec date, noms et parents justes. Comparer si besoin
-   avec Transkribus (modèles pour registres paroissiaux et état civil français, payant
-   au-delà d'un quota).
+1. **Décision de Roman : pas de clé API.** La lecture se fait par Claude, petit à petit,
+   dans les discussions de Roman ou Nils : « lis le lot suivant ». La moissonneuse prépare
+   les lots la nuit (images des pages déjà téléchargées et rangées, liste des actes à
+   trouver) ; Claude lit, écrit les faits et les ajoute. Test d'abord sur 10 actes déjà
+   connus : objectif 9 sur 10 avec date, noms et parents justes.
 2. Un connecteur par service d'archives, dans l'ordre des lieux : **Nord** (Tourcoing,
    Roubaix…), **Yvelines** (Conflans, Andrésy), Côtes-d'Armor, Belgique, puis le reste.
    Chaque site a sa visionneuse : il faut un petit module par site.
@@ -178,15 +240,19 @@ Un connecteur par source, dans cet ordre (du plus simple au plus difficile) :
 - **Pas d'automatisation sur Geneanet ni FamilySearch** (leurs conditions l'interdisent) :
   ils restent des liens de recherche sur la fiche.
 - Chaque fait garde son niveau de preuve : acte lu, base officielle, ou arbre en ligne.
+- Personnes peut-être vivantes (sans décès et nées après 1925, 3 aujourd'hui) : exclues de
+  la moissonneuse et sans image automatique.
 - Rien n'est supprimé automatiquement. Les migrations ne touchent pas les tables existantes
   sans prévenir.
 
-## 6. Questions à trancher avant l'étape A
+## 6. Décisions prises (Roman, 10 décembre 2026)
 
-1. **Textes tirés des archives** : restent publics comme aujourd'hui (seules les images sont
-   privées), ou réservés eux aussi à la famille ?
-2. **Lecture des écritures** : gratuite mais lente (Roman ou Nils lancent des lots dans leur
-   discussion Claude, avec le navigateur), ou automatique la nuit (clé API Claude payante,
-   rangée dans les secrets GitHub) ?
-3. **Ajout automatique** des trouvailles très sûres sans clic, oui ou non ?
-4. **Qui reçoit le code famille** : seulement Roman et Nils, ou toute la famille à Noël ?
+1. Textes tirés des archives : publics.
+2. Images : stockées chez nous, visibles directement, sans code ; lien partagé à la famille.
+3. Lecture des écritures : par Claude dans les discussions, petit à petit, sans clé API.
+4. Ajout automatique de tout, avec l'indice de confiance affiché.
+5. Moissonneuse sur GitHub Actions : d'accord si gratuite (c'est le cas pour un dépôt public).
+
+Reste à valider : les corrections de l'arbre proposées en section 1 (fusion du doublon
+Guillebert/Guillebeert de Courouble, séparation des deux Peronne Delecourt, mère de Péronne
+Facon inconnue).

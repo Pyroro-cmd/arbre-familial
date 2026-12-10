@@ -78,9 +78,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
   membres illimités).
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
-- Images d'archives (choix de Roman, 10 décembre 2026) : récupérées automatiquement autant que
-  possible et **jamais publiques** (stockage privé, affichage avec un code famille), car nous
-  en sommes responsables. Détails dans `docs/PLAN-ARCHIVES.md`.
+- Archives et images (choix de Roman, 10 décembre 2026, détails dans `docs/PLAN-ARCHIVES.md`) :
+  images récupérées automatiquement et stockées chez nous (compartiment public `documents`),
+  affichées directement sans code ni bouton, site en `noindex`, lien partagé à la famille
+  seulement ; textes publics ; tout est ajouté automatiquement avec un indice de confiance ;
+  lecture des actes par Claude dans les discussions, sans clé API ; moissonneuse sur GitHub
+  Actions (gratuit pour un dépôt public) ; pas d'automatisation sur Geneanet (recherche
+  assistée dans le navigateur, puis import par adresse web).
 - Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
   avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
@@ -184,18 +188,23 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Plan « archives et images » proposé dans `docs/PLAN-ARCHIVES.md` (étapes A à E :
-  fondations, moissonneuse GitHub Actions + Gallica, bases nationales, état civil lu par
-  Claude, dispenses). Rien codé. 4 questions à trancher avant l'étape A (section 6 du plan) :
-  textes publics ou privés, lecture gratuite ou clé API payante, ajout automatique des
-  trouvailles sûres, qui reçoit le code famille.
+- Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`, étapes A à E). Prochaine
+  étape : A (table `trouvailles`, compartiment `documents`, images et indice de confiance sur
+  la fiche, `noindex`). Rien codé.
+- En attente de l'accord de Roman : corrections de l'arbre (section 1 du plan) : fusion de
+  Guillebeert du Courouble (`fv_ducouroubl1510`) dans Guillebert de Courouble
+  (`fv_decouroubl1510`), séparation des deux Peronne Delecourt fusionnées par notre import
+  (`fv_delecourt1505`), mère de Péronne Facon (`fv_facon1535`) mise à inconnue.
 
 ## Pistes
 
-- Arbre : 3 couples où les époux apparaissent comme frère et sœur (probables erreurs :
-  Peronne Delecourt et Guillebeert du Courouble, Guillebert de Courouble et Péronne Facon,
-  Antoine Dillies et Marie Dupret) et un doublon possible de Pierre Delebecque (marié à deux
-  sœurs Delespaul). 15 couples apparentés au 4e degré ou moins : liste dans le plan.
+- Arbre : 3 couples « frère et sœur » vérifiés sur la source Favre (10 décembre 2026) : un
+  vient de notre import (deux Peronne Delecourt fusionnées), deux viennent de la source
+  (familles de deux arbres réunies : Péronne Facon ; Chrétienne Dubois, mère à 12 ans).
+  Dillies/Dupret : pas de correction sûre sans acte. Doublon possible de Pierre Delebecque
+  à vérifier à Roubaix. 15 couples apparentés au 4e degré ou moins : liste dans le plan.
+- Import des arbres Geneanet : il a fusionné deux personnes de même nom et mêmes dates
+  (Peronne Delecourt n° 1 et n° 3 chez Favre) ; d'autres fusions de ce genre sont possibles.
 - Registres matricules militaires (Archives des Côtes-d'Armor, `sallevirtuelle.cotesdarmor.fr`) :
   exploitables (parents, signalement, grades, citations, décorations). Le site n'est pas
   joignable depuis l'espace de travail de Claude (liste blanche réseau) : l'ouvrir dans le
@@ -213,6 +222,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : plan archives validé (images publiques non indexées sans code, textes
+  publics, ajout automatique avec indice de confiance, lecture par Claude sans clé API,
+  recherche assistée sur Geneanet, image représentative par personne) ; 3 couples
+  « frère et sœur » vérifiés sur la source, corrections proposées. Rien codé.
 - 2026-12-10, Roman : plan « archives et images » (`docs/PLAN-ARCHIVES.md`) d'après les
   étapes de Nils ; images d'archives privées décidées ; comptes sur l'arbre (1 571 actes
   datés et situés, 15 couples à dispense, 3 erreurs probables). Rien codé.
