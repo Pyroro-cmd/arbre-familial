@@ -1,0 +1,367 @@
+{
+ "_info": "Recherche assistée de portraits sur Geneanet (« Photos anciennes » puis arbre « madrier » d'Eric Lepoutre), 11 décembre 2026, Roman avec Claude. Déposé par la fonction deposer-document (galerie = table images ; document et fait = persons.archives). 17 personnes avec un portrait, plus le livre des lettres de Joseph Lepoutre et un fait (colonel).",
+ "depots": [
+  {
+   "person_id": "joseph_l",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/7c/62/1846201/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846201",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Joseph Lepoutre en uniforme d'officier",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet « Photos anciennes », 11 décembre 2026",
+    "verif": "mêmes dates et lieux (19 mars 1879 Roubaix, 18 avril 1947 La Roche-Guyon), épouse Émilie Bouchard"
+   }
+  },
+  {
+   "person_id": "joseph_l",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/37/25/1846200/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846200",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Joseph Lepoutre",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet « Photos anciennes », 11 décembre 2026",
+    "verif": "mêmes dates et lieux (19 mars 1879 Roubaix, 18 avril 1947 La Roche-Guyon), épouse Émilie Bouchard"
+   }
+  },
+  {
+   "person_id": "joseph_l",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/c3/4e/1846199/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846199",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Joseph Lepoutre",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet « Photos anciennes », 11 décembre 2026",
+    "verif": "mêmes dates et lieux (19 mars 1879 Roubaix, 18 avril 1947 La Roche-Guyon), épouse Émilie Bouchard"
+   }
+  },
+  {
+   "person_id": "joseph_l",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a3/b9/1846223/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-livre-lettres-1846223",
+   "element": {
+    "k": "document",
+    "t": "Livre « Lettres de Joseph Lepoutre à Émilie son épouse » : guerre de 1914-1918, Balkans 1919-1920, 1939 ; sa photo en uniforme est en couverture.",
+    "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+    "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet « Photos anciennes », 11 décembre 2026",
+    "verif": "mêmes dates et lieux (19 mars 1879 Roubaix, 18 avril 1947 La Roche-Guyon), épouse Émilie Bouchard"
+   }
+  },
+  {
+   "person_id": "joseph_l",
+   "conf": 70,
+   "element": {
+    "k": "fait",
+    "t": "Colonel ; a participé à la Grande Guerre (d'après l'arbre d'Eric Lepoutre, qui donne les mêmes dates et la même épouse).",
+    "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+    "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet « Photos anciennes », 11 décembre 2026",
+    "verif": "mêmes dates et lieux (19 mars 1879 Roubaix, 18 avril 1947 La Roche-Guyon), épouse Émilie Bouchard"
+   }
+  },
+  {
+   "person_id": "william",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/eb/64/5397066/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-5397066",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de William van Hille",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=van+hille&p=william+jules+clement"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "piat_rm",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/f4/5d/5397090/medium.jpg",
+   "conf": 80,
+   "nom": "geneanet-portrait-5397090",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Rose-Marie Piat",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=piat&p=rose+marie"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": "L'arbre madrier donne une naissance le 11 août 1870 (notre fiche : 31 août)."
+   }
+  },
+  {
+   "person_id": "crj",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/7f/f0/5397067/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-5397067",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Charles Robert van Hille",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=van+hille&p=charles+robert"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "renynghe_je",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/f8/05/5397084/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-5397084",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Justa Élise van Renynghe",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=van+renynghe+de+voxvrie&p=justa+elisa"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "pf1851",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/ad/f1/36717852/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-36717852",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Pierre-François Lepoutre",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=pierre+francois"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "wibaux_j",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a5/99/1846198/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846198",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Jeanne Wibaux",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=wibaux&p=jeanne+theodosie+florentine+marie+joseph"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "fba",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a3/e5/36717671/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-36717671",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de François-Benjamin-Adolphe Lepoutre",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=francois+benjamin+adolphe"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "parent_jp",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/36/c3/36717698/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-36717698",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Justine Pauline Parent",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=parent&p=justine+pauline"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "wibaux_b",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/57/eb/1846162/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846162",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Bonami Désiré Wibaux",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=wibaux&p=bonami+desire"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier",
+    "note": ""
+   }
+  },
+  {
+   "person_id": "emilie_b",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/84/39/1846161/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846161",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Émilie Bouchard",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=bouchard&p=emilie"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "julien",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/80/d4/50696985/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-50696985",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Julien Bouchard",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=bouchard&p=julien"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "clara",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a4/dc/1846171/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846171",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Clara Cuginaud",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=cuginaud&p=marguerite+jeanne+clara"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "bernard",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a3/53/1846186/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846186",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Bernard Bouchard",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=bouchard&p=bernard"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "morelot_t",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/58/26/1846178/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846178",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Théodorine Morelot",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=morelot&p=theodorine"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "cuginaud_nj",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/a2/1f/1846154/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846154",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Nicolas Jules Cuginaud",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=cuginaud&p=nicolas+jules"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  },
+  {
+   "person_id": "emilie_gd",
+   "image_url": "https://gw.geneanet.org/public/img/media/deposits/8d/09/1846155/medium.jpg",
+   "conf": 85,
+   "nom": "geneanet-portrait-1846155",
+   "galerie": {
+    "kind": "portrait",
+    "legende": "Portrait de Émilie Gautier-Dagoty",
+    "source": "Geneanet",
+    "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+    "url": "https://gw.geneanet.org/madrier?lang=fr&n=dagoty&p=marguerite+louise+emilie+elisabeth"
+   },
+   "details": {
+    "trouve_par": "Claude, recherche assistée Geneanet, 11 décembre 2026",
+    "verif": "nom et années identiques dans l'arbre madrier"
+   }
+  }
+ ]
+}

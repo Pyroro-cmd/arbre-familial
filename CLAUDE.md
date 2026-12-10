@@ -253,8 +253,25 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   arbres de cousins avec photos, filtre « Documents avec image », presse, faire-part ;
   Gallica ; MémorialGenWeb). Essai : Geneanet trouve pour Gabriel Joseph Certain un faire-part
   de décès (Bibliothèque généalogique, Versailles, conjoint Thérèse Rabourdin), pas encore de
-  photo. Le navigateur n'est pas connecté à Geneanet (cookies refusés). Proposé à Roman : ne
-  plus mettre un lieu en photo de profil (seulement dans la galerie) ; en attente.
+  photo. Roman préfère garder le lieu en photo de profil faute de mieux, jusqu'à ce qu'un
+  portrait le remplace (11 décembre 2026).
+- Portraits trouvés le 11 décembre 2026 (recherche assistée, compte Geneanet de Roman connecté
+  dans le navigateur de l'appli) : **17 ancêtres directs** ont un vrai portrait dans leur
+  galerie (Joseph Lepoutre et ses parents et grands-parents Lepoutre, Wibaux, Parent ; William
+  van Hille, Rose-Marie Piat, Charles Robert van Hille, Justa Élise van Renynghe ; Émilie
+  Bouchard, ses parents Julien Bouchard et Clara Cuginaud, ses grands-parents Bernard Bouchard,
+  Théodorine Morelot, Nicolas Jules Cuginaud, Émilie Gautier-Dagoty). Presque tout vient de
+  l'arbre Geneanet « madrier » d'Eric Lepoutre (cousin), à parcourir encore. Joseph Lepoutre :
+  livre « Lettres de Joseph Lepoutre à Émilie son épouse » (couverture) et « colonel ».
+  Trace : `scripts/archives/2026-12-11-portraits-geneanet.json`.
+- Méthode qui marche : Geneanet « Photos anciennes »
+  (`https://www.geneanet.org/photos-anciennes/search/?go=1&nom=…&prenom=…`), vérifier nom,
+  dates et conjoint, puis la fiche de l'arbre (les photos des parents y sont aussi, avec leur
+  nom). Image publique la plus grande : `…/deposits/xx/yy/<n°>/medium.jpg` (230 px de haut).
+  Dépôt : fonction `deposer-document` avec `galerie: { kind: 'portrait', … }` (sans élément).
+  Pas de lecture scriptée des pages Geneanet (refusée) : navigation normale seulement.
+- MémorialGenWeb : Roman a un compte, mais le site demande un contrôle anti-robot (« Entrer le
+  nombre ci-dessus ») : Roman doit le remplir lui-même dans le navigateur avant la recherche.
 - Sources à brancher ensuite : églises (baptême, mariage), métiers (planches anciennes),
   Léonore, Mémoire des hommes, et dans les discussions avec le navigateur : Gallica et
   Geneanet (Claude choisit les photos).
@@ -285,6 +302,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-11, Roman : lieux gardés en photo de profil faute de mieux (choix de Roman) ; 17
+  portraits d'ancêtres directs trouvés sur Geneanet (arbre « madrier ») et déposés dans les
+  galeries ; livre des lettres de Joseph Lepoutre ; `deposer-document` accepte la galerie.
 - 2026-12-11, Roman : question des portraits étudiée (189 personnes photographiables, dont 97
   en lignée directe ; recherche assistée Geneanet/Gallica, essai sur Gabriel Certain) ;
   proposition de retirer les lieux de la photo de profil, en attente.

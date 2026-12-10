@@ -1,7 +1,8 @@
 // Fonction Supabase « deposer-document » : reçoit une image d'archive (déjà réduite, en base64,
 // ou une adresse web qu'elle télécharge elle-même) et un élément « Archives et faits ». Elle
 // range l'image dans le compartiment public « documents », ajoute l'élément à la fiche (avec
-// son indice de confiance) et le note dans « trouvailles ». Protégée par un jeton (en-tête
+// son indice de confiance) et le note dans « trouvailles ». Avec « galerie » ({ kind, legende,
+// licence, url }) et sans élément, l'image va seulement dans la galerie (table « images »). Protégée par un jeton (en-tête
 // x-jeton) dont seul le haché est gardé, dans admin_config (clé « depot », fonction depot_ok).
 // La clé serveur SUPABASE_SERVICE_ROLE_KEY est fournie par Supabase et ne sort jamais d'ici.
 import { createClient } from 'npm:@supabase/supabase-js@2';
@@ -23,7 +24,9 @@ Deno.serve(async (req) => {
   const pid = String(b.person_id || '');
   const el = b.element || {};
   if (!/^[\w-]{1,80}$/.test(pid)) return json({ error: 'Personne inconnue' }, 400);
-  if (!KINDS.includes(el.k) || !el.t || !el.s) return json({ error: 'Élément incomplet (k, t, s)' }, 400);
+  const gal = b.galerie || null;
+  if (!gal && (!KINDS.includes(el.k) || !el.t || !el.s)) return json({ error: 'Élément incomplet (k, t, s)' }, 400);
+  if (gal && !['photo', 'portrait', 'document', 'signature', 'lieu', 'metier'].includes(gal.kind)) return json({ error: 'Sorte d\'image inconnue' }, 400);
   const conf = Math.max(0, Math.min(100, Math.round(Number(b.conf ?? 50))));
 
   const { data: person, error: e1 } = await sb.from('persons').select('id, archives').eq('id', pid).maybeSingle();
@@ -53,6 +56,21 @@ Deno.serve(async (req) => {
     path = `${pid}/${nom}`;
     const up = await sb.storage.from('documents').upload(path, bytes, { contentType: type, upsert: true });
     if (up.error) return json({ error: up.error.message }, 500);
+  }
+
+  // 2 bis. galerie seule
+  if (gal) {
+    if (!path) return json({ error: 'Image manquante' }, 400);
+    const { error: eg } = await sb.from('images').upsert({
+      person_id: pid, path, kind: gal.kind, legende: gal.legende || null, source: gal.source || 'Geneanet',
+      licence: gal.licence || null, url: gal.url || null, conf, details: b.details || {},
+    }, { onConflict: 'person_id,path' });
+    if (eg) return json({ error: eg.message }, 500);
+    await sb.from('trouvailles').insert({
+      person_id: pid, source: gal.source || 'Geneanet', kind: gal.kind, titre: b.titre || null,
+      texte: gal.legende || null, url: gal.url || null, img: path, conf, details: b.details || {},
+    });
+    if (!el.k) return json({ ok: true, path, galerie: true });
   }
 
   // 2. élément sur la fiche : on complète celui qui a le même lien si demandé, sinon on ajoute
