@@ -86,9 +86,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   images récupérées automatiquement et stockées chez nous (compartiment public `documents`),
   affichées directement sans code ni bouton, site en `noindex`, lien partagé à la famille
   seulement ; textes publics ; tout est ajouté automatiquement avec un indice de confiance ;
-  lecture des actes par Claude dans les discussions, sans clé API ; moissonneuse sur GitHub
-  Actions (gratuit pour un dépôt public) ; pas d'automatisation sur Geneanet (recherche
+  lecture des actes par Claude dans les discussions, sans clé API ; moissonneuse dans Supabase
+  (fonction + tâche programmée chaque nuit, choix de Roman du 10 décembre 2026) ; pas d'automatisation sur Geneanet (recherche
   assistée dans le navigateur, puis import par adresse web).
+- Images des personnes (choix de Roman, 10 décembre 2026) : but = une ou plusieurs images par
+  personne, dont une montrée directement en photo de profil, et une galerie dans la fiche.
+  Ordre : lignée directe la plus proche d'abord (parents, grands-parents…), puis personnes
+  avec des faits marquants, puis les autres.
 - Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
   avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
@@ -215,11 +219,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
-- Moissonneuse : GitHub refuse l'écriture des secrets d'action depuis l'espace de travail de
-  Claude (HTTP 403). Deux voies : (1) Roman crée le secret GitHub `DEPOT_JETON` à la main, mais
-  il faut alors un nouveau jeton qu'il connaît (le haché se remplace par SQL) ; (2) faire
-  tourner la moissonneuse dans Supabase (fonction + `pg_cron`, gratuit), sans secret à
-  transmettre. Voie 2 conseillée, à décider.
+- Étape B (choix de Roman : moissonneuse dans Supabase) : table `images` (galerie par
+  personne : chemin, sorte portrait/document/signature/lieu/métier, source, licence,
+  confiance), photo de profil choisie automatiquement, galerie sur la fiche, file d'attente
+  par priorité (186 personnes de la lignée directe jusqu'à la génération 6, puis environ 210
+  avec des faits marquants, puis les autres), fonction de nuit + `pg_cron`. Rien codé.
+  Les images d'un même lieu (église, village) sont rangées une seule fois et partagées.
 
 ## Pistes
 
@@ -247,6 +252,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : moissonneuse dans Supabase décidée ; objectif précisé (photo de profil
+  + galerie par personne, ordre lignée directe proche, faits marquants, autres) ; plan B
+  détaillé dans `docs/PLAN-ARCHIVES.md`. Rien codé.
 - 2026-12-10, Roman : étape A appliquée dans Supabase (migrations `documents_et_trouvailles`
   et `jeton_depot`, fonction `deposer-document` déployée) ; image du registre matricule de
   Théophile Pennehouat affichée sur sa fiche avec le badge « sûr ».

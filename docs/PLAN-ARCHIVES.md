@@ -187,15 +187,39 @@ Paris (`x-region: eu-west-3`), sinon le site des Côtes-d'Armor ne répond pas. 
 GitHub ne peuvent pas être écrits depuis l'espace de travail de Claude : la moissonneuse
 pourra tourner dans Supabase (fonction + `pg_cron`) plutôt que sur GitHub Actions.
 
-### Étape B : la moissonneuse et Gallica (presse, concours, Journal officiel)
-1. `scripts/moisson/` : un tronc commun (liste des personnes, score, écriture dans
-   `trouvailles`, mémoire des recherches déjà faites pour ne pas les refaire) et un premier
-   connecteur Gallica (API de recherche SRU + IIIF pour l'image de l'article).
-2. Workflow GitHub Actions `moisson.yml` : chaque nuit et à la demande. Gratuit et sans
-   limite de minutes pour un dépôt public (machines standard). Il tourne à côté des autres
-   actions, qui restent possibles (jusqu'à 20 en même temps sur le plan gratuit).
-3. **Test** : les 336 personnes de l'époque visée ; objectif au moins 8 trouvailles sur 10
-   justes parmi les 20 premières validées. Sinon on resserre le score.
+### Étape B : la moissonneuse d'images (dans Supabase) et la galerie
+
+Choix de Roman (10 décembre 2026) : la moissonneuse tourne dans Supabase (fonction + tâche
+programmée `pg_cron`), gratuite, sans mot de passe à transmettre. But : une ou plusieurs
+images par personne, une en **photo de profil**, toutes dans une **galerie** sur la fiche.
+
+1. **Table `images`** : une ligne par image (personne, chemin dans `documents`, sorte :
+   portrait, document, signature, lieu ou métier ; source, licence, lien d'origine,
+   confiance). Une image de lieu (église de Tourcoing…) est rangée une fois et reliée à
+   toutes les personnes nées ou mariées là.
+2. **Photo de profil choisie toute seule**, dans cet ordre : photo de famille validée,
+   portrait trouvé (le plus sûr), document qui la nomme (avec signature si possible), son
+   village ou son église, son métier. Une étiquette dit ce que c'est (« Portrait »,
+   « Son village »…). Personne ne doit rester sans image.
+3. **Galerie sur la fiche** : vignettes sous la photo de profil, clic = grande image avec
+   source et badge de confiance, et « Ce n'est pas la bonne personne ? ».
+4. **File d'attente** : d'abord la lignée directe la plus proche (parents, grands-parents,
+   arrière-grands-parents… : 186 personnes jusqu'à la génération 6), puis les personnes avec
+   des faits marquants (archives, décorations, anecdotes, récits : environ 210), puis les
+   autres, génération par génération.
+5. **Chaque nuit** : la tâche lance la fonction par petits lots (10 personnes, quelques
+   minutes d'écart, de 1 h à 6 h, depuis Paris). Pour chaque personne : Wikidata et
+   Wikimedia Commons (portraits des notables, églises et villages), Gallica (presse,
+   photos d'agence, cartes postales, planches de métiers), puis les autres bases de
+   l'étape C. Les images sont demandées déjà réduites (IIIF de Gallica, vignettes de
+   Wikimedia) : environ 150 à 300 Ko chacune, 4 images au plus par personne.
+6. **Test** : les 28 personnes les plus proches (générations 0 à 3) d'abord ; on regarde le
+   résultat ensemble avant de lancer tout l'arbre.
+
+Limite honnête : la photographie date de 1839. Pour les ancêtres d'avant 1850 environ (la
+grande majorité de l'arbre), il n'existe pas de portrait : leur image sera un acte, leur
+village ou leur métier. Les vraies photos des générations proches viendront surtout de la
+famille (`/photos`) et de la recherche assistée sur Geneanet par Claude.
 
 ### Étape C : les autres bases nationales
 Un connecteur par source, dans cet ordre (du plus simple au plus difficile) :
