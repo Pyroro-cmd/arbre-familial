@@ -34,6 +34,67 @@ function docUrl(img) {
   return /^https?:/.test(img) ? img : DOCS + img.split('/').map(encodeURIComponent).join('/');
 }
 
+// Galerie : toutes les images d'une personne (photo validée, images trouvées, documents
+// d'archives), rangées de la meilleure à la moins bonne. La première sert de photo de profil.
+const KIND_LABEL = { photo: 'Photo', portrait: 'Portrait', document: 'Document', signature: 'Signature', lieu: 'Son lieu', metier: 'Son métier' };
+function galerie(p) {
+  const out = [];
+  if (p.photo) out.push({ key: 'photo', k: 'photo', src: p.photo, t: 'Photo de famille', conf: 100 });
+  for (const im of p.imgs || []) out.push({ key: 'i' + im.id, id: im.id, k: im.k, src: docUrl(im.path), t: im.t, s: im.s, l: im.l, u: im.u, conf: im.conf });
+  (p.arc || []).forEach((a, pos) => {
+    if (a.img) out.push({ key: 'a' + pos, pos, k: 'document', src: docUrl(a.img), t: a.t, s: a.s, u: a.u, conf: a.conf ?? 80, arcText: a.t });
+  });
+  const rang = (x) => ({ photo: 0, portrait: x.conf >= 50 ? 1 : 3.5, document: 2, signature: 2, lieu: 3, metier: 4 }[x.k] ?? 5);
+  return out.sort((a, b) => rang(a) - rang(b) || b.conf - a.conf);
+}
+
+// Grande image avec sa légende, sa source, sa licence et son badge.
+function Visionneuse({ im, id, onClose, onRemoved }) {
+  return (
+    <div className="modal visionneuse" role="dialog" aria-label="Image" onClick={onClose}>
+      <figure className="modal-card" onClick={(e) => e.stopPropagation()}>
+        <button className="close" onClick={onClose} aria-label="Fermer l'image">×</button>
+        <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
+        <figcaption>
+          <strong>{KIND_LABEL[im.k]}</strong>{im.t ? ` : ${im.t}` : ''}
+          {im.k !== 'photo' && <Confiance conf={im.conf} />}
+          {(im.s || im.l) && (
+            <small className="credit">
+              {im.u ? <a href={im.u} target="_blank" rel="noreferrer">{im.s || 'Source'}</a> : im.s}
+              {im.l ? ` (${im.l})` : ''}
+            </small>
+          )}
+          {im.id != null && <RetirerImage imageId={im.id} onDone={onRemoved} />}
+          {im.pos != null && <Retirer id={id} pos={im.pos} texte={im.arcText} onDone={onRemoved} />}
+        </figcaption>
+      </figure>
+    </div>
+  );
+}
+
+function RetirerImage({ imageId, onDone }) {
+  const [open, setOpen] = useState(false);
+  const [code, setCode] = useState('');
+  const [state, setState] = useState('');
+  if (!open) return <button className="linkbtn retirer" onClick={() => setOpen(true)}>Ce n'est pas la bonne personne ?</button>;
+  const go = async (ev) => {
+    ev.preventDefault();
+    if (!supabase) return;
+    setState('…');
+    const { error } = await supabase.rpc('retirer_image', { code: code.trim(), image_id: imageId });
+    if (error) setState(error.message.includes('Code') ? 'Code incorrect.' : 'Échec : ' + error.message);
+    else onDone();
+  };
+  return (
+    <form className="retirer-form" onSubmit={go}>
+      <input type="password" placeholder="Code de l'administrateur" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="current-password" />
+      <button type="submit">Retirer</button>
+      <button type="button" className="linkbtn" onClick={() => setOpen(false)}>Annuler</button>
+      {state && <small>{state}</small>}
+    </form>
+  );
+}
+
 // Indice de confiance d'un élément ajouté automatiquement (0 à 100).
 function Confiance({ conf }) {
   const [cls, label] = conf >= 80 ? ['sur', 'sûr'] : conf >= 50 ? ['probable', 'probable'] : ['averifier', 'à vérifier'];
@@ -83,11 +144,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [photoSent, setPhotoSent] = useState(false);
   const [corr, setCorr] = useState([]);
   const [gone, setGone] = useState([]);
+  const [goneImg, setGoneImg] = useState([]);
+  const [vue, setVue] = useState(null);
   useEffect(() => {
     setForm(false);
     setPhotoForm(false);
     setPhotoSent(false);
     setCorr([]);
+    setVue(null);
     if (!supabase || !id) return;
     supabase.from('corrections').select('id,kind,message,author,created_at,status').eq('person_id', id).order('created_at', { ascending: false })
       .then(({ data }) => setCorr(data || []));
@@ -100,15 +164,19 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const notices = (model.noticesBy[id] || []).map((i) => [i, model.raw.notices[i]]);
   const hasPlaces = model.raw.geo.ev.some((e) => e.ids.includes(id));
   const initials = p.n.split(' ').filter((w) => /^[A-ZÉÈÀ]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
+  const gal = galerie(p).filter((im) => !goneImg.includes(im.key) && !(im.pos != null && gone.includes(im.pos)));
+  const profil = gal[0];
 
   return (
     <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
       <button className="close" onClick={onClose} aria-label="Fermer la fiche">×</button>
       <div className="fiche-head">
-        {p.photo ? (
-          <div className="portrait" style={{ '--b': br ? br.c : '#8D99AB' }}>
-            <img src={p.photo} alt={`Portrait de ${p.n}`} />
-          </div>
+        {profil ? (
+          <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setVue(profil)}
+            title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
+            <img src={profil.src} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
+            {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
+          </button>
         ) : (
           <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
             <span>{initials}<small>+ photo</small></span>
@@ -125,6 +193,17 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {fam && <span className="tag" style={{ '--b': fam.c }}>Famille {fam.nom}</span>}
         {!inWheel && <span className="tag mute">Hors de la roue</span>}
       </div>
+
+      {gal.length > 0 && (
+        <section className="galerie" aria-label="Images">
+          {gal.map((im) => (
+            <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${KIND_LABEL[im.k]}${im.t ? ' : ' + im.t : ''}`}>
+              <img src={im.src} alt={im.t || KIND_LABEL[im.k]} loading="lazy" />
+              <span>{KIND_LABEL[im.k]}</span>
+            </button>
+          ))}
+        </section>
+      )}
 
       {p.an && (
         <div className="asavoir">
@@ -234,6 +313,10 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
             ))}
           </ul>
         </section>
+      )}
+      {vue && (
+        <Visionneuse im={vue} id={id} onClose={() => setVue(null)}
+          onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} />
       )}
       {photoForm && <PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} />}
       {form && <CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} />}

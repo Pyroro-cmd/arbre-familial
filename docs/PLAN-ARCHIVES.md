@@ -214,7 +214,13 @@ images par personne, une en **photo de profil**, toutes dans une **galerie** sur
    l'étape C. Les images sont demandées déjà réduites (IIIF de Gallica, vignettes de
    Wikimedia) : environ 150 à 300 Ko chacune, 4 images au plus par personne.
 6. **Test** : les 28 personnes les plus proches (générations 0 à 3) d'abord ; on regarde le
-   résultat ensemble avant de lancer tout l'arbre.
+   résultat ensemble avant de lancer tout l'arbre. **Fait le 11 décembre 2026** : 23 personnes
+   (les 5 autres sont peut-être vivantes), 23 avec une image de lieu, aucun portrait trouvé.
+   La tâche de nuit continue sur la lignée directe jusqu'à la génération 6.
+
+Constats de l'étape B : Gallica refuse aussi les serveurs de Supabase (403) : Gallica se
+fait dans les discussions, avec le navigateur. Wikidata n'a pas de portrait pour la famille :
+les vrais portraits viendront de la famille, de Geneanet (recherche assistée) et de Gallica.
 
 Limite honnête : la photographie date de 1839. Pour les ancêtres d'avant 1850 environ (la
 grande majorité de l'arbre), il n'existe pas de portrait : leur image sera un acte, leur

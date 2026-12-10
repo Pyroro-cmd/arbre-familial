@@ -133,6 +133,19 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Stockage : `portraits`, `propositions` et `documents` (publics ; `documents` = images
   d'archives, 5 Mo au plus par fichier).
 - Table `trouvailles` (lecture publique) : journal de ce qui est déposé ou retiré.
+- Table `images` (lecture publique) : galerie par personne (`path` dans `documents`, `kind`
+  photo/portrait/document/signature/lieu/metier, `legende`, `source`, `licence`, `url`,
+  `conf`). Une image de lieu est rangée une fois (`documents/lieux/<commune>.jpg`) et reliée à
+  chaque personne. Table `moisson_etat` : personnes déjà passées (pour ne pas les refaire).
+- Fonction Supabase `moissonneuse` (sans JWT, `x-jeton`) : prend les suivants de
+  `moisson_suivants(n, gen_max)` (lignée directe jusqu'à la génération 6, puis faits
+  marquants, puis les autres ; vivants probables exclus), cherche portrait Wikidata et image
+  du lieu de naissance et de décès (Wikidata par coordonnées de `places`, fichier Commons
+  réduit à 1000 px), range et remplit `images`. Gallica coupé (`GALLICA = false`) : Gallica
+  répond 403 aux serveurs de Supabase comme à l'espace de travail de Claude.
+- Tâche `moissonneuse-nuit` (pg_cron + pg_net) : jeton « moisson » tiré dans la base, gardé
+  dans le coffre Vault (`moisson_jeton`) et haché dans `admin_config` ; `depot_ok` accepte
+  « depot » ou « moisson ». Réponses des appels : `net._http_response`.
 - Fonction Supabase `deposer-document` (Edge Function, sans JWT) : dépose une image (base64
   ou adresse web qu'elle télécharge) et l'élément « Archives et faits » avec son indice de
   confiance. Protégée par l'en-tête `x-jeton`, vérifié par `depot_ok(jeton)` contre le haché
@@ -142,7 +155,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (`update admin_config set hash = crypt('<nouveau>', gen_salt('bf')) where key = 'depot'`).
 - Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
   `retirer_photo(code, personne)`, `admin_ok(code)`, `retirer_archive(code, personne, rang,
-  texte)`, `depot_ok(jeton)` (réservée au serveur) ; déclencheur `photo_validee`.
+  texte)`, `retirer_image(code, image_id)`, `depot_ok(jeton)` et `moisson_suivants(n, gen_max)`
+  (réservées au serveur) ; déclencheur `photo_validee`.
 - Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
   `photo_proposals`, `persons_archives`, `moderation_photos_par_code` (lisibles avec
   `list_migrations`). Les suivantes sont copiées dans `supabase/migrations/`.
@@ -206,6 +220,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `fv_decouroubl0` supprimés), Peronne Delecourt avec un seul mari (son cousin germain),
   Péronne Facon de mère inconnue. 2 901 personnes, aucun lien cassé. Trace et fiches d'avant :
   `scripts/archives/2026-12-10-corrections-courouble*`.
+- Fiche, photo de profil et galerie : toutes les images de la personne (photo de famille
+  validée, table `images`, documents d'archives avec image) sont rangées de la meilleure à la
+  moins bonne (photo, portrait sûr, document, lieu, métier ; puis confiance). La première est
+  la photo de profil (avec une étiquette « Son lieu », « Document »… si ce n'est pas un
+  portrait), toutes sont en vignettes sous l'en-tête ; clic = grande image avec légende,
+  source, licence, badge de confiance et retrait par code (`retirer_image`).
 - Fiche, « Archives et faits » : un élément peut porter `img` (image du compartiment
   `documents`, affichée directement, clic = pleine taille) et `conf` (badge « sûr » 80+,
   « probable » 50-79, « à vérifier » sinon). Lien « Ce n'est pas la bonne personne ? » : retrait
@@ -219,12 +239,17 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
-- Étape B (choix de Roman : moissonneuse dans Supabase) : table `images` (galerie par
-  personne : chemin, sorte portrait/document/signature/lieu/métier, source, licence,
-  confiance), photo de profil choisie automatiquement, galerie sur la fiche, file d'attente
-  par priorité (186 personnes de la lignée directe jusqu'à la génération 6, puis environ 210
-  avec des faits marquants, puis les autres), fonction de nuit + `pg_cron`. Rien codé.
-  Les images d'un même lieu (église, village) sont rangées une seule fois et partagées.
+- Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
+  dans Supabase (fonction `moissonneuse` + tâche `moissonneuse-nuit`, toutes les 6 min de 1 h à
+  6 h, 6 personnes par passage). **Limitée à la lignée directe jusqu'à la génération 6**
+  (`gen_max: 6`) tant que Roman n'a pas regardé le résultat ; pour tout l'arbre, enlever
+  `gen_max` de la tâche (`cron.alter_job` ou nouvelle migration).
+- Essai fait sur les 23 personnes vivantes exclues des générations 0 à 3 : 23 sur 23 ont au
+  moins une image de lieu (Wikimedia, licence et auteur notés), aucun portrait Wikidata (normal
+  pour une famille). 25 fichiers, 8,9 Mo (environ 360 Ko par image).
+- Sources à brancher ensuite : églises (baptême, mariage), métiers (planches anciennes),
+  Léonore, Mémoire des hommes, et dans les discussions avec le navigateur : Gallica et
+  Geneanet (Claude choisit les photos).
 
 ## Pistes
 
@@ -252,6 +277,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-11, Roman : étape B lancée : table `images`, galerie et photo de profil sur la
+  fiche, moissonneuse Supabase (portrait Wikidata, image du lieu de naissance et de décès),
+  tâche de nuit limitée à la lignée directe jusqu'à la génération 6 ; essai sur les 23
+  personnes des générations 0 à 3 (23 avec une image de lieu, aucun portrait).
 - 2026-12-10, Roman : moissonneuse dans Supabase décidée ; objectif précisé (photo de profil
   + galerie par personne, ordre lignée directe proche, faits marquants, autres) ; plan B
   détaillé dans `docs/PLAN-ARCHIVES.md`. Rien codé.

@@ -22,21 +22,26 @@ export async function GET() {
   if (!url || !key) return Response.json({ error: 'Supabase non configuré' }, { status: 503 });
   const sb = createClient(url, key, { auth: { persistSession: false } });
   try {
-    const [persons, places, events, moves, notices, assets] = await Promise.all([
+    const [persons, places, events, moves, notices, assets, images] = await Promise.all([
       all(sb, 'persons', '*', 'id'),
       all(sb, 'places', '*', 'name'),
       all(sb, 'events', '*', 'id'),
       all(sb, 'moves', '*', 'id'),
       all(sb, 'notices', 'ord,data', 'ord'),
       all(sb, 'site_assets', 'key,value', 'key'),
+      all(sb, 'images', 'id,person_id,path,kind,legende,source,licence,url,conf', 'id').catch(() => []),
     ]);
+    // galerie d'images par personne (table « images », remplie par la moissonneuse)
+    const imgs = {};
+    for (const im of images) (imgs[im.person_id] = imgs[im.person_id] || []).push(
+      { id: im.id, path: im.path, k: im.kind, t: im.legende || '', s: im.source, l: im.licence || '', u: im.url || '', conf: im.conf });
     const people = {};
     for (const r of persons) {
       people[r.id] = {
         n: r.name, b: r.birth || '', d: r.death || '', note: r.note || '', sp: r.spouse_text || '',
         spl: r.spouses || [], par: r.parents || [], ch: r.children || [], sib: r.siblings || [],
         unc: r.uncertain || '', src: r.sources || [], line: r.line, gen: r.gen, direct: r.direct, an: r.anecdote || '',
-        imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null, arc: r.archives || [],
+        imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null, arc: r.archives || [], imgs: imgs[r.id] || [],
       };
     }
     const A = Object.fromEntries(assets.map((a) => [a.key, a.value]));

@@ -51,6 +51,11 @@ Dépôt automatique : action GitHub « Déposer un document » (`.github/workflo
 qui télécharge et réduit l'image, puis appelle la fonction Supabase `deposer-document`.
 Le site n'est pas indexé par les moteurs de recherche (`robots.txt` et balise `noindex`).
 
+Photo de profil et galerie : la fiche montre en rond la meilleure image de la personne (photo
+de famille, sinon portrait, document, son lieu…) et toutes ses images en vignettes ; un clic
+ouvre la grande image avec sa source et sa licence. Les images viennent de la table `images`,
+remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions/moissonneuse`).
+
 
 ## Photos : envoi et validation depuis le site
 
