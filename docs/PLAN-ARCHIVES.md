@@ -179,7 +179,13 @@ Chaque étape a un objectif chiffré et un test. On ne passe à la suivante que 
    « probable », « à vérifier ») ; bouton « Ce n'est pas la bonne personne » qui retire
    l'élément (code admin), et `noindex` sur tout le site.
 4. **Test** : l'image du registre matricule de Théophile Pennehouat, rangée chez nous et
-   affichée sur sa fiche.
+   affichée sur sa fiche. **Fait le 10 décembre 2026.**
+
+Constats de l'étape A : une page de registre fait environ 1 Mo sans réduction (1 Go = environ
+1 000 pages) : il faudra réduire les images (WebP) avant de les ranger. Les envois partent de
+Paris (`x-region: eu-west-3`), sinon le site des Côtes-d'Armor ne répond pas. Les secrets
+GitHub ne peuvent pas être écrits depuis l'espace de travail de Claude : la moissonneuse
+pourra tourner dans Supabase (fonction + `pg_cron`) plutôt que sur GitHub Actions.
 
 ### Étape B : la moissonneuse et Gallica (presse, concours, Journal officiel)
 1. `scripts/moisson/` : un tronc commun (liste des personnes, score, écriture dans

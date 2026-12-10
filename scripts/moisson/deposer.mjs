@@ -20,7 +20,8 @@ if (d.image_url) {
 
 const r = await fetch(DEPOT_URL, {
   method: 'POST',
-  headers: { 'Content-Type': 'application/json', 'x-jeton': DEPOT_JETON },
+  // x-region : la fonction tourne à Paris ; depuis les États-Unis, certains sites d'archives ne répondent pas.
+  headers: { 'Content-Type': 'application/json', 'x-jeton': DEPOT_JETON, 'x-region': 'eu-west-3' },
   body: JSON.stringify({ ...d, image_b64, type: 'image/webp' }),
 });
 const out = await r.text();

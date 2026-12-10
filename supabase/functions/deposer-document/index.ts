@@ -1,9 +1,9 @@
-// Fonction Supabase « deposer-document » : reçoit une image d'archive déjà réduite (WebP, en
-// base64) et un élément « Archives et faits », range l'image dans le compartiment public
-// « documents », ajoute l'élément à la fiche (avec son indice de confiance) et le note dans
-// « trouvailles ». Appelée par la moissonneuse (GitHub Actions). Protégée par le jeton
-// DEPOT_JETON (secret de la fonction et secret GitHub, jamais dans le dépôt). La clé serveur
-// SUPABASE_SERVICE_ROLE_KEY est fournie par Supabase et ne sort jamais d'ici.
+// Fonction Supabase « deposer-document » : reçoit une image d'archive (déjà réduite, en base64,
+// ou une adresse web qu'elle télécharge elle-même) et un élément « Archives et faits ». Elle
+// range l'image dans le compartiment public « documents », ajoute l'élément à la fiche (avec
+// son indice de confiance) et le note dans « trouvailles ». Protégée par un jeton (en-tête
+// x-jeton) dont seul le haché est gardé, dans admin_config (clé « depot », fonction depot_ok).
+// La clé serveur SUPABASE_SERVICE_ROLE_KEY est fournie par Supabase et ne sort jamais d'ici.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const KINDS = ['fonction', 'titre', 'fait', 'oeuvre', 'document', 'verifier'];
@@ -12,8 +12,11 @@ const json = (body: unknown, status = 200) =>
 
 Deno.serve(async (req) => {
   if (req.method !== 'POST') return json({ error: 'POST seulement' }, 405);
-  const jeton = Deno.env.get('DEPOT_JETON');
-  if (!jeton || req.headers.get('x-jeton') !== jeton) return json({ error: 'Jeton refusé' }, 401);
+  const sb = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, {
+    auth: { persistSession: false },
+  });
+  const { data: ok } = await sb.rpc('depot_ok', { jeton: req.headers.get('x-jeton') || '' });
+  if (ok !== true) return json({ error: 'Jeton refusé' }, 401);
 
   let b: any;
   try { b = await req.json(); } catch { return json({ error: 'Requête illisible' }, 400); }
@@ -23,23 +26,32 @@ Deno.serve(async (req) => {
   if (!KINDS.includes(el.k) || !el.t || !el.s) return json({ error: 'Élément incomplet (k, t, s)' }, 400);
   const conf = Math.max(0, Math.min(100, Math.round(Number(b.conf ?? 50))));
 
-  const sb = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, {
-    auth: { persistSession: false },
-  });
   const { data: person, error: e1 } = await sb.from('persons').select('id, archives').eq('id', pid).maybeSingle();
   if (e1) return json({ error: e1.message }, 500);
   if (!person) return json({ error: 'Personne inconnue' }, 404);
 
   // 1. image (facultative)
   let path: string | null = null;
+  let bytes: Uint8Array | null = null;
+  let type = String(b.type || 'image/webp');
   if (b.image_b64) {
-    const bytes = Uint8Array.from(atob(b.image_b64), (c) => c.charCodeAt(0));
-    if (bytes.length > 5 * 1024 * 1024) return json({ error: 'Image trop lourde (5 Mo au plus)' }, 400);
-    const nom = String(b.nom || `${Date.now()}.webp`).replace(/[^\w.-]/g, '_').slice(0, 120);
-    path = `${pid}/${nom}`;
-    const up = await sb.storage.from('documents').upload(path, bytes, {
-      contentType: b.type || 'image/webp', upsert: true,
+    bytes = Uint8Array.from(atob(b.image_b64), (c) => c.charCodeAt(0));
+  } else if (b.image_url) {
+    const res = await fetch(String(b.image_url), {
+      headers: { 'User-Agent': 'arbre-familial (site familial, une image à la fois)', Accept: 'image/*' },
+      signal: AbortSignal.timeout(20000),
     });
+    if (!res.ok) return json({ error: `Téléchargement refusé : ${res.status}` }, 502);
+    type = (res.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(type)) return json({ error: `Pas une image : ${type}` }, 400);
+    bytes = new Uint8Array(await res.arrayBuffer());
+  }
+  if (bytes) {
+    if (bytes.length > 5 * 1024 * 1024) return json({ error: 'Image trop lourde (5 Mo au plus)' }, 400);
+    const ext = type === 'image/jpeg' ? 'jpg' : type.split('/')[1];
+    const nom = String(b.nom || `${Date.now()}`).replace(/\.[a-z]+$/i, '').replace(/[^\w-]/g, '_').slice(0, 120) + '.' + ext;
+    path = `${pid}/${nom}`;
+    const up = await sb.storage.from('documents').upload(path, bytes, { contentType: type, upsert: true });
     if (up.error) return json({ error: up.error.message }, 500);
   }
 

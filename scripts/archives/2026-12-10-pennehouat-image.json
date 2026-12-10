@@ -1,0 +1,21 @@
+{
+ "_info": "Étape A, test du 10 décembre 2026 (Roman) : image du registre matricule de Théophile Pennehouat rangée dans le compartiment « documents » (pen_p_sib1/registre-matricule-guingamp-1914-087.jpg, 1968 × 3042, 1 Mo) et attachée à l'élément « document » existant, confiance 95. Déposée par la fonction Supabase deposer-document, région eu-west-3 (Paris).",
+ "demande": {
+  "person_id": "pen_p_sib1",
+  "image_url": "https://sallevirtuelle.cotesdarmor.fr/RM/rmx/rg_rm/FRAD022_1R1809_GP_1914/FRAD022_1R1809_GP_RM_1914_0135.jpg",
+  "conf": 95,
+  "attacher": true,
+  "nom": "registre-matricule-guingamp-1914-087",
+  "titre": "Registre matricule, Guingamp, classe 1914, n° 87",
+  "element": {
+   "k": "document",
+   "t": "Registre matricule du recrutement de Guingamp, classe 1914, n° 87 : né le 30 avril 1894 à Lanrivain, fils de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry, domiciliés à Saint-Nicolas-du-Pélem. En 1914, il réside à Rennes et se dit étudiant en sciences.",
+   "s": "Archives des Côtes-d'Armor, registre matricule, Guingamp, classe 1914, n° 87 (vue 135)",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/RM/rmx/rg_rm/FRAD022_1R1809_GP_1914/FRAD022_1R1809_GP_RM_1914_0135.jpg"
+  },
+  "details": {
+   "origine": "test étape A, 10 décembre 2026",
+   "lu_par": "Nils (9 décembre 2026)"
+  }
+ }
+}

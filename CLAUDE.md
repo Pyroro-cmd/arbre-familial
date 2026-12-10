@@ -126,10 +126,19 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `places`, `events`, `moves`, `notices` (récits), `site_assets` (frise, ciel, alliés, roues,
   régions), `corrections` (signalements), `photo_proposals` (`en attente` / `validée` /
   `refusée`), `admin_config` (code admin haché, illisible).
-- Stockage : `portraits` et `propositions` (publics) ; `documents` (public, images
-  d'archives) prévu par la migration du 10 décembre, pas encore appliquée.
+- Stockage : `portraits`, `propositions` et `documents` (publics ; `documents` = images
+  d'archives, 5 Mo au plus par fichier).
+- Table `trouvailles` (lecture publique) : journal de ce qui est déposé ou retiré.
+- Fonction Supabase `deposer-document` (Edge Function, sans JWT) : dépose une image (base64
+  ou adresse web qu'elle télécharge) et l'élément « Archives et faits » avec son indice de
+  confiance. Protégée par l'en-tête `x-jeton`, vérifié par `depot_ok(jeton)` contre le haché
+  `admin_config.depot`. Appeler avec l'en-tête `x-region: eu-west-3` (Paris) : depuis les
+  États-Unis, le site des Archives des Côtes-d'Armor ne répond pas. Le jeton n'est écrit
+  nulle part dans le dépôt ; s'il est perdu, en tirer un nouveau et remplacer le haché
+  (`update admin_config set hash = crypt('<nouveau>', gen_salt('bf')) where key = 'depot'`).
 - Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
-  `retirer_photo(code, personne)`, `admin_ok(code)` ; déclencheur `photo_validee`.
+  `retirer_photo(code, personne)`, `admin_ok(code)`, `retirer_archive(code, personne, rang,
+  texte)`, `depot_ok(jeton)` (réservée au serveur) ; déclencheur `photo_validee`.
 - Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
   `photo_proposals`, `persons_archives`, `moderation_photos_par_code` (lisibles avec
   `list_migrations`). Les suivantes sont copiées dans `supabase/migrations/`.
@@ -193,24 +202,24 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `fv_decouroubl0` supprimés), Peronne Delecourt avec un seul mari (son cousin germain),
   Péronne Facon de mère inconnue. 2 901 personnes, aucun lien cassé. Trace et fiches d'avant :
   `scripts/archives/2026-12-10-corrections-courouble*`.
+- Fiche, « Archives et faits » : un élément peut porter `img` (image du compartiment
+  `documents`, affichée directement, clic = pleine taille) et `conf` (badge « sûr » 80+,
+  « probable » 50-79, « à vérifier » sinon). Lien « Ce n'est pas la bonne personne ? » : retrait
+  avec le code admin. Site non indexé (`robots.txt`, balise `noindex`). Premier élément avec
+  image : registre matricule de Théophile Pennehouat (`pen_p_sib1`, confiance 95), vérifié en
+  ligne le 10 décembre 2026.
 - Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
   puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
 
 ## En cours
 
-- Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`, étapes A à E). Prochaine
-  étape : A (table `trouvailles`, compartiment `documents`, images et indice de confiance sur
-  la fiche, `noindex`). Rien codé.
-- Étape A en cours. Fait : fiche (image directe, badge de confiance, « Ce n'est pas la bonne
-  personne ? »), `noindex` + `robots.txt`, fonction `supabase/functions/deposer-document`,
-  script `scripts/moisson/deposer.mjs`, action « Déposer un document ». **Pas encore appliqué
-  dans Supabase** (la confirmation d'`apply_migration` s'annule seule en 0,4 s, le 10 décembre
-  à 23 h 30) : migration `supabase/migrations/20261210230000_documents_et_trouvailles.sql`
-  (table `trouvailles`, compartiment `documents`, fonction `retirer_archive`), déploiement de
-  la fonction `deposer-document` (sans vérification JWT, protégée par `x-jeton`), secret
-  `DEPOT_JETON` à créer à la fois dans Supabase (secret de fonction) et dans GitHub (secret
-  d'action). Ensuite : test avec le registre matricule de Théophile Pennehouat
-  (`pen_p_sib1`, image `FRAD022_1R1809_GP_RM_1914_0135.jpg`, `attacher: true`, confiance 95).
+- Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
+  10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
+- Moissonneuse : GitHub refuse l'écriture des secrets d'action depuis l'espace de travail de
+  Claude (HTTP 403). Deux voies : (1) Roman crée le secret GitHub `DEPOT_JETON` à la main, mais
+  il faut alors un nouveau jeton qu'il connaît (le haché se remplace par SQL) ; (2) faire
+  tourner la moissonneuse dans Supabase (fonction + `pg_cron`, gratuit), sans secret à
+  transmettre. Voie 2 conseillée, à décider.
 
 ## Pistes
 
@@ -238,6 +247,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : étape A appliquée dans Supabase (migrations `documents_et_trouvailles`
+  et `jeton_depot`, fonction `deposer-document` déployée) ; image du registre matricule de
+  Théophile Pennehouat affichée sur sa fiche avec le badge « sûr ».
 - 2026-12-10, Roman : arbre corrigé dans la base (doublon Courouble fusionné, Peronne Delecourt
   un seul mari, mère de Péronne Facon inconnue) ; étape A codée (images et indice de confiance
   sur la fiche, retrait par code, `noindex`, dépôt automatique par GitHub Actions et fonction
