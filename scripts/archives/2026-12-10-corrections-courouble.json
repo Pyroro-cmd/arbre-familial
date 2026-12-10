@@ -1,0 +1,123 @@
+{
+ "_info": "Corrections du 10 décembre 2026 (Roman, avec son accord) : doublon Guillebeert du Courouble fusionné dans Guillebert de Courouble, Peronne Delecourt avec un seul mari, mère de Péronne Facon inconnue. Vérifié sur l'arbre Geneanet de J.-H. Favre (Peronne Delecourt n° 1 et n° 3, Péronne Facon).",
+ "modifications": {
+  "fv_decouroubl1510": {
+   "children": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1535"
+    },
+    {
+     "n": "Pierre de Courouble",
+     "id": "fv_decouroubl1540"
+    },
+    {
+     "n": "Péronne du Courouble",
+     "id": "fv_ducouroubl1535"
+    }
+   ],
+   "uncertain+": "Fusionné le 10 décembre 2026 avec « Guillebeert du Courouble » (1510-1556) : le même homme saisi deux fois dans l'arbre Favre (même épouse, mêmes parents). Décès en 1556 selon une source, après 1560 selon l'autre."
+  },
+  "fv_delecourt1505": {
+   "children": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1535"
+    },
+    {
+     "n": "Péronne du Courouble",
+     "id": "fv_ducouroubl1535"
+    },
+    {
+     "n": "Pierre de Courouble",
+     "id": "fv_decouroubl1540"
+    }
+   ],
+   "siblings": [],
+   "spouses": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1510"
+    }
+   ],
+   "uncertain+": "Corrigé le 10 décembre 2026 : un seul mari, Guillebert de Courouble, son cousin germain (leurs mères Jehane et Jehanne Willant sont sœurs). « Guillebeert du Courouble » était un doublon de ce mari ; le mariage avec Guillebert Facon venait d'un autre arbre et a été retiré."
+  },
+  "fv_ducouroubl1535": {
+   "parents": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1510"
+    },
+    {
+     "n": "Peronne Delecourt",
+     "id": "fv_delecourt1505"
+    }
+   ],
+   "siblings": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1535"
+    },
+    {
+     "n": "Pierre de Courouble",
+     "id": "fv_decouroubl1540"
+    }
+   ]
+  },
+  "fv_decouroubl1535": {
+   "siblings": [
+    {
+     "n": "Péronne du Courouble",
+     "id": "fv_ducouroubl1535"
+    },
+    {
+     "n": "Pierre de Courouble",
+     "id": "fv_decouroubl1540"
+    }
+   ]
+  },
+  "fv_decouroubl1540": {
+   "siblings": [
+    {
+     "n": "Guillebert de Courouble",
+     "id": "fv_decouroubl1535"
+    },
+    {
+     "n": "Péronne du Courouble",
+     "id": "fv_ducouroubl1535"
+    }
+   ]
+  },
+  "fv_facon1535": {
+   "parents": [
+    {
+     "n": "Guillebert Facon",
+     "id": "fv_facon0"
+    }
+   ],
+   "siblings": [],
+   "uncertain+": "Corrigé le 10 décembre 2026 : mère inconnue. L'arbre Favre la disait fille de Peronne Delecourt, donc demi-sœur de son mari : impossible, deux arbres y ont été réunis."
+  },
+  "fv_facon0": {
+   "spouses": []
+  },
+  "fv_willant1475": {
+   "children": [
+    {
+     "n": "Peronne Delecourt",
+     "id": "fv_delecourt1505"
+    }
+   ],
+   "spouses": [
+    {
+     "n": "Jehan Delecourt",
+     "id": "fv_delecourt1470"
+    }
+   ]
+  }
+ },
+ "supprimees": [
+  "fv_ducouroubl1510",
+  "fv_decouroubl0"
+ ]
+}

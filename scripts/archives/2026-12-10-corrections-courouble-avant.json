@@ -1,0 +1,566 @@
+{
+ "_info": "Fiches avant la correction du 10 décembre 2026 (copie de secours people.json), pour pouvoir revenir en arrière.",
+ "fv_ducouroubl1510": {
+  "n": "Guillebeert du Courouble",
+  "b": "1510",
+  "d": "1556",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_decouroubl0",
+    "n": "Jehan de Courouble"
+   },
+   {
+    "id": "fv_willant1475",
+    "n": "Jehane Willant"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_ducouroubl1535",
+    "n": "Péronne du Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 16,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_decouroubl0": {
+  "n": "Jehan de Courouble",
+  "b": "",
+  "d": "",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_willant1475",
+    "n": "Jehane Willant"
+   }
+  ],
+  "par": [],
+  "ch": [
+   {
+    "id": "fv_ducouroubl1510",
+    "n": "Guillebeert du Courouble"
+   }
+  ],
+  "sib": [],
+  "unc": "",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 17,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_decouroubl1510": {
+  "n": "Guillebert de Courouble",
+  "b": "v. 1510",
+  "d": "ap. 1560",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_decouroubl1470",
+    "n": "Jehan de Courouble"
+   },
+   {
+    "id": "fv_willant1480",
+    "n": "Jehanne Willant"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_decouroubl1540",
+    "n": "Pierre de Courouble"
+   }
+  ],
+  "sib": [],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "af2",
+  "gen": 14,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_delecourt1505": {
+  "n": "Peronne Delecourt",
+  "b": "1505",
+  "d": "1542",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_decouroubl1510",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_facon0",
+    "n": "Guillebert Facon"
+   },
+   {
+    "id": "fv_ducouroubl1510",
+    "n": "Guillebeert du Courouble"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_delecourt1470",
+    "n": "Jehan Delecourt"
+   },
+   {
+    "id": "fv_willant1475",
+    "n": "Jehane Willant"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   },
+   {
+    "id": "fv_ducouroubl1535",
+    "n": "Péronne du Courouble"
+   },
+   {
+    "id": "fv_decouroubl1540",
+    "n": "Pierre de Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_ducouroubl1510",
+    "n": "Guillebeert du Courouble"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 16,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "F",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_ducouroubl1535": {
+  "n": "Péronne du Courouble",
+  "b": "v. 1535",
+  "d": "1580",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_roussel1530",
+    "n": "Gilles Roussel"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_ducouroubl1510",
+    "n": "Guillebeert du Courouble"
+   },
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_roussel1555",
+    "n": "Jacques Roussel"
+   },
+   {
+    "id": "fv_roussel1555_1",
+    "n": "Marguerite Roussel"
+   },
+   {
+    "id": "fv_roussel1570",
+    "n": "Arthus Roussel"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   },
+   {
+    "id": "fv_decouroubl1540",
+    "n": "Pierre de Courouble"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 15,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "F",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_decouroubl1535": {
+  "n": "Guillebert de Courouble",
+  "b": "v. 1535",
+  "d": "1596",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_decouroubl1510",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_decouroubl1560",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_decouroubl1560_1",
+    "n": "Adrien de Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   },
+   {
+    "id": "fv_ducouroubl1535",
+    "n": "Péronne du Courouble"
+   },
+   {
+    "id": "fv_decouroubl1540",
+    "n": "Pierre de Courouble"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "af2",
+  "gen": 13,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_decouroubl1540": {
+  "n": "Pierre de Courouble",
+  "b": "v. 1540",
+  "d": "1564",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_delebecque1540",
+    "n": "Marguerite Marie Delebecque"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_decouroubl1510",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_decouroubl1564",
+    "n": "Mathieu de Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   },
+   {
+    "id": "fv_ducouroubl1535",
+    "n": "Péronne du Courouble"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "af2",
+  "gen": 13,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_facon1535": {
+  "n": "Péronne Facon",
+  "b": "v. 1535",
+  "d": "1596",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_facon0",
+    "n": "Guillebert Facon"
+   },
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_decouroubl1560",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_decouroubl1560_1",
+    "n": "Adrien de Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_decouroubl1535",
+    "n": "Guillebert de Courouble"
+   },
+   {
+    "id": "fv_ducouroubl1535",
+    "n": "Péronne du Courouble"
+   },
+   {
+    "id": "fv_decouroubl1540",
+    "n": "Pierre de Courouble"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 13,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "F",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_facon0": {
+  "n": "Guillebert Facon",
+  "b": "",
+  "d": "",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   }
+  ],
+  "par": [],
+  "ch": [
+   {
+    "id": "fv_facon1535",
+    "n": "Péronne Facon"
+   }
+  ],
+  "sib": [],
+  "unc": "",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 14,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "M",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ },
+ "fv_willant1475": {
+  "n": "Jehane Willant",
+  "b": "1475",
+  "d": "1535",
+  "note": "",
+  "sp": "",
+  "spl": [
+   {
+    "id": "fv_delecourt1470",
+    "n": "Jehan Delecourt"
+   },
+   {
+    "id": "fv_decouroubl0",
+    "n": "Jehan de Courouble"
+   }
+  ],
+  "par": [
+   {
+    "id": "fv_willant1450",
+    "n": "Guillebert Willant"
+   }
+  ],
+  "ch": [
+   {
+    "id": "fv_delecourt1505",
+    "n": "Peronne Delecourt"
+   },
+   {
+    "id": "fv_ducouroubl1510",
+    "n": "Guillebeert du Courouble"
+   }
+  ],
+  "sib": [
+   {
+    "id": "fv_willant1480",
+    "n": "Jehanne Willant"
+   }
+  ],
+  "unc": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+  "src": [
+   [
+    "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+    "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+   ]
+  ],
+  "line": "all",
+  "gen": 17,
+  "direct": true,
+  "ph": false,
+  "an": "",
+  "imp": true,
+  "sx": "F",
+  "dec": [],
+  "job": "",
+  "anc": "c"
+ }
+}

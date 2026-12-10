@@ -1,0 +1,28 @@
+# Dépose une image d'archive sur une fiche (lancé à la main ou par Claude).
+# Gratuit : machines standard de GitHub, dépôt public.
+name: Déposer un document
+
+on:
+  workflow_dispatch:
+    inputs:
+      demande:
+        description: 'JSON : { person_id, image_url, conf, attacher, nom, element: {k, t, s, u} }'
+        required: true
+
+jobs:
+  deposer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Outil d'image
+        run: cd scripts/moisson && npm init -y >/dev/null && npm install sharp@0.33 --no-audit --no-fund
+      - name: Télécharger, réduire, déposer
+        env:
+          DEPOT_URL: https://xgtishsidyfykzddimfq.supabase.co/functions/v1/deposer-document
+          DEPOT_JETON: ${{ secrets.DEPOT_JETON }}
+          DEPOT_DEMANDE: ${{ inputs.demande }}
+        run: node scripts/moisson/deposer.mjs

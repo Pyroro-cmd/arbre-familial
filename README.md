@@ -42,6 +42,15 @@ Chaque fiche peut avoir une section « Archives et faits » (colonne `archives` 
 fonctions, titres, faits, œuvres, documents et points à vérifier, chacun avec sa source.
 Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).
 
+Images d'archives et indice de confiance (plan `docs/PLAN-ARCHIVES.md`) : un élément peut porter
+`img` (chemin dans le compartiment public `documents`) et `conf` (0 à 100). La fiche montre alors
+l'image directement et un badge « sûr » (80 et plus), « probable » (50 à 79) ou « à vérifier ».
+Le lien « Ce n'est pas la bonne personne ? » retire l'élément avec le code de l'administrateur
+(fonction `retirer_archive`, l'élément retiré reste dans la table `trouvailles`).
+Dépôt automatique : action GitHub « Déposer un document » (`.github/workflows/deposer-document.yml`)
+qui télécharge et réduit l'image, puis appelle la fonction Supabase `deposer-document`.
+Le site n'est pas indexé par les moteurs de recherche (`robots.txt` et balise `noindex`).
+
 
 ## Photos : envoi et validation depuis le site
 

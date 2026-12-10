@@ -27,6 +27,43 @@ function Chips({ list, P, onOpen }) {
   );
 }
 
+// Images d'archives : rangées dans le compartiment public « documents » de Supabase.
+const DOCS = (process.env.NEXT_PUBLIC_SUPABASE_URL || '') + '/storage/v1/object/public/documents/';
+function docUrl(img) {
+  if (!img) return null;
+  return /^https?:/.test(img) ? img : DOCS + img.split('/').map(encodeURIComponent).join('/');
+}
+
+// Indice de confiance d'un élément ajouté automatiquement (0 à 100).
+function Confiance({ conf }) {
+  const [cls, label] = conf >= 80 ? ['sur', 'sûr'] : conf >= 50 ? ['probable', 'probable'] : ['averifier', 'à vérifier'];
+  return <span className={'conf conf-' + cls} title={`Indice de confiance : ${conf} sur 100`}>{label}</span>;
+}
+
+// « Ce n'est pas la bonne personne » : retire l'élément (code de l'administrateur).
+function Retirer({ id, pos, texte, onDone }) {
+  const [open, setOpen] = useState(false);
+  const [code, setCode] = useState('');
+  const [state, setState] = useState('');
+  if (!open) return <button className="linkbtn retirer" onClick={() => setOpen(true)}>Ce n'est pas la bonne personne ?</button>;
+  const go = async (ev) => {
+    ev.preventDefault();
+    if (!supabase) return;
+    setState('…');
+    const { error } = await supabase.rpc('retirer_archive', { code: code.trim(), personne: id, rang: pos, texte });
+    if (error) setState(error.message.includes('Code') ? 'Code incorrect.' : 'Échec : ' + error.message);
+    else onDone();
+  };
+  return (
+    <form className="retirer-form" onSubmit={go}>
+      <input type="password" placeholder="Code de l'administrateur" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="current-password" />
+      <button type="submit">Retirer</button>
+      <button type="button" className="linkbtn" onClick={() => setOpen(false)}>Annuler</button>
+      {state && <small>{state}</small>}
+    </form>
+  );
+}
+
 function Row({ label, children }) {
   if (!children) return null;
   return (
@@ -45,6 +82,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [photoForm, setPhotoForm] = useState(false);
   const [photoSent, setPhotoSent] = useState(false);
   const [corr, setCorr] = useState([]);
+  const [gone, setGone] = useState([]);
   useEffect(() => {
     setForm(false);
     setPhotoForm(false);
@@ -133,12 +171,26 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
               <div key={k} className={'arc arc-' + k}>
                 <h4>{label}</h4>
                 <ul>
-                  {items.map((a, i) => (
-                    <li key={i}>
-                      {a.t}{' '}
-                      {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : <small>{a.s}</small>}
-                    </li>
-                  ))}
+                  {items.map((a) => {
+                    const pos = p.arc.indexOf(a);
+                    if (gone.includes(pos)) return null;
+                    const img = docUrl(a.img);
+                    return (
+                      <li key={pos}>
+                        {img && (
+                          <a className="arc-img" href={img} target="_blank" rel="noreferrer">
+                            <img src={img} alt={a.t} loading="lazy" />
+                          </a>
+                        )}
+                        {a.t}{' '}
+                        {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : <small>{a.s}</small>}
+                        {a.conf != null && <Confiance conf={a.conf} />}
+                        {(a.img || a.conf != null) && (
+                          <Retirer id={id} pos={pos} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             );

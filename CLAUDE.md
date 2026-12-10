@@ -78,6 +78,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
   membres illimités).
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
+- Geneanet (choix de Roman, 10 décembre 2026) : Claude choisit lui-même les photos trouvées
+  par la recherche assistée, sans attendre sa validation.
+- Supabase (Roman, 10 décembre 2026) : Claude peut faire les demandes Supabase sans lui
+  redemander à chaque fois.
 - Archives et images (choix de Roman, 10 décembre 2026, détails dans `docs/PLAN-ARCHIVES.md`) :
   images récupérées automatiquement et stockées chez nous (compartiment public `documents`),
   affichées directement sans code ni bouton, site en `noindex`, lien partagé à la famille
@@ -122,7 +126,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `places`, `events`, `moves`, `notices` (récits), `site_assets` (frise, ciel, alliés, roues,
   régions), `corrections` (signalements), `photo_proposals` (`en attente` / `validée` /
   `refusée`), `admin_config` (code admin haché, illisible).
-- Stockage : `portraits` et `propositions` (publics).
+- Stockage : `portraits` et `propositions` (publics) ; `documents` (public, images
+  d'archives) prévu par la migration du 10 décembre, pas encore appliquée.
 - Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
   `retirer_photo(code, personne)`, `admin_ok(code)` ; déclencheur `photo_validee`.
 - Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
@@ -183,6 +188,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   pointillé (Bretons de l'île, Francs, Vikings, Burgondes, marchands de Smyrne), plus le
   socle commun (agriculteurs d'Anatolie, peuples des steppes). Leurs enfants : Flandre 43 %,
   Bretagne 21 %, Beauce 11 %, Île-de-France 11 %.
+- Corrections de l'arbre du 10 décembre 2026 (accord de Roman) : doublon Guillebeert du
+  Courouble fusionné dans Guillebert de Courouble (`fv_ducouroubl1510` et son père en double
+  `fv_decouroubl0` supprimés), Peronne Delecourt avec un seul mari (son cousin germain),
+  Péronne Facon de mère inconnue. 2 901 personnes, aucun lien cassé. Trace et fiches d'avant :
+  `scripts/archives/2026-12-10-corrections-courouble*`.
 - Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
   puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
 
@@ -191,17 +201,23 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`, étapes A à E). Prochaine
   étape : A (table `trouvailles`, compartiment `documents`, images et indice de confiance sur
   la fiche, `noindex`). Rien codé.
-- En attente de l'accord de Roman : corrections de l'arbre (section 1 du plan) : fusion de
-  Guillebeert du Courouble (`fv_ducouroubl1510`) dans Guillebert de Courouble
-  (`fv_decouroubl1510`), séparation des deux Peronne Delecourt fusionnées par notre import
-  (`fv_delecourt1505`), mère de Péronne Facon (`fv_facon1535`) mise à inconnue.
+- Étape A en cours. Fait : fiche (image directe, badge de confiance, « Ce n'est pas la bonne
+  personne ? »), `noindex` + `robots.txt`, fonction `supabase/functions/deposer-document`,
+  script `scripts/moisson/deposer.mjs`, action « Déposer un document ». **Pas encore appliqué
+  dans Supabase** (la confirmation d'`apply_migration` s'annule seule en 0,4 s, le 10 décembre
+  à 23 h 30) : migration `supabase/migrations/20261210230000_documents_et_trouvailles.sql`
+  (table `trouvailles`, compartiment `documents`, fonction `retirer_archive`), déploiement de
+  la fonction `deposer-document` (sans vérification JWT, protégée par `x-jeton`), secret
+  `DEPOT_JETON` à créer à la fois dans Supabase (secret de fonction) et dans GitHub (secret
+  d'action). Ensuite : test avec le registre matricule de Théophile Pennehouat
+  (`pen_p_sib1`, image `FRAD022_1R1809_GP_RM_1914_0135.jpg`, `attacher: true`, confiance 95).
 
 ## Pistes
 
-- Arbre : 3 couples « frère et sœur » vérifiés sur la source Favre (10 décembre 2026) : un
-  vient de notre import (deux Peronne Delecourt fusionnées), deux viennent de la source
-  (familles de deux arbres réunies : Péronne Facon ; Chrétienne Dubois, mère à 12 ans).
-  Dillies/Dupret : pas de correction sûre sans acte. Doublon possible de Pierre Delebecque
+- Arbre : Antoine Dillies et Marie Dupret apparaissent encore comme demi-frère et demi-sœur
+  (Chrétienne Dubois, mère à 12 ans, dans l'arbre Favre) : pas de correction sûre sans acte.
+  Bernadette et Gérard Émile van Hille apparaissent comme cousins germains (grand-père commun
+  William van Hille) : à confirmer. Doublon possible de Pierre Delebecque
   à vérifier à Roubaix. 15 couples apparentés au 4e degré ou moins : liste dans le plan.
 - Import des arbres Geneanet : il a fusionné deux personnes de même nom et mêmes dates
   (Peronne Delecourt n° 1 et n° 3 chez Favre) ; d'autres fusions de ce genre sont possibles.
@@ -222,6 +238,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : arbre corrigé dans la base (doublon Courouble fusionné, Peronne Delecourt
+  un seul mari, mère de Péronne Facon inconnue) ; étape A codée (images et indice de confiance
+  sur la fiche, retrait par code, `noindex`, dépôt automatique par GitHub Actions et fonction
+  Supabase), migration et fonction pas encore appliquées dans Supabase (confirmation annulée).
 - 2026-12-10, Roman : plan archives validé (images publiques non indexées sans code, textes
   publics, ajout automatique avec indice de confiance, lecture par Claude sans clé API,
   recherche assistée sur Geneanet, image représentative par personne) ; 3 couples
