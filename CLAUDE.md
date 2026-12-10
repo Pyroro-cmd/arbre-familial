@@ -280,7 +280,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-11, Roman : étape B lancée : table `images`, galerie et photo de profil sur la
   fiche, moissonneuse Supabase (portrait Wikidata, image du lieu de naissance et de décès),
   tâche de nuit limitée à la lignée directe jusqu'à la génération 6 ; essai sur les 23
-  personnes des générations 0 à 3 (23 avec une image de lieu, aucun portrait).
+  personnes des générations 0 à 3 (23 avec une image de lieu, aucun portrait). Vérifié en
+  ligne sur la fiche d'André Paul van Hille (église de Capinghem en profil, 2 vignettes).
 - 2026-12-10, Roman : moissonneuse dans Supabase décidée ; objectif précisé (photo de profil
   + galerie par personne, ordre lignée directe proche, faits marquants, autres) ; plan B
   détaillé dans `docs/PLAN-ARCHIVES.md`. Rien codé.

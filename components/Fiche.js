@@ -56,8 +56,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
         <button className="close" onClick={onClose} aria-label="Fermer l'image">×</button>
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
-          <strong>{KIND_LABEL[im.k]}</strong>{im.t ? ` : ${im.t}` : ''}
-          {im.k !== 'photo' && <Confiance conf={im.conf} />}
+          <div><strong>{KIND_LABEL[im.k]}</strong>{im.t ? ` : ${im.t}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
           {(im.s || im.l) && (
             <small className="credit">
               {im.u ? <a href={im.u} target="_blank" rel="noreferrer">{im.s || 'Source'}</a> : im.s}
