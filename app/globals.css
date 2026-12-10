@@ -148,6 +148,7 @@ a { color: #1F4FA3; }
 .map { position: absolute; inset: 0; }
 .map-panel { position: absolute; top: 16px; left: 16px; z-index: 5; width: 330px; max-height: calc(100% - 130px); overflow: auto; background: rgba(255, 255, 255, 0.96); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 10px; }
 .map-panel .seg { width: 100%; }
+.map-panel .seg button { padding: 5px 4px; font-size: 13.5px; }
 .hint { margin: 0; font-size: 14px; color: var(--mute); }
 .branch-chips { display: flex; flex-wrap: wrap; gap: 5px; }
 .bchip { border: 1.5px solid color-mix(in srgb, var(--b) 70%, #111A2E); background: #fff; color: var(--ink); border-radius: 16px; padding: 3px 10px; font-size: 13px; font-weight: 600; opacity: 0.55; }
@@ -157,6 +158,23 @@ a { color: #1F4FA3; }
 .cradles button:hover { background: var(--soft); }
 .cradles i { width: 12px; height: 12px; border-radius: 50%; margin-top: 4px; }
 .cradles small { display: block; color: var(--mute); font-size: 13px; }
+.timebar.hidden { display: none; }
+.badge-est { display: inline-block; font-size: 12px; font-weight: 700; color: #8A5A00; background: #FFF1CC; border: 1px solid #F0D58A; border-radius: 6px; padding: 0 6px; margin-right: 4px; }
+.origines { display: grid; gap: 8px; }
+.seg.small button { font-size: 13px; padding: 4px 6px; }
+.orig-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
+.orig-list button { width: 100%; display: grid; gap: 4px; text-align: left; border: 0; background: none; padding: 6px 4px; border-radius: 8px; font-size: 14px; }
+.orig-list button:not(:disabled):hover, .orig-list button.on { background: var(--soft); }
+.orig-list button:disabled { cursor: default; color: var(--mute); }
+.orig-name { display: flex; align-items: center; gap: 8px; }
+.orig-name i { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.orig-name b { margin-left: auto; }
+.orig-bar { display: block; height: 6px; background: var(--soft); border-radius: 3px; overflow: hidden; }
+.orig-bar span { display: block; height: 100%; }
+.couches { margin: 2px 0 6px; padding: 0 4px 0 22px; display: grid; gap: 5px; font-size: 13.5px; }
+.couches strong { display: block; font-size: 12.5px; color: var(--mute); }
+.socle summary { cursor: pointer; font-size: 14px; font-weight: 600; }
+.socle p { margin: 6px 0 0; font-size: 13.5px; }
 .focus { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #FFE6E9; padding: 8px 10px; border-radius: 9px; font-size: 14px; }
 .focus button { border: 0; background: #fff; border-radius: 14px; padding: 4px 10px; font-weight: 600; font-size: 13px; }
 .voyages { display: grid; gap: 4px; }

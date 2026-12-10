@@ -78,6 +78,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
   membres illimités).
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
+- Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
+  avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
 ## Technique
 
@@ -95,7 +97,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - `app/page.js` : page principale ; `components/App.js` : coquille, onglets et réglages.
 - Roue : `components/Wheel.js` + `lib/wheelLayout.js` ; apparence « ancien » : `Crown.js` ;
   vue Arbre : `Tree.js` + `lib/treeLayout.js`.
-- Autres onglets : `MapView.js` (carte), `Lignees.js` + `lib/lineages.js`,
+- Autres onglets : `MapView.js` (carte ; mode « Origines » avec `lib/origines.js` et
+  `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
   `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
 - `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
 - Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
@@ -161,6 +164,18 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Pastilles jaunes « à savoir » (personne avec une anecdote `anecdote` ou un récit) : retirées
   de la roue le 9 décembre 2026 ; elles restent dans la vue Arbre (`Tree.js`), et la légende
   ne les mentionne que pour cette vue.
+- Carte, modes Lieux, Berceaux, Trajets (ancien nom « Déplacements ») et Origines. Un berceau
+  est le lieu où une branche (tout un grand-parent) compte le plus de naissances, pas le plus
+  ancien lieu du nom : pour la branche Certain c'est Conflans-Sainte-Honorine (93 naissances),
+  Le Havre (5) n'a donc pas de cercle en mode Berceaux mais un point en mode Lieux.
+- Mode « Origines » (badge « Estimation ») : % des ancêtres par région historique pour leurs
+  enfants, Carole, Olivier ou la personne choisie. Chaque parent compte pour moitié ; un
+  ancêtre sans lieu (ou un parent inconnu) prend la région de son enfant, part affichée comme
+  « supposée ». Lieu -> région : `lib/originesLieux.js` (sinon région la plus proche à moins de
+  120 km, sinon « autres »). Pour chaque région : 3 ou 4 étapes d'histoire et une flèche en
+  pointillé (Bretons de l'île, Francs, Vikings, Burgondes, marchands de Smyrne), plus le
+  socle commun (agriculteurs d'Anatolie, peuples des steppes). Leurs enfants : Flandre 43 %,
+  Bretagne 21 %, Beauce 11 %, Île-de-France 11 %.
 - Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
   puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
 
@@ -180,9 +195,17 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
 - Traiter les signalements de la table `corrections`.
 - Envoyer le lien du site à la famille à Noël.
+- Origines : corriger à la main dans `lib/originesLieux.js` un lieu mal rangé ; ajouter
+  l'histoire d'une région (Lorraine, Franche-Comté…) si sa part grossit. Part « supposée »
+  élevée (environ 80 %) : beaucoup d'ancêtres anciens n'ont pas de lieu dans la base ; ajouter
+  des lieux de naissance la ferait baisser.
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : carte, nouveau mode « Origines » (origines potentielles en % par région
+  et arrivées de peuples estimées) ; onglet « Déplacements » renommé « Trajets » pour la place.
+- 2026-12-10, Roman : idée « Origines probables » (origine des lignées et mouvements de
+  population) étudiée et notée dans « Pistes » ; rien codé.
 - 2026-12-09, Nils : roue, pastilles jaunes « à savoir » supprimées (légende adaptée) ;
   elles restent dans la vue Arbre.
 - 2026-12-09, Nils : Théophile Pennehouat, « frère très probable de Paul » remplacé par « frère
