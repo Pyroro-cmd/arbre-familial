@@ -247,6 +247,14 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Essai fait sur les 23 personnes vivantes exclues des générations 0 à 3 : 23 sur 23 ont au
   moins une image de lieu (Wikimedia, licence et auteur notés), aucun portrait Wikidata (normal
   pour une famille). 25 fichiers, 8,9 Mo (environ 360 Ko par image).
+- Portraits (question de Roman, 11 décembre 2026) : 189 personnes ont vécu après 1855
+  (photo possible), dont 97 en lignée directe (générations 1 à 7). Les portraits ne viennent
+  pas de bases ouvertes aux robots : recherche assistée dans le navigateur intégré (Geneanet :
+  arbres de cousins avec photos, filtre « Documents avec image », presse, faire-part ;
+  Gallica ; MémorialGenWeb). Essai : Geneanet trouve pour Gabriel Joseph Certain un faire-part
+  de décès (Bibliothèque généalogique, Versailles, conjoint Thérèse Rabourdin), pas encore de
+  photo. Le navigateur n'est pas connecté à Geneanet (cookies refusés). Proposé à Roman : ne
+  plus mettre un lieu en photo de profil (seulement dans la galerie) ; en attente.
 - Sources à brancher ensuite : églises (baptême, mariage), métiers (planches anciennes),
   Léonore, Mémoire des hommes, et dans les discussions avec le navigateur : Gallica et
   Geneanet (Claude choisit les photos).
@@ -277,6 +285,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-11, Roman : question des portraits étudiée (189 personnes photographiables, dont 97
+  en lignée directe ; recherche assistée Geneanet/Gallica, essai sur Gabriel Certain) ;
+  proposition de retirer les lieux de la photo de profil, en attente.
 - 2026-12-11, Roman : étape B lancée : table `images`, galerie et photo de profil sur la
   fiche, moissonneuse Supabase (portrait Wikidata, image du lieu de naissance et de décès),
   tâche de nuit limitée à la lignée directe jusqu'à la génération 6 ; essai sur les 23
