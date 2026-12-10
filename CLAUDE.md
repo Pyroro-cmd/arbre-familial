@@ -78,6 +78,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
   membres illimités).
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
+- Images d'archives (choix de Roman, 10 décembre 2026) : récupérées automatiquement autant que
+  possible et **jamais publiques** (stockage privé, affichage avec un code famille), car nous
+  en sommes responsables. Détails dans `docs/PLAN-ARCHIVES.md`.
 - Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
   avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
@@ -181,10 +184,18 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Rien en cours.
+- Plan « archives et images » proposé dans `docs/PLAN-ARCHIVES.md` (étapes A à E :
+  fondations, moissonneuse GitHub Actions + Gallica, bases nationales, état civil lu par
+  Claude, dispenses). Rien codé. 4 questions à trancher avant l'étape A (section 6 du plan) :
+  textes publics ou privés, lecture gratuite ou clé API payante, ajout automatique des
+  trouvailles sûres, qui reçoit le code famille.
 
 ## Pistes
 
+- Arbre : 3 couples où les époux apparaissent comme frère et sœur (probables erreurs :
+  Peronne Delecourt et Guillebeert du Courouble, Guillebert de Courouble et Péronne Facon,
+  Antoine Dillies et Marie Dupret) et un doublon possible de Pierre Delebecque (marié à deux
+  sœurs Delespaul). 15 couples apparentés au 4e degré ou moins : liste dans le plan.
 - Registres matricules militaires (Archives des Côtes-d'Armor, `sallevirtuelle.cotesdarmor.fr`) :
   exploitables (parents, signalement, grades, citations, décorations). Le site n'est pas
   joignable depuis l'espace de travail de Claude (liste blanche réseau) : l'ouvrir dans le
@@ -202,6 +213,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-10, Roman : plan « archives et images » (`docs/PLAN-ARCHIVES.md`) d'après les
+  étapes de Nils ; images d'archives privées décidées ; comptes sur l'arbre (1 571 actes
+  datés et situés, 15 couples à dispense, 3 erreurs probables). Rien codé.
 - 2026-12-10, Roman : carte, nouveau mode « Origines » (origines potentielles en % par région
   et arrivées de peuples estimées) ; onglet « Déplacements » renommé « Trajets » pour la place.
 - 2026-12-10, Roman : idée « Origines probables » (origine des lignées et mouvements de
