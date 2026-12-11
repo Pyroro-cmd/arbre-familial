@@ -237,6 +237,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
+- Nils (11 décembre 2026) : parcours de Josse Benjamin Lepoutre d'après son dossier de la Légion
+  d'honneur (Léonore LH/1599/13, envoyé en PDF dans sa discussion) ; lecture commencée, reprise
+  programmée le samedi 12 décembre à 7 h.
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -309,6 +312,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-11, Nils : dossier Léonore de Josse Benjamin Lepoutre en cours de lecture (services
+  1791-1814, chevalier de la Légion d'honneur en 1815) ; reprise programmée le 12 décembre.
 - 2026-12-11, Nils : question sur les « Décrets de naturalisation de l'année 1885 » (BB/11) :
   explication notée dans les Pistes (le fonds contient bien plus que des naturalisations).
 - 2026-12-11, Roman : lieux gardés en photo de profil faute de mieux (choix de Roman) ; 17
