@@ -278,6 +278,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Archives nationales, fonds « Décrets de naturalisation de l'année … » (sous-série BB/11) :
+  le titre est trompeur. Ces boîtes mélangent naturalisations, réintégrations dans la qualité
+  de Français, admissions à domicile, autorisations de servir à l'étranger, et aussi changements
+  de nom et dispenses pour mariage. Un Français de la famille peut donc y figurer sans avoir
+  jamais été étranger : lire le champ « Objet » de la notice avant de conclure. Autres cas
+  possibles : enfant né en France d'un père étranger (belge, par exemple) avant la loi du
+  26 juin 1889, Alsacien-Lorrain devenu allemand en 1871, Française ayant épousé un étranger.
 - Arbre : Antoine Dillies et Marie Dupret apparaissent encore comme demi-frère et demi-sœur
   (Chrétienne Dubois, mère à 12 ans, dans l'arbre Favre) : pas de correction sûre sans acte.
   Bernadette et Gérard Émile van Hille apparaissent comme cousins germains (grand-père commun
@@ -302,6 +309,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-11, Nils : question sur les « Décrets de naturalisation de l'année 1885 » (BB/11) :
+  explication notée dans les Pistes (le fonds contient bien plus que des naturalisations).
 - 2026-12-11, Roman : lieux gardés en photo de profil faute de mieux (choix de Roman) ; 17
   portraits d'ancêtres directs trouvés sur Geneanet (arbre « madrier ») et déposés dans les
   galeries ; livre des lettres de Joseph Lepoutre ; `deposer-document` accepte la galerie.
