@@ -22,5 +22,19 @@
   "etapes":[
    {"ll":[48.86,2.35],"n":"Paris","t":"Naissance d'Édouard Gautier-Dagoty (1744)","y":1744},
    {"ll":[43.77,11.25],"n":"Florence","t":"Naissance de Pierre-Édouard (1775), mort d'Édouard (1783)","y":1775},
-   {"ll":[44.86,-0.28],"n":"Cadarsac (Gironde)","t":"Vers 1805, Pierre-Édouard Dagoty, peintre miniaturiste, s'installe en Gironde et devient maire de Cadarsac","y":1805}]}
+   {"ll":[44.86,-0.28],"n":"Cadarsac (Gironde)","t":"Vers 1805, Pierre-Édouard Dagoty, peintre miniaturiste, s'installe en Gironde et devient maire de Cadarsac","y":1805}]},
+ {"id":"lepoutre","titre":"Josse Benjamin Lepoutre, de Linselles à la Catalogne","annee":1791,"pid":"pf73_sib1","note":"Points placés au cœur de chaque théâtre d'opérations : son état de services donne les armées et les années, pas les villes.",
+  "etapes":[
+   {"ll":[50.736,3.078],"n":"Linselles","t":"Naissance le 8 novembre 1772 ; entre au service le 1er septembre 1791, capitaine au 2e bataillon de volontaires du Nord.","y":1772},
+   {"ll":[49.08,4.77],"n":"Champagne","t":"1792-1793 : armée du Nord et campagne de Champagne.","y":1792},
+   {"ll":[50.47,4.87],"n":"Sambre et Meuse","t":"De fin 1793 à 1798 (ans II à VI) : armées des Ardennes et de Sambre-et-Meuse, puis du Rhin et de Batavie ; élu chef de bataillon en décembre 1794.","y":1794},
+   {"ll":[50.36,7.59],"n":"Rhin","t":"Armée du Rhin (ans II à VIII) ; de mars 1796 à mai 1800, il commande le 1er bataillon de la 48e demi-brigade de ligne.","y":1796},
+   {"ll":[52.09,5.12],"n":"Batavie","t":"Batavie, la Hollande occupée (ans II à VIII) ; réformé pour mauvaise santé en mai 1800.","y":1799},
+   {"ll":[45.44,10.99],"n":"Italie du Nord","t":"1804-1805 : armée d'Italie, comme sous-inspecteur aux revues (depuis décembre 1801).","y":1805},
+   {"ll":[40.85,14.27],"n":"Naples","t":"1806-1809 : armée de Naples, sous le roi Joseph Bonaparte.","y":1806},
+   {"ll":[47.27,11.39],"n":"Tyrol","t":"1810 : Tyrol, après la révolte d'Andreas Hofer.","y":1810},
+   {"ll":[41.65,-4.72],"n":"Nord de l'Espagne","t":"1811-1814 : armée du Nord de l'Espagne (l'ordre et la durée de chaque affectation en Espagne ne sont pas connus).","y":1811},
+   {"ll":[41.65,-0.88],"n":"Aragon","t":"1811-1814 : armée d'Aragon.","y":1812},
+   {"ll":[41.39,2.17],"n":"Catalogne","t":"1811-1814 : armée de Catalogne.","y":1814},
+   {"ll":[50.29,2.78],"n":"Arras","t":"Chevalier de la Légion d'honneur (rang du 17 janvier 1815) ; prête serment à Arras le 22 novembre 1816.","y":1816}]}
 ]

@@ -203,6 +203,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Pastilles jaunes « à savoir » (personne avec une anecdote `anecdote` ou un récit) : retirées
   de la roue le 9 décembre 2026 ; elles restent dans la vue Arbre (`Tree.js`), et la légende
   ne les mentionne que pour cette vue.
+- Carte, « Voyages remarquables » (`public/data/voyages.json`, fichier statique, pas dans la
+  base) : Wibaux, Canterbury, Smyrne, Florence et, depuis le 12 décembre 2026, les campagnes de
+  Josse Benjamin Lepoutre (12 étapes, points au cœur de chaque théâtre d'opérations).
 - Carte, modes Lieux, Berceaux, Trajets (ancien nom « Déplacements ») et Origines. Un berceau
   est le lieu où une branche (tout un grand-parent) compte le plus de naissances, pas le plus
   ancien lieu du nom : pour la branche Certain c'est Conflans-Sainte-Honorine (93 naissances),
@@ -329,6 +332,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre relues sur l'état de services et
+  contexte vérifié en ligne (fiche mise à jour, confiance 90) ; nouveau voyage sur la carte « de
+  Linselles à la Catalogne ». Trace : `scripts/archives/2026-12-12-lepoutre-campagnes-verif.*`.
 - 2026-12-12, Nils : famille Certain complétée : 7 fiches créées (4 enfants de Joseph Certain,
   3 frères), liens parents, enfants, frères et sœurs à jour ; 2 908 personnes. Trace :
   `scripts/archives/2026-12-12-certain-famille.*`.

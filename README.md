@@ -8,7 +8,8 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
   écrits dans sa case (lisibles en zoomant, comme sur l'ancien site) ; chaque fratrie est rangée
   sous ses deux parents (frères et sœurs à côté de l'ancêtre, sur le même anneau), avec le fil rouge entre la personne choisie et Carole ou Olivier,
   la recherche qui centre la personne trouvée, les couleurs par branche (grand-parent) ou par nom.
-- **Carte** : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables,
+- **Carte** : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
+  (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
   peuplement de chaque région et les arrivées de peuples estimées (badge « Estimation »).
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
