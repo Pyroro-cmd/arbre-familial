@@ -1,0 +1,111 @@
+{
+ "_info": "Nils, 12 décembre 2026 : Théodore Leuridan, Histoire de Linselles (1883), passages sur les familles de l'arbre ; acte de naissance de Joseph Certain (Bléville, an VIII) ; note de décès du dossier Léonore de Josse Benjamin Lepoutre.",
+ "_src": "Théodore Leuridan, Histoire de Linselles, Lille, L. Danel, 1883 (édition numérisée par Christophe Yernaux, lillechatellenie.fr)",
+ "pf73_sib0": [
+  {
+   "k": "fait",
+   "t": "Né à Linselles le 7 novembre 1776, fils de Pierre-François Lepoutre, fermier des Wattines et député de 1789, et de Marie Angélique Delputte. Fixé à Roubaix, il y fait le négoce jusqu'en 1828 ; on l'appelle M. Lepoutre-Decottegnies. Fondateur et bienfaiteur du couvent et de l'école des Carmélites de Roubaix. Mort à Roubaix le 11 avril 1834.",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 243",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 85
+  }
+ ],
+ "pf1735": [
+  {
+   "k": "fait",
+   "t": "Élu le 2 avril 1789 par l'assemblée du tiers état, l'un des quatre députés de la châtellenie de Lille aux États généraux ; maire de Linselles de novembre 1791 à novembre 1792.",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 218 et 222",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 85
+  },
+  {
+   "k": "fait",
+   "t": "Mort à Linselles le 16 juillet 1801 ; le décès est déclaré par deux de ses fils, Constantin, 28 ans, commandant de bataillon, et Pierre-François, 27 ans, sergent-major au 3e bataillon de la 48e demi-brigade. Leuridan le dit né vers 1736, fils de Constantin et de Catherine-Françoise Destombes, époux d'Angélique Delputte. Un portrait d'après Lambert figure dans la réimpression de l'ancien Moniteur.",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 236",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 85
+  }
+ ],
+ "pf1773": [
+  {
+   "k": "fonction",
+   "t": "En juillet 1801, sergent-major au 3e bataillon de la 48e demi-brigade (âgé de 27 ans, il déclare le décès de son père).",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 236",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 80
+  }
+ ],
+ "pf73_sib1": [
+  {
+   "k": "document",
+   "t": "Dossier de la Légion d'honneur (base Léonore, LH/1599/13) : la chemise porte la note « Mort le 11 mai 1852 » (mois à confirmer, peut-être mars), ajoutée par la Grande Chancellerie.",
+   "s": "Archives nationales, base Léonore, LH/1599/13 (notice L1599013)",
+   "u": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/L1599013",
+   "conf": 70
+  },
+  {
+   "k": "verifier",
+   "t": "Au décès de leur père en juillet 1801, Leuridan cite un fils « Constantin », 28 ans, commandant de bataillon. Josse Benjamin, né en novembre 1772 et ancien chef de bataillon, a exactement cet âge : il pourrait s'agir de lui sous un autre prénom d'usage, ou d'une erreur de l'auteur.",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 236",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 40
+  }
+ ],
+ "constantin": [
+  {
+   "k": "fonction",
+   "t": "Échevin des Franchises de Blaton et Linselles de 1750 à 1756 (liste des échevins).",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 66",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 70
+  }
+ ],
+ "fv_destombes1667": [
+  {
+   "k": "verifier",
+   "t": "Un Jacques Destombes est échevin de Linselles pour la châtellenie de 1723 à 1741, et un Jacques Destombes, fermier des Escalus, est parrain d'une cloche le 17 juillet 1738 : probablement lui, peut-être un parent du même nom.",
+   "s": "Leuridan, Histoire de Linselles (1883), p. 66 et 129",
+   "u": "http://www.lillechatellenie.fr",
+   "conf": 50
+  }
+ ],
+ "fv_certain1799": [
+  {
+   "k": "document",
+   "t": "Acte de naissance n° 5 de Bléville, dressé le 12 frimaire an VIII (3 décembre 1799) : né la veille, 11 frimaire an VIII (2 décembre 1799), à onze heures du matin, fils de Jean-Baptiste François Certain, cordonnier, et de Geneviève Poret. Témoins : Charles Joseph Placide Latourte, menuisier, 32 ans, et Marie Françoise Le Comte, domestique, 28 ans. Acte reçu par Louis Fromentin, agent de la commune.",
+   "s": "Archives départementales de Seine-Maritime, état civil de Bléville, naissances an VIII, acte n° 5",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 95
+  }
+ ],
+ "_changements": {
+  "fv_certain1799": {
+   "birth": [
+    "3 décembre 1799, Le Havre",
+    "2 décembre 1799, Bléville (Le Havre)"
+   ]
+  },
+  "pf73_sib1": {
+   "death": [
+    "",
+    "11 mai 1852 (lecture probable)"
+   ],
+   "uncertain": "phrase ajoutée sur la note de décès"
+  },
+  "pf73_sib0": {
+   "birth": [
+    "v. 1777",
+    "7 novembre 1776, Linselles"
+   ],
+   "death": [
+    "",
+    "11 avril 1834, Roubaix"
+   ],
+   "job": [
+    "",
+    "Négociant à Roubaix"
+   ],
+   "note": "phrase ajoutée sur les Carmélites"
+  }
+ }
+}

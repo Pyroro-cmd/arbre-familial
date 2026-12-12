@@ -237,9 +237,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Nils (11 décembre 2026) : parcours de Josse Benjamin Lepoutre d'après son dossier de la Légion
-  d'honneur (Léonore LH/1599/13, envoyé en PDF dans sa discussion) ; lecture commencée, reprise
-  programmée le samedi 12 décembre à 7 h.
+- Nils : 20 actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse,
+  1799-1868 ; naissances, bans, mariages, décès) envoyés dans sa discussion pour préciser les
+  fiches et les dates. Seul le premier est lu (naissance de Joseph Certain, an VIII) ; Nils a
+  demandé le coût avant de lire les 19 autres : en attente de sa réponse.
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -281,6 +282,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- *Histoire de Linselles* de Théodore Leuridan (1883, 273 p., PDF envoyé par Nils) : passages
+  Lepoutre, Delputte et Destombes exploités le 12 décembre 2026. Restent à regarder, si utile :
+  Leduc, Lehoucq, Duquesnoy, Ramery, Debailleul, Chombart (noms courants, homonymes probables).
+- Josse Benjamin Lepoutre : Leuridan cite au décès du père (1801) un fils « Constantin », 28 ans,
+  commandant de bataillon ; peut-être Josse Benjamin sous un autre prénom. À vérifier dans
+  l'acte de décès de Pierre-François Lepoutre (Linselles, 27 messidor an IX).
 - Archives nationales, fonds « Décrets de naturalisation de l'année … » (sous-série BB/11) :
   le titre est trompeur. Ces boîtes mélangent naturalisations, réintégrations dans la qualité
   de Français, admissions à domicile, autorisations de servir à l'étranger, et aussi changements
@@ -312,6 +319,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Josse Benjamin Lepoutre, décès « 11 mai 1852 » (note du dossier Léonore,
+  lecture probable) ; Joseph Certain né le 2 décembre 1799 à Bléville (acte d'an VIII, la date
+  du 3 était celle de la déclaration) ; *Histoire de Linselles* (Leuridan) : Louis-François
+  Lepoutre (1776-1834, négociant, fondateur des Carmélites de Roubaix), mandats de
+  Pierre-François (député, maire 1791-1792), Pierre-François fils sergent-major à la 48e
+  demi-brigade en 1801, Constantin échevin 1750-1756, Jacques Destombes à vérifier.
+  Trace : `scripts/archives/2026-12-12-linselles-certain.*`.
 - 2026-12-11, Nils : dossier Léonore de Josse Benjamin Lepoutre en cours de lecture (services
   1791-1814, chevalier de la Légion d'honneur en 1815) ; reprise programmée le 12 décembre.
 - 2026-12-11, Nils : question sur les « Décrets de naturalisation de l'année 1885 » (BB/11) :
