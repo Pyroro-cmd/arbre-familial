@@ -290,6 +290,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
+  l'appli (site autorisé), recherche « Tous les champs » = « Havre 1850 » (le champ Commune
+  attend la liste) ; les registres de Bléville sont rangés sous « Havre (Le), ancienne commune
+  Bléville ». Les images se lisent directement en IIIF :
+  `/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/havre_le/bleville/fonds_departemental_nmd/<année>/<fichier>/FOND.TIF/<x,y,l,h>/800,/0/default.jpg`
+  (nom de fichier relevé dans `performance.getEntriesByType('resource')`). Lire d'abord la
+  table annuelle (dernières vues), puis viser la vue. Coût : environ 10 images par acte.
 - Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
   décès de Jean-Baptiste François (1850), Geneviève Poret, Marie Honorine Saint-Requier,
@@ -347,6 +354,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : premier acte de la liste n° 1 trouvé en ligne : décès de Jean-Baptiste
+  François Certain (Bléville, 2 mars 1850, n° 15) ; Geneviève Poret vivante en 1850 ; Marie Rose
+  Certain (1764-1850, fille de Jean-Baptiste Certain et Marie Geneviève Mollet), lien à établir.
+  Trace : `scripts/archives/2026-12-12-certain-deces.*`.
 - 2026-12-12, Nils : liste des autres sources possibles pour la famille Certain (AD76 et hors
   AD76), notée dans les Pistes, sans rien ouvrir.
 - 2026-12-12, Nils : Angèle Désirée Certain (1868) n'est pas Marie « Taraine » : fiche créée
