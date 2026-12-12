@@ -93,6 +93,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   personne, dont une montrée directement en photo de profil, et une galerie dans la fiche.
   Ordre : lignée directe la plus proche d'abord (parents, grands-parents…), puis personnes
   avec des faits marquants, puis les autres.
+- Sources (choix de Nils, 12 décembre 2026) : chaque élément « Archives et faits » pointe vers
+  le document lui-même quand il est en ligne (visionneuse avec le numéro de vue, par exemple
+  AD76 `/ark:/50278/<id>/dao/0/<vue>`, ou image IIIF `…/FOND.TIF/full/full/0/default.jpg`),
+  jamais vers l'accueil du site si un lien direct existe.
 - Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
   avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
@@ -290,6 +294,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Liens directs à poser (12 décembre 2026) : environ 45 éléments AD76 de la famille Certain
+  pointent encore vers l'accueil du site (actes envoyés en fichiers par Nils, ou vues non notées),
+  plus 4 vers archives.paris.fr et 7 vers lillechatellenie.fr. Liste : éléments dont `u` est une
+  simple adresse de site. Pour les AD76 : retrouver chaque registre par la recherche « Tous les
+  champs » (texte, sans image), relever l'identifiant ark et le numéro de vue. Demande le
+  navigateur de l'appli (indisponible le 12 décembre après-midi).
 - Sources à mobiliser, classées et avec ce que Claude peut ouvrir lui-même : `docs/SOURCES.md`
   (12 décembre 2026). Méthode : index par nom (Nils) -> référence -> lecture de l'acte (Claude).
 - Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
@@ -375,6 +385,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : règle des liens directs vers les documents ; 6 éléments corrigés (décès de
+  Joseph Désiré Certain, Angélique Dodet, Marie Honorine Saint-Requier, Silénie Certain, table
+  de 1895). Trace : `scripts/archives/2026-12-12-liens-directs.*`.
 - 2026-12-12, Nils : `docs/SOURCES.md` complété (par département de l'arbre, recensements,
   successions, notaires, matricules, ANMT de Roubaix, Smyrne aux Archives diplomatiques,
   associations du Nord, des Yvelines, des Côtes-d'Armor, données ouvertes).

@@ -1,0 +1,11 @@
+{
+ "_info": "Nils, 12 décembre 2026 : liens directs vers les images d'actes AD76 au lieu du lien vers l'accueil du site.",
+ "liens": {
+  "certain_js#4": "https://www.archivesdepartementales76.net/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/havre_le/havre_le/fonds_departemental_d/1888-01-01_1888-06-30/FRAD076_4E12463_0489/FOND.TIF/full/full/0/default.jpg",
+  "certain_honorine#3": "https://www.archivesdepartementales76.net/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/havre_le/havre_le/fonds_departemental_d/1888-01-01_1888-06-30/FRAD076_4E12463_0489/FOND.TIF/full/full/0/default.jpg",
+  "dodet_a#2": "https://www.archivesdepartementales76.net/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/saint-etienne-du-rouvray/saint-etienne-du-rouvray/fonds_communal_nmd/1883/AD76_EC_5MI2496_05_0037/FOND.TIF/full/full/0/default.jpg",
+  "fv_saintrequi1805#3": "https://www.archivesdepartementales76.net/ark:/50278/0257f1a728f915f04166e6f7007dacbc/dao/0/123",
+  "certain_silenie#0": "https://www.archivesdepartementales76.net/ark:/50278/0257f1a728f915f04166e6f7007dacbc/dao/0/115",
+  "fv_certain1769#3": "https://www.archivesdepartementales76.net/ark:/50278/0257f1a728f915f04166e6f7007dacbc/dao/0/496"
+ }
+}
