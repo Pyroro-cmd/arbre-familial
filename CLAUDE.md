@@ -294,12 +294,16 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
-- Liens directs à poser (12 décembre 2026) : environ 45 éléments AD76 de la famille Certain
-  pointent encore vers l'accueil du site (actes envoyés en fichiers par Nils, ou vues non notées),
-  plus 4 vers archives.paris.fr et 7 vers lillechatellenie.fr. Liste : éléments dont `u` est une
-  simple adresse de site. Pour les AD76 : retrouver chaque registre par la recherche « Tous les
-  champs » (texte, sans image), relever l'identifiant ark et le numéro de vue. Demande le
-  navigateur de l'appli (indisponible le 12 décembre après-midi).
+- Liens directs (12 décembre 2026) : faits pour 36 éléments de plus (AD76 et livre de Leuridan sur
+  Lillonum). Méthode qui marche pour un acte envoyé en fichier : empreinte 40×30 de l'image du
+  fichier (Python), puis dans le navigateur de l'appli, sur la page des AD76, comparaison avec
+  chaque vue du registre (manifeste `/ark:/50278/<id>/manifest`, vignettes IIIF
+  `<service>/full/400,/0/default.jpg`, filtre passe-haut) : la bonne vue sort à 0,98-0,99, les
+  autres sous 0,97. Le numéro de vue du lien `/dao/0/<n>` est le rang dans le manifeste, pas le
+  numéro du fichier. Restent : naissance de Louise Euphrosine (Le Havre 1841, registre en ligne
+  incomplet, introuvable), éléments qui citent plusieurs actes, décès de Bléville 1850 et mariage
+  de 1818 (lien vers le registre, sans numéro de vue), 5 éléments des Archives de Paris (mariage
+  17e 1867 n° 532, fichier reconstitué 1847 : la recherche par date du site n'a pas répondu).
 - Sources à mobiliser, classées et avec ce que Claude peut ouvrir lui-même : `docs/SOURCES.md`
   (12 décembre 2026). Méthode : index par nom (Nils) -> référence -> lecture de l'acte (Claude).
 - Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
@@ -385,6 +389,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : liens directs posés sur 36 éléments de plus (actes Certain des AD76 retrouvés
+  par comparaison d'images, sans lire d'image ; livre de Leuridan sur Lillonum). Trace :
+  `scripts/archives/2026-12-12-liens-directs.*`.
 - 2026-12-12, Nils : règle des liens directs vers les documents ; 6 éléments corrigés (décès de
   Joseph Désiré Certain, Angélique Dodet, Marie Honorine Saint-Requier, Silénie Certain, table
   de 1895). Trace : `scripts/archives/2026-12-12-liens-directs.*`.
