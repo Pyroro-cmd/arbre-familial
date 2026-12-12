@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "auteur": "Nils (Claude)",
+ "demande": "Nils : créer seulement la fiche d'Eugénie Marguerite (pas les enfants)",
+ "fiche": {
+  "id": "saintrequi_eugenie",
+  "name": "Eugénie Marguerite Saint-Requier",
+  "sex": "F",
+  "birth": "vers 1804",
+  "death": "",
+  "job": "",
+  "note": "Sœur de Marie Honorine Saint-Requier ; épouse de Nicolas Certain, frère de Joseph.",
+  "uncertain": "",
+  "anecdote": "",
+  "spouse_text": "Nicolas Certain (10 août 1824, Bléville)",
+  "line": "af48",
+  "gen": 5,
+  "direct": false,
+  "imp": false,
+  "anc": "",
+  "parents": [
+   {
+    "id": "fv_saintrequi1766",
+    "n": "Louis Alexandre Saint-Requier"
+   },
+   {
+    "id": "fv_potel1768",
+    "n": "Gabrielle Catherine Honorine Potel"
+   }
+  ],
+  "children": [],
+  "siblings": [
+   {
+    "id": "fv_saintrequi1805",
+    "n": "Marie Honorine Saint-Requier"
+   }
+  ],
+  "spouses": [
+   {
+    "id": "certain_nicolas",
+    "n": "Nicolas Certain"
+   }
+  ],
+  "sources": [
+   [
+    "Filae, index de l'état civil des Archives de Seine-Maritime (abonnement), mariages de Bléville 1824, acte n° 127 (d'après la référence Filae)",
+    "https://www.filae.com/viewer?filaeDocId=74871720-1295-4752-81BB-D337F9C98591&idActe=0E4BC418-E9B0-4B4F-80C6-51034BCD3CC2&baseType=4&withImage=true"
+   ]
+  ],
+  "decorations": [],
+  "archives": [
+   {
+    "k": "document",
+    "t": "Mariée à Bléville le 10 août 1824, à 20 ans, avec Nicolas Certain, 20 ans, fils de Jean-Baptiste François Certain et de Geneviève Poret. Elle est fille de Louis Alexandre Saint-Requier et de Gabrielle Catherine Honorine Potel, donc sœur de Marie Honorine, qui avait épousé l'année d'avant Joseph Certain, frère de Nicolas.",
+    "s": "Filae, index de l'état civil des Archives de Seine-Maritime (abonnement), mariages de Bléville 1824, acte n° 127 (d'après la référence Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=74871720-1295-4752-81BB-D337F9C98591&idActe=0E4BC418-E9B0-4B4F-80C6-51034BCD3CC2&baseType=4&withImage=true",
+    "conf": 85
+   },
+   {
+    "k": "fait",
+    "t": "Encore citée comme épouse de Nicolas Certain à la mort de celui-ci (Le Havre, 31 mars 1873). Leurs enfants relevés dans l'index Filae sont listés sur la fiche de Nicolas.",
+    "s": "Filae, index de l'état civil des Archives de Seine-Maritime (abonnement), décès du Havre 1873, acte n° 733 (d'après la référence Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=83F6F71B-4DE0-4120-AD3D-FD7C1B10609D&idActe=66240C14-C5FD-45AA-B56E-CF37215BC485&baseType=4&withImage=true",
+    "conf": 75
+   }
+  ]
+ },
+ "liens": [
+  "enfant de fv_saintrequi1766 et fv_potel1768",
+  "sœur de fv_saintrequi1805",
+  "épouse de certain_nicolas"
+ ]
+}

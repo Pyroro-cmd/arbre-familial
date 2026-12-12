@@ -367,7 +367,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Eugénie Marguerite Saint-Requier (sœur de Marie Honorine : deux frères Certain ont épousé deux sœurs) et mort le
   31 mars 1873 (13 enfants relevés, sans fiches), Honorine Flore morte le 13 octobre 1897 (7 enfants Fornairon relevés,
   sans fiches ; Jacques Fornairon mort en 1889). Louis Alphonse : seule sa naissance est indexée. Restent : Angèle
-  Désirée, Louis Alphonse, fiche d'Eugénie Marguerite et des enfants (à décider avec Nils) ; mariage Certain-Poret (1796) ;
+  Désirée, Louis Alphonse ; fiche d'Eugénie Marguerite créée (`saintrequi_eugenie`, choix de Nils : pas de fiches pour les enfants) ; mariage Certain-Poret (1796) ;
   registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
   Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
   archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
@@ -431,6 +431,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : fiche d'Eugénie Marguerite Saint-Requier créée (épouse de Nicolas Certain, sœur de Marie Honorine), reliée à ses parents, sa sœur et son mari ; pas de fiches pour les enfants (choix de Nils) ; 2 913 personnes. Trace : `scripts/archives/2026-12-12-saintrequier-eugenie.*`.
 - 2026-12-12, Nils : Filae Premium (index état civil AD76) : décès de Florence Zélie (1841), Geneviève Poret (Bléville 1851), Léon (1868), Nicolas (1873) et Honorine Flore (1897), mariage de Nicolas avec Eugénie Marguerite Saint-Requier (Bléville 1824) ; enfants de Nicolas et d'Honorine Flore relevés ; 2 lectures anciennes de tables corrigées. Trace : `scripts/archives/2026-12-12-certain-filae.*`.
 - 2026-12-12, Nils : Filae Premium : Angélique Dodet absente ; Filae n'indexe pas les tables de Rouen et du Havre pour 1883 (test fait) ; piste « Certain-Gardé » (Aisne, 1954) notée, sans doute une autre Marie.
 - 2026-12-12, Nils : Filae avec son compte gratuit : lieux, dates et filtres réservés à Premium ; Angélique Dodet toujours introuvable dans ce qui est visible.
