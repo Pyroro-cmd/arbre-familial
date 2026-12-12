@@ -304,8 +304,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   arrêtés de placement d'office (AD76, série X ou M, cote à trouver) ; ville du Havre : frais
   d'entretien des aliénés indigents ; (5) tribunal civil du Havre (série U) : séparation de corps,
   administrateur provisoire ; (6) presse du Havre 1875-1883 (Gallica, Retronews) ; (7) naissance
-  de Marie Certain (date inconnue : une naissance peu avant l'internement orienterait vers une
-  folie dite puerpérale, à vérifier) ; (8) Rapports médicaux imprimés de Saint-Yon (Gallica).
+  de Marie Certain : **trouvée le 12 décembre 2026** (17 novembre 1877, 10 rue Saint-Jacques ; les deux
+  parents marchands de fruits), plus de cinq ans avant le décès à l'asile ; date d'entrée à l'asile inconnue ; (8) Rapports médicaux imprimés de Saint-Yon (Gallica).
   « Journalière » dans l'acte de décès : déclaration du personnel de l'asile, à ne pas surinterpréter.
 - Liens directs (12 décembre 2026) : faits pour 36 éléments de plus (AD76 et livre de Leuridan sur
   Lillonum). Méthode qui marche pour un acte envoyé en fichier : empreinte 40×30 de l'image du
@@ -334,6 +334,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Mieux : un relevé ou index nominatif (Filae, Geneanet, cercle généalogique du Havre) consulté
   par Nils, puis lecture ciblée de l'acte. Bléville 1853-1872 (4 E 9927, vues 0108-0172) :
   vues 0134-0135 = naissances P-R ; décès plus loin dans le fichier.
+- Tables décennales du Havre 1873-1882 (naissances, 4 E 9906 « A à D », 4 E 9907…) : **alphabétiques par nom**
+  (constat du 12 décembre 2026), contrairement à 1853-1862 : les Certain sont aux vues 110-111 du volume A-D.
+  Méthode pour trouver la vue d'un acte : en-tête de date d'une vue (environ 4 actes par vue, 8 à 9 actes par
+  jour au Havre en 1877), puis marges des vues voisines (numéro et nom). Environ 15 images pour Marie.
 - Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
   (faits le 12 décembre 2026 : décès de Jean-Baptiste François, Joseph Désiré, Angélique Dodet,
@@ -403,6 +407,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : naissance de Marie Certain (« Taraine ») trouvée avec Chrome : Marie Joséphine Angélique, née au Havre le 17 novembre 1877 (acte n° 2741), parents marchands de fruits rue Saint-Jacques ; mariée à Paris 1er le 25 mai 1903 avec Jean Joseph Émile Éloi Daumy. Fiche mise à jour (nom, date, conjoint, 2 éléments), métier noté chez ses parents. Trace : `scripts/archives/2026-12-12-certain-marie.*`.
 - 2026-12-12, Nils : avec Chrome, recherche interne du site Worms et lecture des bulletins AFCAN de juillet 2000 à janvier 2002 : rien sur Gérard van Hille ni sur le « Pierre Guillaumat ».
 - 2026-12-12, Nils : deuxième passe sur les sites cités (Auke Visser, marine-marchande.net, Worms, AFCAN dont le bulletin de mai 2001, IFMER) : le nom de Gérard van Hille n'y apparaît pas ; détail dans les Pistes.
 - 2026-12-12, Nils : recherche de preuves sur Gérard van Hille commandant du « Pierre Guillaumat » : rien en ligne qui le nomme ; identité trouvée (Insee : né à Tourcoing le 19/09/1928, mort à La Baule le 09/01/2001) ; relève des commandants documentée par Daniel Rigolet ; sources à consulter notées dans les Pistes.
