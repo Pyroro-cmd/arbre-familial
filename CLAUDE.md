@@ -290,6 +290,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Sources à mobiliser, classées et avec ce que Claude peut ouvrir lui-même : `docs/SOURCES.md`
+  (12 décembre 2026). Méthode : index par nom (Nils) -> référence -> lecture de l'acte (Claude).
 - Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
   l'appli (site autorisé), recherche « Tous les champs » = « Havre 1850 » (le champ Commune
   attend la liste) ; les registres de Bléville sont rangés sous « Havre (Le), ancienne commune
@@ -373,6 +375,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : liste des sources pour compléter l'arbre (index par nom, images d'actes,
+  militaires, notaires, presse, données ouvertes) : `docs/SOURCES.md`.
 - 2026-12-12, Nils : registres militaires de Pierre-François Lepoutre fils vérifiés : 48e de
   2e formation en GR 18 YC (pas en ligne a priori) ; GR 16 YC et 17 YC en ligne (voir Pistes).
 - 2026-12-12, Nils : Pierre-François Lepoutre fils (`pf1773`, sergent-major au 3e bataillon de la
