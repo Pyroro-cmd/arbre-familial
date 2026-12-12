@@ -296,8 +296,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Angélique Dodet (`dodet_a`), morte en 1883 à l'asile de Saint-Yon (asile départemental des
   femmes, Saint-Étienne-du-Rouvray) : question de Nils (12 décembre 2026) sur la cause et les
-  circonstances de l'internement. Pistes par ordre de coût : (1) table des successions du bureau
-  du Havre 1883 (AD76, 3 Q, indexée sur Filae) puis déclaration de succession ; (2) contrat de
+  circonstances de l'internement. Pistes par ordre de coût : (1) table des successions et absences : **essai du 12 décembre 2026** : sur le
+  site des AD76 (rubrique Enregistrement, `/archive/recherche/enregistrement/n:302`, filtre Bureau + Typologie), les
+  tables du bureau du Havre ne commencent qu'en 1944 (3 Q 28/740) ; celles de Rouen 1er bureau (1882-1884, ark
+  `vta94056a739ad513a4`, lettre D vers les vues 36-60) et 2e bureau (1883-1884, 3 Q 38/1720, ark `vta9473c114f20742e1`,
+  lettre D vues 38-58) concernent les rues de Rouen ; lettre D de février à mai 1883 parcourue en basse définition,
+  pas de « Dodet » vu (non certain). Bureau de Saint-Étienne-du-Rouvray (canton de Grand-Couronne jusqu'en 1892)
+  non identifié. Le plus simple : index nominatif Filae des tables de Seine-Maritime (« Dodet », 1883), par Nils ; (2) contrat de
   mariage du 6 août 1867 chez Me Jozon (Minutier central) : dot, fortune des Dodet ; (3) registres
   de délibérations de la commission de surveillance de Saint-Yon (AD76, fonds des hôpitaux en
   ligne, délai de 120 ans ; aussi au CH du Rouvray) : pensions, remises, noms ; (4) préfecture :
@@ -407,6 +412,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : table des successions d'Angélique Dodet (1883) cherchée avec Chrome : bureau du Havre en ligne seulement à partir de 1944 ; Rouen 1er et 2e bureaux parcourus (lettre D, février à mai 1883) sans la trouver ; bureau de Saint-Étienne-du-Rouvray non identifié. Environ 20 images. Suite proposée : index Filae (voir Pistes).
 - 2026-12-12, Nils : naissance de Marie Certain (« Taraine ») trouvée avec Chrome : Marie Joséphine Angélique, née au Havre le 17 novembre 1877 (acte n° 2741), parents marchands de fruits rue Saint-Jacques ; mariée à Paris 1er le 25 mai 1903 avec Jean Joseph Émile Éloi Daumy. Fiche mise à jour (nom, date, conjoint, 2 éléments), métier noté chez ses parents. Trace : `scripts/archives/2026-12-12-certain-marie.*`.
 - 2026-12-12, Nils : avec Chrome, recherche interne du site Worms et lecture des bulletins AFCAN de juillet 2000 à janvier 2002 : rien sur Gérard van Hille ni sur le « Pierre Guillaumat ».
 - 2026-12-12, Nils : deuxième passe sur les sites cités (Auke Visser, marine-marchande.net, Worms, AFCAN dont le bulletin de mai 2001, IFMER) : le nom de Gérard van Hille n'y apparaît pas ; détail dans les Pistes.
