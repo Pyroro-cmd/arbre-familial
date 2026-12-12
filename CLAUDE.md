@@ -290,6 +290,20 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
+  (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
+  décès de Jean-Baptiste François (1850), Geneviève Poret, Marie Honorine Saint-Requier,
+  Honorine Flore, Joseph Désiré (1888), Angélique Dodet ; devenir de Louis Alphonse, Florence
+  Zélie, Angèle Désirée ; mariages de Nicolas, Jean, Léon ; mariage Certain-Poret (1796) ;
+  registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
+  Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
+  archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
+  série 3 Q, en ligne, indexées sur Filae) et autres tables de l'Enregistrement avant 1866 ;
+  (4) Inscription maritime du Havre (sous-série 6 P, en ligne) pour Jacques Fornairon et les
+  Saint-Requier ; (5) répertoires des notaires du Havre (2 E) ; (6) listes de conscription
+  (1 R) pour les frères de Joseph et Louis Alphonse ; (7) hors AD76 : contrat de mariage du
+  6 août 1867 chez Me Jozon (Minutier central, Archives nationales ; deux notaires Jozon à
+  Paris en 1867), listes électorales et état civil communal (archives municipales du Havre).
 - Josse Benjamin Lepoutre : son dossier individuel au Service historique de la Défense
   (Vincennes) donnerait ses affectations exactes ; ces dossiers ne sont pas numérisés
   (consultation sur place) et sa cote n'a pas été trouvée par recherche web le 12 décembre 2026
@@ -333,6 +347,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : liste des autres sources possibles pour la famille Certain (AD76 et hors
+  AD76), notée dans les Pistes, sans rien ouvrir.
 - 2026-12-12, Nils : Angèle Désirée Certain (1868) n'est pas Marie « Taraine » : fiche créée
   (fille de Joseph Désiré Certain et d'Angélique Dodet) ; 2 911 personnes. Trace :
   `scripts/archives/2026-12-12-certain-angele.*`.
