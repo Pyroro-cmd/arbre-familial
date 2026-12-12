@@ -307,7 +307,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   conjoints masqués ; « Angélique Dodet » : 1 seul résultat (Saône-et-Loire, sans rapport) ; « Angélique Certain » :
   18 résultats dont 8 visibles, aucun en 1883. Piste vue au passage : « CERTAIN Marie Joséphine Angèle », née en
   1878, morte en 1954 dans l'Aisne (tables de l'Aisne) : peut-être Marie « Taraine » épouse Daumy, à vérifier.
-  Il faut que Nils se connecte à Filae (compte gratuit pour tout voir, Premium pour les détails) ; (2) contrat de
+  Avec le compte gratuit de Nils (12 décembre 2026, 21 h) : dates, lieux et conjoints restent masqués, et les filtres
+  (lieu, dates) sont réservés à Premium ; « Dodet » toutes tables = 663 résultats, aucun visible en Seine-Maritime ;
+  il faut Premium (ou un essai) pour conclure ; (2) contrat de
   mariage du 6 août 1867 chez Me Jozon (Minutier central) : dot, fortune des Dodet ; (3) registres
   de délibérations de la commission de surveillance de Saint-Yon (AD76, fonds des hôpitaux en
   ligne, délai de 120 ans ; aussi au CH du Rouvray) : pensions, remises, noms ; (4) préfecture :
@@ -417,6 +419,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Filae avec son compte gratuit : lieux, dates et filtres réservés à Premium ; Angélique Dodet toujours introuvable dans ce qui est visible.
 - 2026-12-12, Nils : Filae ouvert dans Chrome sans compte : Angélique Dodet introuvable dans ce qui est visible ; piste possible pour Marie Certain (morte en 1954 dans l'Aisne ?) ; compte Filae de Nils nécessaire pour aller plus loin.
 - 2026-12-12, Nils : table des successions d'Angélique Dodet (1883) cherchée avec Chrome : bureau du Havre en ligne seulement à partir de 1944 ; Rouen 1er et 2e bureaux parcourus (lettre D, février à mai 1883) sans la trouver ; bureau de Saint-Étienne-du-Rouvray non identifié. Environ 20 images. Suite proposée : index Filae (voir Pistes).
 - 2026-12-12, Nils : naissance de Marie Certain (« Taraine ») trouvée avec Chrome : Marie Joséphine Angélique, née au Havre le 17 novembre 1877 (acte n° 2741), parents marchands de fruits rue Saint-Jacques ; mariée à Paris 1er le 25 mai 1903 avec Jean Joseph Émile Éloi Daumy. Fiche mise à jour (nom, date, conjoint, 2 éléments), métier noté chez ses parents. Trace : `scripts/archives/2026-12-12-certain-marie.*`.
