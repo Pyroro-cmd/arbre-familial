@@ -299,9 +299,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   table annuelle (dernières vues), puis viser la vue. Coût : environ 10 images par acte.
 - Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
-  décès de Jean-Baptiste François (1850), Geneviève Poret, Marie Honorine Saint-Requier,
-  Honorine Flore, Joseph Désiré (1888), Angélique Dodet ; devenir de Louis Alphonse, Florence
-  Zélie, Angèle Désirée ; mariage de Nicolas (Le Havre ou Ingouville ?) et acte de Léon ; mariage Certain-Poret (1796) ;
+  (faits le 12 décembre 2026 : décès de Jean-Baptiste François, Joseph Désiré, Angélique Dodet,
+  Marie Honorine Saint-Requier) ; restent : devenir de Louis Alphonse, Florence
+  Zélie, Angèle Désirée (non cherchés le 12 décembre 2026) ; décès de Geneviève Poret (entre 1853 et 1895,
+  sans doute au Havre) et d'Honorine Flore ; mariage de Nicolas (Le Havre ou Ingouville ?) et acte de Léon ; mariage Certain-Poret (1796) ;
   registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
   Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
   archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
@@ -354,6 +355,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : décès lus en ligne : Joseph Désiré Certain (Le Havre, 3 juin 1888, n° 1916 ;
+  déclaré par son neveu Arthur Charles Fornairon, musicien, fils d'Honorine Flore), Angélique Dodet
+  (asile de Saint-Étienne-du-Rouvray, 25 février 1883, n° 65), Marie Honorine Saint-Requier (Le Havre,
+  10 février 1895, n° 440). Découverte : Silénie Certain (prénom probable, 1811-1895), sœur de Joseph,
+  veuve Bidaux, morte la veille de sa belle-sœur : fiche créée (2 912 personnes). Geneviève Poret
+  morte entre 1850 et 1895, acte non trouvé. Environ 25 images. Trace :
+  `scripts/archives/2026-12-12-certain-deces-2.*`.
 - 2026-12-12, Nils : mariages des frères de Joseph Certain : Jean épouse Marie Madeleine Fauvel
   à Bléville le 25 novembre 1818 (acte lu ; Jean né le 22 février 1797, mère Geneviève Poret
   confirmée) ; Léon et Adélaïde Aglaé Gosselin à Sainte-Adresse, date de la table décennale

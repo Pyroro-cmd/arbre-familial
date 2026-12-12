@@ -1,0 +1,122 @@
+{
+ "_info": "Nils, 12 décembre 2026 : décès de Joseph Désiré Certain (1888), Angélique Dodet (1883), Marie Honorine Saint-Requier (1895) lus en ligne ; Silénie Certain (1811-1895), sœur de Joseph, découverte et ajoutée ; Geneviève Poret absente des décès de Bléville 1843-1852.",
+ "ajouts": {
+  "certain_js": [
+   {
+    "k": "document",
+    "t": "Mort chez lui au Havre, 2 bis rue Beauverger, le dimanche 3 juin 1888 à 5 h du matin, employé des postes, 54 ans, veuf d'Angélique Désirée Dodet. L'acte le dit né à Sainte-Adresse le 4 avril 1834 (son acte de naissance donne le 5) ; sa mère, Honorine Saint-Requier, marchande de poisson, est encore vivante. Déclaré par son neveu Arthur Charles Fornairon, musicien, 40 ans, et par un ami, commis.",
+    "s": "Archives de Seine-Maritime, état civil du Havre, décès 1er semestre 1888 (4 E 12463), acte n° 1916",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 95
+   }
+  ],
+  "dodet_a": [
+   {
+    "k": "document",
+    "t": "Morte le 25 février 1883 à 3 h du matin à l'asile départemental de Saint-Étienne-du-Rouvray, journalière, domiciliée au Havre (rue d'Albanie, lecture incertaine), 35 ans, née à Paris (2e arrondissement) le 27 octobre 1847, fille de Jean-Baptiste Désiré Dodet et de Victoire Pierrette Fauchier (lecture probable), épouse de Joseph Désiré Certain (mariés à Paris 17e le 8 août 1867). Décès déclaré par deux employés de l'asile.",
+    "s": "Archives de Seine-Maritime, état civil de Saint-Étienne-du-Rouvray, 1883 (3 num 118), décès n° 65",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 90
+   }
+  ],
+  "fv_saintrequi1805": [
+   {
+    "k": "document",
+    "t": "Morte chez elle au Havre, 16 rue de la Communauté, le 10 février 1895 à 2 h de l'après-midi, marchande de poisson, 88 ans ; née à Sainte-Adresse (date inconnue de l'officier), fille de feu Louis Alexandre Saint-Requier et de feue Gabrielle Catherine Honorine Potel ; veuve de Joseph Certain, épousé à Sainte-Adresse le 30 janvier 1823. Déclaré par deux amis, un coiffeur et un journalier.",
+    "s": "Archives de Seine-Maritime, état civil du Havre, décès 1er semestre 1895 (4 E 12505), acte n° 440",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 95
+   }
+  ],
+  "certain_honorine": [
+   {
+    "k": "fait",
+    "t": "Un fils : Arthur Charles Fornairon, musicien, 40 ans en 1888 (né vers 1848), qui déclare le décès de son oncle Joseph Désiré Certain.",
+    "s": "Archives de Seine-Maritime, état civil du Havre, décès 1888, acte n° 1916",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 85
+   }
+  ],
+  "fv_poret1773": [
+   {
+    "k": "fait",
+    "t": "Morte entre 1850 (vivante au décès de son mari) et février 1895 (dite « feue » à la mort de sa fille). Pas de décès à son nom dans la table décennale de Bléville 1843-1852 : sans doute après 1852, peut-être au Havre. Acte non trouvé pour l'instant.",
+    "s": "Archives de Seine-Maritime, tables décennales de Bléville 1833-1852 (4 E 9927)",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 60
+   }
+  ],
+  "fv_certain1769": [
+   {
+    "k": "verifier",
+    "t": "Autres Certain morts au Havre, sans lien établi : Henri Auguste Certain (22 janvier 1888, acte n° 227) et Joséphine Clarisse Certain, épouse Poupel (21 mai 1895, acte n° 1499).",
+    "s": "Archives de Seine-Maritime, tables annuelles des décès du Havre 1888 et 1895",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 40
+   }
+  ]
+ },
+ "nouvelle": {
+  "n": "Silénie Certain",
+  "b": "18 décembre 1811, Bléville (Le Havre)",
+  "d": "9 février 1895, Le Havre",
+  "note": "Sœur de Joseph Certain. Prénom lu « Silénie » (lecture probable).",
+  "sp": "Honoré Paschal Bidaux (12 avril 1858, Le Havre)",
+  "spl": [],
+  "par": [
+   {
+    "id": "fv_certain1769",
+    "n": "Jean-Baptiste François Certain"
+   },
+   {
+    "id": "fv_poret1773",
+    "n": "Geneviève Poret"
+   }
+  ],
+  "ch": [],
+  "sib": [
+   {
+    "id": "certain_jean",
+    "n": "Jean Certain"
+   },
+   {
+    "id": "fv_certain1799",
+    "n": "Joseph Certain"
+   },
+   {
+    "id": "certain_nicolas",
+    "n": "Nicolas Certain"
+   },
+   {
+    "id": "certain_leon",
+    "n": "Léon Certain"
+   }
+  ],
+  "unc": "",
+  "src": [
+   [
+    "Archives de Seine-Maritime, état civil du Havre, décès 1895 (4 E 12505), acte n° 407",
+    "https://www.archivesdepartementales76.net/"
+   ]
+  ],
+  "line": "ce",
+  "gen": 5,
+  "direct": false,
+  "ph": false,
+  "an": "",
+  "imp": false,
+  "sx": "F",
+  "dec": [],
+  "job": "Rentière",
+  "anc": "",
+  "arc": [
+   {
+    "k": "document",
+    "t": "Morte chez elle au Havre, rue Guillaume-le-Conquérant, le 9 février 1895 à 8 h du matin, rentière, 83 ans ; née à Bléville le 18 décembre 1811, fille de feu Jean-Baptiste François Certain et de feue Geneviève Poret ; veuve d'Honoré Paschal Bidaux, épousé au Havre le 12 avril 1858. Déclaré par son neveu Henri Duval, entrepreneur de fumisterie, 38 ans, et un ami. Elle meurt la veille de sa belle-sœur Marie Honorine Saint-Requier.",
+    "s": "Archives de Seine-Maritime, état civil du Havre, décès 1er semestre 1895 (4 E 12505), acte n° 407",
+    "u": "https://www.archivesdepartementales76.net/",
+    "conf": 90
+   }
+  ]
+ }
+}
