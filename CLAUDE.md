@@ -402,6 +402,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : vérifié sur l'acte de naissance d'Angèle Désirée Certain (Le Havre, 1868, n° 1808) : les deux témoins, dont le grand-père Jean-Baptiste Désiré Dodet, rentier, sont « tous deux demeurant au Havre » (même ville que les Certain, adresse non donnée). Recherche Marie Certain et successions 1883 pas lancée : navigateur de l'appli et Chrome injoignables (Nils sur téléphone).
 - 2026-12-12, Nils : question sur l'internement d'Angélique Dodet à Saint-Yon ; contexte et plan
   de recherche donnés dans la discussion, notés dans les Pistes. Rien d'ouvert.
 - 2026-12-12, Nils : liens directs posés sur 36 éléments de plus (actes Certain des AD76 retrouvés
