@@ -297,6 +297,14 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/havre_le/bleville/fonds_departemental_nmd/<année>/<fichier>/FOND.TIF/<x,y,l,h>/800,/0/default.jpg`
   (nom de fichier relevé dans `performance.getEntriesByType('resource')`). Lire d'abord la
   table annuelle (dernières vues), puis viser la vue. Coût : environ 10 images par acte.
+- Tables décennales du Havre (constat du 12 décembre 2026) : classées par initiale seulement,
+  puis par date (ex. décès 1853-1862, 4 E 9919, 523 vues, fichiers
+  `havre_le/havre_le-TD/fonds_departemental_td/1853_1862_03/FRAD076_4E09919_NNNN`) : la lettre C
+  d'une décennie couvre des dizaines de vues, trop cher pour chercher un nom. Les tables annuelles
+  en fin de registre (1888, 1895) sont, elles, alphabétiques : 1 à 2 images par an et par semestre.
+  Mieux : un relevé ou index nominatif (Filae, Geneanet, cercle généalogique du Havre) consulté
+  par Nils, puis lecture ciblée de l'acte. Bléville 1853-1872 (4 E 9927, vues 0108-0172) :
+  vues 0134-0135 = naissances P-R ; décès plus loin dans le fichier.
 - Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
   (faits le 12 décembre 2026 : décès de Jean-Baptiste François, Joseph Désiré, Angélique Dodet,
@@ -355,6 +363,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : recherche du devenir de Louis Alphonse, Florence Zélie, Angèle Désirée,
+  Honorine Flore et du décès de Geneviève Poret arrêtée : les tables décennales du Havre ne sont
+  pas utilisables à bas coût (voir Pistes). Rien trouvé par recherche web. Environ 8 images.
 - 2026-12-12, Nils : décès lus en ligne : Joseph Désiré Certain (Le Havre, 3 juin 1888, n° 1916 ;
   déclaré par son neveu Arthur Charles Fornairon, musicien, fils d'Honorine Flore), Angélique Dodet
   (asile de Saint-Étienne-du-Rouvray, 25 février 1883, n° 65), Marie Honorine Saint-Requier (Le Havre,
