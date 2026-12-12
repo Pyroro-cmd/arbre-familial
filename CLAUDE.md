@@ -246,7 +246,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (choix de Nils) : naissances de 1825, 1829, 1834 (3 fichiers), 1836, 1839, 1841 (2 fichiers),
   1847. Fiches créées le 12 décembre 2026 : enfants de Joseph (Euphrosine Alexandrine, Anaïs
   Clara, fils mort-né de 1832, Louise Euphrosine) et ses frères (Jean, Nicolas, Léon ; Jean et
-  Léon peut-être une seule personne). Question en attente : Angèle Désirée (née en 1868) =
+  Léon peut-être une seule personne). D'après le nom des fichiers non lus, au moins deux autres
+  enfants manquent encore : Louis Alphonse (né en 1836) et Florence Zélie (née en 1839). Question en attente : Angèle Désirée (née en 1868) =
   « Marie Certain » dite Taraine ? Pas de fiche tant que ce n'est pas tranché.
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
@@ -332,6 +333,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : analyse de la famille Certain (Le Havre, métiers du bâtiment et de la
+  boisson, mortalité des enfants, ascension jusqu'au négoce parisien) et de la vie de Josse
+  Benjamin Lepoutre, donnée dans la discussion ; deux enfants de Joseph repérés par les noms de
+  fichiers (Louis Alphonse 1836, Florence Zélie 1839), actes pas encore lus.
 - 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre relues sur l'état de services et
   contexte vérifié en ligne (fiche mise à jour, confiance 90) ; nouveau voyage sur la carte « de
   Linselles à la Catalogne ». Trace : `scripts/archives/2026-12-12-lepoutre-campagnes-verif.*`.
