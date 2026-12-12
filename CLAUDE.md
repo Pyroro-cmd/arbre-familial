@@ -241,8 +241,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   1799-1868 ; naissances, bans, mariages, décès) envoyés dans sa discussion pour préciser les
   fiches et les dates. Lus : naissance de Joseph Certain (an VIII), mariage Certain-Dodet
   (1867) et naissance d'Angèle Désirée Certain (1868), ces deux derniers en essai pour mesurer
-  le coût sur le forfait Pro de Nils (environ 10 000 à 15 000 tokens par acte estimés). Reste
-  16 fichiers (dont 3 doublons) : Nils décide après avoir vu sa jauge d'utilisation.
+  le coût sur le forfait Pro de Nils : mesuré 4 % de la session de 5 h pour ces 2 actes (mise à
+  jour de la base et de GitHub comprise), soit environ 2 % par acte. Reste 16 fichiers (dont
+  3 doublons) : Nils décide.
   Question en attente : créer la fiche d'Angèle Désirée Certain (née le 4 septembre 1868,
   absente de l'arbre ; peut-être la « Marie Certain » dite Taraine, à vérifier).
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
@@ -323,6 +324,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : coût mesuré de la lecture d'actes : environ 2 % de la session Pro par acte.
 - 2026-12-12, Nils : actes lus : mariage de Joseph Désiré Certain et Angélique Dodet (Paris 17e,
   8 août 1867, contrat Me Jozon, témoin Pierre Durecu, patron des bateaux de sauvetage) et
   naissance d'Angèle Désirée Certain (Le Havre, 4 septembre 1868 ; père marchand d'huîtres en
