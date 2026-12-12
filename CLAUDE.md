@@ -237,15 +237,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Nils : 20 actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse,
-  1799-1868 ; naissances, bans, mariages, décès) envoyés dans sa discussion pour préciser les
-  fiches et les dates. Lus : naissance de Joseph Certain (an VIII), mariage Certain-Dodet
-  (1867) et naissance d'Angèle Désirée Certain (1868), ces deux derniers en essai pour mesurer
-  le coût sur le forfait Pro de Nils : mesuré 4 % de la session de 5 h pour ces 2 actes (mise à
-  jour de la base et de GitHub comprise), soit environ 2 % par acte. Reste 16 fichiers (dont
-  3 doublons) : Nils décide.
-  Question en attente : créer la fiche d'Angèle Désirée Certain (née le 4 septembre 1868,
-  absente de l'arbre ; peut-être la « Marie Certain » dite Taraine, à vérifier).
+- Nils : actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse). Lus le
+  12 décembre 2026 : 10 actes sur 20 (naissance 1799, bans 1823, décès 1832, 1833, 1843, 1854,
+  1860, mariages 1844 et 1867, naissance 1868), environ 2 % de la session Pro par acte. Non lus
+  (choix de Nils) : naissances de 1825, 1829, 1834 (3 fichiers), 1836, 1839, 1841 (2 fichiers),
+  1847. Questions en attente : créer les fiches des enfants absents de l'arbre (Euphrosine
+  Alexandrine, Anaïs Clara, Louise Euphrosine, fils mort-né de 1832, Angèle Désirée née en 1868 ;
+  frères de Joseph : Nicolas, Jean, Léon) ; Angèle Désirée = « Marie Certain » dite Taraine ?
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -324,6 +322,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : 7 actes Certain de plus (bans 1823, décès 1832, 1833, 1843, 1854, 1860,
+  mariage Fornairon-Certain 1844) : métiers de Joseph (maçon, débitant de boissons, ramoneur),
+  ses enfants et frères, Honorine Flore née le 12 février 1825 et mariée le 5 août 1844 à Jacques
+  Fornairon, marin de Florensac ; Jean-Baptiste François facteur de la poste ; à vérifier : mort
+  de Louis Alexandre Saint-Requier avant 1823, âge de Gabrielle Potel. Trace :
+  `scripts/archives/2026-12-12-certain-actes.*`.
 - 2026-12-12, Nils : coût mesuré de la lecture d'actes : environ 2 % de la session Pro par acte.
 - 2026-12-12, Nils : actes lus : mariage de Joseph Désiré Certain et Angélique Dodet (Paris 17e,
   8 août 1867, contrat Me Jozon, témoin Pierre Durecu, patron des bateaux de sauvetage) et
