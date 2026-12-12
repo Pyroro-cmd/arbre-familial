@@ -1,0 +1,227 @@
+{
+ "_info": "Nils, 12 décembre 2026 : 7 actes de naissance Certain lus (1825, 1829, 1834, 1836, 1839, 1841) et la fiche Dodet 1847 ; doublons écartés (1834 : deux fichiers identiques ; 1841 : deux fichiers identiques). 2 fiches créées : Louis Alphonse (1836) et Florence Zélie (1839).",
+ "ajouts": {
+  "certain_honorine": {
+   "k": "document",
+   "t": "Acte de naissance : née à Sainte-Adresse le 12 février 1825 à 2 h du matin, déclarée le 13 par son père Joseph Certain, maçon (l'acte lui donne 22 ans, il en a 25). Témoins : son grand-père Jean-Baptiste François Certain, 50 ans, menuisier à Bléville, et Jacques Hauchecorne, 66 ans, instituteur. Le père et le grand-père signent.",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1825, acte n° 6",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "certain_anais": {
+   "k": "document",
+   "t": "Acte de naissance : née à Sainte-Adresse le 15 octobre 1829 à 10 h du matin, déclarée le 16 ; père maçon, 30 ans ; mère 24 ans. Témoins : son grand-père Jean-Baptiste François Certain, cordonnier, 60 ans, à Bléville, et Pierre Louis Lesueur, maçon, 21 ans, ami des parents.",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1829, acte n° 47",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "certain_js": {
+   "k": "document",
+   "t": "Acte de naissance : né à Sainte-Adresse le 5 avril 1834 à 2 h du matin, chez ses parents ; père maçon, 34 ans ; mère 29 ans. Témoins : son grand-père Jean-Baptiste François Certain, 65 ans, cordonnier à Bléville, et son oncle Nicolas Certain, 29 ans, maçon à Sainte-Adresse.",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1834, acte n° 9",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 95
+  },
+  "certain_louise": {
+   "k": "document",
+   "t": "Acte de naissance : née au Havre le 10 avril 1841 à 11 h du matin, chez ses parents, 21 rue Royale ; père maçon, 41 ans ; mère 35 ans. Témoins : son oncle paternel Léon Certain, maçon, 32 ans, et un brouettier.",
+   "s": "Archives de Seine-Maritime, état civil du Havre, naissances 1841, acte n° 292",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "certain_nicolas": {
+   "k": "document",
+   "t": "Maçon, 29 ans, à Sainte-Adresse, témoin de la naissance de son neveu Joseph Désiré (5 avril 1834) ; il signe « Nicolas Certain ».",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1834, acte n° 9",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "certain_leon": {
+   "k": "document",
+   "t": "Maçon, 32 ans, témoin de la naissance de sa nièce Louise Euphrosine (Le Havre, 10 avril 1841), comme oncle paternel.",
+   "s": "Archives de Seine-Maritime, état civil du Havre, naissances 1841, acte n° 292",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "fv_certain1769": {
+   "k": "fonction",
+   "t": "Menuisier à Bléville, 50 ans, en 1825 ; cordonnier en 1829 et 1834 ; facteur de la poste aux lettres en 1832-1833. Il signe l'acte de 1825.",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1825, 1829, 1834",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 85
+  },
+  "fv_certain1799": {
+   "k": "fait",
+   "t": "Il sait signer (« joseph certain », actes de 1825 à 1841). La famille habite Sainte-Adresse jusqu'en 1836 au moins, puis Le Havre, 21 rue Royale, de 1839 à 1844. Huit enfants connus : Honorine Flore (1825), Euphrosine Alexandrine (vers 1826), Anaïs Clara (1829), un fils mort-né (1832), Joseph Désiré (1834), Louis Alphonse (1836), Florence Zélie (1839) et Louise Euphrosine (1841).",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse et du Havre, 1825-1844",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 90
+  },
+  "fv_saintrequi1805": {
+   "k": "fait",
+   "t": "Née à Sainte-Adresse (actes de 1839 et 1841). Ses âges dans les actes de naissance de ses enfants (24 ans en 1829, 29 en 1834, 32 en 1836, 33 en 1839, 35 en 1841) la font naître vers 1805.",
+   "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse et du Havre, naissances 1829-1841",
+   "u": "http://www.archivesdepartementales76.net/",
+   "conf": 85
+  },
+  "dodet_a": {
+   "k": "document",
+   "t": "Fiche de l'état civil reconstitué de Paris (les registres ont brûlé en 1871) : Angélique Désirée Dodet, née le 27 octobre 1847, ancien 2e arrondissement.",
+   "s": "Archives de Paris, fichiers de l'état civil reconstitué, naissances 1847",
+   "u": "https://archives.paris.fr/",
+   "conf": 90
+  }
+ },
+ "nouvelles": {
+  "certain_louisalphonse": {
+   "n": "Louis Alphonse Certain",
+   "b": "6 septembre 1836, Sainte-Adresse",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_certain1799",
+     "n": "Joseph Certain"
+    },
+    {
+     "id": "fv_saintrequi1805",
+     "n": "Marie Honorine Saint-Requier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "certain_honorine",
+     "n": "Honorine Flore Certain"
+    },
+    {
+     "id": "certain_euphrosine",
+     "n": "Euphrosine Alexandrine Certain"
+    },
+    {
+     "id": "certain_anais",
+     "n": "Anaïs Clara Certain"
+    },
+    {
+     "id": "certain_mortne1832",
+     "n": "Fils Certain (mort-né)"
+    },
+    {
+     "id": "certain_js",
+     "n": "Joseph Désiré Certain"
+    },
+    {
+     "id": "certain_florence",
+     "n": "Florence Zélie Certain"
+    },
+    {
+     "id": "certain_louise",
+     "n": "Louise Euphrosine Certain"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives de Seine-Maritime, état civil de Sainte-Adresse et du Havre (actes lus le 12 décembre 2026)",
+     "http://www.archivesdepartementales76.net/"
+    ]
+   ],
+   "line": "ce",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Né à Sainte-Adresse le 6 septembre 1836 à 4 h de l'après-midi, chez ses parents ; déclaré le 7 par son père Joseph Certain, maçon, 37 ans ; mère Marie Honorine (Saint-)Requier, 32 ans. On ne sait pas encore ce qu'il est devenu.",
+     "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1836, acte n° 45",
+     "u": "http://www.archivesdepartementales76.net/",
+     "conf": 90
+    }
+   ]
+  },
+  "certain_florence": {
+   "n": "Florence Zélie Certain",
+   "b": "25 janvier 1839, Le Havre",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_certain1799",
+     "n": "Joseph Certain"
+    },
+    {
+     "id": "fv_saintrequi1805",
+     "n": "Marie Honorine Saint-Requier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "certain_honorine",
+     "n": "Honorine Flore Certain"
+    },
+    {
+     "id": "certain_euphrosine",
+     "n": "Euphrosine Alexandrine Certain"
+    },
+    {
+     "id": "certain_anais",
+     "n": "Anaïs Clara Certain"
+    },
+    {
+     "id": "certain_mortne1832",
+     "n": "Fils Certain (mort-né)"
+    },
+    {
+     "id": "certain_js",
+     "n": "Joseph Désiré Certain"
+    },
+    {
+     "id": "certain_louisalphonse",
+     "n": "Louis Alphonse Certain"
+    },
+    {
+     "id": "certain_louise",
+     "n": "Louise Euphrosine Certain"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives de Seine-Maritime, état civil de Sainte-Adresse et du Havre (actes lus le 12 décembre 2026)",
+     "http://www.archivesdepartementales76.net/"
+    ]
+   ],
+   "line": "ce",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Née au Havre le 25 janvier 1839 à 5 h du matin, déclarée le 26 ; père Joseph Certain, maçon, 39 ans, né à Bléville ; mère Marie Honorine Saint-Requier, 33 ans, née à Sainte-Adresse ; la famille habite 21 rue Royale. Le père signe. On ne sait pas encore ce qu'elle est devenue.",
+     "s": "Archives de Seine-Maritime, état civil du Havre, naissances 1839, acte n° 72",
+     "u": "http://www.archivesdepartementales76.net/",
+     "conf": 90
+    }
+   ]
+  }
+ }
+}

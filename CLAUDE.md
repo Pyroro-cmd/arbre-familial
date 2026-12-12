@@ -240,15 +240,14 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
-- Nils : actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse). Lus le
-  12 décembre 2026 : 10 actes sur 20 (naissance 1799, bans 1823, décès 1832, 1833, 1843, 1854,
-  1860, mariages 1844 et 1867, naissance 1868), environ 2 % de la session Pro par acte. Non lus
-  (choix de Nils) : naissances de 1825, 1829, 1834 (3 fichiers), 1836, 1839, 1841 (2 fichiers),
-  1847. Fiches créées le 12 décembre 2026 : enfants de Joseph (Euphrosine Alexandrine, Anaïs
-  Clara, fils mort-né de 1832, Louise Euphrosine) et ses frères (Jean, Nicolas, Léon ; Jean et
-  Léon peut-être une seule personne). D'après le nom des fichiers non lus, au moins deux autres
-  enfants manquent encore : Louis Alphonse (né en 1836) et Florence Zélie (née en 1839). Question en attente : Angèle Désirée (née en 1868) =
-  « Marie Certain » dite Taraine ? Pas de fiche tant que ce n'est pas tranché.
+- Nils : actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse) : **tous
+  lus le 12 décembre 2026** (17 actes, plus la fiche parisienne de naissance d'Angélique Dodet ;
+  les deux fichiers de 1834 « _1 » et « Sainte-adresse » sont identiques, de même pour les deux
+  de 1841). Joseph Certain a 8 enfants connus, tous dans l'arbre (dont Louis Alphonse, 1836, et
+  Florence Zélie, 1839, ajoutés ce jour) ; ses frères Jean (né vers 1797), Nicolas (vers 1804) et
+  Léon (vers 1808) sont très probablement trois personnes différentes. Question en attente :
+  Angèle Désirée (née en 1868) = « Marie Certain » dite Taraine ? Pas de fiche tant que ce n'est
+  pas tranché. Suite possible : devenir de Louis Alphonse et de Florence Zélie.
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -333,6 +332,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : les 7 derniers actes Certain lus (naissances 1825, 1829, 1834, 1836, 1839,
+  1841, fiche Dodet 1847 ; 2 doublons écartés) : fiches de Louis Alphonse et Florence Zélie créées
+  (2 910 personnes), métiers et âges précisés, Jean et Léon très probablement distincts. Trace :
+  `scripts/archives/2026-12-12-certain-naissances.*`.
 - 2026-12-12, Nils : analyse de la famille Certain (Le Havre, métiers du bâtiment et de la
   boisson, mortalité des enfants, ascension jusqu'au négoce parisien) et de la vie de Josse
   Benjamin Lepoutre, donnée dans la discussion ; deux enfants de Joseph repérés par les noms de
