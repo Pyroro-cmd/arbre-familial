@@ -361,8 +361,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
   (faits le 12 décembre 2026 : décès de Jean-Baptiste François, Joseph Désiré, Angélique Dodet,
   Marie Honorine Saint-Requier) ; restent : devenir de Louis Alphonse, Florence
-  Zélie, Angèle Désirée (non cherchés le 12 décembre 2026) ; décès de Geneviève Poret (entre 1853 et 1895,
-  sans doute au Havre) et d'Honorine Flore ; mariage de Nicolas (Le Havre ou Ingouville ?) et acte de Léon ; mariage Certain-Poret (1796) ;
+  Zélie, Angèle Désirée ; **faits le 12 décembre 2026 avec Filae Premium** (index de l'état civil AD76, très
+  riche pour Le Havre, Bléville et Sanvic au XIXe siècle) : Florence Zélie morte le 15 janvier 1841, Geneviève Poret
+  morte à Bléville le 1er novembre 1851, Léon mort le 23 octobre 1868, Nicolas marié à Bléville le 10 août 1824 avec
+  Eugénie Marguerite Saint-Requier (sœur de Marie Honorine : deux frères Certain ont épousé deux sœurs) et mort le
+  31 mars 1873 (13 enfants relevés, sans fiches), Honorine Flore morte le 13 octobre 1897 (7 enfants Fornairon relevés,
+  sans fiches ; Jacques Fornairon mort en 1889). Louis Alphonse : seule sa naissance est indexée. Restent : Angèle
+  Désirée, Louis Alphonse, fiche d'Eugénie Marguerite et des enfants (à décider avec Nils) ; mariage Certain-Poret (1796) ;
   registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
   Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
   archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
@@ -426,6 +431,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Filae Premium (index état civil AD76) : décès de Florence Zélie (1841), Geneviève Poret (Bléville 1851), Léon (1868), Nicolas (1873) et Honorine Flore (1897), mariage de Nicolas avec Eugénie Marguerite Saint-Requier (Bléville 1824) ; enfants de Nicolas et d'Honorine Flore relevés ; 2 lectures anciennes de tables corrigées. Trace : `scripts/archives/2026-12-12-certain-filae.*`.
 - 2026-12-12, Nils : Filae Premium : Angélique Dodet absente ; Filae n'indexe pas les tables de Rouen et du Havre pour 1883 (test fait) ; piste « Certain-Gardé » (Aisne, 1954) notée, sans doute une autre Marie.
 - 2026-12-12, Nils : Filae avec son compte gratuit : lieux, dates et filtres réservés à Premium ; Angélique Dodet toujours introuvable dans ce qui est visible.
 - 2026-12-12, Nils : Filae ouvert dans Chrome sans compte : Angélique Dodet introuvable dans ce qui est visible ; piste possible pour Marie Certain (morte en 1954 dans l'Aisne ?) ; compte Filae de Nils nécessaire pour aller plus loin.
