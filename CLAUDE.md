@@ -285,6 +285,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Josse Benjamin Lepoutre : son dossier individuel au Service historique de la Défense
+  (Vincennes) donnerait ses affectations exactes ; ces dossiers ne sont pas numérisés
+  (consultation sur place) et sa cote n'a pas été trouvée par recherche web le 12 décembre 2026 :
+  la chercher dans l'inventaire en ligne du SHD.
 - *Histoire de Linselles* de Théodore Leuridan (1883, 273 p., PDF envoyé par Nils) : passages
   Lepoutre, Delputte et Destombes exploités le 12 décembre 2026. Restent à regarder, si utile :
   Leduc, Lehoucq, Duquesnoy, Ramery, Debailleul, Chombart (noms courants, homonymes probables).
@@ -322,6 +326,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre datées et replacées dans leur
+  contexte, ajoutées à sa fiche. Trace : `scripts/archives/2026-12-12-lepoutre-campagnes.*`.
 - 2026-12-12, Nils : 7 actes Certain de plus (bans 1823, décès 1832, 1833, 1843, 1854, 1860,
   mariage Fornairon-Certain 1844) : métiers de Joseph (maçon, débitant de boissons, ramoneur),
   ses enfants et frères, Honorine Flore née le 12 février 1825 et mariée le 5 août 1844 à Jacques
