@@ -294,6 +294,19 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes
 
+- Angélique Dodet (`dodet_a`), morte en 1883 à l'asile de Saint-Yon (asile départemental des
+  femmes, Saint-Étienne-du-Rouvray) : question de Nils (12 décembre 2026) sur la cause et les
+  circonstances de l'internement. Pistes par ordre de coût : (1) table des successions du bureau
+  du Havre 1883 (AD76, 3 Q, indexée sur Filae) puis déclaration de succession ; (2) contrat de
+  mariage du 6 août 1867 chez Me Jozon (Minutier central) : dot, fortune des Dodet ; (3) registres
+  de délibérations de la commission de surveillance de Saint-Yon (AD76, fonds des hôpitaux en
+  ligne, délai de 120 ans ; aussi au CH du Rouvray) : pensions, remises, noms ; (4) préfecture :
+  arrêtés de placement d'office (AD76, série X ou M, cote à trouver) ; ville du Havre : frais
+  d'entretien des aliénés indigents ; (5) tribunal civil du Havre (série U) : séparation de corps,
+  administrateur provisoire ; (6) presse du Havre 1875-1883 (Gallica, Retronews) ; (7) naissance
+  de Marie Certain (date inconnue : une naissance peu avant l'internement orienterait vers une
+  folie dite puerpérale, à vérifier) ; (8) Rapports médicaux imprimés de Saint-Yon (Gallica).
+  « Journalière » dans l'acte de décès : déclaration du personnel de l'asile, à ne pas surinterpréter.
 - Liens directs (12 décembre 2026) : faits pour 36 éléments de plus (AD76 et livre de Leuridan sur
   Lillonum). Méthode qui marche pour un acte envoyé en fichier : empreinte 40×30 de l'image du
   fichier (Python), puis dans le navigateur de l'appli, sur la page des AD76, comparaison avec
@@ -389,6 +402,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : question sur l'internement d'Angélique Dodet à Saint-Yon ; contexte et plan
+  de recherche donnés dans la discussion, notés dans les Pistes. Rien d'ouvert.
 - 2026-12-12, Nils : liens directs posés sur 36 éléments de plus (actes Certain des AD76 retrouvés
   par comparaison d'images, sans lire d'image ; livre de Leuridan sur Lillonum). Trace :
   `scripts/archives/2026-12-12-liens-directs.*`.
