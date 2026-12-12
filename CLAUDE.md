@@ -320,6 +320,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (1 R) pour les frères de Joseph et Louis Alphonse ; (7) hors AD76 : contrat de mariage du
   6 août 1867 chez Me Jozon (Minutier central, Archives nationales ; deux notaires Jozon à
   Paris en 1867), listes électorales et état civil communal (archives municipales du Havre).
+- Pierre-François Lepoutre fils (`pf1773`) : pour suivre son parcours, (1) registres matricules
+  des demi-brigades (SHD, GR 17 YC, classés par numéro ; mise en ligne non vérifiée le
+  12 décembre 2026) ; (2) s'il servait encore en 1802-1803, registre du 48e de ligne (GR 21 YC,
+  en ligne sur Mémoire des hommes) ; (3) campagnes de l'unité 1796-1801 : *Petit historique du
+  48e régiment d'infanterie* (Charles-Lavauzelle, 1901), numérisé sur
+  bibliotheques-numeriques.defense.gouv.fr, pas encore lu.
 - Josse Benjamin Lepoutre : son dossier individuel au Service historique de la Défense
   (Vincennes) donnerait ses affectations exactes ; ces dossiers ne sont pas numérisés
   (consultation sur place) et sa cote n'a pas été trouvée par recherche web le 12 décembre 2026
@@ -363,6 +369,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Pierre-François Lepoutre fils (`pf1773`, sergent-major au 3e bataillon de la
+  48e demi-brigade en 1801) : son unité replacée dans son contexte (formée en 1796 avec le
+  2e bataillon de volontaires du Nord, chef de brigade Arnaud, 48e de ligne en 1803). Trace :
+  `scripts/archives/2026-12-12-lepoutre-48e.*`.
 - 2026-12-12, Nils : recherche du devenir de Louis Alphonse, Florence Zélie, Angèle Désirée,
   Honorine Flore et du décès de Geneviève Poret arrêtée : les tables décennales du Havre ne sont
   pas utilisables à bas coût (voir Pistes). Rien trouvé par recherche web. Environ 8 images.
