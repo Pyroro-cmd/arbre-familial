@@ -73,7 +73,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
-- Site public, sans connexion. Les photos envoyées sont publiées seulement après validation.
+- Site réservé à la famille par un code d'accès unique (choix de Nils avec l'accord de Roman,
+  12 décembre 2026 ; avant : site public sans connexion). Niveau choisi : « porte d'entrée »
+  (`middleware.js`), pas de verrou sur les tables Supabase. Le code n'est écrit nulle part dans le
+  dépôt ni dans ce fichier : le demander à Nils ou à Roman. Les photos envoyées sont publiées
+  seulement après validation.
 - Dépôt GitHub public (9 décembre 2026) pour que Nils publie sans abonnement Vercel payant.
   Vérifié : aucun secret dans l'historique. Alternative si besoin : Netlify Pro (20 $/mois,
   membres illimités).
@@ -108,8 +112,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   `NEXT_PUBLIC_SUPABASE_URL=https://xgtishsidyfykzddimfq.supabase.co` et
   `NEXT_PUBLIC_SUPABASE_ANON_KEY` (clé publique `sb_publishable_...`, lisible avec l'outil
   Supabase `get_publishable_keys` ou sur la page Clés API).
-- Pas de connexion utilisateur : les écritures passent par des politiques RLS limitées
-  (corrections et photos proposées) et des fonctions SQL protégées par code.
+- Pas de compte utilisateur : un code d'accès commun ouvre le site (`middleware.js` : page du
+  code, témoin `acces` signé valable un an, revérifié par la base avec 10 min de mémoire ;
+  `/api/…` et `/data/…` répondent 401 sans code ; `_next/static` et `robots.txt` restent
+  ouverts). Les écritures passent par des politiques RLS limitées (corrections et photos
+  proposées) et des fonctions SQL protégées par code.
 
 ### Organisation du code
 
@@ -160,13 +167,18 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
   `retirer_photo(code, personne)`, `admin_ok(code)`, `retirer_archive(code, personne, rang,
   texte)`, `retirer_image(code, image_id)`, `depot_ok(jeton)` et `moisson_suivants(n, gen_max)`
-  (réservées au serveur) ; déclencheur `photo_validee`.
+  (réservées au serveur) ; déclencheur `photo_validee` ; `acces_jeton(code)` et `acces_ok(jeton)`
+  (code d'accès au site, ouvertes à `anon` ; haché du code en `admin_config.acces`, secret de
+  signature en `admin_config.acces_secret` ; changer le code : voir `README.md`, cela
+  déconnecte tout le monde).
 - Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
   `photo_proposals`, `persons_archives`, `moderation_photos_par_code` (lisibles avec
   `list_migrations`). Les suivantes sont copiées dans `supabase/migrations/`.
 
 ## État actuel
 
+- Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
+  navigateur et par an) avant d'ouvrir le site.
 - Onglets : Arbre (formes Roue, Arbre et Ancien, au choix dans les réglages), Carte, Lignées,
   Récits, Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
@@ -431,6 +443,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : code d'accès au site (accord de Roman) : page du code avant toute page et toute donnée (`middleware.js`), code vérifié dans Supabase (migration `acces_site`, seul son haché est gardé), souvenir d'un an par navigateur. Niveau « porte d'entrée » : les tables Supabase restent lisibles avec la clé publique.
 - 2026-12-12, Nils : fiche d'Eugénie Marguerite Saint-Requier créée (épouse de Nicolas Certain, sœur de Marie Honorine), reliée à ses parents, sa sœur et son mari ; pas de fiches pour les enfants (choix de Nils) ; 2 913 personnes. Trace : `scripts/archives/2026-12-12-saintrequier-eugenie.*`.
 - 2026-12-12, Nils : Filae Premium (index état civil AD76) : décès de Florence Zélie (1841), Geneviève Poret (Bléville 1851), Léon (1868), Nicolas (1873) et Honorine Flore (1897), mariage de Nicolas avec Eugénie Marguerite Saint-Requier (Bléville 1824) ; enfants de Nicolas et d'Honorine Flore relevés ; 2 lectures anciennes de tables corrigées. Trace : `scripts/archives/2026-12-12-certain-filae.*`.
 - 2026-12-12, Nils : Filae Premium : Angélique Dodet absente ; Filae n'indexe pas les tables de Rouen et du Havre pour 1883 (test fait) ; piste « Certain-Gardé » (Aisne, 1954) notée, sans doute une autre Marie.

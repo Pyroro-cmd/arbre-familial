@@ -52,6 +52,23 @@ Dépôt automatique : action GitHub « Déposer un document » (`.github/workflo
 qui télécharge et réduit l'image, puis appelle la fonction Supabase `deposer-document`.
 Le site n'est pas indexé par les moteurs de recherche (`robots.txt` et balise `noindex`).
 
+## Code d'accès
+
+Depuis le 12 décembre 2026, le site demande un code d'accès (`middleware.js`) avant toute page
+et toute donnée (`/api/…`, `/data/…`). Le code est vérifié dans Supabase (fonctions
+`acces_jeton` et `acces_ok`) ; seul son haché est gardé (`admin_config`, clé `acces`), jamais le
+code lui-même. Une fois le bon code entré, le navigateur s'en souvient un an. Majuscules et
+espaces autour du code ne comptent pas.
+
+Changer le code (cela déconnecte tout le monde) :
+
+```sql
+update admin_config set hash = extensions.crypt(lower('<nouveau code>'), extensions.gen_salt('bf')) where key = 'acces';
+```
+
+Limite : c'est une porte d'entrée, pas un coffre. Les tables Supabase restent lisibles avec la
+clé publique, et les images du compartiment `documents` avec leur adresse exacte.
+
 Photo de profil et galerie : la fiche montre en rond la meilleure image de la personne (photo
 de famille, sinon portrait, document, son lieu…) et toutes ses images en vignettes ; un clic
 ouvre la grande image avec sa source et sa licence. Les images viennent de la table `images`,
