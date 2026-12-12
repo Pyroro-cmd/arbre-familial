@@ -301,7 +301,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
   décès de Jean-Baptiste François (1850), Geneviève Poret, Marie Honorine Saint-Requier,
   Honorine Flore, Joseph Désiré (1888), Angélique Dodet ; devenir de Louis Alphonse, Florence
-  Zélie, Angèle Désirée ; mariages de Nicolas, Jean, Léon ; mariage Certain-Poret (1796) ;
+  Zélie, Angèle Désirée ; mariage de Nicolas (Le Havre ou Ingouville ?) et acte de Léon ; mariage Certain-Poret (1796) ;
   registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
   Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
   archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
@@ -354,6 +354,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : mariages des frères de Joseph Certain : Jean épouse Marie Madeleine Fauvel
+  à Bléville le 25 novembre 1818 (acte lu ; Jean né le 22 février 1797, mère Geneviève Poret
+  confirmée) ; Léon et Adélaïde Aglaé Gosselin à Sainte-Adresse, date de la table décennale
+  (7 juin 1825) contredite par la table annuelle de 1825 ; Nicolas absent des tables de Bléville
+  et de Sainte-Adresse (sans doute Le Havre ou Ingouville). Environ 30 images. Trace :
+  `scripts/archives/2026-12-12-certain-mariages-freres.*`.
 - 2026-12-12, Nils : premier acte de la liste n° 1 trouvé en ligne : décès de Jean-Baptiste
   François Certain (Bléville, 2 mars 1850, n° 15) ; Geneviève Poret vivante en 1850 ; Marie Rose
   Certain (1764-1850, fille de Jean-Baptiste Certain et Marie Geneviève Mollet), lien à établir.
