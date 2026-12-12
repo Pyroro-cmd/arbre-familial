@@ -241,9 +241,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   12 décembre 2026 : 10 actes sur 20 (naissance 1799, bans 1823, décès 1832, 1833, 1843, 1854,
   1860, mariages 1844 et 1867, naissance 1868), environ 2 % de la session Pro par acte. Non lus
   (choix de Nils) : naissances de 1825, 1829, 1834 (3 fichiers), 1836, 1839, 1841 (2 fichiers),
-  1847. Questions en attente : créer les fiches des enfants absents de l'arbre (Euphrosine
-  Alexandrine, Anaïs Clara, Louise Euphrosine, fils mort-né de 1832, Angèle Désirée née en 1868 ;
-  frères de Joseph : Nicolas, Jean, Léon) ; Angèle Désirée = « Marie Certain » dite Taraine ?
+  1847. Fiches créées le 12 décembre 2026 : enfants de Joseph (Euphrosine Alexandrine, Anaïs
+  Clara, fils mort-né de 1832, Louise Euphrosine) et ses frères (Jean, Nicolas, Léon ; Jean et
+  Léon peut-être une seule personne). Question en attente : Angèle Désirée (née en 1868) =
+  « Marie Certain » dite Taraine ? Pas de fiche tant que ce n'est pas tranché.
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -328,6 +329,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : famille Certain complétée : 7 fiches créées (4 enfants de Joseph Certain,
+  3 frères), liens parents, enfants, frères et sœurs à jour ; 2 908 personnes. Trace :
+  `scripts/archives/2026-12-12-certain-famille.*`.
 - 2026-12-12, Nils : cote SHD de Josse Benjamin Lepoutre cherchée par le web, sans résultat ;
   recherche dans l'inventaire du SHD à refaire avec un navigateur.
 - 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre datées et replacées dans leur
