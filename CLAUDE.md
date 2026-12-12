@@ -392,6 +392,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   d'instruction » : 0 illettré … 4 brevet de l'enseignement primaire, 5 bachelier ou plus.
 - Théophile Pennehouat : date de décès à trancher (12 avril 1915 selon Mémoire des hommes,
   « constaté le 14 avril » selon le registre matricule).
+- Gérard Émile van Hille (`gerard`) : commandant du « Pierre Guillaumat » selon Nils (12 décembre 2026), non vérifié (recherche web sans résultat). Le navire a navigué de 1977 à 1983 pour la Compagnie nationale de navigation, port d'attache Le Havre. Pistes : site d'Auke Visser (International Super Tankers), revues Journal de la Marine marchande et bulletins de l'AFCAN, papiers de famille. À ajouter sur la fiche seulement avec l'accord de Nils (personne récente, fiche publique).
 - Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
 - Traiter les signalements de la table `corrections`.
 - Envoyer le lien du site à la famille à Noël.
@@ -402,6 +403,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Gérard Émile van Hille aurait commandé le superpétrolier « Pierre Guillaumat » (1977-1983, Compagnie nationale de navigation, port du Havre) : souvenir de famille, non trouvé en ligne ; rien écrit sur sa fiche (voir Pistes).
 - 2026-12-12, Nils : vérifié sur l'acte de naissance d'Angèle Désirée Certain (Le Havre, 1868, n° 1808) : les deux témoins, dont le grand-père Jean-Baptiste Désiré Dodet, rentier, sont « tous deux demeurant au Havre » (même ville que les Certain, adresse non donnée). Recherche Marie Certain et successions 1883 pas lancée : navigateur de l'appli et Chrome injoignables (Nils sur téléphone).
 - 2026-12-12, Nils : question sur l'internement d'Angélique Dodet à Saint-Yon ; contexte et plan
   de recherche donnés dans la discussion, notés dans les Pistes. Rien d'ouvert.
