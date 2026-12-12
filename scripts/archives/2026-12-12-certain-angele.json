@@ -1,0 +1,65 @@
+{
+ "_info": "Nils, 12 décembre 2026 : Angèle Désirée Certain (née au Havre en 1868) n'est pas Marie Certain dite Taraine (réponse de Nils) ; fiche créée, fille de Joseph Désiré Certain et d'Angélique Dodet.",
+ "certain_angele": {
+  "n": "Angèle Désirée Certain",
+  "b": "4 septembre 1868, Le Havre",
+  "d": "",
+  "note": "Ce n'est pas Marie Certain dite « Taraine » (précision de Nils, 12 décembre 2026).",
+  "sp": "",
+  "spl": [],
+  "par": [
+   {
+    "id": "certain_js",
+    "n": "Joseph Désiré Certain"
+   },
+   {
+    "id": "dodet_a",
+    "n": "Angélique Dodet"
+   }
+  ],
+  "ch": [],
+  "sib": [
+   {
+    "id": "certain_jh",
+    "n": "Joseph (Henri) Certain"
+   },
+   {
+    "id": "certain_ms",
+    "n": "Marie Certain"
+   }
+  ],
+  "unc": "",
+  "src": [
+   [
+    "Archives de Seine-Maritime, état civil du Havre, naissances 1868, acte n° 1808",
+    "http://www.archivesdepartementales76.net/"
+   ]
+  ],
+  "line": "ce",
+  "gen": 3,
+  "direct": false,
+  "ph": false,
+  "an": "",
+  "imp": false,
+  "sx": "F",
+  "dec": [],
+  "job": "",
+  "anc": "",
+  "arc": [
+   {
+    "k": "document",
+    "t": "Née au Havre le 4 septembre 1868 à 2 h 45 du matin, chez ses parents, 4 rue de l'Église ; déclarée le 5 par son père Joseph Désiré Certain, marchand d'huîtres en gros. Témoins : son grand-père maternel Jean-Baptiste Désiré Dodet, rentier, 52 ans, et son oncle par alliance Jacques Fournairon, marin, 52 ans.",
+    "s": "Archives de Seine-Maritime, état civil du Havre, naissances 1868, acte n° 1808",
+    "u": "http://www.archivesdepartementales76.net/",
+    "conf": 95
+   },
+   {
+    "k": "verifier",
+    "t": "En 1885, son père confie à leur grand-tante à Paris seulement deux enfants, Joseph Henri et Marie : Angèle Désirée était peut-être déjà morte. Ce n'est pas prouvé ; chercher son décès au Havre entre 1868 et 1885.",
+    "s": "Déduction à partir de la fiche de Joseph Désiré Certain",
+    "u": "",
+    "conf": 40
+   }
+  ]
+ }
+}

@@ -245,9 +245,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   les deux fichiers de 1834 « _1 » et « Sainte-adresse » sont identiques, de même pour les deux
   de 1841). Joseph Certain a 8 enfants connus, tous dans l'arbre (dont Louis Alphonse, 1836, et
   Florence Zélie, 1839, ajoutés ce jour) ; ses frères Jean (né vers 1797), Nicolas (vers 1804) et
-  Léon (vers 1808) sont très probablement trois personnes différentes. Question en attente :
-  Angèle Désirée (née en 1868) = « Marie Certain » dite Taraine ? Pas de fiche tant que ce n'est
-  pas tranché. Suite possible : devenir de Louis Alphonse et de Florence Zélie.
+  Léon (vers 1808) sont très probablement trois personnes différentes. Angèle Désirée (née en
+  1868) n'est pas Marie Certain dite Taraine (réponse de Nils) : fiche créée, sœur de Joseph Henri
+  et de Marie. Suite possible : devenir de Louis Alphonse, de Florence Zélie et d'Angèle Désirée
+  (peut-être morte avant 1885, à vérifier).
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -332,6 +333,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Angèle Désirée Certain (1868) n'est pas Marie « Taraine » : fiche créée
+  (fille de Joseph Désiré Certain et d'Angélique Dodet) ; 2 911 personnes. Trace :
+  `scripts/archives/2026-12-12-certain-angele.*`.
 - 2026-12-12, Nils : les 7 derniers actes Certain lus (naissances 1825, 1829, 1834, 1836, 1839,
   1841, fiche Dodet 1847 ; 2 doublons écartés) : fiches de Louis Alphonse et Florence Zélie créées
   (2 910 personnes), métiers et âges précisés, Jean et Léon très probablement distincts. Trace :
