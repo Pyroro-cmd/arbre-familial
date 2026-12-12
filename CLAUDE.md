@@ -239,8 +239,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Nils : 20 actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse,
   1799-1868 ; naissances, bans, mariages, décès) envoyés dans sa discussion pour préciser les
-  fiches et les dates. Seul le premier est lu (naissance de Joseph Certain, an VIII) ; Nils a
-  demandé le coût avant de lire les 19 autres : en attente de sa réponse.
+  fiches et les dates. Lus : naissance de Joseph Certain (an VIII), mariage Certain-Dodet
+  (1867) et naissance d'Angèle Désirée Certain (1868), ces deux derniers en essai pour mesurer
+  le coût sur le forfait Pro de Nils (environ 10 000 à 15 000 tokens par acte estimés). Reste
+  16 fichiers (dont 3 doublons) : Nils décide après avoir vu sa jauge d'utilisation.
+  Question en attente : créer la fiche d'Angèle Désirée Certain (née le 4 septembre 1868,
+  absente de l'arbre ; peut-être la « Marie Certain » dite Taraine, à vérifier).
 - Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
   10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
 - Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
@@ -319,6 +323,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : actes lus : mariage de Joseph Désiré Certain et Angélique Dodet (Paris 17e,
+  8 août 1867, contrat Me Jozon, témoin Pierre Durecu, patron des bateaux de sauvetage) et
+  naissance d'Angèle Désirée Certain (Le Havre, 4 septembre 1868 ; père marchand d'huîtres en
+  gros) ; mari d'Honorine Flore Certain identifié : Jacques Fournairon, marin. Trace :
+  `scripts/archives/2026-12-12-certain-dodet.*`.
 - 2026-12-12, Nils : Josse Benjamin Lepoutre, décès « 11 mai 1852 » (note du dossier Léonore,
   lecture probable) ; Joseph Certain né le 2 décembre 1799 à Bléville (acte d'an VIII, la date
   du 3 était celle de la déclaration) ; *Histoire de Linselles* (Leuridan) : Louis-François
