@@ -309,7 +309,14 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   1878, morte en 1954 dans l'Aisne (tables de l'Aisne) : peut-être Marie « Taraine » épouse Daumy, à vérifier.
   Avec le compte gratuit de Nils (12 décembre 2026, 21 h) : dates, lieux et conjoints restent masqués, et les filtres
   (lieu, dates) sont réservés à Premium ; « Dodet » toutes tables = 663 résultats, aucun visible en Seine-Maritime ;
-  il faut Premium (ou un essai) pour conclure ; (2) contrat de
+  il faut Premium (ou un essai) pour conclure. **Avec Premium (12 décembre 2026, 21 h 30)** : aucun « Dodet » ni
+  « Angélique Certain » en Seine-Maritime vers 1882-1885 ; Joseph Désiré Certain (Le Havre 1888) et Marie Honorine
+  Saint-Requier (1895) absents aussi ; un seul « Martin » mort en 1883 à moins de 20 km de Saint-Étienne-du-Rouvray
+  (et il est dans l'Eure) : Filae n'indexe très probablement pas les tables de Rouen, du Havre ni de Grand-Couronne pour
+  ces années (il indexe d'autres bureaux de Seine-Maritime, ex. Gerponville 1896). Seule voie restante : demander aux
+  AD76 le bureau de Saint-Étienne-du-Rouvray en 1883, puis lire la table. Piste Aisne précisée : « Marie Joséphine
+  Angèle Certain », 1878-1954, morte à Autreville (Aisne), conjoint Gualbert Gardé : prénom, année et mari ne
+  collent pas avec Marie (Angélique, 1877, épouse Daumy) ; seulement si elle s'est remariée ; (2) contrat de
   mariage du 6 août 1867 chez Me Jozon (Minutier central) : dot, fortune des Dodet ; (3) registres
   de délibérations de la commission de surveillance de Saint-Yon (AD76, fonds des hôpitaux en
   ligne, délai de 120 ans ; aussi au CH du Rouvray) : pensions, remises, noms ; (4) préfecture :
@@ -419,6 +426,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : Filae Premium : Angélique Dodet absente ; Filae n'indexe pas les tables de Rouen et du Havre pour 1883 (test fait) ; piste « Certain-Gardé » (Aisne, 1954) notée, sans doute une autre Marie.
 - 2026-12-12, Nils : Filae avec son compte gratuit : lieux, dates et filtres réservés à Premium ; Angélique Dodet toujours introuvable dans ce qui est visible.
 - 2026-12-12, Nils : Filae ouvert dans Chrome sans compte : Angélique Dodet introuvable dans ce qui est visible ; piste possible pour Marie Certain (morte en 1954 dans l'Aisne ?) ; compte Filae de Nils nécessaire pour aller plus loin.
 - 2026-12-12, Nils : table des successions d'Angélique Dodet (1883) cherchée avec Chrome : bureau du Havre en ligne seulement à partir de 1944 ; Rouen 1er et 2e bureaux parcourus (lettre D, février à mai 1883) sans la trouver ; bureau de Saint-Étienne-du-Rouvray non identifié. Environ 20 images. Suite proposée : index Filae (voir Pistes).
