@@ -375,6 +375,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-12, Nils : `docs/SOURCES.md` complété (par département de l'arbre, recensements,
+  successions, notaires, matricules, ANMT de Roubaix, Smyrne aux Archives diplomatiques,
+  associations du Nord, des Yvelines, des Côtes-d'Armor, données ouvertes).
 - 2026-12-12, Nils : liste des sources pour compléter l'arbre (index par nom, images d'actes,
   militaires, notaires, presse, données ouvertes) : `docs/SOURCES.md`.
 - 2026-12-12, Nils : registres militaires de Pierre-François Lepoutre fils vérifiés : 48e de
