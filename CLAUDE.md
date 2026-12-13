@@ -101,6 +101,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   le document lui-même quand il est en ligne (visionneuse avec le numéro de vue, par exemple
   AD76 `/ark:/50278/<id>/dao/0/<vue>`, ou image IIIF `…/FOND.TIF/full/full/0/default.jpg`),
   jamais vers l'accueil du site si un lien direct existe.
+- Fratries (choix de Nils, 13 décembre 2026) : **toujours créer une fiche pour chaque frère et sœur d'un
+  ancêtre direct**, reliée aux parents et aux autres frères et sœurs, même si l'on ne connaît qu'une date. Seuls
+  les enfants mort-nés (ou sans prénom) n'ont pas de fiche : ils sont notés dans un élément « Archives et faits »
+  de la fiche d'un parent. Pour les autres collatéraux (enfants des oncles et tantes, par exemple), pas de fiche :
+  une liste dans la fiche du parent suffit (choix de Nils du 12 décembre 2026 pour les enfants de Nicolas).
 - Origines (choix de Roman, 10 décembre 2026) : un seul bouton « Origines » sur la carte, simple,
   avec les pourcentages par région et les arrivées de peuples estimées ; pas d'onglet en plus.
 
@@ -439,7 +444,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (1898) à Paris 1er, décès de Marcel Henri (Caen, 1918), enfant de Joseph Henri né et mort en 1901 (Paris 1er),
   décès de Marie « Taraine » épouse Daumy, mariage et décès de Marie Jeanne (épouse Rabourdin, Montgeron 1934),
   décès de Gabriel (Versailles 1987, fichier Insee), second mariage de Joseph Henri (1932), éventuel décès
-  d'Étienne (né en 1928). Méthode efficace : adresse de recherche Filae avec filtres `pln`/`pfn` (conjoint),
+  d'Étienne (né en 1928) ; fratrie Saint-Requier : relever date et âge des trois décès de 1803 (Alexandre Julien,
+  Benjamin, Honorine Désirée : épidémie ?) et la naissance de Jean-Baptiste Alexandre (1813). Méthode efficace : adresse de recherche Filae avec filtres `pln`/`pfn` (conjoint),
   `mln`/`mfn` (mère), `fln`/`ffn` (père), `sy`/`ey` (années), `spi=1%2F` (état civil) ; ouvrir l'acte en suivant le
   lien de la ligne dans le même onglet (`location.href`), lire la page, puis `history.back()`. Relever l'en-tête
   de connexion de la page pour appeler le service `api2/search/Persons` directement a été refusé par le contrôle
@@ -456,6 +462,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-13, Nils : nouvelle règle (voir Décisions) : une fiche pour chaque frère et sœur d'un ancêtre direct, sauf les mort-nés notés chez un parent. Appliquée à la fratrie de Marie Honorine Saint-Requier : 4 fiches créées (Jean-Baptiste Alexandre, né en 1813, marchand de vin ; Alexandre Julien, Benjamin et Honorine Désirée, tous trois morts en 1803), enfant sans prénom de 1796 noté chez le père, enfant sans prénom de 1901 noté chez Joseph Henri ; 2 917 personnes. Trace : `scripts/archives/2026-12-13-saintrequier-fratrie.*`.
 - 2026-12-13, Nils : branche Certain complétée avec Filae : naissances de Léon (12 avril 1808), Nicolas (22 mai 1804), Euphrosine Alexandrine (12 mars 1827), Marie Honorine (10 octobre 1805) et Eugénie Marguerite Saint-Requier (20 novembre 1803), naissance de Louise Euphrosine (1841) enfin reliée ; mariage de Léon le 7 juin 1828 (et non 1825) ; décès de Jean (12 novembre 1873), d'Eugénie Marguerite (14 juillet 1873) et de Joseph Henri (Paris 7e, 23 octobre 1956, négociant) ; enfant sans prénom de Joseph Désiré mort en 1870 ; enfants de Jean et de Léon relevés (Joséphine Clarisse épouse Poupel est fille de Léon). Rien au XVIIIe siècle (registres de Bléville non indexés). Trace : `scripts/archives/2026-12-13-certain-filae-2.*`. Suite (XXe siècle) dans les Pistes.
 - 2026-12-13, Nils : Angèle Désirée Certain morte au Havre le 30 novembre 1868 (index Filae) ; Louis Alphonse introuvable sur Filae après sa naissance (état civil, successions, arbres). Trace : `scripts/archives/2026-12-12-certain-angele-louis.*`.
 - 2026-12-12, Nils : code d'accès au site (accord de Roman) : page du code avant toute page et toute donnée (`middleware.js`), code vérifié dans Supabase (migration `acces_site`, seul son haché est gardé), souvenir d'un an par navigateur. Niveau « porte d'entrée » : les tables Supabase restent lisibles avec la clé publique.
