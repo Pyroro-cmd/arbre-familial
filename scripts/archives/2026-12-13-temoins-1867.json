@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-13",
+ "par": "Nils",
+ "objet": "Témoins du mariage Certain-Dodet (1867) : relecture de l'acte, « oncle/cousin de l'épouse » et non « de l'époux »",
+ "correction": {
+  "personne": "certain_js",
+  "avant": "oncle de l'époux ; Florentin Charlet, rentier, 27 ans, à Beauvais, cousin de l'époux ; Pierre Durecu, chevalier de la Légion d'honneur, patron des bateaux de sauvetage, 55 ans, au Havre ; Victor Leduc, rentier, 66 ans, à Neuilly-sur-Marne, ami.",
+  "apres": "oncle de l'épouse ; Florentin Charlet, rentier, 27 ans, à Beauvais, cousin de l'épouse ; Pierre Durecu, chevalier de la Légion d'honneur, patron des bateaux de sauvetage, 55 ans, au Havre, et Victor Leduc, rentier, 66 ans, à Neuilly-sur-Marne, amis des époux."
+ },
+ "ajouts": {
+  "faucheron_ac": {
+   "k": "document",
+   "t": "Son mari Louis Lambert, rentier, 63 ans (né vers 1804), demeurant à Saint-Germain-en-Laye, est témoin au mariage de sa nièce Angélique Dodet avec Joseph Désiré Certain (Paris 17e, 8 août 1867), comme « oncle de l'épouse ».",
+   "s": "Archives de Paris, mariages du 17e arrondissement, 8 août 1867, acte n° 532 (copie Filae)",
+   "u": "https://archives.paris.fr/",
+   "conf": 90
+  },
+  "faucheron_mc": {
+   "k": "document",
+   "t": "Son fils Florentin Charlet, rentier, 27 ans (né vers 1840), demeurant à Beauvais, est témoin au mariage de sa cousine germaine Angélique Dodet avec Joseph Désiré Certain (Paris 17e, 8 août 1867), comme « cousin de l'épouse ».",
+   "s": "Archives de Paris, mariages du 17e arrondissement, 8 août 1867, acte n° 532 (copie Filae)",
+   "u": "https://archives.paris.fr/",
+   "conf": 90
+  }
+ }
+}
