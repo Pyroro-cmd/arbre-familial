@@ -458,6 +458,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   de sécurité : ne pas réessayer. À vérifier sur image : mariage de Joseph Henri (15 juin 1895 selon l'index,
   19 juin dans l'arbre) ; décès de Jean-Baptiste François (1826 : acte du 1er février, arbre au 30 janvier) ;
   première épouse possible de Jean-Baptiste François (1769) : Marie Anne Certain, morte en 1795.
+- Album de famille « Album_Certain » (16 photos, téléphone de Nils, 13 décembre 2026) : photo 2 légendée
+  « Angélique Dodet avec sa fille Marie Certain ». **Légende très probablement fausse** : robes à crinoline,
+  manches pagode et petits cols blancs = années 1860 (vers 1860-1867), alors que Marie est née en 1877 et avait
+  5 ans à la mort de sa mère ; la fillette paraît 10-12 ans, la jeune femme 17-20 ans. Hypothèse : Angélique
+  jeune (née en 1847) vers 1864-1867 avec une fillette de la famille (sœur ou cousine non identifiée). Photo
+  d'atelier (fond peint, draperie), pas une photo d'asile. L'étiquette de l'album donne aussi Joseph Désiré
+  né le « 6/04/1834 » (l'acte : 5 avril). Rien déposé sur le site pour l'instant.
 - Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
 - Traiter les signalements de la table `corrections`.
 - Envoyer le lien du site à la famille à Noël.
@@ -468,6 +475,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-13, Nils : photo de l'album Certain « Angélique Dodet avec sa fille Marie » examinée : mode des années 1860, donc pas Marie (née en 1877) ; photo d'atelier, pas d'asile ; noté dans les Pistes.
 - 2026-12-13, Nils : roue, bouton « Voir l'autre occurrence » dans la fiche des implexes (centre la roue sur l'autre case de la personne, puis la suivante s'il y en a plus) ; la case touchée reste celle qui est entourée.
 - 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
 - 2026-12-13, Nils : avec Chrome et Filae, images lues : les trois enfants Saint-Requier morts en un mois (Honorine Désirée le 24 novembre 1803 à 6 ans et demi, Alexandre Julien le 9 décembre à 3 ans, Benjamin le 24 décembre à 20 mois ; père aubergiste) et naissance de Jean-Baptiste Alexandre (11 avril 1813) ; XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (18 rue Montmartre), mort de Marcel à Caen (93 rue Caponière, Bon-Sauveur), garçon mort-né de 1901, mort de Marie « Taraine » (Neuilly, 11 février 1932), seconde épouse de Joseph Henri. Deux dates de mariage à vérifier (mentions marginales). Trace : `scripts/archives/2026-12-13-saintrequier-1803.*` et `2026-12-13-certain-xxe.*`.
