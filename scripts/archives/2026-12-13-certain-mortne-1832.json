@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-13",
+ "par": "Nils",
+ "objet": "Fiche du fils mort-né de 1832 retirée de l'arbre (demande de Nils, règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain",
+ "fiche_avant": {
+  "id": "certain_mortne1832",
+  "name": "Fils Certain (mort-né)",
+  "line": "ce",
+  "gen": 4,
+  "sex": "M",
+  "birth": "18 janvier 1832, Sainte-Adresse",
+  "death": "18 janvier 1832, Sainte-Adresse",
+  "job": "",
+  "note": "Garçon mort-né, sans prénom.",
+  "anecdote": "",
+  "uncertain": "",
+  "anc": "",
+  "spouse_text": "",
+  "parents": [
+   {
+    "n": "Joseph Certain",
+    "id": "fv_certain1799"
+   },
+   {
+    "n": "Marie Honorine Saint-Requier",
+    "id": "fv_saintrequi1805"
+   }
+  ],
+  "children": [],
+  "siblings": [
+   {
+    "n": "Honorine Flore Certain",
+    "id": "certain_honorine"
+   },
+   {
+    "n": "Euphrosine Alexandrine Certain",
+    "id": "certain_euphrosine"
+   },
+   {
+    "n": "Anaïs Clara Certain",
+    "id": "certain_anais"
+   },
+   {
+    "n": "Joseph Désiré Certain",
+    "id": "certain_js"
+   },
+   {
+    "n": "Louis Alphonse Certain",
+    "id": "certain_louisalphonse"
+   },
+   {
+    "n": "Florence Zélie Certain",
+    "id": "certain_florence"
+   },
+   {
+    "n": "Louise Euphrosine Certain",
+    "id": "certain_louise"
+   }
+  ],
+  "spouses": [],
+  "sources": [
+   [
+    "Archives de Seine-Maritime, état civil de Sainte-Adresse et du Havre (actes lus le 12 décembre 2026)",
+    "http://www.archivesdepartementales76.net/"
+   ]
+  ],
+  "decorations": [],
+  "direct": false,
+  "imp": false,
+  "photo_url": null,
+  "updated_at": "2026-12-12T13:35:25.432291+00:00",
+  "archives": [
+   {
+    "k": "document",
+    "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, décès 1832, acte n° 2",
+    "t": "Fils mort-né de Joseph Certain, ouvrier maçon, et de Marie Honorine Saint-Requier, 26 ans ; acte dressé à Sainte-Adresse le 18 janvier 1832, déclaré par son grand-père Jean-Baptiste François Certain.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/d24fd1c267c166a9f766f157fe4db4f5/dao/0/31",
+    "conf": 90
+   }
+  ]
+ },
+ "element_ajoute_chez_le_pere": {
+  "k": "fait",
+  "t": "Un fils mort-né, sans prénom, le 18 janvier 1832 à Sainte-Adresse ; acte n° 2 du même jour, déclaré par son grand-père Jean-Baptiste François Certain. Le père est alors ouvrier maçon, la mère a 26 ans.",
+  "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, décès 1832, acte n° 2",
+  "u": "https://www.archivesdepartementales76.net/ark:/50278/d24fd1c267c166a9f766f157fe4db4f5/dao/0/31",
+  "conf": 90
+ }
+}

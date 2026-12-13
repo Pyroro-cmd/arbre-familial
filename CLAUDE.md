@@ -264,7 +264,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Nils : actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse) : **tous
   lus le 12 décembre 2026** (17 actes, plus la fiche parisienne de naissance d'Angélique Dodet ;
   les deux fichiers de 1834 « _1 » et « Sainte-adresse » sont identiques, de même pour les deux
-  de 1841). Joseph Certain a 8 enfants connus, tous dans l'arbre (dont Louis Alphonse, 1836, et
+  de 1841). Joseph Certain a 8 enfants connus, 7 dans l'arbre (le fils mort-né de 1832 est noté sur la fiche du père, fiche retirée le 13 décembre 2026) (dont Louis Alphonse, 1836, et
   Florence Zélie, 1839, ajoutés ce jour) ; ses frères Jean (né vers 1797), Nicolas (vers 1804) et
   Léon (vers 1808) sont très probablement trois personnes différentes. Angèle Désirée (née en
   1868) n'est pas Marie Certain dite Taraine (réponse de Nils) : fiche créée, sœur de Joseph Henri
@@ -463,6 +463,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
 - 2026-12-13, Nils : avec Chrome et Filae, images lues : les trois enfants Saint-Requier morts en un mois (Honorine Désirée le 24 novembre 1803 à 6 ans et demi, Alexandre Julien le 9 décembre à 3 ans, Benjamin le 24 décembre à 20 mois ; père aubergiste) et naissance de Jean-Baptiste Alexandre (11 avril 1813) ; XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (18 rue Montmartre), mort de Marcel à Caen (93 rue Caponière, Bon-Sauveur), garçon mort-né de 1901, mort de Marie « Taraine » (Neuilly, 11 février 1932), seconde épouse de Joseph Henri. Deux dates de mariage à vérifier (mentions marginales). Trace : `scripts/archives/2026-12-13-saintrequier-1803.*` et `2026-12-13-certain-xxe.*`.
 - 2026-12-13, Nils : témoins du mariage Certain-Dodet (Paris 17e, 1867) relus sur l'acte : Louis Lambert est « oncle de l'épouse » (mari d'Angélique Cécile Faucheron, tante d'Angélique Dodet) et Florentin Charlet « cousin de l'épouse » (fils unique de Marie Caroline Faucheron, « tante Charlet ») ; la fiche disait par erreur « de l'époux ». Corrigé, et un élément ajouté aux fiches des deux sœurs Faucheron. Trace : `scripts/archives/2026-12-13-temoins-1867.*`.
 - 2026-12-13, Nils : nouvelle règle (voir Décisions) : une fiche pour chaque frère et sœur d'un ancêtre direct, sauf les mort-nés notés chez un parent. Appliquée à la fratrie de Marie Honorine Saint-Requier : 4 fiches créées (Jean-Baptiste Alexandre, né en 1813, marchand de vin ; Alexandre Julien, Benjamin et Honorine Désirée, tous trois morts en 1803), enfant sans prénom de 1796 noté chez le père, enfant sans prénom de 1901 noté chez Joseph Henri ; 2 917 personnes. Trace : `scripts/archives/2026-12-13-saintrequier-fratrie.*`.
