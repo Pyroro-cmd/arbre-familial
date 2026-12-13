@@ -378,8 +378,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   morte à Bléville le 1er novembre 1851, Léon mort le 23 octobre 1868, Nicolas marié à Bléville le 10 août 1824 avec
   Eugénie Marguerite Saint-Requier (sœur de Marie Honorine : deux frères Certain ont épousé deux sœurs) et mort le
   31 mars 1873 (13 enfants relevés, sans fiches), Honorine Flore morte le 13 octobre 1897 (7 enfants Fornairon relevés,
-  sans fiches ; Jacques Fornairon mort en 1889). Louis Alphonse : seule sa naissance est indexée. Restent : Angèle
-  Désirée, Louis Alphonse ; fiche d'Eugénie Marguerite créée (`saintrequi_eugenie`, choix de Nils : pas de fiches pour les enfants) ; mariage Certain-Poret (1796) ;
+  sans fiches ; Jacques Fornairon mort en 1889). Louis Alphonse : seule sa naissance est indexée. Angèle Désirée
+  morte au Havre le 30 novembre 1868 (Filae, 13 décembre 2026) ; Louis Alphonse : aucune trace après 1836 sur Filae ; fiche d'Eugénie Marguerite créée (`saintrequi_eugenie`, choix de Nils : pas de fiches pour les enfants) ; mariage Certain-Poret (1796) ;
   registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
   Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
   archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
@@ -443,6 +443,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-13, Nils : Angèle Désirée Certain morte au Havre le 30 novembre 1868 (index Filae) ; Louis Alphonse introuvable sur Filae après sa naissance (état civil, successions, arbres). Trace : `scripts/archives/2026-12-12-certain-angele-louis.*`.
 - 2026-12-12, Nils : code d'accès au site (accord de Roman) : page du code avant toute page et toute donnée (`middleware.js`), code vérifié dans Supabase (migration `acces_site`, seul son haché est gardé), souvenir d'un an par navigateur. Niveau « porte d'entrée » : les tables Supabase restent lisibles avec la clé publique.
 - 2026-12-12, Nils : fiche d'Eugénie Marguerite Saint-Requier créée (épouse de Nicolas Certain, sœur de Marie Honorine), reliée à ses parents, sa sœur et son mari ; pas de fiches pour les enfants (choix de Nils) ; 2 913 personnes. Trace : `scripts/archives/2026-12-12-saintrequier-eugenie.*`.
 - 2026-12-12, Nils : Filae Premium (index état civil AD76) : décès de Florence Zélie (1841), Geneviève Poret (Bléville 1851), Léon (1868), Nicolas (1873) et Honorine Flore (1897), mariage de Nicolas avec Eugénie Marguerite Saint-Requier (Bléville 1824) ; enfants de Nicolas et d'Honorine Flore relevés ; 2 lectures anciennes de tables corrigées. Trace : `scripts/archives/2026-12-12-certain-filae.*`.
