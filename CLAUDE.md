@@ -465,6 +465,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   jeune (née en 1847) vers 1864-1867 avec une fillette de la famille (sœur ou cousine non identifiée). Photo
   d'atelier (fond peint, draperie), pas une photo d'asile. L'étiquette de l'album donne aussi Joseph Désiré
   né le « 6/04/1834 » (l'acte : 5 avril). Rien déposé sur le site pour l'instant.
+- Angélique Dodet fille unique ? (question de Nils, 13 décembre 2026) : inconnu. Parents mariés le 25 novembre
+  1839, elle naît en 1847 : d'autres enfants sont probables (1840-1846 ou après 1847, peut-être morts jeunes). À
+  chercher : fichier de l'état civil reconstitué de Paris (nom « Dodet », parents Dodet-Faucheron), tables
+  décennales de Paris après 1860, Filae (Chrome injoignable ce jour), successions de Jean-Baptiste Désiré (1885) et
+  de Victoire Pierrette Faucheron (1895, vente du 79 avenue de Clichy) : la liste des héritiers dira s'il y avait
+  d'autres enfants.
 - Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
 - Traiter les signalements de la table `corrections`.
 - Envoyer le lien du site à la famille à Noël.
@@ -475,6 +481,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (le plus récent en haut)
 
+- 2026-12-13, Nils : question « Angélique Dodet fille unique ? » : rien ne permet de le dire ; pistes notées (état civil reconstitué de Paris, successions de 1885 et 1895).
 - 2026-12-13, Nils : photo de l'album Certain « Angélique Dodet avec sa fille Marie » examinée : mode des années 1860, donc pas Marie (née en 1877) ; photo d'atelier, pas d'asile ; noté dans les Pistes.
 - 2026-12-13, Nils : roue, bouton « Voir l'autre occurrence » dans la fiche des implexes (centre la roue sur l'autre case de la personne, puis la suivante s'il y en a plus) ; la case touchée reste celle qui est entourée.
 - 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
