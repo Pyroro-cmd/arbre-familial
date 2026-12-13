@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-13",
+ "par": "Nils",
+ "objet": "Certain, XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (Paris 1er), décès de Marcel (Caen 1918), garçon mort-né de 1901, décès de Marie dite Taraine (Neuilly 1932), seconde épouse de Joseph Henri",
+ "ajouts": {
+  "certain_marie97": [
+   {
+    "k": "document",
+    "t": "Née le 16 juin 1897 à 2 heures du matin chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 884 du 17 juin. Son père, 26 ans, est employé de commerce, sa mère, 26 ans, sans profession.",
+    "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1897, acte n° 884 (image consultée sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=73CD9041-ADD0-4D67-A701-C550D5F9315B&idActe=E31A1EAF-B69E-4374-950A-BA23E710C9F1&baseType=4&withImage=true",
+    "conf": 95
+   },
+   {
+    "k": "verifier",
+    "t": "Mention en marge de l'acte de naissance : mariée à la mairie du 7e arrondissement de Paris le 23 mars 1922 avec Maurice Michel Rabourdin. L'arbre donnait le 25 mars (peut-être la date du mariage religieux).",
+    "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1897, acte n° 884, mention marginale",
+    "u": "https://www.filae.com/viewer?filaeDocId=73CD9041-ADD0-4D67-A701-C550D5F9315B&idActe=E31A1EAF-B69E-4374-950A-BA23E710C9F1&baseType=4&withImage=true",
+    "conf": 90
+   }
+  ],
+  "certain_marcel": [
+   {
+    "k": "document",
+    "t": "Né le 23 mars 1896 à 8 heures et demie du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte du 25 mars (n° 293, lecture probable). Son père, 24 ans, est employé de commerce.",
+    "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896 (image consultée sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=685A1657-E8C0-481A-8F84-F821923C2DEB&idActe=6B72AC1A-021C-4706-A5E1-12252722AC96&baseType=4&withImage=true",
+    "conf": 95
+   },
+   {
+    "k": "document",
+    "t": "Mort le 25 octobre 1918 à 16 h 45 à Caen, 93 rue Caponière (adresse du Bon-Sauveur), célibataire, sans profession, domicilié au Chesnay (Seine-et-Oise) ; acte n° 1903 du 26 octobre, déclaré par deux personnes demeurant rue Caponière.",
+    "s": "Archives du Calvados, état civil de Caen, décès 1918, acte n° 1903 (image consultée sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=42C0AE0D-47C8-44DC-90D4-FF6530589587&idActe=0E337D99-4DEF-4B0D-A009-92C4943A3166&baseType=4&withImage=true",
+    "conf": 95
+   }
+  ],
+  "gabriel_c": [
+   {
+    "k": "document",
+    "t": "Né le 19 juillet 1898 à 7 heures du matin chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 541 du 21 juillet. Mentions en marge : mariage à Dreux (Eure-et-Loir) le 15 juin 1921 avec Thérèse Juliette Rabourdin (l'arbre donnait le 16 juin, peut-être le mariage religieux) ; décès à Versailles le 30 décembre 1987.",
+    "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1898, acte n° 541 (image consultée sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+    "conf": 95
+   }
+  ],
+  "certain_ms": [
+   {
+    "k": "document",
+    "t": "Morte à Neuilly-sur-Seine le 11 février 1932, à 54 ans, sans profession, domiciliée à Cormeilles-en-Parisis, épouse de Jean Daumy (table des successions ; prénom inscrit : Joséphine). L'âge, le mari et Cormeilles, où vivait la famille Certain-Jollivet, concordent.",
+    "s": "Archives des Hauts-de-Seine, table des successions et absences de Neuilly-sur-Seine, 1932 (image consultée sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=4C4F2FC4-8913-4226-9480-27E3BCB25ABB&idActe=9D16146D-F55F-455D-904F-F206B169F824&baseType=4&withImage=true",
+    "conf": 80
+   }
+  ],
+  "certain_jh": [
+   {
+    "k": "fait",
+    "t": "Sa seconde femme, Jeanne Odette Martineau, est née à Lille le 8 mai 1894, fille de Hector Armand Roger Martineau et de Jeanne Suzanne Champeaux ; elle meurt à Paris 7e le 10 décembre 1980.",
+    "s": "Archives de Paris, état civil du 7e arrondissement, décès 1980 (index Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=9F8F2C3C-7AB1-4EAD-BAA0-5934CED87DB0&idActe=C53626BB-A3C9-4C24-BD3B-04AB85A9350F&baseType=4&withImage=true",
+    "conf": 85
+   },
+   {
+    "k": "fait",
+    "t": "De 1896 à 1901 au moins, le couple habite 18 rue Montmartre (Paris 1er) ; Joseph Henri y est déclaré employé de commerce.",
+    "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896, 1897, 1898 et décès 1901 (images consultées sur Filae)",
+    "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+    "conf": 95
+   }
+  ]
+ },
+ "correction_1901": {
+  "avant": "Un enfant du couple, sans prénom dans l'index (sans doute mort-né), naît et meurt à Paris 1er en 1901.",
+  "apres": "Un garçon mort-né le 10 juin 1901 à 11 heures du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 548 du 11 juin, déclaré par le père et par Camille Dugardin (lecture probable), 27 ans, vicaire de Conflans-Sainte-Honorine.",
+  "u": "https://www.filae.com/viewer?filaeDocId=AA73E4BB-2865-4F49-B1D8-71C6BFD43F89&idActe=FEC46E28-60FE-4FFF-AF10-21B76D22EAEF&baseType=4&withImage=true"
+ }
+}

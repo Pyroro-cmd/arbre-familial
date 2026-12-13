@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-13",
+ "par": "Nils",
+ "objet": "Saint-Requier : décès de 1803 lus sur les images (dates, âges), naissance de Jean-Baptiste Alexandre, père aubergiste",
+ "fiches": {
+  "saintrequi_honorinedesiree": {
+   "birth": "v. 1797",
+   "death": "24 novembre 1803, Sainte-Adresse",
+   "t": "Morte le 24 novembre 1803 à 9 heures du matin, chez ses parents à Sainte-Adresse, à 6 ans et 6 mois ; acte du 3 frimaire an XII (25 novembre). Déclaration de son père, Louis Alexandre Requier, 38 ans, aubergiste, et de Jacques Fauchecorne (lecture probable), 45 ans, instituteur, ami.",
+   "u": "https://www.filae.com/viewer?filaeDocId=C56BDD52-51BD-4EC6-9285-B52AED6E1C87&idActe=7B2967EA-C449-4310-AF9A-C3325A3E37DB&baseType=4&withImage=true"
+  },
+  "saintrequi_alexandrejulien": {
+   "birth": "v. 1800",
+   "death": "9 décembre 1803, Sainte-Adresse",
+   "t": "Mort le 9 décembre 1803 à 3 heures du soir, chez ses parents à Sainte-Adresse, à 3 ans ; acte du 18 frimaire an XII (10 décembre). Déclaration de son père, aubergiste, 38 ans, et de Jacques Fauchecorne (lecture probable), instituteur.",
+   "u": "https://www.filae.com/viewer?filaeDocId=B960D91C-BB91-48C6-99A1-02EADCB05CAE&idActe=BB3DC547-B09F-4544-A669-3C1DB378290C&baseType=4&withImage=true"
+  },
+  "saintrequi_benjamin": {
+   "birth": "v. 1802",
+   "death": "24 décembre 1803, Sainte-Adresse",
+   "t": "Mort le 24 décembre 1803 à 4 heures du soir, chez ses parents à Sainte-Adresse, à 20 mois ; acte du 3 nivôse an XII (25 décembre). Déclaration de son père, aubergiste, 38 ans, et de Jacques Fauchecorne (lecture probable), instituteur.",
+   "u": "https://www.filae.com/viewer?filaeDocId=1EB136DF-10E3-418F-9CE2-C56AB87DA84E&idActe=4AC49E73-3D43-4AD6-B448-6D7F1D060640&baseType=4&withImage=true"
+  }
+ },
+ "pere": {
+  "k": "fonction",
+  "t": "Aubergiste à Sainte-Adresse en 1803 (38 ans). Entre le 24 novembre et le 24 décembre 1803, il déclare lui-même la mort de trois de ses enfants (Honorine Désirée, Alexandre Julien et Benjamin), dans le mois qui suit la naissance d'Eugénie Marguerite (20 novembre).",
+  "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, décès an XII (image consultée sur Filae)",
+  "u": "https://www.filae.com/viewer?filaeDocId=1EB136DF-10E3-418F-9CE2-C56AB87DA84E&idActe=4AC49E73-3D43-4AD6-B448-6D7F1D060640&baseType=4&withImage=true",
+  "conf": 95
+ },
+ "jba": {
+  "t": "Né le 11 avril 1813 à Sainte-Adresse, fils de Louis Alexandre Requier et de Gabrielle Honorine Potel.",
+  "u": "https://www.filae.com/viewer?filaeDocId=D1A0ACEE-2C8D-411C-90F5-20B55848C2E4&idActe=B2DB5B39-C385-4EED-80CF-77875BD5CFBB&baseType=4&withImage=true"
+ }
+}
