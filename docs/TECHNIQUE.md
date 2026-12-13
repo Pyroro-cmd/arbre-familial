@@ -1,0 +1,208 @@
+# Technique et détail de l'état du site
+
+Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à chaque message : l'ouvrir quand le sujet le demande. Le résumé est dans `CLAUDE.md`.
+
+## Technique
+
+- Next.js 14 (App Router), React 18, `@supabase/supabase-js`, `maplibre-gl` pour la carte.
+- Lancer en local : `npm install` puis `npm run dev` (http://localhost:3000).
+- Variables d'environnement (`.env.local` en local, déjà réglées sur Vercel) :
+  `NEXT_PUBLIC_SUPABASE_URL=https://xgtishsidyfykzddimfq.supabase.co` et
+  `NEXT_PUBLIC_SUPABASE_ANON_KEY` (clé publique `sb_publishable_...`, lisible avec l'outil
+  Supabase `get_publishable_keys` ou sur la page Clés API).
+- Pas de compte utilisateur : un code d'accès commun ouvre le site (`middleware.js` : page du
+  code, témoin `acces` signé valable un an, revérifié par la base avec 10 min de mémoire ;
+  `/api/…` et `/data/…` répondent 401 sans code ; `_next/static` et `robots.txt` restent
+  ouverts). Les écritures passent par des politiques RLS limitées (corrections et photos
+  proposées) et des fonctions SQL protégées par code.
+
+### Organisation du code
+
+- `app/page.js` : page principale ; `components/App.js` : coquille, onglets et réglages.
+- Roue : `components/Wheel.js` + `lib/wheelLayout.js` ; apparence « ancien » : `Crown.js` ;
+  vue Arbre : `Tree.js` + `lib/treeLayout.js`.
+- Autres onglets : `MapView.js` (carte ; mode « Origines » avec `lib/origines.js` et
+  `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
+  `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
+- `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
+- Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
+  `app/api/photo-url/route.js` (import depuis une adresse web).
+- `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes).
+- `lib/model.js`, `lib/peopleIndex.js`, `lib/colors.js` : modèle, recherche, couleurs.
+- `public/data/*.json` : copie de secours des données et géométrie de la roue (`wheels.json`).
+- `scripts/` : préparation des données, chargement initial, synchronisations, archives.
+
+### Base Supabase
+
+- Tables (lecture publique, RLS partout) : `persons` (≈2 900 personnes, JSON `parents`,
+  `children`, `siblings`, `spouses`, `sources`, `decorations`, `archives`, et `photo_url`),
+  `places`, `events`, `moves`, `notices` (récits), `site_assets` (frise, ciel, alliés, roues,
+  régions), `corrections` (signalements), `photo_proposals` (`en attente` / `validée` /
+  `refusée`), `admin_config` (code admin haché, illisible).
+- Stockage : `portraits`, `propositions` et `documents` (publics ; `documents` = images
+  d'archives, 5 Mo au plus par fichier).
+- Table `trouvailles` (lecture publique) : journal de ce qui est déposé ou retiré.
+- Table `images` (lecture publique) : galerie par personne (`path` dans `documents`, `kind`
+  photo/portrait/document/signature/lieu/metier, `legende`, `source`, `licence`, `url`,
+  `conf`). Une image de lieu est rangée une fois (`documents/lieux/<commune>.jpg`) et reliée à
+  chaque personne. Table `moisson_etat` : personnes déjà passées (pour ne pas les refaire).
+- Fonction Supabase `moissonneuse` (sans JWT, `x-jeton`) : prend les suivants de
+  `moisson_suivants(n, gen_max)` (lignée directe jusqu'à la génération 6, puis faits
+  marquants, puis les autres ; vivants probables exclus), cherche portrait Wikidata et image
+  du lieu de naissance et de décès (Wikidata par coordonnées de `places`, fichier Commons
+  réduit à 1000 px), range et remplit `images`. Gallica coupé (`GALLICA = false`) : Gallica
+  répond 403 aux serveurs de Supabase comme à l'espace de travail de Claude.
+- Tâche `moissonneuse-nuit` (pg_cron + pg_net) : jeton « moisson » tiré dans la base, gardé
+  dans le coffre Vault (`moisson_jeton`) et haché dans `admin_config` ; `depot_ok` accepte
+  « depot » ou « moisson ». Réponses des appels : `net._http_response`.
+- Fonction Supabase `deposer-document` (Edge Function, sans JWT) : dépose une image (base64
+  ou adresse web qu'elle télécharge) et l'élément « Archives et faits » avec son indice de
+  confiance. Protégée par l'en-tête `x-jeton`, vérifié par `depot_ok(jeton)` contre le haché
+  `admin_config.depot`. Appeler avec l'en-tête `x-region: eu-west-3` (Paris) : depuis les
+  États-Unis, le site des Archives des Côtes-d'Armor ne répond pas. Le jeton n'est écrit
+  nulle part dans le dépôt ; s'il est perdu, en tirer un nouveau et remplacer le haché
+  (`update admin_config set hash = crypt('<nouveau>', gen_salt('bf')) where key = 'depot'`).
+- Fonctions : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`,
+  `retirer_photo(code, personne)`, `admin_ok(code)`, `retirer_archive(code, personne, rang,
+  texte)`, `retirer_image(code, image_id)`, `depot_ok(jeton)` et `moisson_suivants(n, gen_max)`
+  (réservées au serveur) ; déclencheur `photo_validee` ; `acces_jeton(code)` et `acces_ok(jeton)`
+  (code d'accès au site, ouvertes à `anon` ; haché du code en `admin_config.acces`, secret de
+  signature en `admin_config.acces_secret` ; changer le code : voir `README.md`, cela
+  déconnecte tout le monde).
+- Migrations appliquées : `schema_arbre`, `seed_temp_policies`, `drop_seed_policies`,
+  `photo_proposals`, `persons_archives`, `moderation_photos_par_code` (lisibles avec
+  `list_migrations`). Les suivantes sont copiées dans `supabase/migrations/`.
+
+## État du site en détail (au 13 décembre 2026)
+
+- Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
+  navigateur et par an) avant d'ouvrir le site.
+- Onglets : Arbre (formes Roue, Arbre et Ancien, au choix dans les réglages), Carte, Lignées,
+  Récits, Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
+- Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
+  fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
+  (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
+  suit le zoom et rien n'est caché. Sous 2,2 px le texte est figuré par un trait.
+- Tailles du texte de la roue : une échelle fixe (`STEP` = 0,75 entre deux tailles), la plus
+  grande réglée sur les prénoms du premier anneau (30e centile des cases qui y tiennent). Puis
+  harmonisation : (1) les deux parents d'une même personne ont la même taille, la plus grande
+  qui tient dans les deux cases (Bernadette = Gérard Émile) ; (2) dans une fratrie, frères et
+  sœurs ont une seule taille, celle de l'ancêtre si elle tient chez au moins les trois quarts
+  d'entre eux, sinon la suivante qui tient ; ceux qui manquent encore de place descendent
+  seuls. Dates, fonction et conjoint : la taille suivante de l'échelle. Un nom long passe sur
+  deux lignes seulement si la taille finale ne tient pas sur une ligne. Plafond en zoomant fort
+  (17 px) aligné sur l'échelle. Les rangées de `buildFratries` portent pour cela une 10e
+  colonne `[fratrie, ancêtre, fratrie de l'enfant]`.
+- Disposition de la roue (`lib/wheelLayout.js`, `buildFratries`), comme sur l'ancien site :
+  une personne et ses frères et sœurs forment un bloc sur le même anneau, et les deux parents
+  s'étendent au-dessus de tout le bloc (donc au-dessus de tous leurs enfants). Bloc du père :
+  frères et sœurs puis lui ; bloc de la mère : elle puis ses frères et sœurs. Place de chaque
+  case proportionnelle à la hauteur de son texte, ancêtre 2,2 fois plus large qu'un frère ou
+  une sœur (constantes `S_MIN` et `ANC_W` de l'ancien outil `ops.py`). Un frère ou une sœur qui
+  est aussi un ancêtre ailleurs (cousins mariés) devient un renvoi « déjà présent(e) ».
+  L'arbre ancien (`Crown.js`) garde l'ancienne règle (chacun exactement sous la jonction de ses
+  parents, frères et sœurs à côté) via `wheelGeo.couronne` (`layout: 'jonction'`).
+- Implexes sur la roue (13 décembre 2026, demande de Nils) : quand la personne a plusieurs cases (ancêtre
+  redessiné ou case « déjà présent(e) »), la fiche montre « Voir l'autre occurrence » (« Voir l'occurrence
+  suivante » s'il y en a plus de deux) ; le bouton centre la roue sur la case suivante et l'entoure. La roue
+  retient la case touchée (`S.selW`), et `focusOther` / `count` sont exposés par `Wheel.js`. Seulement dans la
+  forme Roue (pas Arbre ni Ancien). 730 personnes ont plusieurs cases dans la roue complète.
+- Roue sans noms de branches (supprimés le 9 décembre 2026 : ni sur les cases, ni autour du
+  cercle, jugés pas jolis) : seuls les noms des personnes sont écrits.
+- Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
+  vite), part de la couronne proportionnelle au nombre d'ancêtres de chaque côté, branches qui
+  rayonnent depuis le centre de la couronne, touffes de feuillage au bout des branches.
+  Étiquettes compactes à taille fixe à l'écran (« Prénom NOM » et dates), posées par priorité
+  sans jamais se chevaucher ; sinon une baie marque la personne.
+- Fluidité (`lib/canvasFrame.js`) : pendant un glisser ou un zoom, la roue, l'arbre et l'arbre
+  ancien déplacent l'image de la dernière vue au lieu de tout redessiner ; vue nette 150 ms
+  après l'arrêt. Mesuré en glissant sur la roue : de 29 à 57 images par seconde. Les
+  géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
+  constellation ne redessine plus quand rien ne bouge.
+- Pastilles jaunes « à savoir » (personne avec une anecdote `anecdote` ou un récit) : retirées
+  de la roue le 9 décembre 2026 ; elles restent dans la vue Arbre (`Tree.js`), et la légende
+  ne les mentionne que pour cette vue.
+- Carte, « Voyages remarquables » (`public/data/voyages.json`, fichier statique, pas dans la
+  base) : Wibaux, Canterbury, Smyrne, Florence et, depuis le 12 décembre 2026, les campagnes de
+  Josse Benjamin Lepoutre (12 étapes, points au cœur de chaque théâtre d'opérations).
+- Carte, modes Lieux, Berceaux, Trajets (ancien nom « Déplacements ») et Origines. Un berceau
+  est le lieu où une branche (tout un grand-parent) compte le plus de naissances, pas le plus
+  ancien lieu du nom : pour la branche Certain c'est Conflans-Sainte-Honorine (93 naissances),
+  Le Havre (5) n'a donc pas de cercle en mode Berceaux mais un point en mode Lieux.
+- Mode « Origines » (badge « Estimation ») : % des ancêtres par région historique pour leurs
+  enfants, Carole, Olivier ou la personne choisie. Chaque parent compte pour moitié ; un
+  ancêtre sans lieu (ou un parent inconnu) prend la région de son enfant, part affichée comme
+  « supposée ». Lieu -> région : `lib/originesLieux.js` (sinon région la plus proche à moins de
+  120 km, sinon « autres »). Pour chaque région : 3 ou 4 étapes d'histoire et une flèche en
+  pointillé (Bretons de l'île, Francs, Vikings, Burgondes, marchands de Smyrne), plus le
+  socle commun (agriculteurs d'Anatolie, peuples des steppes). Leurs enfants : Flandre 43 %,
+  Bretagne 21 %, Beauce 11 %, Île-de-France 11 %.
+- Corrections de l'arbre du 10 décembre 2026 (accord de Roman) : doublon Guillebeert du
+  Courouble fusionné dans Guillebert de Courouble (`fv_ducouroubl1510` et son père en double
+  `fv_decouroubl0` supprimés), Peronne Delecourt avec un seul mari (son cousin germain),
+  Péronne Facon de mère inconnue. 2 901 personnes, aucun lien cassé. Trace et fiches d'avant :
+  `scripts/archives/2026-12-10-corrections-courouble*`.
+- Fiche, photo de profil et galerie : toutes les images de la personne (photo de famille
+  validée, table `images`, documents d'archives avec image) sont rangées de la meilleure à la
+  moins bonne (photo, portrait sûr, document, lieu, métier ; puis confiance). La première est
+  la photo de profil (avec une étiquette « Son lieu », « Document »… si ce n'est pas un
+  portrait), toutes sont en vignettes sous l'en-tête ; clic = grande image avec légende,
+  source, licence, badge de confiance et retrait par code (`retirer_image`).
+- Fiche, « Archives et faits » : un élément peut porter `img` (image du compartiment
+  `documents`, affichée directement, clic = pleine taille) et `conf` (badge « sûr » 80+,
+  « probable » 50-79, « à vérifier » sinon). Lien « Ce n'est pas la bonne personne ? » : retrait
+  avec le code admin. Site non indexé (`robots.txt`, balise `noindex`). Premier élément avec
+  image : registre matricule de Théophile Pennehouat (`pen_p_sib1`, confiance 95), vérifié en
+  ligne le 10 décembre 2026.
+- Archives et faits : premières séries (une quinzaine de personnes, puis Wibaux et Bouchard),
+  puis registre matricule de Théophile Pennehouat (`scripts/archives/2026-12-09-pennehouat`).
+
+## « En cours » en détail (au 13 décembre 2026)
+
+- Nils : actes d'état civil de la famille Certain (Le Havre, Bléville, Sainte-Adresse) : **tous
+  lus le 12 décembre 2026** (17 actes, plus la fiche parisienne de naissance d'Angélique Dodet ;
+  les deux fichiers de 1834 « _1 » et « Sainte-adresse » sont identiques, de même pour les deux
+  de 1841). Joseph Certain a 8 enfants connus, 7 dans l'arbre (le fils mort-né de 1832 est noté sur la fiche du père, fiche retirée le 13 décembre 2026) (dont Louis Alphonse, 1836, et
+  Florence Zélie, 1839, ajoutés ce jour) ; ses frères Jean (né vers 1797), Nicolas (vers 1804) et
+  Léon (vers 1808) sont très probablement trois personnes différentes. Angèle Désirée (née en
+  1868) n'est pas Marie Certain dite Taraine (réponse de Nils) : fiche créée, sœur de Joseph Henri
+  et de Marie. Suite possible : devenir de Louis Alphonse, de Florence Zélie et d'Angèle Désirée
+  (peut-être morte avant 1885, à vérifier).
+- Plan « archives et images » validé (`docs/PLAN-ARCHIVES.md`). **Étape A faite** le
+  10 décembre 2026. Prochaine : B (moissonneuse + Gallica).
+- Étape B lancée (10-11 décembre 2026) : galerie et photo de profil en ligne ; moissonneuse
+  dans Supabase (fonction `moissonneuse` + tâche `moissonneuse-nuit`, toutes les 6 min de 1 h à
+  6 h, 6 personnes par passage). **Limitée à la lignée directe jusqu'à la génération 6**
+  (`gen_max: 6`) tant que Roman n'a pas regardé le résultat ; pour tout l'arbre, enlever
+  `gen_max` de la tâche (`cron.alter_job` ou nouvelle migration).
+- Essai fait sur les 23 personnes vivantes exclues des générations 0 à 3 : 23 sur 23 ont au
+  moins une image de lieu (Wikimedia, licence et auteur notés), aucun portrait Wikidata (normal
+  pour une famille). 25 fichiers, 8,9 Mo (environ 360 Ko par image).
+- Portraits (question de Roman, 11 décembre 2026) : 189 personnes ont vécu après 1855
+  (photo possible), dont 97 en lignée directe (générations 1 à 7). Les portraits ne viennent
+  pas de bases ouvertes aux robots : recherche assistée dans le navigateur intégré (Geneanet :
+  arbres de cousins avec photos, filtre « Documents avec image », presse, faire-part ;
+  Gallica ; MémorialGenWeb). Essai : Geneanet trouve pour Gabriel Joseph Certain un faire-part
+  de décès (Bibliothèque généalogique, Versailles, conjoint Thérèse Rabourdin), pas encore de
+  photo. Roman préfère garder le lieu en photo de profil faute de mieux, jusqu'à ce qu'un
+  portrait le remplace (11 décembre 2026).
+- Portraits trouvés le 11 décembre 2026 (recherche assistée, compte Geneanet de Roman connecté
+  dans le navigateur de l'appli) : **17 ancêtres directs** ont un vrai portrait dans leur
+  galerie (Joseph Lepoutre et ses parents et grands-parents Lepoutre, Wibaux, Parent ; William
+  van Hille, Rose-Marie Piat, Charles Robert van Hille, Justa Élise van Renynghe ; Émilie
+  Bouchard, ses parents Julien Bouchard et Clara Cuginaud, ses grands-parents Bernard Bouchard,
+  Théodorine Morelot, Nicolas Jules Cuginaud, Émilie Gautier-Dagoty). Presque tout vient de
+  l'arbre Geneanet « madrier » d'Eric Lepoutre (cousin), à parcourir encore. Joseph Lepoutre :
+  livre « Lettres de Joseph Lepoutre à Émilie son épouse » (couverture) et « colonel ».
+  Trace : `scripts/archives/2026-12-11-portraits-geneanet.json`.
+- Méthode qui marche : Geneanet « Photos anciennes »
+  (`https://www.geneanet.org/photos-anciennes/search/?go=1&nom=…&prenom=…`), vérifier nom,
+  dates et conjoint, puis la fiche de l'arbre (les photos des parents y sont aussi, avec leur
+  nom). Image publique la plus grande : `…/deposits/xx/yy/<n°>/medium.jpg` (230 px de haut).
+  Dépôt : fonction `deposer-document` avec `galerie: { kind: 'portrait', … }` (sans élément).
+  Pas de lecture scriptée des pages Geneanet (refusée) : navigation normale seulement.
+- MémorialGenWeb : Roman a un compte, mais le site demande un contrôle anti-robot (« Entrer le
+  nombre ci-dessus ») : Roman doit le remplir lui-même dans le navigateur avant la recherche.
+- Sources à brancher ensuite : églises (baptême, mariage), métiers (planches anciennes),
+  Léonore, Mémoire des hommes, et dans les discussions avec le navigateur : Gallica et
+  Geneanet (Claude choisit les photos).

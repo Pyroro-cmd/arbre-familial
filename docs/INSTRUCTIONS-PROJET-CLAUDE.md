@@ -22,7 +22,8 @@ Je suis : [Roman ou Nils, à remplacer]. Mon compte GitHub : [Pyroro-cmd ou Nils
 **À la fin de CHAQUE réponse où quelque chose a avancé** (code, base, contenu, décision,
 idée retenue, problème trouvé, question en attente) :
 1. Mets à jour `CLAUDE.md` : une ligne en haut du « Journal » (date, mon prénom, ce qui a
-   changé), et « État actuel », « Décisions », « En cours », « Pistes » si besoin.
+   changé), recopiée en haut de `docs/JOURNAL.md`, et « État actuel », « Décisions », « En cours »,
+   « Pistes » si besoin (le détail va dans `docs/PISTES.md` ou `docs/TECHNIQUE.md`).
 2. Si du code a changé : `npm run build` doit réussir, et `README.md` est à jour.
 3. Un seul commit (message en français) avec le code et `CLAUDE.md`, puis `git push` sur
    `main` tout de suite. Si le push est refusé : `git pull --rebase`, garde les lignes des

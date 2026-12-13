@@ -1,0 +1,169 @@
+# Pistes de recherche (détail)
+
+Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à chaque message : l'ouvrir quand le sujet le demande. Le résumé est dans `CLAUDE.md`.
+
+Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la section « Pistes » de `CLAUDE.md`.
+
+
+- Angélique Dodet (`dodet_a`), morte en 1883 à l'asile de Saint-Yon (asile départemental des
+  femmes, Saint-Étienne-du-Rouvray) : question de Nils (12 décembre 2026) sur la cause et les
+  circonstances de l'internement. Pistes par ordre de coût : (1) table des successions et absences : **essai du 12 décembre 2026** : sur le
+  site des AD76 (rubrique Enregistrement, `/archive/recherche/enregistrement/n:302`, filtre Bureau + Typologie), les
+  tables du bureau du Havre ne commencent qu'en 1944 (3 Q 28/740) ; celles de Rouen 1er bureau (1882-1884, ark
+  `vta94056a739ad513a4`, lettre D vers les vues 36-60) et 2e bureau (1883-1884, 3 Q 38/1720, ark `vta9473c114f20742e1`,
+  lettre D vues 38-58) concernent les rues de Rouen ; lettre D de février à mai 1883 parcourue en basse définition,
+  pas de « Dodet » vu (non certain). Bureau de Saint-Étienne-du-Rouvray (canton de Grand-Couronne jusqu'en 1892)
+  non identifié. Le plus simple : index nominatif Filae des tables de Seine-Maritime (« Dodet », 1883), par Nils ; essai du
+  12 décembre 2026 dans Chrome **sans compte** : recherche possible mais 8 résultats montrés au plus, lieux et
+  conjoints masqués ; « Angélique Dodet » : 1 seul résultat (Saône-et-Loire, sans rapport) ; « Angélique Certain » :
+  18 résultats dont 8 visibles, aucun en 1883. Piste vue au passage : « CERTAIN Marie Joséphine Angèle », née en
+  1878, morte en 1954 dans l'Aisne (tables de l'Aisne) : peut-être Marie « Taraine » épouse Daumy, à vérifier.
+  Avec le compte gratuit de Nils (12 décembre 2026, 21 h) : dates, lieux et conjoints restent masqués, et les filtres
+  (lieu, dates) sont réservés à Premium ; « Dodet » toutes tables = 663 résultats, aucun visible en Seine-Maritime ;
+  il faut Premium (ou un essai) pour conclure. **Avec Premium (12 décembre 2026, 21 h 30)** : aucun « Dodet » ni
+  « Angélique Certain » en Seine-Maritime vers 1882-1885 ; Joseph Désiré Certain (Le Havre 1888) et Marie Honorine
+  Saint-Requier (1895) absents aussi ; un seul « Martin » mort en 1883 à moins de 20 km de Saint-Étienne-du-Rouvray
+  (et il est dans l'Eure) : Filae n'indexe très probablement pas les tables de Rouen, du Havre ni de Grand-Couronne pour
+  ces années (il indexe d'autres bureaux de Seine-Maritime, ex. Gerponville 1896). Seule voie restante : demander aux
+  AD76 le bureau de Saint-Étienne-du-Rouvray en 1883, puis lire la table. Piste Aisne précisée : « Marie Joséphine
+  Angèle Certain », 1878-1954, morte à Autreville (Aisne), conjoint Gualbert Gardé : prénom, année et mari ne
+  collent pas avec Marie (Angélique, 1877, épouse Daumy) ; seulement si elle s'est remariée ; (2) contrat de
+  mariage du 6 août 1867 chez Me Jozon (Minutier central) : dot, fortune des Dodet ; (3) registres
+  de délibérations de la commission de surveillance de Saint-Yon (AD76, fonds des hôpitaux en
+  ligne, délai de 120 ans ; aussi au CH du Rouvray) : pensions, remises, noms ; (4) préfecture :
+  arrêtés de placement d'office (AD76, série X ou M, cote à trouver) ; ville du Havre : frais
+  d'entretien des aliénés indigents ; (5) tribunal civil du Havre (série U) : séparation de corps,
+  administrateur provisoire ; (6) presse du Havre 1875-1883 (Gallica, Retronews) ; (7) naissance
+  de Marie Certain : **trouvée le 12 décembre 2026** (17 novembre 1877, 10 rue Saint-Jacques ; les deux
+  parents marchands de fruits), plus de cinq ans avant le décès à l'asile ; date d'entrée à l'asile inconnue ; (8) Rapports médicaux imprimés de Saint-Yon (Gallica).
+  « Journalière » dans l'acte de décès : déclaration du personnel de l'asile, à ne pas surinterpréter.
+- Liens directs (12 décembre 2026) : faits pour 36 éléments de plus (AD76 et livre de Leuridan sur
+  Lillonum). Méthode qui marche pour un acte envoyé en fichier : empreinte 40×30 de l'image du
+  fichier (Python), puis dans le navigateur de l'appli, sur la page des AD76, comparaison avec
+  chaque vue du registre (manifeste `/ark:/50278/<id>/manifest`, vignettes IIIF
+  `<service>/full/400,/0/default.jpg`, filtre passe-haut) : la bonne vue sort à 0,98-0,99, les
+  autres sous 0,97. Le numéro de vue du lien `/dao/0/<n>` est le rang dans le manifeste, pas le
+  numéro du fichier. Restent : naissance de Louise Euphrosine (Le Havre 1841, registre en ligne
+  incomplet, introuvable), éléments qui citent plusieurs actes, décès de Bléville 1850 et mariage
+  de 1818 (lien vers le registre, sans numéro de vue), 5 éléments des Archives de Paris (mariage
+  17e 1867 n° 532, fichier reconstitué 1847 : la recherche par date du site n'a pas répondu).
+- Sources à mobiliser, classées et avec ce que Claude peut ouvrir lui-même : `docs/SOURCES.md`
+  (12 décembre 2026). Méthode : index par nom (Nils) -> référence -> lecture de l'acte (Claude).
+- Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
+  l'appli (site autorisé), recherche « Tous les champs » = « Havre 1850 » (le champ Commune
+  attend la liste) ; les registres de Bléville sont rangés sous « Havre (Le), ancienne commune
+  Bléville ». Les images se lisent directement en IIIF :
+  `/iiif/disk2/cache/ad76_diffusion/serie_E_etat_civil/havre_le/bleville/fonds_departemental_nmd/<année>/<fichier>/FOND.TIF/<x,y,l,h>/800,/0/default.jpg`
+  (nom de fichier relevé dans `performance.getEntriesByType('resource')`). Lire d'abord la
+  table annuelle (dernières vues), puis viser la vue. Coût : environ 10 images par acte.
+- Tables décennales du Havre (constat du 12 décembre 2026) : classées par initiale seulement,
+  puis par date (ex. décès 1853-1862, 4 E 9919, 523 vues, fichiers
+  `havre_le/havre_le-TD/fonds_departemental_td/1853_1862_03/FRAD076_4E09919_NNNN`) : la lettre C
+  d'une décennie couvre des dizaines de vues, trop cher pour chercher un nom. Les tables annuelles
+  en fin de registre (1888, 1895) sont, elles, alphabétiques : 1 à 2 images par an et par semestre.
+  Mieux : un relevé ou index nominatif (Filae, Geneanet, cercle généalogique du Havre) consulté
+  par Nils, puis lecture ciblée de l'acte. Bléville 1853-1872 (4 E 9927, vues 0108-0172) :
+  vues 0134-0135 = naissances P-R ; décès plus loin dans le fichier.
+- Tables décennales du Havre 1873-1882 (naissances, 4 E 9906 « A à D », 4 E 9907…) : **alphabétiques par nom**
+  (constat du 12 décembre 2026), contrairement à 1853-1862 : les Certain sont aux vues 110-111 du volume A-D.
+  Méthode pour trouver la vue d'un acte : en-tête de date d'une vue (environ 4 actes par vue, 8 à 9 actes par
+  jour au Havre en 1877), puis marges des vues voisines (numéro et nom). Environ 15 images pour Marie.
+- Famille Certain, sources à exploiter plus tard (liste du 12 décembre 2026, rien ouvert) :
+  (1) état civil AD76 en ligne (naissances jusqu'à 1918, mariages et décès jusqu'à 1935) :
+  (faits le 12 décembre 2026 : décès de Jean-Baptiste François, Joseph Désiré, Angélique Dodet,
+  Marie Honorine Saint-Requier) ; restent : devenir de Louis Alphonse, Florence
+  Zélie, Angèle Désirée ; **faits le 12 décembre 2026 avec Filae Premium** (index de l'état civil AD76, très
+  riche pour Le Havre, Bléville et Sanvic au XIXe siècle) : Florence Zélie morte le 15 janvier 1841, Geneviève Poret
+  morte à Bléville le 1er novembre 1851, Léon mort le 23 octobre 1868, Nicolas marié à Bléville le 10 août 1824 avec
+  Eugénie Marguerite Saint-Requier (sœur de Marie Honorine : deux frères Certain ont épousé deux sœurs) et mort le
+  31 mars 1873 (13 enfants relevés, sans fiches), Honorine Flore morte le 13 octobre 1897 (7 enfants Fornairon relevés,
+  sans fiches ; Jacques Fornairon mort en 1889). Louis Alphonse : seule sa naissance est indexée. Angèle Désirée
+  morte au Havre le 30 novembre 1868 (Filae, 13 décembre 2026) ; Louis Alphonse : aucune trace après 1836 sur Filae ; fiche d'Eugénie Marguerite créée (`saintrequi_eugenie`, choix de Nils : pas de fiches pour les enfants) ; mariage Certain-Poret (1796) ;
+  registres paroissiaux de Bléville et Sainte-Adresse avant 1792 (Certain, Vivier, Poret,
+  Saint-Requier, Potel) ; (2) recensements 1836-1936 (AD76 pour Sainte-Adresse et Bléville,
+  archives municipales du Havre pour la ville) ; (3) tables de successions et absences (AD76,
+  série 3 Q, en ligne, indexées sur Filae) et autres tables de l'Enregistrement avant 1866 ;
+  (4) Inscription maritime du Havre (sous-série 6 P, en ligne) pour Jacques Fornairon et les
+  Saint-Requier ; (5) répertoires des notaires du Havre (2 E) ; (6) listes de conscription
+  (1 R) pour les frères de Joseph et Louis Alphonse ; (7) hors AD76 : contrat de mariage du
+  6 août 1867 chez Me Jozon (Minutier central, Archives nationales ; deux notaires Jozon à
+  Paris en 1867), listes électorales et état civil communal (archives municipales du Havre).
+- Pierre-François Lepoutre fils (`pf1773`) : pour suivre son parcours, (1) vérifié le
+  12 décembre 2026 : la 48e de 2e formation (1796-1803) est en GR 18 YC (et non 17 YC), qui ne
+  semble pas encore numérisé ; en revanche GR 16 YC (bataillons de volontaires, dont le
+  2e bataillon du Nord) et GR 17 YC (1re formation, dont la 48e demi-brigade de bataille) sont en
+  ligne sur Mémoire des hommes depuis janvier 2023 : y chercher son entrée vers 1791-1796.
+  Mémoire des hommes ne s'ouvre pas dans le navigateur de l'appli (certificat refusé) : Nils doit
+  le consulter lui-même et envoyer la page ; (2) s'il servait encore en 1802-1803, registre du 48e de ligne (GR 21 YC,
+  en ligne sur Mémoire des hommes) ; (3) campagnes de l'unité 1796-1801 : *Petit historique du
+  48e régiment d'infanterie* (Charles-Lavauzelle, 1901), numérisé sur
+  bibliotheques-numeriques.defense.gouv.fr, pas encore lu.
+- Josse Benjamin Lepoutre : son dossier individuel au Service historique de la Défense
+  (Vincennes) donnerait ses affectations exactes ; ces dossiers ne sont pas numérisés
+  (consultation sur place) et sa cote n'a pas été trouvée par recherche web le 12 décembre 2026
+  (seuls deux dossiers Lepoutre du XXe siècle sont indexés, sans lien avec lui) : la chercher
+  directement dans le moteur de l'inventaire du SHD, avec un navigateur (Chrome n'était pas
+  joignable ce jour-là).
+- *Histoire de Linselles* de Théodore Leuridan (1883, 273 p., PDF envoyé par Nils) : passages
+  Lepoutre, Delputte et Destombes exploités le 12 décembre 2026. Restent à regarder, si utile :
+  Leduc, Lehoucq, Duquesnoy, Ramery, Debailleul, Chombart (noms courants, homonymes probables).
+- Josse Benjamin Lepoutre : Leuridan cite au décès du père (1801) un fils « Constantin », 28 ans,
+  commandant de bataillon ; peut-être Josse Benjamin sous un autre prénom. À vérifier dans
+  l'acte de décès de Pierre-François Lepoutre (Linselles, 27 messidor an IX).
+- Archives nationales, fonds « Décrets de naturalisation de l'année … » (sous-série BB/11) :
+  le titre est trompeur. Ces boîtes mélangent naturalisations, réintégrations dans la qualité
+  de Français, admissions à domicile, autorisations de servir à l'étranger, et aussi changements
+  de nom et dispenses pour mariage. Un Français de la famille peut donc y figurer sans avoir
+  jamais été étranger : lire le champ « Objet » de la notice avant de conclure. Autres cas
+  possibles : enfant né en France d'un père étranger (belge, par exemple) avant la loi du
+  26 juin 1889, Alsacien-Lorrain devenu allemand en 1871, Française ayant épousé un étranger.
+- Arbre : Antoine Dillies et Marie Dupret apparaissent encore comme demi-frère et demi-sœur
+  (Chrétienne Dubois, mère à 12 ans, dans l'arbre Favre) : pas de correction sûre sans acte.
+  Bernadette et Gérard Émile van Hille apparaissent comme cousins germains (grand-père commun
+  William van Hille) : à confirmer. Doublon possible de Pierre Delebecque
+  à vérifier à Roubaix. 15 couples apparentés au 4e degré ou moins : liste dans le plan.
+- Import des arbres Geneanet : il a fusionné deux personnes de même nom et mêmes dates
+  (Peronne Delecourt n° 1 et n° 3 chez Favre) ; d'autres fusions de ce genre sont possibles.
+- Registres matricules militaires (Archives des Côtes-d'Armor, `sallevirtuelle.cotesdarmor.fr`) :
+  exploitables (parents, signalement, grades, citations, décorations). Le site n'est pas
+  joignable depuis l'espace de travail de Claude (liste blanche réseau) : l'ouvrir dans le
+  navigateur intégré, agrandir l'image (1968 × 3042) et la lire par morceaux. Code « degré
+  d'instruction » : 0 illettré … 4 brevet de l'enseignement primaire, 5 bachelier ou plus.
+- Théophile Pennehouat : date de décès à trancher (12 avril 1915 selon Mémoire des hommes,
+  « constaté le 14 avril » selon le registre matricule).
+- Gérard Émile van Hille (`gerard`) : commandant du « Pierre Guillaumat » selon Nils, **pas encore prouvé** (recherches du 12 décembre 2026). Identité : le fichier des décès de l'Insee (via acte-deces.fr) donne Gérard Émile Van Hille, né à Tourcoing le 19 septembre 1928, mort à La Baule-Escoublac le 9 janvier 2001 (concorde avec la famille : frère Dominique né à Tourcoing en 1930, parents en Loire-Atlantique) ; pas encore écrit sur la fiche. Le navire avait plusieurs commandants en relève : Daniel Rigolet (Wikipédia, d'après Asterie et Le Marin) y est embarqué du 15/01 au 03/03/1978, du 03/04 au 13/06/1978, du 10/08 au 21/09/1978 et du 13/11/1978 au 06/01/1979 ; les autres commandants (creux entre ces dates, puis 1979-1983) ne sont nommés nulle part en ligne. Preuves à chercher : (1) Le Marin, rubriques « Mouvements des long-courriers » et « Ceux qui embarquent » 1977-1983 (BU de Nantes, BnF ; peut-être en ligne via Infomer) ; (2) papiers de famille (livret professionnel maritime, relevé de navigation, photos) ; (3) relevé de services de marin (ENIM ou Affaires maritimes, accès des descendants à vérifier) ; (4) archives de la CNN chez Worms & Cie (wormsetcie.com) ; (5) AFCAN (bulletins, nécrologie 2001). Deuxième passe le 12 décembre 2026, nom absent de : aukevisser.nl (pages Pierre Guillaumat id38 et Prairial id37, seulement des photographes), marine-marchande.net (escale record du 4 juillet 1978 à Antifer), wormsetcie.com (recherche par moteur), afcan.org (pages Rigolet, AFCAN Informations n° 53 de mai 2001 lu en entier : pas de nécrologie), rapport IFMER sur les pétroliers géants (Le Marin du 24 mars 1978 interroge Roger Priser, commandant du Batillus). Troisième passe le 12 décembre 2026 avec Chrome : recherche interne du site Worms (« Hille » : 3 résultats sans rapport, « Vanhille » : 0, « Guillaumat » : 2 documents de 1949 et 1954) ; texte des bulletins AFCAN Informations n° 50 à 56 (juillet 2000 à janvier 2002) lu par programme dans le navigateur (couche texte des scans, lettres minuscules décalées de 14 codes) : aucun « Hille », « Guillaumat » ni « Prairial ». Méthode réutilisable : liste des PDF sur `afcan.org/afcan_informations/aiNN/`, flux décompressés avec `DecompressionStream('deflate')`. Rien n'écrit sur la fiche sans l'accord de Nils.
+- Branche Certain, passe complète sur Filae (demande de Nils, 13 décembre 2026) : faite pour le XVIIIe siècle,
+  les frères et sœurs de Joseph, ses enfants et les Saint-Requier (voir Journal). **Fait le 13 décembre 2026 au matin** : naissances de Marcel, Marie Jeanne et Gabriel (Paris 1er, 18 rue
+  Montmartre), décès de Marcel (Caen 1918), garçon mort-né de 1901, décès de Marie « Taraine » (Neuilly 1932, table
+  des successions), seconde épouse de Joseph Henri (Jeanne Odette Martineau, 1894-1980), décès de 1803 chez les
+  Saint-Requier (24 novembre, 9 et 24 décembre) et naissance de Jean-Baptiste Alexandre (11 avril 1813). **Reste** :
+  acte du second mariage de Joseph Henri (14 septembre 1932, pas indexé sur Filae), devenir de Jean-Baptiste Alexandre
+  Saint-Requier ; à trancher sur image du mariage : Marie Jeanne (23 mars 1922 à la mairie du 7e selon la mention
+  marginale, 25 mars dans l'arbre) et Gabriel (15 juin 1921 à Dreux selon la mention, 16 juin dans l'arbre) ; ne pas
+  chercher les personnes nées après 1925 (vivantes possibles). Méthode efficace : adresse de recherche Filae avec filtres `pln`/`pfn` (conjoint),
+  `mln`/`mfn` (mère), `fln`/`ffn` (père), `sy`/`ey` (années), `spi=1%2F` (état civil) ; ouvrir l'acte en suivant le
+  lien de la ligne dans le même onglet (`location.href`), lire la page, puis `history.back()`. Relever l'en-tête
+  de connexion de la page pour appeler le service `api2/search/Persons` directement a été refusé par le contrôle
+  de sécurité : ne pas réessayer. À vérifier sur image : mariage de Joseph Henri (15 juin 1895 selon l'index,
+  19 juin dans l'arbre) ; décès de Jean-Baptiste François (1826 : acte du 1er février, arbre au 30 janvier) ;
+  première épouse possible de Jean-Baptiste François (1769) : Marie Anne Certain, morte en 1795.
+- Album de famille « Album_Certain » (16 photos, téléphone de Nils, 13 décembre 2026) : photo 2 légendée
+  « Angélique Dodet avec sa fille Marie Certain ». **Légende très probablement fausse** : robes à crinoline,
+  manches pagode et petits cols blancs = années 1860 (vers 1860-1867), alors que Marie est née en 1877 et avait
+  5 ans à la mort de sa mère ; la fillette paraît 10-12 ans, la jeune femme 17-20 ans. Hypothèse : Angélique
+  jeune (née en 1847) vers 1864-1867 avec une fillette de la famille (sœur ou cousine non identifiée). Photo
+  d'atelier (fond peint, draperie), pas une photo d'asile. L'étiquette de l'album donne aussi Joseph Désiré
+  né le « 6/04/1834 » (l'acte : 5 avril). Rien déposé sur le site pour l'instant.
+- Angélique Dodet fille unique ? (question de Nils, 13 décembre 2026) : inconnu. Parents mariés le 25 novembre
+  1839, elle naît en 1847 : d'autres enfants sont probables (1840-1846 ou après 1847, peut-être morts jeunes). À
+  chercher : fichier de l'état civil reconstitué de Paris (nom « Dodet », parents Dodet-Faucheron), tables
+  décennales de Paris après 1860, Filae (Chrome injoignable ce jour), successions de Jean-Baptiste Désiré (1885) et
+  de Victoire Pierrette Faucheron (1895, vente du 79 avenue de Clichy) : la liste des héritiers dira s'il y avait
+  d'autres enfants.
+- Continuer les recherches « Archives et faits » sur les membres décédés de la famille.
+- Traiter les signalements de la table `corrections`.
+- Envoyer le lien du site à la famille à Noël.
+- Origines : corriger à la main dans `lib/originesLieux.js` un lieu mal rangé ; ajouter
+  l'histoire d'une région (Lorraine, Franche-Comté…) si sa part grossit. Part « supposée »
+  élevée (environ 80 %) : beaucoup d'ancêtres anciens n'ont pas de lieu dans la base ; ajouter
+  des lieux de naissance la ferait baisser.

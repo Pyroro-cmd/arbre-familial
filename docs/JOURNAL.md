@@ -1,0 +1,188 @@
+# Journal complet (le plus récent en haut)
+
+Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à chaque message : l'ouvrir quand le sujet le demande. Le résumé est dans `CLAUDE.md`.
+
+Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
+
+- 2026-12-13, Nils : `CLAUDE.md` raccourci pour économiser les jetons (de 665 à environ 190 lignes) : détail technique et état du site dans `docs/TECHNIQUE.md`, pistes dans `docs/PISTES.md`, journal complet dans `docs/JOURNAL.md` ; ici, résumés et 10 dernières lignes du journal (règle 2 adaptée, règle 6 ajoutée). Rien n'a été perdu : les textes ont été déplacés tels quels.
+- 2026-12-13, Nils : question « Angélique Dodet fille unique ? » : rien ne permet de le dire ; pistes notées (état civil reconstitué de Paris, successions de 1885 et 1895).
+- 2026-12-13, Nils : photo de l'album Certain « Angélique Dodet avec sa fille Marie » examinée : mode des années 1860, donc pas Marie (née en 1877) ; photo d'atelier, pas d'asile ; noté dans les Pistes.
+- 2026-12-13, Nils : roue, bouton « Voir l'autre occurrence » dans la fiche des implexes (centre la roue sur l'autre case de la personne, puis la suivante s'il y en a plus) ; la case touchée reste celle qui est entourée.
+- 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
+- 2026-12-13, Nils : avec Chrome et Filae, images lues : les trois enfants Saint-Requier morts en un mois (Honorine Désirée le 24 novembre 1803 à 6 ans et demi, Alexandre Julien le 9 décembre à 3 ans, Benjamin le 24 décembre à 20 mois ; père aubergiste) et naissance de Jean-Baptiste Alexandre (11 avril 1813) ; XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (18 rue Montmartre), mort de Marcel à Caen (93 rue Caponière, Bon-Sauveur), garçon mort-né de 1901, mort de Marie « Taraine » (Neuilly, 11 février 1932), seconde épouse de Joseph Henri. Deux dates de mariage à vérifier (mentions marginales). Trace : `scripts/archives/2026-12-13-saintrequier-1803.*` et `2026-12-13-certain-xxe.*`.
+- 2026-12-13, Nils : témoins du mariage Certain-Dodet (Paris 17e, 1867) relus sur l'acte : Louis Lambert est « oncle de l'épouse » (mari d'Angélique Cécile Faucheron, tante d'Angélique Dodet) et Florentin Charlet « cousin de l'épouse » (fils unique de Marie Caroline Faucheron, « tante Charlet ») ; la fiche disait par erreur « de l'époux ». Corrigé, et un élément ajouté aux fiches des deux sœurs Faucheron. Trace : `scripts/archives/2026-12-13-temoins-1867.*`.
+- 2026-12-13, Nils : nouvelle règle (voir Décisions) : une fiche pour chaque frère et sœur d'un ancêtre direct, sauf les mort-nés notés chez un parent. Appliquée à la fratrie de Marie Honorine Saint-Requier : 4 fiches créées (Jean-Baptiste Alexandre, né en 1813, marchand de vin ; Alexandre Julien, Benjamin et Honorine Désirée, tous trois morts en 1803), enfant sans prénom de 1796 noté chez le père, enfant sans prénom de 1901 noté chez Joseph Henri ; 2 917 personnes. Trace : `scripts/archives/2026-12-13-saintrequier-fratrie.*`.
+- 2026-12-13, Nils : branche Certain complétée avec Filae : naissances de Léon (12 avril 1808), Nicolas (22 mai 1804), Euphrosine Alexandrine (12 mars 1827), Marie Honorine (10 octobre 1805) et Eugénie Marguerite Saint-Requier (20 novembre 1803), naissance de Louise Euphrosine (1841) enfin reliée ; mariage de Léon le 7 juin 1828 (et non 1825) ; décès de Jean (12 novembre 1873), d'Eugénie Marguerite (14 juillet 1873) et de Joseph Henri (Paris 7e, 23 octobre 1956, négociant) ; enfant sans prénom de Joseph Désiré mort en 1870 ; enfants de Jean et de Léon relevés (Joséphine Clarisse épouse Poupel est fille de Léon). Rien au XVIIIe siècle (registres de Bléville non indexés). Trace : `scripts/archives/2026-12-13-certain-filae-2.*`. Suite (XXe siècle) dans les Pistes.
+- 2026-12-13, Nils : Angèle Désirée Certain morte au Havre le 30 novembre 1868 (index Filae) ; Louis Alphonse introuvable sur Filae après sa naissance (état civil, successions, arbres). Trace : `scripts/archives/2026-12-12-certain-angele-louis.*`.
+- 2026-12-12, Nils : code d'accès au site (accord de Roman) : page du code avant toute page et toute donnée (`middleware.js`), code vérifié dans Supabase (migration `acces_site`, seul son haché est gardé), souvenir d'un an par navigateur. Niveau « porte d'entrée » : les tables Supabase restent lisibles avec la clé publique.
+- 2026-12-12, Nils : fiche d'Eugénie Marguerite Saint-Requier créée (épouse de Nicolas Certain, sœur de Marie Honorine), reliée à ses parents, sa sœur et son mari ; pas de fiches pour les enfants (choix de Nils) ; 2 913 personnes. Trace : `scripts/archives/2026-12-12-saintrequier-eugenie.*`.
+- 2026-12-12, Nils : Filae Premium (index état civil AD76) : décès de Florence Zélie (1841), Geneviève Poret (Bléville 1851), Léon (1868), Nicolas (1873) et Honorine Flore (1897), mariage de Nicolas avec Eugénie Marguerite Saint-Requier (Bléville 1824) ; enfants de Nicolas et d'Honorine Flore relevés ; 2 lectures anciennes de tables corrigées. Trace : `scripts/archives/2026-12-12-certain-filae.*`.
+- 2026-12-12, Nils : Filae Premium : Angélique Dodet absente ; Filae n'indexe pas les tables de Rouen et du Havre pour 1883 (test fait) ; piste « Certain-Gardé » (Aisne, 1954) notée, sans doute une autre Marie.
+- 2026-12-12, Nils : Filae avec son compte gratuit : lieux, dates et filtres réservés à Premium ; Angélique Dodet toujours introuvable dans ce qui est visible.
+- 2026-12-12, Nils : Filae ouvert dans Chrome sans compte : Angélique Dodet introuvable dans ce qui est visible ; piste possible pour Marie Certain (morte en 1954 dans l'Aisne ?) ; compte Filae de Nils nécessaire pour aller plus loin.
+- 2026-12-12, Nils : table des successions d'Angélique Dodet (1883) cherchée avec Chrome : bureau du Havre en ligne seulement à partir de 1944 ; Rouen 1er et 2e bureaux parcourus (lettre D, février à mai 1883) sans la trouver ; bureau de Saint-Étienne-du-Rouvray non identifié. Environ 20 images. Suite proposée : index Filae (voir Pistes).
+- 2026-12-12, Nils : naissance de Marie Certain (« Taraine ») trouvée avec Chrome : Marie Joséphine Angélique, née au Havre le 17 novembre 1877 (acte n° 2741), parents marchands de fruits rue Saint-Jacques ; mariée à Paris 1er le 25 mai 1903 avec Jean Joseph Émile Éloi Daumy. Fiche mise à jour (nom, date, conjoint, 2 éléments), métier noté chez ses parents. Trace : `scripts/archives/2026-12-12-certain-marie.*`.
+- 2026-12-12, Nils : avec Chrome, recherche interne du site Worms et lecture des bulletins AFCAN de juillet 2000 à janvier 2002 : rien sur Gérard van Hille ni sur le « Pierre Guillaumat ».
+- 2026-12-12, Nils : deuxième passe sur les sites cités (Auke Visser, marine-marchande.net, Worms, AFCAN dont le bulletin de mai 2001, IFMER) : le nom de Gérard van Hille n'y apparaît pas ; détail dans les Pistes.
+- 2026-12-12, Nils : recherche de preuves sur Gérard van Hille commandant du « Pierre Guillaumat » : rien en ligne qui le nomme ; identité trouvée (Insee : né à Tourcoing le 19/09/1928, mort à La Baule le 09/01/2001) ; relève des commandants documentée par Daniel Rigolet ; sources à consulter notées dans les Pistes.
+- 2026-12-12, Nils : Gérard Émile van Hille aurait commandé le superpétrolier « Pierre Guillaumat » (1977-1983, Compagnie nationale de navigation, port du Havre) : souvenir de famille, non trouvé en ligne ; rien écrit sur sa fiche (voir Pistes).
+- 2026-12-12, Nils : vérifié sur l'acte de naissance d'Angèle Désirée Certain (Le Havre, 1868, n° 1808) : les deux témoins, dont le grand-père Jean-Baptiste Désiré Dodet, rentier, sont « tous deux demeurant au Havre » (même ville que les Certain, adresse non donnée). Recherche Marie Certain et successions 1883 pas lancée : navigateur de l'appli et Chrome injoignables (Nils sur téléphone).
+- 2026-12-12, Nils : question sur l'internement d'Angélique Dodet à Saint-Yon ; contexte et plan
+  de recherche donnés dans la discussion, notés dans les Pistes. Rien d'ouvert.
+- 2026-12-12, Nils : liens directs posés sur 36 éléments de plus (actes Certain des AD76 retrouvés
+  par comparaison d'images, sans lire d'image ; livre de Leuridan sur Lillonum). Trace :
+  `scripts/archives/2026-12-12-liens-directs.*`.
+- 2026-12-12, Nils : règle des liens directs vers les documents ; 6 éléments corrigés (décès de
+  Joseph Désiré Certain, Angélique Dodet, Marie Honorine Saint-Requier, Silénie Certain, table
+  de 1895). Trace : `scripts/archives/2026-12-12-liens-directs.*`.
+- 2026-12-12, Nils : `docs/SOURCES.md` complété (par département de l'arbre, recensements,
+  successions, notaires, matricules, ANMT de Roubaix, Smyrne aux Archives diplomatiques,
+  associations du Nord, des Yvelines, des Côtes-d'Armor, données ouvertes).
+- 2026-12-12, Nils : liste des sources pour compléter l'arbre (index par nom, images d'actes,
+  militaires, notaires, presse, données ouvertes) : `docs/SOURCES.md`.
+- 2026-12-12, Nils : registres militaires de Pierre-François Lepoutre fils vérifiés : 48e de
+  2e formation en GR 18 YC (pas en ligne a priori) ; GR 16 YC et 17 YC en ligne (voir Pistes).
+- 2026-12-12, Nils : Pierre-François Lepoutre fils (`pf1773`, sergent-major au 3e bataillon de la
+  48e demi-brigade en 1801) : son unité replacée dans son contexte (formée en 1796 avec le
+  2e bataillon de volontaires du Nord, chef de brigade Arnaud, 48e de ligne en 1803). Trace :
+  `scripts/archives/2026-12-12-lepoutre-48e.*`.
+- 2026-12-12, Nils : recherche du devenir de Louis Alphonse, Florence Zélie, Angèle Désirée,
+  Honorine Flore et du décès de Geneviève Poret arrêtée : les tables décennales du Havre ne sont
+  pas utilisables à bas coût (voir Pistes). Rien trouvé par recherche web. Environ 8 images.
+- 2026-12-12, Nils : décès lus en ligne : Joseph Désiré Certain (Le Havre, 3 juin 1888, n° 1916 ;
+  déclaré par son neveu Arthur Charles Fornairon, musicien, fils d'Honorine Flore), Angélique Dodet
+  (asile de Saint-Étienne-du-Rouvray, 25 février 1883, n° 65), Marie Honorine Saint-Requier (Le Havre,
+  10 février 1895, n° 440). Découverte : Silénie Certain (prénom probable, 1811-1895), sœur de Joseph,
+  veuve Bidaux, morte la veille de sa belle-sœur : fiche créée (2 912 personnes). Geneviève Poret
+  morte entre 1850 et 1895, acte non trouvé. Environ 25 images. Trace :
+  `scripts/archives/2026-12-12-certain-deces-2.*`.
+- 2026-12-12, Nils : mariages des frères de Joseph Certain : Jean épouse Marie Madeleine Fauvel
+  à Bléville le 25 novembre 1818 (acte lu ; Jean né le 22 février 1797, mère Geneviève Poret
+  confirmée) ; Léon et Adélaïde Aglaé Gosselin à Sainte-Adresse, date de la table décennale
+  (7 juin 1825) contredite par la table annuelle de 1825 ; Nicolas absent des tables de Bléville
+  et de Sainte-Adresse (sans doute Le Havre ou Ingouville). Environ 30 images. Trace :
+  `scripts/archives/2026-12-12-certain-mariages-freres.*`.
+- 2026-12-12, Nils : premier acte de la liste n° 1 trouvé en ligne : décès de Jean-Baptiste
+  François Certain (Bléville, 2 mars 1850, n° 15) ; Geneviève Poret vivante en 1850 ; Marie Rose
+  Certain (1764-1850, fille de Jean-Baptiste Certain et Marie Geneviève Mollet), lien à établir.
+  Trace : `scripts/archives/2026-12-12-certain-deces.*`.
+- 2026-12-12, Nils : liste des autres sources possibles pour la famille Certain (AD76 et hors
+  AD76), notée dans les Pistes, sans rien ouvrir.
+- 2026-12-12, Nils : Angèle Désirée Certain (1868) n'est pas Marie « Taraine » : fiche créée
+  (fille de Joseph Désiré Certain et d'Angélique Dodet) ; 2 911 personnes. Trace :
+  `scripts/archives/2026-12-12-certain-angele.*`.
+- 2026-12-12, Nils : les 7 derniers actes Certain lus (naissances 1825, 1829, 1834, 1836, 1839,
+  1841, fiche Dodet 1847 ; 2 doublons écartés) : fiches de Louis Alphonse et Florence Zélie créées
+  (2 910 personnes), métiers et âges précisés, Jean et Léon très probablement distincts. Trace :
+  `scripts/archives/2026-12-12-certain-naissances.*`.
+- 2026-12-12, Nils : analyse de la famille Certain (Le Havre, métiers du bâtiment et de la
+  boisson, mortalité des enfants, ascension jusqu'au négoce parisien) et de la vie de Josse
+  Benjamin Lepoutre, donnée dans la discussion ; deux enfants de Joseph repérés par les noms de
+  fichiers (Louis Alphonse 1836, Florence Zélie 1839), actes pas encore lus.
+- 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre relues sur l'état de services et
+  contexte vérifié en ligne (fiche mise à jour, confiance 90) ; nouveau voyage sur la carte « de
+  Linselles à la Catalogne ». Trace : `scripts/archives/2026-12-12-lepoutre-campagnes-verif.*`.
+- 2026-12-12, Nils : famille Certain complétée : 7 fiches créées (4 enfants de Joseph Certain,
+  3 frères), liens parents, enfants, frères et sœurs à jour ; 2 908 personnes. Trace :
+  `scripts/archives/2026-12-12-certain-famille.*`.
+- 2026-12-12, Nils : cote SHD de Josse Benjamin Lepoutre cherchée par le web, sans résultat ;
+  recherche dans l'inventaire du SHD à refaire avec un navigateur.
+- 2026-12-12, Nils : campagnes de Josse Benjamin Lepoutre datées et replacées dans leur
+  contexte, ajoutées à sa fiche. Trace : `scripts/archives/2026-12-12-lepoutre-campagnes.*`.
+- 2026-12-12, Nils : 7 actes Certain de plus (bans 1823, décès 1832, 1833, 1843, 1854, 1860,
+  mariage Fornairon-Certain 1844) : métiers de Joseph (maçon, débitant de boissons, ramoneur),
+  ses enfants et frères, Honorine Flore née le 12 février 1825 et mariée le 5 août 1844 à Jacques
+  Fornairon, marin de Florensac ; Jean-Baptiste François facteur de la poste ; à vérifier : mort
+  de Louis Alexandre Saint-Requier avant 1823, âge de Gabrielle Potel. Trace :
+  `scripts/archives/2026-12-12-certain-actes.*`.
+- 2026-12-12, Nils : coût mesuré de la lecture d'actes : environ 2 % de la session Pro par acte.
+- 2026-12-12, Nils : actes lus : mariage de Joseph Désiré Certain et Angélique Dodet (Paris 17e,
+  8 août 1867, contrat Me Jozon, témoin Pierre Durecu, patron des bateaux de sauvetage) et
+  naissance d'Angèle Désirée Certain (Le Havre, 4 septembre 1868 ; père marchand d'huîtres en
+  gros) ; mari d'Honorine Flore Certain identifié : Jacques Fournairon, marin. Trace :
+  `scripts/archives/2026-12-12-certain-dodet.*`.
+- 2026-12-12, Nils : Josse Benjamin Lepoutre, décès « 11 mai 1852 » (note du dossier Léonore,
+  lecture probable) ; Joseph Certain né le 2 décembre 1799 à Bléville (acte d'an VIII, la date
+  du 3 était celle de la déclaration) ; *Histoire de Linselles* (Leuridan) : Louis-François
+  Lepoutre (1776-1834, négociant, fondateur des Carmélites de Roubaix), mandats de
+  Pierre-François (député, maire 1791-1792), Pierre-François fils sergent-major à la 48e
+  demi-brigade en 1801, Constantin échevin 1750-1756, Jacques Destombes à vérifier.
+  Trace : `scripts/archives/2026-12-12-linselles-certain.*`.
+- 2026-12-11, Nils : dossier Léonore de Josse Benjamin Lepoutre en cours de lecture (services
+  1791-1814, chevalier de la Légion d'honneur en 1815) ; reprise programmée le 12 décembre.
+- 2026-12-11, Nils : question sur les « Décrets de naturalisation de l'année 1885 » (BB/11) :
+  explication notée dans les Pistes (le fonds contient bien plus que des naturalisations).
+- 2026-12-11, Roman : lieux gardés en photo de profil faute de mieux (choix de Roman) ; 17
+  portraits d'ancêtres directs trouvés sur Geneanet (arbre « madrier ») et déposés dans les
+  galeries ; livre des lettres de Joseph Lepoutre ; `deposer-document` accepte la galerie.
+- 2026-12-11, Roman : question des portraits étudiée (189 personnes photographiables, dont 97
+  en lignée directe ; recherche assistée Geneanet/Gallica, essai sur Gabriel Certain) ;
+  proposition de retirer les lieux de la photo de profil, en attente.
+- 2026-12-11, Roman : étape B lancée : table `images`, galerie et photo de profil sur la
+  fiche, moissonneuse Supabase (portrait Wikidata, image du lieu de naissance et de décès),
+  tâche de nuit limitée à la lignée directe jusqu'à la génération 6 ; essai sur les 23
+  personnes des générations 0 à 3 (23 avec une image de lieu, aucun portrait). Vérifié en
+  ligne sur la fiche d'André Paul van Hille (église de Capinghem en profil, 2 vignettes).
+- 2026-12-10, Roman : moissonneuse dans Supabase décidée ; objectif précisé (photo de profil
+  + galerie par personne, ordre lignée directe proche, faits marquants, autres) ; plan B
+  détaillé dans `docs/PLAN-ARCHIVES.md`. Rien codé.
+- 2026-12-10, Roman : étape A appliquée dans Supabase (migrations `documents_et_trouvailles`
+  et `jeton_depot`, fonction `deposer-document` déployée) ; image du registre matricule de
+  Théophile Pennehouat affichée sur sa fiche avec le badge « sûr ».
+- 2026-12-10, Roman : arbre corrigé dans la base (doublon Courouble fusionné, Peronne Delecourt
+  un seul mari, mère de Péronne Facon inconnue) ; étape A codée (images et indice de confiance
+  sur la fiche, retrait par code, `noindex`, dépôt automatique par GitHub Actions et fonction
+  Supabase), migration et fonction pas encore appliquées dans Supabase (confirmation annulée).
+- 2026-12-10, Roman : plan archives validé (images publiques non indexées sans code, textes
+  publics, ajout automatique avec indice de confiance, lecture par Claude sans clé API,
+  recherche assistée sur Geneanet, image représentative par personne) ; 3 couples
+  « frère et sœur » vérifiés sur la source, corrections proposées. Rien codé.
+- 2026-12-10, Roman : plan « archives et images » (`docs/PLAN-ARCHIVES.md`) d'après les
+  étapes de Nils ; images d'archives privées décidées ; comptes sur l'arbre (1 571 actes
+  datés et situés, 15 couples à dispense, 3 erreurs probables). Rien codé.
+- 2026-12-10, Roman : carte, nouveau mode « Origines » (origines potentielles en % par région
+  et arrivées de peuples estimées) ; onglet « Déplacements » renommé « Trajets » pour la place.
+- 2026-12-10, Roman : idée « Origines probables » (origine des lignées et mouvements de
+  population) étudiée et notée dans « Pistes » ; rien codé.
+- 2026-12-09, Nils : roue, pastilles jaunes « à savoir » supprimées (légende adaptée) ;
+  elles restent dans la vue Arbre.
+- 2026-12-09, Nils : Théophile Pennehouat, « frère très probable de Paul » remplacé par « frère
+  de Paul » (parents nommés par le registre matricule), avec l'accord de Nils.
+- 2026-12-09, Nils : archives, registre matricule de Théophile Pennehouat (Côtes-d'Armor,
+  Guingamp classe 1914 n° 87) : parents confirmés, signalement, grades, citation et croix de
+  guerre, écart sur la date de décès (6 éléments ajoutés à `persons.archives` et à la copie de
+  secours `public/data/people.json`).
+- 2026-12-09, Nils : roue, tailles harmonisées par couple de parents (Bernadette = Gérard
+  Émile, François Certain = Monique Pennehouat) et par fratrie (une seule taille pour les
+  frères et sœurs, sauf ceux qui manquent de place).
+- 2026-12-09, Nils : roue, tailles de texte homogènes (échelle de quelques tailles de
+  référence au lieu d'une taille par case : Éric, Roselyne, Germaine ne sont plus énormes) ;
+  noms longs sur deux lignes (parents de Carole lisibles).
+- 2026-12-09, Nils : roue, fratries présentées comme sur l'ancien site (parents au-dessus de
+  toute la fratrie, frères et sœurs lisibles à côté de l'ancêtre) ; l'arbre ancien garde
+  l'ancienne géométrie.
+- 2026-12-09, Nils : roue, noms des branches supprimés (jugés pas jolis autour du
+  cercle) ; « Vue globale » cadre de nouveau la roue au plus près.
+- 2026-12-09, Nils : roue, noms des branches déplacés à l'extérieur, au bout de chaque
+  branche, tout autour du cercle (ils ne cachent plus les noms des cases) ; marge autour de la
+  roue en « Vue globale ».
+- 2026-12-09, Nils : premier push direct sur `main` réussi (commit 27df431, ligne de test) ;
+  Vercel l'a publié (« Deployment has completed », donc Ready et non Blocked) et le contrôle
+  GitHub `claude-md` est passé.
+- 2026-12-09, Roman : onglet « Roue » renommé « Arbre » (formes Roue, Arbre, Ancien) ; arbre
+  ancien plus complet (dôme, branches rayonnantes, feuillage, étiquettes compactes plus
+  nombreuses, Carole et Olivier toujours lisibles) ; fluidité (image figée pendant les
+  mouvements, calculs à la demande, constellation au repos).
+- 2026-12-09, Roman : dépôt confirmé public ; Nils est Administrator sur Supabase et a déjà
+  sa discussion Claude. Reste à tester son premier push direct.
+- 2026-12-09, Roman : dépôt passé en public pour que Nils publie seul ; règles de mémoire
+  partagée à chaque message ; guide `docs/DEMARRAGE.md`, instructions de projet
+  `docs/INSTRUCTIONS-PROJET-CLAUDE.md`, contrôle GitHub Actions et rappels Claude Code.
+- 2026-12-09, Nils : roue, nom complet + dates + fonction + conjoint sur toutes les cases à
+  toutes les échelles (taille du texte liée à la case et non plus au zoom, texte le long de
+  l'arc dans les grandes cases du centre). Création de la première version de ce fichier.
+- 2026-12-09, Roman : apparence « ancien » (arbre à l'encre sur parchemin) ; roue recalculée
+  (chaque enfant sous ses deux parents) ; vue globale avec noms de branches ; photos (envoi
+  groupé, validation par code, import par adresse web) ; vue Arbre classique.
+- 2026-12-08, Roman : mise en ligne du site à partir de l'artefact Claude ; couleurs par
+  lignée ; récits par siècle ; archives et faits (deux séries).
