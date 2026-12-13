@@ -134,7 +134,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -227,6 +227,11 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
 
       <div className="actions">
+        {others > 1 && onOther && (
+          <button onClick={onOther} title={`Présent(e) ${others} fois dans la roue (ancêtre commun à plusieurs branches)`}>
+            {others === 2 ? "Voir l'autre occurrence" : `Voir l'occurrence suivante (${others} dans la roue)`}
+          </button>
+        )}
         {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
         <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
         {!p.photo && !photoSent && <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>}

@@ -15,6 +15,8 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
 - **Récits** : les 73 notices d'historien, avec leur fiabilité.
 - **Constellation** : les 165 personnes les plus proches en 3D.
+- **Implexes** : sur la roue, la fiche d'une personne présente plusieurs fois (ancêtre commun à plusieurs
+  branches, case « déjà présent(e) ») a un bouton « Voir l'autre occurrence » qui centre la roue sur son autre case.
 - **Signalements** : chaque fiche permet de proposer une correction (table `corrections` dans Supabase).
 
 ## Où sont les données

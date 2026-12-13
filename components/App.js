@@ -309,6 +309,8 @@ export default function App() {
 
       {selected && P[selected] && (
         <Fiche model={model} id={selected} inWheel={inWheel(selected)}
+          others={view === 'roue' && shape === 'cercle' && wheelRef.current && wheelRef.current.count ? wheelRef.current.count(selected) : 0}
+          onOther={() => wheelRef.current && wheelRef.current.focusOther(selected)}
           onOpen={(id) => openPerson(id)}
           onClose={() => setSelected(null)}
           onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setView('carte'); }}

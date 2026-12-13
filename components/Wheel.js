@@ -354,7 +354,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       }
     }
     // case choisie
-    const sel = selected && byId.get(selected);
+    // case choisie : l'occurrence touchée (implexe) si elle est encore dans la roue, sinon la première
+    const sel = selected && (S.selW && S.selW.id === selected && S.selItems === items ? S.selW : byId.get(selected));
     if (sel) {
       const a0 = sel.a0 * RAD, a1 = (sel.a0 + sel.s) * RAD;
       ctx.beginPath();
@@ -514,25 +515,41 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const to = { s: S.minS ? S.minS / 0.97 : S.s, tx: 0, ty: 0 };
       S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
     },
-    focus: (id) => {
-      const w = byId.get(id);
+    focus: (id) => focusItem(byId.get(id)),
+    // implexe : nombre de cases de la personne, et passage à la case suivante
+    count: (id) => items.reduce((n, w) => n + (w.id === id ? 1 : 0), 0),
+    focusOther: (id) => {
+      const list = items.filter((w) => w.id === id);
+      if (list.length < 2) return false;
       const S = st.current;
-      if (!w) return false;
-      const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
-      const thick = Math.max(w.r1 - w.r0, Math.min(w.rm * w.s * RAD, (w.r1 - w.r0) * 3));
-      const ns = Math.min(Math.min(S.w, S.h) * 0.2 / thick, (Math.min(S.w, S.h) / (2 * maxR)) * 120);
-      // laisser la place à la fiche à droite sur grand écran
-      const shift = S.w > 900 ? -S.w * 0.16 : 0;
-      const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
-      const to = { s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY };
-      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 900 };
-      S.pulse = { id, t: performance.now() + 700 };
-      return true;
+      const cur = S.selW && S.selW.id === id && S.selItems === items ? S.selW : byId.get(id);
+      const i = list.indexOf(cur);
+      return focusItem(list[(i + 1) % list.length]);
     },
     has: (id) => byId.has(id),
-  }), [byId, maxR]);
+  }), [byId, items, maxR]);
 
-  fnRef.current = { draw, hit, zoomAt, onSelect, onHover, setHover };
+  // centre la roue sur une case précise (et la retient comme case choisie)
+  function focusItem(w) {
+    const S = st.current;
+    if (!w) return false;
+    const id = w.id;
+    S.selW = w;
+    S.selItems = items;
+    const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
+    const thick = Math.max(w.r1 - w.r0, Math.min(w.rm * w.s * RAD, (w.r1 - w.r0) * 3));
+    const ns = Math.min(Math.min(S.w, S.h) * 0.2 / thick, (Math.min(S.w, S.h) / (2 * maxR)) * 120);
+    // laisser la place à la fiche à droite sur grand écran
+    const shift = S.w > 900 ? -S.w * 0.16 : 0;
+    const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
+    const to = { s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY };
+    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 900 };
+    S.pulse = { id, t: performance.now() + 700 };
+    S.dirty = true;
+    return true;
+  }
+
+  fnRef.current = { draw, hit, zoomAt, onSelect, onHover, setHover, items };
   // ---- interactions ----
   useEffect(() => {
     const c = canvasRef.current;
@@ -588,6 +605,10 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       if (ptrs.size < 2) pinch = null;
       if (ptrs.size === 0 && moved < 6) {
         const h = F().hit(p[0], p[1]);
+        const S = st.current;
+        S.selW = h && h.w ? h.w : null;
+        S.selItems = F().items;
+        S.dirty = true;
         F().onSelect(h ? h.id : null);
       }
       c.style.cursor = 'grab';
