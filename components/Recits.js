@@ -66,6 +66,16 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
     return out;
   }, [N, theme, only]);
   const count = groups.reduce((k, g) => k + g.rows.length, 0);
+  // un récit au hasard, parmi ceux de la liste affichée (thème et « marquants » compris)
+  const pool = useMemo(() => groups.flatMap((g) => g.rows.map((r) => r.i)), [groups]);
+  const auHasard = (sauf) => {
+    const c = pool.length > 1 ? pool.filter((i) => i !== sauf) : pool;
+    return c.length ? c[Math.floor(Math.random() * c.length)] : null;
+  };
+  // sur grand écran, la partie droite montre toujours un premier récit, tiré au hasard
+  useEffect(() => {
+    if (cur == null && openIndex == null && window.innerWidth > 760) setCur(auHasard(null));
+  }, []); // eslint-disable-line
   const n = cur != null ? N[cur] : null;
   const P = model.P;
 
@@ -114,6 +124,7 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
       {n && (
         <article className="recit">
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit">×</button>
+          <button className="r-next" onClick={() => setCur(auHasard(cur))} title="Un autre récit, au hasard">Récit suivant ›</button>
           <p className="r-meta">{n.p}, {n.th}</p>
           <h2>{n.t}</h2>
           <div className="fiab" title="Fiabilité estimée">

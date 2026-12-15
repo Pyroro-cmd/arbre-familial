@@ -13,7 +13,7 @@ const VW = 58, VH = 150; // case verticale
 const GAPX = 8, GAPY = 44;
 const FS = 14; // taille du texte à l'échelle 1
 
-const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, onSelect, fontFamily }, ref) {
+const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, selected, onSelect, fontFamily }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
   const st = useRef({ s: 1, tx: 0, ty: 0, w: 800, h: 600, dpr: 1, dirty: true, anim: null, pulse: null });
@@ -21,8 +21,9 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   const [vw, setVw] = useState(0); // largeur de l'écran, pour la mise en page
   const P = model.P;
 
-  const roots = side === 'c' ? ['carole'] : side === 'o' ? ['olivier'] : ['carole', 'olivier'];
-  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens, 1, 'centre', true), [P, side, gens]); // eslint-disable-line
+  // une branche (ancêtres d'un grand-parent) ou tout l'arbre
+  const roots = branch && P[branch] ? [branch] : side === 'c' ? ['carole'] : side === 'o' ? ['olivier'] : ['carole', 'olivier'];
+  const L = useMemo(() => layoutTree(P, roots, gens === 'all' ? Infinity : gens, 1, 'centre', true), [P, side, gens, branch]); // eslint-disable-line
   const all = useMemo(() => L.nodes.concat(L.sibs), [L]);
 
   // couleurs des cases
@@ -92,7 +93,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
       const nm = splitName(p.n);
       const y = years(p);
       const pre = n.ref ? '↺ ' : '';
-      const v = { given: pre + nm.given, first: pre + nm.first, sur: nm.sur, y: n.ref ? 'déjà plus haut' : y };
+      const v = { given: pre + nm.first, first: pre + nm.first, sur: nm.sur, y: n.ref ? 'déjà plus haut' : y };
       cache.set(n, v);
       return v;
     };
@@ -410,7 +411,8 @@ const Tree = forwardRef(function Tree({ model, gens, side, colorMode, selected, 
   const fit = () => {
     const S = st.current;
     const f = fitScale();
-    if (f >= 0.8) {
+    // une branche est toujours montrée en entier : on dézoome autant qu'il faut
+    if (f >= 0.8 || branch) {
       const [cx, cy] = center();
       S.s = Math.min(f * 0.97, 1.2);
       S.tx = cx * S.s;

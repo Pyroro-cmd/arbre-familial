@@ -110,5 +110,5 @@ export async function middleware(req) {
 
 export const config = {
   // tout sauf les fichiers techniques de Next.js et robots.txt
-  matcher: ['/((?!_next/static|_next/image|favicon.ico|robots.txt).*)'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|icon.png|apple-icon.png|robots.txt).*)'],
 };

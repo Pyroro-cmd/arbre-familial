@@ -68,9 +68,14 @@ a { color: #1F4FA3; }
 .check { display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 600; }
 .check.off { opacity: 0.45; }
 .check input { width: 17px; height: 17px; accent-color: var(--ink); }
-.zoom { display: flex; flex-wrap: wrap; gap: 6px; }
-.zoom button { min-width: 38px; height: 36px; border: 1px solid var(--line); background: #fff; border-radius: 9px; font-weight: 700; font-size: 17px; }
-.zoom button:nth-child(n+3) { flex: 1; font-size: 14px; }
+.zoom { display: flex; flex-wrap: nowrap; gap: 5px; }
+.zoom button { min-width: 34px; height: 34px; border: 1px solid var(--line); background: #fff; border-radius: 9px; font-weight: 700; font-size: 17px; }
+.zoom button:nth-child(n+3) { flex: 1 1 auto; font-size: 11px; padding: 0 5px; white-space: nowrap; }
+.branch-pick { display: flex; align-items: center; gap: 4px; }
+.branch-pick button { border: 1px solid var(--line); background: #fff; border-radius: 8px; height: 30px; min-width: 30px; font-weight: 700; font-size: 15px; }
+.branch-pick .bp-name { flex: 1; display: inline-flex; align-items: center; gap: 6px; justify-content: center; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+.branch-pick .bp-name i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
+.branch-all { font-size: 12.5px; color: var(--mute); border: 0; background: none; padding: 2px 0; text-align: left; text-decoration: underline; }
 
 .legend { position: absolute; left: 16px; bottom: 16px; z-index: 10; background: rgba(255, 255, 255, 0.94); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; max-width: min(640px, calc(100vw - 32px)); }
 .legend.closed { padding: 4px 6px; }
@@ -257,6 +262,8 @@ a { color: #1F4FA3; }
 .recit { overflow-y: auto; padding: 32px clamp(18px, 5vw, 72px) 80px; position: relative; }
 .recit > * { max-width: 68ch; }
 .recit p { font-size: 16.5px; line-height: 1.65; }
+.recit .r-next { float: right; margin: -6px 44px 8px 12px; border: 1px solid var(--line); background: #fff; border-radius: 9px; padding: 6px 12px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.recit .r-next:hover { background: var(--soft); }
 .r-meta { color: var(--mute); font-weight: 600; font-size: 14px !important; margin: 0 0 6px; }
 .fiab { display: flex; align-items: center; gap: 10px; margin: 12px 0 18px; font-size: 14px; color: var(--mute); }
 .fiab-bar { width: 120px; height: 7px; background: #DCE3EC; border-radius: 4px; overflow: hidden; }

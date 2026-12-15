@@ -36,7 +36,11 @@ function docUrl(img) {
 
 // Galerie : toutes les images d'une personne (photo validée, images trouvées, documents
 // d'archives), rangées de la meilleure à la moins bonne. La première sert de photo de profil.
-const KIND_LABEL = { photo: 'Photo', portrait: 'Portrait', document: 'Document', signature: 'Signature', lieu: 'Son lieu', metier: 'Son métier' };
+const KIND_LABEL = { photo: 'Photo', portrait: 'Portrait', document: 'Document', signature: 'Signature', lieu: 'Lieu', metier: 'Son métier' };
+// Une image de lieu porte le nom de la ville ou du village (« Roubaix ») plutôt que « Son lieu » ;
+// sa légende garde le reste (« lieu de naissance »).
+const labelOf = (im) => (im.k === 'lieu' && im.t ? im.t.split(',')[0].trim() : KIND_LABEL[im.k]);
+const textOf = (im) => (im.k === 'lieu' && im.t ? im.t.split(',').slice(1).join(',').trim() : im.t);
 function galerie(p) {
   const out = [];
   if (p.photo) out.push({ key: 'photo', k: 'photo', src: p.photo, t: 'Photo de famille', conf: 100 });
@@ -56,7 +60,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
         <button className="close" onClick={onClose} aria-label="Fermer l'image">×</button>
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
-          <div><strong>{KIND_LABEL[im.k]}</strong>{im.t ? ` : ${im.t}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
+          <div><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
           {(im.s || im.l) && (
             <small className="credit">
               {im.u ? <a href={im.u} target="_blank" rel="noreferrer">{im.s || 'Source'}</a> : im.s}
@@ -164,7 +168,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const hasPlaces = model.raw.geo.ev.some((e) => e.ids.includes(id));
   const initials = p.n.split(' ').filter((w) => /^[A-ZÉÈÀ]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
   const gal = galerie(p).filter((im) => !goneImg.includes(im.key) && !(im.pos != null && gone.includes(im.pos)));
-  const profil = gal[0];
+  // photo de profil : jamais l'image d'un lieu ni d'un métier (ce n'est pas la personne) ;
+  // sans photo de la personne, on garde ses initiales
+  const profil = gal.find((im) => im.k !== 'lieu' && im.k !== 'metier');
 
   return (
     <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
@@ -196,9 +202,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {gal.length > 0 && (
         <section className="galerie" aria-label="Images">
           {gal.map((im) => (
-            <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${KIND_LABEL[im.k]}${im.t ? ' : ' + im.t : ''}`}>
-              <img src={im.src} alt={im.t || KIND_LABEL[im.k]} loading="lazy" />
-              <span>{KIND_LABEL[im.k]}</span>
+            <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${labelOf(im)}${textOf(im) ? ' : ' + textOf(im) : ''}`}>
+              <img src={im.src} alt={im.t || labelOf(im)} loading="lazy" />
+              <span>{labelOf(im)}</span>
             </button>
           ))}
         </section>

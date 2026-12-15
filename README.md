@@ -4,19 +4,24 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-- **Roue** : 2 901 personnes, chacune avec son nom complet, ses dates, sa fonction et son conjoint
-  écrits dans sa case (lisibles en zoomant, comme sur l'ancien site) ; chaque fratrie est rangée
+- **Roue** : 2 916 personnes, chacune avec son premier prénom et son nom (sans prénoms du milieu),
+  ses dates et sa fonction écrits dans sa case (lisibles en zoomant), sans le conjoint ; une seule
+  taille de texte par cercle (les cases trop étroites d'un cercle passent ensemble à une taille plus
+  petite) ; légende « Familles alliées » repliée au départ ; chaque fratrie est rangée
   sous ses deux parents (frères et sœurs à côté de l'ancêtre, sur le même anneau), avec le fil rouge entre la personne choisie et Carole ou Olivier,
   la recherche qui centre la personne trouvée, les couleurs par branche (grand-parent) ou par nom.
-- **Carte** : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
+- **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
   (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
   peuplement de chaque région et les arrivées de peuples estimées (badge « Estimation »).
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
-- **Récits** : les 73 notices d'historien, avec leur fiabilité.
+- **Récits** : les notices d'historien, avec leur fiabilité ; sur grand écran, un premier récit tiré
+  au hasard est ouvert à droite, et le bouton « Récit suivant » en tire un autre.
 - **Constellation** : les 165 personnes les plus proches en 3D.
 - **Implexes** : sur la roue, la fiche d'une personne présente plusieurs fois (ancêtre commun à plusieurs
   branches, case « déjà présent(e) ») a un bouton « Voir l'autre occurrence » qui centre la roue sur son autre case.
+- **Icône** : une miniature de la roue sert d'icône dans les favoris, raccourcis et sur l'écran
+  d'accueil (`app/icon.png`, `app/apple-icon.png`, dessinées par `scripts/icone.py`).
 - **Signalements** : chaque fiche permet de proposer une correction (table `corrections` dans Supabase).
 
 ## Où sont les données
@@ -72,7 +77,8 @@ Limite : c'est une porte d'entrée, pas un coffre. Les tables Supabase restent l
 clé publique, et les images du compartiment `documents` avec leur adresse exacte.
 
 Photo de profil et galerie : la fiche montre en rond la meilleure image de la personne (photo
-de famille, sinon portrait, document, son lieu…) et toutes ses images en vignettes ; un clic
+de famille, sinon portrait ou document ; jamais l'image d'un lieu ou d'un métier : sans photo, ses
+initiales) et toutes ses images en vignettes (une image de lieu porte le nom de la ville ou du village) ; un clic
 ouvre la grande image avec sa source et sa licence. Les images viennent de la table `images`,
 remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions/moissonneuse`).
 
@@ -87,4 +93,4 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 
 ## Vue Arbre
 
-Réglages de l'onglet Arbre, « Forme » : Roue, Arbre (Carole et Olivier en bas, ancêtres au-dessus, 3, 5 ou toutes les générations) ou Ancien (arbre dessiné à l'encre sur parchemin, `components/Crown.js`). Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.
+Réglages de l'onglet Arbre, « Forme » : Roue, Arbre (une branche à la fois au départ, montrée en entier : ancêtres d'un grand-parent, van Hille, Leman, Lepoutre, Certain, Rabourdin, Pennehouat, Auffret, avec les flèches ‹ › pour passer à la suivante, ou « Voir tout l'arbre » : Carole et Olivier en bas, ancêtres au-dessus ; 3, 5 ou toutes les générations) ou Ancien (arbre dessiné à l'encre sur parchemin, `components/Crown.js`). Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.

@@ -132,41 +132,42 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     // 3. dans une fratrie, frères et sœurs prennent une seule taille, celle de l'ancêtre si elle
     //    tient chez au moins les trois quarts d'entre eux, sinon la suivante qui tient ; ceux qui
     //    manquent encore de place (nom très long, fratrie nombreuse) descendent seuls.
+    // Règle (choix de Nils, 15 décembre 2026) : une seule taille par cercle, quelle que soit la
+    // largeur de la case. La taille du cercle est la plus grande de l'échelle qui tient dans
+    // presque toutes ses cases (RING_OK) ; les cases trop étroites descendent ensemble aux tailles
+    // suivantes de la même échelle, donc toutes les petites cases d'un cercle ont la même taille.
+    // Un cercle n'a jamais un texte plus grand que le cercle qui est plus près du centre.
+    const RING_OK = 0.8;
     const inner = Math.min(...items.map((w) => w.ring));
     const fits = items.filter((w) => w.ring === inner && w.kind !== 2).map((w) => res.get(w).f).filter((f) => f > 0).sort((a, b) => a - b);
-    const top = fits.length ? fits[Math.floor(fits.length * 0.3)] : 0;
+    const top = fits.length ? fits[Math.floor(fits.length * (1 - RING_OK))] : 0;
     if (top > 0) {
       const lvl = new Map(); // case -> rang dans l'échelle (0 = la plus grande)
+      const lvOf = (f) => (!(f > 0) ? 99 : f >= top ? 0 : Math.ceil(Math.log(f / top) / Math.log(STEP) - 1e-9));
+      const rings = new Map();
       for (const w of items) {
-        const f = res.get(w).f;
-        lvl.set(w, !(f > 0) ? 99 : f >= top ? 0 : Math.ceil(Math.log(f / top) / Math.log(STEP) - 1e-9));
+        lvl.set(w, lvOf(res.get(w).f));
+        if (!rings.has(w.ring)) rings.set(w.ring, []);
+        rings.get(w.ring).push(w);
       }
-      const members = new Map();
-      for (const w of items) {
-        if (w.blk < 0) continue;
-        if (!members.has(w.blk)) members.set(w.blk, []);
-        members.get(w.blk).push(w);
-      }
-      // 2. couples de parents
-      const couple = new Map();
-      for (const ws of members.values()) {
-        const a = ws.find((w) => w.anc);
-        if (!a || a.up < 0) continue;
-        couple.set(a.up, Math.max(couple.get(a.up) ?? 0, lvl.get(a)));
-      }
-      for (const ws of members.values()) {
-        const a = ws.find((w) => w.anc);
-        if (a && a.up >= 0) lvl.set(a, couple.get(a.up));
-      }
-      // 3. fratries
-      for (const ws of members.values()) {
-        const a = ws.find((w) => w.anc);
-        const sibs = ws.filter((w) => !w.anc);
-        if (!sibs.length) continue;
-        const ks = sibs.map((w) => lvl.get(w)).sort((x, y) => x - y);
-        let k = ks[Math.min(ks.length - 1, Math.floor((ks.length - 1) * 0.75))];
-        if (a) k = Math.max(k, lvl.get(a));
-        for (const w of sibs) lvl.set(w, Math.max(lvl.get(w), k));
+      let prev = 0;
+      for (const r of [...rings.keys()].sort((a, b) => a - b)) {
+        const ws = rings.get(r);
+        // la taille du cercle se règle sur les cases des ancêtres (les plus larges) ; dans les
+        // anneaux extérieurs, les frères et sœurs n'ont souvent qu'un mince quartier
+        const anc = ws.filter((w) => w.kind === 0 && w.anc);
+        const ks = (anc.length ? anc : ws.filter((w) => w.kind !== 2)).map((w) => lvl.get(w)).filter((k) => k < 99).sort((a, b) => a - b);
+        let base = ks.length ? ks[Math.min(ks.length - 1, Math.floor((ks.length - 1) * RING_OK))] : prev;
+        base = Math.max(base, prev);
+        prev = base;
+        // dans les cases trop étroites, une seule taille plus petite : celle qui tient dans presque
+        // toutes ; les très rares cases encore trop étroites descendent d'un cran de plus
+        const over = ws.map((w) => lvl.get(w)).filter((k) => k > base && k < 99).sort((a, b) => a - b);
+        const small = over.length ? over[Math.min(over.length - 1, Math.floor((over.length - 1) * RING_OK))] : base;
+        for (const w of ws) {
+          const k = lvl.get(w);
+          lvl.set(w, k <= base ? base : k <= small ? small : k);
+        }
       }
       for (const w of items) {
         const lay = res.get(w);

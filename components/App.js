@@ -64,7 +64,8 @@ export default function App() {
   const [font, setFont] = useState('sans-serif');
   const [oldFont, setOldFont] = useState('serif');
   const [look, setLook] = useState('moderne'); // apparence de l'arbre : moderne | ancien
-  const [showKey, setShowKey] = useState(true);
+  const [showKey, setShowKey] = useState(false); // familles alliées masquées par défaut
+  const [treeBranch, setTreeBranch] = useState('vanhille'); // forme Arbre : une branche à la fois (null = tout l'arbre)
   const [tools, setTools] = useState(true);
   const wheelRef = useRef(null);
   const pendingFocus = useRef(null);
@@ -73,12 +74,12 @@ export default function App() {
     loadData().then(setRaw).catch((e) => setErr(String(e)));
     setFont(getComputedStyle(document.body).fontFamily);
     setOldFont((getComputedStyle(document.documentElement).getPropertyValue('--font-old') || 'serif').trim() + ', Georgia, serif');
-    if (window.innerWidth < 760) { setTools(false); setShowKey(false); }
+    if (window.innerWidth < 760) setTools(false);
     const h = readHash();
     if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
-    if (h.f === 'ancien') { setShape('arbre'); setLook('ancien'); if (window.innerWidth < 1700) setShowKey(false); }
-    if (h.f === 'arbre') { setShape('arbre'); if (window.innerWidth < 1700) setShowKey(false); }
+    if (h.f === 'ancien') { setShape('arbre'); setLook('ancien'); }
+    if (h.f === 'arbre') { setShape('arbre'); if (h.b !== undefined) setTreeBranch(BRANCH_ORDER.includes(h.b) ? h.b : null); }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
 
@@ -87,10 +88,11 @@ export default function App() {
     const h = new URLSearchParams();
     if (view !== 'roue') h.set('v', view);
     if (view === 'roue' && shape === 'arbre') h.set('f', look === 'ancien' ? 'ancien' : 'arbre');
+    if (view === 'roue' && shape === 'arbre' && look !== 'ancien') h.set('b', treeBranch || 'tout');
     if (selected) h.set('p', selected);
     const s = h.toString();
     window.history.replaceState(null, '', s ? '#' + s : window.location.pathname);
-  }, [view, selected, shape, look]);
+  }, [view, selected, shape, look, treeBranch]);
 
   const vkey = wheelView === 'synth' ? 'synth' : direct ? 'direct' : 'full';
 
@@ -116,7 +118,12 @@ export default function App() {
     if (view === 'roue' && shape === 'arbre') {
       // personne au-delà des générations affichées : on affiche tout l'arbre
       if (wheelRef.current && wheelRef.current.has(id)) wheelRef.current.focus(id);
-      else if (model.wheels.full.w.some((w) => w[0] === id)) { setTreeGens('all'); setSide('both'); pendingFocus.current = id; }
+      else if (model.wheels.full.w.some((w) => w[0] === id)) {
+        // personne hors de la branche affichée : on passe à sa branche, ou à tout l'arbre
+        const b = model.branchOf[id];
+        if (look !== 'ancien') setTreeBranch(BRANCH_ORDER.includes(b) ? b : null);
+        setTreeGens('all'); setSide('both'); pendingFocus.current = id;
+      }
     } else if (view === 'roue') {
       // si la personne n'est pas dans la vue actuelle, passer à la vue complète
       const inCur = model.wheels[vkey].w.some((w) => w[0] === id);
@@ -125,7 +132,7 @@ export default function App() {
       if (!inCur && inFull) pendingFocus.current = id;
       else if (wheelRef.current) wheelRef.current.focus(id);
     }
-  }, [model, view, vkey, shape]);
+  }, [model, view, vkey, shape, look]);
 
   const results = useMemo(() => (model && q.length > 1 ? searchPeople(model, q) : []), [model, q]);
   const choose = (id) => {
@@ -199,7 +206,7 @@ export default function App() {
               look === 'ancien' ? (
                 <Crown ref={wheelRef} model={model} gens={treeGens} selected={selected} onSelect={(id) => setSelected(id)} fontFamily={oldFont} />
               ) : (
-                <Tree ref={wheelRef} model={model} gens={treeGens} side={side} colorMode={colorMode} selected={selected}
+                <Tree ref={wheelRef} model={model} gens={treeGens} side={side} branch={treeBranch ? GP_OF[treeBranch] : null} colorMode={colorMode} selected={selected}
                   onSelect={(id) => setSelected(id)} fontFamily={font} />
               )
             ) : (
@@ -213,8 +220,8 @@ export default function App() {
                 <span>Forme</span>
                 <div className="seg">
                   <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Roue</button>
-                  <button className={shape === 'arbre' && look !== 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('moderne'); if (window.innerWidth < 1700) setShowKey(false); }}>Arbre</button>
-                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); if (window.innerWidth < 1700) setShowKey(false); }}>Ancien</button>
+                  <button className={shape === 'arbre' && look !== 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('moderne'); setTreeBranch((b) => b || BRANCH_ORDER[0]); }}>Arbre</button>
+                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); }}>Ancien</button>
                 </div>
               </div>
               <div className="tool">
@@ -232,14 +239,35 @@ export default function App() {
                   </div>
                 )}
               </div>
-              <div className="tool">
+              {shape === 'arbre' && look !== 'ancien' && (
+                <div className="tool">
+                  <span>Branche</span>
+                  {treeBranch ? (() => {
+                    const i = BRANCH_ORDER.indexOf(treeBranch);
+                    const n = BRANCH_ORDER.length;
+                    return (
+                      <>
+                        <div className="branch-pick">
+                          <button onClick={() => setTreeBranch(BRANCH_ORDER[(i - 1 + n) % n])} aria-label="Branche précédente">‹</button>
+                          <span className="bp-name" title={BRANCHES[treeBranch].qui}><i style={{ background: BRANCHES[treeBranch].c }} />{BRANCHES[treeBranch].nom} <small>{i + 1}/{n}</small></span>
+                          <button onClick={() => setTreeBranch(BRANCH_ORDER[(i + 1) % n])} aria-label="Branche suivante">›</button>
+                        </div>
+                        <button className="branch-all" onClick={() => setTreeBranch(null)}>Voir tout l'arbre</button>
+                      </>
+                    );
+                  })() : (
+                    <button className="branch-all" onClick={() => setTreeBranch(BRANCH_ORDER[0])}>Voir une branche à la fois</button>
+                  )}
+                </div>
+              )}
+              {!(shape === 'arbre' && look !== 'ancien' && treeBranch) && <div className="tool">
                 <span>Côté</span>
                 <div className="seg">
                   <button className={side === 'both' ? 'on' : ''} onClick={() => setSide('both')}>Les deux</button>
                   <button className={side === 'c' ? 'on' : ''} onClick={() => setSide('c')}>Carole</button>
                   <button className={side === 'o' ? 'on' : ''} onClick={() => setSide('o')}>Olivier</button>
                 </div>
-              </div>
+              </div>}
               <div className="tool">
                 <span>Couleurs</span>
                 <div className="seg">
@@ -260,7 +288,7 @@ export default function App() {
               </>)}
             </div>
             <div className={'legend' + (showKey ? '' : ' closed')}>
-              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer la légende' : 'Légende'}</button>
+              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les familles alliées' : 'Familles alliées'}</button>
               {showKey && (
                 <>
                   {colorMode === 'branches' ? (

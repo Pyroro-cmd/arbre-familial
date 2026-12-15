@@ -6,6 +6,10 @@ import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
 const Y0 = 1300, Y1 = 2000;
+// cadrage commun à tous les onglets de la carte (Lieux, Berceaux, Trajets, Origines) :
+// l'Europe, de l'Irlande à la mer Noire (choix de Nils, 15 décembre 2026)
+const EUROPE = [[-6, 37], [34, 57]];
+const padOf = () => (window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 });
 
 function dominant(counter) {
   let best = null, n = -1;
@@ -89,7 +93,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     import('maplibre-gl').then(({ default: maplibregl }) => {
       if (cancelled) return;
       map = new maplibregl.Map({
-        container: el.current, style: STYLE, center: [3.1, 50.4], zoom: 6.2, minZoom: 2, maxZoom: 13,
+        container: el.current, style: STYLE, bounds: EUROPE, fitBoundsOptions: { padding: padOf() }, minZoom: 2, maxZoom: 13,
         attributionControl: { compact: true }, cooperativeGestures: false,
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
@@ -200,11 +204,12 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
   }, [ready, origins, region]);
   useEffect(() => {
     const map = mapRef.current;
-    if (!ready || !map || mode !== 'origines') return;
-    setYear(Y1);
-    const pad = window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 };
-    map.fitBounds([[-6, 37], [34, 57]], { padding: pad, duration: 1000 });
-  }, [ready, mode]);
+    if (!ready || !map) return;
+    if (mode === 'origines') setYear(Y1);
+    // un parcours ou un voyage demandé garde son propre cadrage
+    else if (focusPerson || activeVoyage) return;
+    map.fitBounds(EUROPE, { padding: padOf(), duration: 1000 });
+  }, [ready, mode]); // eslint-disable-line
   useEffect(() => {
     const map = mapRef.current;
     const c = region && REGIONS[region].centre;

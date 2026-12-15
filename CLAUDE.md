@@ -80,9 +80,15 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Pas de pastilles « à savoir » sur la roue (choix de Nils, 9 décembre 2026 : jugées pas
   jolies).
-- Roue : 3 ou 4 tailles de texte au plus à l'écran, pas une taille par case ; mêmes tailles
-  pour les deux parents d'une personne et dans une fratrie quand la place le permet (choix de
-  Nils, 9 décembre 2026).
+- Roue : **une seule taille de texte par cercle**, quelle que soit la largeur de la case ; les
+  cases trop étroites passent ensemble à une taille plus petite, la même pour toutes (choix de
+  Nils, 15 décembre 2026 ; remplace la règle du 9 décembre par parents et fratries).
+- Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
+  légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
+- Forme Arbre : une branche à la fois au départ (van Hille), en entier, avec ‹ › pour passer
+  aux suivantes ; carte cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
+  ouvert d'office, bouton « Récit suivant » ; photo de profil jamais prise d'un lieu (choix de
+  Nils, 15 décembre 2026).
 - Roue : fratries rangées comme sur l'ancien site, parents au-dessus de toute la fratrie
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
@@ -144,8 +150,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Onglets : Arbre (formes Roue, Arbre, Ancien), Carte (Lieux, Berceaux, Trajets, Origines,
   voyages remarquables), Lignées, Récits, Constellation ; envoi de photos sur `/photos`,
   validation sur `/photos/valider`.
-- Roue : nom, dates, fonction et conjoint dans chaque case ; 3 ou 4 tailles de texte ; fratries
-  sous les parents ; implexes avec bouton « Voir l'autre occurrence » dans la fiche (13 décembre).
+- Roue : premier prénom + nom, dates et fonction dans chaque case (sans conjoint) ; une taille de
+  texte par cercle ; fratries sous les parents ; implexes avec « Voir l'autre occurrence ».
+- Arbre : une branche à la fois (‹ ›) ou tout l'arbre ; Récits : récit au hasard + « Récit suivant » ;
+  icône du site = miniature de la roue (15 décembre 2026).
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Arbre : 2 916 personnes (13 décembre 2026), aucun lien cassé.
@@ -179,6 +187,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-15, Nils : retouches de l'affichage : roue avec une seule taille de texte par cercle (cases étroites ensemble en plus petit), sans conjoint ni prénoms du milieu (« Monique Pennehouat ») ; boutons « Vue globale » et « Recentrer » réduits ; légende renommée « Familles alliées » et repliée au départ ; forme Arbre : une branche à la fois (van Hille d'abord), dézoomée pour tenir, flèches ‹ › et « Voir tout l'arbre » ; carte cadrée sur l'Europe dans Lieux, Berceaux, Trajets et Origines ; Récits : un récit au hasard ouvert à droite et bouton « Récit suivant » ; fiche : plus d'image de lieu en photo de profil, nom de la ville à la place de « Son lieu » ; icône du site = miniature de la roue (raccourcis Safari, écran d'accueil).
 - 2026-12-13, Nils : `CLAUDE.md` raccourci pour économiser les jetons (de 665 à environ 190 lignes) : détail technique et état du site dans `docs/TECHNIQUE.md`, pistes dans `docs/PISTES.md`, journal complet dans `docs/JOURNAL.md` ; ici, résumés et 10 dernières lignes du journal (règle 2 adaptée, règle 6 ajoutée). Rien n'a été perdu : les textes ont été déplacés tels quels.
 - 2026-12-13, Nils : question « Angélique Dodet fille unique ? » : rien ne permet de le dire ; pistes notées (état civil reconstitué de Paris, successions de 1885 et 1895).
 - 2026-12-13, Nils : photo de l'album Certain « Angélique Dodet avec sa fille Marie » examinée : mode des années 1860, donc pas Marie (née en 1877) ; photo d'atelier, pas d'asile ; noté dans les Pistes.
@@ -188,4 +197,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-13, Nils : témoins du mariage Certain-Dodet (Paris 17e, 1867) relus sur l'acte : Louis Lambert est « oncle de l'épouse » (mari d'Angélique Cécile Faucheron, tante d'Angélique Dodet) et Florentin Charlet « cousin de l'épouse » (fils unique de Marie Caroline Faucheron, « tante Charlet ») ; la fiche disait par erreur « de l'époux ». Corrigé, et un élément ajouté aux fiches des deux sœurs Faucheron. Trace : `scripts/archives/2026-12-13-temoins-1867.*`.
 - 2026-12-13, Nils : nouvelle règle (voir Décisions) : une fiche pour chaque frère et sœur d'un ancêtre direct, sauf les mort-nés notés chez un parent. Appliquée à la fratrie de Marie Honorine Saint-Requier : 4 fiches créées (Jean-Baptiste Alexandre, né en 1813, marchand de vin ; Alexandre Julien, Benjamin et Honorine Désirée, tous trois morts en 1803), enfant sans prénom de 1796 noté chez le père, enfant sans prénom de 1901 noté chez Joseph Henri ; 2 917 personnes. Trace : `scripts/archives/2026-12-13-saintrequier-fratrie.*`.
 - 2026-12-13, Nils : branche Certain complétée avec Filae : naissances de Léon (12 avril 1808), Nicolas (22 mai 1804), Euphrosine Alexandrine (12 mars 1827), Marie Honorine (10 octobre 1805) et Eugénie Marguerite Saint-Requier (20 novembre 1803), naissance de Louise Euphrosine (1841) enfin reliée ; mariage de Léon le 7 juin 1828 (et non 1825) ; décès de Jean (12 novembre 1873), d'Eugénie Marguerite (14 juillet 1873) et de Joseph Henri (Paris 7e, 23 octobre 1956, négociant) ; enfant sans prénom de Joseph Désiré mort en 1870 ; enfants de Jean et de Léon relevés (Joséphine Clarisse épouse Poupel est fille de Léon). Rien au XVIIIe siècle (registres de Bléville non indexés). Trace : `scripts/archives/2026-12-13-certain-filae-2.*`. Suite (XXe siècle) dans les Pistes.
-- 2026-12-13, Nils : Angèle Désirée Certain morte au Havre le 30 novembre 1868 (index Filae) ; Louis Alphonse introuvable sur Filae après sa naissance (état civil, successions, arbres). Trace : `scripts/archives/2026-12-12-certain-angele-louis.*`.

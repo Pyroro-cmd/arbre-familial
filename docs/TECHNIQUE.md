@@ -29,6 +29,16 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   `app/api/photo-url/route.js` (import depuis une adresse web).
 - `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes).
 - `lib/model.js`, `lib/peopleIndex.js`, `lib/colors.js` : modèle, recherche, couleurs.
+- `lib/names.js` : noms courts (premier prénom + nom, nom repéré grâce au nom du père ou aux
+  particules) et nettoyage des étiquettes de la roue (`cleanLines` : retire « ép. … », « x … » et
+  tout ce qui suit). Roue (15 décembre 2026) : une taille par cercle, réglée sur les cases des
+  ancêtres (`RING_OK` = 80 % doivent tenir) ; les cases trop étroites passent ensemble à une
+  taille plus petite de la même échelle ; jamais plus grand qu'au cercle intérieur.
+- Icônes : `app/icon.png` et `app/apple-icon.png`, régénérées par `python3 scripts/icone.py .`
+  (cairocffi) ; laissées hors du code d'accès dans `middleware.js`.
+- Build local : dans un bac à sable sans accès à Google Fonts, `next build` échoue sur
+  `next/font` ; on vérifie en remplaçant les polices de `app/layout.js` le temps du build,
+  sans l'envoyer (Vercel, lui, télécharge les polices).
 - `public/data/*.json` : copie de secours des données et géométrie de la roue (`wheels.json`).
 - `scripts/` : préparation des données, chargement initial, synchronisations, archives.
 

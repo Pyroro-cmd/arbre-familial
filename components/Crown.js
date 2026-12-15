@@ -368,7 +368,7 @@ const Crown = forwardRef(function Crown({ model, gens, selected, onSelect, fontF
       if (!t) {
         const p = P[n.id];
         const nm = splitName(p.n);
-        const first = nm.given && widthOf(nm.given + ' ' + nm.sur, false) * FS < 190 ? nm.given : nm.first;
+        const first = nm.first; // pas de prénoms du milieu
         const l1 = nm.sur ? (first ? first + ' ' + nm.sur : nm.sur) : p.n;
         const l2 = years(p);
         const w = Math.max(64, widthOf(l1, false) * FS, l2 ? widthOf(l2, true) * FS * 0.86 : 0) + 18;
