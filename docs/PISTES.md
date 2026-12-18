@@ -246,3 +246,32 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   avis de décès de Sophie Cadock (Het Boterkuipje, 8 décembre 1864) ; « Castelein-Van Hille », président de la
   société agricole de Dixmude (années 1880) ; brasserie « De Drie Werelds » Van Houtte-Van Hille (1926). Trace :
   `scripts/archives/2026-12-18-dixmude-cadock.*`.
+
+## Mémoire de la veuve Certain, Étainhus, 1789-1790 (18 décembre 2026, Nils)
+
+Imprimé trouvé par Nils (photos d'une annonce de vente, 4 pages photographiées sur 12) :
+*Mémoire de Suzanne-Angélique Acher, veuve Certain, contre le sieur Jean-Baptiste François
+Gueroux, lieutenant-général civil et criminel au bailliage de Caux et siège présidial de Caudebec,
+seigneur de Touville, Étainhus [...], à l'Assemblée nationale*, Versailles, imprimerie Ph.-D. Pierres.
+Ce qu'on y lit :
+- 26 novembre 1784 : Gueroux loue à **Louis Certain** sa ferme « du Gal », paroisse d'Étainhus
+  (près de Montivilliers), pour 2 700 livres ; une promesse de 96 acres de terre. Gros fermier.
+- Louis Certain est mort avant le 17 novembre 1789 (dépôt de l'acte ; sa femme est « veuve »).
+  Elle a un **fils aîné majeur** (donc né vers 1764 au plus tard) que Gueroux « arme contre sa mère ».
+- 19 novembre 1789 : lettre de M. Robert, huissier près de Montivilliers ; elle était venue chez
+  lui « avec votre frère » (un frère Acher, à chercher).
+- 6 juillet 1790 : attestation de G. Sezer, syndic, et L. Robin, « maire de la paroisse
+  d'Angervilliers, chef-lieu de canton » (lecture à vérifier : sans doute Angerville-l'Orcher) :
+  inventaire et vente de ses meubles et de ses bêtes.
+
+Lien avec l'arbre : **non prouvé**. Louis Certain serait de la même génération que
+Jean-Baptiste François Certain (né en 1743 au Havre), fils de François Certain et de Jeanne
+Angélique Gimay ; Étainhus est à une vingtaine de km du Havre. Il pourrait être un frère ou un
+cousin, mais rien ne le montre (le prénom Angélique chez les deux épouses n'est qu'une coïncidence
+possible). Rien ajouté aux fiches.
+Recherche en ligne du 18 décembre 2026 : aucune trace du mémoire ni de Louis Certain trouvée.
+À faire : registres d'Étainhus (AD76) : sépulture de Louis Certain (vers 1785-1789), mariage
+Certain x Acher (vers 1755-1765), baptêmes de leurs enfants ; baptêmes des enfants de François
+Certain et de Jeanne Angélique Gimay au Havre (y a-t-il un Louis ?) ; la suite de l'affaire
+(pétitions adressées au comité des rapports de l'Assemblée, aux Archives nationales, cote à
+trouver).
