@@ -288,11 +288,13 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   Giraud ne prend la tête de l'asile qu'en 1887 (Carbonel).
 - Entrée à l'asile entre fin 1877 (naissance de Marie, elle est marchande de fruits au Havre) et
   février 1883 : séjour de moins de 5 ans et 3 mois. Sur les 113 mortes de 1883, 70 avaient moins de
-  5 ans de séjour (tableau « Durée du séjour des aliénées décédées », p. 42).
-- Mourir à 35 ans y était peu fréquent : 7 mortes de 30 à 35 ans en 1883 sur 113 (p. 41) ; près de la
+  5 ans de séjour (tableau « Durée du séjour des aliénées décédées », p. 42 : moins d'1 mois 8, 1-3 mois 6, 3-6 mois 8,
+  6 mois-1 an 10, 1-2 ans 15, 2-5 ans 23, 5 ans et plus 43).
+- Mourir à 35 ans y était peu fréquent : en 1883, 7 mortes de 30 à 35 ans et 7 de 35 à 40 ans sur 113
+  (p. 41 ; elle avait 35 ans et 4 mois, donc sans doute dans la tranche 35-40) ; près de la
   moitié des mortes avaient plus de 60 ans.
-- Février 1883 : 18 décès, le mois le plus meurtrier de 1883 (9 en février 1882, 6 à 8 les années
-  suivantes, p. 43) ; le rapport ne signale aucune épidémie en 1883 (seulement érysipèle et variole
+- Février 1883 : 15 décès (lecture corrigée sur l'image de la page ; le texte extrait donnait 18 à
+  tort), 2e mois de 1883 après mai (16) et le pire février des cinq ans (9, 15, 6, 5, 8 ; p. 43) ; le rapport ne signale aucune épidémie en 1883 (seulement érysipèle et variole
   en 1886) et dit que les grands froids sont d'habitude la période la plus meurtrière.
 - Causes de mort en 1883 : surtout « cérébrales » (marasme, ramollissement, hémorragie), puis
   tuberculose ; les jeunes mortes sont surtout paralytiques générales, épileptiques ou en délire aigu.
@@ -300,6 +302,15 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   est celui de la majorité des internées décrites par Carbonel (âges 35-55 très présents ;
   journalières premier groupe de métiers ; Le Havre parmi les foyers de « vésanies » et d'hystérie) ;
   autour de Rouen, ce sont souvent les médecins, maires et préfets qui demandent l'internement.
+- Croisement causes de décès 1883 (p. 44, total 113) et âge : les tableaux ne sont pas croisés entre
+  eux (âge, mois et cause sont donnés séparément), donc pas de certitude. Exclus : les 3 suicides et
+  accidents (le suicide de 1883 est celui d'une femme de 54 ans ; les 2 asphyxies datent du 19 novembre
+  1883, p. 47) et le marasme sénile (6). Peu probables à 35 ans : apoplexie (6), ramollissement (16),
+  hémorragie cérébrale (6), cancers (4), affaiblissement progressif (8). Restent surtout : marasme
+  paralytique, c'est-à-dire paralysie générale (14 ; « vouées à une mort assez rapide », âge
+  « privilégié » 30-50 ans, p. 11 et 41 ; cadrerait avec un séjour de moins de 5 ans), phtisie (11 ;
+  souvent présente dès l'entrée, p. 45), marasme nerveux (12), pneumonies et bronchites (10 ; l'hiver,
+  p. 43 et 45), méningite (3). Ce sont des hypothèses, pas des faits.
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
