@@ -199,9 +199,23 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 ## Famille de Dixmude (18 décembre 2026, Roman)
 
 - Westhoek verbeeldt (westhoekverbeeldt.be) et les journaux historiques (historischekranten.be),
-  tous deux chez Memorix : refusés au navigateur de Claude (403), ouverts pour Roman dans son
-  navigateur. Pour y chercher : Roman le fait lui-même et colle les résultats, ou il installe Claude
-  in Chrome (https://claude.ai/chrome) pour que Claude passe par son navigateur.
+  tous deux chez Memorix : refusés au navigateur cloud de Claude (403), ouverts dans le Chrome de
+  Roman avec l'extension Claude in Chrome (installée le 18 décembre 2026). Méthode qui marche : liste
+  de résultats en texte avec `https://westhoekverbeeldt.be/ontdek/?q=<recherche>&mode=gallery&view=list`
+  (lire le texte de la page) ; lien d'une fiche : `/ontdek/?mode=detail&q=<numéro HEU…>&rows=1&page=1` ;
+  image basse résolution (réutilisation permise par le site, « disclaimer ») :
+  `https://images.memorix.nl/heu/download/default/<id du média>.jpg`.
+- Fait le 18 décembre 2026 (recherche « "van Hille" Diksmuide », 20 fiches, sources : mémoire de
+  K. Vandewalle 1986 et W. van Hille 1954) : faits ajoutés à Pierre Philippe, Jean-Baptiste, Emilia,
+  Caroline, Pauline, Charles Robert père et fils, Louis Joseph Antoine van Woumen ; fiches créées
+  pour Louis Jacques (1799-1863) et Charles Robert van Woumen (1800-1869, sénateur), frères de
+  Virginie ; 6 portraits en galerie (Pierre Philippe, Jean-Baptiste x2, Emilia x2 dont le tableau de
+  Charles Picqué de 1834, Charles Robert van Woumen), liens vers l'image du site, pas de copie chez
+  nous. Trace : `scripts/archives/2026-12-18-dixmude-westhoek.*` et `…-dixmude-portraits-images.*`.
+- À faire sur Westhoek verbeeldt : chercher « van Woumen », « Cadock », « de Leeuwe », « Van
+  Renynghe », « Ryckewaert » ; puis les journaux historiques (« van Hille » Dixmude, 1840-1914).
+  Cousins non fichés (collatéraux, liste seulement) : Édouard Louis Jean van Hille (fils de
+  Jean-Baptiste, épouse Flore Holvoet) et Félix Louis Marie (brasseur, épouse Marie Hermine Moens).
 - Trouvé ailleurs : maison de vente Coronari (Belgique), portraits peints de la famille mis en vente
   en 2025-2026 : Pierre Jean van Hille (lot 22221, XVIIIe), double portrait Pierre Philippe van
   Hille et Marie-Caroline Cadock (lot 22208, daté 1785, sans doute copie du XXe), Barbe Cécile
@@ -209,9 +223,13 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   la maison de vente). D'autres lots de la même vente (numéros proches de 22208-22228) sont peut-être
   de la même famille : à regarder dans le navigateur de Roman. Trace :
   `scripts/archives/2026-12-18-dixmude-portraits.*`.
-- Doute : « Caroline van Hille » (1773-1841) mariée en 1793 à Louis Joseph Antoine van Woumen, né en
-  1778 (il aurait eu 15 ans) ; sa demi-sœur Barbe Cécile Constance a épousé en 1804 le frère, Jean
-  Robert Louis van Woumen. La mère de Virginie van Woumen est-elle bien Caroline ? À vérifier.
+- Caroline van Hille (Dixmude 22 juin 1773 - Beerst 31 mai 1841) : mariage avec Louis Joseph Antoine
+  van Woumen confirmé par Westhoek verbeeldt (fils Louis Jacques né en 1799) ; reste douteuse la date
+  de 1793 (il aurait eu 15 ans). Le tableau de 1834 et les notices donnent Emilia née le 22 mai 1781,
+  mariée le 17 janvier 1803 ; l'article de la DBNL dit 21 mai et 27 janvier.
+- Note de Charles Robert van Hille (1799-1847) : « échevin et bourgmestre selon Westhoek verbeeldt »,
+  mais les fiches lues le 18 décembre le disent seulement propriétaire, capitaine de la gilde
+  Saint-Sébastien et membre des hospices civils : source de « bourgmestre » à retrouver.
 - Date de naissance de Pierre Philippe : 17 ou 19 février 1737 (la vente dit le 19).
 - Sources à obtenir : Willy van Hille, « Histoire de la famille van Hille » (Tablettes des Flandres,
   avec suppléments) ; « De Poorters van Diksmuide » (Annales de la Société d'Émulation de Bruges,

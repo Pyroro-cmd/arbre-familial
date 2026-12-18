@@ -1,0 +1,47 @@
+{
+ "_info": "Portraits ajoutés en galerie (table images), liens directs vers les images basse résolution de Westhoek verbeeldt.",
+ "images": [
+  {
+   "personne": "pp",
+   "image": "https://images.memorix.nl/heu/download/default/34dd6bd3-5c8f-db4d-6732-6a0c1ad5c41f.jpg",
+   "legende": "Pierre Philippe van Hille, portrait dessiné (entre 1760 et 1800)",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014507091&rows=1&page=1",
+   "conf": 90
+  },
+  {
+   "personne": "jb_vh",
+   "image": "https://images.memorix.nl/heu/download/default/2e2c9fba-7899-6774-db75-b59df5371813.jpg",
+   "legende": "Jean-Baptiste van Hille, bourgmestre de Dixmude, portrait dessiné",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014507090&rows=1&page=1",
+   "conf": 90
+  },
+  {
+   "personne": "jb_vh",
+   "image": "https://images.memorix.nl/heu/download/default/85e26a3e-2eb1-2f53-9742-485117e59590.jpg",
+   "legende": "Jean-Baptiste van Hille, autre portrait dessiné",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014506971&rows=1&page=1",
+   "conf": 85
+  },
+  {
+   "personne": "emilia_vh",
+   "image": "https://images.memorix.nl/heu/download/default/81ea9a75-d6f6-0de3-0ed9-7de4fe4ece65.jpg",
+   "legende": "Emilia van Hille, épouse La Franco, photographiée âgée (avant 1869)",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014507057&rows=1&page=1",
+   "conf": 90
+  },
+  {
+   "personne": "emilia_vh",
+   "image": "https://images.memorix.nl/heu/download/default/46b31d7a-8f22-309b-5deb-f303a1dc2ff4.jpg",
+   "legende": "Tableau de Charles Picqué (1834) : Emilia van Hille (en haut à droite) avec la famille de sa fille Pauline La Franco et de Léopold Thomas",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014507058&rows=1&page=1",
+   "conf": 80
+  },
+  {
+   "personne": "woumen_cr1800",
+   "image": "https://images.memorix.nl/heu/download/default/ceca619b-87f1-db7c-0900-29445015f585.jpg",
+   "legende": "Charles Robert van Woumen, sénateur, photographié avant 1868",
+   "fiche": "https://westhoekverbeeldt.be/ontdek/?mode=detail&q=HEU014507089&rows=1&page=1",
+   "conf": 90
+  }
+ ]
+}
