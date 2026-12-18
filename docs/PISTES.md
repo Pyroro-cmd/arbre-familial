@@ -326,6 +326,20 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   (4 E 9906, vues 110-111), y a-t-il d'autres enfants Certain-Dodet après Marie (une naissance après 1877
   repousserait la date d'entrée) ; table des décès 1873-1882 pour des enfants morts jeunes ; acte de
   mariage de Joseph Henri (1895) : mentions sur sa mère.
+- **Vérifié le 18 décembre 2026 (Nils, navigateur intégré)** : table décennale des naissances du Havre 1873-1882
+  (4 E 9906, vues 110-111) : 14 naissances « Certain » après Marie (17 novembre 1877) jusqu'à fin 1882 ; pour chacune,
+  le nom de la mère lu dans la table alphabétique de fin de registre semestriel (colonnes : n° d'acte, nom,
+  prénoms, nom de la mère, date) : **aucune n'est fille ou fils d'Angélique Dodet**. Mères : Le Mare (Georges 1878,
+  Louis Eugène 1880, Henriette Blanche 1882), Dehède (Victoire Marguerite 1878, Jeanne Louise Marthe 1880,
+  Juliette Hélène 1882), Dominique (Lucien Jules Arthur 1879), Dujols (Émile Alphonse 1880, Jeanne Sophie Marie
+  1882), Mar… (Arthur Charles 1880), Brière (René Arsène 1880), Ros (Henriette Suzanne 1881), Certain (Paul
+  Auguste 1881, enfant naturel), Duval (Louise Marie 1882). Donc Marie (1877) est sa dernière naissance connue au
+  Havre ; l'entrée à l'asile reste possible dès fin 1877. Méthode : table de fin de registre (vers la fin des
+  registres de naissances, lettre C vers 36 à 48 vues avant la fin) ; images IIIF
+  `…/fonds_departemental_n/<période>/AD76_EC_5MI26xx_0x_NNNN/FOND.TIF/full/900,/0/default.jpg` (1878-1881),
+  `/iiif/serie_E_etat_civil/havre_le/havre_le/fonds_departemental_n/<période>/AD76_EC_2Miec041x_01_NNNN.jpg/...`
+  (1882 ; cotes 4 E 12428 et 4 E 12429). Les naissances « Certain » de 1873-1877 (11) n'ont pas été vérifiées.
+  Reste : acte de mariage de Joseph Henri (Paris 1er, 1895), non fait (site des Archives de Paris).
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
