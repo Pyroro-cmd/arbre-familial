@@ -311,6 +311,21 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   « privilégié » 30-50 ans, p. 11 et 41 ; cadrerait avec un séjour de moins de 5 ans), phtisie (11 ;
   souvent présente dès l'entrée, p. 45), marasme nerveux (12), pneumonies et bronchites (10 ; l'hiver,
   p. 43 et 45), méningite (3). Ce sont des hypothèses, pas des faits.
+- Croisement avec le mari et les enfants (18 décembre 2026, Nils ; hypothèses, rien sur les fiches) :
+  enfants connus : Angèle Désirée (née le 4 septembre 1868, morte le 30 novembre 1868), enfant sans prénom
+  mort le 5 avril 1870 (sans doute mort-né), Joseph Henri (1871-1956), Marie (1877-1932) ; rien connu entre
+  1871 et 1877 ni après 1877. Le schéma « deux premières grossesses perdues, puis enfants qui vivent » est
+  celui qu'on décrivait alors pour la syphilis (qui mène à la paralysie générale), mais il est aussi très
+  banal au Havre vers 1870 (forte mortalité des nourrissons) : indice faible, pas une preuve. Enfants vivant
+  jusqu'à 85 et 54 ans, mari mort à 54 ans en 1888 (cause inconnue). Déclin social : marchand d'huîtres en
+  gros (1868), marchands de fruits tous les deux (1877), employé des postes (1888) ; en 1883 elle est
+  domiciliée rue d'Albanie (lecture incertaine), adresse du mari en 1883 inconnue. Ses parents, rentiers à
+  Paris (père mort en 1885), ne l'ont pas reprise : placement dans l'asile du département. En 1885 le père
+  confie Joseph Henri et Marie à une grand-tante à Paris. Folie liée à l'accouchement (après novembre 1877)
+  possible aussi. À vérifier à peu de frais : dans la table décennale des naissances du Havre 1873-1882
+  (4 E 9906, vues 110-111), y a-t-il d'autres enfants Certain-Dodet après Marie (une naissance après 1877
+  repousserait la date d'entrée) ; table des décès 1873-1882 pour des enfants morts jeunes ; acte de
+  mariage de Joseph Henri (1895) : mentions sur sa mère.
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
