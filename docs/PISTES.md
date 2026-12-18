@@ -275,3 +275,32 @@ Certain x Acher (vers 1755-1765), baptêmes de leurs enfants ; baptêmes des enf
 Certain et de Jeanne Angélique Gimay au Havre (y a-t-il un Louis ?) ; la suite de l'affaire
 (pétitions adressées au comité des rapports de l'Assemblée, aux Archives nationales, cote à
 trouver).
+
+## Angélique Dodet à Saint-Yon : ce que disent le rapport Cortyl et l'article de Carbonel (18 décembre 2026, Nils)
+
+Sources lues (fournies par Nils) : Dr Éd. Cortyl, *Asile public d'aliénés de Saint-Yon. Compte-rendu du
+service médical pour les années 1882 à 1886* (Gallica, https://gallica.bnf.fr/ark:/12148/bpt6k56190579) ;
+Frédéric Carbonel, « Folles et vagabondes dans les asiles de la Seine-Inférieure (1880-1914) », *Clio*,
+32, 2010, p. 233-252 (https://journals.openedition.org/clio/9911). Aucune des deux ne donne de noms de
+malades (le rapport donne des cas sous initiales : « Mme D... », née L..., n'est pas Angélique).
+Ce qu'on peut en tirer, sans preuve individuelle :
+- Médecin en chef et directeur de Saint-Yon à sa mort : le Dr Édouard Cortyl (rapport 1882-1886) ;
+  Giraud ne prend la tête de l'asile qu'en 1887 (Carbonel).
+- Entrée à l'asile entre fin 1877 (naissance de Marie, elle est marchande de fruits au Havre) et
+  février 1883 : séjour de moins de 5 ans et 3 mois. Sur les 113 mortes de 1883, 70 avaient moins de
+  5 ans de séjour (tableau « Durée du séjour des aliénées décédées », p. 42).
+- Mourir à 35 ans y était peu fréquent : 7 mortes de 30 à 35 ans en 1883 sur 113 (p. 41) ; près de la
+  moitié des mortes avaient plus de 60 ans.
+- Février 1883 : 18 décès, le mois le plus meurtrier de 1883 (9 en février 1882, 6 à 8 les années
+  suivantes, p. 43) ; le rapport ne signale aucune épidémie en 1883 (seulement érysipèle et variole
+  en 1886) et dit que les grands froids sont d'habitude la période la plus meurtrière.
+- Causes de mort en 1883 : surtout « cérébrales » (marasme, ramollissement, hémorragie), puis
+  tuberculose ; les jeunes mortes sont surtout paralytiques générales, épileptiques ou en délire aigu.
+- Son profil (femme mariée de 30-35 ans, milieu populaire, domiciliée au Havre, dite « journalière »)
+  est celui de la majorité des internées décrites par Carbonel (âges 35-55 très présents ;
+  journalières premier groupe de métiers ; Le Havre parmi les foyers de « vésanies » et d'hystérie) ;
+  autour de Rouen, ce sont souvent les médecins, maires et préfets qui demandent l'internement.
+- Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
+Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
+date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
+Rouvray (cote à trouver) ; arrêté préfectoral de placement d'office si c'en était un.
