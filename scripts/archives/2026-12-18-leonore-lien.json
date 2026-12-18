@@ -1,0 +1,15 @@
+{
+ "_info": "Roman, 18 décembre 2026 : lien Léonore de Josse Benjamin Lepoutre cassé (/ui/notice/L1599013 ouvre une page vide) ; le bon lien est /ui/notice/230760 (vérifié dans le navigateur). Corrigé dans public/data/people.json. À APPLIQUER dans Supabase (connecteur absent de la discussion du 18 décembre) : voir le .sql du même nom.",
+ "pf73_sib1": {
+  "avant": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/L1599013",
+  "apres": "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/230760"
+ },
+ "recherches_sans_resultat": {
+  "_info": "Personnes cherchées dans Léonore le 18 décembre 2026, sans dossier trouvé (pas la peine de recommencer).",
+  "joseph_l": "Joseph Bonami Lepoutre (1879, colonel) : seuls Laurent (1881, Wattrelos), Louis Maurice Marie Joseph (1887, Roubaix) et Josse Benjamin (1772) sous ce nom",
+  "certain_jh": "Joseph (Henri) Certain : aucun Certain du Havre ni de Paris de la famille",
+  "gabriel_c": "Gabriel Joseph Certain : idem",
+  "cuginaud_nj": "Nicolas Jules Cuginaud : aucun Cuginaud",
+  "pe_dagoty": "Pierre-Édouard Dagoty : seulement P. Louis Dagoty (porcelainier, né à Paris le 2 juillet 1771) et Marie Anne Madeleine Dagoty (1782)"
+ }
+}

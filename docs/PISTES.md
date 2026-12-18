@@ -167,3 +167,16 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   l'histoire d'une région (Lorraine, Franche-Comté…) si sa part grossit. Part « supposée »
   élevée (environ 80 %) : beaucoup d'ancêtres anciens n'ont pas de lieu dans la base ; ajouter
   des lieux de naissance la ferait baisser.
+
+## Léonore (Légion d'honneur), étape C.1 du plan
+
+- 18 décembre 2026 (Roman) : les dossiers déjà connus ont un lien direct (Josse Benjamin Lepoutre
+  `/ui/notice/230760`, Antoine Émile Rabourdin `/ui/notice/311691`, Wibaux, Morelot…). Le lien
+  `/ui/notice/L1599013` (numéro de notice) ne marche pas : il faut le numéro interne de la page.
+- Cherchés sans résultat : Joseph Bonami Lepoutre (colonel), les Certain (Joseph Henri, Gabriel),
+  Nicolas Jules Cuginaud, Pierre-Édouard Dagoty. Détail : `scripts/archives/2026-12-18-leonore-lien.json`.
+- Méthode : le site Léonore ne marche qu'avec un navigateur (page en JavaScript, pas d'adresse de
+  recherche) ; chaque recherche coûte cher en jetons. Ne chercher que les hommes avec un indice
+  (militaire, élu, industriel, « décoré » dans une note), pas les 336 personnes de la période.
+- Reste possible : Raymond Lepoutre (polytechnicien), Émile Leman (notaire), Victor Bulteau (maire),
+  Bonami Désiré Wibaux, Bernard et Julien Bouchard, Pierre-François Lepoutre (1773, soldat).
