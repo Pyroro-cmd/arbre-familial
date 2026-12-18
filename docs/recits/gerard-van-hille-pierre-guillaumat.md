@@ -45,7 +45,30 @@ Dossier préparé le 18 décembre 2026 (Roman, avec Claude) pour écrire un réc
   aurait pu être ce commandant de relève. Il avait 49 à 54 ans à cette époque, un âge courant
   pour commander un très grand navire. Ce n'est qu'une hypothèse.
 
-## 4. Où chercher la preuve (du plus simple au plus long)
+## 4. Le documentaire (piste de Roman, 18 décembre 2026)
+
+Roman signale un documentaire où Gérard est interviewé sur le navire. Pas encore retrouvé en
+ligne. Candidats repérés :
+
+1. **Émission de télévision du dimanche 24 janvier 1982** : le « Pierre Guillaumat » y est
+   « montré longuement » (Le Télégramme du 2 février 1982, repris par Mer et Marine, « Propos
+   maritimes : l'année 1982 »). On y voyait chaudières, machines, hélices, doubles gouvernails
+   et le gaz inerte des citernes. Chaîne et titre inconnus. Le navire était encore en service
+   (désarmé un an plus tard) : c'est le meilleur candidat. À chercher à l'INA (consultation à
+   l'Inathèque, BnF, ou demande au service de l'INA) avec la date.
+2. **« Un pétrolier géant : le Pierre Guillaumat »**, Radiovision (CNDP), 1981, collection
+   « Dossiers pédagogiques audiovisuels », RV 258 : diapositives et deux disques souples. Peut
+   contenir une interview du commandant. Exemplaires en vente d'occasion (Discogs) ou en
+   bibliothèque (Réseau Canopé).
+3. **Film « Pierre Guillaumat » (1977, 8 min 30)**, Cinémathèque de Bretagne, n° 4529 :
+   construction, baptême d'octobre 1977, premier essai. Aucun commandant nommé dans la fiche.
+   Accès libre sur le site de la Cinémathèque.
+
+Recherches faites sans résultat : ina.fr (« Pierre Guillaumat » pétrolier, « Van Hille »),
+recherche web « Van Hille » + documentaire ou reportage, grille télé du 24 janvier 1982
+(archives80.com, vide).
+
+## 5. Où chercher la preuve (du plus simple au plus long)
 
 1. **Papiers de famille** : livret professionnel maritime, brevet de capitaine au long cours,
    photos à bord, cartes postales, médailles (Mérite maritime), faire-part de décès de 2001.
@@ -70,7 +93,7 @@ Déjà cherché sans résultat (12 et 18 décembre 2026) : aukevisser.nl, marine
 wormsetcie.com, afcan.org, rapport IFMER, recherches web « Van Hille » + « Pierre Guillaumat ».
 Gallica bloque les recherches automatiques : à faire à la main.
 
-## 5. Proposition de récit (version prudente, à relire avec Nils)
+## 6. Proposition de récit (version prudente, à relire avec Nils)
 
 > **Le capitaine du plus grand navire du monde**
 >
