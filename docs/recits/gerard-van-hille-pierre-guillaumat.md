@@ -60,7 +60,16 @@ ligne. Candidats repérés :
    « Dossiers pédagogiques audiovisuels », RV 258 : diapositives et deux disques souples. Peut
    contenir une interview du commandant. Exemplaires en vente d'occasion (Discogs) ou en
    bibliothèque (Réseau Canopé).
-3. **Film « Pierre Guillaumat » (1977, 8 min 30)**, Cinémathèque de Bretagne, n° 4529 :
+3. **Film « Pierre Guillaumat » (1977)**, aussi sur YouTube (chaîne gusgonz2007, 8 min 15,
+   https://www.youtube.com/watch?v=8i5YhA0KrwA, lien envoyé par Roman le 18 décembre 2026). Même
+   film que celui de la Cinémathèque (même résumé). La transcription automatique ne contient que
+   la voix du narrateur : pas d'interview, aucun nom de commandant. Il parle de 38 membres
+   d'équipage (vers 4 min 50) et du confort de tous, « du commandant au dernier matelot » (vers
+   5 min 15) ; on voit la passerelle, les salons, les cabines, puis le baptême (vers 5 min 45).
+   À regarder par la famille : Gérard apparaît-il à l'image ? La même chaîne a mis en ligne
+   d'autres films (Batillus 25 min, Bellamya, Seawise Giant, un court extrait du
+   « Pierre Guillaumat » à Brest, devenu indisponible).
+   Fiche d'origine à la Cinémathèque de Bretagne :, Cinémathèque de Bretagne, n° 4529 :
    construction, baptême d'octobre 1977, premier essai. Aucun commandant nommé dans la fiche.
    Accès libre sur le site de la Cinémathèque.
 
