@@ -195,3 +195,25 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   `scripts/archives/2026-12-18-test-lecture.json`. Reste 6 actes (prendre des actes de Roubaix, Tourcoing,
   Conflans, pas seulement Le Havre). Méthode qui marche : visionneuse AD76 dans le navigateur (le contrôle
   « not a bot » passe seul), puis capture agrandie de la zone de l'acte ; image IIIF directe quand elle existe.
+
+## Famille de Dixmude (18 décembre 2026, Roman)
+
+- Westhoek verbeeldt (westhoekverbeeldt.be) et les journaux historiques (historischekranten.be),
+  tous deux chez Memorix : refusés au navigateur de Claude (403), ouverts pour Roman dans son
+  navigateur. Pour y chercher : Roman le fait lui-même et colle les résultats, ou il installe Claude
+  in Chrome (https://claude.ai/chrome) pour que Claude passe par son navigateur.
+- Trouvé ailleurs : maison de vente Coronari (Belgique), portraits peints de la famille mis en vente
+  en 2025-2026 : Pierre Jean van Hille (lot 22221, XVIIIe), double portrait Pierre Philippe van
+  Hille et Marie-Caroline Cadock (lot 22208, daté 1785, sans doute copie du XXe), Barbe Cécile
+  Constance van Hille (lot 22228, XIXe). Liens seulement, images non copiées (elles appartiennent à
+  la maison de vente). D'autres lots de la même vente (numéros proches de 22208-22228) sont peut-être
+  de la même famille : à regarder dans le navigateur de Roman. Trace :
+  `scripts/archives/2026-12-18-dixmude-portraits.*`.
+- Doute : « Caroline van Hille » (1773-1841) mariée en 1793 à Louis Joseph Antoine van Woumen, né en
+  1778 (il aurait eu 15 ans) ; sa demi-sœur Barbe Cécile Constance a épousé en 1804 le frère, Jean
+  Robert Louis van Woumen. La mère de Virginie van Woumen est-elle bien Caroline ? À vérifier.
+- Date de naissance de Pierre Philippe : 17 ou 19 février 1737 (la vente dit le 19).
+- Sources à obtenir : Willy van Hille, « Histoire de la famille van Hille » (Tablettes des Flandres,
+  avec suppléments) ; « De Poorters van Diksmuide » (Annales de la Société d'Émulation de Bruges,
+  1962) ; épitaphier de Dixmude (fonds Merghelynck, n° 37) ; actes des échevins (« Wettelijke
+  Passeringen ») aux Archives de l'État.

@@ -159,18 +159,17 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   icône du site = miniature de la roue (15 décembre 2026).
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
-- Arbre : 2 916 personnes (13 décembre 2026), aucun lien cassé.
+- Arbre : 2 917 personnes (18 décembre 2026), aucun lien cassé.
 
 ## En cours
 
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
-- Images (plan `docs/PLAN-ARCHIVES.md`) : étape A faite, étape B lancée ; moissonneuse de nuit
-  limitée à la lignée directe jusqu'à la génération 6 en attendant l'avis de Roman ; 17 ancêtres
-  directs avec portrait (Geneanet, arbre « madrier » d'Eric Lepoutre, à parcourir encore).
-- Moissonneuse de nuit sur tout l'arbre (enlever `gen_max` de la tâche `moissonneuse-nuit`) : Roman
-  a dit oui le 18 décembre 2026 ; changement bloqué ce jour-là par le contrôle automatique, à refaire
-  avec son accord. 181 personnes déjà moissonnées, 2 705 restantes (environ 9 nuits).
+- Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
+  depuis le 18 décembre 2026 (2 705 personnes restantes, environ 9 nuits) ; 17 ancêtres directs avec
+  portrait (Geneanet, arbre « madrier » d'Eric Lepoutre, à parcourir encore).
+- Famille de Dixmude : Westhoek verbeeldt et historischekranten.be à fouiller depuis le navigateur de
+  Roman (refusés à Claude) ; autres lots de la vente Coronari à regarder. Détail dans `docs/PISTES.md`.
 - Étape D (test de lecture) : 4 actes sur 10 faits, 4 justes ; reste 6 (Nord, Yvelines). Étape C :
   Mémoire des hommes à refaire (site injoignable le 18 décembre). Détail dans `docs/PISTES.md`.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
@@ -186,7 +185,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs restant à poser ; méthodes AD76 (IIIF, tables) et Filae notées.
-- Doutes de l'arbre : Dillies/Dupret, van Hille cousins, doublon Delebecque, fusions Geneanet,
+- Doutes de l'arbre : mariage de Caroline van Hille (1793), Dillies/Dupret, van Hille cousins, doublon Delebecque, fusions Geneanet,
   date de décès de Théophile Pennehouat.
 - Idées peu coûteuses (13 décembre 2026) : scanner les albums, interroger les anciens à Noël,
   photographier les papiers de famille, faire relire l'arbre, écrire au cousin Eric Lepoutre,
@@ -195,6 +194,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-18, Roman : moissonneuse de nuit passée à tout l'arbre (accord de Roman ; migration `moisson_tout_arbre`). Famille de Dixmude : Westhoek verbeeldt et historischekranten.be refusent le navigateur de Claude (403) mais s'ouvrent chez Roman ; trouvé à la place trois portraits van Hille vendus chez Coronari (Pierre Jean, Pierre Philippe et Marie-Caroline Cadock, Barbe Cécile Constance) : liens et faits ajoutés (métiers de Pierre Jean et Pierre Philippe, mariage du 20 juin 1719), fiche de Barbe Cécile Constance van Hille créée (règle des fratries), 2 917 personnes, aucun lien cassé. Trace : `scripts/archives/2026-12-18-dixmude-portraits.*`. Doute noté sur le mariage de Caroline van Hille (1793).
 - 2026-12-18, Roman : nouvel onglet **Métiers** (`lib/metiers.js`, `components/Metiers.js`) : parmi les 339 personnes qui travaillaient, part de chaque secteur (terre 54 %, commerce 15 %, textile 10 %…), tableau par siècle, branche par branche, place des femmes, transmission de père en fils (80 % restent dans le secteur du père), charges (échevin, bailli…) ; filtres côté, hommes/femmes, ancêtres directs. Supabase branché : lien Léonore de Josse Benjamin corrigé dans la base. Étape D, test de lecture : 4 actes AD76 relus, 4 justes ; corrigés : mère d'Angélique Dodet « Faucheron », déclarant plâtrier ; ajouts au décès d'Euphrosine Certain (`scripts/archives/2026-12-18-test-lecture.*`). Mémoire des hommes et salle virtuelle des Côtes-d'Armor injoignables. Moissonneuse sur tout l'arbre : accord de Roman, mais changement bloqué par le contrôle automatique, à refaire.
 - 2026-12-18, Roman : reprise du plan (étape C, Léonore) : la plupart des dossiers Léonore étaient déjà reliés ; lien de Josse Benjamin Lepoutre cassé (`/ui/notice/L1599013`, page vide) remplacé par `/ui/notice/230760` dans `public/data/people.json` ; **correctif Supabase prêt mais pas appliqué** (connecteur Supabase absent de la discussion) : `scripts/archives/2026-12-18-leonore-lien.sql`. Sans résultat dans Léonore : Joseph Bonami Lepoutre, Joseph Henri et Gabriel Certain, Nicolas Jules Cuginaud, Pierre-Édouard Dagoty. Détail dans `docs/PISTES.md`.
 - 2026-12-15, Nils : retouches de l'affichage : roue avec une seule taille de texte par cercle (cases étroites ensemble en plus petit), sans conjoint ni prénoms du milieu (« Monique Pennehouat ») ; boutons « Vue globale » et « Recentrer » réduits ; légende renommée « Familles alliées » et repliée au départ ; forme Arbre : une branche à la fois (van Hille d'abord), dézoomée pour tenir, flèches ‹ › et « Voir tout l'arbre » ; carte cadrée sur l'Europe dans Lieux, Berceaux, Trajets et Origines ; Récits : un récit au hasard ouvert à droite et bouton « Récit suivant » ; fiche : plus d'image de lieu en photo de profil, nom de la ville à la place de « Son lieu » ; icône du site = miniature de la roue (raccourcis Safari, écran d'accueil).
@@ -204,4 +204,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-13, Nils : roue, bouton « Voir l'autre occurrence » dans la fiche des implexes (centre la roue sur l'autre case de la personne, puis la suivante s'il y en a plus) ; la case touchée reste celle qui est entourée.
 - 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
 - 2026-12-13, Nils : avec Chrome et Filae, images lues : les trois enfants Saint-Requier morts en un mois (Honorine Désirée le 24 novembre 1803 à 6 ans et demi, Alexandre Julien le 9 décembre à 3 ans, Benjamin le 24 décembre à 20 mois ; père aubergiste) et naissance de Jean-Baptiste Alexandre (11 avril 1813) ; XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (18 rue Montmartre), mort de Marcel à Caen (93 rue Caponière, Bon-Sauveur), garçon mort-né de 1901, mort de Marie « Taraine » (Neuilly, 11 février 1932), seconde épouse de Joseph Henri. Deux dates de mariage à vérifier (mentions marginales). Trace : `scripts/archives/2026-12-13-saintrequier-1803.*` et `2026-12-13-certain-xxe.*`.
-- 2026-12-13, Nils : témoins du mariage Certain-Dodet (Paris 17e, 1867) relus sur l'acte : Louis Lambert est « oncle de l'épouse » (mari d'Angélique Cécile Faucheron, tante d'Angélique Dodet) et Florentin Charlet « cousin de l'épouse » (fils unique de Marie Caroline Faucheron, « tante Charlet ») ; la fiche disait par erreur « de l'époux ». Corrigé, et un élément ajouté aux fiches des deux sœurs Faucheron. Trace : `scripts/archives/2026-12-13-temoins-1867.*`.

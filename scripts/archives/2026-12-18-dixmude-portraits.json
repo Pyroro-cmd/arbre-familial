@@ -1,0 +1,114 @@
+{
+ "_info": "Roman, 18 décembre 2026 : Westhoek verbeeldt refuse le navigateur de Claude (403). Trouvé à la place : trois notices de la maison de vente Coronari (portraits de la famille van Hille de Dixmude). Fiche de Barbe Cécile Constance van Hille créée (règle des fratries). Images non copiées : liens seulement.",
+ "ajouts": {
+  "pj": [
+   {
+    "k": "fait",
+    "t": "Un portrait peint de lui (huile sur toile, école flamande, XVIIIe siècle, 80 x 64 cm) a été mis en vente par la maison Coronari en janvier 2026. La notice le dit fils de Jean van Hille et de Pétronille de Bril, marié à Dixmude le 20 juin 1719 avec Anne Thérèse Ryckwaert, et le présente comme échevin, chirurgien, bourgmestre et bailli de Dixmude.",
+    "s": "Coronari Auctions (Belgique), notice de vente, janvier 2026, lot 22221",
+    "u": "https://www.coronariauctions.com/cn/2026-1-january-auction/22221-flemish-school-portrait-of-pieter-jan-van-hille-oil-on-canvas-18th-c",
+    "conf": 70
+   }
+  ],
+  "pp": [
+   {
+    "k": "fait",
+    "t": "Un double portrait peint de lui et de sa seconde épouse Marie-Caroline Cadock (huile sur toile, 86 x 68 cm, daté 1785, sans doute une copie du XXe siècle) a été mis en vente par la maison Coronari à l'automne 2025, puis en janvier 2026 (estimation 250 à 500 €). La notice rappelle qu'il fut bourgmestre de Dixmude et que son fils Jean-Baptiste lui succéda.",
+    "s": "Coronari Auctions (Belgique), notice de vente, automne 2025, lot 22208",
+    "u": "https://www.coronariauctions.com/cn/2025-5-autumn-auction/22208-belgian-school-double-portrait-of-pieter-philips-van-hille-and-marie-caroline-cadock-oil-on-canvas-dated-1785-20th-c",
+    "conf": 70
+   },
+   {
+    "k": "verifier",
+    "t": "La notice de vente du double portrait le dit né le 19 février 1737 ; la fiche donne le 17 février 1737. À trancher sur le registre de baptêmes de Dixmude.",
+    "s": "Coronari Auctions (Belgique), notice de vente, automne 2025, lot 22208",
+    "u": "https://www.coronariauctions.com/cn/2025-5-autumn-auction/22208-belgian-school-double-portrait-of-pieter-philips-van-hille-and-marie-caroline-cadock-oil-on-canvas-dated-1785-20th-c",
+    "conf": 50
+   }
+  ],
+  "cadock_mc": [
+   {
+    "k": "fait",
+    "t": "Un double portrait peint d'elle et de son mari Pierre Philippe van Hille (huile sur toile, 86 x 68 cm, daté 1785, sans doute une copie du XXe siècle) a été mis en vente par la maison Coronari à l'automne 2025, puis en janvier 2026.",
+    "s": "Coronari Auctions (Belgique), notice de vente, automne 2025, lot 22208",
+    "u": "https://www.coronariauctions.com/cn/2025-5-autumn-auction/22208-belgian-school-double-portrait-of-pieter-philips-van-hille-and-marie-caroline-cadock-oil-on-canvas-dated-1785-20th-c",
+    "conf": 70
+   }
+  ]
+ },
+ "metiers": {
+  "pj": "Chirurgien ; échevin, bourgmestre et bailli de Dixmude",
+  "pp": "Avocat au Conseil de Flandre ; bourgmestre de Dixmude"
+ },
+ "conjoint": {
+  "pj": "Anne Thérèse Ryckewaert (20 juin 1719, Dixmude)"
+ },
+ "nouvelle_fiche": {
+  "id": "vh_barbe",
+  "name": "Barbe Cécile Constance van Hille",
+  "sex": "F",
+  "birth": "14 ou 17 janv. 1780, Dixmude",
+  "death": "24 juin 1859, Dixmude",
+  "job": "",
+  "note": "Demi-sœur (second mariage du père). Épouse Jean Robert Louis van Woumen, frère de Louis Joseph Antoine van Woumen.",
+  "uncertain": "",
+  "anecdote": "",
+  "spouse_text": "Jean Robert Louis van Woumen (9 avril 1804, Dixmude)",
+  "line": "vh",
+  "gen": 6,
+  "direct": false,
+  "imp": false,
+  "anc": "",
+  "parents": [
+   {
+    "id": "pp",
+    "n": "Pierre Philippe van Hille"
+   },
+   {
+    "id": "cadock_mc",
+    "n": "Marie-Caroline Cadock"
+   }
+  ],
+  "children": [],
+  "siblings": [
+   {
+    "id": "pce",
+    "n": "Pierre Clément Emmanuel van Hille"
+   },
+   {
+    "id": "vh_caroline",
+    "n": "Caroline van Hille"
+   },
+   {
+    "id": "jb_vh",
+    "n": "Jean-Baptiste van Hille"
+   },
+   {
+    "id": "emilia_vh",
+    "n": "Emilia Alexandrina Henrica van Hille"
+   }
+  ],
+  "spouses": [
+   {
+    "id": "woumen_sib0",
+    "n": "Jean Robert Louis van Woumen"
+   }
+  ],
+  "sources": [
+   [
+    "Coronari Auctions (Belgique), notice de vente, janvier 2026, lot 22228",
+    "https://www.coronariauctions.com/cn/2026-1-january-auction/22228-belgian-school-portrait-of-barbe-cecile-constance-van-hille-oil-on-panel-19th-c"
+   ]
+  ],
+  "decorations": [],
+  "archives": [
+   {
+    "k": "fait",
+    "t": "Née à Dixmude le 14 ou le 17 janvier 1780 (la notice donne les deux dates), morte à Dixmude le 24 juin 1859, fille de Pierre Philippe van Hille et de Marie-Caroline Cadock ; mariée à Dixmude le 9 avril 1804 avec Jean Robert Louis van Woumen (1774-1846). Son portrait peint (huile, 46 x 36 cm, XIXe siècle) a été mis en vente par la maison Coronari en janvier 2026.",
+    "s": "Coronari Auctions (Belgique), notice de vente, janvier 2026, lot 22228",
+    "u": "https://www.coronariauctions.com/cn/2026-1-january-auction/22228-belgian-school-portrait-of-barbe-cecile-constance-van-hille-oil-on-panel-19th-c",
+    "conf": 70
+   }
+  ]
+ }
+}
