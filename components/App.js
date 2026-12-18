@@ -8,6 +8,7 @@ import Fiche from './Fiche';
 import Lignees from './Lignees';
 import Recits from './Recits';
 import Constellation from './Constellation';
+import Metiers from './Metiers';
 import { buildModel, searchPeople, years, relation } from '@/lib/model';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
 
@@ -17,6 +18,7 @@ const VIEWS = [
   ['roue', 'Arbre'],
   ['carte', 'Carte'],
   ['lignees', 'Lignées'],
+  ['metiers', 'Métiers'],
   ['recits', 'Récits'],
   ['ciel', 'Constellation'],
 ];
@@ -327,6 +329,7 @@ export default function App() {
           <MapView model={model} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} onOpen={(id) => setSelected(id)} />
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} />}
+        {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
           <Recits model={model} openIndex={noticeReq} onOpen={(id) => setSelected(id)}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setView('carte'); }}

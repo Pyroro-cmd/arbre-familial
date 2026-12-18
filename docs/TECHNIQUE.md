@@ -216,3 +216,15 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 - Sources à brancher ensuite : églises (baptême, mariage), métiers (planches anciennes),
   Léonore, Mémoire des hommes, et dans les discussions avec le navigateur : Gallica et
   Geneanet (Claude choisit les photos).
+
+## Métiers (18 décembre 2026, Roman)
+
+- Onglet « Métiers » (`components/Metiers.js`), calculs dans `lib/metiers.js` : le métier vient du champ
+  `job`, sinon du début de la note s'il nomme un métier (17 personnes). Mots-clés -> métier + secteur
+  (10 secteurs de travail ; « Vivait de ses biens » et « Au foyer » à part). Secteur principal = premier
+  métier cité. Charges (échevin, bailli, lieutenant, maire…) comptées à part.
+- Sections : barres par secteur (parmi ceux qui travaillaient), tableau secteur x siècle de naissance
+  (une seule teinte ; colonne grise si moins de 10 personnes), branche par branche (`model.branchOf`),
+  métiers fréquents, femmes, père-enfant (même secteur, même métier), charges, non-travail.
+- Pour ajouter un mot : une ligne dans `MOTS` (ou `CHARGES`) de `lib/metiers.js`.
+- En-tête : la recherche passe sous les onglets jusqu'à 1 360 px de large (6 onglets).

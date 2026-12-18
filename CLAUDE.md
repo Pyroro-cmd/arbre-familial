@@ -135,7 +135,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   puis `npm run dev`. Variables : `NEXT_PUBLIC_SUPABASE_URL` et `NEXT_PUBLIC_SUPABASE_ANON_KEY`
   (clé publique, outil Supabase `get_publishable_keys`), déjà réglées sur Vercel.
 - Code : `components/App.js` (coquille), `Wheel.js` + `lib/wheelLayout.js` (roue), `Crown.js`
-  (ancien), `Tree.js` (arbre), `MapView.js` (carte, Origines), `Fiche.js` (fiche), `lib/model.js`.
+  (ancien), `Tree.js` (arbre), `MapView.js` (carte, Origines), `Fiche.js` (fiche), `Metiers.js` +
+  `lib/metiers.js` (métiers), `lib/model.js`.
   Données : `app/api/arbre/route.js` (Supabase, cache 2 min) ; copie de secours `public/data/`.
 - Accès : code commun vérifié par `middleware.js` et les fonctions `acces_jeton` / `acces_ok`
   (seul le haché est gardé, dans `admin_config`).
@@ -148,10 +149,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Site en ligne, réservé à la famille par un code d'accès (depuis le 12 décembre 2026), non indexé.
 - Onglets : Arbre (formes Roue, Arbre, Ancien), Carte (Lieux, Berceaux, Trajets, Origines,
-  voyages remarquables), Lignées, Récits, Constellation ; envoi de photos sur `/photos`,
+  voyages remarquables), Lignées, Métiers, Récits, Constellation ; envoi de photos sur `/photos`,
   validation sur `/photos/valider`.
 - Roue : premier prénom + nom, dates et fonction dans chaque case (sans conjoint) ; une taille de
   texte par cercle ; fratries sous les parents ; implexes avec « Voir l'autre occurrence ».
+- Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
+  par branche, femmes, de père en fils, charges.
 - Arbre : une branche à la fois (‹ ›) ou tout l'arbre ; Récits : récit au hasard + « Récit suivant » ;
   icône du site = miniature de la roue (15 décembre 2026).
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
@@ -165,8 +168,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étape A faite, étape B lancée ; moissonneuse de nuit
   limitée à la lignée directe jusqu'à la génération 6 en attendant l'avis de Roman ; 17 ancêtres
   directs avec portrait (Geneanet, arbre « madrier » d'Eric Lepoutre, à parcourir encore).
-- À appliquer dans Supabase : `scripts/archives/2026-12-18-leonore-lien.sql` (lien Léonore de
-  Josse Benjamin Lepoutre), dès qu'une discussion a le connecteur Supabase.
+- Moissonneuse de nuit sur tout l'arbre (enlever `gen_max` de la tâche `moissonneuse-nuit`) : Roman
+  a dit oui le 18 décembre 2026 ; changement bloqué ce jour-là par le contrôle automatique, à refaire
+  avec son accord. 181 personnes déjà moissonnées, 2 705 restantes (environ 9 nuits).
+- Étape D (test de lecture) : 4 actes sur 10 faits, 4 justes ; reste 6 (Nord, Yvelines). Étape C :
+  Mémoire des hommes à refaire (site injoignable le 18 décembre). Détail dans `docs/PISTES.md`.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée).
 
@@ -189,6 +195,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-18, Roman : nouvel onglet **Métiers** (`lib/metiers.js`, `components/Metiers.js`) : parmi les 339 personnes qui travaillaient, part de chaque secteur (terre 54 %, commerce 15 %, textile 10 %…), tableau par siècle, branche par branche, place des femmes, transmission de père en fils (80 % restent dans le secteur du père), charges (échevin, bailli…) ; filtres côté, hommes/femmes, ancêtres directs. Supabase branché : lien Léonore de Josse Benjamin corrigé dans la base. Étape D, test de lecture : 4 actes AD76 relus, 4 justes ; corrigés : mère d'Angélique Dodet « Faucheron », déclarant plâtrier ; ajouts au décès d'Euphrosine Certain (`scripts/archives/2026-12-18-test-lecture.*`). Mémoire des hommes et salle virtuelle des Côtes-d'Armor injoignables. Moissonneuse sur tout l'arbre : accord de Roman, mais changement bloqué par le contrôle automatique, à refaire.
 - 2026-12-18, Roman : reprise du plan (étape C, Léonore) : la plupart des dossiers Léonore étaient déjà reliés ; lien de Josse Benjamin Lepoutre cassé (`/ui/notice/L1599013`, page vide) remplacé par `/ui/notice/230760` dans `public/data/people.json` ; **correctif Supabase prêt mais pas appliqué** (connecteur Supabase absent de la discussion) : `scripts/archives/2026-12-18-leonore-lien.sql`. Sans résultat dans Léonore : Joseph Bonami Lepoutre, Joseph Henri et Gabriel Certain, Nicolas Jules Cuginaud, Pierre-Édouard Dagoty. Détail dans `docs/PISTES.md`.
 - 2026-12-15, Nils : retouches de l'affichage : roue avec une seule taille de texte par cercle (cases étroites ensemble en plus petit), sans conjoint ni prénoms du milieu (« Monique Pennehouat ») ; boutons « Vue globale » et « Recentrer » réduits ; légende renommée « Familles alliées » et repliée au départ ; forme Arbre : une branche à la fois (van Hille d'abord), dézoomée pour tenir, flèches ‹ › et « Voir tout l'arbre » ; carte cadrée sur l'Europe dans Lieux, Berceaux, Trajets et Origines ; Récits : un récit au hasard ouvert à droite et bouton « Récit suivant » ; fiche : plus d'image de lieu en photo de profil, nom de la ville à la place de « Son lieu » ; icône du site = miniature de la roue (raccourcis Safari, écran d'accueil).
 - 2026-12-13, Nils : `CLAUDE.md` raccourci pour économiser les jetons (de 665 à environ 190 lignes) : détail technique et état du site dans `docs/TECHNIQUE.md`, pistes dans `docs/PISTES.md`, journal complet dans `docs/JOURNAL.md` ; ici, résumés et 10 dernières lignes du journal (règle 2 adaptée, règle 6 ajoutée). Rien n'a été perdu : les textes ont été déplacés tels quels.
@@ -198,4 +205,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-13, Nils : fiche « Fils Certain (mort-né) » de 1832 retirée de l'arbre à sa demande (règle des fratries) ; l'acte est noté sur la fiche du père, Joseph Certain ; liens des parents et des 7 frères et sœurs nettoyés ; 2 916 personnes, aucun lien cassé, aucune autre fiche de mort-né trouvée. Fiche d'avant sauvegardée : `scripts/archives/2026-12-13-certain-mortne-1832.*`.
 - 2026-12-13, Nils : avec Chrome et Filae, images lues : les trois enfants Saint-Requier morts en un mois (Honorine Désirée le 24 novembre 1803 à 6 ans et demi, Alexandre Julien le 9 décembre à 3 ans, Benjamin le 24 décembre à 20 mois ; père aubergiste) et naissance de Jean-Baptiste Alexandre (11 avril 1813) ; XXe siècle : naissances de Marcel, Marie Jeanne et Gabriel (18 rue Montmartre), mort de Marcel à Caen (93 rue Caponière, Bon-Sauveur), garçon mort-né de 1901, mort de Marie « Taraine » (Neuilly, 11 février 1932), seconde épouse de Joseph Henri. Deux dates de mariage à vérifier (mentions marginales). Trace : `scripts/archives/2026-12-13-saintrequier-1803.*` et `2026-12-13-certain-xxe.*`.
 - 2026-12-13, Nils : témoins du mariage Certain-Dodet (Paris 17e, 1867) relus sur l'acte : Louis Lambert est « oncle de l'épouse » (mari d'Angélique Cécile Faucheron, tante d'Angélique Dodet) et Florentin Charlet « cousin de l'épouse » (fils unique de Marie Caroline Faucheron, « tante Charlet ») ; la fiche disait par erreur « de l'époux ». Corrigé, et un élément ajouté aux fiches des deux sœurs Faucheron. Trace : `scripts/archives/2026-12-13-temoins-1867.*`.
-- 2026-12-13, Nils : nouvelle règle (voir Décisions) : une fiche pour chaque frère et sœur d'un ancêtre direct, sauf les mort-nés notés chez un parent. Appliquée à la fratrie de Marie Honorine Saint-Requier : 4 fiches créées (Jean-Baptiste Alexandre, né en 1813, marchand de vin ; Alexandre Julien, Benjamin et Honorine Désirée, tous trois morts en 1803), enfant sans prénom de 1796 noté chez le père, enfant sans prénom de 1901 noté chez Joseph Henri ; 2 917 personnes. Trace : `scripts/archives/2026-12-13-saintrequier-fratrie.*`.

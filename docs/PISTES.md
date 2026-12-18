@@ -180,3 +180,18 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   (militaire, élu, industriel, « décoré » dans une note), pas les 336 personnes de la période.
 - Reste possible : Raymond Lepoutre (polytechnicien), Émile Leman (notaire), Victor Bulteau (maire),
   Bonami Désiré Wibaux, Bernard et Julien Bouchard, Pierre-François Lepoutre (1773, soldat).
+
+## Mémoire des hommes et test de lecture (18 décembre 2026, Roman)
+
+- Mémoire des hommes : site injoignable depuis le navigateur de Claude (« upstream connect error », deux
+  essais). À refaire : Philippe Bouchard (1865-1915, lien actuel = accueil de la base, pas sa fiche),
+  Théophile Pennehouat (mort le 12 avril 1915, pas de fiche « mort pour la France » reliée), Dominique
+  van Hille (1957, base des morts en Afrique du Nord). La salle virtuelle des Côtes-d'Armor ne répondait
+  pas non plus.
+- Étape D, test de lecture : 4 actes sur 10 relus à l'aveugle puis comparés (AD76) : 4 justes.
+  Erreurs trouvées dans les fiches et corrigées : mère d'Angélique Dodet « Faucheron » (pas « Fauchier ») ;
+  second déclarant de son décès plâtrier, pas employé de l'asile. Ajouts : décès d'Euphrosine Alexandrine
+  Certain (heure, rue Royale, père débitant de boissons en 1843). Détail :
+  `scripts/archives/2026-12-18-test-lecture.json`. Reste 6 actes (prendre des actes de Roubaix, Tourcoing,
+  Conflans, pas seulement Le Havre). Méthode qui marche : visionneuse AD76 dans le navigateur (le contrôle
+  « not a bot » passe seul), puis capture agrandie de la zone de l'acte ; image IIIF directe quand elle existe.

@@ -1,0 +1,42 @@
+{
+ "_info": "Roman, 18 décembre 2026 : étape D (test de lecture), 4 actes relus à l'aveugle puis comparés aux fiches. Corrections et ajouts ci-dessous.",
+ "test": [
+  {
+   "acte": "Décès d'Angélique Désirée Dodet, Saint-Étienne-du-Rouvray, 26 février 1883 (AD76 5MI2496)",
+   "resultat": "juste (date, heure, lieu, âge, naissance, parents, mariage) ; 2 erreurs dans la fiche corrigées : nom de la mère (Faucheron et non Fauchier), second déclarant plâtrier et non employé de l'asile"
+  },
+  {
+   "acte": "Naissance de Louis Alphonse Certain, Sainte-Adresse, 6 septembre 1836 (AD76 4 E 9512, vue 26)",
+   "resultat": "juste ; l'acte confirme le mariage des parents le 30 janvier 1823"
+  },
+  {
+   "acte": "Décès d'Euphrosine Alexandrine Certain, Le Havre, 10 mars 1843 (AD76 4 E 8711, vue 68)",
+   "resultat": "juste ; ajouts : heure, adresse rue Royale, père débitant de boissons"
+  },
+  {
+   "acte": "Décès de Marie Honorine Saint-Requier, Le Havre, 10 février 1895 (AD76 4 E 12505, vue 123)",
+   "resultat": "juste ; l'acte la dit née en 1807 (date inconnue de l'officier), 88 ans, alors que Filae donne le 10 octobre 1805 : écart déjà connu, rien changé"
+  }
+ ],
+ "non_faits": "Registre matricule de Théophile Pennehouat (Côtes-d'Armor) et Mémoire des hommes : sites injoignables depuis le navigateur le 18 décembre 2026.",
+ "corrections": [
+  {
+   "id": "dodet_a",
+   "url_like": "5MI2496",
+   "old": "Victoire Pierrette Fauchier (lecture probable)",
+   "new": "Victoire Pierrette Faucheron"
+  },
+  {
+   "id": "dodet_a",
+   "url_like": "5MI2496",
+   "old": "Décès déclaré par deux employés de l'asile.",
+   "new": "Décès déclaré par Godebout, 43 ans, employé et domicilié à l'asile, et par Ferdinand Caille, 42 ans, plâtrier, domicilié à Saint-Étienne-du-Rouvray, non parent (relu le 18 décembre 2026)."
+  },
+  {
+   "id": "certain_euphrosine",
+   "url_like": "acaef4b8",
+   "old": "fille de Joseph Certain et de Marie Honorine Saint-Requier.",
+   "new": "fille de Joseph Certain et de Marie Honorine Saint-Requier. Morte à 5 h du matin chez ses parents, rue Royale au Havre (numéro mal lu) ; son père est alors débitant de boissons (maçon en 1836). Déclaré par deux soldats d'un régiment de ligne en garnison au Havre (relu le 18 décembre 2026)."
+  }
+ ]
+}

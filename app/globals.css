@@ -234,6 +234,52 @@ a { color: #1F4FA3; }
 .gen-sib + .chips { margin-top: 8px; }
 .gen-link .gen-card { background: transparent; border-style: dashed; }
 
+/* ---------- métiers ---------- */
+.metiers { position: absolute; inset: 0; overflow-y: auto; }
+.met-body { max-width: 980px; margin: 0 auto; padding: 26px clamp(16px, 4vw, 48px) 90px; }
+.met-head h2 { margin: 0; font: 400 34px/1.1 var(--display); }
+.met-head p { margin: 8px 0 14px; color: var(--mute); max-width: 75ch; }
+.met-filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.met-seg { display: inline-flex; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
+.met-seg button { border: 0; background: none; padding: 6px 12px; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--mute); }
+.met-seg button.on { background: var(--ink); color: #fff; }
+.met-check { font-size: 14px; display: inline-flex; gap: 6px; align-items: center; }
+.met-sec { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-top: 18px; }
+.met-sec h3 { margin: 0 0 6px; font: 400 23px/1.2 var(--display); }
+.met-sec > p { max-width: 75ch; }
+.met-note { color: var(--mute); font-size: 14px; margin: 4px 0 10px; }
+.met-method { margin-top: 18px; }
+.met-bars { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; }
+.met-bar { width: 100%; display: grid; grid-template-columns: minmax(150px, 34%) 1fr 74px; gap: 12px; align-items: center; border: 0; background: none; padding: 6px 8px; border-radius: 9px; text-align: left; }
+button.met-bar:hover, .met-bar.on { background: var(--soft); }
+.met-bar-name { font-weight: 600; font-size: 15px; display: grid; }
+.met-bar-name small { font-weight: 400; color: var(--mute); font-size: 12px; line-height: 1.25; }
+.met-bar-track { height: 14px; background: var(--soft); border-radius: 0 4px 4px 0; overflow: hidden; }
+.met-bar-track i { display: block; height: 100%; background: #2F6DB5; border-radius: 0 4px 4px 0; min-width: 2px; }
+.met-bar-val { display: grid; text-align: right; font-variant-numeric: tabular-nums; }
+.met-bar-val small { color: var(--mute); font-size: 12px; }
+.met-small .met-bar { grid-template-columns: minmax(150px, 34%) 1fr 90px; }
+.met-open { padding: 6px 8px 12px; }
+.met-more { margin-top: 8px; font-size: 14px; }
+.met-table-wrap { overflow-x: auto; }
+.met-table { border-collapse: separate; border-spacing: 2px; width: 100%; min-width: 560px; font-variant-numeric: tabular-nums; }
+.met-table th { font-size: 13px; font-weight: 600; text-align: left; padding: 4px 6px; }
+.met-table thead th { text-align: center; }
+.met-table thead th small { display: block; font-weight: 400; color: var(--mute); font-size: 12px; }
+.met-table td { text-align: center; border-radius: 6px; height: 34px; padding: 0; color: var(--ink); }
+.met-table td span { color: var(--line); }
+.met-table td button { width: 100%; height: 100%; border: 0; background: none; color: inherit; font-weight: 600; font-size: 14px; border-radius: 6px; }
+.met-table td button:hover, .met-table td button.on { outline: 2px solid var(--ink); }
+.met-table td.peu { background: var(--soft); color: var(--mute); }
+.met-branch { display: grid; font-size: 14px; }
+.met-branch span { color: var(--mute); }
+.met-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 8px 0 12px; }
+.met-tile { background: var(--soft); border-radius: 12px; padding: 12px 14px; display: grid; gap: 2px; }
+.met-tile b { font: 400 30px/1 var(--display); }
+.met-tile span { font-size: 14px; color: var(--mute); }
+.met-chip { cursor: default; }
+.met-list { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 6px; }
+
 /* ---------- récits ---------- */
 .recits { position: absolute; inset: 0; display: grid; grid-template-columns: minmax(300px, 420px) 1fr; }
 .recits-list { overflow-y: auto; background: var(--paper); border-right: 1px solid var(--line); padding: 20px; }
@@ -294,7 +340,7 @@ a { color: #1F4FA3; }
 .ciel-intro p { margin: 6px 0 0; font-size: 14px; color: #B6C3D8; }
 
 /* ---------- petits écrans ---------- */
-@media (max-width: 1100px) {
+@media (max-width: 1360px) {
   .top { grid-template-columns: 1fr auto; padding: 10px 14px 0; }
   .brand p { margin-bottom: 8px; }
   .search { grid-column: 1 / -1; grid-row: 2; }

@@ -15,6 +15,7 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
   peuplement de chaque région et les arrivées de peuples estimées (badge « Estimation »).
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
+- **Métiers** : parmi ceux qui travaillaient, la part de chaque secteur (terre, textile, commerce…), son évolution d'un siècle à l'autre, branche par branche, la place des femmes, la transmission de père en fils et les charges (échevin, bailli…). Filtres : côté Carole ou Olivier, hommes ou femmes, ancêtres directs. Classement dans `lib/metiers.js`.
 - **Récits** : les notices d'historien, avec leur fiabilité ; sur grand écran, un premier récit tiré
   au hasard est ouvert à droite, et le bouton « Récit suivant » en tire un autre.
 - **Constellation** : les 165 personnes les plus proches en 3D.
