@@ -346,7 +346,7 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   Joseph Désiré Certain et de Angélique Désirée Dodet, époux décédés » ; décès des grands-parents mentionnés
   (lecture partielle) ; contrat de mariage devant notaire à Conflans-Sainte-Honorine (nom à relire). Rien de plus
   sur sa mère : l'acte confirme seulement qu'elle est morte. La date du 15 juin (et non 19) est confirmée :
-  à corriger sur la fiche de Joseph Henri (pas encore fait).
+  corrigée sur les fiches le 19 décembre 2026.
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
