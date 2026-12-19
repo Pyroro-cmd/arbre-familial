@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-19, Nils : mariage de Joseph Henri Certain et Geneviève Jollivet lu : Paris 1er, acte n° 278 du 15 juin 1895 (la date du 19 est fausse) ; parents « époux décédés », rien de plus sur Angélique Dodet. Correction de la fiche à faire.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain (Paris 1er, 1895) : registre V4E 8036 trouvé, actes 275-294 sans Certain ; recherche arrêtée pour économiser, reprise notée dans `docs/PISTES.md`.
 - 2026-12-18, Nils : Angélique Dodet : table décennale du Havre 1873-1882 et tables des registres semestriels lues (navigateur intégré) : aucune des 14 naissances « Certain » de fin 1877 à 1882 n'a Dodet pour mère ; Marie (1877) reste sa dernière naissance connue. Méthode et liens IIIF dans `docs/PISTES.md` ; mariage de Joseph Henri (1895) pas encore lu.
 - 2026-12-18, Nils : Angélique Dodet croisée avec son mari et ses enfants : deux premières grossesses perdues (1868, 1870) puis deux enfants qui vivent (1871, 1877), déclin social du couple, parents rentiers qui ne la reprennent pas ; schéma compatible avec la paralysie générale, mais banal à l'époque : indice faible. À vérifier : autres naissances après 1877 (table décennale du Havre 1873-1882). Détail dans `docs/PISTES.md`.

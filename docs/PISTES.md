@@ -340,11 +340,13 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   `/iiif/serie_E_etat_civil/havre_le/havre_le/fonds_departemental_n/<période>/AD76_EC_2Miec041x_01_NNNN.jpg/...`
   (1882 ; cotes 4 E 12428 et 4 E 12429). Les naissances « Certain » de 1873-1877 (11) n'ont pas été vérifiées.
   Reste : acte de mariage de Joseph Henri (Paris 1er, 1895), non fait (site des Archives de Paris).
-- Mariage de Joseph Henri (Paris 1er, 1895), recherche interrompue le 19 décembre 2026 (Nils, pour économiser) :
-  registre V4E 8036 (mariages 1er arr., 13 juin-6 juillet 1895, actes 275 à 323, 26 images) + tables alphabétiques
-  (4 images, la lettre C sur l'image 2). Actes 275 à 294 vus (images 1 à 10) : pas de Certain. Accès : Archives de
-  Paris > État civil à partir de 1860 > Actes > filtres Mariages, arrondissement 01, date 15/06/1895. À reprendre
-  par la table (image 2, colonne de gauche) pour avoir le numéro d'acte.
+- Mariage de Joseph Henri (Paris 1er, 1895) **lu le 19 décembre 2026** : registre V4E 8036, **acte n° 278 du
+  15 juin 1895** à 11 h (image 3 sur 26 ; table alphabétique image 2 : « Certain Joseph Henri 278 »). Il est employé
+  de commerce, né au Havre le 15 juillet 1871, domicilié à Paris (rue … 21, lecture incertaine), « fils majeur de
+  Joseph Désiré Certain et de Angélique Désirée Dodet, époux décédés » ; décès des grands-parents mentionnés
+  (lecture partielle) ; contrat de mariage devant notaire à Conflans-Sainte-Honorine (nom à relire). Rien de plus
+  sur sa mère : l'acte confirme seulement qu'elle est morte. La date du 15 juin (et non 19) est confirmée :
+  à corriger sur la fiche de Joseph Henri (pas encore fait).
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
