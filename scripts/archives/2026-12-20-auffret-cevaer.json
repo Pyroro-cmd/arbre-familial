@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "par": "Roman (Claude)",
+  "sources": [
+    {
+      "acte": "Archives du Finistère, Saint-Ségal, mariages 1846, acte n° 4 (3 E 330 18, vue 30)",
+      "lien": "https://recherche.archives.finistere.fr/ark:/72506/1046351.1638606/daoloc/0/30"
+    },
+    {
+      "acte": "Archives du Finistère, Saint-Ségal, naissances 1860, acte n° 36 (3 E 330 10, vue 72)",
+      "lien": "https://recherche.archives.finistere.fr/ark:/72506/1046343.1638550/daoloc/0/72"
+    }
+  ],
+  "nouvelles_fiches": [
+    "auffret_jerome : Jérôme Auffret",
+    "guedes_louise : Louise Guédès",
+    "cevaer_jl : Jean Louis Cévaër",
+    "guillamot_ml : Marie Louise Guillamot",
+    "auffret_charles : Charles Auffret",
+    "auffret_jean1824 : Jean Auffret",
+    "cevaer_jl_fils : Jean Louis Cévaër"
+  ],
+  "fiches_modifiees": [
+    "auffret_p",
+    "cevere_c",
+    "auffret_g"
+  ]
+}

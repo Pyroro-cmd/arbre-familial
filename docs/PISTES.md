@@ -419,3 +419,17 @@ Ce qu'on peut en tirer, sans preuve individuelle :
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
 Rouvray (cote à trouver) ; arrêté préfectoral de placement d'office si c'en était un.
+
+## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
+
+- Archives du Finistère : le navigateur de l'appli passe (contrôle « robot » automatique). Recherche état civil
+  par commune (`REch_commune=Saint-Ségal`), registres par décennie (naissances 3 E 330 10 = 1853-1862, mariages
+  3 E 330 18 = 1843-1852), tables décennales 5 E 272/1/5 et /6. Images en IIP :
+  `/cgi-bin/iipsrv.fcgi?FIF=/data/files/ad29.diffusion/images/medias/collections/E/03E/3E330/3E330_0018/FRAD029_3E330_18_0030.jpg&HEI=1800&CVT=JPG`.
+  Lien d'une vue : `https://recherche.archives.finistere.fr/ark:/72506/<id>/daoloc/0/<vue>`.
+  Attention : les numéros d'actes des tables annuelles et décennales ne suivent pas toujours le registre.
+- Lu : mariage n° 4 du 4 février 1846 (vue 30) et naissance de Gabriel n° 36 du 14 octobre 1860 (vue 72).
+- À faire : décès de Jérôme Auffret (20 janvier 1827) et de Louise Guédès (31 octobre 1834) à Saint-Ségal
+  (registres 1823-1832 et 1833-1842) ; naissance de Catherine Cévaër (Quimerch, 20 avril 1820) et mariage de
+  ses parents ; lien avec Sébastien Cévaër (72 ans en 1846, oncle de la mariée) ; autres enfants de Paul et
+  Catherine (plusieurs Auffret dans la table des naissances 1853-1862 : vérifier les parents).
