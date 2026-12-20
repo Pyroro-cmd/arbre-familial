@@ -356,6 +356,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
   .wheel-tools .tools-toggle, .wheel-tools .tool:nth-child(3) { grid-column: 1 / -1; }
   .wheel-tools.closed { right: auto; }
   .legend { left: 8px; right: 8px; bottom: 8px; }
+  .legend.closed { right: auto; }
   .fiche { top: auto !important; left: 0; width: auto; height: 62%; border-left: 0; border-top: 1px solid var(--line); border-radius: 18px 18px 0 0; box-shadow: 0 -12px 30px rgba(17, 26, 46, 0.18); }
   .map-panel { left: 8px; right: 8px; top: 8px; width: auto; max-height: 40%; }
   .timebar { bottom: 8px; }

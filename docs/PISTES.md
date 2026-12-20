@@ -221,6 +221,14 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   (acte de mariage à chercher à Conflans). Non trouvé : naissance de Jeanne Wibaux (Roubaix, 9 mai 1854) dans les
   vues 184 à 188 du registre ; passer par la table annuelle. Détail : `scripts/archives/2026-12-18-test-lecture.json`
   et `scripts/archives/2026-12-20-test-lecture.json`.
+- Second mariage de Marie Catherine Félicienne Charlet (`fv_charlet0_1`) avec Baptiste Charles Laurent
+  (20 décembre 2026, Roman) : premier mari Pierre Louis Jollivet mort le 5 mai 1824 à Andrésy ; elle est encore
+  « veuve Pierre Louis Jollivet » le 13 février 1832 ; « veuve en premières noces … et en secondes de Baptiste Charles
+  Laurent » à sa mort en 1854. Tables décennales des mariages de Conflans lues (lettre L, aucun Laurent) : 1823-1832
+  (4E 4294, vue 80), 1833-1842 (4E 4493, vue 108), 1843-1852 (4E 4294, vue 143). Le mariage n'est donc pas à
+  Conflans : chercher à Andrésy (tables décennales 1823-1852), puis dans les communes voisines (Maurecourt,
+  Chanteloup, Éragny, Neuville). Tables décennales de Conflans 1802-1902 : 4E 4294 = image 946504/1449184 (mariages
+  1823-1832 vers la vue 80, 1843-1852 à partir de la vue 138).
 - Méthodes qui marchent pour lire les actes :
   - AD76 : visionneuse dans le navigateur (le contrôle « not a bot » passe seul), capture agrandie ; IIIF direct.
   - Archives du Nord (navigateur de l'appli, pas de contrôle) : recherche

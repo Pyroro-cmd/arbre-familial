@@ -293,14 +293,17 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
     // branche sur sa zone, aussi finement que la place le permet.
     if (!showText) {
       const labels = [];
+      const small = S.w < 760; // téléphone : étiquettes plus petites, donc plus nombreuses
+      const [wSplit, wMin, f1, f2, lh] = small ? [96, 54, 13, 11, 40] : [150, 80, 16, 13, 48];
       const wpx = (n) => (n.ext[1] - n.ext[0] + 1) * G.u * s;
       const walk = (n) => {
-        const ks = n.kids.filter((k) => !k.ref && k.ext && wpx(k) >= 150);
-        if (ks.length && n.kids.every((k) => k.ref || wpx(k) >= 150)) ks.forEach(walk);
-        else if (wpx(n) >= 80) labels.push(n);
+        const ks = n.kids.filter((k) => !k.ref && k.ext && wpx(k) >= wSplit);
+        if (ks.length && n.kids.every((k) => k.ref || wpx(k) >= wSplit)) ks.forEach(walk);
+        else if (wpx(n) >= wMin) labels.push(n);
       };
       L.roots.forEach((r) => r.kids.forEach((k) => !k.ref && walk(k)));
       ctx.setTransform(S.dpr, 0, 0, S.dpr, 0, 0);
+      S.branchHits = [];
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       for (const n of labels) {
@@ -311,30 +314,45 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
         const nm = splitName(P[n.id].n);
         const t1 = nm.sur || P[n.id].n;
         const t2 = 'branche de ' + nm.first;
-        ctx.font = `700 16px ${fontFamily}`;
+        ctx.font = `700 ${f1}px ${fontFamily}`;
         const w1 = ctx.measureText(t1).width;
-        ctx.font = `400 13px ${fontFamily}`;
+        ctx.font = `400 ${f2}px ${fontFamily}`;
         const w2 = ctx.measureText(t2).width;
-        const bw = Math.max(w1, w2) + 22;
+        const bw = Math.max(w1, w2) + (small ? 14 : 22);
+        S.branchHits.push({ x: cx - bw / 2, y: cy - lh / 2, w: bw, h: lh, n });
         ctx.beginPath();
-        ctx.roundRect(cx - bw / 2, cy - 24, bw, 48, 10);
+        ctx.roundRect(cx - bw / 2, cy - lh / 2, bw, lh, 10);
         ctx.fillStyle = 'rgba(255,255,255,0.92)';
         ctx.fill();
         ctx.strokeStyle = colorOf(n.id);
         ctx.lineWidth = 3;
         ctx.stroke();
         ctx.fillStyle = '#111A2E';
-        ctx.font = `700 16px ${fontFamily}`;
-        ctx.fillText(t1, cx, cy - 8);
-        ctx.font = `400 13px ${fontFamily}`;
+        ctx.font = `700 ${f1}px ${fontFamily}`;
+        ctx.fillText(t1, cx, cy - lh / 6);
+        ctx.font = `400 ${f2}px ${fontFamily}`;
         ctx.fillStyle = '#3A4459';
-        ctx.fillText(t2, cx, cy + 12);
+        ctx.fillText(t2, cx, cy + lh / 4);
+      }
+      // aide : comment ouvrir une branche
+      if (labels.length) {
+        const t = (S.w < 760 ? 'Touchez' : 'Cliquez sur') + ' un nom de branche pour l’agrandir';
+        ctx.font = `600 13px ${fontFamily}`;
+        const tw = ctx.measureText(t).width + 28;
+        const hx = S.w / 2, hy = S.h - (S.w < 760 ? 78 : 30);
+        ctx.beginPath();
+        ctx.roundRect(hx - tw / 2, hy - 15, tw, 30, 15);
+        ctx.fillStyle = 'rgba(17,26,46,0.78)';
+        ctx.fill();
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillText(t, hx, hy);
       }
       ctx.setTransform(S.dpr, 0, 0, S.dpr, 0, 0);
       ctx.translate(S.w / 2 + S.tx, S.h / 2 + S.ty);
       ctx.scale(s, s);
     }
 
+    if (showText) S.branchHits = [];
     // Repères au bord de l'écran : les parents d'une personne visible, quand ils sont hors champ.
     S.chips = [];
     if (showText) {
@@ -398,12 +416,20 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
     }
   };
 
+  // largeur cachée à gauche par le panneau des réglages ouvert (écrans larges seulement)
+  const panelInset = () => {
+    const S = st.current;
+    const el = wrapRef.current && wrapRef.current.parentElement && wrapRef.current.parentElement.querySelector('.wheel-tools:not(.closed)');
+    if (!el || S.w < 900) return 0;
+    const r = el.getBoundingClientRect(), w = wrapRef.current.getBoundingClientRect();
+    return Math.max(0, Math.min(r.right - w.left + 8, S.w * 0.35));
+  };
   // échelle où tout l'arbre tient à l'écran
   const fitScale = () => {
     const S = st.current;
     const W = (L.maxX - L.minX) * G.u + HW + 40;
     const H = G.bottom - G.top + 90;
-    return Math.min(S.w / W, S.h / H);
+    return Math.min((S.w - panelInset()) / W, S.h / H);
   };
   const center = () => [(-(L.minX + L.maxX) / 2) * G.u, -(G.top + G.bottom) / 2];
 
@@ -415,7 +441,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
     if (f >= 0.8 || branch) {
       const [cx, cy] = center();
       S.s = Math.min(f * 0.97, 1.2);
-      S.tx = cx * S.s;
+      S.tx = cx * S.s + panelInset() / 2;
       S.ty = cy * S.s;
     } else {
       S.s = 1;
@@ -515,7 +541,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
       const S = st.current;
       const [cx, cy] = center();
       const s = Math.min(fitScale() * 0.96, 1.2);
-      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s, tx: cx * s, ty: cy * s }, t0: performance.now(), ms: 700 };
+      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s, tx: cx * s + panelInset() / 2, ty: cy * s }, t0: performance.now(), ms: 700 };
     },
     home: () => {
       const S = st.current;
@@ -540,19 +566,44 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
     has: (id) => L.byId.has(id),
   }), [L, G]); // eslint-disable-line
 
+  // ouvrir une branche (vue globale) : on zoome jusqu'à lire les noms, en gardant la branche
+  // entière à l'écran si elle tient, sinon sa base (la personne et ses parents) en bas de l'écran
+  const zoomBranch = (n) => {
+    const S = st.current;
+    const inset = panelInset();
+    const xa = n.ext[0] * G.u - HW / 2, xb = n.ext[1] * G.u + HW / 2;
+    const ytop = G.rows[Math.min(n.ext[2], G.rows.length - 1)].y - G.rows[Math.min(n.ext[2], G.rows.length - 1)].h / 2;
+    const ybot = G.rows[n.gen].y + G.rows[n.gen].h / 2;
+    const readable = 10 / FS; // noms lisibles (10 px à l'écran)
+    const fitS = Math.min((S.w - inset - 40) / (xb - xa), (S.h - 120) / (ybot - ytop));
+    const s = Math.min(Math.max(fitS, readable), 1.2);
+    const [nx] = pos(n);
+    const cxw = fitS >= readable ? (xa + xb) / 2 : nx;
+    const cyw = fitS >= readable ? (ytop + ybot) / 2 : ybot - (S.h * 0.42) / s;
+    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s, tx: -cxw * s + inset / 2, ty: -cyw * s }, t0: performance.now(), ms: 750 };
+  };
+  // zoom animé autour d'un point de l'écran (double toucher)
+  const zoomAnim = (sx, sy, f) => {
+    const S = st.current;
+    const ns = Math.min(Math.max(S.s * f, Math.min(fitScale() * 0.9, 0.8)), 2.2);
+    const k = ns / S.s;
+    const ox = sx - S.w / 2, oy = sy - S.h / 2;
+    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s: ns, tx: ox - (ox - S.tx) * k, ty: oy - (oy - S.ty) * k }, t0: performance.now(), ms: 350 };
+  };
   // glisser jusqu'à une personne, sans changer le zoom
   const panTo = (n) => {
     const S = st.current;
     const [x, y] = pos(n);
     S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to: { s: S.s, tx: -x * S.s, ty: -y * S.s }, t0: performance.now(), ms: 650 };
   };
-  fnRef.current = { draw, hit, zoomAt, onSelect, setHover, fit, panTo };
+  fnRef.current = { draw, hit, zoomAt, onSelect, setHover, fit, panTo, zoomBranch, zoomAnim };
 
   useEffect(() => {
     const c = canvasRef.current;
     const F = () => fnRef.current;
     const ptrs = new Map();
-    let moved = 0, last = null, pinch = null;
+    let moved = 0, last = null, pinch = null, lastTap = null;
+    const inBox = (p, q) => p[0] >= q.x && p[0] <= q.x + q.w && p[1] >= q.y && p[1] <= q.y + q.h;
     const at = (e) => {
       const r = c.getBoundingClientRect();
       return [e.clientX - r.left, e.clientY - r.top];
@@ -570,7 +621,7 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
     const move = (e) => {
       const p = at(e);
       if (!ptrs.size) {
-        const onChip = (st.current.chips || []).some((q) => p[0] >= q.x && p[0] <= q.x + q.w && p[1] >= q.y && p[1] <= q.y + q.h);
+        const onChip = (st.current.chips || []).some((q) => inBox(p, q)) || (st.current.branchHits || []).some((q) => inBox(p, q));
         const h = onChip ? null : F().hit(p[0], p[1]);
         F().setHover(h ? { n: h, x: p[0], y: p[1] } : null);
         c.style.cursor = h || onChip ? 'pointer' : 'grab';
@@ -603,7 +654,17 @@ const Tree = forwardRef(function Tree({ model, gens, side, branch, colorMode, se
       if (ptrs.size === 0 && moved < 6) {
         const chip = (st.current.chips || []).find((c) => p[0] >= c.x && p[0] <= c.x + c.w && p[1] >= c.y && p[1] <= c.y + c.h);
         if (chip) { F().panTo(chip.n); return; }
+        const bh = (st.current.branchHits || []).find((q) => inBox(p, q));
+        if (bh) { F().zoomBranch(bh.n); lastTap = null; return; }
         const h = F().hit(p[0], p[1]);
+        const now = performance.now();
+        // double toucher sur le fond : on zoome
+        if (!h && lastTap && now - lastTap.t < 330 && Math.hypot(p[0] - lastTap.p[0], p[1] - lastTap.p[1]) < 30) {
+          F().zoomAnim(p[0], p[1], 2);
+          lastTap = null;
+          return;
+        }
+        lastTap = h ? null : { t: now, p };
         F().onSelect(h ? h.id : null);
       }
       c.style.cursor = 'grab';

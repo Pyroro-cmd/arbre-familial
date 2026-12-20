@@ -129,6 +129,14 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   après l'arrêt. Mesuré en glissant sur la roue : de 29 à 57 images par seconde. Les
   géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
   constellation ne redessine plus quand rien ne bouge.
+- Forme Arbre, ergonomie (20 décembre 2026, Roman) : en vue d'ensemble, les étiquettes de branche sont
+  cliquables (`S.branchHits`, `zoomBranch` : zoom animé jusqu'à des noms lisibles, branche entière si elle tient,
+  sinon sa base en bas de l'écran) ; double toucher sur le fond = zoom × 2 animé (`zoomAnim`) ; aide « Touchez un
+  nom de branche… » dessinée en bas ; sur téléphone, étiquettes plus petites et seuils abaissés (96 / 54 px) ;
+  `panelInset()` : le cadrage (« Vue globale », ouverture) évite le panneau des réglages ouvert sur grand écran.
+  Légende « Familles alliées » fermée : compacte sur téléphone. Mesures (local, Playwright) : 60 images/s en glissant
+  et zoomant sur ordinateur ; processeur ×4 plus lent façon téléphone : 57 à 60 images/s, redessin net de la roue
+  5 à 25 ms (75 ms à l'ouverture) ; pas de goulot de dessin à corriger.
 - Pastilles jaunes « à savoir » (personne avec une anecdote `anecdote` ou un récit) : retirées
   de la roue le 9 décembre 2026 ; elles restent dans la vue Arbre (`Tree.js`), et la légende
   ne les mentionne que pour cette vue.
