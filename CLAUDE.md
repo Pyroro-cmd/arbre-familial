@@ -103,7 +103,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   membres illimités).
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
 - Claude in Chrome (Roman, 18 décembre 2026) : extension installée dans le Chrome de Roman ; à utiliser pour
-  les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be).
+  les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be,
+  Mémoire des hommes, Archives des Yvelines après un clic de Roman sur « Continue »).
 - Geneanet (choix de Roman, 10 décembre 2026) : Claude choisit lui-même les photos trouvées
   par la recherche assistée, sans attendre sa validation.
 - Supabase (Roman, 10 décembre 2026) : Claude peut faire les demandes Supabase sans lui
@@ -173,8 +174,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Famille de Dixmude : Westhoek verbeeldt fouillé pour « van Hille », « van Woumen », « Cadock »,
   « Renynghe » et journaux historiques (18 décembre 2026, Chrome de Roman) ; reste à rattacher des maisons
   Cadock et van Renynghe. Détail et méthode dans `docs/PISTES.md`.
-- Étape D (test de lecture) : 4 actes sur 10 faits, 4 justes ; reste 6 (Nord, Yvelines). Étape C :
-  Mémoire des hommes à refaire (injoignable les 18 et 20 décembre, à ouvrir dans un navigateur personnel). Détail dans `docs/PISTES.md`.
+- Étapes C et D faites (20 décembre 2026) : Mémoire des hommes à sa nouvelle adresse ; test de lecture 10 sur 10 justes.
+  Suite du plan (`docs/PLAN-ARCHIVES.md`) : lecture par lots ; méthodes AD76, Nord, Yvelines, Paris dans `docs/PISTES.md`.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée).
 
@@ -191,8 +192,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
-- Doutes de l'arbre : date du mariage de Caroline van Hille (1793 ?), Dillies/Dupret, van Hille cousins, doublon Delebecque, fusions Geneanet,
-  date de décès de Théophile Pennehouat.
+- Doutes de l'arbre : date du mariage de Caroline van Hille (1793 ?), Dillies/Dupret, van Hille cousins, doublon Delebecque
+  (deux hommes distincts dans la base, registres de Roubaix à voir), fusions Geneanet.
+- Conflans : second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent (après 1832), acte à
+  chercher ; naissance de Jeanne Wibaux (Roubaix, 9 mai 1854) pas trouvée, voir la table annuelle.
 - Idées peu coûteuses (13 décembre 2026) : scanner les albums, interroger les anciens à Noël,
   photographier les papiers de famille, faire relire l'arbre, écrire au cousin Eric Lepoutre,
   courriels aux AD76.
@@ -200,6 +203,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-20, Roman : étape C faite dans le Chrome de Roman : Mémoire des hommes a changé d'adresse (`memoiredeshommes.defense.gouv.fr`) ; fiches « mort pour la France » reliées pour Théophile Pennehouat (12 avril 1915 confirmé) et Dominique van Hille (17 avril 1957, commando de Montfort) ; Philippe Bouchard n'est pas mort pour la France ; lien Mémoire des hommes de la fiche du site corrigé (`components/Fiche.js`). Étape D terminée : 10 actes sur 10 justes (6 de plus, Roubaix et Conflans, Archives des Yvelines ouvertes par Roman) ; nouveau : second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent. Méthodes AD59 et Yvelines dans `docs/PISTES.md`. Traces : `scripts/archives/2026-12-20-memoire-des-hommes.sql`, `scripts/archives/2026-12-20-test-lecture.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-20, Roman : liens directs posés vers les Archives de Paris pour 7 éléments « Archives et faits » (mariage Certain-Dodet, Paris 17e, 1867, acte 532 = V4E 2049 vue 13 ; fiche reconstituée de la naissance d'Angélique Dodet, 1847 = V3E/N 749 vue 67), méthode notée dans `docs/PISTES.md` ; moissonneuse vérifiée (781 personnes passées sur 2 919, 0 erreur, 448 personnes avec au moins une image) ; table `corrections` vide ; Mémoire des hommes toujours injoignable ; doublon Delebecque : deux hommes distincts dans la base, rien à trancher sans les registres de Roubaix. Trace : `scripts/archives/2026-12-20-lien-mariage-1867.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-19, Nils : fiches de Joseph Henri Certain et Geneviève Jollivet corrigées : mariage le 15 juin 1895 à Paris 1er (acte n° 278, lu sur l'image), et non le 19 ; base et copie de secours à jour, aucun lien cassé. Trace : `scripts/archives/2026-12-19-mariage-certain-jollivet.*`.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain et Geneviève Jollivet lu : Paris 1er, acte n° 278 du 15 juin 1895 (la date du 19 est fausse) ; parents « époux décédés », rien de plus sur Angélique Dodet. Correction de la fiche à faire.
@@ -209,4 +213,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-18, Nils : Angélique Dodet à Saint-Yon, croisement du rapport médical Cortyl (1882-1886, Gallica) et de l'article de Carbonel (*Clio*, 2010) : médecin en chef le Dr Cortyl ; entrée entre fin 1877 et 1883 ; mort à 35 ans rare (7 sur 113 en 1883) ; février 1883, 15 décès (2e mois le plus meurtrier de l'année après mai, et le pire février de 1882-1886), sans épidémie signalée ; profil conforme aux internées du Havre ; diagnostic inconnu, registre d'entrées de l'asile à trouver. Détail dans `docs/PISTES.md`, rien ajouté aux fiches.
 - 2026-12-18, Nils : imprimé « Mémoire de Suzanne-Angélique Acher, veuve Certain » (1789-1790) : Louis Certain, fermier du Gal à Étainhus (bail de 1784), mort avant novembre 1789, procès contre son seigneur Gueroux de Touville ; lien avec nos Certain du Havre possible (même génération que Jean-Baptiste François, né en 1743) mais non prouvé ; rien ajouté aux fiches, recherches à faire notées dans `docs/PISTES.md`.
 - 2026-12-18, Roman : Gérard van Hille : la vidéo YouTube envoyée par Roman (« PIERRE GUILLAUMAT », chaîne gusgonz2007) est le film de 1977 de la Cinémathèque de Bretagne ; transcription = voix du narrateur seulement, pas d'interview ni de nom de commandant. À regarder pour voir si Gérard apparaît à l'image ; l'interview reste à trouver (piste : télé du 24 janvier 1982). Noté dans `docs/recits/gerard-van-hille-pierre-guillaumat.md`.
-- 2026-12-18, Roman : Gérard van Hille : Roman signale un documentaire où Gérard est interviewé sur le « Pierre Guillaumat ». Pas retrouvé en ligne ; trois candidats notés dans `docs/recits/gerard-van-hille-pierre-guillaumat.md` : émission télé du 24 janvier 1982 qui montre longuement le navire (Le Télégramme du 2 février 1982), Radiovision CNDP 1981 « Un pétrolier géant : le Pierre Guillaumat » (RV 258), film de 1977 de la Cinémathèque de Bretagne (n° 4529). Question posée à Roman : titre, chaîne, année.

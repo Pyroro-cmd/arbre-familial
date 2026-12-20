@@ -194,20 +194,46 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   essais). À refaire : Philippe Bouchard (1865-1915, lien actuel = accueil de la base, pas sa fiche),
   Théophile Pennehouat (mort le 12 avril 1915, pas de fiche « mort pour la France » reliée), Dominique
   van Hille (1957, base des morts en Afrique du Nord). La salle virtuelle des Côtes-d'Armor ne répondait
-  pas non plus. **20 décembre 2026 (Roman)** : toujours injoignable (navigateur cloud : « upstream connect
-  error » ; navigateur intégré : certificat refusé). À faire par Roman ou Nils dans leur propre navigateur,
-  ou par Claude dans le Chrome de Roman quand l'extension est branchée à la discussion.
+  pas non plus. **Fait le 20 décembre 2026 (Roman, Chrome)** : le site a changé d'adresse,
+  `https://www.memoiredeshommes.defense.gouv.fr` (sans « sga » ; l'ancienne adresse a un certificat refusé partout).
+  Fiche d'un soldat : `…/fr/ark:/40699/<identifiant>`. Recherche dans toutes les bases nominatives :
+  `/recherche-globale/rechercher-dans-les-bases-nominatives` (champ Nom). Le Grand Mémorial
+  (`donnees.culture.gouv.fr/?nom=…&prenoms=…`) reprend la base 14-18 et donne le lien de la fiche.
+  Résultats : Théophile Pennehouat a sa fiche (sergent au 94e RI, mort le 12 avril 1915 à La Harazée,
+  Vienne-le-Château ; la fiche confirme le 12 ; le registre matricule dit « constaté le 14 »). Dominique van Hille
+  a sa fiche (second maître fusilier, commando de Montfort, mort le 17 avril 1957 à Nemours, « opération de
+  maintien de l'ordre », décès transcrit à Remouillé). Philippe Bouchard n'est pas mort pour la France (aucun
+  Philippe parmi les 269 Bouchard de la base 14-18). Liens posés sur les fiches ; lien « Mémoire des hommes »
+  de la fiche du site (morts de 1914 à 1921) mis à la nouvelle adresse. Trace :
+  `scripts/archives/2026-12-20-memoire-des-hommes.sql`.
 - Doublon possible de Pierre Delebecque (20 décembre 2026) : dans la base, ce sont deux hommes distincts
   (`fv_delebecque1613`, 1613-1693, fils de Pierre I, marié à Philippine Delespaul ; `fv_delebecque1616_1`,
   1616-avant 1674, fils de Pierre dit le Jeune, marié à Marie Delespaul). Rien en ligne pour trancher ;
   seuls les registres de Roubaix (AD59) le peuvent. Rien changé.
-- Étape D, test de lecture : 4 actes sur 10 relus à l'aveugle puis comparés (AD76) : 4 justes.
-  Erreurs trouvées dans les fiches et corrigées : mère d'Angélique Dodet « Faucheron » (pas « Fauchier ») ;
-  second déclarant de son décès plâtrier, pas employé de l'asile. Ajouts : décès d'Euphrosine Alexandrine
-  Certain (heure, rue Royale, père débitant de boissons en 1843). Détail :
-  `scripts/archives/2026-12-18-test-lecture.json`. Reste 6 actes (prendre des actes de Roubaix, Tourcoing,
-  Conflans, pas seulement Le Havre). Méthode qui marche : visionneuse AD76 dans le navigateur (le contrôle
-  « not a bot » passe seul), puis capture agrandie de la zone de l'acte ; image IIIF directe quand elle existe.
+- Étape D, test de lecture : **10 actes sur 10 justes** (objectif 9 sur 10). Le 18 décembre (AD76) : 4 justes ;
+  erreurs trouvées dans les fiches et corrigées : mère d'Angélique Dodet « Faucheron » (pas « Fauchier ») ;
+  second déclarant de son décès plâtrier, pas employé de l'asile ; ajouts pour Euphrosine Alexandrine Certain.
+  Le 20 décembre (Roman) : 6 de plus, tous justes : naissances de Pierre-François Lepoutre (Roubaix 1851) et de
+  Bonami Wibaux (Roubaix 1824), naissance de Marcelin Désiré Jollivet (Conflans 1832), décès de Louis Marcellin
+  Jollivet (1862), de Marie Opportune Cochon (1868) et de Marie Catherine Félicienne Charlet (1854). Seuls
+  écarts : ordre ou variante de prénoms (Pauline Justine Parent, Félicité « Joseph » Florin, Martin Pierre Louis
+  Cochon). Nouveau : Marie Catherine Félicienne Charlet s'est remariée avec Baptiste Charles Laurent, après 1832
+  (acte de mariage à chercher à Conflans). Non trouvé : naissance de Jeanne Wibaux (Roubaix, 9 mai 1854) dans les
+  vues 184 à 188 du registre ; passer par la table annuelle. Détail : `scripts/archives/2026-12-18-test-lecture.json`
+  et `scripts/archives/2026-12-20-test-lecture.json`.
+- Méthodes qui marchent pour lire les actes :
+  - AD76 : visionneuse dans le navigateur (le contrôle « not a bot » passe seul), capture agrandie ; IIIF direct.
+  - Archives du Nord (navigateur de l'appli, pas de contrôle) : recherche
+    `/search/results?formUuid=dc4e871d-0b62-41fb-9921-5ded573781b8&sort=date_asc&mode=list&facet_media=image&0-controlledAccessGeographicName%5B%5D=ROUBAIX&2-date=1851`
+    (lire les liens `/ark:/33518/<registre>`) ; premier média dans la page du registre ; la liste des médias se
+    lit par fenêtres de 15 avec `/visualizer/api?arkName=<registre>&uuid=<média>` (positions dans `media`) ;
+    image entière `/images/<média>.jpg` ; lien d'une vue `/ark:/33518/<registre>/<média>`. Pour lire, agrandir
+    l'image dans la page (largeur 2 100 px) puis faire une capture. Environ 2 à 4 actes par vue, nom en marge.
+  - Archives des Yvelines : contrôle « anti-scraping » à passer par Roman dans son Chrome (un clic sur
+    « Continue ») ; puis même système que les Archives de Paris (Arkothèque) : bouton image `data-visionneuse`,
+    image IIIF `/_recherche-images/show/<id>/image/<idArkoFile>/<n>/full/full/0/default.jpg`, zone agrandie avec
+    `pct:x,y,l,h`. Conflans : un registre par période (naissances, mariages, décès de chaque année à la suite) ;
+    4E 685 (1827-1833) = 946508/1449188, puis +1 par cote (4E 689 = 946512/1449192, 4E 690 = 946513, 4E 691 = 946514).
 
 ## Famille de Dixmude (18 décembre 2026, Roman)
 

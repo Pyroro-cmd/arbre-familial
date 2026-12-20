@@ -1,0 +1,96 @@
+{
+ "_info": "Roman, 20 décembre 2026 : étape D, 6 actes de plus relus à l'aveugle puis comparés aux fiches (Archives du Nord dans le navigateur de l'appli, Archives des Yvelines dans le Chrome de Roman). Total 10 sur 10 justes.",
+ "resultats": [
+  {
+   "acte": "Naissance de Pierre-François Lepoutre, Roubaix, 31 mars 1851, acte 399",
+   "resultat": "juste ; l'acte écrit Pauline Justine Parent (fiche : Justine Pauline)"
+  },
+  {
+   "acte": "Naissance de Bonami Désiré Joseph Wibaux, Roubaix, 3 mai 1824, acte 255",
+   "resultat": "juste ; l'acte écrit Félicité Joseph Florin (fiche : Félicité Hyacinthe) et Hippolyte Désiré Joseph pour le père"
+  },
+  {
+   "acte": "Naissance de Marcelin Désiré Jollivet, Conflans, 13 février 1832, acte 7",
+   "resultat": "juste"
+  },
+  {
+   "acte": "Décès de Louis Marcellin Jollivet, Conflans, 30 juin 1862, acte 15",
+   "resultat": "juste"
+  },
+  {
+   "acte": "Décès de Marie Opportune Cochon, Conflans, 19 juillet 1868, acte 26",
+   "resultat": "juste ; père écrit Martin Pierre Louis Cochon"
+  },
+  {
+   "acte": "Décès de Marie Catherine Félicienne Charlet, Conflans, 31 octobre 1854, acte 44",
+   "resultat": "juste ; nouveau : second mari Baptiste Charles Laurent"
+  }
+ ],
+ "non_trouve": "Naissance de Jeanne Wibaux (Roubaix, 9 mai 1854, registre ROUBAIX / N [1854-1856], ark bkdtgph40m5c) : pas vue dans les vues 184 à 188 (actes 634 à 657, dates mal lisibles) ; chercher d'abord dans la table annuelle de 1854.",
+ "elements_ajoutes": [
+  {
+   "id": "pf1851",
+   "k": "document",
+   "s": "Archives du Nord, Roubaix, naissances 1851, acte n° 399 (5 Mi 047 R 024, vue 842)",
+   "t": "Acte de naissance du 31 mars 1851 à 15 h : né la veille au soir, rue de la Fosse-aux-Chênes à Roubaix, fils de François Benjamin Adolphe Joseph Lepoutre, 39 ans, fabricant, et de Pauline Justine Parent (prénoms dans cet ordre), 36 ans, fabricante. Prénoms donnés : Pierre-François-Joseph. Témoins : Adrien Dazin, employé au bureau de la manufacture, et Auguste Alexandre Jourdeuil, 25 ans, employé de la mairie. Le père signe « Lepoutre Parent » (relu le 20 décembre 2026).",
+   "u": "https://archivesdepartementales.lenord.fr/ark:/33518/lpfgtw07qjsc/53e5cfec-383b-47ce-875e-f662ccb7f5a6",
+   "conf": 95
+  },
+  {
+   "id": "wibaux_b",
+   "k": "document",
+   "s": "Archives du Nord, Roubaix, naissances 1824, acte n° 255 (5 Mi 047 R 017, vue 87)",
+   "t": "Acte de naissance du 3 mai 1824 à 15 h : né le même jour à 8 h du matin, fils de Hippolyte Désiré Joseph Wibaux, 37 ans, fabricant, né et domicilié à Roubaix, et de « Félicité Joseph Florin », son épouse (la fiche la nomme Félicité Hyacinthe). Témoins : Constant Duvergé, 30 ans, marchand, et Jean-Baptiste Joseph Leconte, 46 ans, agent de police (relu le 20 décembre 2026).",
+   "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dzxgkn60pjtm/f4f1784d-e961-4b08-97b5-8e9f10f0cda0",
+   "conf": 95
+  },
+  {
+   "id": "jollivet_d",
+   "k": "document",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, naissances 1832, acte n° 7 (4E 685, vue 285)",
+   "t": "Acte de naissance du 13 février 1832 à 13 h : né la veille à 23 h chez sa grand-mère, veuve de Pierre Louis Jollivet, à la Fin d'Oise ; fils de Louis Marcelin Jollivet, 27 ans, compagnon d'arches au pont de Pontoise, et de Marie Opportune Cochon, 30 ans. Témoins : Louis Vincent Jollivet, 40 ans, aubergiste, cousin, et un Charlet, 43 ans, oncle. Le père signe (relu le 20 décembre 2026).",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284/full/full/0/default.jpg",
+   "conf": 95
+  },
+  {
+   "id": "jollivet_d",
+   "k": "fait",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès de ses parents (1862, acte 15 ; 1868, acte 26)",
+   "t": "En 1862 et en 1868, il est marchand fruitier à Paris, rue Fontaine-Molière n° 41 ; il déclare la mort de son père puis de sa mère avec son frère Louis Félix Amand.",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+   "conf": 90
+  },
+  {
+   "id": "jollivet_lm",
+   "k": "document",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1862, acte n° 15 (4E 690, vue 150)",
+   "t": "Acte de décès du 30 juin 1862 : « Marcellin Louis Jollivet », propriétaire, 57 ans et 3 mois, né à Conflans, mort la veille à 14 h en son domicile, quartier du Cahart ; fils de Pierre Louis Jollivet et de Marie Catherine Charlet, décédés ; laisse pour veuve Marie Opportune Cochon, 60 ans, rentière. Témoins : ses fils Désiré Marcellin, 30 ans, marchand fruitier à Paris, et Louis Félix Amand, 27 ans, limonadier à Conflans (relu le 20 décembre 2026).",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+   "conf": 95
+  },
+  {
+   "id": "cochon_mo",
+   "k": "document",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1868, acte n° 26 (4E 691, vue 164)",
+   "t": "Acte de décès du 19 juillet 1868 : rentière, 66 ans et 2 mois, née à Conflans, morte le jour même à midi et demi en son domicile, quartier du Cahart ; fille de « Martin Pierre Louis » Cochon et de Cécile Geneviève Flot, décédés ; veuve de Marcelin Louis Jollivet. Témoins : ses fils Marcelin Désiré, 36 ans, fruitier à Paris, rue Molière n° 41, et Louis Félix Amand, 32 ans, cafetier à Conflans (relu le 20 décembre 2026).",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946514/image/1449194/163/full/full/0/default.jpg",
+   "conf": 95
+  },
+  {
+   "id": "fv_charlet0_1",
+   "k": "document",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1854, acte n° 44 (4E 689, vue 56)",
+   "t": "Acte de décès du 31 octobre 1854 : rentière, 77 ans, née à Conflans, morte le jour même à 13 h en son domicile, quartier de la Fin d'Oise ; « veuve en premières noces de Pierre Louis Jollivet et en secondes de Baptiste Charles Laurent ». Témoins : son fils Louis Marcelin Jollivet, 49 ans, marchand de vin, et Pierre Louis Charlet (relu le 20 décembre 2026).",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg",
+   "conf": 95
+  },
+  {
+   "id": "fv_charlet0_1",
+   "k": "fait",
+   "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1854, acte n° 44",
+   "t": "Second mariage, inconnu de l'arbre : après la mort de Pierre Louis Jollivet, elle a épousé Baptiste Charles Laurent, mort avant 1854. Encore « veuve Pierre Louis Jollivet » en février 1832 : ce mariage est donc postérieur. Acte de mariage à chercher.",
+   "u": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg",
+   "conf": 90
+  }
+ ]
+}

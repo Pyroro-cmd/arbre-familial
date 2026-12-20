@@ -395,7 +395,7 @@ function archiveLinks(p) {
     ['FamilySearch : actes numérisés', `https://www.familysearch.org/search/record/results?q.givenName=${e(prenom)}&q.surname=${e(nom)}`],
   ];
   const d = firstYear(p.d), b = firstYear(p.b);
-  if (d && d >= 1914 && d <= 1921) out.push(['Mémoire des hommes : morts pour la France', 'https://www.memoiredeshommes.sga.defense.gouv.fr/fr/arkotheque/client/mdh/base_morts_pour_la_france_premiere_guerre/']);
+  if (d && d >= 1914 && d <= 1921) out.push(['Mémoire des hommes : morts pour la France', 'https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/premiere-guerre-mondiale/morts-pour-la-france-de-la-premiere-guerre-mondiale/faire-une-recherche']);
   if (/Belgique|Dixmude|Diksmuide|Poperinge|Ypres|Ieper|Furnes|Bruges|Courtrai|Gand|Beerst|Ichtegem|Aartrijke|Zedelgem/i.test((p.b || '') + (p.d || ''))) out.push(['Archives de l\'État en Belgique', 'https://search.arch.be/']);
   if (b && b >= 1800) out.push(['Base Léonore : Légion d\'honneur', 'https://www.leonore.archives-nationales.culture.gouv.fr/']);
   // recherche d'images, seulement pour les personnes décédées
