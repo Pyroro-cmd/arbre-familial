@@ -104,7 +104,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
 - Claude in Chrome (Roman, 18 décembre 2026) : extension installée dans le Chrome de Roman ; à utiliser pour
   les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be,
-  Mémoire des hommes, Archives des Yvelines après un clic de Roman sur « Continue »).
+  Mémoire des hommes, Archives des Yvelines après un clic de Roman sur « Continue », Archives de l'Oise dont Roman a
+  accepté les conditions de réutilisation le 20 décembre 2026).
 - Geneanet (choix de Roman, 10 décembre 2026) : Claude choisit lui-même les photos trouvées
   par la recherche assistée, sans attendre sa validation.
 - Supabase (Roman, 10 décembre 2026) : Claude peut faire les demandes Supabase sans lui
@@ -196,8 +197,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Doutes de l'arbre : date du mariage de Caroline van Hille (1793 ?), Dillies/Dupret, van Hille cousins, doublon Delebecque
   (deux hommes distincts dans la base, registres de Roubaix à voir), fusions Geneanet.
 - Second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent (mort à Conflans le 20 novembre 1851,
-  né à Nogent-les-Vierges, Oise) : entre 1832 et 1851, ni à Conflans ni à Andrésy ; chercher à Nogent-sur-Oise, puis
-  table d'arrondissement de Versailles. Naissance de Jeanne Wibaux trouvée (20 décembre 2026).
+  né à Nogent-les-Vierges, Oise) : entre 1832 et 1851, ni à Conflans, ni à Andrésy, ni à Nogent (tables lues) ;
+  reste la table d'arrondissement de Versailles, les communes voisines, Paris. Naissance de Jeanne Wibaux trouvée (20 décembre 2026).
 - Idées peu coûteuses (13 décembre 2026) : scanner les albums, interroger les anciens à Noël,
   photographier les papiers de famille, faire relire l'arbre, écrire au cousin Eric Lepoutre,
   courriels aux AD76.
@@ -205,6 +206,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-20, Roman : mariage Laurent-Charlet absent de Nogent-les-Vierges (Archives de l'Oise, table décennale 2MITD/A82, mariages 1833-1852, lettre L : aucun Baptiste Charles Laurent) ; site de l'Oise ouvert dans le Chrome de Roman (il a accepté les conditions de réutilisation). Pistes restantes notées dans `docs/PISTES.md`.
 - 2026-12-20, Roman : documentaire de Gérard : Claude peut le lire si on lui donne le fichier vidéo (envoi dans la discussion ou dossier partagé de l'ordinateur) : transcription du son testée dans l'espace de travail (faster-whisper, modèle « small ») et images extraites avec ffmpeg. Fichier à demander à la personne de la famille qui a fait la vidéo ou à Instant V.
 - 2026-12-20, Roman : Gérard van Hille : « Palo » est le surnom de Gérard ; dans le documentaire « Palo_saison1 », il est interviewé et nommé capitaine (confirmé par Roman). Métier de capitaine désormais prouvé ; le lien avec le « Pierre Guillaumat » reste à confirmer (le navire est-il nommé ?). Récit proposé mis à jour dans `docs/recits/gerard-van-hille-pierre-guillaumat.md` ; rien sur la fiche ni sur le site sans l'accord de Nils.
 - 2026-12-20, Roman : naissance de Jeanne Théodosie Florentine Wibaux trouvée (Roubaix, acte n° 615 du 10 mai 1854, née le 9 rue de la Fosse-aux-Chênes ; table annuelle illisible, acte repéré par les noms en marge) ; témoin son oncle Théodore Louis Joseph Wibaux, professeur à l'institution de Marcq-en-Barœul (ajouté à sa fiche). Trace : `scripts/archives/2026-12-20-naissance-jeanne-wibaux.*`. 2 919 personnes, aucun lien cassé.
@@ -214,4 +216,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-20, Roman : étape C faite dans le Chrome de Roman : Mémoire des hommes a changé d'adresse (`memoiredeshommes.defense.gouv.fr`) ; fiches « mort pour la France » reliées pour Théophile Pennehouat (12 avril 1915 confirmé) et Dominique van Hille (17 avril 1957, commando de Montfort) ; Philippe Bouchard n'est pas mort pour la France ; lien Mémoire des hommes de la fiche du site corrigé (`components/Fiche.js`). Étape D terminée : 10 actes sur 10 justes (6 de plus, Roubaix et Conflans, Archives des Yvelines ouvertes par Roman) ; nouveau : second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent. Méthodes AD59 et Yvelines dans `docs/PISTES.md`. Traces : `scripts/archives/2026-12-20-memoire-des-hommes.sql`, `scripts/archives/2026-12-20-test-lecture.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-20, Roman : liens directs posés vers les Archives de Paris pour 7 éléments « Archives et faits » (mariage Certain-Dodet, Paris 17e, 1867, acte 532 = V4E 2049 vue 13 ; fiche reconstituée de la naissance d'Angélique Dodet, 1847 = V3E/N 749 vue 67), méthode notée dans `docs/PISTES.md` ; moissonneuse vérifiée (781 personnes passées sur 2 919, 0 erreur, 448 personnes avec au moins une image) ; table `corrections` vide ; Mémoire des hommes toujours injoignable ; doublon Delebecque : deux hommes distincts dans la base, rien à trancher sans les registres de Roubaix. Trace : `scripts/archives/2026-12-20-lien-mariage-1867.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-19, Nils : fiches de Joseph Henri Certain et Geneviève Jollivet corrigées : mariage le 15 juin 1895 à Paris 1er (acte n° 278, lu sur l'image), et non le 19 ; base et copie de secours à jour, aucun lien cassé. Trace : `scripts/archives/2026-12-19-mariage-certain-jollivet.*`.
-- 2026-12-19, Nils : mariage de Joseph Henri Certain et Geneviève Jollivet lu : Paris 1er, acte n° 278 du 15 juin 1895 (la date du 19 est fausse) ; parents « époux décédés », rien de plus sur Angélique Dodet. Correction de la fiche à faire.

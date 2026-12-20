@@ -235,9 +235,14 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   Charles Laurent, rentier, 58 ans, né à Nogent-les-Vierges (aujourd'hui Nogent-sur-Oise, arrondissement de
   Clermont, Oise), mort quartier de la Fin d'Oise, époux de Marie Catherine Félicienne Charlet ; témoins Pierre
   Louis Charlet et Louis Marcelin Jollivet. Ajouté à la fiche (trace `scripts/archives/2026-12-20-deces-laurent-1851.*`).
-  Mariage entre 1832 et 1851, toujours introuvable. Pistes : Nogent-sur-Oise (Archives de l'Oise), table
-  d'arrondissement de Versailles 1843-1852 (4E 4629, 115 communes), communes voisines (Maurecourt, Chanteloup,
-  Éragny, Neuville), Paris (état civil reconstitué). Registre de Conflans 4E 688 : naissances, mariages puis décès de
+  Mariage entre 1832 et 1851, toujours introuvable. Pas à Nogent-les-Vierges non plus (20 décembre 2026, Chrome de
+  Roman, Archives de l'Oise) : table décennale 2MITD/A82 (1803-1902 ; visionneuse
+  `ressources.archives.oise.fr/v2/ad60/visualiseur/registre.html?id=600001047`), mariages 1833-1842 en images 54-58
+  (les deux époux y sont classés, lettre L image 57 : seule une mariée, Adèle Appoline Laurent, avec Chartier-Durancy,
+  1834), mariages 1843-1852 en image 75 (lettre L : Lantez, Larisse puis Lefèvre). Le site de l'Oise demande d'accepter
+  ses conditions de réutilisation (accord de Roman le 20 décembre 2026) et refuse le navigateur de l'appli (Cloudflare).
+  Pistes restantes : table d'arrondissement de Versailles 1843-1852 (4E 4629, 115 communes), communes voisines
+  (Maurecourt, Chanteloup, Éragny, Neuville), Paris (état civil reconstitué), contrat de mariage chez un notaire de Conflans. Registre de Conflans 4E 688 : naissances, mariages puis décès de
   chaque année à la suite (décès 1851 = vues 172-182, table en vue 182 ; 1852 finit en vue 221 ; décès 1853 jusqu'à 257).
 - Naissance de Jeanne Wibaux (Roubaix, 9 mai 1854) : TROUVÉE le 20 décembre 2026 (Roman), acte n° 615 du 10 mai,
   registre ROUBAIX / N [1854-1856], 5 Mi 047 R 026, `/ark:/33518/bkdtgph40m5c`, vue 179 (née rue de la Fosse-aux-Chênes ;
