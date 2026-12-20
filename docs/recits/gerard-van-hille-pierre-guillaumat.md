@@ -11,11 +11,17 @@ Dossier préparé le 18 décembre 2026 (Roman, avec Claude) pour écrire un réc
 - Époux de Bernadette van Hille, sa cousine germaine (leurs pères Noël et André sont frères).
   Tous deux descendent aussi du député Pierre-François Lepoutre (six générations).
 - Surnom : **« Palo »** (confirmé par Roman le 20 décembre 2026).
-- **Capitaine** : prouvé par le documentaire retrouvé par Roman (vidéo « Palo_saison1 », voir
-  plus bas) : Gérard y est interviewé et nommé capitaine, en uniforme d'officier (confirmé par
-  Roman le 20 décembre 2026).
-- Ce qui reste à prouver : le lien avec le « Pierre Guillaumat » (le documentaire nomme-t-il le
-  navire ?), les dates de commandement et la carrière.
+- **Commandant du « Pierre Guillaumat »** : prouvé par le documentaire « Palo_saison1 »
+  (fichier envoyé par Roman le 20 décembre 2026, lu par Claude : son transcrit, images
+  regardées). Le film s'ouvre sur le titre « Profession : commandant de pétrolier géant » ;
+  le journaliste dit à l'homme interviewé « Vous êtes le commandant du plus gros pétrolier du
+  monde », et le commentaire nomme le navire : « Pierre Guillaumat, le plus gros pétrolier du
+  monde » (vers 1 min). Le nom du commandant n'est ni dit ni écrit dans le film :
+  l'identification de Gérard vient de la famille (Roman, 20 décembre 2026 ; « Palo » est son
+  surnom, d'où le titre de la vidéo).
+- Date du film : non donnée. Le navire y est « le plus gros pétrolier du monde », donc avant
+  l'allongement du « Seawise Giant » (achevé en 1981) : vers 1978-1981. Gérard a alors 50 ans
+  environ.
 
 ## 2. Ce qui est sûr sur le navire
 
@@ -93,6 +99,31 @@ de navire. Claude ne peut ni lire la vidéo (bloquée pour son navigateur) ni en
 le nom du navire, les dates et le générique (titre, chaîne, année d'origine). Question : qui a
 mis la vidéo en ligne et que veut dire « Palo » ?
 
+**Contenu du documentaire** (9 min 35 ; transcription automatique, quelques mots incertains) :
+- 0:00-0:40 : passerelle, ordres au commandant ; titre « Profession : commandant de pétrolier
+  géant » ; interview de Gérard en chemise d'officier à galons, devant une boiserie.
+- Gérard : à la question « curiosité ou outil de travail ? », il répond qu'il ne faut pas
+  mélanger la réalité et la fiction : « on est sur un outil de travail ».
+- Commentaire : 414,22 m de long, 63 m de large ; construit à Saint-Nazaire, propriété de la
+  Compagnie nationale de navigation, couleurs d'Elf ; 556 000 tonnes de pétrole ; **12 officiers
+  et 26 hommes d'équipage, des Bretons pour la plupart, des Côtes-du-Nord, entre Paimpol et
+  Plougrescant**.
+- Trajet : toujours Antifer - golfe Persique par le cap de Bonne-Espérance. Gérard : on ne
+  s'habitue pas à ne jamais voir la terre (« Ah non, on ne s'y fait pas ») ; il aime les longs
+  voyages, mais préférerait des eaux où l'on voit le paysage.
+- Description de la route, très probablement par Gérard : les Casquets au nord de Cherbourg,
+  Ouessant et le cap Finisterre au large, les Canaries, Dakar aux jumelles, le Cap, les
+  Comores, le détroit d'Ormuz, puis le golfe Persique où l'on ne voit que du sable et les
+  torchères.
+- Machine : deux groupes turbo-réducteurs, deux hélices, 16 nœuds (12 avec une seule turbine) ;
+  le chef mécanicien est interviewé (nom mal compris par la transcription : « Jean Reverstance » ?) ;
+  machine sur 11 étages, jusqu'à 70 °C dans le golfe Persique ; seul le poste du commandant est
+  climatisé ; surveillance des alarmes ; PC cargaison.
+- Plan extérieur vers 1 min 20 : la poupe porte deux mots (6 et 10 lettres) et une ligne en
+  dessous, illisibles mais compatibles avec « PIERRE GUILLAUMAT / LE HAVRE » ; deux cheminées.
+- La transcription complète et trois images (portrait de Gérard, navire, passerelle) ont été
+  envoyées à Roman, pas mises dans le dépôt public (film d'un tiers).
+
 ## 5. Où chercher la preuve (du plus simple au plus long)
 
 1. **Papiers de famille** : livret professionnel maritime, brevet de capitaine au long cours,
@@ -118,29 +149,34 @@ Déjà cherché sans résultat (12 et 18 décembre 2026) : aukevisser.nl, marine
 wormsetcie.com, afcan.org, rapport IFMER, recherches web « Van Hille » + « Pierre Guillaumat ».
 Gallica bloque les recherches automatiques : à faire à la main.
 
-## 6. Proposition de récit (version prudente, à relire avec Nils)
+## 6. Récit proposé (version du 20 décembre 2026, à relire avec Nils)
 
-> **Le capitaine du plus grand navire du monde**
+> **Palo, commandant du plus gros pétrolier du monde**
 >
 > Gérard Émile van Hille naît à Tourcoing le 19 septembre 1928, fils d'André Paul van Hille et
 > de Jeanne Leman. Son grand-père William était le dernier de la lignée né à Dixmude, en
-> Flandre ; son oncle Noël est agriculteur. Gérard, que la famille surnomme « Palo », choisit
-> la mer : il devient capitaine de la marine marchande. Un documentaire de l'époque le montre,
-> en uniforme d'officier, interviewé comme capitaine.
+> Flandre. Gérard, que la famille surnomme « Palo », choisit la mer.
 >
-> En 1977 sort des Chantiers de l'Atlantique, à Saint-Nazaire, un navire hors du commun : le
-> pétrolier « Pierre Guillaumat », 414 mètres de long, plus de 555 000 tonnes de pétrole dans
-> ses cuves. C'est alors l'un des plus grands navires jamais construits. Comme ses jumeaux, il fait la navette entre
-> le golfe Persique et l'Europe par le cap de Bonne-Espérance, et ne peut accoster que dans
-> quelques ports, comme Antifer près du Havre.
+> À la fin des années 1970, il commande le « Pierre Guillaumat », sorti en 1977 des Chantiers de
+> l'Atlantique à Saint-Nazaire : 414 mètres de long, 63 de large, plus de 550 000 tonnes de
+> pétrole. C'est alors le plus gros pétrolier du monde. Un documentaire de l'époque,
+> « Profession : commandant de pétrolier géant », le montre à bord, en chemise d'officier.
 >
-> Ces géants étaient commandés à tour de rôle par plusieurs capitaines, qui se relayaient tous
-> les un ou deux mois. La famille raconte que Gérard fut l'un d'eux. Si vous avez un livret de
-> marin, une photo à bord ou un souvenir du « Pierre Guillaumat », dites-le-nous.
+> Il a sous ses ordres 12 officiers et 26 hommes d'équipage, des Bretons pour la plupart, venus
+> des Côtes-du-Nord, entre Paimpol et Plougrescant. Le navire fait toujours le même trajet :
+> d'Antifer, près du Havre, au golfe Persique, par le cap de Bonne-Espérance. Gérard raconte la
+> route : les Casquets au nord de Cherbourg, les Canaries, Dakar aperçu aux jumelles, le Cap,
+> les Comores, puis le détroit d'Ormuz. Le reste du temps, on passe au large de tout et on ne
+> voit presque rien.
+>
+> Au journaliste qui lui demande s'il vit à bord d'une curiosité, il répond qu'il ne faut pas
+> mélanger la réalité et la fiction : « on est sur un outil de travail ». Et quand on lui
+> demande si l'on s'habitue à ne jamais voir la terre : « Ah non, on ne s'y fait pas. » Lui aime
+> les longs voyages, mais il aurait préféré des eaux où l'on voit un peu le paysage.
 >
 > Le « Pierre Guillaumat » n'a navigué que six ans. Trop grand pour un marché du pétrole en
-> crise, il est désarmé en 1983 puis démoli en Corée du Sud. Gérard, lui, termine sa vie au bord
-> de l'Atlantique, à La Baule, où il meurt le 9 janvier 2001.
+> crise, il est désarmé en 1983 puis démoli en Corée du Sud. Gérard termine sa vie au bord de
+> l'Atlantique, à La Baule, où il meurt le 9 janvier 2001.
 
 ## Sources
 
@@ -152,4 +188,6 @@ Gallica bloque les recherches automatiques : à faire à la main.
 - Wikipédia, « Daniel Rigolet » (dates de commandement, d'après Asterie et Le Marin).
 - marine-marchande.net, « Les pétroliers de 550 000 tonnes » (Jacques Girard) et escale
   record à Antifer du 4 juillet 1978.
+- Documentaire « Palo_saison1 » (film de la fin des années 1970, mis en ligne en vidéo non
+  répertoriée par la chaîne Instant V ; fichier chez Roman).
 - Billard et Brouard, *Les supertankers français : géants des mers*, ETAI (pas encore lu).
