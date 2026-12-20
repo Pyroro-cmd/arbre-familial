@@ -77,6 +77,18 @@ Recherches faites sans résultat : ina.fr (« Pierre Guillaumat » pétrolier, �
 recherche web « Van Hille » + documentaire ou reportage, grille télé du 24 janvier 1982
 (archives80.com, vide).
 
+**Le documentaire retrouvé (20 décembre 2026, Roman)** : vidéo YouTube **non répertoriée**
+(lien gardé par Roman, volontairement pas écrit ici car le dépôt est public), titre
+« Palo_saison1 », 9 min 35, mise en ligne vers 2023 par la chaîne « Instant V » (vlog de
+Versailles qui filme des interviews). Pas de description ni de sous-titres. L'image de
+présentation est un extrait de film ancien (fin des années 1970 ou début des années 1980) :
+un homme d'une cinquantaine d'années, cheveux gris, chemise beige d'uniforme avec galons
+d'officier sur les épaules, interviewé devant une boiserie. Une autre image montre un intérieur
+de navire. Claude ne peut ni lire la vidéo (bloquée pour son navigateur) ni entendre le son :
+**à regarder par Roman ou Nils** pour noter qui parle, s'il est nommé (« commandant van Hille » ?),
+le nom du navire, les dates et le générique (titre, chaîne, année d'origine). Question : qui a
+mis la vidéo en ligne et que veut dire « Palo » ?
+
 ## 5. Où chercher la preuve (du plus simple au plus long)
 
 1. **Papiers de famille** : livret professionnel maritime, brevet de capitaine au long cours,
