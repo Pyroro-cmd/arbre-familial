@@ -149,6 +149,46 @@ Déjà cherché sans résultat (12 et 18 décembre 2026) : aukevisser.nl, marine
 wormsetcie.com, afcan.org, rapport IFMER, recherches web « Van Hille » + « Pierre Guillaumat ».
 Gallica bloque les recherches automatiques : à faire à la main.
 
+## 5 bis. Preuve officielle : démarches (20 décembre 2026)
+
+1. **Relevé des services du marin** (la preuve la plus solide : chaque embarquement, navire,
+   fonction, dates). Délivré par les Affaires maritimes (services « gens de mer » des DDTM /
+   DIRM) ; les données sont confidentielles, mais un mandataire de la famille (descendant,
+   conjoint) peut le demander avec sa pièce d'identité, et pour un marin décédé il faut
+   joindre l'acte de décès et la preuve du lien de parenté. Il faut idéalement le numéro de
+   marin (sur le livret maritime de Gérard, s'il est dans les papiers de famille). Adresse de
+   départ : Direction interrégionale de la mer Manche Est-mer du Nord, Le Havre (port d'attache
+   du navire), qui transmet aux archives centrales des marins (ENIM, Paimpol). Le mieux placé
+   pour demander : un enfant de Gérard et Bernadette.
+2. **Rôles d'équipage du « Pierre Guillaumat »** (liste officielle de l'équipage à chaque
+   armement, avec le capitaine) : tenus par les Affaires maritimes du Havre ; à demander en
+   même temps (navire immatriculé au Havre, IMO 7360150, 1977-1983).
+3. **Archives de l'armateur** : l'ancienne Compagnie nationale de navigation (filiale d'Elf,
+   renommée ensuite Nouvelle Compagnie de navigation quand Worms a repris le nom CNN) : écrire
+   au service des archives historiques de TotalEnergies (héritier d'Elf) et à l'association
+   Worms & Cie (wormsetcie.com) ; Archives nationales du monde du travail (Roubaix) pour les
+   fonds d'armateurs.
+4. **Le Marin** (hebdomadaire) 1977-1983 : rubriques des mouvements de capitaines (BnF).
+5. **Le film lui-même** : retrouver son origine (titre « Profession : commandant de pétrolier
+   géant », sans doute une série télévisée) ; la notice INA d'une émission donne souvent le nom
+   des personnes interviewées. Un programme du Monde TV du 3 février 2008 mentionne un titre
+   « Commandant de pétrolier géant » (rediffusion ?), à vérifier.
+
+## 5 ter. Pages publiques qui ne citent que Daniel Rigolet
+
+- Wikipédia « Daniel Rigolet » donne ses périodes de commandement du « Pierre Guillaumat » en
+  1978 (sources : Asterie, Le Marin) ; l'article de l'AFCAN le montre aussi à bord. Selon Roman,
+  Rigolet aurait été le second de Gérard. **Rien ne le prouve encore** : le documentaire montre
+  Gérard commandant à un moment donné, et les grands pétroliers avaient deux commandants qui se
+  relayaient ; les deux peuvent être vrais.
+- Wikipédia n'accepte que des sources publiées et vérifiables (pas un souvenir de famille ni
+  une vidéo non répertoriée sans générique), et demande aux membres d'une famille de déclarer
+  leur lien et de proposer les changements sur la page de discussion plutôt que de modifier
+  l'article eux-mêmes. Démarche proposée : d'abord une preuve officielle (point 5 bis), puis
+  un message sur la page de discussion de « Pierre Guillaumat (navire) » pour ajouter Gérard
+  parmi les commandants (sans retirer Rigolet, dont les dates sont sourcées) ; écrire aussi à
+  l'AFCAN. Claude peut rédiger ces messages ; c'est Roman qui les publie.
+
 ## 6. Récit proposé (version du 20 décembre 2026, à relire avec Nils)
 
 > **Palo, commandant du plus gros pétrolier du monde**
