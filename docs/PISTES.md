@@ -239,11 +239,12 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   d'arrondissement de Versailles 1843-1852 (4E 4629, 115 communes), communes voisines (Maurecourt, Chanteloup,
   Éragny, Neuville), Paris (état civil reconstitué). Registre de Conflans 4E 688 : naissances, mariages puis décès de
   chaque année à la suite (décès 1851 = vues 172-182, table en vue 182 ; 1852 finit en vue 221 ; décès 1853 jusqu'à 257).
-- Naissance de Jeanne Wibaux (Roubaix, 9 mai 1854), essai du 20 décembre 2026 (Roman) : registre ROUBAIX / N
-  [1854-1856], 5 Mi 047 R 026, `/ark:/33518/bkdtgph40m5c` (1 305 vues). Table annuelle de 1854 en vues 408-428 :
-  la page des W (vues 428-429) est tachée et illisible. Repères : actes 582-603 en vues 170-175, actes 622-625
-  (14-15 mai) en vue 180, acte 770 (14 juin) en vue 217 ; environ 4 actes par vue. Le 9 mai tombe donc vers les
-  actes 590-620, vues 172-179 : lire les noms en marge des deux pages (le navigateur s'est fermé avant la fin).
+- Naissance de Jeanne Wibaux (Roubaix, 9 mai 1854) : TROUVÉE le 20 décembre 2026 (Roman), acte n° 615 du 10 mai,
+  registre ROUBAIX / N [1854-1856], 5 Mi 047 R 026, `/ark:/33518/bkdtgph40m5c`, vue 179 (née rue de la Fosse-aux-Chênes ;
+  témoin son oncle Théodore Louis Joseph Wibaux, professeur à l'institution de Marcq-en-Barœul). Ajouté aux fiches
+  (trace `scripts/archives/2026-12-20-naissance-jeanne-wibaux.*`). Méthode quand la table annuelle est illisible
+  (page W tachée, vues 428-429) : se repérer avec les numéros et dates des actes (≈ 4 actes par vue ; 14-15 mai =
+  actes 622-625, vue 180) puis lire seulement les noms en marge des deux pages.
 - Méthodes qui marchent pour lire les actes :
   - AD76 : visionneuse dans le navigateur (le contrôle « not a bot » passe seul), capture agrandie ; IIIF direct.
   - Archives du Nord (navigateur de l'appli, pas de contrôle) : recherche
