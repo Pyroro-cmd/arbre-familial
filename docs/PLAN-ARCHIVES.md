@@ -292,3 +292,36 @@ Un connecteur par source, dans cet ordre (du plus simple au plus difficile) :
 Reste à valider : les corrections de l'arbre proposées en section 1 (fusion du doublon
 Guillebert/Guillebeert de Courouble, séparation des deux Peronne Delecourt, mère de Péronne
 Facon inconnue).
+
+## 7. Bilan et prochaines étapes (20 décembre 2026, Roman)
+
+Comptes faits dans la base le 20 décembre 2026 (ancêtres directs, par génération ; 0 = Carole et Olivier) :
+
+| Génération | Ancêtres | Sans « Archives et faits » | Sans naissance | Sans décès | Sans parents | Avec image |
+|---|---|---|---|---|---|---|
+| 2 | 8 | 7 | 0 | 0 | 0 | 8 |
+| 3 | 14 | 12 | 0 | 2 | 0 | 14 |
+| 4 | 28 | 22 | 0 | 2 | 3 | 25 |
+| 5 | 50 | 39 | 9 | 8 | 10 | 38 |
+| 6 | 80 | 69 | 11 | 13 | 14 | 58 |
+| 7 | 125 | 120 | 23 | 22 | 20 | 84 |
+| 8 | 209 | 204 | 52 | 54 | 64 | 130 |
+
+Autres chiffres : 2 699 ancêtres directs sur 2 919 fiches ; 2 657 sans aucun élément « Archives et faits »
+(les dates viennent surtout de Geneanet, sans acte lu) ; 2 319 sans métier ; 1 photo envoyée en attente de
+validation sur `/photos/valider` ; 22 trouvailles, toutes ajoutées.
+
+Ordre proposé (du plus utile au moins utile) :
+1. **Prolonger les bouts de lignée proches** (générations 4 à 7, 47 personnes sans parents). En premier les
+   3 de la génération 4 : Catherine Cévère (`cevere_c`, v. 1820), Céleste Hortense Vimont (`fv_vimont1833`,
+   1833-1916), Paul Auffret (`auffret_p`, v. 1820, mort av. 1889) ; puis la génération 5 (Agache, Vercamer,
+   Jacquot, Pinsivy, Grivot, Hervault, Le Coedic, Dufour, Fery, Saladin). Méthode : acte de mariage (il donne
+   les parents), puis naissance.
+2. **Sourcer les ancêtres proches** (étape D, lecture par lots) : générations 2 à 5, 80 personnes sans acte lu.
+   Pour chacune : naissance, mariage, décès, avec lien direct vers l'image. Remplit aussi les métiers.
+3. **Combler les dates** des générations 5 à 7 : 43 naissances et 43 décès manquants.
+4. **Fin de l'étape C** : Léonore (Légion d'honneur), registres matricules (38 hommes), Soldats de l'Empire
+   (37 hommes nés 1770-1797).
+5. **Étape E** : dispenses de consanguinité pour les 15 couples apparentés.
+6. **Côté famille** (Noël) : valider la photo en attente, envoyer l'album Certain (16 photos de Nils),
+   envoyer le lien du site, interroger les anciens, obtenir le fichier du documentaire de Gérard.
