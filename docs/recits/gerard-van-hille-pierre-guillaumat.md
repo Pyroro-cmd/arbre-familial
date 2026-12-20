@@ -174,6 +174,9 @@ Gallica bloque les recherches automatiques : à faire à la main.
    des personnes interviewées. Un programme du Monde TV du 3 février 2008 mentionne un titre
    « Commandant de pétrolier géant » (rediffusion ?), à vérifier.
 
+**Courriers rédigés le 20 décembre 2026** (document privé de Roman, à envoyer par lui) :
+https://claude.ai/artifact/J8dSRR4L32cXJGy2FkukLY
+
 ## 5 ter. Pages publiques qui ne citent que Daniel Rigolet
 
 - Wikipédia « Daniel Rigolet » donne ses périodes de commandement du « Pierre Guillaumat » en
@@ -189,7 +192,7 @@ Gallica bloque les recherches automatiques : à faire à la main.
   parmi les commandants (sans retirer Rigolet, dont les dates sont sourcées) ; écrire aussi à
   l'AFCAN. Claude peut rédiger ces messages ; c'est Roman qui les publie.
 
-## 6. Récit proposé (version du 20 décembre 2026, à relire avec Nils)
+## 6. Récit (mis sur le site le 20 décembre 2026, accord de Roman)
 
 > **Palo, commandant du plus gros pétrolier du monde**
 >
