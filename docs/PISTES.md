@@ -433,3 +433,20 @@ Rouvray (cote à trouver) ; arrêté préfectoral de placement d'office si c'en 
   (registres 1823-1832 et 1833-1842) ; naissance de Catherine Cévaër (Quimerch, 20 avril 1820) et mariage de
   ses parents ; lien avec Sébastien Cévaër (72 ans en 1846, oncle de la mariée) ; autres enfants de Paul et
   Catherine (plusieurs Auffret dans la table des naissances 1853-1862 : vérifier les parents).
+
+## Bouts de lignée proches : essais du 20 décembre 2026 (Roman), suite
+
+- **Céleste Hortense Vimont** (`fv_vimont1833`, épouse d'Eugène Étienne Besnard ; fille Eugénie née à Dreux le
+  21 novembre 1871) : Archives d'Eure-et-Loir (archives28.fr, Arkothèque) ouvertes dans le navigateur de l'appli
+  après un clic de Roman sur « Continue » (protection anti-scraping). Recherche par commune : ajouter au lien
+  `…[arko_default_6241bc68aa536][q][]=Dreux&…[extras][mode]=popup&…contenuIds[]=637586&…modeRestit=arko_default_6241bca468666`.
+  Tables décennales de Dreux 1833-1872 = 4 E 146, images `/_recherche-images/show/3385/image/2888/<n>/full/1600,/0/default.jpg`
+  (0 à 380) ; mariages 1863-1872 en vues ~315-337, classés par lettre puis par année, époux et épouse sur deux lignes.
+  Lettre B lue en partie (vues 316-318) : pas de Besnard-Vimont (seulement Besnard Désiré Cyrille × Perchaon 1864,
+  Bailleau × Besnard Céleste Arsène 1869). À faire : finir les B de 1863-1872, puis 1853-1862 (vues ~190-285) ;
+  sinon chercher l'acte de décès de Céleste (Dreux, 1916), qui donnera ses parents.
+- **Jean François Agache** (`agache_jf`, ×  Marie Françoise Spriet) : le mariage « 1826 » de la base Pierfit n'est
+  pas confirmé. Roubaix 1826, acte n° 117 du 24 septembre (5 Mi 047 R 046, vue 314) : c'est un autre Jean François
+  Agache (né le 25 pluviôse an XII, fils de Jean François et d'Angélique Leper, × Agnès Marie Françoise Parent).
+  Leers 1826 (5 Mi 043 R 051, table annuelle vue 156) : aucun Agache. À faire : naissance de leur fille Adèle
+  Clémentine (Roubaix, 1840), puis tables décennales de Roubaix et Leers 1823-1842.
