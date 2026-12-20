@@ -226,9 +226,24 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   « veuve Pierre Louis Jollivet » le 13 février 1832 ; « veuve en premières noces … et en secondes de Baptiste Charles
   Laurent » à sa mort en 1854. Tables décennales des mariages de Conflans lues (lettre L, aucun Laurent) : 1823-1832
   (4E 4294, vue 80), 1833-1842 (4E 4493, vue 108), 1843-1852 (4E 4294, vue 143). Le mariage n'est donc pas à
-  Conflans : chercher à Andrésy (tables décennales 1823-1852), puis dans les communes voisines (Maurecourt,
-  Chanteloup, Éragny, Neuville). Tables décennales de Conflans 1802-1902 : 4E 4294 = image 946504/1449184 (mariages
-  1823-1832 vers la vue 80, 1843-1852 à partir de la vue 138).
+  Conflans. Tables décennales de Conflans 1802-1902 : 4E 4294 = image 946504/1449184 (mariages 1823-1832 vers la
+  vue 80, 1843-1852 à partir de la vue 138, décès 1843-1852 à partir de la vue 153).
+  Suite (20 décembre 2026, Roman, Chrome) : pas à Andrésy non plus (tables des mariages lues, lettre L) : 1823-1832
+  (4E 4474 = 1789781/3240402, vue 41), 1833-1842 (même registre, vues 53-56), 1843-1852 (4E 4264 = 944533/1447219,
+  vues 79-81). Décès du second mari trouvé : table décennale des décès de Conflans 1843-1852 (4E 4294, vue 160),
+  puis acte n° 36 du 20 novembre 1851 (4E 688 = 946511/1449191, vue 183 ; la table dit à tort le 10) : Baptiste
+  Charles Laurent, rentier, 58 ans, né à Nogent-les-Vierges (aujourd'hui Nogent-sur-Oise, arrondissement de
+  Clermont, Oise), mort quartier de la Fin d'Oise, époux de Marie Catherine Félicienne Charlet ; témoins Pierre
+  Louis Charlet et Louis Marcelin Jollivet. Ajouté à la fiche (trace `scripts/archives/2026-12-20-deces-laurent-1851.*`).
+  Mariage entre 1832 et 1851, toujours introuvable. Pistes : Nogent-sur-Oise (Archives de l'Oise), table
+  d'arrondissement de Versailles 1843-1852 (4E 4629, 115 communes), communes voisines (Maurecourt, Chanteloup,
+  Éragny, Neuville), Paris (état civil reconstitué). Registre de Conflans 4E 688 : naissances, mariages puis décès de
+  chaque année à la suite (décès 1851 = vues 172-182, table en vue 182 ; 1852 finit en vue 221 ; décès 1853 jusqu'à 257).
+- Naissance de Jeanne Wibaux (Roubaix, 9 mai 1854), essai du 20 décembre 2026 (Roman) : registre ROUBAIX / N
+  [1854-1856], 5 Mi 047 R 026, `/ark:/33518/bkdtgph40m5c` (1 305 vues). Table annuelle de 1854 en vues 408-428 :
+  la page des W (vues 428-429) est tachée et illisible. Repères : actes 582-603 en vues 170-175, actes 622-625
+  (14-15 mai) en vue 180, acte 770 (14 juin) en vue 217 ; environ 4 actes par vue. Le 9 mai tombe donc vers les
+  actes 590-620, vues 172-179 : lire les noms en marge des deux pages (le navigateur s'est fermé avant la fin).
 - Méthodes qui marchent pour lire les actes :
   - AD76 : visionneuse dans le navigateur (le contrôle « not a bot » passe seul), capture agrandie ; IIIF direct.
   - Archives du Nord (navigateur de l'appli, pas de contrôle) : recherche
