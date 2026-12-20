@@ -187,9 +187,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Branche Certain : derniers actes à lire, deux dates de mariage à trancher, devenir de
   Jean-Baptiste Alexandre Saint-Requier ; Louis Certain, fermier à Étainhus, et sa veuve
   Suzanne-Angélique Acher (mémoire de 1789-1790) : parenté à chercher.
-- Gérard Émile van Hille : commandant du « Pierre Guillaumat », pas encore prouvé ; rien sur sa
-  fiche sans l'accord de Nils. Dossier et récit proposé : `docs/recits/gerard-van-hille-pierre-guillaumat.md` ;
-  documentaire avec interview retrouvé par Roman (vidéo non répertoriée, lien chez Roman), à regarder et résumer.
+- Gérard Émile van Hille (« Palo ») : capitaine, prouvé par un documentaire où il est interviewé (vidéo non
+  répertoriée, lien chez Roman) ; lien avec le « Pierre Guillaumat » encore à confirmer ; rien sur sa fiche sans
+  l'accord de Nils. Dossier et récit proposé : `docs/recits/gerard-van-hille-pierre-guillaumat.md`.
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
@@ -205,6 +205,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-20, Roman : Gérard van Hille : « Palo » est le surnom de Gérard ; dans le documentaire « Palo_saison1 », il est interviewé et nommé capitaine (confirmé par Roman). Métier de capitaine désormais prouvé ; le lien avec le « Pierre Guillaumat » reste à confirmer (le navire est-il nommé ?). Récit proposé mis à jour dans `docs/recits/gerard-van-hille-pierre-guillaumat.md` ; rien sur la fiche ni sur le site sans l'accord de Nils.
 - 2026-12-20, Roman : naissance de Jeanne Théodosie Florentine Wibaux trouvée (Roubaix, acte n° 615 du 10 mai 1854, née le 9 rue de la Fosse-aux-Chênes ; table annuelle illisible, acte repéré par les noms en marge) ; témoin son oncle Théodore Louis Joseph Wibaux, professeur à l'institution de Marcq-en-Barœul (ajouté à sa fiche). Trace : `scripts/archives/2026-12-20-naissance-jeanne-wibaux.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-20, Roman : Gérard van Hille : Roman a retrouvé le documentaire, vidéo YouTube non répertoriée « Palo_saison1 » (9 min 35, chaîne Instant V, Versailles ; lien gardé par Roman, pas dans le dépôt public). Image de présentation : officier de marine d'une cinquantaine d'années, interviewé dans un film de la fin des années 1970 ou du début des années 1980. Claude ne peut pas lire la vidéo : à regarder pour noter qui parle, le nom, le navire, les dates, le générique. Noté dans `docs/recits/gerard-van-hille-pierre-guillaumat.md`.
 - 2026-12-20, Roman : forme Arbre gardée telle que Nils l'a choisie (branche entière à l'ouverture). Recherche : le second mari de Marie Catherine Félicienne Charlet, Baptiste Charles Laurent, rentier né à Nogent-les-Vierges (Oise), est mort à Conflans le 20 novembre 1851 (acte n° 36, 4E 688 vue 183), ajouté à sa fiche ; mariage toujours introuvable (pas à Conflans ni à Andrésy, tables 1823-1852 lues), piste Nogent-sur-Oise. Jeanne Wibaux (Roubaix 1854) : page W de la table annuelle illisible, actes du 9 mai situés vers les vues 172-179 (à lire). Trace : `scripts/archives/2026-12-20-deces-laurent-1851.*`. 2 919 personnes, aucun lien cassé.
@@ -214,4 +215,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-19, Nils : fiches de Joseph Henri Certain et Geneviève Jollivet corrigées : mariage le 15 juin 1895 à Paris 1er (acte n° 278, lu sur l'image), et non le 19 ; base et copie de secours à jour, aucun lien cassé. Trace : `scripts/archives/2026-12-19-mariage-certain-jollivet.*`.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain et Geneviève Jollivet lu : Paris 1er, acte n° 278 du 15 juin 1895 (la date du 19 est fausse) ; parents « époux décédés », rien de plus sur Angélique Dodet. Correction de la fiche à faire.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain (Paris 1er, 1895) : registre V4E 8036 trouvé, actes 275-294 sans Certain ; recherche arrêtée pour économiser, reprise notée dans `docs/PISTES.md`.
-- 2026-12-18, Nils : Angélique Dodet : table décennale du Havre 1873-1882 et tables des registres semestriels lues (navigateur intégré) : aucune des 14 naissances « Certain » de fin 1877 à 1882 n'a Dodet pour mère ; Marie (1877) reste sa dernière naissance connue. Méthode et liens IIIF dans `docs/PISTES.md` ; mariage de Joseph Henri (1895) pas encore lu.

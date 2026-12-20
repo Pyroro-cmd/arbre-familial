@@ -10,8 +10,12 @@ Dossier préparé le 18 décembre 2026 (Roman, avec Claude) pour écrire un réc
 - Fils d'André Paul van Hille et de Jeanne Leman ; frère de Dominique (né à Tourcoing en 1930).
 - Époux de Bernadette van Hille, sa cousine germaine (leurs pères Noël et André sont frères).
   Tous deux descendent aussi du député Pierre-François Lepoutre (six générations).
-- Ce qui reste à prouver : le métier de capitaine au long cours, la carrière et le commandement
-  du « Pierre Guillaumat ». Aujourd'hui, la seule source est la famille (Nils).
+- Surnom : **« Palo »** (confirmé par Roman le 20 décembre 2026).
+- **Capitaine** : prouvé par le documentaire retrouvé par Roman (vidéo « Palo_saison1 », voir
+  plus bas) : Gérard y est interviewé et nommé capitaine, en uniforme d'officier (confirmé par
+  Roman le 20 décembre 2026).
+- Ce qui reste à prouver : le lien avec le « Pierre Guillaumat » (le documentaire nomme-t-il le
+  navire ?), les dates de commandement et la carrière.
 
 ## 2. Ce qui est sûr sur le navire
 
@@ -120,8 +124,9 @@ Gallica bloque les recherches automatiques : à faire à la main.
 >
 > Gérard Émile van Hille naît à Tourcoing le 19 septembre 1928, fils d'André Paul van Hille et
 > de Jeanne Leman. Son grand-père William était le dernier de la lignée né à Dixmude, en
-> Flandre ; son oncle Noël est agriculteur. Gérard, lui, choisit la mer : selon la mémoire
-> familiale, il devient capitaine au long cours.
+> Flandre ; son oncle Noël est agriculteur. Gérard, que la famille surnomme « Palo », choisit
+> la mer : il devient capitaine de la marine marchande. Un documentaire de l'époque le montre,
+> en uniforme d'officier, interviewé comme capitaine.
 >
 > En 1977 sort des Chantiers de l'Atlantique, à Saint-Nazaire, un navire hors du commun : le
 > pétrolier « Pierre Guillaumat », 414 mètres de long, plus de 555 000 tonnes de pétrole dans
@@ -130,9 +135,8 @@ Gallica bloque les recherches automatiques : à faire à la main.
 > quelques ports, comme Antifer près du Havre.
 >
 > Ces géants étaient commandés à tour de rôle par plusieurs capitaines, qui se relayaient tous
-> les un ou deux mois. La famille raconte que Gérard fut l'un d'eux. Nous n'avons pas encore
-> retrouvé le document qui le prouve : si vous avez un livret de marin, une photo à bord ou un
-> souvenir, dites-le-nous.
+> les un ou deux mois. La famille raconte que Gérard fut l'un d'eux. Si vous avez un livret de
+> marin, une photo à bord ou un souvenir du « Pierre Guillaumat », dites-le-nous.
 >
 > Le « Pierre Guillaumat » n'a navigué que six ans. Trop grand pour un marché du pétrole en
 > crise, il est désarmé en 1983 puis démoli en Corée du Sud. Gérard, lui, termine sa vie au bord
