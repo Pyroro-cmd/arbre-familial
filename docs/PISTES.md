@@ -45,8 +45,15 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   autres sous 0,97. Le numéro de vue du lien `/dao/0/<n>` est le rang dans le manifeste, pas le
   numéro du fichier. Restent : naissance de Louise Euphrosine (Le Havre 1841, registre en ligne
   incomplet, introuvable), éléments qui citent plusieurs actes, décès de Bléville 1850 et mariage
-  de 1818 (lien vers le registre, sans numéro de vue), 5 éléments des Archives de Paris (mariage
-  17e 1867 n° 532, fichier reconstitué 1847 : la recherche par date du site n'a pas répondu).
+  de 1818 (lien vers le registre, sans numéro de vue). Les 7 éléments des Archives de Paris sont **faits
+  le 20 décembre 2026** (mariage 17e 1867 n° 532 = V4E 2049 vue 13 ; fiche reconstituée de 1847 = V3E/N 749
+  vue 67). Méthode Archives de Paris (navigateur intégré) : page « Actes d'état civil » (filtre Mariages +
+  champ « Date de l'acte » jj/mm/aaaa) ou « Fichiers de l'état civil reconstitué » (champ nom) ; dans la ligne du
+  registre, le bouton image porte `data-visionneuse` (`idArkoFile`) ; l'image s'ouvre en IIIF sans session :
+  `https://archives.paris.fr/_recherche-images/show/<id>/image/<idArkoFile>/<n>/full/full/0/default.jpg`
+  (`<n>` = rang de la vue à partir de 0 ; `<id>` lu dans `visionneuse-infos`). Une vue = deux pages, environ
+  deux actes. Restent environ 17 éléments AD76 et 11 Filae qui pointent vers l'accueil, mais presque tous
+  résument plusieurs actes (pas de lien unique possible).
 - Sources à mobiliser, classées et avec ce que Claude peut ouvrir lui-même : `docs/SOURCES.md`
   (12 décembre 2026). Méthode : index par nom (Nils) -> référence -> lecture de l'acte (Claude).
 - Méthode qui marche pour l'état civil de Seine-Maritime (12 décembre 2026) : navigateur de
@@ -187,7 +194,13 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   essais). À refaire : Philippe Bouchard (1865-1915, lien actuel = accueil de la base, pas sa fiche),
   Théophile Pennehouat (mort le 12 avril 1915, pas de fiche « mort pour la France » reliée), Dominique
   van Hille (1957, base des morts en Afrique du Nord). La salle virtuelle des Côtes-d'Armor ne répondait
-  pas non plus.
+  pas non plus. **20 décembre 2026 (Roman)** : toujours injoignable (navigateur cloud : « upstream connect
+  error » ; navigateur intégré : certificat refusé). À faire par Roman ou Nils dans leur propre navigateur,
+  ou par Claude dans le Chrome de Roman quand l'extension est branchée à la discussion.
+- Doublon possible de Pierre Delebecque (20 décembre 2026) : dans la base, ce sont deux hommes distincts
+  (`fv_delebecque1613`, 1613-1693, fils de Pierre I, marié à Philippine Delespaul ; `fv_delebecque1616_1`,
+  1616-avant 1674, fils de Pierre dit le Jeune, marié à Marie Delespaul). Rien en ligne pour trancher ;
+  seuls les registres de Roubaix (AD59) le peuvent. Rien changé.
 - Étape D, test de lecture : 4 actes sur 10 relus à l'aveugle puis comparés (AD76) : 4 justes.
   Erreurs trouvées dans les fiches et corrigées : mère d'Angélique Dodet « Faucheron » (pas « Fauchier ») ;
   second déclarant de son décès plâtrier, pas employé de l'asile. Ajouts : décès d'Euphrosine Alexandrine

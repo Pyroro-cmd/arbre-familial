@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-20",
+ "auteur": "Roman",
+ "changement": "Liens directs vers les documents des Archives de Paris (avant : accueil du site). Seuls les champs u (adresse) et s (source, cote ajoutée) changent ; aucun texte ni lien de parenté modifié.",
+ "documents": [
+  {
+   "acte": "Mariage Certain-Dodet, Paris 17e, 8 août 1867, acte n° 532",
+   "cote": "V4E 2049 (mariages du 27 juillet au 20 août 1867, actes 511 à 565), vue 13, page de droite",
+   "lien": "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13/full/full/0/default.jpg",
+   "personnes": ["certain_js", "dodet_a", "dodet_j", "faucheron_ac", "faucheron_mc", "fv_saintrequi1805"],
+   "lu_en_passant": "L'acte mentionne le contrat de mariage reçu par Me Jozon, notaire à Paris, le 6 août 1867 (déjà noté dans docs/PISTES.md)."
+  },
+  {
+   "acte": "Fiche de l'état civil reconstitué : naissance d'Angélique Désirée Dodet, 27 octobre 1847",
+   "cote": "V3E/N 749 (fichier alphabétique des naissances, Dodée à Dodin), vue 67",
+   "lien": "https://archives.paris.fr/_recherche-images/show/586429/image/335569/67/full/full/0/default.jpg",
+   "personnes": ["dodet_a"]
+  }
+ ],
+ "verification": "Images ouvertes sans session (navigateur cloud) le 20 décembre 2026 ; base : 0 lien de parenté cassé ; copie de secours public/data/people.json mise à jour (7 éléments)."
+}

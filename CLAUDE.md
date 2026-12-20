@@ -168,13 +168,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
-  depuis le 18 décembre 2026 (2 705 personnes restantes, environ 9 nuits) ; 17 ancêtres directs avec
+  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 17 ancêtres directs avec
   portrait (Geneanet, arbre « madrier » d'Eric Lepoutre, à parcourir encore).
 - Famille de Dixmude : Westhoek verbeeldt fouillé pour « van Hille », « van Woumen », « Cadock »,
   « Renynghe » et journaux historiques (18 décembre 2026, Chrome de Roman) ; reste à rattacher des maisons
   Cadock et van Renynghe. Détail et méthode dans `docs/PISTES.md`.
 - Étape D (test de lecture) : 4 actes sur 10 faits, 4 justes ; reste 6 (Nord, Yvelines). Étape C :
-  Mémoire des hommes à refaire (site injoignable le 18 décembre). Détail dans `docs/PISTES.md`.
+  Mémoire des hommes à refaire (injoignable les 18 et 20 décembre, à ouvrir dans un navigateur personnel). Détail dans `docs/PISTES.md`.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée).
 
@@ -190,16 +190,17 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   documentaire avec interview de Gérard signalé par Roman, à retrouver (piste : émission télé du 24 janvier 1982).
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
-- Liens directs restant à poser ; méthodes AD76 (IIIF, tables) et Filae notées.
+- Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
 - Doutes de l'arbre : date du mariage de Caroline van Hille (1793 ?), Dillies/Dupret, van Hille cousins, doublon Delebecque, fusions Geneanet,
   date de décès de Théophile Pennehouat.
 - Idées peu coûteuses (13 décembre 2026) : scanner les albums, interroger les anciens à Noël,
   photographier les papiers de famille, faire relire l'arbre, écrire au cousin Eric Lepoutre,
   courriels aux AD76.
-- Autres : traiter la table `corrections`, envoyer le lien à la famille à Noël, Origines.
+- Autres : table `corrections` (vide au 20 décembre 2026), envoyer le lien à la famille à Noël, Origines.
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-20, Roman : liens directs posés vers les Archives de Paris pour 7 éléments « Archives et faits » (mariage Certain-Dodet, Paris 17e, 1867, acte 532 = V4E 2049 vue 13 ; fiche reconstituée de la naissance d'Angélique Dodet, 1847 = V3E/N 749 vue 67), méthode notée dans `docs/PISTES.md` ; moissonneuse vérifiée (781 personnes passées sur 2 919, 0 erreur, 448 personnes avec au moins une image) ; table `corrections` vide ; Mémoire des hommes toujours injoignable ; doublon Delebecque : deux hommes distincts dans la base, rien à trancher sans les registres de Roubaix. Trace : `scripts/archives/2026-12-20-lien-mariage-1867.*`. 2 919 personnes, aucun lien cassé.
 - 2026-12-19, Nils : fiches de Joseph Henri Certain et Geneviève Jollivet corrigées : mariage le 15 juin 1895 à Paris 1er (acte n° 278, lu sur l'image), et non le 19 ; base et copie de secours à jour, aucun lien cassé. Trace : `scripts/archives/2026-12-19-mariage-certain-jollivet.*`.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain et Geneviève Jollivet lu : Paris 1er, acte n° 278 du 15 juin 1895 (la date du 19 est fausse) ; parents « époux décédés », rien de plus sur Angélique Dodet. Correction de la fiche à faire.
 - 2026-12-19, Nils : mariage de Joseph Henri Certain (Paris 1er, 1895) : registre V4E 8036 trouvé, actes 275-294 sans Certain ; recherche arrêtée pour économiser, reprise notée dans `docs/PISTES.md`.
@@ -209,4 +210,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-18, Nils : imprimé « Mémoire de Suzanne-Angélique Acher, veuve Certain » (1789-1790) : Louis Certain, fermier du Gal à Étainhus (bail de 1784), mort avant novembre 1789, procès contre son seigneur Gueroux de Touville ; lien avec nos Certain du Havre possible (même génération que Jean-Baptiste François, né en 1743) mais non prouvé ; rien ajouté aux fiches, recherches à faire notées dans `docs/PISTES.md`.
 - 2026-12-18, Roman : Gérard van Hille : la vidéo YouTube envoyée par Roman (« PIERRE GUILLAUMAT », chaîne gusgonz2007) est le film de 1977 de la Cinémathèque de Bretagne ; transcription = voix du narrateur seulement, pas d'interview ni de nom de commandant. À regarder pour voir si Gérard apparaît à l'image ; l'interview reste à trouver (piste : télé du 24 janvier 1982). Noté dans `docs/recits/gerard-van-hille-pierre-guillaumat.md`.
 - 2026-12-18, Roman : Gérard van Hille : Roman signale un documentaire où Gérard est interviewé sur le « Pierre Guillaumat ». Pas retrouvé en ligne ; trois candidats notés dans `docs/recits/gerard-van-hille-pierre-guillaumat.md` : émission télé du 24 janvier 1982 qui montre longuement le navire (Le Télégramme du 2 février 1982), Radiovision CNDP 1981 « Un pétrolier géant : le Pierre Guillaumat » (RV 258), film de 1977 de la Cinémathèque de Bretagne (n° 4529). Question posée à Roman : titre, chaîne, année.
-- 2026-12-18, Roman : Dixmude, suite (Chrome) : carte mortuaire de Sophie Cadock (huit enfants listés sur la fiche de Jean-Baptiste van Hille), Jules van Hille président du comice agricole de Dixmude mort en 1909 (noté avec doute), maisons Cadock et van Renynghe à rattacher (`docs/PISTES.md`). **Gérard Émile van Hille et le « Pierre Guillaumat »** : dossier et proposition de récit prudente dans `docs/recits/gerard-van-hille-pierre-guillaumat.md` (faits sûrs, commandants connus, sources à consulter) ; toujours pas de preuve écrite, rien sur sa fiche ni sur le site sans l'accord de Nils. Gallica bloque les recherches automatiques. 2 919 personnes, aucun lien cassé.
