@@ -402,6 +402,10 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   https://avenio.lehavre.fr/4DCGI/Web_RegistresLance/ILUMP31534) ; AD76 (listes nominatives 1836-1936, en ligne mais
   inaccessibles hors de France) ; Filae (index par nom de 1872 lacunaire, 1906, 1911, 1921, 1931). Le 21 décembre, aucun
   navigateur n'était joignable (message envoyé du téléphone) : à reprendre depuis l'ordinateur (navigateur intégré).
+  Nouvel essai le 21 décembre (matin) : depuis l'ordinateur de Nils, ni le navigateur intégré ni Chrome n'ouvrent
+  archives.lehavre.fr, avenio.lehavre.fr, les AD76 ni les Archives de Paris, alors que Google s'ouvre (et renvoie de
+  google.fr vers google.com). Cause probable : connexion vue comme hors de France (VPN, réseau d'entreprise, étranger) ;
+  les AD76 bloquent les connexions étrangères. À refaire depuis une connexion française.
 - **Vérifié le 18 décembre 2026 (Nils, navigateur intégré)** : table décennale des naissances du Havre 1873-1882
   (4 E 9906, vues 110-111) : 14 naissances « Certain » après Marie (17 novembre 1877) jusqu'à fin 1882 ; pour chacune,
   le nom de la mère lu dans la table alphabétique de fin de registre semestriel (colonnes : n° d'acte, nom,
