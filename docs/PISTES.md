@@ -394,6 +394,14 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   (4 E 9906, vues 110-111), y a-t-il d'autres enfants Certain-Dodet après Marie (une naissance après 1877
   repousserait la date d'entrée) ; table des décès 1873-1882 pour des enfants morts jeunes ; acte de
   mariage de Joseph Henri (1895) : mentions sur sa mère.
+- **Recensements du Havre (idée du 21 décembre 2026, Nils, pas encore faite)** : 1872, 1876 et 1881 peuvent montrer le foyer
+  Certain-Dodet (adresse, métiers) et surtout dater l'entrée d'Angélique à Saint-Yon (absente du foyer en 1881 = déjà internée).
+  Adresses connues : 10 rue Saint-Jacques (naissance de Marie, 17 novembre 1877) ; rue d'Albanie en 1883 (lecture incertaine) ;
+  adresse de 1871 à relire sur l'acte de naissance de Joseph Henri (n° 1433). Où chercher : Archives municipales du Havre
+  (avenio.lehavre.fr, registres par canton + table des rues ; lien d'entrée donné sur le forum Geneanet :
+  https://avenio.lehavre.fr/4DCGI/Web_RegistresLance/ILUMP31534) ; AD76 (listes nominatives 1836-1936, en ligne mais
+  inaccessibles hors de France) ; Filae (index par nom de 1872 lacunaire, 1906, 1911, 1921, 1931). Le 21 décembre, aucun
+  navigateur n'était joignable (message envoyé du téléphone) : à reprendre depuis l'ordinateur (navigateur intégré).
 - **Vérifié le 18 décembre 2026 (Nils, navigateur intégré)** : table décennale des naissances du Havre 1873-1882
   (4 E 9906, vues 110-111) : 14 naissances « Certain » après Marie (17 novembre 1877) jusqu'à fin 1882 ; pour chacune,
   le nom de la mère lu dans la table alphabétique de fin de registre semestriel (colonnes : n° d'acte, nom,
