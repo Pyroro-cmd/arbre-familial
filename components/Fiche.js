@@ -4,6 +4,7 @@ import { years, relation, contextAt, firstYear } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
+import { docUrl, cadrage } from '@/lib/photos';
 
 const ARC_KINDS = [
   ['fonction', 'Fonctions et mandats'],
@@ -28,13 +29,6 @@ function Chips({ list, P, onOpen }) {
   );
 }
 
-// Images d'archives : rangées dans le compartiment public « documents » de Supabase.
-const DOCS = (process.env.NEXT_PUBLIC_SUPABASE_URL || '') + '/storage/v1/object/public/documents/';
-function docUrl(img) {
-  if (!img) return null;
-  return /^https?:/.test(img) ? img : DOCS + img.split('/').map(encodeURIComponent).join('/');
-}
-
 // Galerie : toutes les images d'une personne (photo validée, images trouvées, documents
 // d'archives), rangées de la meilleure à la moins bonne. La première sert de photo de profil.
 const KIND_LABEL = { photo: 'Photo', portrait: 'Portrait', document: 'Document', signature: 'Signature', lieu: 'Lieu', metier: 'Son métier' };
@@ -45,12 +39,12 @@ const textOf = (im) => (im.k === 'lieu' && im.t ? im.t.split(',').slice(1).join(
 function galerie(p) {
   const out = [];
   if (p.photo) out.push({ key: 'photo', k: 'photo', src: p.photo, t: 'Photo de famille', conf: 100 });
-  for (const im of p.imgs || []) out.push({ key: 'i' + im.id, id: im.id, k: im.k, src: docUrl(im.path), t: im.t, s: im.s, l: im.l, u: im.u, conf: im.conf });
+  for (const im of p.imgs || []) out.push({ key: 'i' + im.id, id: im.id, k: im.k, src: docUrl(im.path), t: im.t, s: im.s, l: im.l, u: im.u, conf: im.conf, v: im.v });
   (p.arc || []).forEach((a, pos) => {
     if (a.img) out.push({ key: 'a' + pos, pos, k: 'document', src: docUrl(a.img), t: a.t, s: a.s, u: a.u, conf: a.conf ?? 80, arcText: a.t });
   });
   const rang = (x) => ({ photo: 0, portrait: x.conf >= 50 ? 1 : 3.5, document: 2, signature: 2, lieu: 3, metier: 4 }[x.k] ?? 5);
-  return out.sort((a, b) => rang(a) - rang(b) || b.conf - a.conf);
+  return out.sort((a, b) => rang(a) - rang(b) || (b.v ? 1 : 0) - (a.v ? 1 : 0) || b.conf - a.conf);
 }
 
 // Grande image avec sa légende, sa source, sa licence et son badge.
@@ -180,7 +174,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {profil ? (
           <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setVue(profil)}
             title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
-            <img src={profil.src} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
+            <img src={profil.src} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
             {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
           </button>
         ) : (

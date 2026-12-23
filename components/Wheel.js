@@ -3,7 +3,8 @@ import { renderFrame } from '@/lib/canvasFrame';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, deep, THREAD, BRANCHES } from '@/lib/colors';
 import { shortName, firstName } from '@/lib/names';
-import { NAME, SUB, LH_NAME, LH_SUB, EDGE, nameCuts } from '@/lib/roundLayout';
+import { NAME, SUB, LH_NAME, LH_SUB, EDGE, nameCuts, caser } from '@/lib/roundLayout';
+import { portraitDe } from '@/lib/photos';
 import { years, relation } from '@/lib/model';
 
 const TAU = Math.PI * 2;
@@ -54,6 +55,9 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p, blk: grp ? grp[0] : -1, anc: grp ? !!grp[1] : kind !== 1, up: grp ? grp[2] : -1 };
       w.role = more ? more.role : w.anc && kind !== 1 && p ? (p.sx === 'F' ? 'mere' : 'pere') : null;
       w.dir = more ? more.dir : null;
+      w.mode = more ? more.mode : null;
+      w.rond = more ? more.rond : 0;
+      w.photo = w.rond ? portraitDe(p) : null;
       w.lin = model.lineage && id ? model.lineage.of(id) : null;
       w.col = kind === 3 ? { fill: '#DFE5EC', stroke: '#FFFFFF', ink: '#5B677C', base: '#C5CCD6' } : wedgeColor(colorMode, w, p, w.lin);
       w.mid = (b0 + bs / 2) * RAD;
@@ -199,6 +203,18 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       return near <= far + 0.5 ? { v, arc: false, rc: Math.max(near, Math.min(far, mid)) } : null;
     };
     const vs = labels.get(w).filter((v) => v.rank >= from);
+    if (w.mode && s >= 0.99) {
+      // roue courte : texte et rond de profil, à la même place sur tout le cercle
+      for (const d of w.rond ? [w.rond, 0] : [0]) {
+        for (const v of vs) {
+          const c = caser(w.mode, r0, half, v.bw, v.bh, d);
+          if (c.r1 > r1 + 0.5) continue;
+          // la place qui reste est partagée de chaque côté
+          const plus = (r1 - c.r1) / 2;
+          return { v, arc: w.mode !== 'bout', mode: w.mode, rc: c.rt + plus, rd: d ? c.rd + (w.mode === 'dessous' ? plus * 0.7 : plus) : 0, d };
+        }
+      }
+    }
     if (w.dir) {
       const [a, b] = w.dir === 'arc' ? [arc, ray] : [ray, arc];
       for (const v of vs) { const l = a(v); if (l) return l; }
@@ -228,6 +244,19 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     return map;
   };
   const labelOf = (w, s) => { const m = ranks(s); return place(w, s, (m && m.get(w.ring + (w.anc ? 'a' : 's'))) || 0); };
+
+  // photos déjà chargées ; quand une photo arrive, la roue se redessine
+  const imgs = useRef(new Map());
+  const image = (url) => {
+    let im = imgs.current.get(url);
+    if (!im) {
+      im = new Image();
+      im.onload = () => { st.current.dirty = true; st.current.content = true; };
+      im.src = url;
+      imgs.current.set(url, im);
+    }
+    return im.complete && im.naturalWidth ? im : null;
+  };
 
   // index par anneau pour la recherche de case sous le pointeur
   const byId = useMemo(() => {
@@ -347,6 +376,51 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       line(f, on);
     }
     ctx.globalAlpha = 1;
+    // rond de profil : le portrait s'il existe, sinon une silhouette
+    const disque = (x, y, rot, rad, photo, ink) => {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rot);
+      ctx.beginPath();
+      ctx.arc(0, 0, rad, 0, TAU);
+      ctx.fillStyle = 'rgba(255,255,255,0.62)';
+      ctx.fill();
+      const im = photo && image(photo.src);
+      ctx.save();
+      ctx.clip();
+      if (im) {
+        // cadré sur le visage ; sinon un peu au-dessus du milieu, où il est d'habitude
+        const v = photo.v;
+        const k = v ? rad / (v.r * im.naturalWidth) : Math.max((2 * rad) / im.naturalWidth, (2 * rad) / im.naturalHeight);
+        const iw = im.naturalWidth * k, ih = im.naturalHeight * k;
+        ctx.drawImage(im, v ? -v.x * iw : -iw / 2, v ? -v.y * ih : -rad - (ih - 2 * rad) * 0.2, iw, ih);
+      } else {
+        ctx.fillStyle = ink;
+        ctx.globalAlpha *= 0.3;
+        ctx.beginPath();
+        ctx.arc(0, -rad * 0.2, rad * 0.36, 0, TAU);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.ellipse(0, rad * 0.88, rad * 0.66, rad * 0.62, 0, 0, TAU);
+        ctx.fill();
+      }
+      ctx.restore();
+      if (im) {
+        ctx.beginPath();
+        ctx.arc(0, 0, rad, 0, TAU);
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 2 * px;
+        ctx.stroke();
+      }
+      ctx.restore();
+    };
+    const face = (w, lay) => {
+      const rot = lay.arc ? (Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2) : Math.cos(w.mid) < -0.0001 ? w.mid + Math.PI : w.mid;
+      let x = Math.cos(w.mid) * lay.rd * px, y = Math.sin(w.mid) * lay.rd * px;
+      if (lay.mode === 'cote') { const o = (-(lay.v.bw + 4) / 2) * px; x += Math.cos(rot) * o; y += Math.sin(rot) * o; }
+      disque(x, y, rot, (lay.d / 2) * px, w.photo, w.col.ink);
+    };
+
     // centre
     const drawHalf = (from, to, fill) => {
       ctx.beginPath();
@@ -384,7 +458,16 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     };
     if (root) {
       const [f, ...r] = shortName(P, root).split(' ');
-      nameAt([[f, 1], ...(r.length ? [[r.join(' '), 1]] : []), ...(years(P[root]) ? [[years(P[root]), 0]] : [])], 0);
+      // le nom coupé pour tenir dans le rond ; au pire, le début du prénom seulement
+      const tient = (ls) => ls.length <= 2 && ls.every((t) => widthOf(t, true) * NAME <= room);
+      const cut = nameCuts(shortName(P, root), (t) => widthOf(t, true)).filter((ls) => ls.length > 1 || !r.length).find(tient) || [f, f.split('-')[0]].map((t) => [t]).find(tient) || [f.split('-')[0]];
+      const mots = cut.map((t) => [t, 1]);
+      const ph = data.round && portraitDe(P[root]);
+      if (ph && centerR * s > 44) {
+        // au centre : le portrait au-dessus du nom
+        disque(0, -centerR * 0.4, 0, centerR * 0.4, ph, '#141B2B');
+        write(mots, 0, (centerR * s * 0.02 + 4 + (mots.length * LH_NAME) / 2) * px, '#141B2B');
+      } else nameAt([...mots, ...(years(P[root]) ? [[years(P[root]), 0]] : [])], 0);
     } else {
       if (side !== 'o') nameAt([['Carole', 1]], side === 'both' ? -centerR * 0.47 : 0);
       if (side !== 'c') nameAt([['Olivier', 1]], side === 'both' ? centerR * 0.47 : 0);
@@ -397,12 +480,13 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       if (!lay) continue;
       ctx.globalAlpha = fil && !fil.rows.has(w) ? FADE + 0.1 : 1;
       const rc = lay.rc * px;
+      if (lay.d) face(w, lay);
       ctx.save();
       ctx.translate(Math.cos(w.mid) * rc, Math.sin(w.mid) * rc);
       // jamais à l'envers
       if (lay.arc) ctx.rotate(Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2);
       else ctx.rotate(Math.cos(w.mid) < -0.0001 ? w.mid + Math.PI : w.mid);
-      write(lay.v.ls, 0, 0, w.col.ink);
+      write(lay.v.ls, lay.d && lay.mode === 'cote' ? ((lay.d + 4) / 2) * px : 0, 0, w.col.ink);
       ctx.restore();
     }
     ctx.globalAlpha = 1;

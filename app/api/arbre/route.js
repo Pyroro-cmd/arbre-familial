@@ -29,12 +29,12 @@ export async function GET() {
       all(sb, 'moves', '*', 'id'),
       all(sb, 'notices', 'ord,data', 'ord'),
       all(sb, 'site_assets', 'key,value', 'key'),
-      all(sb, 'images', 'id,person_id,path,kind,legende,source,licence,url,conf', 'id').catch(() => []),
+      all(sb, 'images', 'id,person_id,path,kind,legende,source,licence,url,conf,visage:details->visage', 'id').catch(() => []),
     ]);
     // galerie d'images par personne (table « images », remplie par la moissonneuse)
     const imgs = {};
     for (const im of images) (imgs[im.person_id] = imgs[im.person_id] || []).push(
-      { id: im.id, path: im.path, k: im.kind, t: im.legende || '', s: im.source, l: im.licence || '', u: im.url || '', conf: im.conf });
+      { id: im.id, path: im.path, k: im.kind, t: im.legende || '', s: im.source, l: im.licence || '', u: im.url || '', conf: im.conf, ...(im.visage ? { v: im.visage } : {}) });
     const people = {};
     for (const r of persons) {
       people[r.id] = {

@@ -3,6 +3,7 @@
 // de la roue (« Carole, sa mère Bernadette, son père Noël… »). Bleu = père, rose = mère.
 import { useEffect, useMemo, useRef } from 'react';
 import { filDe, auDessus, years } from '@/lib/model';
+import Rond from './Rond';
 
 // En liste (à gauche de la roue sur grand écran, et dans la fiche) ou en ligne (téléphone).
 export default function Fil({ model, id, center, ligne = false, onOpen, onHome }) {
@@ -20,6 +21,7 @@ export default function Fil({ model, id, center, ligne = false, onOpen, onHome }
       {onHome && <li className="fil-home"><button onClick={onHome}>Carole &amp; Olivier</button></li>}
       {fil.map((x, i) => (
         <li key={x.id} className={[x.role ? 'est-' + x.role : '', i === fil.length - 1 ? 'fin' : '', x.id === center ? 'centre' : ''].join(' ')}>
+          {!ligne && <Rond p={model.P[x.id]} className="fil-ph" />}
           <button onClick={() => onOpen(x.id)} aria-current={i === fil.length - 1 ? 'true' : undefined}>
             {x.lien && <small>{x.lien}</small>}
             <span>{ligne && i < fil.length - 1 ? x.court : x.nom}</span>

@@ -12,6 +12,7 @@ import Metiers from './Metiers';
 import Fil from './Fil';
 import { buildModel, searchPeople, years, pathToRoot, relation } from '@/lib/model';
 import { shortName } from '@/lib/names';
+import Rond from './Rond';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
@@ -58,8 +59,9 @@ export default function App() {
   const [root, setRoot] = useState(null); // roue d'une seule personne (null = Carole et Olivier)
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [treeGens, setTreeGens] = useState('all'); // 3 | 5 | 'all'
-  const [direct, setDirect] = useState(false); // roue sans les frères et sœurs
+  const [direct, setDirect] = useState(true); // roue sans les frères et sœurs (au départ : parents directs seulement)
   const [stage, setStage] = useState(null); // taille de la zone de la roue
+  const [photos, setPhotos] = useState(true); // ronds de profil sur la roue
   const [mini, setMini] = useState(true); // téléphone : carte courte au toucher, fiche entière sur demande
   const [side, setSide] = useState('both');
   const [colorMode, setColorMode] = useState('lignees');
@@ -82,10 +84,11 @@ export default function App() {
     loadData().then(setRaw).catch((e) => setErr(String(e)));
     setFont(getComputedStyle(document.body).fontFamily);
     setOldFont((getComputedStyle(document.documentElement).getPropertyValue('--font-old') || 'serif').trim() + ', Georgia, serif');
-    // frères et sœurs : le dernier choix, sinon affichés sur grand écran et enlevés sur téléphone
-    let choix = null;
-    try { choix = localStorage.getItem('roue-fratries'); } catch (e) { /* stockage refusé */ }
-    setDirect(choix ? choix === 'non' : window.innerWidth < 760);
+    // frères et sœurs et photos : le dernier choix ; au départ, parents directs seulement, avec les photos
+    try {
+      setDirect(localStorage.getItem('roue-fratries') !== 'oui');
+      setPhotos(localStorage.getItem('roue-photos') !== 'non');
+    } catch (e) { /* stockage refusé : réglages de départ */ }
     const h = readHash();
     if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
@@ -140,7 +143,8 @@ export default function App() {
   const bars = phone ? { top: 56, bottom: 64 } : strip ? { top: 64, bottom: 0 } : { top: 0, bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   const avail = stage ? Math.max(150, Math.floor((Math.min(stage.w, stage.h - bars.top - bars.bottom) / 2 - 3) / 3) * 3) : 340;
-  const opts = useMemo(() => ({ gens: wheelGens, direct, avail }), [wheelGens, direct, avail]);
+  const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
+  const opts = useMemo(() => ({ gens: wheelGens, direct, avail, rond }), [wheelGens, direct, avail, rond]);
   const geo = useMemo(() => (model ? model.geoFor({ ...opts, root }) : null), [model, root, opts]);
   const hasIn = (g, id) => id === g.root || (!g.root && (id === 'carole' || id === 'olivier')) || g.w.some((w) => w[0] === id);
 
@@ -373,6 +377,10 @@ export default function App() {
                   <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')}>Branches</button>
                 </div>
               </div>
+              {shape === 'cercle' && !all && <label className="check">
+                <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
+                Photos sur la roue
+              </label>}
               {phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs des familles' : 'Couleurs des familles alliées'}</button>}
               </>)}
             </div>
@@ -435,6 +443,7 @@ export default function App() {
       {carte && (
         <div className="carte" role="dialog" aria-label={carte.n}>
           <button className="close" onClick={() => setSelected(null)} aria-label="Fermer">×</button>
+          <Rond p={carte} />
           <h2>{shortName(P, selected)}</h2>
           <p>{[relation(model, selected).text, years(carte)].filter(Boolean).join(', ')}</p>
           <div>
