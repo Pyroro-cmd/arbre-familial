@@ -1,5 +1,5 @@
 {
- "etat": "brouillon, pas publié : accord de Nils attendu ; remplacerait le récit « Sauveteur au Havre » (notices, ord 36)",
+ "etat": "publié le 23 décembre 2026, accord de Nils",
  "data": {
   "a": 1834,
   "b": 1888,
@@ -35,5 +35,22 @@
    "dodet_a",
    "certain_jh"
   ]
+ },
+ "ancien_recit_remplace": {
+  "t": "Sauveteur au Havre",
+  "p": "1876",
+  "a": 1834,
+  "b": 1888,
+  "th": "Mer",
+  "x": [
+   "Joseph Désiré Certain est membre de la Société de sauvetage havraise. En 1876, le ministère de la Marine lui décerne une médaille d'argent « Courage et dévouement ».",
+   "Ces sociétés reposaient sur des volontaires du port. Le parrain de son fils, Onésime Durecu, présidait la société havraise."
+  ],
+  "ids": [
+   "certain_js",
+   "certain_jh"
+  ],
+  "fi": 80,
+  "s": "Albums d'Étienne Certain."
  }
 }

@@ -71,6 +71,7 @@ téléphone : 28 ancêtres sur 28, mais la roue dépasse sur les côtés (on la 
 
 Format : date, de qui, pour qui, quoi.
 
+- 23 décembre 2026, Nils pour Roman (information) : deux lignes changées dans `lib/recits.js` (titre d'un récit remplacé), rien d'autre dans le code.
 - 23 décembre 2026, Roman pour Nils : photos de famille des plus proches (parents, grands-parents, arrière-grands-parents),
   surtout l'album Certain (N3) : ce sont les ronds vides les plus visibles au centre de la roue.
 - 23 décembre 2026, Roman pour Nils : indices lus sur des arbres Geneanet pendant la recherche de photos, à vérifier dans
