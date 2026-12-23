@@ -79,7 +79,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | fait (23 décembre) : les 14 personnes ont leurs parents (Marie Rose Le Coedic confirmée par un index) |
 | N7 | Fiches en une seule liste chronologique, ligne métier / mandat en haut : **toutes les fiches (près de 3 000)**. Dates `d` déjà posées sur les « Archives et faits » ; restent les métiers cachés dans les notes à remettre dans `job`, dans l'ordre | toutes les fiches relues | plus tard (demande de Nils) |
 | N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | fait (23 décembre) : 21 sur 21 ont leurs « Archives et faits », tous par des actes lus ; compléments en Belgique dans `docs/PISTES.md` |
-| N8 | Poser le widget du jour sur son téléphone : demander à son Claude de suivre `widget-du-jour/LISEZMOI.md` | widget posé, grand carré | à faire (5 minutes, demande de Roman du 23 décembre) |
+| N8 | Poser le widget du jour sur son téléphone : demander à son Claude de suivre `widget-du-jour/LISEZMOI.md` | widget posé, grand carré | fait (23 décembre) : widget créé, à poser sur le téléphone |
 
 ## Demandes à l'autre
 

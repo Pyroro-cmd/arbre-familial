@@ -668,7 +668,8 @@ naissance (Marie Renée Perrot : née le 27 novembre 1838, déclarée le 29).
 **Doutes et pistes, Côtes-d'Armor** (rien de créé) :
 - Parents de Jean François Boncors : réglé par l'acte de 1755, Marin (ou Martin) Boncors et Françoise Floho, de Pontivy. Suite : registres de Pontivy (Morbihan),
   naissance vers 1730. Jean Marie Floho, témoin, est sans doute un parent.
-- Louis Marie Pennehouat : naissance à trouver à Saint-Nicolas-du-Pélem (1832-1835) ; Rolland Marie, charpentier, témoin en 1860, est peut-être son frère.
+- Louis Marie Pennehouat : **naissance trouvée, à mettre sur la fiche** : 3 novembre 1832 à sept heures du matin, village de Guernangroch, Saint-Nicolas-du-Pélem ;
+  père Guillaume, laboureur, 62 ans, mère Anne Le Neun, 44 ans (acte 92, 5 Mi EC 312, vue 50, `consult.aspx?image=090025480076580`) ; Rolland Marie, charpentier, témoin en 1860, est peut-être son frère.
 - Jean Saladin mort le 4 février 1844 (arbre) ou le 2 (index).
 - Louis Marie Pennehouat (1832), frères et sœurs possibles : Rolland (× Guervenou), Joseph Marie (× Le Cam), Marie Catherine (Bothoa, 8 mai 1833 ;
   père écrit « Pierre »). Son mariage avec Marie Renée Perrot n'est pas dans l'index.
