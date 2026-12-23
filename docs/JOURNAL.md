@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-23, Nils : **« Dodet et Certain », suite** : ni les almanachs de 1867-1868, ni le contrat, ni l'acte de société n'ont pu être lus (ordinateur de Nils pas joignable) ; cotes des deux notaires Jozon et du tribunal de commerce du Havre trouvées, étapes prêtes dans `docs/PISTES.md`. Aucune fiche changée.
 - 2026-12-23, Nils : **« Dodet et Certain » : l'association vient après le mariage** (8 août 1867), entre cette date et 1869, sans doute dès septembre 1868 ; reste à vérifier dans les almanachs de 1867 et 1868, le contrat de mariage et l'acte de société (`docs/PISTES.md`). Aucune fiche changée.
 - 2026-12-23, Nils : **compte créé aux Archives de l'État belges** (genealogie.arch.be). Lecture des actes van Hille en attente : l'ordinateur de Nils n'est pas joignable. Ordre prévu dans `docs/PISTES.md`.
 - 2026-12-23, Nils : **génération 6 commencée** : 44 ancêtres sur 112 n'ont aucun acte ; l'index Filae donne au moins un acte pour dix couples, sept frères et sœurs absents de l'arbre, et un prénom à vérifier (Adolphe Lecomte s'appellerait Charles Louis Joseph). **Aucune fiche changée** : l'ordinateur de Nils ne répondait plus avant l'ouverture des actes. Liste et références dans `docs/PISTES.md` (« Génération 6 »).
