@@ -705,3 +705,20 @@ Suite : Noyal en 1726 (vues 515-537), page par page.
 - Justa Élise van Renynghe (Poperinge, 1838) et la naissance de William (Dixmude, 1867) : Belgique.
 - Pennehouat, Perrot, Boncors, Saladin, Le Coedic : actes des ancêtres directs lus ; restent ceux des frères et sœurs.
 - Décès : Jean Trentesaux (Tourcoing, 22 juillet 1901), Marie Louise Destombes (Tourcoing, 9 octobre 1913), Marie Élise Lecomte (1927 ?).
+
+## Actes de la génération 5 (23 décembre 2026, Nils)
+
+Au départ, 10 ancêtres de la génération 5 sur 56 n'avaient aucun acte. **Huit en ont maintenant** (Filae, compte de Nils) : César Auguste Besnard,
+Marie Marguerite Hache, Marie Anne Scholastique Ligneau (avec son mari Antoine Alexandre Rabourdin), Victorine Bulteau, Pierre Joseph Piat et Catherine Desmettre
+(actes lus), François Benjamin Lepoutre et Justine Pauline Parent (relevés seulement). Restent en Belgique : Charles Robert van Hille (1799-1847)
+et Virginie van Woumen (mariage de 1823, sans doute à Dixmude ou à Beerst).
+- Doutes levés : parents de Catherine Desmettre = Josse et Augustine Desmettre ; mort de Victorine Bulteau = 22 octobre 1857 (celle de 1864
+  est une homonyme belge) ; naissance d'Antoine Alexandre Rabourdin = 24 septembre 1804.
+- À lire encore, à Roubaix (Archives du Nord, pas indexés sur Filae) : naissance de Justine Parent (1814), mariage de 1836, décès de 1873 et 1882,
+  décès de Pierre Joseph Piat (1863) ; à Roncq, décès de Catherine Desmettre (1877).
+- Actes d'index non lus en image (confiance 80 ou 85) : la plupart des frères et sœurs. La date de l'index est parfois celle de la déclaration.
+- Pistes : Charlotte Joseph Piat mariée à Tourcoing en 1828 avec Gabriel Joseph Desmettre (la sœur de Pierre Joseph ?) ; Victoire Natalie Ligneau, mère
+  d'Adrienne Moricet, la femme d'Alfred Rabourdin (parente de Scholastique Ligneau ?).
+- Filae : les actes « Archives de … » s'ouvrent avec `baseType=4&withImage=true` (image), les « Relevés associatifs » avec
+  `baseType=2&withImage=false` (texte seul ; l'autre adresse donne une erreur). Filtres utiles : `mln` (nom de la mère), `ffn` (prénom du père) : toute
+  une fratrie en une recherche.
