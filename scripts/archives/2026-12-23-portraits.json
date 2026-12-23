@@ -1,0 +1,828 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Roman",
+ "note": "Portraits de personnes décédées, trouvés un par un dans le navigateur (Geneanet « Photos anciennes » et arbres publics, livre Coronari 2005), regardés, recadrés et stockés dans le compartiment « propositions ». « visage » = centre (x, y) et rayon (r, en part de la largeur) du rond de profil.",
+ "ajouts": [
+  {
+   "id": 1131,
+   "personne": "apj",
+   "legende": "Antoine-Philibert-Joseph Bouchard, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/apj/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.51,
+    "y": 0.33
+   }
+  },
+  {
+   "id": 1132,
+   "personne": "emi_sib4",
+   "legende": "Jean Bouchard, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/emi_sib4/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.22,
+    "x": 0.5,
+    "y": 0.33
+   }
+  },
+  {
+   "id": 1133,
+   "personne": "joseph1720",
+   "legende": "Joseph Bouchard, négociant en vins à Beaune, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/joseph1720/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.44,
+    "y": 0.28
+   }
+  },
+  {
+   "id": 1134,
+   "personne": "pe_dagoty",
+   "legende": "Pierre-Édouard Dagoty âgé, pastel",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pe_dagoty/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.34,
+    "x": 0.52,
+    "y": 0.46
+   }
+  },
+  {
+   "id": 1135,
+   "personne": "dechaux_b",
+   "legende": "Bernard Dechaux, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/dechaux_b/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.2,
+    "x": 0.51,
+    "y": 0.265
+   }
+  },
+  {
+   "id": 1136,
+   "personne": "dechaux_r",
+   "legende": "Rose Judith Théodorine Dechaux, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/dechaux_r/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.53,
+    "y": 0.36
+   }
+  },
+  {
+   "id": 1137,
+   "personne": "ferrand_jc",
+   "legende": "Jeanne Clara Ferrand et deux enfants, tableau",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/ferrand_jc/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.16,
+    "x": 0.645,
+    "y": 0.265
+   }
+  },
+  {
+   "id": 1138,
+   "personne": "florin_fh",
+   "legende": "Félicité Hyacinthe Florin, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/florin_fh/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.18,
+    "x": 0.5,
+    "y": 0.275
+   }
+  },
+  {
+   "id": 1139,
+   "personne": "edouard",
+   "legende": "Édouard Gautier-Dagoty, peintre et graveur, avec sa palette",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/edouard/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.21,
+    "x": 0.57,
+    "y": 0.35
+   }
+  },
+  {
+   "id": 1140,
+   "personne": "jacques_fabien",
+   "legende": "Jacques-Fabien Gautier-Dagoty, portrait ovale",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 80,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/jacques_fabien/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.49,
+    "y": 0.37
+   }
+  },
+  {
+   "id": 1141,
+   "personne": "pf51_sib1",
+   "legende": "Adolphe-François-Benjamin Lepoutre, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pf51_sib1/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.26,
+    "x": 0.41,
+    "y": 0.32
+   }
+  },
+  {
+   "id": 1142,
+   "personne": "maufoux_t",
+   "legende": "Théodorine Maufoux, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/maufoux_t/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.16,
+    "x": 0.47,
+    "y": 0.265
+   }
+  },
+  {
+   "id": 1143,
+   "personne": "merandon_n",
+   "legende": "Nicole Merandon, pastel",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/merandon_n/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.25,
+    "x": 0.39,
+    "y": 0.3
+   }
+  },
+  {
+   "id": 1144,
+   "personne": "fv_morelot1715",
+   "legende": "Denis Blaise Morelot, chirurgien des hospices de Beaune, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/fv_morelot1715/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.28,
+    "x": 0.6,
+    "y": 0.32
+   }
+  },
+  {
+   "id": 1145,
+   "personne": "morelot_s",
+   "legende": "Simon Étienne Hugues Morelot, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/morelot_s/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.23,
+    "x": 0.5,
+    "y": 0.31
+   }
+  },
+  {
+   "id": 1146,
+   "personne": "moyne_l",
+   "legende": "Jeanne Louise Marie Moyne, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/moyne_l/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.23,
+    "x": 0.48,
+    "y": 0.4
+   }
+  },
+  {
+   "id": 1147,
+   "personne": "parent_pm",
+   "legende": "Pierre-Martin Parent, portrait",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 80,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/parent_pm/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.2,
+    "x": 0.6,
+    "y": 0.25
+   }
+  },
+  {
+   "id": 1148,
+   "personne": "pf1773",
+   "legende": "Pierre-François Lepoutre, portrait dessiné",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pf1773/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.25,
+    "x": 0.49,
+    "y": 0.34
+   }
+  },
+  {
+   "id": 1149,
+   "personne": "roussel_c",
+   "legende": "Marie Clémentine Blanche Roussel, portrait dessiné",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/roussel_c/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.27,
+    "x": 0.51,
+    "y": 0.34
+   }
+  },
+  {
+   "id": 1150,
+   "personne": "rousselain_m",
+   "legende": "Marie Rousselain, portrait ovale",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 80,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/rousselain_m/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.18,
+    "x": 0.5,
+    "y": 0.34
+   }
+  },
+  {
+   "id": 1151,
+   "personne": "wibaux_dh",
+   "legende": "Désiré Hippolyte Wibaux, portrait peint",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Eric Lepoutre (arbre « madrier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/madrier?lang=fr",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/wibaux_dh/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.21,
+    "x": 0.55,
+    "y": 0.22
+   }
+  },
+  {
+   "id": 1152,
+   "personne": "pj",
+   "legende": "Pierre Jean van Hille, huile sur toile, école flamande, XVIIIe siècle",
+   "source": "Coronari Auctions",
+   "licence": "Tableau ancien ; photo de la maison de vente Coronari",
+   "url": "https://www.coronariauctions.com/cn/2026-1-january-auction/22221-flemish-school-portrait-of-pieter-jan-van-hille-oil-on-canvas-18th-c",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pj/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.17,
+    "x": 0.455,
+    "y": 0.24
+   }
+  },
+  {
+   "id": 1153,
+   "personne": "vh_barbe",
+   "legende": "Barbe Cécile Constance van Hille, huile sur panneau, XIXe siècle",
+   "source": "Coronari Auctions",
+   "licence": "Tableau ancien ; photo de la maison de vente Coronari",
+   "url": "https://www.coronariauctions.com/cn/2026-1-january-auction/22228-belgian-school-portrait-of-barbe-cecile-constance-van-hille-oil-on-panel-19th-c",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/vh_barbe/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.21,
+    "x": 0.49,
+    "y": 0.32
+   }
+  },
+  {
+   "id": 1154,
+   "personne": "cadock_mc",
+   "legende": "Marie-Caroline Cadock, double portrait avec son mari daté 1785 (sans doute une copie du XXe siècle)",
+   "source": "Coronari Auctions",
+   "licence": "Tableau ancien ; photo de la maison de vente Coronari",
+   "url": "https://www.coronariauctions.com/cn/2025-5-autumn-auction/22208-belgian-school-double-portrait-of-pieter-philips-van-hille-and-marie-caroline-cadock-oil-on-canvas-dated-1785-20th-c",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/cadock_mc/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.17,
+    "x": 0.45,
+    "y": 0.33
+   }
+  },
+  {
+   "id": 1155,
+   "personne": "pp",
+   "legende": "Pierre Philippe van Hille, double portrait avec sa femme daté 1785 (sans doute une copie du XXe siècle)",
+   "source": "Coronari Auctions",
+   "licence": "Tableau ancien ; photo de la maison de vente Coronari",
+   "url": "https://www.coronariauctions.com/cn/2025-5-autumn-auction/22208-belgian-school-double-portrait-of-pieter-philips-van-hille-and-marie-caroline-cadock-oil-on-canvas-dated-1785-20th-c",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pp/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.16,
+    "x": 0.64,
+    "y": 0.28
+   }
+  },
+  {
+   "id": 1156,
+   "personne": "destombes_ml",
+   "legende": "Marie Louise Destombes, épouse Trentesaux, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Arnaud Duvillier (arbre « duvillier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/duvillier?lang=fr&n=destombes&p=louise",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/destombes_ml/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.55,
+    "y": 0.31
+   }
+  },
+  {
+   "id": 1157,
+   "personne": "trentesaux_jb",
+   "legende": "Jean Baptiste Trentesaux, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Arnaud Duvillier (arbre « duvillier ») sur Geneanet",
+   "url": "https://gw.geneanet.org/duvillier?lang=fr&n=trentesaux&p=jean",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/trentesaux_jb/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.24,
+    "x": 0.47,
+    "y": 0.31
+   }
+  },
+  {
+   "id": 1158,
+   "personne": "renynghe_cl",
+   "legende": "Charles van Renynghe, portrait reproduit dans un livre",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Louis van Renynghe (arbre « lvanrenynghe ») sur Geneanet",
+   "url": "https://gw.geneanet.org/lvanrenynghe?lang=fr&n=van+renynghe&p=charles",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/renynghe_cl/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.2,
+    "x": 0.48,
+    "y": 0.21
+   }
+  },
+  {
+   "id": 1159,
+   "personne": "ren_sib1",
+   "legende": "Achille van Renynghe de Voxvrie, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Louis van Renynghe (arbre « lvanrenynghe ») sur Geneanet",
+   "url": "https://gw.geneanet.org/lvanrenynghe?lang=fr&n=van+renynghe+de+voxvrie&p=achille",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/ren_sib1/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.17,
+    "x": 0.52,
+    "y": 0.36
+   }
+  },
+  {
+   "id": 1160,
+   "personne": "ren_sib2",
+   "legende": "Sidonie van Renynghe, épouse van Woumen, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Louis van Renynghe (arbre « lvanrenynghe ») sur Geneanet",
+   "url": "https://gw.geneanet.org/lvanrenynghe?lang=fr&n=van+renynghe&p=sidonie",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/ren_sib2/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.36,
+    "x": 0.5,
+    "y": 0.42
+   }
+  },
+  {
+   "id": 1161,
+   "personne": "emi_sib0",
+   "legende": "Bernard Bouchard âgé, détail d’une photo de famille",
+   "source": "Geneanet",
+   "licence": "Photo partagée sur Geneanet (arbre « gonemichet »)",
+   "url": "https://gw.geneanet.org/gonemichet?lang=fr&n=bouchard&oc=1&p=bernard",
+   "conf": 80,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/emi_sib0/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.36,
+    "x": 0.44,
+    "y": 0.32
+   }
+  },
+  {
+   "id": 1162,
+   "personne": "jul_sib3",
+   "legende": "Agathe Bouchard, épouse Lombart, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée sur Geneanet (arbre « jean1614 »)",
+   "url": "https://gw.geneanet.org/jean1614?lang=fr&n=bouchard&p=agathe",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/jul_sib3/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.34,
+    "x": 0.49,
+    "y": 0.4
+   }
+  },
+  {
+   "id": 1163,
+   "personne": "pen_p_sib0",
+   "legende": "Henri Pennehouat en uniforme, 1915",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Claire Le Bouar (arbre « clarinette19 ») sur Geneanet",
+   "url": "https://gw.geneanet.org/clarinette19?lang=fr&n=pennehouat&p=henri+louis+marie",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pen_p_sib0/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.17,
+    "x": 0.49,
+    "y": 0.33
+   }
+  },
+  {
+   "id": 1164,
+   "personne": "pen_p_sib1",
+   "legende": "Théophile Pennehouat vers 1910 (mort en 1915 à Vienne-le-Château)",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Claire Le Bouar (arbre « clarinette19 ») sur Geneanet",
+   "url": "https://gw.geneanet.org/clarinette19?lang=fr&n=pennehouat&p=theophile",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pen_p_sib1/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.18,
+    "x": 0.47,
+    "y": 0.23
+   }
+  },
+  {
+   "id": 1165,
+   "personne": "pen_guill",
+   "legende": "Guillaume Marie Pennehouat, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Claire Le Bouar (arbre « clarinette19 ») sur Geneanet",
+   "url": "https://gw.geneanet.org/clarinette19?lang=fr&n=penhoat+penancoat+pennehouat&p=guillaume+marie",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/pen_guill/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.2,
+    "x": 0.5,
+    "y": 0.25
+   }
+  },
+  {
+   "id": 1166,
+   "personne": "fery_l",
+   "legende": "Léonie Féry, épouse Pennehouat, en coiffe bretonne",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Claire Le Bouar (arbre « clarinette19 ») sur Geneanet",
+   "url": "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=leonie+anne+marie",
+   "conf": 90,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/fery_l/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.32,
+    "x": 0.5,
+    "y": 0.36
+   }
+  },
+  {
+   "id": 1167,
+   "personne": "wibb_sib2",
+   "legende": "Théodore Louis Wibaux, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée sur Geneanet (arbre « pierredumont »)",
+   "url": "https://gw.geneanet.org/pierredumont?lang=fr&n=wibaux",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/wibb_sib2/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.27,
+    "x": 0.5,
+    "y": 0.37
+   }
+  },
+  {
+   "id": 1168,
+   "personne": "wibj_sib3",
+   "legende": "Bonami Wibaux, photographie",
+   "source": "Geneanet",
+   "licence": "Photo partagée sur Geneanet (arbre « pierredumont »)",
+   "url": "https://gw.geneanet.org/pierredumont?lang=fr&n=wibaux",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/wibj_sib3/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.3,
+    "x": 0.5,
+    "y": 0.35
+   }
+  },
+  {
+   "id": 1169,
+   "personne": "morelot_t_sib0",
+   "legende": "Louis-Romain Morelot, photographie ancienne",
+   "source": "Geneanet",
+   "licence": "Photo partagée sur Geneanet (arbre « benraulin »)",
+   "url": "https://gw.geneanet.org/benraulin?lang=fr&n=morelot&p=louis+romain",
+   "conf": 85,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/morelot_t_sib0/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.22,
+    "x": 0.59,
+    "y": 0.25
+   }
+  },
+  {
+   "id": 1170,
+   "personne": "fv_morelot1565",
+   "legende": "Nicolas Morelot, portrait peint présenté comme le sien (à confirmer)",
+   "source": "Geneanet",
+   "licence": "Photo partagée par Xavier Garrigue (arbre « xasimir ») sur Geneanet",
+   "url": "https://gw.geneanet.org/xasimir?lang=fr&n=morelot&p=nicolas",
+   "conf": 55,
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/fv_morelot1565/portrait-2026-12-23.jpg",
+   "visage": {
+    "r": 0.23,
+    "x": 0.55,
+    "y": 0.24
+   }
+  }
+ ],
+ "cadrages": [
+  {
+   "id": 44,
+   "personne": "joseph_l",
+   "visage": {
+    "r": 0.17,
+    "x": 0.52,
+    "y": 0.22
+   }
+  },
+  {
+   "id": 45,
+   "personne": "william",
+   "visage": {
+    "r": 0.25,
+    "x": 0.43,
+    "y": 0.42
+   }
+  },
+  {
+   "id": 46,
+   "personne": "piat_rm",
+   "visage": {
+    "r": 0.23,
+    "x": 0.5,
+    "y": 0.38
+   }
+  },
+  {
+   "id": 47,
+   "personne": "crj",
+   "visage": {
+    "r": 0.27,
+    "x": 0.48,
+    "y": 0.4
+   }
+  },
+  {
+   "id": 48,
+   "personne": "renynghe_je",
+   "visage": {
+    "r": 0.21,
+    "x": 0.57,
+    "y": 0.46
+   }
+  },
+  {
+   "id": 49,
+   "personne": "pf1851",
+   "visage": {
+    "r": 0.23,
+    "x": 0.52,
+    "y": 0.32
+   }
+  },
+  {
+   "id": 50,
+   "personne": "wibaux_j",
+   "visage": {
+    "r": 0.11,
+    "x": 0.61,
+    "y": 0.15
+   }
+  },
+  {
+   "id": 51,
+   "personne": "fba",
+   "visage": {
+    "r": 0.24,
+    "x": 0.5,
+    "y": 0.3
+   }
+  },
+  {
+   "id": 52,
+   "personne": "parent_jp",
+   "visage": {
+    "r": 0.3,
+    "x": 0.5,
+    "y": 0.33
+   }
+  },
+  {
+   "id": 53,
+   "personne": "wibaux_b",
+   "visage": {
+    "r": 0.26,
+    "x": 0.52,
+    "y": 0.3
+   }
+  },
+  {
+   "id": 54,
+   "personne": "emilie_b",
+   "visage": {
+    "r": 0.4,
+    "x": 0.5,
+    "y": 0.13
+   }
+  },
+  {
+   "id": 55,
+   "personne": "julien",
+   "visage": {
+    "r": 0.2,
+    "x": 0.52,
+    "y": 0.3
+   }
+  },
+  {
+   "id": 56,
+   "personne": "clara",
+   "visage": {
+    "r": 0.085,
+    "x": 0.755,
+    "y": 0.2
+   }
+  },
+  {
+   "id": 57,
+   "personne": "bernard",
+   "visage": {
+    "r": 0.36,
+    "x": 0.42,
+    "y": 0.14
+   }
+  },
+  {
+   "id": 58,
+   "personne": "morelot_t",
+   "visage": {
+    "r": 0.32,
+    "x": 0.5,
+    "y": 0.13
+   }
+  },
+  {
+   "id": 59,
+   "personne": "cuginaud_nj",
+   "visage": {
+    "r": 0.19,
+    "x": 0.44,
+    "y": 0.2
+   }
+  },
+  {
+   "id": 60,
+   "personne": "emilie_gd",
+   "visage": {
+    "r": 0.12,
+    "x": 0.56,
+    "y": 0.34
+   }
+  },
+  {
+   "id": 210,
+   "personne": "pp",
+   "visage": {
+    "r": 0.15,
+    "x": 0.66,
+    "y": 0.24
+   }
+  },
+  {
+   "id": 211,
+   "personne": "jb_vh",
+   "visage": {
+    "r": 0.24,
+    "x": 0.47,
+    "y": 0.21
+   }
+  },
+  {
+   "id": 212,
+   "personne": "jb_vh",
+   "visage": {
+    "r": 0.2,
+    "x": 0.5,
+    "y": 0.25
+   }
+  },
+  {
+   "id": 213,
+   "personne": "emilia_vh",
+   "visage": {
+    "r": 0.19,
+    "x": 0.6,
+    "y": 0.24
+   }
+  },
+  {
+   "id": 215,
+   "personne": "woumen_cr1800",
+   "visage": {
+    "r": 0.19,
+    "x": 0.49,
+    "y": 0.25
+   }
+  },
+  {
+   "id": 287,
+   "personne": "pf1735",
+   "visage": {
+    "r": 0.17,
+    "x": 0.5,
+    "y": 0.36
+   }
+  }
+ ],
+ "correction": {
+  "id": 272,
+  "personne": "edo_sib1",
+  "fait": "tableau peint par lui (Marie-Antoinette), et non son portrait : passe de « portrait » à « document »"
+ },
+ "ecartes": [
+  "Michel Fery : illustration de gendarmes, pas lui",
+  "Louis Benoît van Renynghe : le dessin montre son frère Joseph (1773-1849)",
+  "Marie-Angélique Delputte : photographie alors qu'elle est morte vers 1800",
+  "Émile Rabourdin : buste trouvé seulement avec le filigrane d'une agence photo (arbre « mikael5 »), copie libre à chercher",
+  "Gérard van Hille : l'image en attente montre un pompier masqué"
+ ]
+}

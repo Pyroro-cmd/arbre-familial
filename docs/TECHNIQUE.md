@@ -252,6 +252,12 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   la version qui tient ; `tree` = familles (enfant, père, mère, fratrie) ; `filOf` = cases du fil d'une personne ; le reste
   s'efface (`FADE`). Bords et traits : `PERE`, `MERE`, `NOIR`.
 - `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne.
-- `model.geoFor({ root, gens, direct, avail })` donne la roue et la garde en mémoire. `App.js` : `root`, `wheelGens`,
+- `model.geoFor({ root, gens, direct, avail, rond })` donne la roue et la garde en mémoire. `App.js` : `root`, `wheelGens`,
   `direct`, `openWheel`, `locate` (trouve la roue où montrer une personne), `inset` (place prise par la fiche et les
   barres), `carte` (téléphone), lien `#r=<id>` et bouton retour, choix des fratries gardé (`roue-fratries`).
+- Ronds de profil : `lib/photos.js` (`portraitDe` = photo validée, sinon meilleur `portrait` ou `photo` de confiance 50 et
+  plus, ceux dont le visage est cadré d'abord ; `cadrage` = style CSS), `components/Rond.js` (fil, carte du téléphone),
+  `disque` dans `Wheel.js` (roue, visage toujours droit). Cadrage : `images.details.visage = { x, y, r }`, centre du visage
+  en part de la largeur et de la hauteur, rayon en part de la largeur ; à remplir à chaque portrait ajouté, sinon le haut
+  de l'image est pris. `rond` dans `buildRound` réserve la place du rond (`caser` : à côté, au-dessous ou au bout du
+  texte). Réglage gardé : `roue-photos`.

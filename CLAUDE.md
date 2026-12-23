@@ -84,7 +84,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **cases de même taille sur un
   même cercle** (ancêtres entre eux, frères et sœurs entre eux) ; **texte à taille fixe à l'écran**, noms 13 px, reste
   11 px ; la roue s'adapte aux noms, jamais l'inverse. **Parenté toujours visible** : bleu = père, rose = mère, trait de
-  l'enfant vers ses parents, fil écrit jusqu'à Carole ou Olivier. Bouton « Frères et sœurs » pour les enlever.
+  l'enfant vers ses parents, fil écrit jusqu'à Carole ou Olivier. Frères et sœurs enlevés
+  au départ, bouton « Frères et sœurs » pour les remettre.
+- Photos de profil (Roman, 23 décembre 2026) : en avoir le plus possible ; toujours **afficher la photo**, pas seulement un
+  lien, même pour les portraits trouvés sur Geneanet, dans un livre ou une vente. Rond de profil sur la roue, silhouette sans
+  photo. Restent valables : personnes décédées seulement, image regardée et identité vérifiée, source et auteur écrits,
+  jamais un lieu à la place d'un visage, pas d'image avec le filigrane d'une agence.
 - Textes du site (Roman, 23 décembre 2026) : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes) ; ne pas en ajouter.
 - Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
@@ -162,7 +167,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   validation sur `/photos/valider`.
 - Roue (23 décembre 2026) : autant de générations que l'écran en montre en entier (3 sur téléphone, 4 ou 5 sur
   ordinateur), réglable ; « Voir sa roue » ou double clic met une personne au centre, lien `#r=<id>` ; le fil à gauche (en
-  haut sur téléphone) ; frères et sœurs affichés au départ sur ordinateur, enlevés sur téléphone (choix gardé) ; téléphone :
+  haut sur téléphone) ; frères et sœurs enlevés au départ (choix gardé) ; ronds de profil, à enlever dans « Réglages » ; téléphone :
   carte courte au toucher. « Toutes » les générations garde l'ancienne géométrie (cases inégales).
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
@@ -177,12 +182,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D5 (design) faites le 23 décembre ; à relire par Roman et Nils sur le site.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D7 (design) faites le 23 décembre ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
-  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 17 ancêtres directs avec
-  portrait (Geneanet, arbre « madrier » d'Eric Lepoutre, à parcourir encore).
+  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 61 personnes avec
+  portrait (23 décembre 2026) ; à trouver surtout dans la famille : parents, grands-parents et arrière-grands-parents (envoi sur `/photos`).
 - Famille de Dixmude : Westhoek verbeeldt fouillé pour « van Hille », « van Woumen », « Cadock »,
   « Renynghe » et journaux historiques (18 décembre 2026, Chrome de Roman) ; reste à rattacher des maisons
   Cadock et van Renynghe. Détail et méthode dans `docs/PISTES.md`.
@@ -219,6 +224,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : photos de profil : rond sur chaque case de la roue (visage toujours droit ; silhouette si aucune photo), dans le fil et sur la carte du téléphone ; portraits passés de 22 à 61 personnes, tous affichés chez nous (Geneanet « Photos anciennes » et arbres publics, livre Coronari), dont Guillaume Pennehouat et Léonie Féry, premiers visages du côté d'Olivier. Frères et sœurs enlevés au départ sur tous les écrans. Écartés : pas la bonne personne ou filigrane d'agence. Pour les parents et grands-parents, seules les photos de famille manquent. Trace : `scripts/archives/2026-12-23-portraits.*`.
 - 2026-12-23, Nils : **Joseph Désiré Certain, sauveteur : médaille d'or de 1878** (chevaux emportés arrêtés le 20 décembre 1877), médaille d'argent de 1876 et élection au conseil des sauveteurs du Havre, trouvées dans le *Journal de Rouen*, **cherchable par mot sur le site des AD76** (méthode dans `docs/PISTES.md`, utile à toutes les familles de Seine-Maritime). Gallica abandonné (contrôle en boucle). Trace : `scripts/archives/2026-12-23-medailles-certain-journal-rouen.*`.
 - 2026-12-23, Roman : roue refaite pour la cohérence : sur chaque cercle, tous les ancêtres ont la même taille de case (et les frères et sœurs entre eux) ; lien de parenté constant (bord bleu = père, bord rose = mère, trait de l'enfant vers ses parents, « mère de Gérard » écrit dans la case, fil complet « sa mère, son père… » à gauche de la roue, en haut sur téléphone, et dans la fiche) ; bouton « Frères et sœurs » pour les enlever ; toucher une personne laisse son fil en couleur et efface le reste ; téléphone : roue entière sans glisser, commandes en bas, carte courte au toucher. Testé sur 9 tailles d'écran et 3 510 roues.
 - 2026-12-23, Nils : mère d'Angélique Dodet trouvée : morte à Chaumont (Haute-Marne) le 6 janvier 1895 chez son gendre Sédille, architecte (fiche corrigée). Foyer Certain-Dodet trouvé au recensement du Havre de 1876 (rue Saint-Jacques, vue 280) : lui déjà employé des postes, elle marchande de fruits, une domestique ; ajouté à 3 fiches. En attente : Gallica (contrôle à passer par Nils) pour la médaille de 1876 et une faillite éventuelle. Traces : `scripts/archives/2026-12-23-deces-faucheron-chaumont.*` et `2026-12-23-recensement-havre-1876.*`.
@@ -228,4 +234,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.
 - 2026-12-23, Nils : textes à jour des deux courriels sur Angélique Dodet redonnés à Nils (phrase sur Carbonel corrigée ; tutelle des enfants, justice de paix du Havre 1883-1888, ajoutée pour les AD76) ; pas encore envoyés.
 - 2026-12-23, Nils : délibérations de Saint-Yon 1880-1884 (table et séances clés) : rien sur Angélique Dodet ; le Dr Cortyl ne dirige l'asile que depuis le 16 juillet 1882 (avant : Dr Rousselin) ; pression du préfet pour faire sortir des malades (10 juillet 1882) ; enquête sur les familles décidée après sa mort (21 avril 1883). Recherches en ligne de N1 closes, restent les courriels.
-- 2026-12-23, Nils : Almanach du commerce du Havre (Nutrisco, cherchable par mot) : « Dodet et Certain », parc aux huîtres et restaurant en 1869 (gendre et beau-père associés), Certain seul en 1870, puis étal de fruits n° 2 place du Vieux-Marché de 1877 à 1884 ; mère à l'étal 92 ; ajouté à 4 fiches. *Le Petit Havre* de 1882 pas cherchable par mot. Trace : `scripts/archives/2026-12-23-almanach-havre-certain-dodet.*`.

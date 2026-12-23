@@ -377,10 +377,10 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     }
     ctx.globalAlpha = 1;
     // rond de profil : le portrait s'il existe, sinon une silhouette
-    const disque = (x, y, rot, rad, photo, ink) => {
+    // (toujours droit, même quand le texte de la case est penché : un visage se lit debout)
+    const disque = (x, y, rad, photo, ink) => {
       ctx.save();
       ctx.translate(x, y);
-      ctx.rotate(rot);
       ctx.beginPath();
       ctx.arc(0, 0, rad, 0, TAU);
       ctx.fillStyle = 'rgba(255,255,255,0.62)';
@@ -418,7 +418,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const rot = lay.arc ? (Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2) : Math.cos(w.mid) < -0.0001 ? w.mid + Math.PI : w.mid;
       let x = Math.cos(w.mid) * lay.rd * px, y = Math.sin(w.mid) * lay.rd * px;
       if (lay.mode === 'cote') { const o = (-(lay.v.bw + 4) / 2) * px; x += Math.cos(rot) * o; y += Math.sin(rot) * o; }
-      disque(x, y, rot, (lay.d / 2) * px, w.photo, w.col.ink);
+      disque(x, y, (lay.d / 2) * px, w.photo, w.col.ink);
     };
 
     // centre
@@ -465,7 +465,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const ph = data.round && portraitDe(P[root]);
       if (ph && centerR * s > 44) {
         // au centre : le portrait au-dessus du nom
-        disque(0, -centerR * 0.4, 0, centerR * 0.4, ph, '#141B2B');
+        disque(0, -centerR * 0.4, centerR * 0.4, ph, '#141B2B');
         write(mots, 0, (centerR * s * 0.02 + 4 + (mots.length * LH_NAME) / 2) * px, '#141B2B');
       } else nameAt([...mots, ...(years(P[root]) ? [[years(P[root]), 0]] : [])], 0);
     } else {
