@@ -4,7 +4,8 @@ import { years, relation, contextAt, firstYear, epoque, enClair, capital } from 
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
-import { docUrl, cadrage } from '@/lib/photos';
+import Souvenirs from './Souvenirs';
+import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
 const ARC_KINDS = [
   ['fonction', 'Fonctions et mandats'],
@@ -27,24 +28,6 @@ function Chips({ list, P, onOpen }) {
       ))}
     </div>
   );
-}
-
-// Galerie : toutes les images d'une personne (photo validée, images trouvées, documents
-// d'archives), rangées de la meilleure à la moins bonne. La première sert de photo de profil.
-const KIND_LABEL = { photo: 'Photo', portrait: 'Portrait', document: 'Document', signature: 'Signature', lieu: 'Lieu', metier: 'Son métier' };
-// Une image de lieu porte le nom de la ville ou du village (« Roubaix ») plutôt que « Son lieu » ;
-// sa légende garde le reste (« lieu de naissance »).
-const labelOf = (im) => (im.k === 'lieu' && im.t ? im.t.split(',')[0].trim() : KIND_LABEL[im.k]);
-const textOf = (im) => (im.k === 'lieu' && im.t ? im.t.split(',').slice(1).join(',').trim() : im.t);
-function galerie(p) {
-  const out = [];
-  if (p.photo) out.push({ key: 'photo', k: 'photo', src: p.photo, t: 'Photo de famille', conf: 100 });
-  for (const im of p.imgs || []) out.push({ key: 'i' + im.id, id: im.id, k: im.k, src: docUrl(im.path), t: im.t, s: im.s, l: im.l, u: im.u, conf: im.conf, v: im.v });
-  (p.arc || []).forEach((a, pos) => {
-    if (a.img) out.push({ key: 'a' + pos, pos, k: 'document', src: docUrl(a.img), t: a.t, s: a.s, u: a.u, conf: a.conf ?? 80, arcText: a.t });
-  });
-  const rang = (x) => ({ photo: 0, portrait: x.conf >= 50 ? 1 : 3.5, document: 2, signature: 2, lieu: 3, metier: 4 }[x.k] ?? 5);
-  return out.sort((a, b) => rang(a) - rang(b) || (b.v ? 1 : 0) - (a.v ? 1 : 0) || b.conf - a.conf);
 }
 
 // Grande image avec sa légende, sa source, sa licence et son badge.
@@ -133,7 +116,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, avecFil = true }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -247,11 +230,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </button>
         )}
         {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
+        {onPrint && <button onClick={onPrint}>Imprimer sa roue</button>}
         <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
         {!p.photo && !photoSent ? <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>
           : <a className="btn-link" href={`/photos?p=${id}`}>Envoyer d'autres photos</a>}
       </div>
       {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
+
+      <Souvenirs id={id} p={p} />
 
       {p.arc && p.arc.length > 0 && (
         <section className="archives">

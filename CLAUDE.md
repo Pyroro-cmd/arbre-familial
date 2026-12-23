@@ -97,11 +97,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
 - Forme Arbre : une branche à la fois au départ (van Hille), en entier, avec ‹ › pour passer
   aux suivantes ; carte cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
-  ouvert d'office, bouton « Récit suivant » ; photo de profil jamais prise d'un lieu (choix de
+  ouvert d'office, « Récit suivant » dans l'ordre du temps et « au hasard » à part (Roman, 23 décembre) ; photo de profil jamais prise d'un lieu (choix de
   Nils, 15 décembre 2026).
 - Roue : fratries rangées comme sur l'ancien site, parents au-dessus de toute la fratrie
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
+- Pas de page d'accueil ni de « Où suis-je ? » (Roman, 23 décembre 2026) : le site s'ouvre sur la roue complète.
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
 - Site réservé à la famille par un code d'accès unique (choix de Nils avec l'accord de Roman,
   12 décembre 2026 ; avant : site public sans connexion). Niveau choisi : « porte d'entrée »
@@ -158,23 +159,22 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   (seul le haché est gardé, dans `admin_config`).
 - Base : table `persons` (≈2 900 personnes ; JSON `parents`, `children`, `siblings`, `spouses`,
   `archives` = éléments « Archives et faits » `{k, t, s, u, conf, img}`), `images` (galerie),
-  `photo_proposals`, `corrections`, `trouvailles`. Fonctions Edge `deposer-document` et
+  `photo_proposals`, `corrections`, `trouvailles`, `souvenirs` (fermée : passer par ses fonctions). Fonctions Edge `deposer-document` et
   `moissonneuse` (jeton `x-jeton`, jamais écrit dans le dépôt).
 
 ## État actuel (résumé ; détail dans `docs/TECHNIQUE.md`)
 
 - Site en ligne, réservé à la famille par un code d'accès (depuis le 12 décembre 2026), non indexé.
-- Onglets : Arbre (formes Roue, Arbre, Ancien), Carte (Lieux, Berceaux, Trajets, Origines,
-  voyages remarquables), Lignées, Métiers, Récits, Constellation ; envoi de photos sur `/photos`,
-  validation sur `/photos/valider`.
+- Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Dessin, Portraits, Lignées, Constellation), Carte (Lieux, Berceaux,
+  Trajets, Origines, voyages remarquables), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
+  souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
 - Roue (23 décembre 2026) : **complète à l'ouverture** (20 générations, entière à l'écran) ; les noms lointains viennent en
   zoomant ou en touchant ; 5, 4 ou « Proches » dans « Réglages » ; « Voir sa roue » ou double clic met une personne au centre, lien `#r=<id>` ; le fil à gauche (en
   haut sur téléphone) ; frères et sœurs enlevés au départ (choix gardé) ; ronds de profil, à enlever dans « Réglages » ; téléphone :
   carte courte au toucher. Géométrie : `lib/fullLayout.js`.
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
-- Arbre : une branche à la fois (‹ ›) ou tout l'arbre ; Récits : récit au hasard + « Récit suivant » ;
-  icône du site = miniature de la roue (15 décembre 2026). Forme Arbre (20 décembre 2026) : toucher un nom de branche
+- Branches : une à la fois (‹ ›) ou tout l'arbre ; Récits illustrés, « Ce jour-là » en haut ; icône du site = miniature de la roue (15 décembre 2026). Forme Arbre (20 décembre 2026) : toucher un nom de branche
   l'agrandit, double toucher = zoom, aide en bas, cadrage qui évite le panneau des réglages, étiquettes adaptées au téléphone.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
@@ -184,7 +184,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D10 (design) faites le 23 décembre ; P3 à P8 acceptées par Roman (P1 et P2 refusées), en cours.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D10 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -226,6 +226,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : propositions P3 à P8 faites. **Quatre onglets** (Arbre, Carte, Métiers, Récits), l'onglet Arbre réunit Roue, Branches, Dessin, **Portraits** (63 visages par génération, puis 20 proches dont la photo manque), Lignées et Constellation ; **« Ce jour-là »** (en haut des Récits et à côté de la roue) ; **récits illustrés** (portraits, document ou lieu), précédent et suivant dans l'ordre, « au hasard » à part ; **imprimer** une roue en A4 ou A3 (papier, PDF, image) ; **souvenirs** sur chaque fiche : écrire, enregistrer sa voix, importer un document, après validation. Nouvelle table `souvenirs` et nouveau compartiment de fichiers (migration `20261223135202_souvenirs`), aucune table existante modifiée ; accès vérifié : rien n'est lisible ni déposable sans le code. Testé sur 7 tailles d'écran.
 - 2026-12-23, Nils : **parents de Céleste Hortense Vimont trouvés (N4)** : Étienne Noël Vimont et Victoire Célestine Hoddé, cultivateurs au Boullay-les-Deux-Églises ; plus personne sans parents à la génération 4. 17 fiches créées (10 ancêtres directs jusqu'à la génération 7, 7 frères et sœurs), 2 fiches complétées ; 2 944 personnes. Méthode des Archives d'Eure-et-Loir notée. Trace : `scripts/archives/2026-12-23-parents-celeste-vimont.*`.
 - 2026-12-23, Roman : **la roue s'ouvre complète, avec toutes les générations** (demande de Roman ; avant : 3 ou 4 générations). À l'ouverture, les plus proches sont écrits (3 générations sur ordinateur, parents et grands-parents sur téléphone) et toutes les autres sont de fins cercles de couleur ; en zoomant, les cercles s'épaississent et les noms, photos et dates apparaissent, toujours à la même taille ; cases égales sur un même cercle, trait de l'enfant à ses deux parents jusqu'au bout. Toucher une case trop petite s'en approche. Réponses de Roman aux propositions : oui à P3, P4, P5, P6, P7 (avec import de documents) et P8 ; non à P1 et P2 (`docs/REPARTITION.md`).
 - 2026-12-23, Nils : Angélique Dodet (N1) : recherches en ligne finies ; aucun autre enfant né au Havre entre 1873 et 1877 (fiche complétée), rien dans le *Journal de Rouen* de 1882-1883 ; restent les deux courriels. N4 (parents de Céleste Vimont) commencée. Trace : `scripts/archives/2026-12-23-naissances-certain-havre-1873-1877.*`.
@@ -235,4 +236,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : fiche d'Angélique Dodet refaite en recueil des recherches : 28 éléments (12 anciens gardés, 16 ajoutés : parents, sœur, tantes, enfants, mari, adresses, rue d'Albanie, asile, hypothèses, ce qui reste à chercher) ; âge corrigé (35 ans) aussi dans le récit « L'asile, puis l'exil vers Paris ». Brouillon d'un récit « L'homme qui sauva l'évêque de Gibraltar » (remplacerait « Sauveteur au Havre »), accord de Nils attendu. Traces : `scripts/archives/2026-12-23-fiche-angelique-dodet.*` et `2026-12-23-brouillon-recit-sauveteur.json`.
 - 2026-12-23, Nils : Joseph Désiré Certain, suite (*Journal de Rouen*) : première médaille d'argent le 8 juin 1864 (il transporte déjà les dépêches de la poste maritime) et récit complet du sauvetage du 3 août 1876 : l'évêque anglican de Gibraltar, M. Trower, sauvé au Grand-Quai du Havre, sa femme morte peu après. Ni faillite, ni avis de décès trouvés. Trace : `scripts/archives/2026-12-23-sauvetages-certain-1864-1876.*`.
 - 2026-12-23, Roman : photos de profil : rond sur chaque case de la roue (visage toujours droit ; silhouette si aucune photo), dans le fil et sur la carte du téléphone ; portraits passés de 22 à 61 personnes, tous affichés chez nous (Geneanet « Photos anciennes » et arbres publics, livre Coronari), dont Guillaume Pennehouat et Léonie Féry, premiers visages du côté d'Olivier. Frères et sœurs enlevés au départ sur tous les écrans. Écartés : pas la bonne personne ou filigrane d'agence. Pour les parents et grands-parents, seules les photos de famille manquent. Trace : `scripts/archives/2026-12-23-portraits.*`.
-- 2026-12-23, Nils : **Joseph Désiré Certain, sauveteur : médaille d'or de 1878** (chevaux emportés arrêtés le 20 décembre 1877), médaille d'argent de 1876 et élection au conseil des sauveteurs du Havre, trouvées dans le *Journal de Rouen*, **cherchable par mot sur le site des AD76** (méthode dans `docs/PISTES.md`, utile à toutes les familles de Seine-Maritime). Gallica abandonné (contrôle en boucle). Trace : `scripts/archives/2026-12-23-medailles-certain-journal-rouen.*`.

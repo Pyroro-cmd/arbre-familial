@@ -1,7 +1,9 @@
 'use client';
-import { useMemo, useState, useEffect, Fragment } from 'react';
-import { keyYear, century, MARQUANTS } from '@/lib/recits';
+import { useMemo, useState, useEffect, useRef, Fragment } from 'react';
+import { keyYear, century, MARQUANTS, imagesDuRecit, vuesDesLieux } from '@/lib/recits';
+import { cadrage } from '@/lib/photos';
 import Rond from './Rond';
+import CeJour from './CeJour';
 
 // La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
 const fiabilite = (f) => (f >= 85 ? 'bien documenté' : f >= 65 ? 'en grande partie documenté' : f >= 45 ? 'en partie supposé' : 'surtout une hypothèse');
@@ -43,6 +45,31 @@ function Figure({ f }) {
   return null;
 }
 
+// Les images d'un récit : portraits de ses personnages, document ou lieu, avec leur source.
+function Images({ liste, P, onOpen }) {
+  const [ko, setKo] = useState([]);
+  const l = liste.filter((x) => !ko.includes(x.im.src));
+  if (!l.length) return null;
+  const visage = l[0].im.k === 'photo' || l[0].im.k === 'portrait';
+  return (
+    <div className={'r-images' + (visage ? ' r-visages' : '')}>
+      {l.map((x) => (
+        <figure key={x.im.src}>
+          {x.id ? (
+            <button onClick={() => onOpen(x.id)} title={`Ouvrir la fiche de ${P[x.id].n}`}>
+              <img src={x.im.src} alt={x.legende} onError={() => setKo((k) => [...k, x.im.src])} style={visage && x.im.v ? cadrage({ ...x.im.v, r: Math.min(0.5, x.im.v.r * 1.35) }) : undefined} />
+            </button>
+          ) : <img src={x.im.src} alt={x.legende} onError={() => setKo((k) => [...k, x.im.src])} />}
+          <figcaption>
+            {x.legende}
+            {(x.im.s || x.im.l) && <small>{x.im.u ? <a href={x.im.u} target="_blank" rel="noreferrer">{x.im.s || 'Source'}</a> : x.im.s}{x.im.l ? ` (${x.im.l})` : ''}</small>}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
@@ -82,13 +109,22 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
   }, []); // eslint-disable-line
   const n = cur != null ? N[cur] : null;
   const P = model.P;
+  const images = useMemo(() => { const v = vuesDesLieux(P); return N.map((x) => imagesDuRecit(x, P, v)); }, [N, P]);
+  // la liste suit le récit ouvert
+  const liste = useRef(null);
+  useEffect(() => { const b = liste.current && liste.current.querySelector('li .on'); if (b) b.scrollIntoView({ block: 'nearest' }); }, [cur]);
+  // récit précédent et suivant : dans l'ordre de la liste affichée
+  const pos = pool.indexOf(cur);
+  const avant = pos > 0 ? pool[pos - 1] : null;
+  const apres = pos >= 0 && pos < pool.length - 1 ? pool[pos + 1] : pos < 0 && pool.length ? pool[0] : null;
 
   return (
     <div className="recits">
-      <div className={'recits-list' + (n ? ' has-open' : '')}>
+      <div className={'recits-list' + (n ? ' has-open' : '')} ref={liste}>
         <header>
           <h2>Récits</h2>
           <p>{N.length} histoires tirées de l'arbre, de la plus ancienne à la plus récente. Une barre dit à quel point chacune est sûre.</p>
+          <CeJour model={model} onOpen={onOpen} />
           <div className="seg recits-seg">
             <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
             <button className={only ? 'on' : ''} onClick={() => setOnly(true)}>★ Les plus marquants</button>
@@ -100,6 +136,7 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
               {themes.map(([t, k]) => <option key={t} value={t}>{t} ({k})</option>)}
             </select>
           </label>
+          <button className="r-hasard" onClick={() => setCur(auHasard(cur))}>Lire un récit au hasard</button>
         </header>
         {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
         {groups.map((g) => (
@@ -109,6 +146,7 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
               {g.rows.map(({ i, n: x, star }) => (
                 <li key={i}>
                   <button className={cur === i ? 'on' : ''} onClick={() => setCur(i)}>
+                    {images[i][0] && images[i][0].id && <Rond p={P[images[i][0].id]} className="r-vig" />}
                     <span className="r-p">{x.p}</span>
                     <span className="r-t">{star && <span className="r-star" aria-label="Récit marquant">★ </span>}{x.t}</span>
                     <span className="r-th">{x.th}</span>
@@ -126,15 +164,19 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
         </div>
       )}
       {n && (
-        <article className="recit">
+        <article className="recit" key={cur}>
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit">×</button>
-          <button className="r-next" onClick={() => setCur(auHasard(cur))} title="Un autre récit, au hasard">Récit suivant ›</button>
+          <div className="r-nav">
+            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined}>‹ Récit précédent</button>
+            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined}>Récit suivant ›</button>
+          </div>
           <p className="r-meta">{n.p}, {n.th}</p>
           <h2>{n.t}</h2>
           <div className="fiab" title="Fiabilité estimée">
             <div className="fiab-bar"><i style={{ width: `${n.fi}%` }} /></div>
             <span>{fiabilite(n.fi)[0].toUpperCase() + fiabilite(n.fi).slice(1)} (fiabilité estimée à {n.fi} %)</span>
           </div>
+          <Images liste={images[cur]} P={P} onOpen={onOpen} />
           {n.x.map((t, i) => <p key={i}>{t}</p>)}
           <Figure f={n.f} />
           {n.hy && <p className="hy"><strong>À vérifier : </strong>{n.hy}</p>}
@@ -161,6 +203,7 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
             </>
           )}
           {n.s && <p className="src">Origine des données : {n.s}</p>}
+          {apres != null && <button className="r-apres" onClick={() => setCur(apres)}><small>Récit suivant</small>{N[apres].t} ›</button>}
         </article>
       )}
     </div>

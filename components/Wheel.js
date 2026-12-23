@@ -31,7 +31,7 @@ export const PERE = '#2F6DB5', MERE = '#C2417C';
 const ROLE = { pere: { c: PERE, ink: '#123A6B', mot: 'père' }, mere: { c: MERE, ink: '#7D1D4B', mot: 'mère' } };
 const NOIR = '#4A5670'; // traits entre frères et sœurs, et de l'enfant vers ses parents
 
-const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMode, selected, onSelect, onOpenWheel, fontFamily, onHover, inset }, ref) {
+const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMode, selected, onSelect, onOpenWheel, fontFamily, onHover, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
   const st = useRef({ s: 0.03, tx: 0, ty: 0, w: 800, h: 600, dpr: 1, dirty: true, pulse: null, anim: null });
@@ -329,8 +329,11 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     let im = imgs.current.get(url);
     if (!im) {
       im = new Image();
+      // pour imprimer, l'image doit pouvoir être relue ; l'adresse change pour ne pas reprendre la copie du navigateur
+      if (finesse) im.crossOrigin = 'anonymous';
       im.onload = () => { st.current.dirty = true; st.current.content = true; };
-      im.src = url;
+      im.onerror = () => { im.ko = true; };
+      im.src = finesse ? url + (url.includes('?') ? '&' : '?') + 'impression' : url;
       imgs.current.set(url, im);
     }
     return im.complete && im.naturalWidth ? im : null;
@@ -421,7 +424,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const { pere, mere, child, sibs } = f;
       const some = pere || mere;
       const rOut = some.r0, rIn = child ? child.r1 : sibs.length ? sibs[0].r1 : centerR;
-      if ((rOut - rIn) * s < 4) return;
+      if ((rOut - rIn) * s < 4 || (!on && (some.r1 - some.r0) * s < 14)) return; // cercle encore trop fin
       const near = (a, b) => a + Math.round((b - a) / TAU) * TAU;
       const am = child ? child.mid : near((pere || mere).mid, 0);
       const pp = pere && near(pere.mid, am) + (pere.s * RAD) / 2, mm = mere && near(mere.mid, am) - (mere.s * RAD) / 2;
@@ -721,7 +724,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const first = S.w === 800 && S.h === 600;
       S.w = r.width;
       S.h = r.height;
-      S.dpr = Math.min(2, window.devicePixelRatio || 1);
+      S.dpr = finesse || Math.min(2, window.devicePixelRatio || 1); // finesse : points par pixel, pour l'impression
       const c = canvasRef.current;
       c.width = Math.round(r.width * S.dpr);
       c.height = Math.round(r.height * S.dpr);
@@ -813,6 +816,14 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const cur = S.selW && S.selW.id === id && S.selItems === items ? S.selW : byId.get(id);
       const i = list.indexOf(cur);
       return focusItem(list[(i + 1) % list.length]);
+    },
+    // dessin fini, photos comprises, pour l'impression
+    dessin: async () => {
+      Object.assign(st.current, homeView(), { anim: null });
+      draw();
+      for (let n = 0; n < 80 && [...imgs.current.values()].some((im) => !im.complete && !im.ko); n++) await new Promise((r) => setTimeout(r, 100));
+      draw();
+      return canvasRef.current;
     },
     has: (id) => byId.has(id) || id === root || (!root && (id === 'carole' || id === 'olivier')),
   }), [byId, items, maxR, labels, selected, ins]);

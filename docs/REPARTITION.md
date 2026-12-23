@@ -51,12 +51,12 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 |---|---|---|---|
 | P1 | « Où suis-je ? » : on choisit son nom une fois, et la parenté s'écrit pour soi (« l'arrière-grand-père de ta mère ») | tout est écrit par rapport à Carole et Olivier, pas à la personne qui regarde | non |
 | P2 | Page d'accueil : trois entrées (voir l'arbre, lire une histoire, ajouter une photo) et une photo du jour | un visiteur arrive sur la roue sans savoir par où commencer | non |
-| P3 | Mur des portraits : tous les visages connus, par génération | 63 portraits, dispersés dans les fiches | oui, en cours (Roman, 23 décembre) |
-| P4 | « Ce jour-là » : naissances, mariages et décès d'ancêtres à la date du jour | une raison de revenir sur le site | oui, en cours (Roman, 23 décembre) |
-| P5 | Récits illustrés (portrait, lieu ou document en haut) et bouton « Récit suivant » qui suit l'ordre, avec « Au hasard » à part | 101 textes sans image ; « suivant » tire aujourd'hui au sort (choix de Nils du 15 décembre) | oui, en cours (Roman, 23 décembre) |
-| P6 | Imprimer ou enregistrer en PDF la roue d'une personne | à offrir ou à afficher à Noël | oui, en cours (Roman, 23 décembre) |
-| P7 | Souvenirs : écrire un souvenir, enregistrer sa voix ou importer un document sur une fiche | garder la parole des anciens | oui, avec l'import de documents, en cours (Roman, 23 décembre) |
-| P8 | Réunir Lignées et Constellation dans l'onglet Arbre (4 onglets au lieu de 6) | onglets serrés sur téléphone, Constellation dit la même chose que la roue | oui, en cours (Roman, 23 décembre) |
+| P3 | Mur des portraits : tous les visages connus, par génération | 63 portraits, dispersés dans les fiches | oui, fait (Roman, 23 décembre) |
+| P4 | « Ce jour-là » : naissances, mariages et décès d'ancêtres à la date du jour | une raison de revenir sur le site | oui, fait (Roman, 23 décembre) |
+| P5 | Récits illustrés (portrait, lieu ou document en haut) et bouton « Récit suivant » qui suit l'ordre, avec « Au hasard » à part | 101 textes sans image ; « suivant » tire aujourd'hui au sort (choix de Nils du 15 décembre) | oui, fait (Roman, 23 décembre) |
+| P6 | Imprimer ou enregistrer en PDF la roue d'une personne | à offrir ou à afficher à Noël | oui, fait (Roman, 23 décembre) |
+| P7 | Souvenirs : écrire un souvenir, enregistrer sa voix ou importer un document sur une fiche | garder la parole des anciens | oui, avec l'import de documents, fait (Roman, 23 décembre) |
+| P8 | Réunir Lignées et Constellation dans l'onglet Arbre (4 onglets au lieu de 6) | onglets serrés sur téléphone, Constellation dit la même chose que la roue | oui, fait (Roman, 23 décembre) |
 
 ## Lot de Nils : recherches et contenu
 
@@ -73,6 +73,11 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 
 Format : date, de qui, pour qui, quoi.
 
+- 23 décembre 2026, Roman pour Nils : nouveau, bouton « Ajouter un souvenir ou un document » sur chaque fiche (écrire, enregistrer
+  une voix, importer un papier). À utiliser le 24 et le 25 décembre avec les anciens (N2) ; tout attend une validation sur
+  `/photos/valider` (même code que les photos).
+- 23 décembre 2026, Roman pour Nils (information) : les images des récits sont choisies toutes seules d'après leurs `ids` et les lieux
+  nommés dans le texte (`imagesDuRecit`, `lib/recits.js`). Pour illustrer un récit sans image : relier ses personnages (`ids`).
 - 23 décembre 2026, Nils pour Roman (information) : deux lignes changées dans `lib/recits.js` (titre d'un récit remplacé), rien d'autre dans le code.
 - 23 décembre 2026, Roman pour Nils : photos de famille des plus proches (parents, grands-parents, arrière-grands-parents),
   surtout l'album Certain (N3) : ce sont les ronds vides les plus visibles au centre de la roue.

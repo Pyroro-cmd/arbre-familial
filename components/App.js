@@ -10,6 +10,9 @@ import Recits from './Recits';
 import Constellation from './Constellation';
 import Metiers from './Metiers';
 import Fil from './Fil';
+import Portraits from './Portraits';
+import CeJour from './CeJour';
+import Imprimer from './Imprimer';
 import { buildModel, searchPeople, years, pathToRoot, relation } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import Rond from './Rond';
@@ -17,14 +20,23 @@ import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
 
+// Quatre onglets ; l'onglet Arbre réunit toutes les façons de regarder la famille (Roman, 23 décembre 2026).
 const VIEWS = [
   ['roue', 'Arbre'],
   ['carte', 'Carte'],
-  ['lignees', 'Lignées'],
   ['metiers', 'Métiers'],
   ['recits', 'Récits'],
+];
+const SOUS = [
+  ['cercle', 'Roue'],
+  ['arbre', 'Branches'],
+  ['ancien', 'Dessin'],
+  ['portraits', 'Portraits'],
+  ['lignees', 'Lignées'],
   ['ciel', 'Constellation'],
 ];
+const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
+const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE]; // vues possibles dans un lien (#v=…)
 const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
 
 async function loadData() {
@@ -76,9 +88,11 @@ export default function App() {
   const [showKey, setShowKey] = useState(false); // familles alliées masquées par défaut
   const [treeBranch, setTreeBranch] = useState('vanhille'); // forme Arbre : une branche à la fois (null = tout l'arbre)
   const [tools, setTools] = useState(false); // réglages repliés au départ
+  const [impression, setImpression] = useState(null); // page à imprimer : { root } (null = Carole et Olivier)
   const wheelRef = useRef(null);
   const pendingFocus = useRef(null);
   const lastRoot = useRef(null);
+  const sousRef = useRef(null);
 
   useEffect(() => {
     loadData().then(setRaw).catch((e) => setErr(String(e)));
@@ -90,7 +104,7 @@ export default function App() {
       setPhotos(localStorage.getItem('roue-photos') !== 'non');
     } catch (e) { /* stockage refusé : réglages de départ */ }
     const h = readHash();
-    if (h.v && VIEWS.some(([k]) => k === h.v)) setView(h.v);
+    if (h.v && CONNUES.includes(h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
     if (h.r) { setRoot(h.r); lastRoot.current = h.r; }
     if (h.f === 'ancien') { setShape('arbre'); setLook('ancien'); }
@@ -130,7 +144,7 @@ export default function App() {
       lastRoot.current = h.r || null;
       setRoot(h.r || null);
       setSelected(h.p || null);
-      setView(h.v && VIEWS.some(([k]) => k === h.v) ? h.v : 'roue');
+      setView(h.v && CONNUES.includes(h.v) ? h.v : 'roue');
     };
     window.addEventListener('popstate', back);
     return () => window.removeEventListener('popstate', back);
@@ -140,7 +154,7 @@ export default function App() {
   const all = wheelGens === 'all';
   const phone = !!stage && stage.w < 760;
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
-  const bars = phone ? { top: 56, bottom: 64 } : strip ? { top: 64, bottom: 0 } : { top: 0, bottom: 0 };
+  const bars = phone ? { top: 108, bottom: 64 } : strip ? { top: 116, bottom: 0 } : { top: 0, bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   const avail = stage ? Math.max(150, Math.floor((Math.min(stage.w, stage.h - bars.top - bars.bottom) / 2 - 3) / 3) * 3) : 340;
   const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
@@ -212,6 +226,11 @@ export default function App() {
       else if (locate(id)) { setSide('both'); pendingFocus.current = id; }
     }
   }, [model, view, shape, look, root, opts, side, locate]);
+  // téléphone : la façon de regarder choisie reste visible dans la barre, qui défile
+  useEffect(() => {
+    const b = sousRef.current, on = b && b.querySelector('.on');
+    if (on && b.scrollWidth > b.clientWidth) b.scrollTo({ left: on.offsetLeft - (b.clientWidth - on.offsetWidth) / 2, behavior: 'smooth' });
+  }, [view, shape, look, model]);
   const fratries = (on) => {
     setDirect(!on);
     try { localStorage.setItem('roue-fratries', on ? 'oui' : 'non'); } catch (e) { /* stockage refusé */ }
@@ -221,9 +240,9 @@ export default function App() {
   const choose = (id) => {
     setQ('');
     setQOpen(false);
-    if (view === 'carte' || view === 'ciel' || view === 'lignees' || view === 'recits') {
+    if (view !== 'roue') {
       setSelected(id);
-      if (view !== 'carte') { setView('roue'); pendingFocus.current = id; }
+      if (view !== 'carte' && view !== 'metiers') { setView('roue'); pendingFocus.current = id; }
       return;
     }
     openPerson(id);
@@ -239,8 +258,20 @@ export default function App() {
   const carte = phone && roue && mini && selected && P[selected] ? P[selected] : null;
   const fiche = selected && P[selected] && !carte;
   const peutOuvrir = selected && P[selected] && center !== selected && (P[selected].par || []).some((x) => P[x.id]);
-  const inset = { ...bars, left: strip ? 0 : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: 172 } : {}) };
+  const bas = !!stage && !phone && stage.h < 420; // téléphone couché : la roue à droite des commandes
+  const inset = { ...bars, left: strip ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: 172 } : {}) };
   const suivre = (id) => { if ((P[id].par || []).some((x) => P[x.id]) && id !== center) openWheel(id); else openPerson(id); };
+  // façon de regarder l'arbre : roue, branches, dessin, portraits, lignées, constellation
+  const sous = view !== 'roue' ? view : shape === 'cercle' ? 'cercle' : look === 'ancien' ? 'ancien' : 'arbre';
+  const allerA = (k) => {
+    setTools(false);
+    if (DANS_ARBRE.includes(k)) { setView(k); if (phone) setSelected(null); return; }
+    setView('roue');
+    setShape(k === 'cercle' ? 'cercle' : 'arbre');
+    if (k !== 'cercle') setLook(k === 'ancien' ? 'ancien' : 'moderne');
+    if (k === 'arbre') setTreeBranch((b) => b || BRANCH_ORDER[0]);
+    if (selected) pendingFocus.current = selected;
+  };
   const nextBranch = (d) => setTreeBranch(BRANCH_ORDER[(BRANCH_ORDER.indexOf(treeBranch) + d + BRANCH_ORDER.length) % BRANCH_ORDER.length]);
 
   return (
@@ -285,7 +316,7 @@ export default function App() {
         </div>
         <nav className="tabs" aria-label="Vues">
           {VIEWS.map(([k, t]) => (
-            <button key={k} className={view === k ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
+            <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
               setView(k);
               if (k === 'roue' && selected) pendingFocus.current = selected;
               else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
@@ -294,7 +325,12 @@ export default function App() {
         </nav>
       </header>
 
-      <main className="stage" ref={stageRef}>
+      <main className={'stage' + (DANS_ARBRE.includes(view) ? ' a-sous' : '')} ref={stageRef}>
+        {DANS_ARBRE.includes(view) && (
+          <nav className="sous" ref={sousRef} aria-label="Façons de regarder l'arbre">
+            {SOUS.map(([k, t]) => <button key={k} className={sous === k ? 'on' : ''} aria-current={sous === k ? 'page' : undefined} onClick={() => allerA(k)}>{t}</button>)}
+          </nav>
+        )}
         {view === 'roue' && (
           <>
             {shape === 'arbre' ? (
@@ -325,6 +361,7 @@ export default function App() {
                     </>
                   )}
                 <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span></p>
+                {!selected && !center && <CeJour model={model} onOpen={(id) => openPerson(id)} court />}
               </aside>
             )}
             {shape === 'arbre' && look !== 'ancien' && (
@@ -347,14 +384,6 @@ export default function App() {
             <div className={'wheel-tools' + (tools ? '' : ' closed')}>
               <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools}>{tools ? 'Fermer les réglages' : 'Réglages'}</button>
               {tools && (<>
-              <div className="tool">
-                <span>Forme</span>
-                <div className="seg">
-                  <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Roue</button>
-                  <button className={shape === 'arbre' && look !== 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('moderne'); setTreeBranch((b) => b || BRANCH_ORDER[0]); }}>Arbre</button>
-                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); }}>Dessin</button>
-                </div>
-              </div>
               <div className="tool">
                 <span>Générations</span>
                 {shape === 'arbre' ? (
@@ -390,6 +419,7 @@ export default function App() {
                 <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
                 Photos sur la roue
               </label>}
+              {shape === 'cercle' && phone && <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: center }); }}>Imprimer cette roue</button>}
               {phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>}
               </>)}
             </div>
@@ -398,6 +428,7 @@ export default function App() {
               <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
               <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
               {shape === 'arbre' && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>}
+              {shape === 'cercle' && !phone && <button className="z-text" onClick={() => setImpression({ root: center })}>Imprimer</button>}
             </div>
             <div className={'legend' + (showKey ? '' : ' closed')}>
               <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>
@@ -440,6 +471,7 @@ export default function App() {
           <MapView model={model} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} onOpen={(id) => setSelected(id)} />
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} />}
+        {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
           <Recits model={model} openIndex={noticeReq} onOpen={(id) => setSelected(id)}
@@ -468,10 +500,12 @@ export default function App() {
           onOther={() => wheelRef.current && wheelRef.current.focusOther(selected)}
           onOpen={(id) => openPerson(id)}
           onWheel={peutOuvrir || (P[selected].par || []).some((x) => P[x.id]) && !roue ? () => openWheel(selected) : null}
+          onPrint={(P[selected].par || []).some((x) => P[x.id]) ? () => setImpression({ root: selected }) : null}
           onClose={() => { setSelected(null); setMini(true); }}
           onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setView('carte'); }}
           onNotice={(i) => { setNoticeReq(i); setView('recits'); }} />
       )}
+      {impression && <Imprimer model={model} root={impression.root} direct={direct} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
     </div>
   );
 }

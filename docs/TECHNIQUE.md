@@ -87,8 +87,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 - Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
   navigateur et par an) avant d'ouvrir le site.
-- Onglets : Arbre (formes Roue, Arbre et Ancien, au choix dans les réglages), Carte, Lignées,
-  Récits, Constellation. Envoi et validation des photos sur `/photos` et `/photos/valider`.
+- Onglets (depuis le 23 décembre 2026) : Arbre (Roue, Branches, Dessin, Portraits, Lignées, Constellation), Carte, Métiers,
+  Récits. Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
@@ -273,3 +273,24 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   `OUEST` (cadrage du téléphone), panneau replié (`plus`, classe `court`), `padOf(panel)`. `Rond` et la galerie n'affichent
   rien si une image ne se charge pas. Fiche : liens « Retirer » cachés tant qu'on n'a pas touché « Un élément ne concerne pas
   cette personne ? ».
+
+## Quatre onglets, portraits, « Ce jour-là », récits illustrés, impression, souvenirs (23 décembre 2026, Roman)
+
+- `App.js` : `VIEWS` = les quatre onglets ; `SOUS` = la barre de l'onglet Arbre ; `DANS_ARBRE` = vues qui en font partie
+  (`roue`, `portraits`, `lignees`, `ciel`) ; les anciens liens `#v=lignees` et `#v=ciel` marchent. Branches et Dessin = `shape`
+  et `look`, comme avant. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
+- `components/Portraits.js` : visages par génération (`niveau` : générations au-dessus de Carole ou d'Olivier), puis les ancêtres
+  proches sans photo.
+- `lib/cejour.js` : `dateExacte` lit « 23 déc. 1903, Capinghem » ; `ceJour` donne le jour même, sinon le prochain jour où il s'est
+  passé quelque chose (238 dates exactes le 23 décembre 2026). `components/CeJour.js` : bloc dans Récits, ligne à côté de la roue.
+- Récits : `imagesDuRecit` (`lib/recits.js`) : portraits des `ids` (trois au plus), sinon un document, sinon la vue du lieu nommé
+  dans le titre ou plusieurs fois dans le texte (`vuesDesLieux`, `COURANT`). Précédent et suivant suivent la liste affichée.
+- `components/Imprimer.js` : page A4 ou A3 dessinée dans un canevas (`Wheel` hors écran, propriété `finesse`, méthode `dessin()`
+  qui attend les photos), puis image ou impression (`@page` et `.impression-page` dans `globals.css`). Les photos sont
+  redemandées avec `?impression` et `crossOrigin` : un site qui refuse donne une silhouette.
+- Souvenirs : table `souvenirs` (migration `20261223135202_souvenirs`), sans aucune règle d'accès : lecture et écriture seulement par
+  fonctions. `souvenir_creer`, `souvenir_confirmer`, `souvenirs_de` vérifient le jeton du code d'accès (appelées par
+  `app/api/souvenirs/route.js`, qui lit le témoin `acces`) ; `souvenirs_en_attente`, `moderer_souvenir` vérifient le code de validation.
+  Fichiers : compartiment `souvenirs` (25 Mo, types limités), dépôt possible seulement à l'adresse réservée par
+  `souvenir_creer`, pendant 3 heures (`depot_souvenir_ok`) ; adresses impossibles à deviner, jamais listées. États : `envoi`,
+  `en attente`, `validé`, `refusé` ; rien n'est effacé. `components/Souvenirs.js` : affichage, formulaire, enregistreur (20 minutes).
