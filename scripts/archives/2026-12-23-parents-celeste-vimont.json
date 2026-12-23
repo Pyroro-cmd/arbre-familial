@@ -1,0 +1,1420 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "N4",
+ "fiches_creees": {
+  "vimont_en1802": {
+   "n": "Étienne Noël Vimont",
+   "b": "7 janvier 1802, Néron (Eure-et-Loir)",
+   "d": "après le 9 juin 1852",
+   "note": "Orphelin de mère à 7 ans et de père à 9 ans. Cultivateur à Serazereux, puis au hameau de Maudétour, au Boullay-les-Deux-Églises, dans la famille de sa femme. Sa fille Hortense Célestine (« Céleste Hortense ») est leur seul enfant connu.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    }
+   ],
+   "par": [
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    },
+    {
+     "id": "roisneau_mlc",
+     "n": "Marie Louise Charlotte Roisneau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_vimont1833",
+     "n": "Céleste Hortense Vimont"
+    }
+   ],
+   "sib": [
+    {
+     "id": "vimont_mmc",
+     "n": "Marie Marguerite Cécile Vimont"
+    },
+    {
+     "id": "vimont_ha1811",
+     "n": "Hubert Alexis Vimont"
+    }
+   ],
+   "unc": "Date et lieu de décès inconnus : pas trouvé dans les tables du Boullay-les-Deux-Églises jusqu'en 1872, ni à Dreux.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances an X, acte n° 7 (3 E 275/004, vue 148)",
+     "https://archives28.fr/ark:66007/s00530320713fa28/530343b03ec26"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114)",
+     "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110)",
+     "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Étienne Noël Vimont à Néron, le 17 nivôse an X (7 janvier 1802) à 8 h du soir, fils d'Étienne Alexis Vimont, cultivateur, 36 ans, et de Marie Louise Charlotte Roisneau. Témoins : son oncle Noël Vimont, cultivateur à Saint-Piat, 40 ans, et Marie Louise Vigneron, cousine germaine de son père. Son acte de mariage dit « 8 nivôse » par erreur.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances an X, acte n° 7 (3 E 275/004, vue 148) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s00530320713fa28/530343b03ec26",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Noël Vimont et de Victoire Célestine Hoddé, le 19 juillet 1831 au Boullay-les-Deux-Églises. Lui : cultivateur, 29 ans, il habite Serazereux ; ses parents, Étienne Alexis Vimont et Marie Louise Charlotte Roisneau, sont morts à Néron. Elle : 31 ans, elle vit chez ses parents, Pierre Jean Hoddé, cultivateur, et Marguerite Lefèvre, au hameau de Maudétour. Parmi les témoins, deux beaux-frères du marié : Nicolas François Bauchet, d'Anger, et Simon Pineau, de Fresnay-le-Gilmert.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hortense Célestine Vimont, le 7 avril 1833 à 1 h du matin, au hameau de Maudétour, au Boullay-les-Deux-Églises. Son père est cultivateur. Témoins : son grand-père Pierre Jean Hoddé, 60 ans, propriétaire au Tremblay-le-Vicomte, et son oncle Hubert Alexis Vimont, 21 ans, cultivateur à Marchezais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Eugène Besnard, cultivateur, 22 ans, né à Allainville le 9 octobre 1829, et d'Hortense Célestine Vimont, 19 ans, le 9 juin 1852 au Boullay-les-Deux-Églises. Les quatre parents sont présents : Auguste Besnard, 49 ans, et Marie Marguerite Hache, 56 ans ; Étienne Noël Vimont, 50 ans, et Victoire Célestine Hoddé, 52 ans. Contrat signé le 19 mai 1852 chez maître Batardon, notaire à Dreux. Témoins : Pierre Nicolas Deschamps et Mathurin Hache, oncles du marié ; Jean Letartre et Louis Eugène Lesec, oncles de la mariée.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d",
+     "conf": 95
+    }
+   ]
+  },
+  "hodde_vc1799": {
+   "n": "Victoire Célestine Hoddé",
+   "b": "15 octobre 1799, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "après le 9 juin 1852",
+   "note": "Née au hameau de Maudétour, où elle vit encore à 52 ans. Mariée à 31 ans.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    }
+   ],
+   "par": [
+    {
+     "id": "hodde_pj",
+     "n": "Pierre Jean Hoddé"
+    },
+    {
+     "id": "lefevre_mg",
+     "n": "Marguerite Lefèvre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_vimont1833",
+     "n": "Céleste Hortense Vimont"
+    }
+   ],
+   "sib": [
+    {
+     "id": "hodde_pf1803",
+     "n": "Pierre François Hoddé"
+    },
+    {
+     "id": "hodde_mmc1804",
+     "n": "Marie Madeleine Colombe Hoddé"
+    },
+    {
+     "id": "hodde_jh1811",
+     "n": "Joséphine Hortense Hoddé"
+    }
+   ],
+   "unc": "Date et lieu de décès inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an VIII, acte n° 1 (3 E 053/003, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b998e1e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114)",
+     "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110)",
+     "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Victoire Célestine Hoddé au hameau de Maudétour, le 23 vendémiaire an VIII (15 octobre 1799) à 9 h du soir, fille de Pierre Jean Hoddé, laboureur, et de Marguerite Lefèvre. Témoins : Jean Hoddé, laboureur à Vigny, et Victoire Lefèvre, 22 ans, fille d'Aignan Lefèvre et de Jeanne Marrais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an VIII, acte n° 1 (3 E 053/003, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b998e1e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Noël Vimont et de Victoire Célestine Hoddé, le 19 juillet 1831 au Boullay-les-Deux-Églises. Lui : cultivateur, 29 ans, il habite Serazereux ; ses parents, Étienne Alexis Vimont et Marie Louise Charlotte Roisneau, sont morts à Néron. Elle : 31 ans, elle vit chez ses parents, Pierre Jean Hoddé, cultivateur, et Marguerite Lefèvre, au hameau de Maudétour. Parmi les témoins, deux beaux-frères du marié : Nicolas François Bauchet, d'Anger, et Simon Pineau, de Fresnay-le-Gilmert.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hortense Célestine Vimont, le 7 avril 1833 à 1 h du matin, au hameau de Maudétour, au Boullay-les-Deux-Églises. Son père est cultivateur. Témoins : son grand-père Pierre Jean Hoddé, 60 ans, propriétaire au Tremblay-le-Vicomte, et son oncle Hubert Alexis Vimont, 21 ans, cultivateur à Marchezais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Eugène Besnard, cultivateur, 22 ans, né à Allainville le 9 octobre 1829, et d'Hortense Célestine Vimont, 19 ans, le 9 juin 1852 au Boullay-les-Deux-Églises. Les quatre parents sont présents : Auguste Besnard, 49 ans, et Marie Marguerite Hache, 56 ans ; Étienne Noël Vimont, 50 ans, et Victoire Célestine Hoddé, 52 ans. Contrat signé le 19 mai 1852 chez maître Batardon, notaire à Dreux. Témoins : Pierre Nicolas Deschamps et Mathurin Hache, oncles du marié ; Jean Letartre et Louis Eugène Lesec, oncles de la mariée.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d",
+     "conf": 95
+    }
+   ]
+  },
+  "vimont_ea1765": {
+   "n": "Étienne Alexis Vimont",
+   "b": "10 mai 1765, Néron (Eure-et-Loir)",
+   "d": "4 février 1811, Néron",
+   "note": "Marié deux fois : avec Marie Louise Charlotte Roisneau, morte en 1809, puis avec Mélanie Morize. Il meurt à 45 ans ; son dernier fils naît moins de trois mois plus tard.",
+   "sp": "Mélanie Morize (de Néron), seconde femme",
+   "spl": [
+    {
+     "id": "roisneau_mlc",
+     "n": "Marie Louise Charlotte Roisneau"
+    }
+   ],
+   "par": [
+    {
+     "id": "vimont_ph",
+     "n": "Philippe Vimont"
+    },
+    {
+     "id": "vigneron_mj",
+     "n": "Marie Jeanne Vigneron"
+    }
+   ],
+   "ch": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    },
+    {
+     "id": "vimont_mmc",
+     "n": "Marie Marguerite Cécile Vimont"
+    },
+    {
+     "id": "vimont_ha1811",
+     "n": "Hubert Alexis Vimont"
+    }
+   ],
+   "sib": [
+    {
+     "id": "vimont_noel",
+     "n": "Noël Vimont"
+    },
+    {
+     "id": "vimont_phf",
+     "n": "Philippe Vimont"
+    }
+   ],
+   "unc": "Dates et lieux de ses deux mariages inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort d'Étienne Alexis Vimont à Néron, le 4 février 1811 à 9 h du matin ; cultivateur, 45 ans, né à Néron le 10 mai 1765, fils de Philippe Vimont, cultivateur, et de Marie Jeanne Vigneron, tous deux déjà morts. Marié d'abord à Marie Louise Charlotte Roisneau, puis à Mélanie Morize. Déclarants : ses frères Philippe, cultivateur à Trémemont (Saint-Chéron-des-Champs), et Noël, cultivateur à Saint-Piat.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hubert Alexis Vimont à Néron, le 27 avril 1811 à 7 h du soir, fils de Mélanie Morize et d'Étienne Alexis Vimont, mort le 4 février précédent. Ses oncles Noël et Philippe Vimont sont présents.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Marie Louise Charlotte Roisneau à Néron, le 25 juin 1809 à 3 h du matin ; cultivatrice, 40 ans, née à Poisvilliers, fille de Jean François Roisneau, déjà mort, et de Charlotte Guillaume, qui habite Poisvilliers ; femme d'Étienne Alexis Vimont. Déclarants : son mari et son beau-frère Louis Jacques Sulpice Guérin, percepteur à Poisvilliers.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256",
+     "conf": 95
+    }
+   ]
+  },
+  "roisneau_mlc": {
+   "n": "Marie Louise Charlotte Roisneau",
+   "b": "vers 1769, Poisvilliers (Eure-et-Loir)",
+   "d": "25 juin 1809, Néron",
+   "note": "Nom écrit aussi Roineau. Morte à 40 ans ; son fils Étienne Noël en a 7.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    }
+   ],
+   "par": [
+    {
+     "id": "roisneau_jf",
+     "n": "Jean François Roisneau"
+    },
+    {
+     "id": "guillaume_ch",
+     "n": "Charlotte Guillaume"
+    }
+   ],
+   "ch": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    },
+    {
+     "id": "vimont_mmc",
+     "n": "Marie Marguerite Cécile Vimont"
+    }
+   ],
+   "sib": [],
+   "unc": "Date de naissance calculée d'après son âge au décès.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "Cultivatrice",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort de Marie Louise Charlotte Roisneau à Néron, le 25 juin 1809 à 3 h du matin ; cultivatrice, 40 ans, née à Poisvilliers, fille de Jean François Roisneau, déjà mort, et de Charlotte Guillaume, qui habite Poisvilliers ; femme d'Étienne Alexis Vimont. Déclarants : son mari et son beau-frère Louis Jacques Sulpice Guérin, percepteur à Poisvilliers.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256",
+     "conf": 95
+    }
+   ]
+  },
+  "hodde_pj": {
+   "n": "Pierre Jean Hoddé",
+   "b": "vers 1773, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "après le 7 avril 1833",
+   "note": "Au hameau de Maudétour ; en 1833, il habite Le Tremblay-le-Vicomte. Il signe « Hoddé fils ».",
+   "sp": "",
+   "spl": [
+    {
+     "id": "lefevre_mg",
+     "n": "Marguerite Lefèvre"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    },
+    {
+     "id": "hodde_pf1803",
+     "n": "Pierre François Hoddé"
+    },
+    {
+     "id": "hodde_mmc1804",
+     "n": "Marie Madeleine Colombe Hoddé"
+    },
+    {
+     "id": "hodde_jh1811",
+     "n": "Joséphine Hortense Hoddé"
+    }
+   ],
+   "sib": [],
+   "unc": "Date de naissance calculée d'après son âge (60 ans en 1833). Ses parents sont peut-être Pierre Hoddé et Marie Anne Picard, témoin de deux naissances (1803 et 1804) : à vérifier avec son acte de mariage.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an VIII, acte n° 1 (3 E 053/003, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b998e1e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63)",
+     "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114)",
+     "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Laboureur, puis cultivateur et propriétaire",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "En octobre 1799, Pierre Jean Hoddé est laboureur au hameau de Maudétour quand naît sa fille Victoire Célestine.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an VIII, acte n° 1 (3 E 053/003, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b998e1e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "En mars 1811, à la naissance de sa fille Joséphine Hortense, il est dit cultivateur, né au Boullay-les-Deux-Églises, comme sa femme Marguerite Lefèvre.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Noël Vimont et de Victoire Célestine Hoddé, le 19 juillet 1831 au Boullay-les-Deux-Églises. Lui : cultivateur, 29 ans, il habite Serazereux ; ses parents, Étienne Alexis Vimont et Marie Louise Charlotte Roisneau, sont morts à Néron. Elle : 31 ans, elle vit chez ses parents, Pierre Jean Hoddé, cultivateur, et Marguerite Lefèvre, au hameau de Maudétour. Parmi les témoins, deux beaux-frères du marié : Nicolas François Bauchet, d'Anger, et Simon Pineau, de Fresnay-le-Gilmert.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hortense Célestine Vimont, le 7 avril 1833 à 1 h du matin, au hameau de Maudétour, au Boullay-les-Deux-Églises. Son père est cultivateur. Témoins : son grand-père Pierre Jean Hoddé, 60 ans, propriétaire au Tremblay-le-Vicomte, et son oncle Hubert Alexis Vimont, 21 ans, cultivateur à Marchezais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e",
+     "conf": 95
+    }
+   ]
+  },
+  "lefevre_mg": {
+   "n": "Marguerite Lefèvre",
+   "b": "Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "après le 19 juillet 1831",
+   "note": "Présente au mariage de sa fille en 1831 ; elle signe « Marguerit Le Fevre ».",
+   "sp": "",
+   "spl": [
+    {
+     "id": "hodde_pj",
+     "n": "Pierre Jean Hoddé"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    },
+    {
+     "id": "hodde_pf1803",
+     "n": "Pierre François Hoddé"
+    },
+    {
+     "id": "hodde_mmc1804",
+     "n": "Marie Madeleine Colombe Hoddé"
+    },
+    {
+     "id": "hodde_jh1811",
+     "n": "Joséphine Hortense Hoddé"
+    }
+   ],
+   "sib": [],
+   "unc": "Date de naissance inconnue. Ses parents sont peut-être Aignan Lefèvre, laboureur, et Jeanne Marrais, dont la fille Victoire est témoin en 1799 : à vérifier avec son acte de mariage.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63)",
+     "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94)",
+     "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "En mars 1811, à la naissance de sa fille Joséphine Hortense, Marguerite Lefèvre est dite née au Boullay-les-Deux-Églises.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Noël Vimont et de Victoire Célestine Hoddé, le 19 juillet 1831 au Boullay-les-Deux-Églises. Lui : cultivateur, 29 ans, il habite Serazereux ; ses parents, Étienne Alexis Vimont et Marie Louise Charlotte Roisneau, sont morts à Néron. Elle : 31 ans, elle vit chez ses parents, Pierre Jean Hoddé, cultivateur, et Marguerite Lefèvre, au hameau de Maudétour. Parmi les témoins, deux beaux-frères du marié : Nicolas François Bauchet, d'Anger, et Simon Pineau, de Fresnay-le-Gilmert.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1831, acte n° 3 (3 E 053/005, vues 93-94) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/5b3103cceeab4",
+     "conf": 95
+    }
+   ]
+  },
+  "vimont_ph": {
+   "n": "Philippe Vimont",
+   "b": "",
+   "d": "avant le 4 février 1811",
+   "note": "Connu par l'acte de décès de son fils Étienne Alexis, né à Néron en 1765.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vigneron_mj",
+     "n": "Marie Jeanne Vigneron"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "vimont_noel",
+     "n": "Noël Vimont"
+    },
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    },
+    {
+     "id": "vimont_phf",
+     "n": "Philippe Vimont"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort d'Étienne Alexis Vimont à Néron, le 4 février 1811 à 9 h du matin ; cultivateur, 45 ans, né à Néron le 10 mai 1765, fils de Philippe Vimont, cultivateur, et de Marie Jeanne Vigneron, tous deux déjà morts. Marié d'abord à Marie Louise Charlotte Roisneau, puis à Mélanie Morize. Déclarants : ses frères Philippe, cultivateur à Trémemont (Saint-Chéron-des-Champs), et Noël, cultivateur à Saint-Piat.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e",
+     "conf": 95
+    }
+   ]
+  },
+  "vigneron_mj": {
+   "n": "Marie Jeanne Vigneron",
+   "b": "",
+   "d": "avant le 4 février 1811",
+   "note": "Connue par l'acte de décès de son fils Étienne Alexis, né à Néron en 1765.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vimont_ph",
+     "n": "Philippe Vimont"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "vimont_noel",
+     "n": "Noël Vimont"
+    },
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    },
+    {
+     "id": "vimont_phf",
+     "n": "Philippe Vimont"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort d'Étienne Alexis Vimont à Néron, le 4 février 1811 à 9 h du matin ; cultivateur, 45 ans, né à Néron le 10 mai 1765, fils de Philippe Vimont, cultivateur, et de Marie Jeanne Vigneron, tous deux déjà morts. Marié d'abord à Marie Louise Charlotte Roisneau, puis à Mélanie Morize. Déclarants : ses frères Philippe, cultivateur à Trémemont (Saint-Chéron-des-Champs), et Noël, cultivateur à Saint-Piat.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e",
+     "conf": 95
+    }
+   ]
+  },
+  "roisneau_jf": {
+   "n": "Jean François Roisneau",
+   "b": "",
+   "d": "avant le 25 juin 1809",
+   "note": "De Poisvilliers. Connu par l'acte de décès de sa fille Marie Louise Charlotte.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "guillaume_ch",
+     "n": "Charlotte Guillaume"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "roisneau_mlc",
+     "n": "Marie Louise Charlotte Roisneau"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort de Marie Louise Charlotte Roisneau à Néron, le 25 juin 1809 à 3 h du matin ; cultivatrice, 40 ans, née à Poisvilliers, fille de Jean François Roisneau, déjà mort, et de Charlotte Guillaume, qui habite Poisvilliers ; femme d'Étienne Alexis Vimont. Déclarants : son mari et son beau-frère Louis Jacques Sulpice Guérin, percepteur à Poisvilliers.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256",
+     "conf": 95
+    }
+   ]
+  },
+  "guillaume_ch": {
+   "n": "Charlotte Guillaume",
+   "b": "",
+   "d": "après le 25 juin 1809",
+   "note": "Elle habite Poisvilliers en 1809. Connue par l'acte de décès de sa fille Marie Louise Charlotte.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "roisneau_jf",
+     "n": "Jean François Roisneau"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "roisneau_mlc",
+     "n": "Marie Louise Charlotte Roisneau"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort de Marie Louise Charlotte Roisneau à Néron, le 25 juin 1809 à 3 h du matin ; cultivatrice, 40 ans, née à Poisvilliers, fille de Jean François Roisneau, déjà mort, et de Charlotte Guillaume, qui habite Poisvilliers ; femme d'Étienne Alexis Vimont. Déclarants : son mari et son beau-frère Louis Jacques Sulpice Guérin, percepteur à Poisvilliers.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1809 (3 E 275/005, vue 50) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0aa256",
+     "conf": 95
+    }
+   ]
+  },
+  "vimont_mmc": {
+   "n": "Marie Marguerite Cécile Vimont",
+   "b": "novembre 1804, Néron (Eure-et-Loir)",
+   "d": "",
+   "note": "Sœur d'Étienne Noël Vimont. C'est peut-être elle qui a épousé Nicolas François Bauchet ou Simon Pineau, beaux-frères d'Étienne Noël en 1831.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    },
+    {
+     "id": "roisneau_mlc",
+     "n": "Marie Louise Charlotte Roisneau"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    },
+    {
+     "id": "vimont_ha1811",
+     "n": "Hubert Alexis Vimont"
+    }
+   ],
+   "unc": "Connue par la table des naissances seulement : l'acte lui-même, qui nomme ses parents, reste à lire.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, table des naissances 1802-1812 (4 E 288, vue 5)",
+     "https://archives28.fr/ark:66007/s005303205d118e9/53032d744918a"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Marie Marguerite Cécile Vimont à Néron : acte du 2 frimaire an XIII (23 novembre 1804), d'après la table des naissances.",
+     "s": "Archives d'Eure-et-Loir, Néron, table des naissances 1802-1812 (4 E 288, vue 5) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303205d118e9/53032d744918a",
+     "conf": 80
+    }
+   ]
+  },
+  "vimont_ha1811": {
+   "n": "Hubert Alexis Vimont",
+   "b": "27 avril 1811, Néron (Eure-et-Loir)",
+   "d": "après le 7 avril 1833",
+   "note": "Demi-frère d'Étienne Noël Vimont, né du second mariage de leur père, après la mort de celui-ci. Cultivateur à Marchezais en 1833.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    },
+    {
+     "id": "vimont_mmc",
+     "n": "Marie Marguerite Cécile Vimont"
+    }
+   ],
+   "unc": "Sa mère, Mélanie Morize, n'a pas de fiche.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114)",
+     "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Hubert Alexis Vimont à Néron, le 27 avril 1811 à 7 h du soir, fils de Mélanie Morize et d'Étienne Alexis Vimont, mort le 4 février précédent. Ses oncles Noël et Philippe Vimont sont présents.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hortense Célestine Vimont, le 7 avril 1833 à 1 h du matin, au hameau de Maudétour, au Boullay-les-Deux-Églises. Son père est cultivateur. Témoins : son grand-père Pierre Jean Hoddé, 60 ans, propriétaire au Tremblay-le-Vicomte, et son oncle Hubert Alexis Vimont, 21 ans, cultivateur à Marchezais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e",
+     "conf": 95
+    }
+   ]
+  },
+  "hodde_pf1803": {
+   "n": "Pierre François Hoddé",
+   "b": "13 septembre 1803, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "",
+   "note": "Frère de Victoire Célestine Hoddé.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hodde_pj",
+     "n": "Pierre Jean Hoddé"
+    },
+    {
+     "id": "lefevre_mg",
+     "n": "Marguerite Lefèvre"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    },
+    {
+     "id": "hodde_mmc1804",
+     "n": "Marie Madeleine Colombe Hoddé"
+    },
+    {
+     "id": "hodde_jh1811",
+     "n": "Joséphine Hortense Hoddé"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an XI (3 E 053/003, vue 141)",
+     "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b9b6388"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Pierre François Hoddé au hameau de Maudétour, le 26 fructidor an XI (13 septembre 1803) à 4 h du matin, fils de Pierre Jean Hoddé, cultivateur, et de Marguerite Lefèvre. Témoins : François Morize et Marie Anne Picard, 55 ans, femme de Pierre Hoddé.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an XI (3 E 053/003, vue 141) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b9b6388",
+     "conf": 95
+    }
+   ]
+  },
+  "hodde_mmc1804": {
+   "n": "Marie Madeleine Colombe Hoddé",
+   "b": "1er novembre 1804, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "",
+   "note": "Sœur de Victoire Célestine Hoddé.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hodde_pj",
+     "n": "Pierre Jean Hoddé"
+    },
+    {
+     "id": "lefevre_mg",
+     "n": "Marguerite Lefèvre"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    },
+    {
+     "id": "hodde_pf1803",
+     "n": "Pierre François Hoddé"
+    },
+    {
+     "id": "hodde_jh1811",
+     "n": "Joséphine Hortense Hoddé"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an XIII (3 E 053/003, vue 176)",
+     "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b9d61a3"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Marie Madeleine Colombe Hoddé au hameau de Maudétour, le 10 brumaire an XIII (1er novembre 1804) à 3 h du matin, fille de Pierre Jean Hoddé, cultivateur, et de Marguerite Lefèvre. Témoins : Alexis Brochand, propriétaire à Dreux, et Marie Anne Picard, femme de Pierre Hoddé.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances an XIII (3 E 053/003, vue 176) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee7cb7/530340b9d61a3",
+     "conf": 95
+    }
+   ]
+  },
+  "hodde_jh1811": {
+   "n": "Joséphine Hortense Hoddé",
+   "b": "24 mars 1811, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "",
+   "note": "Sœur de Victoire Célestine Hoddé.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hodde_pj",
+     "n": "Pierre Jean Hoddé"
+    },
+    {
+     "id": "lefevre_mg",
+     "n": "Marguerite Lefèvre"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    },
+    {
+     "id": "hodde_pf1803",
+     "n": "Pierre François Hoddé"
+    },
+    {
+     "id": "hodde_mmc1804",
+     "n": "Marie Madeleine Colombe Hoddé"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63)",
+     "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Joséphine Hortense Hoddé au hameau de Maudétour, le 24 mars 1811 à 11 h du matin, fille de Pierre Jean Hoddé, cultivateur, et de Marguerite Lefèvre, tous deux nés dans la commune.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1811, acte n° 3 (3 E 053/004, vue 63) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206ee83a6/530340ba21b59",
+     "conf": 95
+    }
+   ]
+  },
+  "vimont_noel": {
+   "n": "Noël Vimont",
+   "b": "vers 1761",
+   "d": "après le 28 avril 1811",
+   "note": "Frère d'Étienne Alexis Vimont. Cultivateur à Saint-Piat (Eure-et-Loir).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "vimont_ph",
+     "n": "Philippe Vimont"
+    },
+    {
+     "id": "vigneron_mj",
+     "n": "Marie Jeanne Vigneron"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    },
+    {
+     "id": "vimont_phf",
+     "n": "Philippe Vimont"
+    }
+   ],
+   "unc": "Date de naissance calculée d'après son âge (40 ans en janvier 1802).",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances an X, acte n° 7 (3 E 275/004, vue 148)",
+     "https://archives28.fr/ark:66007/s00530320713fa28/530343b03ec26"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "En janvier 1802, Noël Vimont, cultivateur à Saint-Piat, 40 ans, est témoin de la naissance de son neveu Étienne Noël à Néron.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances an X, acte n° 7 (3 E 275/004, vue 148) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s00530320713fa28/530343b03ec26",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort d'Étienne Alexis Vimont à Néron, le 4 février 1811 à 9 h du matin ; cultivateur, 45 ans, né à Néron le 10 mai 1765, fils de Philippe Vimont, cultivateur, et de Marie Jeanne Vigneron, tous deux déjà morts. Marié d'abord à Marie Louise Charlotte Roisneau, puis à Mélanie Morize. Déclarants : ses frères Philippe, cultivateur à Trémemont (Saint-Chéron-des-Champs), et Noël, cultivateur à Saint-Piat.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hubert Alexis Vimont à Néron, le 27 avril 1811 à 7 h du soir, fils de Mélanie Morize et d'Étienne Alexis Vimont, mort le 4 février précédent. Ses oncles Noël et Philippe Vimont sont présents.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657",
+     "conf": 95
+    }
+   ]
+  },
+  "vimont_phf": {
+   "n": "Philippe Vimont",
+   "b": "",
+   "d": "après le 28 avril 1811",
+   "note": "Frère d'Étienne Alexis Vimont. Même prénom que leur père. Cultivateur à Trémemont, à Saint-Chéron-des-Champs (Eure-et-Loir).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "vimont_ph",
+     "n": "Philippe Vimont"
+    },
+    {
+     "id": "vigneron_mj",
+     "n": "Marie Jeanne Vigneron"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "vimont_noel",
+     "n": "Noël Vimont"
+    },
+    {
+     "id": "vimont_ea1765",
+     "n": "Étienne Alexis Vimont"
+    }
+   ],
+   "unc": "Date de naissance inconnue.",
+   "src": [
+    [
+     "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97)",
+     "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort d'Étienne Alexis Vimont à Néron, le 4 février 1811 à 9 h du matin ; cultivateur, 45 ans, né à Néron le 10 mai 1765, fils de Philippe Vimont, cultivateur, et de Marie Jeanne Vigneron, tous deux déjà morts. Marié d'abord à Marie Louise Charlotte Roisneau, puis à Mélanie Morize. Déclarants : ses frères Philippe, cultivateur à Trémemont (Saint-Chéron-des-Champs), et Noël, cultivateur à Saint-Piat.",
+     "s": "Archives d'Eure-et-Loir, Néron, décès 1811 (3 E 275/005, vue 96) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c0e7e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Hubert Alexis Vimont à Néron, le 27 avril 1811 à 7 h du soir, fils de Mélanie Morize et d'Étienne Alexis Vimont, mort le 4 février précédent. Ses oncles Noël et Philippe Vimont sont présents.",
+     "s": "Archives d'Eure-et-Loir, Néron, naissances 1811, acte n° 10 (3 E 275/005, vue 97) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s0053032071401a6/530343b0c1657",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "fiches_modifiees": {
+  "fv_vimont1833": {
+   "n": "Céleste Hortense Vimont",
+   "b": "7 avril 1833, Le Boullay-les-Deux-Églises (Eure-et-Loir)",
+   "d": "15 mars 1916, Dreux",
+   "note": "Appelée Hortense Célestine dans tous ses actes ; elle signe « C. H. Vimont », et la famille l'appelait Célestine. Fille unique connue de cultivateurs du hameau de Maudétour. Mariée à 19 ans, elle a sa fille Eugénie à 38 ans. Inhumée à Dreux, chapelle Vimont-Rabourdin.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_besnard1829",
+     "n": "Eugène Etienne Besnard"
+    }
+   ],
+   "par": [
+    {
+     "id": "vimont_en1802",
+     "n": "Étienne Noël Vimont"
+    },
+    {
+     "id": "hodde_vc1799",
+     "n": "Victoire Célestine Hoddé"
+    }
+   ],
+   "ch": [
+    {
+     "id": "benard_e",
+     "n": "Eugénie Marie Hortense Besnard"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Dossier familial « La distillerie Rabourdin » de Dreux (archives de C. Rabourdin, É. et J.-M. Certain)",
+     ""
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114)",
+     "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110)",
+     "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Dreux, décès 1916, acte n° 57 (3 E 134/064, vue 299)",
+     "https://archives28.fr/ark:66007/s00530320a01f1dc/53034ad3cecdc"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Hortense Célestine Vimont, le 7 avril 1833 à 1 h du matin, au hameau de Maudétour, au Boullay-les-Deux-Églises. Son père est cultivateur. Témoins : son grand-père Pierre Jean Hoddé, 60 ans, propriétaire au Tremblay-le-Vicomte, et son oncle Hubert Alexis Vimont, 21 ans, cultivateur à Marchezais.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, naissances 1833, acte n° 2 (3 E 053/005, vues 113-114) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eea412/530340bb1889e",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Eugène Besnard, cultivateur, 22 ans, né à Allainville le 9 octobre 1829, et d'Hortense Célestine Vimont, 19 ans, le 9 juin 1852 au Boullay-les-Deux-Églises. Les quatre parents sont présents : Auguste Besnard, 49 ans, et Marie Marguerite Hache, 56 ans ; Étienne Noël Vimont, 50 ans, et Victoire Célestine Hoddé, 52 ans. Contrat signé le 19 mai 1852 chez maître Batardon, notaire à Dreux. Témoins : Pierre Nicolas Deschamps et Mathurin Hache, oncles du marié ; Jean Letartre et Louis Eugène Lesec, oncles de la mariée.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort d'Hortense Célestine Vimont, le 15 mars 1916 à 3 h du soir, chez elle, rue Saint-Thibault à Dreux ; 82 ans, propriétaire, veuve d'Étienne Eugène Besnard, née au Boullay-les-Deux-Églises le 7 avril 1833, fille d'Étienne Noël Vimont et de Victoire Célestine Hoddé. L'un des deux déclarants est Jules Rabourdin, 59 ans, d'Orléans.",
+     "s": "Archives d'Eure-et-Loir, Dreux, décès 1916, acte n° 57 (3 E 134/064, vue 299) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s00530320a01f1dc/53034ad3cecdc",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_besnard1829": {
+   "n": "Eugène Etienne Besnard",
+   "b": "9 octobre 1829, Allainville (Eure-et-Loir)",
+   "d": "oct. 1897, Dreux",
+   "note": "Retiré de sa ferme d'Allainville vers 35-40 ans pour raison de santé ; vice-président de l'asile de vieillards de Dreux. Appelé Étienne Eugène dans son acte de mariage.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_vimont1833",
+     "n": "Céleste Hortense Vimont"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_besnard1803",
+     "n": "César Auguste Besnard"
+    },
+    {
+     "id": "fv_hache1793",
+     "n": "Marie Marguerite Hache"
+    }
+   ],
+   "ch": [
+    {
+     "id": "benard_e",
+     "n": "Eugénie Marie Hortense Besnard"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo Rabourdin, « Quelques notes sur les Rabourdin d'Orléans », p. 32, 44",
+     ""
+    ],
+    [
+     "Dossier familial « La distillerie Rabourdin » de Dreux (archives de C. Rabourdin, É. et J.-M. Certain)",
+     ""
+    ],
+    [
+     "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110)",
+     "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d"
+    ]
+   ],
+   "line": "af56",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Ancien fermier à Allainville, conseiller municipal et directeur de la Caisse d'épargne de Dreux",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Étienne Eugène Besnard, cultivateur, 22 ans, né à Allainville le 9 octobre 1829, et d'Hortense Célestine Vimont, 19 ans, le 9 juin 1852 au Boullay-les-Deux-Églises. Les quatre parents sont présents : Auguste Besnard, 49 ans, et Marie Marguerite Hache, 56 ans ; Étienne Noël Vimont, 50 ans, et Victoire Célestine Hoddé, 52 ans. Contrat signé le 19 mai 1852 chez maître Batardon, notaire à Dreux. Témoins : Pierre Nicolas Deschamps et Mathurin Hache, oncles du marié ; Jean Letartre et Louis Eugène Lesec, oncles de la mariée.",
+     "s": "Archives d'Eure-et-Loir, Le Boullay-les-Deux-Églises, mariages 1852, acte n° 2 (3 E 053/006, vues 109-110) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303206eeab62/530340bbf414d",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_vimont1833": {
+   "n": "Céleste Hortense Vimont",
+   "b": "1833",
+   "d": "1916",
+   "note": "Inhumée à Dreux, chapelle Vimont-Rabourdin.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_besnard1829",
+     "n": "Eugène Etienne Besnard"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "benard_e",
+     "n": "Eugénie Marie Hortense Besnard"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Dossier familial « La distillerie Rabourdin » de Dreux (archives de C. Rabourdin, É. et J.-M. Certain)",
+     ""
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_besnard1829": {
+   "n": "Eugène Etienne Besnard",
+   "b": "1829",
+   "d": "oct. 1897, Dreux",
+   "note": "Retiré de sa ferme d'Allainville vers 35-40 ans pour raison de santé ; vice-président de l'asile de vieillards de Dreux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_vimont1833",
+     "n": "Céleste Hortense Vimont"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_besnard1803",
+     "n": "César Auguste Besnard"
+    },
+    {
+     "id": "fv_hache1793",
+     "n": "Marie Marguerite Hache"
+    }
+   ],
+   "ch": [
+    {
+     "id": "benard_e",
+     "n": "Eugénie Marie Hortense Besnard"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo Rabourdin, « Quelques notes sur les Rabourdin d'Orléans », p. 32, 44",
+     ""
+    ],
+    [
+     "Dossier familial « La distillerie Rabourdin » de Dreux (archives de C. Rabourdin, É. et J.-M. Certain)",
+     ""
+    ]
+   ],
+   "line": "af56",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Ancien fermier à Allainville, conseiller municipal et directeur de la Caisse d'épargne de Dreux",
+   "anc": "o"
+  }
+ }
+}

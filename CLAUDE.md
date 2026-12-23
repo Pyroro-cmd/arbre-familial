@@ -178,7 +178,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   l'agrandit, double toucher = zoom, aide en bas, cadrage qui évite le panneau des réglages, étiquettes adaptées au téléphone.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
-- Arbre : 2 927 personnes (23 décembre 2026), aucun lien cassé.
+- Arbre : 2 944 personnes (23 décembre 2026), aucun lien cassé.
 
 ## En cours
 
@@ -196,7 +196,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Étapes C et D faites (20 décembre 2026) : Mémoire des hommes à sa nouvelle adresse ; test de lecture 10 sur 10 justes.
   Suite du plan (`docs/PLAN-ARCHIVES.md`) : lecture par lots ; méthodes AD76, Nord, Yvelines, Paris dans `docs/PISTES.md`.
 - Bilan du 20 décembre 2026 (`docs/PLAN-ARCHIVES.md`, partie 7) : 2 657 ancêtres sans acte lu, 47 bouts de lignée
-  proches (générations 4-7) ; ordre : prolonger ces lignées (Auffret-Cévaër fait le 20 décembre ; reste Vimont, puis génération 5), sourcer les générations 2-5,
+  proches (générations 4-7) ; ordre : prolonger ces lignées (Auffret-Cévaër fait le 20 décembre ; Vimont fait le 23 ; reste la génération 5), sourcer les générations 2-5,
   dates manquantes, fin de l'étape C, dispenses. 1 photo en attente de validation.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée).
@@ -226,6 +226,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : **parents de Céleste Hortense Vimont trouvés (N4)** : Étienne Noël Vimont et Victoire Célestine Hoddé, cultivateurs au Boullay-les-Deux-Églises ; plus personne sans parents à la génération 4. 17 fiches créées (10 ancêtres directs jusqu'à la génération 7, 7 frères et sœurs), 2 fiches complétées ; 2 944 personnes. Méthode des Archives d'Eure-et-Loir notée. Trace : `scripts/archives/2026-12-23-parents-celeste-vimont.*`.
 - 2026-12-23, Roman : **la roue s'ouvre complète, avec toutes les générations** (demande de Roman ; avant : 3 ou 4 générations). À l'ouverture, les plus proches sont écrits (3 générations sur ordinateur, parents et grands-parents sur téléphone) et toutes les autres sont de fins cercles de couleur ; en zoomant, les cercles s'épaississent et les noms, photos et dates apparaissent, toujours à la même taille ; cases égales sur un même cercle, trait de l'enfant à ses deux parents jusqu'au bout. Toucher une case trop petite s'en approche. Réponses de Roman aux propositions : oui à P3, P4, P5, P6, P7 (avec import de documents) et P8 ; non à P1 et P2 (`docs/REPARTITION.md`).
 - 2026-12-23, Nils : Angélique Dodet (N1) : recherches en ligne finies ; aucun autre enfant né au Havre entre 1873 et 1877 (fiche complétée), rien dans le *Journal de Rouen* de 1882-1883 ; restent les deux courriels. N4 (parents de Céleste Vimont) commencée. Trace : `scripts/archives/2026-12-23-naissances-certain-havre-1873-1877.*`.
 - 2026-12-23, Nils : Angélique Dodet : point sur ce qui reste à chercher, classé par intérêt (`docs/PISTES.md`) ; priorité aux deux courriels, toujours pas envoyés.
@@ -235,4 +236,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : Joseph Désiré Certain, suite (*Journal de Rouen*) : première médaille d'argent le 8 juin 1864 (il transporte déjà les dépêches de la poste maritime) et récit complet du sauvetage du 3 août 1876 : l'évêque anglican de Gibraltar, M. Trower, sauvé au Grand-Quai du Havre, sa femme morte peu après. Ni faillite, ni avis de décès trouvés. Trace : `scripts/archives/2026-12-23-sauvetages-certain-1864-1876.*`.
 - 2026-12-23, Roman : photos de profil : rond sur chaque case de la roue (visage toujours droit ; silhouette si aucune photo), dans le fil et sur la carte du téléphone ; portraits passés de 22 à 61 personnes, tous affichés chez nous (Geneanet « Photos anciennes » et arbres publics, livre Coronari), dont Guillaume Pennehouat et Léonie Féry, premiers visages du côté d'Olivier. Frères et sœurs enlevés au départ sur tous les écrans. Écartés : pas la bonne personne ou filigrane d'agence. Pour les parents et grands-parents, seules les photos de famille manquent. Trace : `scripts/archives/2026-12-23-portraits.*`.
 - 2026-12-23, Nils : **Joseph Désiré Certain, sauveteur : médaille d'or de 1878** (chevaux emportés arrêtés le 20 décembre 1877), médaille d'argent de 1876 et élection au conseil des sauveteurs du Havre, trouvées dans le *Journal de Rouen*, **cherchable par mot sur le site des AD76** (méthode dans `docs/PISTES.md`, utile à toutes les familles de Seine-Maritime). Gallica abandonné (contrôle en boucle). Trace : `scripts/archives/2026-12-23-medailles-certain-journal-rouen.*`.
-- 2026-12-23, Roman : roue refaite pour la cohérence : sur chaque cercle, tous les ancêtres ont la même taille de case (et les frères et sœurs entre eux) ; lien de parenté constant (bord bleu = père, bord rose = mère, trait de l'enfant vers ses parents, « mère de Gérard » écrit dans la case, fil complet « sa mère, son père… » à gauche de la roue, en haut sur téléphone, et dans la fiche) ; bouton « Frères et sœurs » pour les enlever ; toucher une personne laisse son fil en couleur et efface le reste ; téléphone : roue entière sans glisser, commandes en bas, carte courte au toucher. Testé sur 9 tailles d'écran et 3 510 roues.

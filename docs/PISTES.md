@@ -535,15 +535,22 @@ est mauvaise, donc ce n'est pas une preuve. « Administration hospitalière » d
 
 ## Bouts de lignée proches : essais du 20 décembre 2026 (Roman), suite
 
-- **Céleste Hortense Vimont** (`fv_vimont1833`, épouse d'Eugène Étienne Besnard ; fille Eugénie née à Dreux le
-  21 novembre 1871) : Archives d'Eure-et-Loir (archives28.fr, Arkothèque) ouvertes dans le navigateur de l'appli
-  après un clic de Roman sur « Continue » (protection anti-scraping). Recherche par commune : ajouter au lien
-  `…[arko_default_6241bc68aa536][q][]=Dreux&…[extras][mode]=popup&…contenuIds[]=637586&…modeRestit=arko_default_6241bca468666`.
-  Tables décennales de Dreux 1833-1872 = 4 E 146, images `/_recherche-images/show/3385/image/2888/<n>/full/1600,/0/default.jpg`
-  (0 à 380) ; mariages 1863-1872 en vues ~315-337, classés par lettre puis par année, époux et épouse sur deux lignes.
-  Lettre B lue en partie (vues 316-318) : pas de Besnard-Vimont (seulement Besnard Désiré Cyrille × Perchaon 1864,
-  Bailleau × Besnard Céleste Arsène 1869). À faire : finir les B de 1863-1872, puis 1853-1862 (vues ~190-285) ;
-  sinon chercher l'acte de décès de Céleste (Dreux, 1916), qui donnera ses parents.
+- **Céleste Hortense Vimont** (`fv_vimont1833`) : **parents trouvés le 23 décembre 2026 (Nils)** par son acte de décès (Dreux, 15 mars
+  1916, n° 57), confirmés par sa naissance (Le Boullay-les-Deux-Églises, 7 avril 1833) et son mariage (même village, 9 juin 1852, d'où
+  l'échec à Dreux). Père Étienne Noël Vimont (Néron, 7 janvier 1802), mère Victoire Célestine Hoddé (Le Boullay, 15 octobre 1799) ; 17 fiches
+  créées, jusqu'à la génération 7 (Vimont-Vigneron, Roisneau-Guillaume). Trace : `scripts/archives/2026-12-23-parents-celeste-vimont.*`.
+  Reste : mariage Hoddé-Lefèvre vers 1795-1799 (Le Boullay, 3 E 053/002 et 003 ; donnerait 4 arrière-grands-parents, sans doute Pierre Hoddé ×
+  Marie Anne Picard et Aignan Lefèvre × Jeanne Marrais) ; mariage Vimont-Roisneau (Poisvilliers) ; naissance d'Étienne Alexis Vimont (Néron,
+  10 mai 1765, 3 E 275/002) ; décès d'Étienne Noël et de Victoire (pas au Boullay 1853-1872, pas à Dreux 1863-1882 ; voir Allainville, ferme de
+  leur gendre) ; acte de Marie Marguerite Cécile Vimont (Néron, 2 frimaire an XIII, 3 E 275/004) ; épouses Bauchet, Pineau, Letartre et Lesec.
+  **Âge à revoir** : Marie Marguerite Hache a 56 ans en 1852, donc née vers 1796 et non en 1793.
+- **Méthode Archives d'Eure-et-Loir** (archives28.fr) : clic « Continue » à faire par la personne, une fois. Liste des registres d'une commune :
+  page « registres paroissiaux et d'état civil » avec `arko_default_6241bc24d7427--filtreGroupes[mode]=simple`, `…[op]=AND`,
+  `…[groupes][0][arko_default_6241bc68aa536][op]=AND`, `…[q][]=<commune>`, `…[extras][mode]=input`, puis `--from=0&--resultSize=100` (pages
+  suivantes : ajouter `--searchMode=strict`). Chaque bouton « Visualiser » porte `data-visionneuse-url` ; le JSON de
+  `/_recherche-api/visionneuse-infos/arko_default_6241bc24d7427/<fiche>/arko_default_6241bc06b2acc/image/<id>` donne toutes les vues : adresse de
+  l'image (`src` + `/full/full/0/default.jpg`) et lien direct (`https://archives28.fr/ark:66007/<a>/<b>`, sans la suite `.fiche=…`). Un registre peut
+  être en plusieurs lots : prendre l'adresse dans cette liste, pas la calculer. Registres jusqu'en 1925, tables jusqu'en 1972.
 - **Jean François Agache** (`agache_jf`, ×  Marie Françoise Spriet) : le mariage « 1826 » de la base Pierfit n'est
   pas confirmé. Roubaix 1826, acte n° 117 du 24 septembre (5 Mi 047 R 046, vue 314) : c'est un autre Jean François
   Agache (né le 25 pluviôse an XII, fils de Jean François et d'Angélique Leper, × Agnès Marie Françoise Parent).
