@@ -55,7 +55,7 @@ Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le 
 Images d'archives et indice de confiance (plan `docs/PLAN-ARCHIVES.md`) : un élément peut porter
 `img` (chemin dans le compartiment public `documents`) et `conf` (0 à 100). La fiche montre alors
 l'image directement et un badge « sûr » (80 et plus), « probable » (50 à 79) ou « à vérifier ».
-Le lien « Ce n'est pas la bonne personne ? » retire l'élément avec le code de l'administrateur
+Le lien « Un élément ne concerne pas cette personne ? » permet de le signaler, ou de le retirer avec le code de l'administrateur
 (fonction `retirer_archive`, l'élément retiré reste dans la table `trouvailles`).
 Dépôt automatique : action GitHub « Déposer un document » (`.github/workflows/deposer-document.yml`)
 qui télécharge et réduit l'image, puis appelle la fonction Supabase `deposer-document`.
@@ -88,7 +88,7 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 
 ## Photos : envoi et validation depuis le site
 
-- `/photos` : envoi de plusieurs photos d'un coup. Un fichier nommé d'après la personne (« Emile Rabourdin 1831.jpg ») est rapproché de sa fiche ; sinon on la choisit dans la liste.
+- `/photos` : envoi de plusieurs images d'un coup (photos, portraits peints, dessins). Un fichier nommé d'après la personne (« Emile Rabourdin 1831.jpg ») est rapproché de sa fiche ; sinon on la choisit dans la liste.
 - `/photos/valider` : liste des photos en attente, avec Valider ou Refuser. Protégée par un code (gardé hors du dépôt, haché dans la table `admin_config`).
 - Fonctions SQL : `photos_en_attente(code)`, `moderer_photo(code, proposition, decision)`, `retirer_photo(code, personne)`.
 - Pour changer le code : `update admin_config set hash = extensions.crypt('nouveau-code', extensions.gen_salt('bf')) where key = 'photos';`

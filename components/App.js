@@ -274,7 +274,7 @@ export default function App() {
                     <button className={i === qi ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(id)}>
                       <i style={{ background: br ? br.c : '#C5CCD6' }} />
                       <span className="r-name">{p.n}</span>
-                      <span className="r-sub">{[years(p), p.job].filter(Boolean).join(', ')}</span>
+                      <span className="r-sub">{[years(p, true), p.job].filter(Boolean).join(', ')}</span>
                     </button>
                   </li>
                 );
@@ -285,7 +285,11 @@ export default function App() {
         </div>
         <nav className="tabs" aria-label="Vues">
           {VIEWS.map(([k, t]) => (
-            <button key={k} className={view === k ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => { setView(k); if (k === 'roue' && selected) pendingFocus.current = selected; }}>{t}</button>
+            <button key={k} className={view === k ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
+              setView(k);
+              if (k === 'roue' && selected) pendingFocus.current = selected;
+              else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
+            }}>{t}</button>
           ))}
         </nav>
       </header>
@@ -307,14 +311,19 @@ export default function App() {
             {shape === 'cercle' && strip && (
               selected || center
                 ? <Fil model={model} id={selected || center} center={center} ligne onOpen={suivre} onHome={() => { setSelected(null); setRoot(null); }} />
-                : <p className="fil fil-ligne fil-aide">Touchez une personne pour suivre son lien.</p>
+                : <p className="fil fil-ligne fil-aide">Chaque cercle remonte d'une génération.<br />Touchez une personne pour voir son lien.</p>
             )}
             {shape === 'cercle' && !strip && (
               <aside className="fil-panneau">
-                <h2>{selected || center ? 'Le fil' : 'Suivre le fil'}</h2>
+                <h2>{selected || center ? 'Le fil' : "L'arbre de Carole et Olivier"}</h2>
                 {selected || center
                   ? <Fil model={model} id={selected || center} center={center} onOpen={suivre} onHome={center ? () => { setSelected(null); setRoot(null); } : null} />
-                  : <p>Touchez une personne : son lien avec Carole ou Olivier s'affiche ici. « Voir sa roue » remonte sa branche.</p>}
+                  : (
+                    <>
+                      <p>Carole et Olivier sont au centre. Chaque cercle autour d'eux remonte d'une génération : leurs parents, leurs grands-parents, et ainsi de suite.</p>
+                      <p>Touchez une personne pour voir son lien avec eux. « Voir sa roue » remonte encore plus loin.</p>
+                    </>
+                  )}
                 <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span></p>
               </aside>
             )}
@@ -343,7 +352,7 @@ export default function App() {
                 <div className="seg">
                   <button className={shape === 'cercle' ? 'on' : ''} onClick={() => setShape('cercle')}>Roue</button>
                   <button className={shape === 'arbre' && look !== 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('moderne'); setTreeBranch((b) => b || BRANCH_ORDER[0]); }}>Arbre</button>
-                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); }}>Ancien</button>
+                  <button className={shape === 'arbre' && look === 'ancien' ? 'on' : ''} onClick={() => { setShape('arbre'); setLook('ancien'); }}>Dessin</button>
                 </div>
               </div>
               <div className="tool">
@@ -373,25 +382,25 @@ export default function App() {
               <div className="tool">
                 <span>Couleurs</span>
                 <div className="seg">
-                  <button className={colorMode === 'lignees' ? 'on' : ''} onClick={() => setColorMode('lignees')}>Lignées</button>
-                  <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')}>Branches</button>
+                  <button className={colorMode === 'lignees' ? 'on' : ''} onClick={() => setColorMode('lignees')} title="Une couleur par nom de famille">Par nom</button>
+                  <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')} title="Une couleur par grand-parent de Carole ou d'Olivier">Par grand-parent</button>
                 </div>
               </div>
               {shape === 'cercle' && !all && <label className="check">
                 <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
                 Photos sur la roue
               </label>}
-              {phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs des familles' : 'Couleurs des familles alliées'}</button>}
+              {phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>}
               </>)}
             </div>
             <div className="zoom">
               <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
               <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
               <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
-              {(shape === 'arbre' || all) && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Vue globale</button>}
+              {(shape === 'arbre' || all) && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>}
             </div>
             <div className={'legend' + (showKey ? '' : ' closed')}>
-              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les familles alliées' : 'Familles alliées'}</button>
+              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>
               {showKey && (
                 <>
                   {colorMode === 'branches' ? (
@@ -404,7 +413,7 @@ export default function App() {
                     </div>
                   ) : (
                     <>
-                      <p className="legend-note">Une couleur par lignée (même nom de père en fils) sur 3 générations ou plus. En gris, les lignées plus courtes.</p>
+                      <p className="legend-note">Une couleur par nom de famille transmis de père en fils sur 3 générations ou plus. Le chiffre est le nombre de générations. En gris : les noms portés moins longtemps.</p>
                       <div className="legend-items lin-list">
                         {model.lineage.list.map((l) => (
                           <button key={l.id} onClick={() => openPerson(l.id)} title={`Plus ancien connu : ${model.P[l.id].n}`}>
@@ -445,7 +454,8 @@ export default function App() {
           <button className="close" onClick={() => setSelected(null)} aria-label="Fermer">×</button>
           <Rond p={carte} />
           <h2>{shortName(P, selected)}</h2>
-          <p>{[relation(model, selected).text, years(carte)].filter(Boolean).join(', ')}</p>
+          <p>{relation(model, selected).text}</p>
+          {years(carte) && <p>{years(carte, true)}</p>}
           <div>
             {peutOuvrir && <button className="plein" onClick={() => openWheel(selected)}>Voir sa roue</button>}
             <button onClick={() => setMini(false)}>Voir sa fiche</button>

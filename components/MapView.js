@@ -1,7 +1,7 @@
 'use client';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD, deep } from '@/lib/colors';
-import { contextAt } from '@/lib/model';
+import { contextAt, epoque, capital } from '@/lib/model';
 import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
@@ -9,7 +9,21 @@ const Y0 = 1300, Y1 = 2000;
 // cadrage commun à tous les onglets de la carte (Lieux, Berceaux, Trajets, Origines) :
 // l'Europe, de l'Irlande à la mer Noire (choix de Nils, 15 décembre 2026)
 const EUROPE = [[-6, 37], [34, 57]];
-const padOf = () => (window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 });
+// téléphone : l'ouest de l'Europe seulement, sinon les lieux de la famille sont trop petits pour être touchés
+const OUEST = [[-5.5, 42.5], [12, 52]];
+const petit = () => window.innerWidth <= 760;
+const cadre = () => (petit() ? OUEST : EUROPE);
+// place libre : à droite du panneau sur grand écran, sous le panneau sur téléphone
+const padOf = (panel) => (petit() ? { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 180) + 24, bottom: 110, left: 16, right: 16 }
+  : window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 });
+
+// Noms de pays et de villes en français (le fond de carte les donne en anglais et dans la langue locale).
+function enFrancais(map) {
+  for (const l of map.getStyle().layers) {
+    const t = l.type === 'symbol' && l.layout && l.layout['text-field'];
+    if (t && JSON.stringify(t).includes('name')) map.setLayoutProperty(l.id, 'text-field', ['coalesce', ['get', 'name:fr'], ['get', 'name:latin'], ['get', 'name']]);
+  }
+}
 
 function dominant(counter) {
   let best = null, n = -1;
@@ -19,6 +33,8 @@ function dominant(counter) {
 
 export default function MapView({ model, person, voyage, year: yearProp, onOpen }) {
   const el = useRef(null);
+  const panel = useRef(null);
+  const [plus, setPlus] = useState(false); // téléphone : le reste du panneau, replié au départ pour laisser voir la carte
   const mapRef = useRef(null);
   const [ready, setReady] = useState(false);
   const [mode, setMode] = useState('lieux');
@@ -56,6 +72,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
       ...BRANCH_ORDER.map((k) => ({ key: 'b:' + k, nom: 'Branche ' + BRANCHES[k].nom, c: BRANCHES[k].c, test: (e) => e.br === k })),
       ...FAMILY_ORDER.map((k) => ({ key: 'f:' + k, nom: 'Famille ' + FAMILLES[k].nom, c: FAMILLES[k].c, test: (e) => model.P[e.ids[0]]?.line === k })),
     ];
+    // une branche = tous les ancêtres d'un grand-parent ; une famille = ceux qui portent le nom
     for (const g of groups) {
       const births = evs.filter((e) => e.t === 'naissance' && g.test(e));
       if (!births.length) continue;
@@ -93,12 +110,13 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     import('maplibre-gl').then(({ default: maplibregl }) => {
       if (cancelled) return;
       map = new maplibregl.Map({
-        container: el.current, style: STYLE, bounds: EUROPE, fitBoundsOptions: { padding: padOf() }, minZoom: 2, maxZoom: 13,
+        container: el.current, style: STYLE, bounds: cadre(), fitBoundsOptions: { padding: padOf(panel.current) }, minZoom: 2, maxZoom: 13,
         attributionControl: { compact: true }, cooperativeGestures: false,
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
       mapRef.current = map;
       map.on('load', () => {
+        enFrancais(map);
         const empty = { type: 'FeatureCollection', features: [] };
         ['places', 'moves', 'cradles', 'route', 'stops', 'life', 'orig', 'orig-arrows'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
         map.addLayer({ id: 'orig-arrows', type: 'line', source: 'orig-arrows', layout: { 'line-cap': 'round' },
@@ -119,7 +137,8 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
           'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-allow-overlap': false },
           paint: { 'text-color': '#141B2B', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6 } });
         map.addLayer({ id: 'cradles-label', type: 'symbol', source: 'cradles', layout: {
-          'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-allow-overlap': true },
+          'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 13,
+          'text-variable-anchor': ['center', 'right', 'left', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 1.4, 'text-justify': 'auto', 'symbol-sort-key': ['-', 0, ['get', 'r']] },
           paint: { 'text-color': ['get', 'd'], 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
         map.addLayer({ id: 'life', type: 'line', source: 'life', paint: { 'line-color': THREAD, 'line-width': 3 } });
         map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round' }, paint: { 'line-color': THREAD, 'line-width': 3, 'line-dasharray': [2, 1.5] } });
@@ -208,7 +227,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     if (mode === 'origines') setYear(Y1);
     // un parcours ou un voyage demandé garde son propre cadrage
     else if (focusPerson || activeVoyage) return;
-    map.fitBounds(EUROPE, { padding: padOf(), duration: 1000 });
+    map.fitBounds(cadre(), { padding: padOf(panel.current), duration: 1000 });
   }, [ready, mode]); // eslint-disable-line
   useEffect(() => {
     const map = mapRef.current;
@@ -226,7 +245,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     if (!pts.length) return;
     map.getSource('life').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: pts.map((e) => [e.lon, e.lat]) } });
     setYear(Y1);
-    fitTo(map, pts.map((e) => [e.lon, e.lat]));
+    fitTo(map, pts.map((e) => [e.lon, e.lat]), 0, panel.current);
   }, [ready, focusPerson, evs]);
 
   // voyages remarquables : tracé progressif
@@ -239,7 +258,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
     if (!v) return;
     const coords = v.etapes.map((e) => [e.ll[1], e.ll[0]]);
     const stops = v.etapes.filter((e) => !e.cache);
-    fitTo(map, coords, 900);
+    fitTo(map, coords, 900, panel.current);
     setYear(Y1);
     let raf, t0 = performance.now() + 900;
     const total = 3200;
@@ -285,18 +304,22 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
   return (
     <div className="map-view">
       <div ref={el} className="map" />
-      <div className="map-panel">
+      <div ref={panel} className={'map-panel' + (plus ? '' : ' court')}>
         <div className="seg" role="tablist" aria-label="Affichage de la carte">
           {[['lieux', 'Lieux'], ['berceaux', 'Berceaux'], ['migrations', 'Trajets'], ['origines', 'Origines']].map(([k, t]) => (
-            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); }}>{t}</button>
+            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); setPlus(false); }}>{t}</button>
           ))}
         </div>
         <p className="hint">
-          {mode === 'lieux' && 'Chaque point est un lieu de naissance, de mariage ou de décès. Sa taille suit le nombre d\'événements, sa couleur la branche.'}
-          {mode === 'berceaux' && 'Le lieu où chaque branche compte le plus de naissances, et sa plus ancienne trace.'}
-          {mode === 'migrations' && 'Chaque trait relie le lieu de naissance d\'un parent à celui de son enfant, ou deux étapes d\'une vie.'}
-          {mode === 'origines' && <><span className="badge-est">Estimation</span> D'où viennent les ancêtres, en %, d'après les lieux de naissance de l'arbre. Les traits en pointillé montrent les arrivées de peuples connues par l'histoire, avant les archives.</>}
+          {mode === 'lieux' && 'Chaque point est un lieu de naissance, de mariage ou de décès : plus il est gros, plus il y en a eu. Touchez-le pour voir qui.'}
+          {mode === 'berceaux' && 'Le berceau d\'une branche est le lieu où elle compte le plus de naissances. Touchez une ligne pour y aller.'}
+          {mode === 'migrations' && 'Comment la famille s\'est déplacée : chaque trait va du lieu de naissance d\'un parent à celui de son enfant, ou d\'une étape à l\'autre d\'une vie.'}
+          {mode === 'origines' && <><span className="badge-est">Estimation</span> De quelles régions viennent les ancêtres, d'après leurs lieux de naissance. En pointillé : les peuples arrivés là avant les archives, connus par l'histoire.</>}
         </p>
+        <button className="map-plus-btn" onClick={() => setPlus(!plus)} aria-expanded={plus}>
+          {plus ? 'Replier' : { lieux: 'Choisir une branche ou un voyage', migrations: 'Choisir une branche ou un voyage', berceaux: 'Voir la liste des berceaux', origines: 'Voir les régions, en %' }[mode]}
+        </button>
+        <div className="map-plus">
         {mode === 'origines' && origins && (
           <div className="origines">
             {cibles.length > 1 && (
@@ -309,7 +332,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
                 <li key={r.k}>
                   <button className={region === r.k ? 'on' : ''} disabled={!REGIONS[r.k].couches.length} onClick={() => setRegion(region === r.k ? null : r.k)}>
                     <span className="orig-name"><i style={{ background: REGIONS[r.k].c }} />{REGIONS[r.k].nom}<b>{pct(r.v)}</b></span>
-                    <span className="orig-bar"><span style={{ width: pct(r.v), background: REGIONS[r.k].c }} /></span>
+                    <span className="orig-bar"><span style={{ width: `${r.v * 100}%`, background: REGIONS[r.k].c }} /></span>
                   </button>
                   {region === r.k && (
                     <ol className="couches">
@@ -320,7 +343,7 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
               ))}
             </ul>
             <p className="hint">
-              Chaque parent compte pour moitié. Quand un ancêtre n'a pas de lieu connu, on suppose qu'il venait de la même région que son enfant (on se mariait surtout entre voisins) : c'est le cas pour {pct(origins.suppose)} du total. Cliquer une région pour lire son histoire.
+              Chaque parent compte pour moitié. Quand un ancêtre n'a pas de lieu connu, on suppose qu'il venait de la même région que son enfant (on se mariait surtout entre voisins) : c'est le cas pour {pct(origins.suppose)} du total. Touchez une région pour lire son histoire.
             </p>
             <details className="socle">
               <summary>Le socle commun, il y a 8 000 à 4 500 ans</summary>
@@ -328,27 +351,31 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
             </details>
           </div>
         )}
+        {mode !== 'origines' && <p className="hint">Une couleur par grand-parent de Carole ou d'Olivier. Touchez un nom pour enlever ou remettre sa branche.</p>}
         {mode !== 'origines' && <div className="branch-chips">
           {BRANCH_ORDER.map((k) => (
-            <button key={k} className={'bchip' + (branches.has(k) ? ' on' : '')} style={{ '--b': BRANCHES[k].c }} onClick={() => toggleBranch(k)} aria-pressed={branches.has(k)}>
+            <button key={k} className={'bchip' + (branches.has(k) ? ' on' : '')} style={{ '--b': BRANCHES[k].c }} title={BRANCHES[k].qui} onClick={() => toggleBranch(k)} aria-pressed={branches.has(k)}>
               {BRANCHES[k].nom}
             </button>
           ))}
         </div>}
-        {mode === 'berceaux' && (
+        {mode === 'berceaux' && [['b:', 'Tous les ancêtres d\'un grand-parent'], ['f:', 'Seulement ceux qui portent le nom']].map(([debut, titre]) => (
+          <Fragment key={debut}>
+          <h3 className="cradles-titre">{titre}</h3>
           <ul className="cradles">
-            {cradles.filter((c) => c.key.startsWith('b:') ? branches.has(c.key.slice(2)) : true).map((c) => (
+            {cradles.filter((c) => c.key.startsWith(debut) && (debut === 'f:' || branches.has(c.key.slice(2)))).map((c) => (
               <li key={c.key}>
-                <button onClick={() => mapRef.current && mapRef.current.flyTo({ center: [c.ll[1], c.ll[0]], zoom: 9, speed: 1.4 })}>
+                <button onClick={() => setPlus(false) || mapRef.current && mapRef.current.flyTo({ center: [c.ll[1], c.ll[0]], zoom: 9, speed: 1.4 })}>
                   <i style={{ background: c.c }} />
-                  <span><strong>{c.nom}</strong> {c.place} ({c.top[0][1]} naissances)
-                    <small>{c.top.slice(1).map(([p, n]) => `${p} (${n})`).join(', ')}{c.top.length > 1 ? '. ' : ''}Plus ancienne trace : {c.oldest.pl}, {c.oldest.y}</small>
+                  <span><strong>{c.nom.replace(/^(Branche|Famille) /, '')} : {c.place}</strong> ({c.top[0][1]} naissances)
+                    <small>{c.top.length > 1 ? `Puis ${c.top.slice(1).map(([p, n]) => `${p} (${n})`).join(', ')}. ` : ''}Plus ancienne naissance connue : {c.oldest.pl}, {c.oldest.y}.</small>
                   </span>
                 </button>
               </li>
             ))}
           </ul>
-        )}
+          </Fragment>
+        ))}
         {focusPerson && model.P[focusPerson] && (
           <div className="focus">
             <span>Parcours de <strong>{model.P[focusPerson].n}</strong></span>
@@ -356,13 +383,14 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
           </div>
         )}
         <div className="voyages">
-          <h3>Voyages remarquables</h3>
+          <h3>Voyages remarquables : touchez-en un pour le suivre</h3>
           {voyages.map((v) => (
-            <button key={v.id} className={activeVoyage === v.id ? 'on' : ''} onClick={() => { setFocusPerson(null); setActiveVoyage(activeVoyage === v.id ? null : v.id); }}>
+            <button key={v.id} className={activeVoyage === v.id ? 'on' : ''} onClick={() => { setPlus(false); setFocusPerson(null); setActiveVoyage(activeVoyage === v.id ? null : v.id); }}>
               {v.titre} <small>{v.annee}</small>
             </button>
           ))}
           {activeVoyage && voyages.find((v) => v.id === activeVoyage)?.note && <p className="hint">{voyages.find((v) => v.id === activeVoyage).note}</p>}
+        </div>
         </div>
       </div>
       <div className={'timebar' + (mode === 'origines' ? ' hidden' : '')}>
@@ -371,8 +399,8 @@ export default function MapView({ model, person, voyage, year: yearProp, onOpen 
         </button>
         <div className="time-main">
           <div className="time-top">
-            <strong>{yr >= Y1 ? "Jusqu'à aujourd'hui" : `Jusqu'en ${yr}`}</strong>
-            {ctx && yr < Y1 && <span>{[ctx.head && `France : ${ctx.head}`, ctx.flandre && `Flandre : ${ctx.flandre}`].filter(Boolean).join(', ')}</span>}
+            <strong>{yr >= Y1 ? 'De 1300 à aujourd\'hui' : `De 1300 à ${yr}`}</strong>
+            <span>{yr < Y1 ? capital(epoque(ctx)) : 'Lancez la lecture pour voir la famille s\'étendre au fil des siècles'}</span>
           </div>
           <input type="range" min={Y0} max={Y1} step={1} value={yr} onChange={(e) => { setPlaying(false); setYear(+e.target.value); }} aria-label="Année" />
         </div>
@@ -405,11 +433,11 @@ function pct(v) {
   return (p >= 10 || p === 0 ? Math.round(p) : p.toFixed(1).replace('.', ',')) + ' %';
 }
 
-function fitTo(map, coords, delay = 0) {
+function fitTo(map, coords, delay = 0, panel = null) {
   if (!coords.length) return;
   let w = 180, s = 90, e = -180, n = -90;
   coords.forEach(([x, y]) => { w = Math.min(w, x); e = Math.max(e, x); s = Math.min(s, y); n = Math.max(n, y); });
-  const pad = window.innerWidth > 900 ? { top: 80, bottom: 120, left: 380, right: 80 } : { top: 60, bottom: 140, left: 30, right: 30 };
+  const pad = window.innerWidth > 900 ? { top: 80, bottom: 120, left: 380, right: 80 } : { ...padOf(panel), left: 40, right: 40 };
   setTimeout(() => {
     if (w === e && s === n) map.flyTo({ center: [w, s], zoom: 9 });
     else map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: 9, duration: 1200 });

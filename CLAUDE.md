@@ -47,8 +47,8 @@ se lit que quand le sujet le demande :
 6. **Économiser les jetons** : préférer le texte d'une page ou d'un index à une capture d'écran,
    lire seulement la partie utile d'un fichier, ouvrir `docs/` seulement si le sujet le demande.
 
-Des contrôles automatiques aident : GitHub Actions signale tout envoi qui modifie le code
-sans modifier ce fichier, et dans Claude Code des rappels font `git pull` à chaque message et
+Des contrôles automatiques aident : GitHub Actions signale tout envoi qui modifie le code, les données ou les scripts
+sans modifier ce fichier (un envoi limité à `docs/` ou `README.md` passe), et dans Claude Code des rappels font `git pull` à chaque message et
 empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas fait.
 
 ## Liens
@@ -91,6 +91,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   photo. Restent valables : personnes décédées seulement, image regardée et identité vérifiée, source et auteur écrits,
   jamais un lieu à la place d'un visage, pas d'image avec le filigrane d'une agence.
 - Textes du site (Roman, 23 décembre 2026) : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes) ; ne pas en ajouter.
+  Écrire pour quelqu'un qui ne connaît ni la généalogie ni le site : pas d'abréviation (sauf dates sur la roue), pas de
+  chiffre sans son explication, « touchez » plutôt que « cliquez ».
 - Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
 - Forme Arbre : une branche à la fois au départ (van Hille), en entier, avec ‹ › pour passer
@@ -182,11 +184,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D7 (design) faites le 23 décembre ; à relire par Roman et Nils sur le site.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D9 (design) faites le 23 décembre ; propositions P1 à P8 en attente du choix de Roman ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
-  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 61 personnes avec
+  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 63 personnes avec
   portrait (23 décembre 2026) ; à trouver surtout dans la famille : parents, grands-parents et arrière-grands-parents (envoi sur `/photos`).
 - Famille de Dixmude : Westhoek verbeeldt fouillé pour « van Hille », « van Woumen », « Cadock »,
   « Renynghe » et journaux historiques (18 décembre 2026, Chrome de Roman) ; reste à rattacher des maisons
@@ -224,6 +226,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : **relecture complète du site comme un visiteur qui l'ouvre pour la première fois** (D9) : mode d'emploi à côté de la roue, dates en toutes lettres (« vers 1340 »), « 7 générations avant elle », rois et présidents en phrase (« sous Louis XV »), fiche rangée (famille avant les boutons, sources repliées, un seul lien pour signaler), carte en français et lisible sur téléphone (elle montrait surtout l'Afrique), pourcentages des Origines corrigés (barres toutes pleines), noms de Constellation qui ne se chevauchent plus, fiabilité des récits en mots. Portraits (D8) : 63 personnes, dont Émile Rabourdin (buste, Salon de 1907) et Achille Wibaux (photo de 1900) ; portraits de Dixmude copiés chez nous. Contrôle GitHub « Contexte à jour » corrigé : il ne bloque plus un envoi qui ne touche que `docs/`. Propositions P1 à P8 dans `docs/REPARTITION.md`. Trace : `scripts/archives/2026-12-23-portraits-suite.*`.
 - 2026-12-23, Nils : fiche d'Angélique Dodet refaite en recueil des recherches : 28 éléments (12 anciens gardés, 16 ajoutés : parents, sœur, tantes, enfants, mari, adresses, rue d'Albanie, asile, hypothèses, ce qui reste à chercher) ; âge corrigé (35 ans) aussi dans le récit « L'asile, puis l'exil vers Paris ». Brouillon d'un récit « L'homme qui sauva l'évêque de Gibraltar » (remplacerait « Sauveteur au Havre »), accord de Nils attendu. Traces : `scripts/archives/2026-12-23-fiche-angelique-dodet.*` et `2026-12-23-brouillon-recit-sauveteur.json`.
 - 2026-12-23, Nils : Joseph Désiré Certain, suite (*Journal de Rouen*) : première médaille d'argent le 8 juin 1864 (il transporte déjà les dépêches de la poste maritime) et récit complet du sauvetage du 3 août 1876 : l'évêque anglican de Gibraltar, M. Trower, sauvé au Grand-Quai du Havre, sa femme morte peu après. Ni faillite, ni avis de décès trouvés. Trace : `scripts/archives/2026-12-23-sauvetages-certain-1864-1876.*`.
 - 2026-12-23, Roman : photos de profil : rond sur chaque case de la roue (visage toujours droit ; silhouette si aucune photo), dans le fil et sur la carte du téléphone ; portraits passés de 22 à 61 personnes, tous affichés chez nous (Geneanet « Photos anciennes » et arbres publics, livre Coronari), dont Guillaume Pennehouat et Léonie Féry, premiers visages du côté d'Olivier. Frères et sœurs enlevés au départ sur tous les écrans. Écartés : pas la bonne personne ou filigrane d'agence. Pour les parents et grands-parents, seules les photos de famille manquent. Trace : `scripts/archives/2026-12-23-portraits.*`.
@@ -233,4 +236,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : **sœur d'Angélique Dodet trouvée** : Marie Caroline Dodet (Paris 1850 - Verzy, Marne, 1900), femme de l'arpenteur-géomètre Léon Lucien Sédille ; fiche `dodet_mc` créée et reliée (2 927 personnes). Leur mère Victoire Faucheron n'est pas morte à Verzy ; reste Chaumont. Archives de la Marne : liens seulement, pas de copie d'images. Trace : `scripts/archives/2026-12-23-marie-caroline-dodet.*`.
 - 2026-12-23, Roman : design, tâches D1 à D5 faites. Roue : texte à taille fixe à l'écran (noms 13 px, dates 11 px), 4 générations au départ, entière à l'écran sur ordinateur (122 noms écrits sur 123 ; avant : 26 lisibles) ; bouton « Voir sa roue » dans la fiche (ou double clic) : la personne passe au centre, chemin en haut, bouton retour du navigateur ; les 2 924 personnes sont atteignables sans zoomer. Réglages repliés, boutons de zoom en bas à droite, fiche sous la barre du haut, téléphone (onglets entiers, boutons de 44 px), 8 tailles de texte au lieu de 25 dans tout le site.
 - 2026-12-23, Nils : décès de Victoire Faucheron (janvier 1895) : registres de Verzy repérés aux Archives de la Marne (table 125 M 157, actes 2 E 726/18), pas encore lus : accord de Nils attendu sur les conditions du site (pas de diffusion des images). Liens dans `docs/PISTES.md`.
-- 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.

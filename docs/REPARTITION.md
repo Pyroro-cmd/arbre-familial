@@ -35,13 +35,26 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | fait (23 décembre) |
 | D6 | Roue : cases de même taille sur chaque cercle, lien père/mère constant, bouton « Frères et sœurs », téléphone (carte courte, commandes en bas) | tous les ancêtres écrits sur les 9 écrans testés | fait (23 décembre) |
 | D7 | Photos de profil : ronds sur la roue, plus de portraits affichés | 22 personnes avec portrait avant, 61 après | fait (23 décembre) |
-| D8 | Portraits : tableaux, dessins, gravures et bustes, pas seulement des photos | portraits sûrs ajoutés, douteux écartés | en cours (Roman, 23 décembre) |
-| D9 | Relire tout le site comme un membre de la famille qui l'ouvre pour la première fois : corriger ce qui n'est pas clair (écrans et textes de l'interface, pas le contenu des fiches) | aucun mot incompris, propositions classées | en cours (Roman, 23 décembre) |
+| D8 | Portraits : tableaux, dessins, gravures et bustes, pas seulement des photos | 63 personnes avec portrait (61 avant) ; tableaux, dessins et bustes acceptés | fait (23 décembre) |
+| D9 | Relire tout le site comme un membre de la famille qui l'ouvre pour la première fois : corriger ce qui n'est pas clair (écrans et textes de l'interface, pas le contenu des fiches) | une trentaine de textes et d'écrans clarifiés, propositions P1 à P8 | fait (23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
 téléphone : 28 ancêtres sur 28, mais la roue dépasse sur les côtés (on la fait glisser). Petit portable
 (1366 × 680) : 103 noms sur 123. Les 2 924 personnes de la roue sont atteignables avec la recherche ou « Voir sa roue ».
+
+### Propositions d'amélioration (23 décembre 2026), Roman choisit
+
+| N° | Proposition | Pourquoi |
+|---|---|---|
+| P1 | « Où suis-je ? » : on choisit son nom une fois, et la parenté s'écrit pour soi (« l'arrière-grand-père de ta mère ») | tout est écrit par rapport à Carole et Olivier, pas à la personne qui regarde |
+| P2 | Page d'accueil : trois entrées (voir l'arbre, lire une histoire, ajouter une photo) et une photo du jour | un visiteur arrive sur la roue sans savoir par où commencer |
+| P3 | Mur des portraits : tous les visages connus, par génération | 63 portraits, dispersés dans les fiches |
+| P4 | « Ce jour-là » : naissances, mariages et décès d'ancêtres à la date du jour | une raison de revenir sur le site |
+| P5 | Récits illustrés (portrait, lieu ou document en haut) et bouton « Récit suivant » qui suit l'ordre, avec « Au hasard » à part | 101 textes sans image ; « suivant » tire aujourd'hui au sort (choix de Nils du 15 décembre, à voir avec lui) |
+| P6 | Imprimer ou enregistrer en PDF la roue d'une personne | à offrir ou à afficher à Noël |
+| P7 | Souvenirs : écrire un souvenir ou enregistrer sa voix sur une fiche | garder la parole des anciens |
+| P8 | Réunir Lignées et Constellation dans l'onglet Arbre (4 onglets au lieu de 6) | onglets serrés sur téléphone, Constellation dit la même chose que la roue |
 
 ## Lot de Nils : recherches et contenu
 
@@ -70,3 +83,13 @@ Format : date, de qui, pour qui, quoi.
   - Marguerite Trentesaux (`trentesaux_m`) morte à Steenwerck le 19 janvier 1950 (la base dit 1952) ; Auguste Joseph
     Destombes (`fv_destombes1790`) mort en 1853 ; plusieurs actes en image (arbre « mezaju ») ;
   - Virginie Louise van Woumen (`woumen_vl`) 1799-1858 (arbre « philippeoryx »).
+- 23 décembre 2026, Roman pour Nils : textes de contenu à reprendre, vus pendant la relecture :
+  - `carole`, « À savoir » : « 2 025 ancêtres distincts sur 20 générations » ; le site en compte maintenant 2 031, sur 23
+    générations au plus. Mieux vaut ne pas écrire de total dans un texte : il change à chaque ajout ;
+  - Marie-Angélique Delputte : dans l'onglet Métiers, son activité est une phrase coupée (« La fermière de Flandre de la
+    correspondance publiée en… ») ; remplir son métier (« Fermière ») suffit ;
+  - métiers avec des mots en capitales : `fv_dewaignon1400`, `fv_ducastel1540`, `jacques_fabien` ;
+  - Achille Joseph Wibaux (`wibb_sib1`) : mort à Roubaix le 8 décembre 1904, rue de Cassel, d'après l'arbre Geneanet
+    « pierredumont » (acte à vérifier) ;
+  - prénom d'usage : le site écrit le premier prénom ; Émile Rabourdin est corrigé (`USUEL` dans `lib/names.js`). Demander
+    à Noël qui était appelé par un autre prénom, et le noter ici.

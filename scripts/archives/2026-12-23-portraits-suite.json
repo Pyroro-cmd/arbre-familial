@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Roman",
+ "ajouts": [
+  {
+   "id": 1171,
+   "personne": "wibb_sib1",
+   "legende": "Achille Wibaux à 83 ans, assis, en juin 1900, avec ses jardiniers Augustin Roch et Maximilien Delorne et son cocher Léopold Lannoy",
+   "source": "Geneanet, arbre « pierredumont »",
+   "path": "https://xgtishsidyfykzddimfq.supabase.co/storage/v1/object/public/propositions/wibb_sib1/portrait-2026-12-23.jpg",
+   "visage": {
+    "x": 0.515,
+    "y": 0.33,
+    "r": 0.08
+   }
+  },
+  {
+   "id": 1172,
+   "personne": "rb_emile",
+   "legende": "Buste d'Émile Rabourdin, « ancien maire d'Orléans », par A. Didier (Salon de 1907)",
+   "source": "Wikimedia Commons, domaine public",
+   "path": "https://upload.wikimedia.org/wikipedia/commons/2/28/Rabourdin_Grivot%2C_Emile.JPG",
+   "visage": {
+    "x": 0.52,
+    "y": 0.19,
+    "r": 0.25
+   }
+  }
+ ],
+ "copies_chez_nous": [
+  210,
+  211,
+  212,
+  213,
+  214,
+  215
+ ],
+ "legende_corrigee": {
+  "personne": "edo_sib1",
+  "fait": "il s'est peint de dos dans le tableau de Marie-Antoinette à la harpe : visage non visible, reste un « document »"
+ },
+ "ecartes": [
+  "Achille Wibaux : l'image donnée comme portrait par la recherche était une gravure de son usine",
+  "Pauline van Hille : portrait de son mari Benedictus Verwilghen",
+  "« Commandant du Pierre Guillaumat » : photos du commandant Daniel Rigolet, pas de Gérard van Hille"
+ ],
+ "pistes": [
+  "Julia Gautier-Dagoty : tableau « Madame Dagoty et ses deux filles » (1819), musée des Arts décoratifs et du Design de Bordeaux, photo à demander",
+  "Émile Rabourdin : portrait peint par Narcisse Rabier en 1891, musées d'Orléans"
+ ]
+}

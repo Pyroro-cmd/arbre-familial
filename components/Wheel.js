@@ -460,7 +460,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const [f, ...r] = shortName(P, root).split(' ');
       // le nom coupé pour tenir dans le rond ; au pire, le début du prénom seulement
       const tient = (ls) => ls.length <= 2 && ls.every((t) => widthOf(t, true) * NAME <= room);
-      const cut = nameCuts(shortName(P, root), (t) => widthOf(t, true)).filter((ls) => ls.length > 1 || !r.length).find(tient) || [f, f.split('-')[0]].map((t) => [t]).find(tient) || [f.split('-')[0]];
+      const cut = nameCuts(shortName(P, root), (t) => widthOf(t, true)).filter((ls) => ls.length > 1 || !r.length).find(tient) || [[f.split('-')[0], r.join(' ')], [f], [f.split('-')[0]]].find((ls) => ls.every(Boolean) && tient(ls)) || [f.split('-')[0]];
       const mots = cut.map((t) => [t, 1]);
       const ph = data.round && portraitDe(P[root]);
       if (ph && centerR * s > 44) {

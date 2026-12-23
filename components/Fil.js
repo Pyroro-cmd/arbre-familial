@@ -25,13 +25,13 @@ export default function Fil({ model, id, center, ligne = false, onOpen, onHome }
           <button onClick={() => onOpen(x.id)} aria-current={i === fil.length - 1 ? 'true' : undefined}>
             {x.lien && <small>{x.lien}</small>}
             <span>{ligne && i < fil.length - 1 ? x.court : x.nom}</span>
-            {!ligne && years(model.P[x.id]) && <em>{years(model.P[x.id])}</em>}
+            {!ligne && years(model.P[x.id]) && <em>{years(model.P[x.id], true)}</em>}
           </button>
         </li>
       ))}
       {haut && (
         <li className="fil-haut">
-          {haut.n ? `Et au-dessus : ${haut.n.toLocaleString('fr-FR')} ancêtre${haut.n > 1 ? 's' : ''} connu${haut.n > 1 ? 's' : ''}, sur ${haut.gens} génération${haut.gens > 1 ? 's' : ''}.` : 'Ses parents ne sont pas connus : la branche s\'arrête ici.'}
+          {haut.n ? `Avant ${model.P[id].sx === 'F' ? 'elle' : 'lui'}, on connaît ${haut.n.toLocaleString('fr-FR')} ancêtre${haut.n > 1 ? 's' : ''}, sur ${haut.gens} génération${haut.gens > 1 ? 's' : ''}.` : 'Ses parents ne sont pas connus : la branche s\'arrête ici.'}
         </li>
       )}
     </ol>

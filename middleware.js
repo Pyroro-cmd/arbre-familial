@@ -60,7 +60,7 @@ function pageCode(suite, message, status = 401) {
 <body>
 <form method="post" action="/acces">
   <h1>Arbre de Carole et Olivier</h1>
-  <p>Ce site est réservé à la famille. Entrez le code d'accès.</p>
+  <p>Ce site est réservé à la famille. Entrez le code d'accès. Vous ne l'avez pas ? Demandez-le à la personne qui vous a envoyé le lien.</p>
   <input type="hidden" name="suite" value="${echappe(suite)}">
   <input name="code" type="password" autocomplete="current-password" autofocus required aria-label="Code d'accès">
   <button type="submit">Entrer</button>

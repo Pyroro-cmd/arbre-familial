@@ -261,3 +261,9 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   en part de la largeur et de la hauteur, rayon en part de la largeur ; à remplir à chaque portrait ajouté, sinon le haut
   de l'image est pris. `rond` dans `buildRound` réserve la place du rond (`caser` : à côté, au-dessous ou au bout du
   texte). Réglage gardé : `roue-photos`.
+- Textes lisibles (23 décembre 2026) : `lib/model.js` : `enClair` (abréviations de dates en toutes lettres), `years(p, true)`
+  (version longue ; la courte reste sur la roue), `sous` et `epoque` (rois, présidents, Flandre en phrase), `auDessus` (nombre
+  d'ancêtres et lignée la plus longue). `lib/names.js` : `USUEL` = prénom d'usage. Carte : `enFrancais` (noms du fond de carte),
+  `OUEST` (cadrage du téléphone), panneau replié (`plus`, classe `court`), `padOf(panel)`. `Rond` et la galerie n'affichent
+  rien si une image ne se charge pas. Fiche : liens « Retirer » cachés tant qu'on n'a pas touché « Un élément ne concerne pas
+  cette personne ? ».

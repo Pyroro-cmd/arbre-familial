@@ -1,7 +1,9 @@
 'use client';
 import { useMemo, useState } from 'react';
 import { FAMILLES, FAMILY_ORDER, ALLIED } from '@/lib/colors';
-import { years, firstYear, contextAt, relation } from '@/lib/model';
+import { years, firstYear, contextAt, relation, sous } from '@/lib/model';
+import { portraitDe } from '@/lib/photos';
+import Rond from './Rond';
 
 function placeOf(s) {
   const i = (s || '').indexOf(',');
@@ -9,7 +11,7 @@ function placeOf(s) {
 }
 
 function meta(p) {
-  const y = years(p), pl = placeOf(p.b);
+  const y = years(p, true), pl = placeOf(p.b);
   const born = pl ? (y.startsWith('n') ? `${y} à ${pl}` : `${p.sx === 'F' ? 'née' : 'né'} à ${pl}`) : '';
   return [y.startsWith('n') && pl ? '' : y, born, p.job].filter(Boolean).join(', ');
 }
@@ -61,20 +63,22 @@ export default function Lignees({ model, onOpen }) {
   return (
     <div className="lignees">
       <nav className="fam-nav" aria-label="Familles">
-        <p className="fam-group">Carole</p>
+        <p className="fam-aide">Choisissez un nom : ceux qui l'ont porté, de père en fils.</p>
+        <p className="fam-group">Côté Carole</p>
         {FAMILY_ORDER.filter((k) => FAMILLES[k].cote === 'c').map((k) => (
           <button key={k} className={fam === k ? 'on' : ''} style={{ '--b': FAMILLES[k].c }} onClick={() => setFam(k)}>{FAMILLES[k].nom}</button>
         ))}
-        <p className="fam-group">Olivier</p>
+        <p className="fam-group">Côté Olivier</p>
         {FAMILY_ORDER.filter((k) => FAMILLES[k].cote === 'o').map((k) => (
           <button key={k} className={fam === k ? 'on' : ''} style={{ '--b': FAMILLES[k].c }} onClick={() => setFam(k)}>{FAMILLES[k].nom}</button>
         ))}
         <details className="allies">
           <summary>Familles alliées ({allies.length})</summary>
+          <p className="allies-aide">Entrées dans la famille par un mariage.</p>
           <div className="allies-grid">
             {allies.map((a) => (
               <button key={a.id} className={fam === a.line ? 'on' : ''} onClick={() => setFam(a.line)}>
-                {a.name} <small>{a.gens} gén.</small>
+                {a.name} <small>{a.gens} générations</small>
               </button>
             ))}
           </div>
@@ -85,8 +89,8 @@ export default function Lignees({ model, onOpen }) {
           <h2>Famille {info.nom}</h2>
           {L && (
             <p>
-              {L.chain.length} générations, de {P[L.chain[0]].n} ({years(P[L.chain[0]]) || 'dates inconnues'}) à {P[L.chain[L.chain.length - 1]].n}.{' '}
-              {relation(model, L.chain[L.chain.length - 1]).text}.
+              {L.chain.length} générations qui se suivent, du plus ancien connu, {P[L.chain[0]].n} ({years(P[L.chain[0]], true) || 'dates inconnues'}),
+              à {P[L.chain[L.chain.length - 1]].n}{((t) => (t ? ', ' + t.charAt(0).toLowerCase() + t.slice(1) : ''))(relation(model, L.chain[L.chain.length - 1]).text)}.
             </p>
           )}
         </header>
@@ -102,14 +106,15 @@ export default function Lignees({ model, onOpen }) {
                 <li key={id} className="gen">
                   <div className="gen-when">
                     <span className="gen-y">{y || '?'}</span>
-                    {ctx && ctx.head && <small>{ctx.head}</small>}
+                    {ctx && ctx.head && <small>{sous(ctx.head)}</small>}
                   </div>
-                  <div className="gen-card">
+                  <div className={'gen-card' + (portraitDe(p) ? ' avec-ph' : '')}>
+                    {portraitDe(p) && <Rond p={p} className="gen-ph" />}
                     <button className="gen-name" onClick={() => onOpen(id)}>{p.n}</button>
                     <p className="gen-meta">
                       {meta(p)}
                     </p>
-                    {sp && <p className="gen-sp">Conjoint : {sp}</p>}
+                    {sp && <p className="gen-sp">{p.sx === 'F' ? 'Mariée' : 'Marié'} avec {sp}</p>}
                     {p.an && <p className="gen-an">{p.an}</p>}
                     {p.sib.length > 0 && (
                       <>
@@ -120,7 +125,7 @@ export default function Lignees({ model, onOpen }) {
                           <div className="chips">
                             {p.sib.map((s) => (
                               <button key={s.id} className="chip" onClick={() => onOpen(s.id)} disabled={!P[s.id]}>
-                                <span>{s.n}</span>{P[s.id] && years(P[s.id]) && <small>{years(P[s.id])}</small>}
+                                <span>{s.n}</span>{P[s.id] && years(P[s.id]) && <small>{years(P[s.id], true)}</small>}
                               </button>
                             ))}
                           </div>

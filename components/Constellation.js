@@ -37,6 +37,7 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
     };
     let raf;
     let lastKey = '';
+    const place = {}; // place du nom de chaque personne, d'une image à l'autre
     const draw = () => {
       if (st.auto && !st.drag) st.ry += 0.0016;
       // rien n'a bougé depuis la dernière image : on ne redessine pas
@@ -58,6 +59,7 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
         }
       }
       const order = [...proj].sort((a, b) => b.d - a.d);
+      const noms = [];
       for (const q of order) {
         const br = BRANCHES[model.branchOf[q.p.id]] || BRANCHES.c;
         const r = (q.p.g <= 1 ? 7 : q.p.dir ? 5 : 3.2) * q.f * Math.sqrt(st.z);
@@ -71,11 +73,32 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
           ctx.lineWidth = 2.5; ctx.strokeStyle = selected === q.p.id ? THREAD : '#fff'; ctx.stroke();
         }
         if ((q.p.dir && q.p.g <= 1) || q.p.g === 0 && (q.p.id === 'carole' || q.p.id === 'olivier') || st.hover === q.p.id || selected === q.p.id || (st.z > 1.8 && q.p.dir)) {
-          ctx.font = `${q.p.g <= 1 ? 600 : 400} ${Math.round(12 * Math.max(0.85, q.f))}px ${fontFamily}`;
-          ctx.fillStyle = '#EAF0FA';
-          ctx.textAlign = 'left';
-          ctx.fillText(q.p.s, q.X + r + 4, q.Y + 4);
+          const vu = st.hover === q.p.id || selected === q.p.id;
+          noms.push({ q, r, rang: vu ? 0 : q.p.id === 'carole' || q.p.id === 'olivier' ? 1 : q.p.g <= 1 ? 2 : 3 });
         }
+      }
+      // noms : les plus proches d'abord, à droite, à gauche, au-dessus ou au-dessous du point ; jamais l'un sur l'autre
+      const pris = [];
+      noms.sort((a, b) => a.rang - b.rang);
+      for (const { q, r } of noms) {
+        const t = 13;
+        ctx.font = `${q.p.g <= 1 ? 600 : 400} ${t}px ${fontFamily}`;
+        const w = ctx.measureText(q.p.s).width, g = r + 4;
+        const coins = [[q.X + g, q.Y - t / 2], [q.X - g - w, q.Y - t / 2], [q.X - w / 2, q.Y - g - t], [q.X - w / 2, q.Y + g], [q.X + g, q.Y - t * 1.9], [q.X + g, q.Y + t * 0.9], [q.X - g - w, q.Y - t * 1.9], [q.X - g - w, q.Y + t * 0.9]];
+        const libre = ([x, y]) => !pris.some((o) => x < o[0] + o[2] + 4 && o[0] < x + w + 4 && y < o[1] + t + 2 && o[1] < y + t + 2);
+        // on garde la place de l'image précédente tant qu'elle est libre, pour que les noms ne sautent pas
+        const avant = place[q.p.id];
+        let c = avant != null && libre(coins[avant]) ? avant : coins.findIndex(libre);
+        if (c < 0) continue;
+        place[q.p.id] = c;
+        const [x, y] = coins[c];
+        pris.push([x, y, w]);
+        ctx.textAlign = 'left';
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = 'rgba(17,26,46,0.85)';
+        ctx.strokeText(q.p.s, x, y + t * 0.82);
+        ctx.fillStyle = '#EAF0FA';
+        ctx.fillText(q.p.s, x, y + t * 0.82);
       }
       raf = requestAnimationFrame(draw);
     };
@@ -117,10 +140,10 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
   const hp = hover && pts.find((p) => p.id === hover.id);
   return (
     <div className="ciel">
-      <canvas ref={ref} aria-label="Constellation des 165 personnes les plus proches" />
+      <canvas ref={ref} aria-label={`Constellation des ${pts.length} personnes les plus proches`} />
       <div className="ciel-intro">
         <h2>Constellation</h2>
-        <p>Les {pts.length} personnes les plus proches de Carole et Olivier, dans l'espace. Plus un point est loin du centre, plus la génération est ancienne. Faites tourner avec la souris, touchez un point pour ouvrir sa fiche.</p>
+        <p>Les {pts.length} personnes les plus proches de Carole et Olivier, reliées à leurs parents. Plus un point est loin du centre, plus la génération est ancienne. Une couleur par grand-parent ; en gris, les frères, sœurs et proches. Faites glisser pour tourner, touchez un point pour ouvrir sa fiche.</p>
       </div>
       {hp && (
         <div className="tip" style={{ left: hover.x + 14, top: hover.y + 14 }}>

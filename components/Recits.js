@@ -1,6 +1,10 @@
 'use client';
 import { useMemo, useState, useEffect, Fragment } from 'react';
 import { keyYear, century, MARQUANTS } from '@/lib/recits';
+import Rond from './Rond';
+
+// La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
+const fiabilite = (f) => (f >= 85 ? 'bien documenté' : f >= 65 ? 'en grande partie documenté' : f >= 45 ? 'en partie supposé' : 'surtout une hypothèse');
 
 function Figure({ f }) {
   if (!f) return null;
@@ -84,7 +88,7 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
       <div className={'recits-list' + (n ? ' has-open' : '')}>
         <header>
           <h2>Récits</h2>
-          <p>{N.length} histoires tirées de l'arbre, dans l'ordre chronologique. Chacune indique sa fiabilité.</p>
+          <p>{N.length} histoires tirées de l'arbre, de la plus ancienne à la plus récente. Une barre dit à quel point chacune est sûre.</p>
           <div className="seg recits-seg">
             <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
             <button className={only ? 'on' : ''} onClick={() => setOnly(true)}>★ Les plus marquants</button>
@@ -129,26 +133,32 @@ export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
           <h2>{n.t}</h2>
           <div className="fiab" title="Fiabilité estimée">
             <div className="fiab-bar"><i style={{ width: `${n.fi}%` }} /></div>
-            <span>Fiabilité estimée : {n.fi} %</span>
+            <span>{fiabilite(n.fi)[0].toUpperCase() + fiabilite(n.fi).slice(1)} (fiabilité estimée à {n.fi} %)</span>
           </div>
           {n.x.map((t, i) => <p key={i}>{t}</p>)}
           <Figure f={n.f} />
           {n.hy && <p className="hy"><strong>À vérifier : </strong>{n.hy}</p>}
           {(n.ids || []).length > 0 && (
-            <div className="chips">
-              {n.ids.filter((id) => P[id]).map((id) => (
-                <button key={id} className="chip" onClick={() => onOpen(id)}><span>{P[id].n}</span></button>
-              ))}
-            </div>
+            <>
+              <h3 className="r-sous">Les personnes de ce récit</h3>
+              <div className="chips">
+                {n.ids.filter((id) => P[id]).map((id) => (
+                  <button key={id} className="chip chip-ph" onClick={() => onOpen(id)}><Rond p={P[id]} /><span>{P[id].n}</span></button>
+                ))}
+              </div>
+            </>
           )}
           <div className="actions">
             {n.m && n.m.wb && <button onClick={() => onVoyage('wibaux')}>Suivre le voyage sur la carte</button>}
             {n.m && n.m.y && !n.m.wb && <button onClick={() => onMap(n.m.pid || null, n.m.y)}>Voir la carte en {n.m.y}</button>}
           </div>
           {n.L && n.L.length > 0 && (
+            <>
+            <h3 className="r-sous">Pour en savoir plus</h3>
             <ul className="links">
               {n.L.map(([t, u], i) => <li key={i}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
             </ul>
+            </>
           )}
           {n.s && <p className="src">Origine des données : {n.s}</p>}
         </article>

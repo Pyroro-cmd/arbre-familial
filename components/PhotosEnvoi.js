@@ -104,8 +104,9 @@ export default function PhotosEnvoi() {
       <a className="back" href="/">Retour à l'arbre</a>
       <h1>Envoyer des photos de famille</h1>
       <p className="lead">
-        Choisissez une ou plusieurs photos. Si le fichier porte le nom de la personne (par exemple « Emile Rabourdin.jpg »),
-        le site la reconnaît ; sinon, choisissez-la dans la liste. Les photos apparaissent sur les fiches après validation.
+        Photos, portraits peints, dessins : tout ce qui montre un visage est utile. Choisissez une ou plusieurs images, puis dites qui
+        est dessus. Si le fichier porte le nom de la personne (par exemple « Emile Rabourdin.jpg »), le site la reconnaît tout seul.
+        Roman regarde chaque image avant qu'elle apparaisse sur la fiche.
       </p>
       {!P && <p className="lead">Chargement des fiches…</p>}
       {P && (

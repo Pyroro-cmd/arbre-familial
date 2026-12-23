@@ -33,7 +33,7 @@ function People({ list, P, onOpen, max = 60 }) {
         {shown.map((r) => (
           <button key={r.id} className="chip" onClick={() => onOpen(r.id)}>
             <span>{r.n}</span>
-            <small>{[years(P[r.id]), r.text.length > 60 ? r.text.slice(0, 58) + '…' : r.text].filter(Boolean).join(' · ')}</small>
+            <small>{[years(P[r.id], true), r.text.length > 60 ? r.text.slice(0, 58) + '…' : r.text].filter(Boolean).join(' · ')}</small>
           </button>
         ))}
       </div>
@@ -199,7 +199,7 @@ export default function Metiers({ model, onOpen }) {
           {plusieurs.length > 0 && (
             <p className="met-note">
               {plusieurs.length} personnes ({pct(plusieurs.length, W.length)} %) avaient au moins deux activités de secteurs différents,
-              par exemple {plusieurs.slice(0, 3).map((r) => `${r.n} (${r.text.toLowerCase()})`).join(' ; ')}.
+              par exemple {plusieurs.slice(0, 3).map((r) => `${r.n} (${r.text.charAt(0).toLowerCase() + r.text.slice(1)})`).join(' ; ')}.
             </p>
           )}
         </section>
@@ -227,7 +227,7 @@ export default function Metiers({ model, onOpen }) {
               <div className="met-tiles">
                 <div className="met-tile"><b>{pct(tr.memeSecteur, tr.paires)} %</b><span>des enfants restent dans le secteur de leur père</span></div>
                 <div className="met-tile"><b>{pct(tr.memeMetier, tr.paires)} %</b><span>font exactement le même métier</span></div>
-                <div className="met-tile"><b>{tr.paires}</b><span>couples père-enfant dont on connaît les deux métiers</span></div>
+                <div className="met-tile"><b>{tr.paires}</b><span>fois où l'on connaît le métier du père et celui de l'enfant</span></div>
               </div>
               <ul className="met-bars met-small">
                 {EPOQUES.filter((e) => tr.parEpoque[e.k]?.paires >= 3).map((e) => {

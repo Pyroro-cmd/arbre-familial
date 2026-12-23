@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
-import { years, relation, contextAt, firstYear } from '@/lib/model';
+import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
@@ -22,7 +22,7 @@ function Chips({ list, P, onOpen }) {
       {list.map((x, i) => (
         <button key={x.id + i} className="chip" onClick={() => onOpen(x.id)} disabled={!P[x.id]}>
           <span>{x.n}</span>
-          {P[x.id] && years(P[x.id]) && <small>{years(P[x.id])}</small>}
+          {P[x.id] && years(P[x.id]) && <small>{years(P[x.id], true)}</small>}
         </button>
       ))}
     </div>
@@ -104,7 +104,7 @@ function Retirer({ id, pos, texte, onDone }) {
   const [open, setOpen] = useState(false);
   const [code, setCode] = useState('');
   const [state, setState] = useState('');
-  if (!open) return <button className="linkbtn retirer" onClick={() => setOpen(true)}>Ce n'est pas la bonne personne ?</button>;
+  if (!open) return <button className="linkbtn retirer" onClick={() => setOpen(true)}>Retirer cet élément</button>;
   const go = async (ev) => {
     ev.preventDefault();
     if (!supabase) return;
@@ -143,12 +143,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [corr, setCorr] = useState([]);
   const [gone, setGone] = useState([]);
   const [goneImg, setGoneImg] = useState([]);
+  const [admin, setAdmin] = useState(false); // liens « Retirer » sous chaque élément
   const [vue, setVue] = useState(null);
   useEffect(() => {
     setForm(false);
     setPhotoForm(false);
     setPhotoSent(false);
     setCorr([]);
+    setAdmin(false);
     setVue(null);
     if (!supabase || !id) return;
     supabase.from('corrections').select('id,kind,message,author,created_at,status').eq('person_id', id).order('created_at', { ascending: false })
@@ -174,7 +176,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {profil ? (
           <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setVue(profil)}
             title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
-            <img src={profil.src} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
+            <img src={profil.src} onError={() => setGoneImg((g) => [...g, profil.key])} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
             {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
           </button>
         ) : (
@@ -184,14 +186,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         )}
         <div>
           <h2>{p.n}</h2>
-          {years(p) && <p className="dates">{years(p)}</p>}
+          {years(p) && <p className="dates">{years(p, true)}</p>}
           {rel && rel.text && <p className="rel">{rel.text}</p>}
         </div>
       </div>
       <div className="tags">
-        {br && <span className="tag" style={{ '--b': br.c }}>Branche {br.nom}</span>}
         {fam && <span className="tag" style={{ '--b': fam.c }}>Famille {fam.nom}</span>}
-        {!inWheel && <span className="tag mute">Hors de la roue</span>}
+        {br && br !== BRANCHES.c && br !== BRANCHES.o && <span className="tag" style={{ '--b': br.c }}>Côté {br.qui.replace(/,.*/, '')}</span>}
+        {!inWheel && <span className="tag mute">Pas sur la roue</span>}
       </div>
       {onWheel && <button className="voir-roue" onClick={onWheel}>Voir sa roue <small>ses parents et ses ancêtres</small></button>}
 
@@ -199,7 +201,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         <section className="galerie" aria-label="Images">
           {gal.map((im) => (
             <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${labelOf(im)}${textOf(im) ? ' : ' + textOf(im) : ''}`}>
-              <img src={im.src} alt={im.t || labelOf(im)} loading="lazy" />
+              <img src={im.src} alt={im.t || labelOf(im)} loading="lazy" onError={() => setGoneImg((g) => [...g, im.key])} />
               <span>{labelOf(im)}</span>
             </button>
           ))}
@@ -214,14 +216,12 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       )}
 
       <dl className="facts">
-        <Row label="Naissance">{p.b}</Row>
-        <Row label="Décès">{p.d}</Row>
-        <Row label="Métier">{p.job}</Row>
+        <Row label="Naissance">{capital(enClair(p.b))}</Row>
+        <Row label="Décès">{capital(enClair(p.d))}</Row>
+        <Row label="Métier">{capital(p.job)}</Row>
         <Row label="Mariage">{p.sp}</Row>
         {ctx && (ctx.head || ctx.flandre) && (
-          <Row label={`En ${by}`}>
-            {[ctx.head && `France : ${ctx.head}`, ctx.flandre && `Flandre : ${ctx.flandre}`].filter(Boolean).join(', ')}
-          </Row>
+          <Row label={`En ${by}`}>{epoque(ctx, !br || br.cote === 'c')}</Row>
         )}
       </dl>
 
@@ -235,6 +235,11 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {p.note && <p className="note">{p.note}</p>}
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
 
+      {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}
+      {p.par.length > 0 && (<section><h3>Parents</h3><Chips list={p.par} P={P} onOpen={onOpen} /></section>)}
+      {p.ch.length > 0 && (<section><h3>Enfants</h3><Chips list={p.ch} P={P} onOpen={onOpen} /></section>)}
+      {p.sib.length > 0 && (<section><h3>Frères et sœurs</h3><Chips list={p.sib} P={P} onOpen={onOpen} /></section>)}
+
       <div className="actions">
         {others > 1 && onOther && (
           <button onClick={onOther} title={`Présent(e) ${others} fois dans la roue (ancêtre commun à plusieurs branches)`}>
@@ -243,19 +248,17 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         )}
         {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
         <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
-        {!p.photo && !photoSent && <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>}
-        <a className="btn-link" href={`/photos?p=${id}`}>Envoyer plusieurs photos</a>
+        {!p.photo && !photoSent ? <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>
+          : <a className="btn-link" href={`/photos?p=${id}`}>Envoyer d'autres photos</a>}
       </div>
       {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
-
-      {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}
-      {p.par.length > 0 && (<section><h3>Parents</h3><Chips list={p.par} P={P} onOpen={onOpen} /></section>)}
-      {p.ch.length > 0 && (<section><h3>Enfants</h3><Chips list={p.ch} P={P} onOpen={onOpen} /></section>)}
-      {p.sib.length > 0 && (<section><h3>Frères et sœurs</h3><Chips list={p.sib} P={P} onOpen={onOpen} /></section>)}
 
       {p.arc && p.arc.length > 0 && (
         <section className="archives">
           <h3>Archives et faits</h3>
+          {p.arc.some((a) => a.conf != null) && (
+            <p className="arc-aide">L'étiquette dit si le document parle bien de cette personne :<Confiance conf={90} />,<Confiance conf={60} /> ou<Confiance conf={20} />.</p>
+          )}
           {ARC_KINDS.map(([k, label]) => {
             const items = p.arc.filter((a) => a.k === k);
             if (!items.length) return null;
@@ -277,7 +280,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
                         {a.t}{' '}
                         {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : <small>{a.s}</small>}
                         {a.conf != null && <Confiance conf={a.conf} />}
-                        {(a.img || a.conf != null) && (
+                        {admin && (a.img || a.conf != null) && (
                           <Retirer id={id} pos={pos} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
                         )}
                       </li>
@@ -287,11 +290,17 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
               </div>
             );
           })}
+          {!admin ? <button className="linkbtn retirer" onClick={() => setAdmin(true)}>Un élément ne concerne pas cette personne ?</button> : (
+            <p className="arc-aide">
+              <button className="linkbtn" onClick={() => setForm(true)}>Signalez-le ici</button>, nous le corrigerons. Avec le code de l'administrateur, un lien
+              permet aussi de retirer chaque élément.
+            </p>
+          )}
         </section>
       )}
       {notices.length > 0 && (
         <section>
-          <h3>Récits</h3>
+          <h3>Récits où l'on parle {p.sx === 'F' ? "d'elle" : 'de lui'}</h3>
           <ul className="links">
             {notices.map(([i, n]) => (
               <li key={i}><button className="linkbtn" onClick={() => onNotice(i)}>{n.t}</button></li>
@@ -299,12 +308,6 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </ul>
         </section>
       )}
-      <section>
-        <h3>Chercher dans les archives</h3>
-        <ul className="links">
-          {archiveLinks(p).map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
-        </ul>
-      </section>
       {p.dec && p.dec.length > 0 && (
         <section>
           <h3>Distinctions</h3>
@@ -312,11 +315,17 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
       {p.src && p.src.length > 0 && (
-        <section>
-          <h3>Sources</h3>
+        <details className="plus">
+          <summary>D'où viennent ces informations ({p.src.length} source{p.src.length > 1 ? 's' : ''})</summary>
           <ul className="links">{p.src.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
-        </section>
+        </details>
       )}
+      <details className="plus">
+        <summary>Pour chercher plus loin</summary>
+        <ul className="links">
+          {archiveLinks(p).map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
+        </ul>
+      </details>
       {corr.length > 0 && (
         <section>
           <h3>Signalements</h3>
@@ -433,7 +442,7 @@ function PhotoForm({ id, name, onDone }) {
     <div className="modal" role="dialog" aria-label="Envoyer une photo">
       <form onSubmit={send} className="modal-card">
         <h3>Une photo de {name}</h3>
-        <p className="state">Elle s'affichera sur la fiche après validation.</p>
+        <p className="state">Une photo, un portrait peint ou un dessin. Il s'affichera sur la fiche une fois validé par Roman. Plusieurs images ? <a href={`/photos?p=${id}`}>Envoyez-les ensemble</a>.</p>
         <label>Image (JPG, PNG, WEBP, 8 Mo au plus)
           <input type="file" accept="image/jpeg,image/png,image/webp,image/heic" onChange={(e) => setFile(e.target.files[0] || null)} />
         </label>

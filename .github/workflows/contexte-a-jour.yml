@@ -1,4 +1,6 @@
-# Vérifie que chaque envoi qui modifie le site met aussi à jour CLAUDE.md (le contexte partagé).
+# Vérifie que chaque envoi qui modifie le site (code, données, scripts) met aussi à jour CLAUDE.md
+# (le contexte partagé). Un envoi qui ne touche que `docs/` ou `README.md` (par exemple noter une
+# tâche « en cours » dans docs/REPARTITION.md) est accepté sans CLAUDE.md.
 name: Contexte à jour
 
 on:
@@ -31,9 +33,9 @@ jobs:
           FILES=$(git diff --name-only $RANGE || true)
           echo "Fichiers modifiés :"; echo "$FILES"
           [ -z "$FILES" ] && exit 0
-          AUTRES=$(echo "$FILES" | grep -v '^CLAUDE.md$' || true)
+          AUTRES=$(echo "$FILES" | grep -vE '^(CLAUDE\.md|README\.md|docs/.*)$' || true)
           if [ -n "$AUTRES" ] && ! echo "$FILES" | grep -q '^CLAUDE.md$'; then
-            echo "::error::Le code a changé mais CLAUDE.md n'a pas été mis à jour. Ajoutez une ligne au Journal (règle 5 de CLAUDE.md)."
+            echo "::error::Le code a changé mais CLAUDE.md n'a pas été mis à jour. Ajoutez une ligne au Journal (règle 2 de CLAUDE.md)."
             exit 1
           fi
           echo "CLAUDE.md est à jour."
