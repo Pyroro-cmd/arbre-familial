@@ -738,3 +738,24 @@ avec l'image. Quand l'élément résume plusieurs actes, le lien mène au plus p
 Encore sans acte à eux : les huit enfants Boncors-Tual nés entre 1756 et 1774 (lien : mariage des parents), Jean Marie Pennehouat (1867), Anna Julie Boncors (1882).
 - À lire : date du mariage de Henri Louis Marie Pennehouat (Rostrenen, vers 1920). « J. Boncors, prêtre de Lanrivain » signe les fiançailles de 1785 : un frère ?
 - La Thérèse Boncors morte à Carhaix en 1823 (50 ans) serait née vers 1773 : sans doute pas Thérèse Louise (1764).
+
+## Génération 6 : index Filae relevé, rien encore sur les fiches (23 décembre 2026, Nils)
+
+44 ancêtres de la génération 6 sur 112 n'ont aucun acte. Recherche interrompue : l'ordinateur de Nils (navigateur de l'appli) ne répondait plus. **Lignes d'index seulement :
+actes pas ouverts, dates exactes et liens directs à prendre avant de toucher aux fiches.** Entre parenthèses, le début de l'identifiant Filae (`filaeDocId`).
+- Bouchard × Dechaux : mariage à Savigny-lès-Beaune, 1782 (DFA5C26A) ; enfants : François Théodore, mort à Beaune en 1793 (5C596E2A), **pas dans l'arbre** ;
+  Françoise Éléonore, morte à Beaune en 1863 (ADDA4857).
+- Simon Morelot : décès à Beaune, 1829 (D29D4B29).
+- Lecomte × Lepoutre : mariage à Linselles, 1804 (DA17CF67) ; décès du mari à Bousbecque, 1847 (9637A00E). L'index l'appelle **Charles Louis Joseph**, et non
+  Adolphe : prénom à vérifier dans l'acte. Leur fils : Charles Adolphe Auguste, né en 1809 (710E98D8), mort en 1848 (6CC8F1B5).
+- Catry × Bonte : mariage à Roncq, 1789 (BB168E9B) ; décès du mari à Bousbecque, 1836 (B9343EC2) ; Sophie, 1803 (C0263B70) et 1884 (8A0CBEC8).
+- Trentesaux × Dujardin : mariage à Mouscron, 1795 (E0DE920F) ; fille Louise Adélaïde, mariée à Wattrelos en 1836 avec Martial Charles Clarisse (BC6AA7C8), **pas dans l'arbre**.
+- Destombes × Beulque : mariage à Tourcoing, 1813 (208C3DD1). Delreux × Six : mariage à Tourcoing, 1813 (1EE572D7, avec image ; FCD22183, avec les parents).
+- Spriet × Bracaval : mariage à Leers-Nord, 1796 (0DA302F4) ; Amélie Spriet, fille de Jean Baptiste et de Jeanne Bracaval, mariée à Néchin en 1798
+  avec Louis Vandevenne (C6C7D2E4) : sœur du marié, **pas dans l'arbre**.
+- Cochon × Flot (Conflans), enfants **pas dans l'arbre** : Alexandre Constant, 1796-1798 (62138508, 2108D08F) ; Antoine Martin, né en 1807 (4F09EA08) ; Louis Denis Firmin,
+  né en 1792, marié à Paris en 1823 (30E37713). L'index écrit le père « Martin Pierre Louis ».
+- Le Clech × Le Cam : fils François, né à Maël-Pestivien, marié à Peumerit-Quintin en 1814 (D53CD5C5), mort à Plounévez-Quintin en 1859 (D5DB6246), **pas dans l'arbre**.
+- Rien trouvé : Cuginaud × Gueudet, Ferrand × Dagoty, Marhem × Béghin, Lepeuve, Becasseau, Dodet dans l'Yonne, Perrot × Riou, Pennehouat avant 1845, Le Neun × Le Flohic.
+- Pas encore cherché : Dodet × Ménard hors de l'Yonne, Moyne, Flot, Jollivet × Charlet, Hure × Lepeuve, Saint-Requier × Potel, Yves Le Clech, Perrot à Kerien, van Renynghe × Du Flocq,
+  Faucheron × Cochon, décès des femmes de cette liste.
