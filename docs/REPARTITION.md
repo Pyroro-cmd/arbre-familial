@@ -1,0 +1,52 @@
+# Répartition du travail (23 décembre 2026)
+
+But : Roman et Nils avancent en même temps sans faire deux fois la même chose.
+Idée simple : **Roman = ce qu'on voit (code), Nils = ce qu'on raconte (recherches et contenu).**
+
+## Qui touche à quoi
+
+| | Roman : design et ergonomie | Nils : recherches et contenu |
+|---|---|---|
+| Fichiers | `components/`, `app/`, `lib/` (sauf `lib/originesLieux.js`), `README.md`, `docs/TECHNIQUE.md` | `scripts/archives/`, `public/data/people.json`, `lib/originesLieux.js`, `docs/PISTES.md`, `docs/SOURCES.md`, `docs/PLAN-ARCHIVES.md`, `docs/recits/` |
+| Base Supabase | aucune écriture dans `persons`, `notices`, `images` | `persons`, `notices`, `images` (contenu) |
+| Commun | `CLAUDE.md`, `docs/JOURNAL.md`, ce fichier : chacun ajoute ses lignes, sans réécrire celles de l'autre | idem |
+
+Exception : Gérard van Hille (« Palo ») et la validation des photos (`/photos/valider`) restent à Roman.
+
+Règles :
+1. Avant de commencer une tâche, mettre son état à « en cours (prénom, date) » ci-dessous et pousser.
+2. Besoin de quelque chose chez l'autre : l'écrire dans « Demandes à l'autre », ne pas le faire soi-même.
+3. Une tâche finie passe à « fait (date) ».
+
+## Lot de Roman : design et ergonomie
+
+Mesures du 23 décembre 2026 (roue complète, écran 1440 × 900, police de remplacement, donc à peu près) :
+4 008 cases sur 20 cercles ; 12 tailles de texte, la plus grande 32 fois la plus petite ; à l'ouverture, 26 noms
+seulement font 11 pixels ou plus ; à partir du 10e cercle, le texte fait 1,2 pixel (il faut zoomer environ 9 fois).
+Cause : la taille du texte est calculée sur la case (`layouts` dans `components/Wheel.js`), et l'arc des cases d'un
+même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun réglage ne donnera des noms égaux.
+
+| N° | Tâche | Objectif chiffré | État |
+|---|---|---|---|
+| D1 | Roue lisible : taille fixe à l'écran (nom environ 13 px, dates 11 px), quel que soit le zoom ; si le nom ne tient pas, la case reste en couleur et le nom s'affiche au survol ou au toucher | 2 tailles au lieu de 12, aucun texte sous 11 px | à faire, piste à valider par Roman |
+| D2 | Explorer une branche : toucher un ancêtre puis « Voir sa roue » le met au centre avec 4 ou 5 générations ; chemin en haut (« Carole › Gérard › … ») pour revenir | n'importe quel ancêtre atteint sans zoomer | à faire, après D1 |
+| D3 | Réglages repliés au départ sur ordinateur (le panneau cache le haut gauche de la roue), et réduits à l'essentiel | roue entièrement visible à l'ouverture | à faire |
+| D4 | Téléphone : onglets qui débordent (« Constellation » touche le bord), taille des boutons, fiche | tout s'utilise d'une main, boutons de 44 px | à faire |
+| D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | à faire |
+
+D1 change une partie du choix de Nils du 15 décembre (une taille par cercle) et du principe « rien n'est jamais caché ».
+
+## Lot de Nils : recherches et contenu
+
+| N° | Tâche | Résultat attendu | État |
+|---|---|---|---|
+| N1 | Angélique Dodet : corriger la phrase sur Carbonel, envoyer les courriels (hôpital du Rouvray, AD76), puis points 1 à 3 de « Que chercher de nouveau » (`docs/PISTES.md`) | courriels partis, 3 recherches faites ou closes | en cours (Nils, 23 décembre) |
+| N2 | Noël : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
+| N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | à faire |
+| N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | à faire (repris de Roman) |
+| N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | à faire (repris de Roman) |
+| N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | à faire |
+
+## Demandes à l'autre
+
+- (vide) Format : date, de qui, pour qui, quoi.

@@ -10,6 +10,7 @@ se lit que quand le sujet le demande :
   des fiches, de la moissonneuse, des portraits ;
 - `docs/PISTES.md` : détail de chaque piste de recherche (sources, cotes, méthodes, essais) ;
 - `docs/JOURNAL.md` : journal complet depuis le 8 décembre 2026 ;
+- `docs/REPARTITION.md` : qui fait quoi (Roman, Nils), tâches et états ;
 - `docs/SOURCES.md`, `docs/PLAN-ARCHIVES.md` : sources à mobiliser, plan archives et images.
 
 ## Règles obligatoires (à chaque message, sans exception)
@@ -170,6 +171,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
+- **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
+  contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.**
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -211,6 +215,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : travail réparti pour avancer en même temps : Roman = design et ergonomie (code), Nils = recherches et contenu ; tâches, fichiers de chacun et états dans `docs/REPARTITION.md`. Roue mesurée : 12 tailles de texte et 26 noms lisibles (11 px ou plus) sur 4 008 cases à l'ouverture, car la taille dépend de la case ; piste : taille fixe à l'écran, puis roue recentrée sur un ancêtre (à valider par Roman). Vimont et génération 5 passent à Nils. Aucun code changé.
 - 2026-12-23, Nils : Angélique Dodet : liste ordonnée de ce qui reste à chercher (décès et mort-nés du Havre 1882-1883, presse, délibérations de Saint-Yon 1882, tutelle des enfants, succession Dodet 1885, faillite, hôpital du Havre) dans `docs/PISTES.md`.
 - 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.
 - 2026-12-23, Nils : registre d'entrées de Saint-Yon : pas en ligne, absent de l'inventaire des AD76 (HDEPOT 6 = délibérations seulement) ; archives non cotées à l'hôpital du Rouvray d'après Carbonel ; table du volume 1880-1884 : ni Certain ni Dodet aux lettres C et D. Courriels à l'hôpital et aux AD76 préparés, à envoyer par Nils. Détail dans `docs/PISTES.md`.
@@ -220,4 +225,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-20, Roman : Gérard van Hille, prises de contact prêtes à envoyer par Roman : 3 brouillons Gmail (Affaires maritimes du Havre avec son passeport, AFCAN, service archives d'Ouest-France pour Le Marin) et 4 formulaires remplis dans le navigateur de l'appli (TotalEnergies, Worms & Cie, INA, page de discussion Wikipédia), rien n'est envoyé. Instant V retiré : la chaîne est liée à la famille (même adresse que Roman). Textes simplifiés dans le document privé des courriers.
 - 2026-12-20, Roman : bouts de lignée, suite : Céleste Vimont : Archives d'Eure-et-Loir ouvertes (clic de Roman sur « Continue »), tables décennales de Dreux trouvées (4 E 146), mariage Besnard-Vimont pas encore trouvé (lettre B de 1863-1872 lue en partie) ; Jean François Agache : le mariage de Roubaix du 24 septembre 1826 est celui d'un homonyme (né en 1804, × Agnès Parent), rien à Leers en 1826. Méthodes et suite dans `docs/PISTES.md`. Rien changé dans la base.
 - 2026-12-20, Roman : règle des accords : Roman et Nils ont les mêmes droits, l'accord de l'un ou de l'autre vaut. Gérard van Hille mis sur le site avec l'accord de Roman : naissance (Tourcoing 1928) et décès (La Baule 2001), métier, élément « Archives et faits » sur le documentaire, récit « Palo, commandant du plus gros pétrolier du monde » (table `notices`, parmi les récits marquants, `lib/recits.js`) ; portrait tiré du film déposé dans les propositions de photos, à valider sur `/photos/valider`. Huit courriers et messages rédigés (Affaires maritimes du Havre, TotalEnergies, Worms, INA, Instant V, AFCAN, Le Marin, page de discussion Wikipédia) dans un document privé de Roman. Trace : `scripts/archives/2026-12-20-gerard-pierre-guillaumat.*`.
-- 2026-12-20, Roman : lignée Auffret prolongée (Archives du Finistère, navigateur de l'appli) : mariage de Paul Marie Auffret et Catherine Cévaër (Saint-Ségal, 4 février 1846, acte n° 4) et naissance de leur fils Gabriel (13 octobre 1860, acte n° 36) lus ; 7 fiches créées : leurs parents Jérôme Auffret (†1827) et Louise Guédès (†1834), Jean Louis Cévaër et Marie Louise Guillamot (cultivateurs au Costy, Quimerch), et les frères Charles et Jean Auffret, Jean Louis Cévaër fils. Trace : `scripts/archives/2026-12-20-auffret-cevaer.*`. 2 926 personnes, aucun lien cassé. Photo en attente sur `/photos/valider` : un test du 9 décembre (logo git, auteur « test Claude »), à refuser.
