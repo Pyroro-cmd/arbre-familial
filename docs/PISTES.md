@@ -504,6 +504,14 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
 8. Recensement de 1886 : **pas en ligne pour Le Havre** aux AD76 (entre 1882 et 1891, seul 1891 est proposé ; vu le 23 décembre 2026).
 
+**Point du 23 décembre 2026, 14 h 30 (Nils) : ce qui reste, par ordre d'intérêt.** (a) Registre d'entrées et dossier de Saint-Yon, arrêté de
+placement : par courriel (hôpital du Rouvray, AD76), pas encore envoyés. (b) Déclaration du père, 26 octobre 1885, n° 1685, puis l'inventaire
+notarié d'août 1885 : les enfants mineurs y sont sans doute représentés par leur père ou un tuteur. (c) En ligne : *Journal de Rouen* 1882-1883 sans
+nom (« marchande de fruits », « folle », « place du Vieux-Marché », « femme C… ») ; les 11 naissances « Certain » du Havre de 1873 à 1877 jamais
+vérifiées (4 E 9906) ; rubriques « Administration hospitalière » et « Registres d'écrou » des AD76 pour Le Havre ; mariage Sédille-Dodet (Paris).
+(d) Tutelle (justice de paix du Havre), jugement d'interdiction éventuel (tribunal civil du Havre), contrat Jozon du 6 août 1867. (e) Famille :
+lettres, albums, médailles, noms Sédille et Malarme.
+
 ## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
 
 - Archives du Finistère : le navigateur de l'appli passe (contrôle « robot » automatique). Recherche état civil
