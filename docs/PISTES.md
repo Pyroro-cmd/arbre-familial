@@ -655,11 +655,20 @@ page ; `/_recherche-api/visionneuse-infos/arko_default_64ca19f9b29b5/<fiche>/ark
 
 **Méthode Côtes-d'Armor** : `genearmor.cotesdarmor.fr/recherche` (gratuit, sans compte) : index du Centre généalogique, par nom, prénom et commune,
 avec les parents ; réponse en 10 à 60 secondes ; ne pas remplir le nom du conjoint (erreur du site). Pour les actes : la salle virtuelle
-(`sallevirtuelle.cotesdarmor.fr/EC/ecx/connexion.aspx`) remarche ; elle demande d'accepter des conditions de réutilisation (accord de Nils ou Roman
-à demander, pas encore donné).
+(`sallevirtuelle.cotesdarmor.fr/EC/ecx/connexion.aspx`) remarche ; conditions de réutilisation acceptées par Nils le 23 décembre 2026 (usage non
+commercial, citer les Archives, la cote et la date). `commune.aspx?lettre=R` donne l'identifiant d'une commune ; `plage.aspx?id=<commune>&r=1` les
+registres d'état civil, `&r=0` les registres paroissiaux ; `planche.aspx?id=<registre>&image=<vue>&reelle=<vue>&width=1200&height=900` les miniatures,
+par 20, avec les identifiants ; lien direct d'une vue, ouvert à tous : `consult.aspx?image=<identifiant>` ; image : adresse de la miniature sans `/tn/tn`.
+Rostrenen, Lanrivain, Saint-Mayeux et Saint-Nicolas-du-Pélem sont en ligne jusqu'en 1922. L'index donne parfois la date de déclaration au lieu de la
+naissance (Marie Renée Perrot : née le 27 novembre 1838, déclarée le 29).
+
+**Quinze actes lus (23 décembre 2026)** pour ces cinq ancêtres, les Le Coedic et les Boncors plus anciens : trace
+`scripts/archives/2026-12-23-actes-cotes-darmor.*`. Mère de Jean François Boncors corrigée : Françoise Floho (acte de 1755), et non Marie Riou.
 
 **Doutes et pistes, Côtes-d'Armor** (rien de créé) :
-- Parents de Jean François Boncors : Martin Boncors × Marie Riou (arbre) ou Marin Boncors × Françoise Floho (index du mariage de 1755).
+- Parents de Jean François Boncors : réglé par l'acte de 1755, Marin (ou Martin) Boncors et Françoise Floho, de Pontivy. Suite : registres de Pontivy (Morbihan),
+  naissance vers 1730. Jean Marie Floho, témoin, est sans doute un parent.
+- Louis Marie Pennehouat : naissance à trouver à Saint-Nicolas-du-Pélem (1832-1835) ; Rolland Marie, charpentier, témoin en 1860, est peut-être son frère.
 - Jean Saladin mort le 4 février 1844 (arbre) ou le 2 (index).
 - Louis Marie Pennehouat (1832), frères et sœurs possibles : Rolland (× Guervenou), Joseph Marie (× Le Cam), Marie Catherine (Bothoa, 8 mai 1833 ;
   père écrit « Pierre »). Son mariage avec Marie Renée Perrot n'est pas dans l'index.
@@ -673,5 +682,5 @@ avec les parents ; réponse en 10 à 60 secondes ; ne pas remplir le nom du conj
 **Reste** :
 - Dates exactes des huit frères et sœurs d'Émilie Bouchard (Bordeaux, 1863-1878 : tables décennales 7 E) ; acte de décès de Clara (1921) et de Julien (1921).
 - Justa Élise van Renynghe (Poperinge, 1838) et la naissance de William (Dixmude, 1867) : Belgique.
-- Pennehouat, Perrot, Boncors, Saladin, Le Coedic : actes eux-mêmes à lire (voir ci-dessous).
+- Pennehouat, Perrot, Boncors, Saladin, Le Coedic : actes des ancêtres directs lus ; restent ceux des frères et sœurs.
 - Décès : Jean Trentesaux (Tourcoing, 22 juillet 1901), Marie Louise Destombes (Tourcoing, 9 octobre 1913), Marie Élise Lecomte (1927 ?).

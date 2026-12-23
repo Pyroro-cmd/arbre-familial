@@ -1,0 +1,4149 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "N6, actes lus aux Archives des Côtes-d'Armor (15 actes)",
+ "fiches_creees": {
+  "sal_pm36": {
+   "n": "Pierre Marie Saladin",
+   "b": "vers 1836",
+   "d": "",
+   "note": "Frère de Marie Françoise Saladin, témoin à son mariage en 1860.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "Connu par l'acte de mariage de sa sœur ; naissance à chercher.",
+   "src": [
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1860, acte 6, 7 E 266/12, vue 8",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=233133230373637"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Marie Boncors, receveur de l'octroi, 27 ans, et de Marie Françoise Saladin, ménagère, 20 ans, à Rostrenen, le 7 novembre 1860. Les parents de Marie Françoise sont aubergistes. Parmi les témoins : Julien Jean Dominique Boncors, frère du marié, menuisier entrepreneur, 36 ans, et Pierre Marie Saladin, frère de la mariée, cultivateur, 24 ans. Les époux signent.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1860, acte 6, 7 E 266/12, vue 8 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=233133230373637",
+     "conf": 95,
+     "d": "1860-11-07"
+    }
+   ]
+  }
+ },
+ "actes": [
+  {
+   "k": "document",
+   "t": "Naissance de Marie Renée Perrot à Lanrivain, le 27 novembre 1838 à huit heures du soir ; son père la déclare le 29. Elle est la fille de Julien Perrot, cultivateur, 31 ans, et de Marie Le Clech, cultivatrice, 33 ans. Julien Perrot signe l'acte.",
+   "s": "Archives départementales des Côtes-d'Armor, Lanrivain, naissances 1838, acte 51, 5 Mi EC 710, vue 335 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482367799",
+   "conf": 95,
+   "d": "1838-11-27",
+   "personnes": [
+    "fv_perrot1838",
+    "fv_perrot1806",
+    "fv_leclech1805"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance d'Auguste Marie Boncors à Rostrenen, le 8 mars 1833 à deux heures du matin. Ses parents, Julien René Corentin Boncors et Jeanne Marie Angélique Georges, sont aubergistes ; ils ont tous deux 33 ans.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, naissances 1833, acte 11, 5 Mi EC 1470, vue 84 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538317908",
+   "conf": 95,
+   "d": "1833-03-08",
+   "personnes": [
+    "boncors_aug",
+    "boncors_jrc",
+    "georges_jma"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance de Marie Françoise Saladin à Rostrenen, le 29 février 1840 à neuf heures du matin ; son père la déclare le 2 mars. Elle est la fille de Pierre Jean Saladin, cabaretier, 28 ans, et de Marie Françoise Hervo, ménagère, 24 ans.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, naissances 1840, acte 11, 5 Mi EC 1470, vue 271 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538318976",
+   "conf": 95,
+   "d": "1840-02-29",
+   "personnes": [
+    "saladin_mf",
+    "fv_saladin0",
+    "fv_hervault0"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance de Guillaume Marie Pennehouat à Lanrivain, le 6 juin 1860 à dix heures du matin. Son père Louis, 25 ans, est maréchal-ferrant ; sa mère Marie Renée Perrot, 22 ans, est fileuse (« filandière »). Le premier témoin est Rolland Marie Pennehouat, charpentier, 43 ans.",
+   "s": "Archives départementales des Côtes-d'Armor, Lanrivain, naissances 1860, acte 39, 5 Mi EC 711, vue 341 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482372295",
+   "conf": 95,
+   "d": "1860-06-06",
+   "personnes": [
+    "pen_guill",
+    "fv_pennehouat1832",
+    "fv_perrot1838"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage d'Auguste Marie Boncors, receveur de l'octroi, 27 ans, et de Marie Françoise Saladin, ménagère, 20 ans, à Rostrenen, le 7 novembre 1860. Les parents de Marie Françoise sont aubergistes. Parmi les témoins : Julien Jean Dominique Boncors, frère du marié, menuisier entrepreneur, 36 ans, et Pierre Marie Saladin, frère de la mariée, cultivateur, 24 ans. Les époux signent.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1860, acte 6, 7 E 266/12, vue 8 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=233133230373637",
+   "conf": 95,
+   "d": "1860-11-07",
+   "personnes": [
+    "boncors_aug",
+    "saladin_mf",
+    "fv_saladin0",
+    "fv_hervault0",
+    "georges_jma",
+    "bon_jjd",
+    "sal_pm36"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance de Marie Angèle Françoise Boncors à Rostrenen, le 25 février 1863 à quatre heures du soir. Son père Auguste est receveur de l'octroi ; les témoins sont son grand-père Pierre Jean Saladin, cultivateur, 51 ans, et son oncle Julien Boncors, menuisier. Une note en marge dit qu'elle est morte à Rostrenen le 26 septembre 1947.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, naissances 1863, acte 8, 5 Mi EC 1471, vue 126 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538321502",
+   "conf": 95,
+   "d": "1863-02-25",
+   "personnes": [
+    "boncors_ma",
+    "boncors_aug",
+    "saladin_mf",
+    "fv_saladin0"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Gabriel Auffret, négociant, 29 ans, né à Saint-Ségal, et de Marie Angèle Françoise Boncors, commerçante, 26 ans, à Rostrenen, le 6 novembre 1889. Parmi les témoins : Julien Boncors, entrepreneur, oncle de la mariée, et Jules Boncors, son frère, clerc de notaire à Maël-Carhaix.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1889, acte 8, 5 Mi EC 1844, vue 99 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353444486",
+   "conf": 95,
+   "d": "1889-11-06",
+   "personnes": [
+    "boncors_ma",
+    "auffret_g",
+    "boncors_aug",
+    "saladin_mf",
+    "bon_sib0",
+    "bon_jjd"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Guillaume Marie Pennehouat, maréchal-ferrant, 29 ans, et de Léonie Anne Marie Féry, institutrice, 30 ans, à Lanrivain, le 15 janvier 1890. Louis Pennehouat, maréchal-ferrant, est présent ; sa femme Marie Renée Perrot est morte, comme les deux parents de la mariée. Le premier témoin est Théophile Marie Désiré Féry, huissier à Saint-Nicolas-du-Pélem, frère de la mariée.",
+   "s": "Archives départementales des Côtes-d'Armor, Lanrivain, mariages 1890, acte 1, 5 Mi EC 1810, vue 99 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+   "conf": 95,
+   "d": "1890-01-15",
+   "personnes": [
+    "pen_guill",
+    "fery_l",
+    "fv_pennehouat1832",
+    "fv_perrot1838"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès de Louis Pennehouat, forgeron, au bourg de Lanrivain, le 24 septembre 1902 à sept heures du soir, à 69 ans. Né à Saint-Nicolas-du-Pélem, fils de Guillaume et d'Anne Le Neun, veuf de Marie Renée Perrot. Deux de ses fils le déclarent : Guillaume, forgeron mécanicien, et Joseph, forgeron à Magoar.",
+   "s": "Archives départementales des Côtes-d'Armor, Lanrivain, décès 1902, acte 31, 5 Mi EC 1995, vue 43 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=092663674734255",
+   "conf": 95,
+   "d": "1902-09-24",
+   "personnes": [
+    "fv_pennehouat1832",
+    "pen_guill",
+    "pen_jo63"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès d'Auguste Marie Boncors, commerçant, à Rostrenen, le 2 mai 1904 à neuf heures du matin.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, décès 1904, acte 23, 5 Mi EC 1941, vue 108 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283354284077",
+   "conf": 95,
+   "d": "1904-05-02",
+   "personnes": [
+    "boncors_aug"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Joseph Pensivy, cultivateur à Mûr, et de Marie Rose Le Coedic, ménagère, à Saint-Mayeux, le 30 mai 1818. Il est veuf de Louise Audren, morte à Mûr le 3 août 1817. Marie Rose est la fille de Jacques Le Coedic, déjà mort, et de Marie Rose Menguy, 47 ans, présente. L'acte date la mort des parents de Joseph : Hervé le 14 janvier 1784, Julienne Hervo le 31 août 1788.",
+   "s": "Archives départementales des Côtes-d'Armor, Saint-Mayeux, mariages 1818, 5 Mi EC 1599, vue 340 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025539216738",
+   "conf": 95,
+   "d": "1818-05-30",
+   "personnes": [
+    "fv_lecoedic0",
+    "fv_pinsivy0",
+    "menguy_mr",
+    "lecoe_jac",
+    "pensivy_h",
+    "hervo_j"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Jacques Le Coedic, veuf de Renée Pierre, et de Marie Rose Menguy (écrit « Mengui »), mineure, à Saint-Mayeux, le 30 janvier 1792. Les parents de Jacques, Mathieu et Élisabeth Devalan, sont morts, comme la mère de Marie Rose, Yvonne Auffret. Son père Joseph Menguy est présent et signe ; Jacques signe aussi.",
+   "s": "Archives départementales des Côtes-d'Armor, Saint-Mayeux, mariages 1792, 1 Mi EC 5 R 4, vue 691 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=060653581819612",
+   "conf": 95,
+   "d": "1792-01-30",
+   "personnes": [
+    "lecoe_jac",
+    "menguy_mr",
+    "lecoe_mat",
+    "devalan_e",
+    "menguy_jo",
+    "auffret_yv"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance de Marie Rose Le Coedic à Saint-Mayeux, déclarée le 1er brumaire an VII (22 octobre 1798) par son père Jacques, cultivateur. Elle est née la veille, le 21 octobre, ce que confirme son acte de mariage.",
+   "s": "Archives départementales des Côtes-d'Armor, Saint-Mayeux, naissances an VII, 5 Mi EC 1597, vue 131 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025539198432",
+   "conf": 90,
+   "d": "1798-10-21",
+   "personnes": [
+    "fv_lecoedic0",
+    "lecoe_jac",
+    "menguy_mr"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Julien René Corentin Boncors, commerçant, né à Rostrenen le 12 décembre 1799, et de Jeanne Marie Angélique Georges, née à Rostrenen le 14 septembre 1799, à Rostrenen, le 28 février 1821. Le père de la mariée, Dominique Georges, est aubergiste. Parmi les témoins : Pierre Marie Le Borgne, perruquier à Carhaix, beau-frère du marié. Les époux signent.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814",
+   "conf": 95,
+   "d": "1821-02-28",
+   "personnes": [
+    "boncors_jrc",
+    "georges_jma",
+    "fv_georges1771",
+    "fv_lenestour0",
+    "bon_jrc_sib1",
+    "boncors_al",
+    "leroux_mj"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+   "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+   "conf": 95,
+   "d": "1755-02-05",
+   "personnes": [
+    "boncors_jf",
+    "tual_g",
+    "fv_boncors0",
+    "fv_riou0",
+    "fv_letual0",
+    "fv_lenedelec0"
+   ]
+  }
+ ],
+ "champs_modifies": {
+  "fv_perrot1838": {
+   "b": "27 novembre 1838, Lanrivain",
+   "d": "avant 1890",
+   "job": "Fileuse"
+  },
+  "fv_perrot1806": {
+   "job": "Cultivateur"
+  },
+  "fv_leclech1805": {
+   "job": "Cultivatrice"
+  },
+  "saladin_mf": {
+   "b": "29 février 1840, Rostrenen"
+  },
+  "boncors_aug": {
+   "job": "Receveur de l'octroi, commerçant"
+  },
+  "boncors_ma": {
+   "job": "Commerçante"
+  },
+  "auffret_g": {
+   "job": "Négociant"
+  },
+  "pen_guill": {
+   "job": "Maréchal-ferrant, forgeron mécanicien, constructeur agricole"
+  },
+  "fery_l": {
+   "job": "Institutrice"
+  },
+  "fv_pennehouat1832": {
+   "job": "Maréchal-ferrant, forgeron",
+   "unc": "Né en 1832 ou 1833 d'après son âge à sa mort (69 ans), plus tard d'après celui de 1860 (25 ans) : acte de naissance à chercher."
+  },
+  "boncors_jrc": {
+   "b": "12 décembre 1799, Rostrenen",
+   "job": "Commerçant, aubergiste"
+  },
+  "georges_jma": {
+   "b": "14 septembre 1799, Rostrenen",
+   "job": "Aubergiste"
+  },
+  "fv_saladin0": {
+   "job": "Cabaretier, aubergiste, cultivateur"
+  },
+  "fv_georges1771": {
+   "job": "Aubergiste"
+  },
+  "bon_sib0": {
+   "job": "Clerc de notaire"
+  },
+  "bon_jjd": {
+   "b": "vers 1824",
+   "job": "Menuisier, entrepreneur"
+  },
+  "pen_jo63": {
+   "job": "Forgeron"
+  },
+  "fv_lecoedic0": {
+   "unc": ""
+  },
+  "lecoe_jac": {
+   "sp": "Renée Pierre, puis Marie Rose Menguy (30 janvier 1792, Saint-Mayeux)",
+   "job": "Cultivateur",
+   "unc": "Année de naissance d'après un arbre en ligne ; décès d'après un index."
+  },
+  "menguy_mr": {
+   "b": "vers 1771",
+   "job": "Ménagère",
+   "unc": "Année de naissance d'après son âge en 1818 ; année de décès d'après un arbre en ligne."
+  },
+  "lecoe_mat": {
+   "d": "avant 1792"
+  },
+  "devalan_e": {
+   "d": "avant 1792"
+  },
+  "auffret_yv": {
+   "d": "avant 1792"
+  },
+  "menguy_jo": {
+   "d": "après 1792"
+  },
+  "boncors_jf": {
+   "unc": "Un arbre en ligne donne sa mère comme Marie Riou ; son acte de mariage la nomme Françoise Floho."
+  },
+  "fv_boncors0": {
+   "n": "Marin Boncors",
+   "note": "Habitant de Pontivy. Nom écrit aussi Martin.",
+   "d": "entre 1755 et 1776"
+  },
+  "fv_riou0": {
+   "n": "Françoise Floho",
+   "d": "avant 1755",
+   "note": "Un arbre en ligne l'appelle Marie Riou ; l'acte de mariage de son fils, en 1755, la nomme Françoise Floho."
+  }
+ },
+ "avant": {
+  "boncors_jrc": {
+   "n": "Julien René Corentin Boncors",
+   "b": "v. 1800, Rostrenen",
+   "d": "4 mai 1855, Rostrenen",
+   "note": "",
+   "sp": "Jeanne Marie Angélique Georges (28 février 1821, Rostrenen)",
+   "spl": [
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "bon_ma21",
+     "n": "Marie Anne Boncors"
+    },
+    {
+     "id": "bon_jjd",
+     "n": "Julien Jean Dominique Boncors"
+    },
+    {
+     "id": "bon_ml27",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_ae27",
+     "n": "Auguste Emmanuel Boncors"
+    },
+    {
+     "id": "bon_pm28",
+     "n": "Pierre Marie Boncors"
+    },
+    {
+     "id": "bon_ja29",
+     "n": "Jean Marie Ange Boncors"
+    },
+    {
+     "id": "bon_mf37",
+     "n": "Marie Françoise Boncors"
+    },
+    {
+     "id": "bon_ad53",
+     "n": "Adolphe Jean Marie Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors et de Jeanne Marie Angélique Georges à Rostrenen, le 28 février 1821. Il meurt le 4 mai 1855, elle le 23 décembre 1877. Sept enfants morts avant eux : Marie Anne (2 novembre 1821), Marie Louise (31 mai 1827), Auguste Emmanuel (16 juin 1827), Pierre Marie (9 avril 1828), Jean Marie Ange (13 mars 1829), Marie Françoise (20 mai 1837) et Adolphe Jean Marie (20 avril 1853) ; et deux enfants sans prénom en 1822 et 1823. Un autre fils, Julien Jean Dominique, se marie deux fois et meurt le 19 décembre 1895.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "tual_g": {
+   "n": "Geneviève Tual",
+   "b": "1737",
+   "d": "1773",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_letual0",
+     "n": "Joseph Le Tual"
+    },
+    {
+     "id": "fv_lenedelec0",
+     "n": "Geneviève Le Nedelec"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    }
+   ]
+  },
+  "menguy_jo": {
+   "n": "Joseph Menguy",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "auffret_yv",
+     "n": "Yvonne Auffret"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "menguy_mr",
+     "n": "Marie Rose Menguy"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    }
+   ]
+  },
+  "saladin_mf": {
+   "n": "Marie Françoise Saladin",
+   "b": "2 mars 1840, Rostrenen",
+   "d": "28 janvier 1896, Rostrenen",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_ma",
+     "n": "Marie Angèle Françoise Boncors"
+    },
+    {
+     "id": "bon_sib0",
+     "n": "Jules Marie Boncors"
+    },
+    {
+     "id": "bon_sib1",
+     "n": "Françoise Marie Catherine Boncors"
+    },
+    {
+     "id": "bon_sib2",
+     "n": "Jenny Marie Boncors"
+    },
+    {
+     "id": "bon_sib3",
+     "n": "Marie Julia Boncors"
+    },
+    {
+     "id": "bon_sib4",
+     "n": "Yves Marie Jean Léon Boncors"
+    },
+    {
+     "id": "bon_sib5",
+     "n": "Louise Félicie Marie Marguerite Boncors"
+    },
+    {
+     "id": "bon_sib6",
+     "n": "Camille Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_sib7",
+     "n": "Anna Julie Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae",
+     "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Ménagère",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Jean Saladin, né à Rostrenen le 30 mars 1811, marié à Rostrenen le 22 octobre 1833 avec Marie Françoise Hervo (10 mai 1815 - 2 mai 1872), mort à Rostrenen le 7 mai 1863. Leur fille Marie Françoise : Rostrenen, 2 mars 1840 - 28 janvier 1896, mariée le 7 novembre 1860 avec Auguste Marie Boncors.",
+     "s": "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean",
+     "conf": 75,
+     "d": "1833-10-22"
+    },
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Marie Boncors et de Marie Françoise Saladin à Rostrenen, le 7 novembre 1860. Enfants : une fille mort-née (22 décembre 1861), Marie Angèle Françoise (25 février 1863), Jules Marie (12 mai 1865), Françoise Marie Catherine (25 novembre 1867), Jenny Marie (27 février 1870), Marie Julia (16 juillet 1872), Yves Marie Jean Léon (10 juin 1875), Louise Félicie (28 octobre 1877), Camille (16 février 1879) et Anna Julie (10 janvier 1882). Auguste meurt le 2 mai 1904, Marie Françoise le 28 janvier 1896.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-11-07"
+    }
+   ]
+  },
+  "fv_pennehouat1832": {
+   "n": "Louis Marie Pennehouat",
+   "b": "1832, Saint-Nicolas-du-Pélem",
+   "d": "24 septembre 1902, Lanrivain",
+   "note": "",
+   "sp": "Marie Renée Perrot",
+   "spl": [
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pennehouat1771",
+     "n": "Guillaume Pennehouat"
+    },
+    {
+     "id": "fv_leneun1789",
+     "n": "Anne Le Néun"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_jo63",
+     "n": "Joseph Marie Pennehouat"
+    },
+    {
+     "id": "pen_lo65",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_jm67",
+     "n": "Jean Marie Pennehouat"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "pen",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-06-06"
+    }
+   ]
+  },
+  "sal_mf39": {
+   "n": "Marie Françoise Saladin",
+   "b": "",
+   "d": "6 avril 1839, Rostrenen",
+   "note": "Sœur de Marie Françoise Saladin, sans doute morte enfant.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "boncors_ma": {
+   "n": "Marie Angèle Françoise Boncors",
+   "b": "25 février 1863, Rostrenen",
+   "d": "26 septembre 1947, Rostrenen",
+   "note": "Commerçante à Rostrenen.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "auffret_g",
+     "n": "Gabriel Auffret"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    }
+   ],
+   "ch": [
+    {
+     "id": "auf_sib0",
+     "n": "Paul Auguste Marie Mathieu Auffret"
+    },
+    {
+     "id": "auf_sib1",
+     "n": "Françoise Marie Marguerite Auffret"
+    },
+    {
+     "id": "pen_m",
+     "n": "Marie Anne Julie Auffret"
+    },
+    {
+     "id": "auf_sib2",
+     "n": "Gabrielle Anna Joséphine Marie Auffret"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_sib0",
+     "n": "Jules Marie Boncors"
+    },
+    {
+     "id": "bon_sib1",
+     "n": "Françoise Marie Catherine Boncors"
+    },
+    {
+     "id": "bon_sib2",
+     "n": "Jenny Marie Boncors"
+    },
+    {
+     "id": "bon_sib3",
+     "n": "Marie Julia Boncors"
+    },
+    {
+     "id": "bon_sib4",
+     "n": "Yves Marie Jean Léon Boncors"
+    },
+    {
+     "id": "bon_sib5",
+     "n": "Louise Félicie Marie Marguerite Boncors"
+    },
+    {
+     "id": "bon_sib6",
+     "n": "Camille Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_sib7",
+     "n": "Anna Julie Boncors"
+    }
+   ],
+   "unc": "Parent probable mais non établi : Auguste Boncors (Rostrenen 1905, Saint-Guen 1971), poète, fils d'un horloger-bijoutier de Rostrenen.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Ouest-France, Auguste Boncors, un personnage pittoresque né à Rostrenen",
+     "https://www.ouest-france.fr/bretagne/rostrenen-22110/auguste-boncors-un-personnage-pittoresque-et-pathetique-ne-a-rostrenen-87d29086-6129-11ee-b1c1-ba98e38463ff"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Marie Boncors et de Marie Françoise Saladin à Rostrenen, le 7 novembre 1860. Enfants : une fille mort-née (22 décembre 1861), Marie Angèle Françoise (25 février 1863), Jules Marie (12 mai 1865), Françoise Marie Catherine (25 novembre 1867), Jenny Marie (27 février 1870), Marie Julia (16 juillet 1872), Yves Marie Jean Léon (10 juin 1875), Louise Félicie (28 octobre 1877), Camille (16 février 1879) et Anna Julie (10 janvier 1882). Auguste meurt le 2 mai 1904, Marie Françoise le 28 janvier 1896.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-11-07"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Gabriel Auffret et de Marie Angèle Boncors à Rostrenen, le 6 novembre 1889.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1889-11-06"
+    }
+   ]
+  },
+  "fv_saladin0": {
+   "n": "Pierre Jean Saladin",
+   "b": "30 mars 1811, Rostrenen",
+   "d": "7 mai 1863, Rostrenen",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "par": [
+    {
+     "id": "saladin_jn",
+     "n": "Jean Saladin"
+    },
+    {
+     "id": "herve_mat",
+     "n": "Mathurine Hervé"
+    }
+   ],
+   "ch": [
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "sib": [
+    {
+     "id": "sal_jm66",
+     "n": "Jean Marie Saladin"
+    },
+    {
+     "id": "sal_yv58",
+     "n": "Yves Vincent Saladin"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae",
+     "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Aubergiste",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Jean Saladin, né à Rostrenen le 30 mars 1811, marié à Rostrenen le 22 octobre 1833 avec Marie Françoise Hervo (10 mai 1815 - 2 mai 1872), mort à Rostrenen le 7 mai 1863. Leur fille Marie Françoise : Rostrenen, 2 mars 1840 - 28 janvier 1896, mariée le 7 novembre 1860 avec Auguste Marie Boncors.",
+     "s": "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean",
+     "conf": 75,
+     "d": "1833-10-22"
+    },
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    },
+    {
+     "k": "document",
+     "t": "Autres fils de Jean Saladin et de Mathurine Hervé : Jean Marie, mari de Marie Anne Rot, mort le 7 novembre 1866, et Yves Vincent, mari de Périne Augustine Saucour, mort le 17 octobre 1858.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1844-02-04"
+    }
+   ]
+  },
+  "hervo_j": {
+   "n": "Julienne Hervo",
+   "b": "29 juillet 1738, Saint-Mayeux",
+   "d": "31 août 1788, Mûr-de-Bretagne",
+   "note": "Seconde femme d'Hervé Pinsivy, mère de neuf enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    }
+   ],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne qui cite les registres ; actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    },
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "georges_jma": {
+   "n": "Jeanne Marie Angélique Georges",
+   "b": "1799, Rostrenen",
+   "d": "23 décembre 1877, Rostrenen",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_georges1771",
+     "n": "Dominique Georges"
+    },
+    {
+     "id": "fv_lenestour0",
+     "n": "Anne Le Nestour"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "bon_ma21",
+     "n": "Marie Anne Boncors"
+    },
+    {
+     "id": "bon_jjd",
+     "n": "Julien Jean Dominique Boncors"
+    },
+    {
+     "id": "bon_ml27",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_ae27",
+     "n": "Auguste Emmanuel Boncors"
+    },
+    {
+     "id": "bon_pm28",
+     "n": "Pierre Marie Boncors"
+    },
+    {
+     "id": "bon_ja29",
+     "n": "Jean Marie Ange Boncors"
+    },
+    {
+     "id": "bon_mf37",
+     "n": "Marie Françoise Boncors"
+    },
+    {
+     "id": "bon_ad53",
+     "n": "Adolphe Jean Marie Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors et de Jeanne Marie Angélique Georges à Rostrenen, le 28 février 1821. Il meurt le 4 mai 1855, elle le 23 décembre 1877. Sept enfants morts avant eux : Marie Anne (2 novembre 1821), Marie Louise (31 mai 1827), Auguste Emmanuel (16 juin 1827), Pierre Marie (9 avril 1828), Jean Marie Ange (13 mars 1829), Marie Françoise (20 mai 1837) et Adolphe Jean Marie (20 avril 1853) ; et deux enfants sans prénom en 1822 et 1823. Un autre fils, Julien Jean Dominique, se marie deux fois et meurt le 19 décembre 1895.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "pen_guill": {
+   "n": "Guillaume Marie Pennehouat",
+   "b": "6 juin 1860, Lanrivain",
+   "d": "",
+   "note": "Maréchal, puis mécanicien et constructeur agricole à Saint-Nicolas-du-Pélem (distingué en 1911 pour la vulgarisation des méthodes culturales).",
+   "sp": "Léonie Féry (15 janvier 1890, Lanrivain)",
+   "spl": [
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pennehouat1832",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_p_sib0",
+     "n": "Henri Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p",
+     "n": "Paul Léon Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p_sib1",
+     "n": "Théophile François Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_maria92",
+     "n": "Maria Pauline Suzanne Joséphine Pennehouat"
+    },
+    {
+     "id": "pen_lucie96",
+     "n": "Lucie Augustine Yvonne Marie Pennehouat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "pen_jo63",
+     "n": "Joseph Marie Pennehouat"
+    },
+    {
+     "id": "pen_lo65",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_jm67",
+     "n": "Jean Marie Pennehouat"
+    }
+   ],
+   "unc": "Le métier de constructeur agricole vient de la presse (graphie Pennehoat). Date de décès inconnue.",
+   "src": [
+    [
+     "Geneanet, J.-F. Logéat, Guillaume Marie Pennehouat (capture du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=pennehouat&p=guillaume+marie"
+    ],
+    [
+     "Geneanet bibliothèque, mentions Pennehoat à Saint-Nicolas-du-Pélem",
+     "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOAT&size=50"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "pen",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-06-06"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry à Lanrivain, le 15 janvier 1890. Enfants nés à Lanrivain : Henri Louis Marie (20 octobre 1890), Maria Pauline Suzanne Joséphine (19 avril 1892), Paul Louis Léon Marie (28 mars 1893) et Lucie Augustine Yvonne Marie (18 mai 1896). Une « Louise Augustine » de la même famille meurt le 25 janvier 1898 : sans doute Lucie.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1890-01-15"
+    }
+   ]
+  },
+  "lecoe_mat": {
+   "n": "Mathieu Le Coedic",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "devalan_e",
+     "n": "Élisabeth Devalan"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "lecoe_jac",
+     "n": "Jacques Le Coedic"
+    },
+    {
+     "id": "lecoe_mar",
+     "n": "Marie Le Coedic"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    }
+   ]
+  },
+  "sal_ma46": {
+   "n": "Marie Augustine Saladin",
+   "b": "",
+   "d": "25 novembre 1846, Rostrenen",
+   "note": "Sœur de Marie Françoise Saladin, sans doute morte enfant.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "fv_perrot1806": {
+   "n": "Julien Perrot",
+   "b": "1806, Kerien",
+   "d": "av. 1876",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_leclech1805",
+     "n": "Marie Le Clech"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_perrot1777",
+     "n": "Claude Perrot"
+    },
+    {
+     "id": "fv_riou1778",
+     "n": "Anne Riou"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    },
+    {
+     "id": "per_mg31",
+     "n": "Marguerite Perrot"
+    },
+    {
+     "id": "per_an33",
+     "n": "Anne Perrot"
+    },
+    {
+     "id": "per_ma36",
+     "n": "Marie Anne Perrot"
+    },
+    {
+     "id": "per_ml41",
+     "n": "Marie Louise Perrot"
+    },
+    {
+     "id": "per_mj43",
+     "n": "Marie Jacquette Perrot"
+    },
+    {
+     "id": "per_ju45",
+     "n": "Julien Marie Perrot"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Julien Perrot et de Marie Le Clech : Marguerite (Kerien, 26 décembre 1831), Anne (Kerien, 7 septembre 1833), puis à Lanrivain Marie Anne (23 août 1836), Marie Renée (29 novembre 1838), Marie Louise (4 juin 1841), Marie Jacquette (10 mars 1843, mariée à Kerien le 13 février 1867 avec Yves Le Cozler) et Julien Marie (16 mai 1845).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1838-11-29"
+    }
+   ]
+  },
+  "fery_l": {
+   "n": "Léonie Anne Marie Féry",
+   "b": "28 juin 1859, Saint-Nicolas-du-Pélem",
+   "d": "",
+   "note": "Institutrice à Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_p_sib0",
+     "n": "Henri Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p",
+     "n": "Paul Léon Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p_sib1",
+     "n": "Théophile François Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_maria92",
+     "n": "Maria Pauline Suzanne Joséphine Pennehouat"
+    },
+    {
+     "id": "pen_lucie96",
+     "n": "Lucie Augustine Yvonne Marie Pennehouat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Ses parents ne figurent pas dans l'arbre Logéat.",
+   "src": [
+    [
+     "Geneanet, J.-F. Logéat, Léonie Anne Marie Féry (capture du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=fery&p=leonie+anne+marie"
+    ],
+    [
+     "Geneanet bibliothèque, mentions Pennehoat à Saint-Nicolas-du-Pélem",
+     "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOAT&size=50"
+    ],
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry à Lanrivain, le 15 janvier 1890. Enfants nés à Lanrivain : Henri Louis Marie (20 octobre 1890), Maria Pauline Suzanne Joséphine (19 avril 1892), Paul Louis Léon Marie (28 mars 1893) et Lucie Augustine Yvonne Marie (18 mai 1896). Une « Louise Augustine » de la même famille meurt le 25 janvier 1898 : sans doute Lucie.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1890-01-15"
+    }
+   ]
+  },
+  "sal_mr42": {
+   "n": "Marie Rose Yvonne Saladin",
+   "b": "",
+   "d": "29 septembre 1842, Rostrenen",
+   "note": "Sœur de Marie Françoise Saladin, sans doute morte enfant.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "pensivy_h": {
+   "n": "Hervé Pinsivy",
+   "b": "2 juillet 1724, Saint-Guen",
+   "d": "14 janvier 1784, Mûr-de-Bretagne",
+   "note": "Nom écrit aussi Pensivy. Marié deux fois, père de dix-huit enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "par": [
+    {
+     "id": "pensivy_l",
+     "n": "Louis Pinsivy"
+    },
+    {
+     "id": "caillibotte_m",
+     "n": "Michelle Caillibotte"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    },
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "fv_leclech1805": {
+   "n": "Marie Le Clech",
+   "b": "1805, Maël-Pestivien",
+   "d": "av. 1857",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_perrot1806",
+     "n": "Julien Perrot"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_leclech1763",
+     "n": "Yves Le Clech"
+    },
+    {
+     "id": "fv_lecam0",
+     "n": "Marguerite Le Cam"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    },
+    {
+     "id": "per_mg31",
+     "n": "Marguerite Perrot"
+    },
+    {
+     "id": "per_an33",
+     "n": "Anne Perrot"
+    },
+    {
+     "id": "per_ma36",
+     "n": "Marie Anne Perrot"
+    },
+    {
+     "id": "per_ml41",
+     "n": "Marie Louise Perrot"
+    },
+    {
+     "id": "per_mj43",
+     "n": "Marie Jacquette Perrot"
+    },
+    {
+     "id": "per_ju45",
+     "n": "Julien Marie Perrot"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Julien Perrot et de Marie Le Clech : Marguerite (Kerien, 26 décembre 1831), Anne (Kerien, 7 septembre 1833), puis à Lanrivain Marie Anne (23 août 1836), Marie Renée (29 novembre 1838), Marie Louise (4 juin 1841), Marie Jacquette (10 mars 1843, mariée à Kerien le 13 février 1867 avec Yves Le Cozler) et Julien Marie (16 mai 1845).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1838-11-29"
+    }
+   ]
+  },
+  "fv_hervault0": {
+   "n": "Marie Françoise Hervault",
+   "b": "10 mai 1815, Rostrenen",
+   "d": "2 mai 1872, Rostrenen",
+   "note": "Nom écrit Hervo dans l'état civil, d'après un arbre en ligne ; Hervault se prononce pareil.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    }
+   ],
+   "par": [
+    {
+     "id": "hervo_jn",
+     "n": "Jean Hervo"
+    },
+    {
+     "id": "lebihan_me",
+     "n": "Marie Étiennette Le Bihan"
+    }
+   ],
+   "ch": [
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae",
+     "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean"
+    ],
+    [
+     "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Jean Hervo",
+     "https://gw.geneanet.org/jmeurgey?lang=fr&n=hervo&p=jean"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Jean Saladin, né à Rostrenen le 30 mars 1811, marié à Rostrenen le 22 octobre 1833 avec Marie Françoise Hervo (10 mai 1815 - 2 mai 1872), mort à Rostrenen le 7 mai 1863. Leur fille Marie Françoise : Rostrenen, 2 mars 1840 - 28 janvier 1896, mariée le 7 novembre 1860 avec Auguste Marie Boncors.",
+     "s": "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Pierre Jean Saladin, d'après l'état civil sur Filae ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/jmeurgey?lang=fr&n=saladin&p=pierre+jean",
+     "conf": 75,
+     "d": "1833-10-22"
+    },
+    {
+     "k": "document",
+     "t": "Jean Hervo, cordonnier, né à Ploërdut le 21 mai 1793, mort à Rostrenen le 23 février 1845. Marié à Rostrenen le 20 octobre 1814 avec Marie Étiennette Le Bihan. Fils de François Hervo et d'Anne Le Boursicot.",
+     "s": "Geneanet, arbre de Jean-Michel Meurgey (jmeurgey), fiche de Jean Hervo ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/jmeurgey?lang=fr&n=hervo&p=jean",
+     "conf": 70,
+     "d": "1814-10-20"
+    },
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "auffret_g": {
+   "n": "Gabriel Auffret",
+   "b": "13 octobre 1860, Saint-Ségal (Finistère)",
+   "d": "20 mai 1904, Rostrenen",
+   "note": "Négociant à Rostrenen.",
+   "sp": "Marie Angèle Boncors (6 novembre 1889, Rostrenen)",
+   "spl": [
+    {
+     "n": "Marie Angèle Françoise Boncors",
+     "id": "boncors_ma"
+    }
+   ],
+   "par": [
+    {
+     "n": "Paul Auffret",
+     "id": "auffret_p"
+    },
+    {
+     "n": "Catherine Cévère",
+     "id": "cevere_c"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Paul Auguste Marie Mathieu Auffret",
+     "id": "auf_sib0"
+    },
+    {
+     "n": "Françoise Marie Marguerite Auffret",
+     "id": "auf_sib1"
+    },
+    {
+     "n": "Marie Anne Julie Auffret",
+     "id": "pen_m"
+    },
+    {
+     "n": "Gabrielle Anna Joséphine Marie Auffret",
+     "id": "auf_sib2"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1860-10-14",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, naissances 1860, acte n° 36 (3 E 330 10, vue 72)",
+     "t": "Acte de naissance du 14 octobre 1860 : né la veille, 13 octobre, à 9 h du matin, au lieu de Komme à Saint-Ségal, fils de Paul Auffret, 40 ans, cultivateur, et de Catherine Cévaër, 40 ans, cultivatrice. Témoins : deux cultivateurs du bourg. (La table décennale le date à tort du 23 octobre.)",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046343.1638550/daoloc/0/72",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Gabriel Auffret et de Marie Angèle Boncors à Rostrenen, le 6 novembre 1889.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1889-11-06"
+    }
+   ]
+  },
+  "sal_an48": {
+   "n": "Ange Marie Saladin",
+   "b": "",
+   "d": "28 février 1848, Rostrenen",
+   "note": "Frère de Marie Françoise Saladin, sans doute mort enfant.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "fv_lenedelec0": {
+   "n": "Geneviève Le Nedelec",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_letual0",
+     "n": "Joseph Le Tual"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "leroux_mj": {
+   "n": "Marie Jeanne Le Roux",
+   "b": "",
+   "d": "av. 1816",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    }
+   ],
+   "par": [
+    {
+     "id": "leroux_mi",
+     "n": "Michel Le Roux"
+    },
+    {
+     "id": "dubois_mj",
+     "n": "Marie Josèphe Dubois"
+    }
+   ],
+   "ch": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    }
+   ]
+  },
+  "bon_jrc_sib1": {
+   "n": "Élisabeth Jeanne Louise Boncors",
+   "b": "1792",
+   "d": "",
+   "note": "",
+   "sp": "Pierre Marie Le Borgne (21 août 1816, Rostrenen)",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    }
+   ]
+  },
+  "lecoe_jac": {
+   "n": "Jacques Le Coedic",
+   "b": "vers 1750",
+   "d": "10 décembre 1812, Saint-Mayeux",
+   "note": "Père de Marie Rose Le Coedic.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "menguy_mr",
+     "n": "Marie Rose Menguy"
+    }
+   ],
+   "par": [
+    {
+     "id": "lecoe_mat",
+     "n": "Mathieu Le Coedic"
+    },
+    {
+     "id": "devalan_e",
+     "n": "Élisabeth Devalan"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lecoe_mj96",
+     "n": "Mathurin Joseph Le Coedic"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    },
+    {
+     "id": "lecoe_jm00",
+     "n": "Jean Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_ja03",
+     "n": "Jacques Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_mr06",
+     "n": "Mathurin René Le Coedic"
+    },
+    {
+     "id": "lecoe_vm08",
+     "n": "Vincente Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_yv10",
+     "n": "Yves Marie Le Coedic"
+    }
+   ],
+   "sib": [
+    {
+     "id": "lecoe_mar",
+     "n": "Marie Le Coedic"
+    }
+   ],
+   "unc": "D'après un index, acte à lire. Année de naissance d'après un arbre en ligne.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Pensivy, fils d'Hervé et de Julienne Hervo, et de Marie Rose Le Coedic, fille de Jacques Le Coedic et de Marie Rose Menguy, à Saint-Mayeux, le 30 mai 1818. C'est la preuve qui manquait sur les parents de Marie Rose.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1818-05-30"
+    }
+   ]
+  },
+  "fv_lenestour0": {
+   "n": "Anne Le Nestour",
+   "b": "",
+   "d": "av. 1807",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_georges1771",
+     "n": "Dominique Georges"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_riou0": {
+   "n": "Marie Riou",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_boncors0",
+     "n": "Martin Boncors"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "boncors_aug": {
+   "n": "Auguste Marie Boncors",
+   "b": "8 mars 1833, Rostrenen",
+   "d": "2 mai 1904, Rostrenen",
+   "note": "Receveur de l'octroi à Rostrenen.",
+   "sp": "Marie Françoise Saladin (7 novembre 1860, Rostrenen)",
+   "spl": [
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_ma",
+     "n": "Marie Angèle Françoise Boncors"
+    },
+    {
+     "id": "bon_sib0",
+     "n": "Jules Marie Boncors"
+    },
+    {
+     "id": "bon_sib1",
+     "n": "Françoise Marie Catherine Boncors"
+    },
+    {
+     "id": "bon_sib2",
+     "n": "Jenny Marie Boncors"
+    },
+    {
+     "id": "bon_sib3",
+     "n": "Marie Julia Boncors"
+    },
+    {
+     "id": "bon_sib4",
+     "n": "Yves Marie Jean Léon Boncors"
+    },
+    {
+     "id": "bon_sib5",
+     "n": "Louise Félicie Marie Marguerite Boncors"
+    },
+    {
+     "id": "bon_sib6",
+     "n": "Camille Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_sib7",
+     "n": "Anna Julie Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_ma21",
+     "n": "Marie Anne Boncors"
+    },
+    {
+     "id": "bon_jjd",
+     "n": "Julien Jean Dominique Boncors"
+    },
+    {
+     "id": "bon_ml27",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_ae27",
+     "n": "Auguste Emmanuel Boncors"
+    },
+    {
+     "id": "bon_pm28",
+     "n": "Pierre Marie Boncors"
+    },
+    {
+     "id": "bon_ja29",
+     "n": "Jean Marie Ange Boncors"
+    },
+    {
+     "id": "bon_mf37",
+     "n": "Marie Françoise Boncors"
+    },
+    {
+     "id": "bon_ad53",
+     "n": "Adolphe Jean Marie Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Receveur d'octroi",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Marie Boncors et de Marie Françoise Saladin à Rostrenen, le 7 novembre 1860. Enfants : une fille mort-née (22 décembre 1861), Marie Angèle Françoise (25 février 1863), Jules Marie (12 mai 1865), Françoise Marie Catherine (25 novembre 1867), Jenny Marie (27 février 1870), Marie Julia (16 juillet 1872), Yves Marie Jean Léon (10 juin 1875), Louise Félicie (28 octobre 1877), Camille (16 février 1879) et Anna Julie (10 janvier 1882). Auguste meurt le 2 mai 1904, Marie Françoise le 28 janvier 1896.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-11-07"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors et de Jeanne Marie Angélique Georges à Rostrenen, le 28 février 1821. Il meurt le 4 mai 1855, elle le 23 décembre 1877. Sept enfants morts avant eux : Marie Anne (2 novembre 1821), Marie Louise (31 mai 1827), Auguste Emmanuel (16 juin 1827), Pierre Marie (9 avril 1828), Jean Marie Ange (13 mars 1829), Marie Françoise (20 mai 1837) et Adolphe Jean Marie (20 avril 1853) ; et deux enfants sans prénom en 1822 et 1823. Un autre fils, Julien Jean Dominique, se marie deux fois et meurt le 19 décembre 1895.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "fv_georges1771": {
+   "n": "Dominique Georges",
+   "b": "1771, Vagney",
+   "d": "av. 1840",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lenestour0",
+     "n": "Anne Le Nestour"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_georges0",
+     "n": "Jean Nicolas Georges"
+    },
+    {
+     "id": "fv_lemartin0",
+     "n": "Marie Rose Le Martin"
+    }
+   ],
+   "ch": [
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "bon_jjd": {
+   "n": "Julien Jean Dominique Boncors",
+   "b": "",
+   "d": "19 décembre 1895, Rostrenen",
+   "note": "Frère d'Auguste Marie Boncors. Sa première femme est sans doute une cousine germaine de celle d'Auguste.",
+   "sp": "Marie Marguerite Saladin (20 avril 1848, Rostrenen), puis Julie Constance Deschamps",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_ma21",
+     "n": "Marie Anne Boncors"
+    },
+    {
+     "id": "bon_ml27",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_ae27",
+     "n": "Auguste Emmanuel Boncors"
+    },
+    {
+     "id": "bon_pm28",
+     "n": "Pierre Marie Boncors"
+    },
+    {
+     "id": "bon_ja29",
+     "n": "Jean Marie Ange Boncors"
+    },
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "bon_mf37",
+     "n": "Marie Françoise Boncors"
+    },
+    {
+     "id": "bon_ad53",
+     "n": "Adolphe Jean Marie Boncors"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors et de Jeanne Marie Angélique Georges à Rostrenen, le 28 février 1821. Il meurt le 4 mai 1855, elle le 23 décembre 1877. Sept enfants morts avant eux : Marie Anne (2 novembre 1821), Marie Louise (31 mai 1827), Auguste Emmanuel (16 juin 1827), Pierre Marie (9 avril 1828), Jean Marie Ange (13 mars 1829), Marie Françoise (20 mai 1837) et Adolphe Jean Marie (20 avril 1853) ; et deux enfants sans prénom en 1822 et 1823. Un autre fils, Julien Jean Dominique, se marie deux fois et meurt le 19 décembre 1895.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "devalan_e": {
+   "n": "Élisabeth Devalan",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "lecoe_mat",
+     "n": "Mathieu Le Coedic"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "lecoe_jac",
+     "n": "Jacques Le Coedic"
+    },
+    {
+     "id": "lecoe_mar",
+     "n": "Marie Le Coedic"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    }
+   ]
+  },
+  "fv_letual0": {
+   "n": "Joseph Le Tual",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lenedelec0",
+     "n": "Geneviève Le Nedelec"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_boncors0": {
+   "n": "Martin Boncors",
+   "b": "",
+   "d": "av. 1776",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_riou0",
+     "n": "Marie Riou"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "af60",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "menguy_mr": {
+   "n": "Marie Rose Menguy",
+   "b": "",
+   "d": "1821",
+   "note": "Mère de Marie Rose Le Coedic. Nom écrit aussi Minguy ou Mengui.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "lecoe_jac",
+     "n": "Jacques Le Coedic"
+    }
+   ],
+   "par": [
+    {
+     "id": "menguy_jo",
+     "n": "Joseph Menguy"
+    },
+    {
+     "id": "auffret_yv",
+     "n": "Yvonne Auffret"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lecoe_mj96",
+     "n": "Mathurin Joseph Le Coedic"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    },
+    {
+     "id": "lecoe_jm00",
+     "n": "Jean Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_ja03",
+     "n": "Jacques Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_mr06",
+     "n": "Mathurin René Le Coedic"
+    },
+    {
+     "id": "lecoe_vm08",
+     "n": "Vincente Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_yv10",
+     "n": "Yves Marie Le Coedic"
+    }
+   ],
+   "sib": [],
+   "unc": "D'après un index, acte à lire. Année de décès d'après un arbre en ligne.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Pensivy, fils d'Hervé et de Julienne Hervo, et de Marie Rose Le Coedic, fille de Jacques Le Coedic et de Marie Rose Menguy, à Saint-Mayeux, le 30 mai 1818. C'est la preuve qui manquait sur les parents de Marie Rose.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1818-05-30"
+    }
+   ]
+  },
+  "sal_lr": {
+   "n": "Louise Reine Saladin",
+   "b": "",
+   "d": "",
+   "note": "Sœur de Marie Françoise Saladin.",
+   "sp": "Urbain Marie Duvalet (14 juillet 1868, Rostrenen)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_mm49",
+     "n": "Marie Marguerite Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "pen_jo63": {
+   "n": "Joseph Marie Pennehouat",
+   "b": "30 avril 1863, Lanrivain",
+   "d": "",
+   "note": "Frère de Guillaume Pennehouat.",
+   "sp": "Marie Rose Rivoallan (23 octobre 1884, Lanrivain)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_pennehouat1832",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_lo65",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_jm67",
+     "n": "Jean Marie Pennehouat"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "pen",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-06-06"
+    }
+   ]
+  },
+  "fv_perrot1838": {
+   "n": "Marie Renée Perrot",
+   "b": "29 novembre 1838, Lanrivain",
+   "d": "av. 1884",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pennehouat1832",
+     "n": "Louis Marie Pennehouat"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_perrot1806",
+     "n": "Julien Perrot"
+    },
+    {
+     "id": "fv_leclech1805",
+     "n": "Marie Le Clech"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_jo63",
+     "n": "Joseph Marie Pennehouat"
+    },
+    {
+     "id": "pen_lo65",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_jm67",
+     "n": "Jean Marie Pennehouat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "per_mg31",
+     "n": "Marguerite Perrot"
+    },
+    {
+     "id": "per_an33",
+     "n": "Anne Perrot"
+    },
+    {
+     "id": "per_ma36",
+     "n": "Marie Anne Perrot"
+    },
+    {
+     "id": "per_ml41",
+     "n": "Marie Louise Perrot"
+    },
+    {
+     "id": "per_mj43",
+     "n": "Marie Jacquette Perrot"
+    },
+    {
+     "id": "per_ju45",
+     "n": "Julien Marie Perrot"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Julien Perrot et de Marie Le Clech : Marguerite (Kerien, 26 décembre 1831), Anne (Kerien, 7 septembre 1833), puis à Lanrivain Marie Anne (23 août 1836), Marie Renée (29 novembre 1838), Marie Louise (4 juin 1841), Marie Jacquette (10 mars 1843, mariée à Kerien le 13 février 1867 avec Yves Le Cozler) et Julien Marie (16 mai 1845).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Kerien et Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1838-11-29"
+    },
+    {
+     "k": "document",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-06-06"
+    }
+   ]
+  },
+  "auffret_yv": {
+   "n": "Yvonne Auffret",
+   "b": "",
+   "d": "",
+   "note": "Aucun lien connu avec les Auffret de Saint-Ségal.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "menguy_jo",
+     "n": "Joseph Menguy"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "menguy_mr",
+     "n": "Marie Rose Menguy"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    }
+   ]
+  },
+  "fv_pinsivy0": {
+   "n": "Joseph Pinsivy",
+   "b": "10 avril 1770, Mûr-de-Bretagne",
+   "d": "",
+   "note": "Nom écrit aussi Pensivy. Veuf de Louise Audren, il se remarie à 48 ans avec Marie Rose Le Coedic, qui en a environ 20.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Un arbre en ligne le dit mort en 1827, mais un enfant du couple est noté en 1834 : décès à chercher. Naissance d'après un index généalogique (un frère, aussi Joseph, est né le 10 avril 1777).",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Joseph Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Joseph Pensivy, cultivateur, né à Mûr-de-Bretagne le 10 avril 1770, fils d'Hervé Pensivy et de Julienne Hervo. Marié deux fois : à Mûr le 29 novembre 1804 avec Louise Audren (1776-1817), puis à Saint-Mayeux le 30 mai 1818 avec Marie Rose Le Coedic, née vers 1798.",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1818-05-30"
+    },
+    {
+     "k": "fait",
+     "t": "Sept enfants de son premier mariage avec Louise Audren, presque tous morts petits : Mathurin Jean (1805-1806), Mathurin (1806-1810), François Louis (1808-1810), Suzanne (1810), Yves Mathurin (1812-1814), Mathurine Jeanne (1814-1819) et Suzanne (1817-1818).",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1805"
+    },
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Pensivy, fils d'Hervé et de Julienne Hervo, et de Marie Rose Le Coedic, fille de Jacques Le Coedic et de Marie Rose Menguy, à Saint-Mayeux, le 30 mai 1818. C'est la preuve qui manquait sur les parents de Marie Rose.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1818-05-30"
+    }
+   ]
+  },
+  "fv_lecoedic0": {
+   "n": "Marie Rose Le Coedic",
+   "b": "21 octobre 1798, Saint-Mayeux",
+   "d": "",
+   "note": "Mariée à Saint-Mayeux le 30 mai 1818 ; seconde femme de Joseph Pinsivy.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    }
+   ],
+   "par": [
+    {
+     "id": "lecoe_jac",
+     "n": "Jacques Le Coedic"
+    },
+    {
+     "id": "menguy_mr",
+     "n": "Marie Rose Menguy"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "sib": [
+    {
+     "id": "lecoe_mj96",
+     "n": "Mathurin Joseph Le Coedic"
+    },
+    {
+     "id": "lecoe_jm00",
+     "n": "Jean Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_ja03",
+     "n": "Jacques Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_mr06",
+     "n": "Mathurin René Le Coedic"
+    },
+    {
+     "id": "lecoe_vm08",
+     "n": "Vincente Marie Le Coedic"
+    },
+    {
+     "id": "lecoe_yv10",
+     "n": "Yves Marie Le Coedic"
+    }
+   ],
+   "unc": "Née le 21 octobre 1798 selon un index, le 22 selon un arbre en ligne : acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Joseph Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Joseph Pensivy, cultivateur, né à Mûr-de-Bretagne le 10 avril 1770, fils d'Hervé Pensivy et de Julienne Hervo. Marié deux fois : à Mûr le 29 novembre 1804 avec Louise Audren (1776-1817), puis à Saint-Mayeux le 30 mai 1818 avec Marie Rose Le Coedic, née vers 1798.",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1818-05-30"
+    },
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    },
+    {
+     "k": "verifier",
+     "t": "Peut-être la Marie Rose Le Coedic née à Saint-Mayeux le 22 octobre 1798, fille de Jacques Le Coedic (1750-1812) et de Marie Rose Minguy (morte en 1821). Le lieu et l'année vont bien, mais cet arbre ne donne pas son mari : l'acte de mariage du 30 mai 1818 (Saint-Mayeux) doit confirmer.",
+     "s": "Geneanet, arbre d'Alain Le Couédic (alchrist22), fiche de Marie Rose Le Coedic ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/alchrist22?lang=fr&n=le+coedic&p=marie+rose",
+     "conf": 45,
+     "d": "1798-10-22"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Pensivy, fils d'Hervé et de Julienne Hervo, et de Marie Rose Le Coedic, fille de Jacques Le Coedic et de Marie Rose Menguy, à Saint-Mayeux, le 30 mai 1818. C'est la preuve qui manquait sur les parents de Marie Rose.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1818-05-30"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Jacques Le Coedic, fils de Mathieu et d'Élisabeth Devalan, et de Marie Rose Menguy, fille de Joseph et d'Yvonne Auffret, à Saint-Mayeux, le 30 janvier 1792. Enfants : un enfant sans prénom (décembre 1792), Mathurin Joseph (25 octobre 1796), Marie Rose (21 octobre 1798), Jean Marie (24 octobre 1800), Jacques Marie (20 janvier 1803), Mathurin René (12 janvier 1806), Vincente Marie (19 juin 1808) et Yves Marie (16 décembre 1810 - 9 janvier 1811). Jacques meurt le 10 décembre 1812.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Saint-Mayeux ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 85,
+     "d": "1792-01-30"
+    }
+   ]
+  },
+  "bon_sib0": {
+   "n": "Jules Marie Boncors",
+   "b": "12 mai 1865, Rostrenen",
+   "d": "",
+   "note": "",
+   "sp": "Marie Françoise Le Moullec (22 août 1904, Rostrenen)",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "boncors_ma",
+     "n": "Marie Angèle Françoise Boncors"
+    },
+    {
+     "id": "bon_sib1",
+     "n": "Françoise Marie Catherine Boncors"
+    },
+    {
+     "id": "bon_sib2",
+     "n": "Jenny Marie Boncors"
+    },
+    {
+     "id": "bon_sib3",
+     "n": "Marie Julia Boncors"
+    },
+    {
+     "id": "bon_sib4",
+     "n": "Yves Marie Jean Léon Boncors"
+    },
+    {
+     "id": "bon_sib5",
+     "n": "Louise Félicie Marie Marguerite Boncors"
+    },
+    {
+     "id": "bon_sib6",
+     "n": "Camille Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_sib7",
+     "n": "Anna Julie Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Marie Boncors et de Marie Françoise Saladin à Rostrenen, le 7 novembre 1860. Enfants : une fille mort-née (22 décembre 1861), Marie Angèle Françoise (25 février 1863), Jules Marie (12 mai 1865), Françoise Marie Catherine (25 novembre 1867), Jenny Marie (27 février 1870), Marie Julia (16 juillet 1872), Yves Marie Jean Léon (10 juin 1875), Louise Félicie (28 octobre 1877), Camille (16 février 1879) et Anna Julie (10 janvier 1882). Auguste meurt le 2 mai 1904, Marie Françoise le 28 janvier 1896.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-11-07"
+    }
+   ]
+  },
+  "boncors_al": {
+   "n": "Augustin Louis Boncors",
+   "b": "27 août 1761, Rostrenen",
+   "d": "23 novembre 1804, Rostrenen",
+   "note": "",
+   "sp": "Marie Jeanne Le Roux (12 octobre 1785, Rostrenen)",
+   "spl": [
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    },
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "ch": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_al_half",
+     "n": "Julien René Boncors"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    }
+   ]
+  },
+  "sal_mm49": {
+   "n": "Marie Marguerite Saladin",
+   "b": "",
+   "d": "2 février 1849, Rostrenen",
+   "note": "Sœur de Marie Françoise Saladin, sans doute morte enfant.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_saladin0",
+     "n": "Pierre Jean Saladin"
+    },
+    {
+     "id": "fv_hervault0",
+     "n": "Marie Françoise Hervault"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "sal_mf39",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "saladin_mf",
+     "n": "Marie Françoise Saladin"
+    },
+    {
+     "id": "sal_mr42",
+     "n": "Marie Rose Yvonne Saladin"
+    },
+    {
+     "id": "sal_ma46",
+     "n": "Marie Augustine Saladin"
+    },
+    {
+     "id": "sal_an48",
+     "n": "Ange Marie Saladin"
+    },
+    {
+     "id": "sal_lr",
+     "n": "Louise Reine Saladin"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants de Pierre Jean Saladin et de Marie Françoise Hervo, d'après les décès et mariages de Rostrenen : une première Marie Françoise (morte le 6 avril 1839), Marie Rose Yvonne (morte le 29 septembre 1842), Marie Augustine (morte le 25 novembre 1846), Ange Marie (mort le 28 février 1848), Marie Marguerite (morte le 2 février 1849), Louise Reine (mariée le 14 juillet 1868 avec Urbain Marie Duvalet), et quatre enfants sans prénom entre 1841 et 1851.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1840-03-02"
+    }
+   ]
+  },
+  "boncors_jf": {
+   "n": "Jean François Boncors",
+   "b": "1730, Pontivy",
+   "d": "",
+   "note": "",
+   "sp": "Geneviève Tual (5 février 1755), Ursule Yvonne Rolland (1774), puis Louise Geffroy (1776)",
+   "spl": [
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Martin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Marie Riou"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "bon_al_half",
+     "n": "Julien René Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "Ses parents sont à vérifier : un arbre les appelle Martin Boncors et Marie Riou, l'index du mariage de 1755 Marin Boncors et Françoise Floho.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    }
+   ]
+  }
+ }
+}
