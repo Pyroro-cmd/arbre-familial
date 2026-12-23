@@ -405,7 +405,9 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   Une folie liée à la naissance de Marie (1877) devient peu probable. Chercher son entrée dans les registres de 1882-1883.
   Lu sans la trouver : 1881, rue Saint-Jacques (vues 104-130) et rue d'Albanie côté Notre-Dame (vues 70-93) ; 1876 (6 M 253,
   canton sud, ark a1d380d9495959138221b57e32e21e9b), rue Saint-Jacques, vues 275-279 (n° 10 compris).
-  Reste : 1876, fin de la rue Saint-Jacques (280-300) et rue d'Albanie (vues 392-420) ; 1886 (veuf et ses parents ?). 1872 n'est pas
+  **1876 trouvé le 23 décembre 2026, vue 280, ménage 55, rue Saint-Jacques** : lui 43 ans, employé des postes ; elle 29 ans,
+  marchande de fruits ; Joseph Henri 5 ans ; une domestique, Marie Louise Lecoq, 20 ans. Donc employé des postes dès 1876 (et non
+  seulement en 1888) : l'idée d'un « déclin social » continu ne tient plus. 1886 : pas en ligne. 1872 n'est pas
   dans les résultats des AD76. Le lien avenio.lehavre.fr répond « 403 ».
   Méthode : manifeste `/ark:/50278/<id>/manifest`, puis montage de bandes IIIF : marge gauche `pct:11,14,10,80` pour les rues,
   `pct:22,13,33,82` pour les noms, 6 vues par écran.
@@ -477,13 +479,16 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    Chaumont. **Verzy lu le 23 décembre 2026 : elle n'y est pas** (table 1893-1902, 125 M 157, vue 16), mais on y trouve **une sœur
    d'Angélique, Marie Caroline Dodet** (Paris 17 avril 1850 - Verzy 20 mars 1900, acte n° 16, 2 E 726/18, vues 321-322), veuve de
    Léon Lucien Sédille, arpenteur-géomètre (Paris 25 décembre 1844 - Verzy 23 décembre 1897, acte n° 37, vue 298) ; enfants : Lucien
-   Alphonse Sédille et Mme Louis Malarme (aucun mariage Sédille ou Malarme à Verzy en 1893-1902). Fiche `dodet_mc` créée. Reste : décès de la
-   mère à Chaumont (plusieurs communes de ce nom), mariage Sédille-Dodet (vers 1865-1871, Paris ?), descendance Sédille et Malarme
+   Alphonse Sédille et Mme Louis Malarme (aucun mariage Sédille ou Malarme à Verzy en 1893-1902). Fiche `dodet_mc` créée. **Mère trouvée à
+   Chaumont (Haute-Marne)** : 6 janvier 1895, chez son gendre Sédille, architecte, 1 rue Bouchardon (acte n° 3, E dépôt 11545, vue 3 ;
+   visionneuse `?img=<fichier>.jpg`). Reste : mariage de Mme Malarme (Chaumont ?), mariage Sédille-Dodet (vers 1865-1871, Paris ?), descendance Sédille et Malarme
    (papiers de famille ?). Archives de la Marne : conditions acceptées par Nils, images à ne pas diffuser (lien seulement) ; liste des
    vues par `/iiif/ark:/86869/<ark>/manifest.json`, image `/images/<uuid>.jpg`, lien direct `/ark:/86869/<ark>/<uuid>`.
    Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
    tables ; image directe `/_recherche-images/show/<a>/image/<b>/<n>/full/full/0/default.jpg` (n commence à 0).
-6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888).
+6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888 ; surtout 1870-1876, quand il
+   passe des huîtres à la poste), et sa médaille de sauvetage de 1876 : à chercher sur Gallica (*Archives commerciales de la France*,
+   *Annales du sauvetage maritime*, *Journal officiel*). Gallica demande un contrôle « humain » : fait par Nils lui-même.
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
 8. Recensement de 1886 : **pas en ligne pour Le Havre** aux AD76 (entre 1882 et 1891, seul 1891 est proposé ; vu le 23 décembre 2026).
 
