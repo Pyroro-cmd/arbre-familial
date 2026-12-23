@@ -6,9 +6,9 @@ import { filDe, auDessus, years } from '@/lib/model';
 import Rond from './Rond';
 
 // En liste (à gauche de la roue sur grand écran, et dans la fiche) ou en ligne (téléphone).
-export default function Fil({ model, id, center, ligne = false, onOpen, onHome }) {
+export default function Fil({ model, id, cle = null, center, ligne = false, onOpen, onHome }) {
   const ref = useRef(null);
-  const fil = useMemo(() => (id ? filDe(model, id) : []), [model, id]);
+  const fil = useMemo(() => (id ? filDe(model, id, cle) : []), [model, id, cle]);
   const haut = useMemo(() => (id && !ligne ? auDessus(model, id) : null), [model, id, ligne]);
   // la fin du fil (la personne choisie) reste visible
   useEffect(() => {

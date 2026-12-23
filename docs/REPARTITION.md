@@ -37,6 +37,9 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D7 | Photos de profil : ronds sur la roue, plus de portraits affichés | 22 personnes avec portrait avant, 61 après | fait (23 décembre) |
 | D8 | Portraits : tableaux, dessins, gravures et bustes, pas seulement des photos | 63 personnes avec portrait (61 avant) ; tableaux, dessins et bustes acceptés | fait (23 décembre) |
 | D9 | Relire tout le site comme un membre de la famille qui l'ouvre pour la première fois : corriger ce qui n'est pas clair (écrans et textes de l'interface, pas le contenu des fiches) | une trentaine de textes et d'écrans clarifiés, propositions P1 à P8 | fait (23 décembre) |
+| D10 | La roue s'ouvre complète, avec toutes les générations | 20 générations visibles à l'ouverture | fait (23 décembre) |
+| D11 | Zoom et branches clairs : zoomer remonte une branche, noms toujours écrits, « parents de … », « Vous êtes ici », branches en cartes | 3 017 personnes sur 3 017 avec leur nom écrit | fait (23 décembre) |
+| D12 | Fiche en ordre chronologique et ligne « métier / mandat » en haut (demande de Nils, voir plus bas) | une seule liste, triée sur `d` | à faire |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;

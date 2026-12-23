@@ -1,10 +1,10 @@
 'use client';
 // Imprimer la roue d'une personne (ou celle de Carole et Olivier) : une page A4 ou A3 en largeur, avec un titre,
-// à imprimer, à enregistrer en PDF ou en image. La roue est dessinée par Wheel.js, à la finesse de l'impression,
+// à imprimer, à enregistrer en PDF ou en image. La roue est dessinée par Roue.js, à la finesse de l'impression,
 // dans un cadre hors de l'écran, puis posée sur la page.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import Wheel, { PERE, MERE } from './Wheel';
+import Roue, { PERE, MERE, deQui } from './Roue';
 import { auDessus, relation, years, capital } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
@@ -13,7 +13,6 @@ import { jourEcrit } from '@/lib/cejour';
 // rayon de la roue en pixels (le texte fait toujours 13 pixels : plus le rayon est grand, plus on lit de générations) ;
 // finesse : points par pixel, environ 300 points par pouce sans dépasser ce qu'un téléphone sait dessiner
 const FORMATS = { A4: { R: 470, finesse: 2.4 }, A3: { R: 715, finesse: 2 } };
-const de = (n) => (/^[aeiouyéèêàâîôûAEIOUYÉÈ]/.test(n) ? "d'" : 'de ') + n;
 
 function lignes(ctx, texte, large) {
   const out = [''];
@@ -25,17 +24,17 @@ function lignes(ctx, texte, large) {
   return out;
 }
 
-export default function Imprimer({ model, root, direct, colorMode, fontFamily, onClose }) {
+export default function Imprimer({ model, root, cle, direct, colorMode, photos, fontFamily, onClose }) {
   const P = model.P;
   const [format, setFormat] = useState('A4');
-  const [gens, setGens] = useState('all');
+  const [bord, setBord] = useState(true); // avec les générations lointaines, en bordure
   const [fratries, setFratries] = useState(!direct);
-  const [titre, setTitre] = useState(root ? `La roue ${de(shortName(P, root))}` : "L'arbre de Carole et Olivier");
+  const [titre, setTitre] = useState(root ? `Les ancêtres ${deQui(shortName(P, root))}` : "L'arbre de Carole et Olivier");
   const [image, setImage] = useState(null); // adresse de la page dessinée
   const [etat, setEtat] = useState('Dessin de la page…');
   const wheel = useRef(null);
   const { R, finesse } = FORMATS[format];
-  const geo = useMemo(() => model.geoFor({ gens, direct: !fratries, avail: R, rond: 30, root }), [model, gens, fratries, R, root]);
+  const geo = useMemo(() => model.roueDe({ bord, fratries, avail: R, rond: photos ? 30 : 0, root }), [model, bord, fratries, R, root, photos]);
   const D = 2 * (Math.max(R, geo.R) + 6);
 
   useEffect(() => {
@@ -88,7 +87,7 @@ export default function Imprimer({ model, root, direct, colorMode, fontFamily, o
           const { n, gens: g } = auDessus(model, root);
           if (n) ecrire(`${n} ancêtre${n > 1 ? 's' : ''} connu${n > 1 ? 's' : ''}, sur ${g} génération${g > 1 ? 's' : ''}.`, 17, { apres: 14 });
         } else ecrire(`${Object.keys(P).length.toLocaleString('fr-FR')} personnes connues dans la famille.`, 17, { apres: 14 });
-        ecrire("Chaque cercle remonte d'une génération : les parents, puis les grands-parents, et ainsi de suite.", 16, { couleur: '#4A566B', apres: 16 });
+        ecrire("Au-dessus de chaque personne : ses deux parents. Chaque cercle remonte d'une génération.", 16, { couleur: '#4A566B', apres: 16 });
         for (const [mot, couleur] of [['bord bleu : un père', PERE], ['bord rose : une mère', MERE]]) {
           ctx.fillStyle = couleur;
           ctx.fillRect(marge * 1.4, y + 8 * u, 26 * u, 5 * u);
@@ -126,7 +125,7 @@ export default function Imprimer({ model, root, direct, colorMode, fontFamily, o
             <div className="seg">{['A4', 'A3'].map((k) => <button key={k} className={format === k ? 'on' : ''} onClick={() => setFormat(k)}>{k}</button>)}</div>
           </div>
           <div className="tool"><span>Générations</span>
-            <div className="seg">{[['all', 'Toutes'], ['auto', 'Les noms lisibles']].map(([k, t]) => <button key={k} className={gens === k ? 'on' : ''} onClick={() => setGens(k)}>{t}</button>)}</div>
+            <div className="seg">{[[true, 'Toutes'], [false, 'Les noms lisibles']].map(([k, t]) => <button key={t} className={bord === k ? 'on' : ''} onClick={() => setBord(k)}>{t}</button>)}</div>
           </div>
           <label className="check"><input type="checkbox" checked={fratries} onChange={(e) => setFratries(e.target.checked)} />Frères et sœurs</label>
         </div>
@@ -137,7 +136,7 @@ export default function Imprimer({ model, root, direct, colorMode, fontFamily, o
         </div>
       </div>
       <div className="impression-atelier" style={{ width: D, height: D }} aria-hidden="true">
-        <Wheel ref={wheel} model={model} data={geo} side="both" colorMode={colorMode} selected={null} onSelect={() => {}} fontFamily={fontFamily} finesse={finesse} />
+        <Roue ref={wheel} model={model} geo={geo} geoDe={() => geo} cle={cle} colorMode={colorMode} photos={photos} selected={null} onSelect={() => {}} onRoot={() => {}} fontFamily={fontFamily} finesse={finesse} />
       </div>
       {image && createPortal(<><style>{`@page { size: ${format} landscape; margin: 0; }`}</style><img className="impression-page" src={image} alt="" /></>, document.body)}
     </div>

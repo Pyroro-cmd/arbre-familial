@@ -1,8 +1,9 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import Wheel from './Wheel';
-import Tree from './Tree';
+import Roue, { deQui } from './Roue';
+import Branches from './Branches';
+import Repere from './Repere';
 import Crown from './Crown';
 import Fiche from './Fiche';
 import Lignees from './Lignees';
@@ -14,7 +15,8 @@ import Portraits from './Portraits';
 import CeJour from './CeJour';
 import Imprimer from './Imprimer';
 import { buildModel, searchPeople, years, pathToRoot, relation } from '@/lib/model';
-import { shortName } from '@/lib/names';
+import { shortName, firstName } from '@/lib/names';
+import { suivre, cleDe, parentsDe } from '@/lib/roue';
 import Rond from './Rond';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
 
@@ -62,20 +64,25 @@ function readHash() {
   return Object.fromEntries(new URLSearchParams(window.location.hash.slice(1)));
 }
 
+const roueOuverte = (view, shape) => view === 'roue' && shape === 'cercle';
+
 export default function App() {
   const [raw, setRaw] = useState(null);
   const [err, setErr] = useState(null);
   const [view, setView] = useState('roue');
   const [selected, setSelected] = useState(null);
-  const [wheelGens, setWheelGens] = useState('all'); // générations de la roue : 'all' (toutes, au départ) | 5 | 4 | 'auto' (autant que l'écran en écrit en grand)
-  const [root, setRoot] = useState(null); // roue d'une seule personne (null = Carole et Olivier)
+  // Où l'on est dans l'arbre, pour la roue et les branches : root = la personne de départ (null = Carole et Olivier) ;
+  // cle = le chemin jusqu'à elle (« cpm » : Carole, son père, la mère de celui-ci ; '' au départ ; null si elle n'est pas
+  // un ancêtre direct). Voir lib/roue.js.
+  const [lieu, setLieu] = useState({ root: null, cle: '' });
+  const { root, cle } = lieu;
+  const [selCle, setSelCle] = useState(null); // chemin complet de la case choisie, quand la personne en a plusieurs
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [treeGens, setTreeGens] = useState('all'); // 3 | 5 | 'all'
   const [direct, setDirect] = useState(true); // roue sans les frères et sœurs (au départ : parents directs seulement)
   const [stage, setStage] = useState(null); // taille de la zone de la roue
   const [photos, setPhotos] = useState(true); // ronds de profil sur la roue
   const [mini, setMini] = useState(true); // téléphone : carte courte au toucher, fiche entière sur demande
-  const [side, setSide] = useState('both');
   const [colorMode, setColorMode] = useState('lignees');
   const [q, setQ] = useState('');
   const [qOpen, setQOpen] = useState(false);
@@ -86,7 +93,6 @@ export default function App() {
   const [oldFont, setOldFont] = useState('serif');
   const [look, setLook] = useState('moderne'); // apparence de l'arbre : moderne | ancien
   const [showKey, setShowKey] = useState(false); // familles alliées masquées par défaut
-  const [treeBranch, setTreeBranch] = useState('vanhille'); // forme Arbre : une branche à la fois (null = tout l'arbre)
   const [tools, setTools] = useState(false); // réglages repliés au départ
   const [impression, setImpression] = useState(null); // page à imprimer : { root } (null = Carole et Olivier)
   const wheelRef = useRef(null);
@@ -106,11 +112,16 @@ export default function App() {
     const h = readHash();
     if (h.v && CONNUES.includes(h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
-    if (h.r) { setRoot(h.r); lastRoot.current = h.r; }
+    if (h.r) { setLieu({ root: h.r, cle: undefined }); lastRoot.current = h.r; } // le chemin est cherché une fois l'arbre chargé
     if (h.f === 'ancien') { setShape('arbre'); setLook('ancien'); }
-    if (h.f === 'arbre') { setShape('arbre'); if (h.b !== undefined) setTreeBranch(BRANCH_ORDER.includes(h.b) ? h.b : null); }
+    if (h.f === 'arbre') { setShape('arbre'); if (GP_OF[h.b]) { setLieu({ root: GP_OF[h.b], cle: undefined }); lastRoot.current = GP_OF[h.b]; } }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
+  // une adresse avec une personne : son chemin, ou le départ si elle est inconnue ou sans parents connus
+  useEffect(() => {
+    if (!model || cle !== undefined) return;
+    setLieu(model.P[root] && parentsDe(model.P, root).some(Boolean) ? { root, cle: cleDe(model.P, root) } : { root: null, cle: '' });
+  }, [model, root, cle]);
   // taille de la zone de la roue, suivie en continu (rotation du téléphone, fenêtre redimensionnée)
   const ro = useRef(null);
   const stageRef = useCallback((el) => {
@@ -128,21 +139,20 @@ export default function App() {
     const h = new URLSearchParams();
     if (view !== 'roue') h.set('v', view);
     if (view === 'roue' && shape === 'arbre') h.set('f', look === 'ancien' ? 'ancien' : 'arbre');
-    if (view === 'roue' && shape === 'arbre' && look !== 'ancien') h.set('b', treeBranch || 'tout');
-    if (view === 'roue' && shape === 'cercle' && root) h.set('r', root);
+    if (view === 'roue' && !(shape === 'arbre' && look === 'ancien') && root) h.set('r', root);
     if (selected) h.set('p', selected);
     const s = h.toString();
     const url = s ? '#' + s : window.location.pathname;
     // changer de roue ajoute une étape : le bouton « retour » du navigateur revient à la roue d'avant
-    if (root !== lastRoot.current) window.history.pushState(null, '', url);
-    else window.history.replaceState(null, '', url);
+    if (root !== lastRoot.current) window.history.pushState({ cle }, '', url);
+    else window.history.replaceState({ cle }, '', url);
     lastRoot.current = root;
-  }, [view, selected, shape, look, treeBranch, root]);
+  }, [view, selected, shape, look, root, cle]);
   useEffect(() => {
-    const back = () => {
+    const back = (e) => {
       const h = readHash();
       lastRoot.current = h.r || null;
-      setRoot(h.r || null);
+      setLieu({ root: h.r || null, cle: h.r ? (e.state ? e.state.cle : undefined) : '' });
       setSelected(h.p || null);
       setView(h.v && CONNUES.includes(h.v) ? h.v : 'roue');
     };
@@ -151,45 +161,70 @@ export default function App() {
   }, []);
 
   // roue affichée
-  const all = wheelGens === 'all';
   const phone = !!stage && stage.w < 760;
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
   const bars = phone ? { top: 108, bottom: 64 } : strip ? { top: 116, bottom: 0 } : { top: 0, bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   const avail = stage ? Math.max(150, Math.floor((Math.min(stage.w, stage.h - bars.top - bars.bottom) / 2 - 3) / 3) * 3) : 340;
   const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
-  const opts = useMemo(() => ({ gens: wheelGens, direct, avail, rond }), [wheelGens, direct, avail, rond]);
-  const geo = useMemo(() => (model ? model.geoFor({ ...opts, root }) : null), [model, root, opts]);
-  const hasIn = (g, id) => id === g.root || (!g.root && (id === 'carole' || id === 'olivier')) || g.w.some((w) => w[0] === id);
-
-  // Montrer une personne sur la roue : dans la roue ouverte si elle y est, sinon dans celle de
-  // Carole et Olivier, sinon dans la roue d'un de ses descendants (2 générations plus bas, pour la
-  // voir avec ses enfants et ses parents). Renvoie faux si elle n'est sur aucune roue.
-  const locate = useCallback((id) => {
-    if (!model || !model.P[id]) return false;
-    if (hasIn(model.geoFor({ ...opts, root }), id)) return true;
-    setSide('both');
-    const path = pathToRoot(model, id) || [];
-    // d'abord sans changer le réglage ; un frère ou une sœur demande d'afficher les fratries
-    for (const d of direct ? [true, false] : [false]) {
-      const o = { ...opts, direct: d };
-      if (hasIn(model.geoFor(o), id)) { setDirect(d); setRoot(null); return true; }
-      for (const k of [2, 3, 1, 4]) {
-        if (path[k] && hasIn(model.geoFor({ ...o, root: path[k] }), id)) { setDirect(d); setRoot(path[k]); return true; }
-      }
+  const opts = useMemo(() => ({ fratries: !direct, avail, rond }), [direct, avail, rond]);
+  const geo = useMemo(() => (model ? model.roueDe({ ...opts, root }) : null), [model, root, opts]);
+  const geoDe = useCallback((id) => model.roueDe({ ...opts, root: id }), [model, opts]);
+  // d'où l'on vient : une génération plus bas
+  const dessous = useMemo(() => {
+    if (!model || !root) return null;
+    if (cle) {
+      const k = cle.slice(0, -1), ids = suivre(model.P, k);
+      return { id: k ? ids[ids.length - 1] : null, cle: k, key: k ? cle.slice(-1) : cle };
     }
+    // quelqu'un de la famille, hors de la lignée directe : l'ancêtre le plus proche sur son fil
+    const p = (pathToRoot(model, root) || []).slice(1).find((x) => cleDe(model.P, x));
+    return p && p !== 'carole' && p !== 'olivier' ? { id: p, cle: cleDe(model.P, p), key: '?' } : { id: null, cle: '', key: '?' };
+  }, [model, root, cle]);
+
+  // Montrer une personne : dans la roue ouverte si son nom y est écrit, sinon dans celle de Carole et Olivier, sinon
+  // dans celle d'un de ses descendants (deux générations plus bas, pour la voir avec ses enfants et ses parents).
+  // abs : son chemin exact, s'il est connu. Renvoie faux si elle n'est sur aucune roue.
+  const locate = useCallback((id, abs = null) => {
+    if (!model || !model.P[id]) return false;
+    const P = model.P, lu = (r, d, k) => { const g = model.roueDe({ ...opts, fratries: !d, root: r }); return k == null ? g.lus.has(id) : g.cases.some((c) => c.lu && c.id === id && c.key === k); };
+    const aller = (r, c, d) => { setDirect(d); if (r !== root || c !== cle) setLieu({ root: r, cle: c }); };
+    if (abs == null ? lu(root, direct) : cle != null && abs.startsWith(cle) && lu(root, direct, abs.slice(cle.length))) return true;
+    const k = abs || cleDe(P, id);
+    if (k) {
+      setSelCle(k);
+      if (lu(null, direct, k)) { aller(null, '', direct); return true; }
+      for (const n of [2, 1, 3]) {
+        const c = k.slice(0, -n), ids = suivre(P, c);
+        if (c && lu(ids[ids.length - 1], direct, k.slice(c.length))) { aller(ids[ids.length - 1], c, direct); return true; }
+      }
+      if (parentsDe(P, id).some(Boolean)) { aller(id, k, direct); return true; }
+      return false;
+    }
+    // un frère ou une sœur : il faut afficher les fratries
+    const path = pathToRoot(model, id) || [];
+    if (lu(null, false)) { aller(null, '', false); return true; }
+    for (const n of [3, 2, 4]) if (path[n] && cleDe(P, path[n]) && lu(path[n], false)) { aller(path[n], cleDe(P, path[n]), false); return true; }
+    if (parentsDe(P, id).some(Boolean)) { aller(id, null, direct); return true; }
     return false;
-  }, [model, root, opts, direct]);
+  }, [model, root, cle, opts, direct]);
 
   // ouvrir la roue d'une personne (elle passe au centre)
-  const openWheel = useCallback((id) => {
-    if (!model || !model.P[id] || !(model.P[id].par || []).some((x) => model.P[x.id])) return;
+  // id nul : Carole et Olivier. c : son chemin exact, s'il est connu (sinon le plus court)
+  const allerChez = useCallback((id, c) => {
+    if (!model) return;
+    const P = model.P;
+    if (id && !(P[id] && parentsDe(P, id).some(Boolean))) return;
     setSelected(null);
-    setSide('both');
-    setShape('cercle');
-    setView('roue');
-    setRoot(id);
+    setSelCle(null);
+    setLieu(id ? { root: id, cle: c === undefined ? cleDe(P, id) : c } : { root: null, cle: '' });
   }, [model]);
+  const openWheel = useCallback((id, c) => {
+    if (!model || !model.P[id] || !parentsDe(model.P, id).some(Boolean)) return;
+    if (view !== 'roue' || (shape === 'arbre' && look === 'ancien')) setShape('cercle');
+    setView('roue');
+    allerChez(id, c);
+  }, [model, view, shape, look, allerChez]);
 
   // centrer une personne dans la roue après changement de vue
   useEffect(() => {
@@ -197,35 +232,29 @@ export default function App() {
     const id = pendingFocus.current;
     const t = setTimeout(() => {
       if (!wheelRef.current) return;
-      if (wheelRef.current.focus(id)) pendingFocus.current = null;
-      else if (shape === 'cercle' && (wheelRef.current.has(id) || !locate(id))) pendingFocus.current = null;
+      if (shape === 'cercle' && !wheelRef.current.has(id)) { if (!locate(id)) pendingFocus.current = null; return; }
+      wheelRef.current.focus(id);
+      pendingFocus.current = null;
     }, 120);
     return () => clearTimeout(t);
   });
 
   const inWheel = useCallback((id) => {
     if (!model) return false;
-    return model.wheels.full.w.some((w) => w[0] === id) || id === 'carole' || id === 'olivier';
+    return !!cleDe(model.P, id) || (model.P[id].sib || []).some((x) => cleDe(model.P, x.id));
   }, [model]);
 
   const openPerson = useCallback((id, { focus = true } = {}) => {
     if (!model || !model.P[id]) return;
     setSelected(id);
     if (!focus) return;
-    if (view === 'roue' && shape === 'arbre') {
+    if (view !== 'roue') return;
+    if (shape === 'arbre' && look === 'ancien') {
       // personne au-delà des générations affichées : on affiche tout l'arbre
       if (wheelRef.current && wheelRef.current.has(id)) wheelRef.current.focus(id);
-      else if (model.wheels.full.w.some((w) => w[0] === id)) {
-        // personne hors de la branche affichée : on passe à sa branche, ou à tout l'arbre
-        const b = model.branchOf[id];
-        if (look !== 'ancien') setTreeBranch(BRANCH_ORDER.includes(b) ? b : null);
-        setTreeGens('all'); setSide('both'); pendingFocus.current = id;
-      }
-    } else if (view === 'roue') {
-      if (hasIn(model.geoFor({ ...opts, root }), id) && side === 'both') { if (wheelRef.current) wheelRef.current.focus(id); }
-      else if (locate(id)) { setSide('both'); pendingFocus.current = id; }
-    }
-  }, [model, view, shape, look, root, opts, side, locate]);
+      else if (model.wheels.full.w.some((w) => w[0] === id)) { setTreeGens('all'); pendingFocus.current = id; }
+    } else if (locate(id) && shape === 'cercle') pendingFocus.current = id;
+  }, [model, view, shape, look, locate]);
   // téléphone : la façon de regarder choisie reste visible dans la barre, qui défile
   useEffect(() => {
     const b = sousRef.current, on = b && b.querySelector('.on');
@@ -253,14 +282,34 @@ export default function App() {
 
   const P = model.P;
   const center = root && P[root] ? root : null; // personne au centre de la roue
+  const cartesBr = view === 'roue' && shape === 'arbre' && look !== 'ancien'; // Branches
   const roue = view === 'roue' && shape === 'cercle';
   // téléphone : au toucher sur la roue, une carte courte en bas ; la fiche entière sur demande
   const carte = phone && roue && mini && selected && P[selected] ? P[selected] : null;
   const fiche = selected && P[selected] && !carte;
   const peutOuvrir = selected && P[selected] && center !== selected && (P[selected].par || []).some((x) => P[x.id]);
   const bas = !!stage && !phone && stage.h < 420; // téléphone couché : la roue à droite des commandes
-  const inset = { ...bars, left: strip ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: 172 } : {}) };
-  const suivre = (id) => { if ((P[id].par || []).some((x) => P[x.id]) && id !== center) openWheel(id); else openPerson(id); };
+  // fiche ouverte sur un écran étroit : elle montre le fil elle-même, le panneau de gauche lui laisse la place
+  const serre = !!fiche && !!stage && !phone && !strip && stage.w - 646 < 2 * avail;
+  const inset = { ...bars, left: strip || serre ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: 172 } : {}) };
+  // toucher un nom du fil : aller chez cette personne (le chemin suivi est gardé)
+  const surFil = (id) => {
+    const ids = cle ? suivre(P, selCle && selCle.startsWith(cle) ? selCle : cle) : [], i = ids.indexOf(id);
+    const c = i >= 0 ? (selCle && selCle.startsWith(cle) ? selCle : cle).slice(0, i + 1) : undefined;
+    if (id !== center && parentsDe(P, id).some(Boolean)) allerChez(id, c); else openPerson(id);
+  };
+  // case touchée sur la roue ; dans la bordure, on va là où son nom est écrit
+  const toucher = (id, key, lu) => {
+    setMini(true);
+    setSelected(id);
+    const abs = id && key != null && cle != null && !key.includes('/') ? cle + key : null;
+    setSelCle(abs);
+    if (id && !lu && locate(id, abs)) pendingFocus.current = id;
+  };
+  // cases d'une même personne, quand elle est l'ancêtre de plusieurs branches
+  const places = roueOuverte(view, shape) && selected && cleDe(P, selected) ? model.roueDe({ ...opts, fratries: false, root: null }).cases.filter((c) => c.id === selected && c.kind !== 1).map((c) => c.key) : [];
+  const filCle = selected ? (selCle && suivre(P, selCle).pop() === selected ? selCle : cle != null && geo.cases.find((c) => c.id === selected && c.lu && !c.key.includes('/')) ? cle + geo.cases.find((c) => c.id === selected && c.lu && !c.key.includes('/')).key : null) : cle || null;
+  const retour = () => { if (roue && wheelRef.current && wheelRef.current.descendre) { setSelected(null); wheelRef.current.descendre(); } else if (dessous) allerChez(dessous.id, dessous.cle); };
   // façon de regarder l'arbre : roue, branches, dessin, portraits, lignées, constellation
   const sous = view !== 'roue' ? view : shape === 'cercle' ? 'cercle' : look === 'ancien' ? 'ancien' : 'arbre';
   const allerA = (k) => {
@@ -269,10 +318,8 @@ export default function App() {
     setView('roue');
     setShape(k === 'cercle' ? 'cercle' : 'arbre');
     if (k !== 'cercle') setLook(k === 'ancien' ? 'ancien' : 'moderne');
-    if (k === 'arbre') setTreeBranch((b) => b || BRANCH_ORDER[0]);
     if (selected) pendingFocus.current = selected;
   };
-  const nextBranch = (d) => setTreeBranch(BRANCH_ORDER[(BRANCH_ORDER.indexOf(treeBranch) + d + BRANCH_ORDER.length) % BRANCH_ORDER.length]);
 
   return (
     <div className={'app view-' + view + (fiche ? ' has-fiche' : '') + (carte ? ' has-carte' : '')}>
@@ -333,104 +380,83 @@ export default function App() {
         )}
         {view === 'roue' && (
           <>
-            {shape === 'arbre' ? (
-              look === 'ancien' ? (
-                <Crown ref={wheelRef} model={model} gens={treeGens} selected={selected} onSelect={(id) => setSelected(id)} fontFamily={oldFont} />
-              ) : (
-                <Tree ref={wheelRef} model={model} gens={treeGens} side={side} branch={treeBranch ? GP_OF[treeBranch] : null} colorMode={colorMode} selected={selected}
-                  onSelect={(id) => setSelected(id)} fontFamily={font} />
-              )
-            ) : (
-              <Wheel ref={wheelRef} model={model} data={geo} side={side} colorMode={colorMode} selected={selected}
-                onSelect={(id) => { setMini(true); setSelected(id); }} onOpenWheel={openWheel} fontFamily={font} inset={inset} />
+            {shape === 'arbre' && look === 'ancien' && <Crown ref={wheelRef} model={model} gens={treeGens} selected={selected} onSelect={(id) => setSelected(id)} fontFamily={oldFont} />}
+            {cartesBr && stage && cle !== undefined && (
+              <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? 410 : 0}
+                place={{ top: phone ? 132 : 124, bottom: phone ? 72 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
+                selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} />
             )}
-            {shape === 'cercle' && strip && (
+            {shape === 'cercle' && cle !== undefined && (
+              <Roue ref={wheelRef} model={model} geo={geo} geoDe={geoDe} cle={cle} dessous={dessous} colorMode={colorMode} photos={photos}
+                selected={selected ? { id: selected, key: selCle && cle != null && selCle.startsWith(cle) ? selCle.slice(cle.length) : null } : null}
+                onSelect={toucher} onRoot={(id, c) => allerChez(id, c === null ? undefined : c)} fontFamily={font} inset={inset} />
+            )}
+            {((shape === 'cercle' && strip) || cartesBr) && (
               selected || center
-                ? <Fil model={model} id={selected || center} center={center} ligne onOpen={suivre} onHome={() => { setSelected(null); setRoot(null); }} />
-                : <p className="fil fil-ligne fil-aide">Chaque cercle remonte d'une génération.<br />Touchez une personne pour voir son lien.</p>
+                ? <Fil model={model} id={selected || center} cle={filCle} center={center} ligne onOpen={surFil} onHome={() => allerChez(null)} />
+                : <p className="fil fil-ligne fil-aide">{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>Touchez une personne, ou écartez deux doigts<br />dessus, pour remonter vers ses ancêtres.</>}</p>
             )}
-            {shape === 'cercle' && !strip && (
+            {shape === 'cercle' && !strip && !serre && (
               <aside className="fil-panneau">
-                <h2>{selected || center ? 'Le fil' : "L'arbre de Carole et Olivier"}</h2>
+                <h2>{selected ? 'Son lien' : center ? 'Vous êtes ici' : "L'arbre de Carole et Olivier"}</h2>
+                {center && dessous && <button className="fil-retour" onClick={retour}>‹ Revenir {dessous.id ? 'chez ' + firstName(P[dessous.id].n) : 'à Carole et Olivier'}</button>}
                 {selected || center
-                  ? <Fil model={model} id={selected || center} center={center} onOpen={suivre} onHome={center ? () => { setSelected(null); setRoot(null); } : null} />
+                  ? <Fil model={model} id={selected || center} cle={filCle} center={center} onOpen={surFil} />
                   : (
                     <>
-                      <p>Carole et Olivier sont au centre. Chaque cercle autour d'eux remonte d'une génération : leurs parents, leurs grands-parents, et ainsi de suite.</p>
-                      <p>Touchez une personne pour voir son lien avec eux. « Voir sa roue » remonte encore plus loin.</p>
+                      <p>Carole et Olivier sont au centre. Au-dessus de chaque personne : ses deux parents.</p>
+                      <p><strong>Zoomez sur quelqu'un</strong> (molette ou double clic) : il passe au centre, avec tous ses ancêtres autour.</p>
+                      <p>La bordure en couleur, ce sont les générations plus anciennes.</p>
                     </>
                   )}
+                {center && cle && stage && stage.h > 560 && <Repere model={model} cle={cle} onHome={() => allerChez(null)} />}
                 <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span></p>
                 {!selected && !center && <CeJour model={model} onOpen={(id) => openPerson(id)} court />}
               </aside>
-            )}
-            {shape === 'arbre' && look !== 'ancien' && (
-              <div className="chemin">
-                {treeBranch ? (
-                  <>
-                    <button className="bp-arrow" onClick={() => nextBranch(-1)} aria-label="Branche précédente">‹</button>
-                    <strong title={BRANCHES[treeBranch].qui}><b style={{ background: BRANCHES[treeBranch].c }} />{BRANCHES[treeBranch].nom} <small>{BRANCH_ORDER.indexOf(treeBranch) + 1}/{BRANCH_ORDER.length}</small></strong>
-                    <button className="bp-arrow" onClick={() => nextBranch(1)} aria-label="Branche suivante">›</button>
-                    <button onClick={() => setTreeBranch(null)}>Tout l'arbre</button>
-                  </>
-                ) : <button onClick={() => setTreeBranch(BRANCH_ORDER[0])}>Une branche à la fois</button>}
-              </div>
             )}
             {shape === 'cercle' && (
               <button className="fratries" role="switch" aria-checked={!direct} onClick={() => fratries(direct)}>
                 <i />Frères et sœurs
               </button>
             )}
-            <div className={'wheel-tools' + (tools ? '' : ' closed')}>
+            {!cartesBr && <div className={'wheel-tools' + (tools ? '' : ' closed')}>
               <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools}>{tools ? 'Fermer les réglages' : 'Réglages'}</button>
               {tools && (<>
-              <div className="tool">
+              {shape === 'arbre' && <div className="tool">
                 <span>Générations</span>
-                {shape === 'arbre' ? (
-                  <div className="seg">
-                    {[[3, '3'], [5, '5'], ['all', 'Toutes']].map(([k, t]) => (
-                      <button key={k} className={treeGens === k ? 'on' : ''} onClick={() => setTreeGens(k)}>{t}</button>
-                    ))}
-                  </div>
-                ) : (
-                  <div className="seg">
-                    {[['all', 'Toutes'], [5, '5'], [4, '4'], ['auto', 'Proches']].map(([k, t]) => (
-                      <button key={k} className={wheelGens === k ? 'on' : ''} onClick={() => setWheelGens(k)}>{t}</button>
-                    ))}
-                  </div>
-                )}
-              </div>
-              {!(shape === 'arbre' && look !== 'ancien' && treeBranch) && !(shape === 'cercle' && (center || !all)) && <div className="tool">
-                <span>Côté</span>
                 <div className="seg">
-                  <button className={side === 'both' ? 'on' : ''} onClick={() => setSide('both')}>Les deux</button>
-                  <button className={side === 'c' ? 'on' : ''} onClick={() => setSide('c')}>Carole</button>
-                  <button className={side === 'o' ? 'on' : ''} onClick={() => setSide('o')}>Olivier</button>
+                  {[[3, '3'], [5, '5'], ['all', 'Toutes']].map(([k, t]) => (
+                    <button key={k} className={treeGens === k ? 'on' : ''} onClick={() => setTreeGens(k)}>{t}</button>
+                  ))}
                 </div>
               </div>}
-              <div className="tool">
+              {shape === 'cercle' && <div className="tool">
                 <span>Couleurs</span>
                 <div className="seg">
                   <button className={colorMode === 'lignees' ? 'on' : ''} onClick={() => setColorMode('lignees')} title="Une couleur par nom de famille">Par nom</button>
                   <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')} title="Une couleur par grand-parent de Carole ou d'Olivier">Par grand-parent</button>
                 </div>
-              </div>
+              </div>}
               {shape === 'cercle' && <label className="check">
                 <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
                 Photos sur la roue
               </label>}
               {shape === 'cercle' && phone && <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: center }); }}>Imprimer cette roue</button>}
-              {phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>}
+              {shape === 'cercle' && phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>}
               </>)}
-            </div>
+            </div>}
             <div className="zoom">
-              <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
-              <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
-              <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
-              {shape === 'arbre' && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>}
+              {shape === 'arbre' && look === 'ancien' && <>
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
+                <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
+                <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>
+              </>}
+              {(phone ? shape === 'cercle' || cartesBr : serre && roue) && center && dessous && <button className="z-text z-retour" onClick={retour}>‹ {dessous.id ? firstName(P[dessous.id].n) : 'Carole et Olivier'}</button>}
+              {!phone && center && shape === 'cercle' && <button className="z-text" onClick={() => allerChez(null)}>Revoir toute la famille</button>}
               {shape === 'cercle' && !phone && <button className="z-text" onClick={() => setImpression({ root: center })}>Imprimer</button>}
             </div>
-            <div className={'legend' + (showKey ? '' : ' closed')}>
+            {!cartesBr && <div className={'legend' + (showKey ? '' : ' closed')}>
               <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>
               {showKey && (
                 <>
@@ -457,14 +483,11 @@ export default function App() {
                   <p className="legend-key">
                     <span><i className="k-full" />ancêtre</span>
                     <span><i className="k-pale" />frère ou sœur</span>
-                    <span><i className="k-ref" />déjà dessiné ailleurs</span>
-                    {shape === 'arbre' && <span><i className="k-star" />à savoir</span>}
-                    {shape === 'cercle' && !all && <span><i className="k-more" />trait foncé au bord : la branche continue</span>}
                     {shape === 'cercle' ? <><span><i className="k-pere" />père</span><span><i className="k-mere" />mère</span></> : <span><i className="k-thread" />fil vers Carole ou Olivier</span>}
                   </p>
                 </>
               )}
-            </div>
+            </div>}
           </>
         )}
         {view === 'carte' && (
@@ -489,23 +512,23 @@ export default function App() {
           <p>{relation(model, selected).text}</p>
           {years(carte) && <p>{years(carte, true)}</p>}
           <div>
-            {peutOuvrir && <button className="plein" onClick={() => openWheel(selected)}>Voir sa roue</button>}
+            {peutOuvrir && <button className="plein" onClick={() => openWheel(selected, filCle || undefined)}>Voir ses ancêtres</button>}
             <button onClick={() => setMini(false)}>Voir sa fiche</button>
           </div>
         </div>
       )}
       {fiche && (
-        <Fiche avecFil={!roue || strip} model={model} id={selected} inWheel={inWheel(selected)}
-          others={view === 'roue' && shape === 'cercle' && wheelRef.current && wheelRef.current.count ? wheelRef.current.count(selected) : 0}
-          onOther={() => wheelRef.current && wheelRef.current.focusOther(selected)}
+        <Fiche avecFil={!roue || strip || serre} model={model} id={selected} inWheel={inWheel(selected)}
+          others={places.length}
+          onOther={() => { const i = places.indexOf(filCle), k = places[(i + 1) % places.length]; setSelCle(k); if (locate(selected, k)) pendingFocus.current = selected; }}
           onOpen={(id) => openPerson(id)}
-          onWheel={peutOuvrir || (P[selected].par || []).some((x) => P[x.id]) && !roue ? () => openWheel(selected) : null}
+          onWheel={peutOuvrir || ((P[selected].par || []).some((x) => P[x.id]) && !roue && !cartesBr) ? () => openWheel(selected, filCle || undefined) : null}
           onPrint={(P[selected].par || []).some((x) => P[x.id]) ? () => setImpression({ root: selected }) : null}
           onClose={() => { setSelected(null); setMini(true); }}
           onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setView('carte'); }}
           onNotice={(i) => { setNoticeReq(i); setView('recits'); }} />
       )}
-      {impression && <Imprimer model={model} root={impression.root} direct={direct} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
+      {impression && <Imprimer model={model} root={impression.root} cle={impression.root ? (impression.root === root ? cle : cleDe(P, impression.root)) : ''} direct={direct} photos={photos} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
     </div>
   );
 }

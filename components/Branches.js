@@ -1,0 +1,98 @@
+'use client';
+// Branches : les ancêtres d'une personne en cartes, toujours lisibles. La personne de départ à gauche (en bas sur
+// téléphone), puis ses parents, ses grands-parents… Au bout de chaque ligne, un bouton dit combien d'ancêtres on
+// connaît encore et mène plus loin. Le point de départ est le même que celui de la roue.
+import { useMemo } from 'react';
+import { years, auDessus } from '@/lib/model';
+import { shortName, firstName } from '@/lib/names';
+import { parentsDe } from '@/lib/roue';
+import Rond from './Rond';
+import { deQui } from './Roue';
+
+export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRetour }) {
+  const P = model.P;
+  const base = root ? [{ id: root, key: '' }] : [{ id: 'carole', key: 'c' }, { id: 'olivier', key: 'o' }];
+  const W = stage.w - place.left - place.right, Ht = stage.h - place.top - place.bottom, SUITE = phone ? 0 : 128; // place du bouton « ses ancêtres », au bout des lignes
+  // autant de générations que l'écran en montre avec des cartes lisibles
+  const gens = useMemo(() => {
+    let n = 1;
+    if (phone) while (n < 3 && base.length * 2 ** (n + 1) * 86 <= W && (n + 2) * 150 <= Ht) n++;
+    else while (n < 4 && base.length * 2 ** (n + 1) * 58 <= Ht && (n + 2) * 188 + SUITE <= W) n++;
+    return n;
+  }, [W, Ht, phone, base.length]);
+
+  const { cartes, liens } = useMemo(() => {
+    const out = [], traits = [];
+    let row = base.map((b, i) => ({ ...b, g: 0, i, n: base.length }));
+    for (let g = 0; g <= gens; g++) {
+      out.push(...row);
+      if (g === gens) break;
+      row = row.flatMap((c) => {
+        const ps = c.id ? parentsDe(P, c.id) : [];
+        if (!ps.some(Boolean)) return [];
+        return ps.map((id, k) => ({ id, key: c.key + 'pm'[k], g: g + 1, i: c.i * 2 + k, n: c.n * 2, role: k ? 'mere' : 'pere', enfant: c.id }));
+      });
+      row.forEach((c) => traits.push(c));
+    }
+    return { cartes: out, liens: traits };
+  }, [P, root, gens]); // eslint-disable-line
+
+  // place de chaque carte, en pixels
+  const cols = gens + 1;
+  const haut = Math.min(230, (Ht - 72) / gens); // téléphone : hauteur d'une génération
+  const pas = phone ? 0 : (W - SUITE) / cols;
+  const box = (c) => {
+    if (phone) {
+      const w = W / c.n, bas = 72, h = c.g ? Math.min(haut - 56, 150) : bas; // la personne de départ : une carte basse
+      return { left: place.left + c.i * w + 3, width: w - 6, top: c.g ? place.top + Ht - bas - c.g * haut + (haut - h) / 2 : place.top + Ht - bas, height: h };
+    }
+    const h = Ht / c.n, ch = Math.min(h - 8, 92);
+    return { left: place.left + c.g * pas, width: pas - 40, top: place.top + c.i * h + (h - ch) / 2, height: ch };
+  };
+  const trait = (c) => {
+    // de l'enfant vers son parent, en équerre
+    const a = box(c), e = box({ ...c, g: c.g - 1, i: Math.floor(c.i / 2), n: c.n / 2 });
+    if (phone) {
+      const x0 = e.left + e.width / 2, y0 = e.top, x1 = a.left + a.width / 2, y1 = a.top + a.height, m = (y0 + y1) / 2;
+      return `M${x0} ${y0}V${m}H${x1}V${y1}`;
+    }
+    const x0 = e.left + e.width, y0 = e.top + e.height / 2, x1 = a.left, y1 = a.top + a.height / 2, m = x0 + (x1 - x0) * 0.5;
+    return `M${x0} ${y0}H${m}V${y1}H${x1}`;
+  };
+  // la fiche ouverte à droite ne doit pas cacher la carte choisie : on décale un peu
+  const sel = cartes.find((c) => c.id && c.id === selected), bs = sel && box(sel);
+  const decale = fiche && bs ? Math.max(0, bs.left + bs.width + 24 - (stage.w - fiche)) : 0;
+  const aller = (c) => onRoot(c.id, cle == null ? null : cle + c.key);
+
+  return (
+    <div className={'branches' + (phone ? ' br-tel' : '')} style={decale ? { transform: `translateX(${-decale}px)` } : undefined}>
+      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}>‹ Revenir {dessous.id ? 'chez ' + firstName(P[dessous.id].n) : 'à Carole et Olivier'}</button>}
+      <svg width={stage.w} height={stage.h} aria-hidden="true">
+        {liens.map((c) => <path key={c.key} d={trait(c)} className={c.id ? 'tr-' + c.role : 'tr-vide'} />)}
+      </svg>
+      {cartes.map((c) => {
+        const b = box(c), bout = c.g === gens;
+        if (!c.id) return <div key={c.key} className="br-carte br-vide" style={b}>{c.role === 'pere' ? 'Père inconnu' : 'Mère inconnue'}</div>;
+        const p = P[c.id], sait = parentsDe(P, c.id).some(Boolean);
+        const n = bout && sait ? auDessus(model, c.id).n : 0;
+        const dates = (phone ? c.g > 0 : b.height >= 62) && years(p);
+        return (
+          <div key={c.key} className={'br-carte' + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
+            <button className="br-nom" onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
+              <Rond p={p} />
+              <span>
+                {c.role && <small>{c.role === 'pere' ? 'père' : 'mère'} {deQui(firstName(P[c.enfant].n))}</small>}
+                <strong>{shortName(P, c.id)}</strong>
+                {dates && <em>{dates}</em>}
+              </span>
+            </button>
+            {bout && (sait
+              ? <button className="br-suite" onClick={() => aller(c)} aria-label={`Voir les ancêtres ${deQui(p.n)}`}>{phone ? <><b>▲</b> suite</> : <>{n.toLocaleString('fr-FR')} ancêtre{n > 1 ? 's' : ''} <b>›</b></>}</button>
+              : !phone && <span className="br-fin">fin de la branche</span>)}
+            {!bout && !sait && !phone && <span className="br-fin">parents inconnus</span>}
+          </div>
+        );
+      })}
+    </div>
+  );
+}

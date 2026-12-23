@@ -5,14 +5,14 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 
 ## Ce que contient le site
 Quatre onglets : **Arbre** (Roue, Branches, Dessin, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
-- **Roue** : Carole et Olivier au centre et toutes les générations autour ; les plus proches sont écrites, les autres sont
-  de fins cercles qui s'ouvrent en zoomant (réglable : 5, 4 ou les plus proches). Sur un même cercle,
-  toutes les cases ont la même taille et le texte ne change jamais de taille. Bord bleu : un père ; bord rose : une mère ;
-  un trait relie chaque enfant à ses parents, et la case dit « mère de Gérard ». Toucher une personne montre son fil
-  complet jusqu'à Carole ou Olivier (à gauche de la roue, en haut sur téléphone, et dans la fiche) et efface le reste.
-  « Voir sa roue » (ou double clic) la met au centre avec ses propres ancêtres ; le bouton retour ramène en arrière.
-  Le bouton « Frères et sœurs » les affiche ou les enlève. Sur téléphone : roue entière, commandes en bas, carte courte
-  au toucher. La recherche ouvre la bonne roue ; couleurs par lignée ou par branche.
+- **Roue** : Carole et Olivier au centre, leurs ancêtres autour. Au-dessus de chaque personne, ses deux parents (bord bleu : le
+  père, bord rose : la mère), avec l'étiquette « parents de Gérard ». Les générations les plus proches sont écrites ; toutes les
+  autres forment la bordure en couleur. **Zoomer sur quelqu'un** (molette, deux doigts ou double toucher) le fait passer au
+  centre, avec ses ancêtres tout autour : la roue reste entière et les noms sont toujours écrits. Dézoomer redescend d'une
+  génération. « Vous êtes ici » montre le chemin depuis Carole ou Olivier et un repère de toute la famille. Toucher une
+  personne ouvre sa fiche ; toucher la bordure ou chercher un nom ouvre la bonne roue. Bouton « Frères et sœurs ».
+- **Branches** : les mêmes ancêtres en cartes, une génération par colonne ; au bout de chaque ligne, un bouton dit combien
+  d'ancêtres on connaît encore et y mène.
 - **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
   (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
@@ -29,7 +29,7 @@ Quatre onglets : **Arbre** (Roue, Branches, Dessin, Portraits, Lignées, Constel
 - **Souvenirs** : sur chaque fiche, écrire un souvenir, enregistrer sa voix ou importer un document (photo d'un papier, PDF,
   Word). Visible après validation sur `/photos/valider`.
 - **Implexes** : sur la roue, la fiche d'une personne présente plusieurs fois (ancêtre commun à plusieurs
-  branches, case « déjà présent(e) ») a un bouton « Voir l'autre occurrence » qui centre la roue sur son autre case.
+  branches) a un bouton « Voir l'autre occurrence » qui ouvre la roue où se trouve son autre case.
 - **Icône** : une miniature de la roue sert d'icône dans les favoris, raccourcis et sur l'écran
   d'accueil (`app/icon.png`, `app/apple-icon.png`, dessinées par `scripts/icone.py`).
 - **Signalements** : chaque fiche permet de proposer une correction (table `corrections` dans Supabase).
@@ -104,4 +104,4 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 
 ## Vue Arbre
 
-Barre de l'onglet Arbre : Roue, Branches (une branche à la fois au départ, montrée en entier : ancêtres d'un grand-parent, van Hille, Leman, Lepoutre, Certain, Rabourdin, Pennehouat, Auffret, avec les flèches ‹ › pour passer à la suivante, ou « Voir tout l'arbre » : Carole et Olivier en bas, ancêtres au-dessus ; 3, 5 ou toutes les générations) ou Dessin (arbre dessiné à l'encre sur parchemin, `components/Crown.js`). Dans « Branches », vue d'ensemble : toucher (ou cliquer) un nom de branche l'agrandit jusqu'à lire les noms ; un double toucher sur le fond zoome ; une aide le rappelle en bas de l'écran ; le cadrage tient compte du panneau des réglages ouvert. Mise en page dans `lib/treeLayout.js`, dessin dans `components/Tree.js`.
+Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, même point de départ que la roue), Dessin (arbre à l'encre sur parchemin, `components/Crown.js`, 3, 5 ou toutes les générations), Portraits, Lignées, Constellation.

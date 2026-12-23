@@ -83,8 +83,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   jolies).
 - Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **cases de même taille sur un
   même cercle** (ancêtres entre eux, frères et sœurs entre eux) ; **texte à taille fixe à l'écran**, noms 13 px, reste
-  11 px ; la roue s'adapte aux noms, jamais l'inverse ; **roue complète à l'ouverture**, toutes les générations. **Parenté toujours visible** : bleu = père, rose = mère, trait de
-  l'enfant vers ses parents, fil écrit jusqu'à Carole ou Olivier. Frères et sœurs enlevés
+  11 px ; la roue s'adapte aux noms, jamais l'inverse ; **roue complète à l'ouverture**, toutes les générations. **Zoomer = la personne visée passe au centre** : la roue reste
+  entière et tous les noms écrits, jamais de case vide qui grossit. **Parenté toujours visible** : bleu = père, rose = mère, les deux parents
+  juste au-dessus de l'enfant avec « parents de Gérard » entre les deux (plus de traits), fil écrit jusqu'à Carole ou Olivier. Frères et sœurs enlevés
   au départ, bouton « Frères et sœurs » pour les remettre.
 - Photos de profil (Roman, 23 décembre 2026) : en avoir le plus possible ; toujours **afficher la photo**, pas seulement un
   lien, même pour les portraits trouvés sur Geneanet, dans un livre ou une vente. Rond de profil sur la roue, silhouette sans
@@ -95,11 +96,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   chiffre sans son explication, « touchez » plutôt que « cliquez ».
 - Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
-- Forme Arbre : une branche à la fois au départ (van Hille), en entier, avec ‹ › pour passer
-  aux suivantes ; carte cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
+- Branches (Roman, 23 décembre 2026 ; remplace la vue d'ensemble de Nils du 15 décembre, jugée incompréhensible) : des cartes lisibles,
+  même point de départ que la roue, bouton « … ancêtres » au bout de chaque ligne. Carte du monde cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
   ouvert d'office, « Récit suivant » dans l'ordre du temps et « au hasard » à part (Roman, 23 décembre) ; photo de profil jamais prise d'un lieu (choix de
   Nils, 15 décembre 2026).
-- Roue : fratries rangées comme sur l'ancien site, parents au-dessus de toute la fratrie
+- Roue : parents au-dessus de toute la fratrie
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
 - Pas de noms de branches sur la roue (choix de Nils, 9 décembre 2026).
 - Pas de page d'accueil ni de « Où suis-je ? » (Roman, 23 décembre 2026) : le site s'ouvre sur la roue complète.
@@ -153,8 +154,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Next.js 14 (App Router), React 18, `@supabase/supabase-js`, `maplibre-gl`. Local : `npm install`
   puis `npm run dev`. Variables : `NEXT_PUBLIC_SUPABASE_URL` et `NEXT_PUBLIC_SUPABASE_ANON_KEY`
   (clé publique, outil Supabase `get_publishable_keys`), déjà réglées sur Vercel.
-- Code : `components/App.js` (coquille), `Wheel.js` + `lib/wheelLayout.js` (roue), `Crown.js`
-  (ancien), `Tree.js` (arbre), `MapView.js` (carte, Origines), `Fiche.js` (fiche), `Metiers.js` +
+- Code : `components/App.js` (coquille), `Roue.js` + `lib/roue.js` (roue), `Branches.js` (cartes), `Crown.js`
+  (dessin ancien), `MapView.js` (carte, Origines), `Fiche.js` (fiche), `Metiers.js` +
   `lib/metiers.js` (métiers), `lib/model.js`.
   Données : `app/api/arbre/route.js` (Supabase, cache 2 min) ; copie de secours `public/data/`.
 - Accès : code commun vérifié par `middleware.js` et les fonctions `acces_jeton` / `acces_ok`
@@ -170,14 +171,12 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Dessin, Portraits, Lignées, Constellation), Carte (Lieux, Berceaux,
   Trajets, Origines, voyages remarquables), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
   souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
-- Roue (23 décembre 2026) : **complète à l'ouverture** (20 générations, entière à l'écran) ; les noms lointains viennent en
-  zoomant ou en touchant ; 5, 4 ou « Proches » dans « Réglages » ; « Voir sa roue » ou double clic met une personne au centre, lien `#r=<id>` ; le fil à gauche (en
-  haut sur téléphone) ; frères et sœurs enlevés au départ (choix gardé) ; ronds de profil, à enlever dans « Réglages » ; téléphone :
-  carte courte au toucher. Géométrie : `lib/fullLayout.js`.
+- Roue (23 décembre 2026, deuxième version) : 2 à 4 générations écrites selon l'écran, toutes les autres en bordure de couleur ; zoom
+  (molette, deux doigts, double toucher) = une génération vers la personne visée ; « Vous êtes ici » (fil, retour, petite carte de la
+  famille), lien `#r=<id>` ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : carte courte au toucher.
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
-- Branches : une à la fois (‹ ›) ou tout l'arbre ; Récits illustrés, « Ce jour-là » en haut ; icône du site = miniature de la roue (15 décembre 2026). Forme Arbre (20 décembre 2026) : toucher un nom de branche
-  l'agrandit, double toucher = zoom, aide en bas, cadrage qui évite le panneau des réglages, étiquettes adaptées au téléphone.
+- Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Arbre : 3 017 personnes (23 décembre 2026), aucun lien cassé.
@@ -186,7 +185,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D10 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D11 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -228,6 +227,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : **roue et branches refaites, « on s'y perd une fois qu'on zoome »** (retour de Roman). Zoomer ne grossit plus le dessin : la personne visée passe au centre et ses ancêtres prennent toute la place ; la roue reste entière et les noms sont toujours écrits, même pendant le mouvement. Les deux parents sont exactement au-dessus de l'enfant, avec « parents de Gérard » écrit entre les deux ; plus de traits à suivre. Panneau « Vous êtes ici » : chemin depuis Carole ou Olivier, bouton pour redescendre, petite carte de toute la famille. Fratries trop nombreuses : une case « 5 frères et sœurs ». **Branches** : des cartes lisibles et un bouton « … ancêtres » pour aller plus loin, à la place de la vue d'ensemble. Vérifié : les 3 017 personnes ont leur nom écrit dans une roue ; 8 tailles d'écran. Demande de Nils sur la présentation des fiches vue, à faire ensuite.
 - 2026-12-23, Nils : **N5, suite : familles Fery, Jacquot et Pinsivy** : trois actes lus à Athesans (Haute-Saône), dont le mariage de 1792 qui nomme les quatre grands-parents de Michel Fery ; parents et grands-parents de Joseph Pinsivy d'après un index breton. 45 fiches créées (12 frères et sœurs de Léonie Féry compris), 3 017 personnes ; une filiation fausse d'un arbre en ligne écartée (Girod). Restent Le Coedic (site breton en panne), Saladin, Hervault, Grivot, Dufour et les quatre du Finistère. Présentation chronologique : pour toutes les fiches, plus tard (N7). Trace : `scripts/archives/2026-12-23-parents-fery-pinsivy.*`.
 - 2026-12-23, Nils : **fiches en ordre chronologique** (demande de Nils) : une date de tri (`d`) ajoutée aux 366 éléments « Archives et faits » (24 sans date connue), 33 métiers raccourcis et remis dans l'ordre ; l'affichage (une seule liste, ligne métier / mandat en haut) est demandé à Roman dans `docs/REPARTITION.md`. Copie de secours remise à égalité avec la base (11 éléments récents y manquaient). **N5 commencée : parents de Nathalie Vercamer et de Jean François Agache trouvés**, 28 fiches créées, 2 972 personnes. Traces : `scripts/archives/2026-12-23-fiches-chronologie.*` et `2026-12-23-parents-vercamer-agache.*`.
 - 2026-12-23, Roman : propositions P3 à P8 faites. **Quatre onglets** (Arbre, Carte, Métiers, Récits), l'onglet Arbre réunit Roue, Branches, Dessin, **Portraits** (63 visages par génération, puis 20 proches dont la photo manque), Lignées et Constellation ; **« Ce jour-là »** (en haut des Récits et à côté de la roue) ; **récits illustrés** (portraits, document ou lieu), précédent et suivant dans l'ordre, « au hasard » à part ; **imprimer** une roue en A4 ou A3 (papier, PDF, image) ; **souvenirs** sur chaque fiche : écrire, enregistrer sa voix, importer un document, après validation. Nouvelle table `souvenirs` et nouveau compartiment de fichiers (migration `20261223135202_souvenirs`), aucune table existante modifiée ; accès vérifié : rien n'est lisible ni déposable sans le code. Testé sur 7 tailles d'écran.
@@ -237,4 +237,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : Angélique Dodet : point sur ce qui reste à chercher, classé par intérêt (`docs/PISTES.md`) ; priorité aux deux courriels, toujours pas envoyés.
 - 2026-12-23, Nils : récit « L'homme qui sauva l'évêque de Gibraltar » publié à la place de « Sauveteur au Havre » (accord de Nils ; ancien texte gardé dans `scripts/archives/2026-12-23-recit-sauveteur.json`) ; titre et année changés dans `lib/recits.js` pour garder l'étoile et la date (1876).
 - 2026-12-23, Roman : **relecture complète du site comme un visiteur qui l'ouvre pour la première fois** (D9) : mode d'emploi à côté de la roue, dates en toutes lettres (« vers 1340 »), « 7 générations avant elle », rois et présidents en phrase (« sous Louis XV »), fiche rangée (famille avant les boutons, sources repliées, un seul lien pour signaler), carte en français et lisible sur téléphone (elle montrait surtout l'Afrique), pourcentages des Origines corrigés (barres toutes pleines), noms de Constellation qui ne se chevauchent plus, fiabilité des récits en mots. Portraits (D8) : 63 personnes, dont Émile Rabourdin (buste, Salon de 1907) et Achille Wibaux (photo de 1900) ; portraits de Dixmude copiés chez nous. Contrôle GitHub « Contexte à jour » corrigé : il ne bloque plus un envoi qui ne touche que `docs/`. Propositions P1 à P8 dans `docs/REPARTITION.md`. Trace : `scripts/archives/2026-12-23-portraits-suite.*`.
-- 2026-12-23, Nils : fiche d'Angélique Dodet refaite en recueil des recherches : 28 éléments (12 anciens gardés, 16 ajoutés : parents, sœur, tantes, enfants, mari, adresses, rue d'Albanie, asile, hypothèses, ce qui reste à chercher) ; âge corrigé (35 ans) aussi dans le récit « L'asile, puis l'exil vers Paris ». Brouillon d'un récit « L'homme qui sauva l'évêque de Gibraltar » (remplacerait « Sauveteur au Havre »), accord de Nils attendu. Traces : `scripts/archives/2026-12-23-fiche-angelique-dodet.*` et `2026-12-23-brouillon-recit-sauveteur.json`.

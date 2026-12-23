@@ -178,7 +178,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {br && br !== BRANCHES.c && br !== BRANCHES.o && <span className="tag" style={{ '--b': br.c }}>Côté {br.qui.replace(/,.*/, '')}</span>}
         {!inWheel && <span className="tag mute">Pas sur la roue</span>}
       </div>
-      {onWheel && <button className="voir-roue" onClick={onWheel}>Voir sa roue <small>ses parents et ses ancêtres</small></button>}
+      {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>tout autour, sur la roue</small></button>}
 
       {gal.length > 0 && (
         <section className="galerie" aria-label="Images">

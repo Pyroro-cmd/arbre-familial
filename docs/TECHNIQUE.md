@@ -19,8 +19,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 ### Organisation du code
 
 - `app/page.js` : page principale ; `components/App.js` : coquille, onglets et réglages.
-- Roue : `components/Wheel.js` + `lib/wheelLayout.js` ; apparence « ancien » : `Crown.js` ;
-  vue Arbre : `Tree.js` + `lib/treeLayout.js`.
+- Roue : `components/Roue.js` + `lib/roue.js` ; branches en cartes : `Branches.js` ; dessin ancien : `Crown.js` + `lib/wheelLayout.js`
+  (voir « Roue et mise en page depuis le 23 décembre 2026 » ; ce qui parle plus bas de `Wheel.js` et `Tree.js` est ancien).
 - Autres onglets : `MapView.js` (carte ; mode « Origines » avec `lib/origines.js` et
   `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
   `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
@@ -242,30 +242,30 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de `RING_OK`, du trait sous 2,2 px et de
 « une taille par cercle ».
 
-- Roue courte : `lib/roundLayout.js` (`buildRound`), en pixels à l'écran (échelle 1 = cadrage d'ouverture). Sans frères ni
-  sœurs : parts égales à chaque génération, parent inconnu = case « père inconnu » (sorte 3, `id` nul). Avec : blocs de
-  fratrie, `ANC` et `SIB` = épaisseurs minimales, un même facteur pour tout le cercle. `ringFor` choisit le sens du texte
-  d'un cercle et sa longueur d'après la largeur réelle des noms (`LETTERS` : Hanken Grotesk 600 ; à refaire si la police
-  change). `gens: 'auto'` prend le plus de générations qui tiennent dans `avail` (rayon libre, calculé dans `App.js`).
-- Roue complète (« Toutes », celle de l'ouverture) : `lib/fullLayout.js` (`buildComplete`). Angles : une largeur par génération
-  (`W`), couples au-dessus de l'enfant, puis rangement du cercle sans changer l'ordre (`ranger`). Rayons : deux états, « serré »
-  (`z0`, ouverture, échelle 1) et « lisible » (`z1`, échelle `sm`) ; `zoneAt(full, i, s)` donne les rayons d'un cercle en
-  pixels à l'échelle s. `suite` et `choix` décident combien de générations sont écrites à l'ouverture. Dans `Wheel.js` :
-  `poser(s)` met les rayons du zoom courant, `modele` choisit pour tout un cercle le même modèle (sens du texte, photo,
-  contenu ; gardé par paliers de zoom de 4 %), `lien` trace l'enfant vers ses parents, `approche` zoome sur une case trop
-  petite quand on la touche. `lib/wheelLayout.js` ne sert plus qu'aux lignées et au dessin ancien.
-- `components/Wheel.js` : `labels` = versions du texte par rang ; `ranks` = même contenu pour tout un cercle ; `place` =
-  la version qui tient ; `tree` = familles (enfant, père, mère, fratrie) ; `filOf` = cases du fil d'une personne ; le reste
-  s'efface (`FADE`). Bords et traits : `PERE`, `MERE`, `NOIR`.
-- `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne.
-- `model.geoFor({ root, gens, direct, avail, rond })` donne la roue et la garde en mémoire. `App.js` : `root`, `wheelGens`,
-  `direct`, `openWheel`, `locate` (trouve la roue où montrer une personne), `inset` (place prise par la fiche et les
-  barres), `carte` (téléphone), lien `#r=<id>` et bouton retour, choix des fratries gardé (`roue-fratries`).
+- Géométrie : `lib/roue.js` (`construireRoue`). Une roue = un centre (une personne, ou le couple), des cercles écrits, puis la
+  bordure (toutes les autres générations, fins cercles sans texte). Cercles écrits : parts strictement égales, les deux parents
+  exactement au-dessus de l'enfant (`lv`, `z`, `lire` = nombre de cercles écrits, choisi pour que tous les noms tiennent). Bordure :
+  cases égales rangées au plus près de l'enfant (`ranger`). Frères et sœurs seulement dans les cercles écrits, une case chacun
+  si les prénoms tiennent, sinon une case « 5 frères et sœurs » (sorte 4). Étiquettes « parents de Gérard » : `bandes`.
+- Clé d'une case = chemin depuis le centre (`p` père, `m` mère ; `c` ou `o` au début pour le couple). Chemin complet d'une personne :
+  `cleDe`, `suivre`. Dans `App.js`, `lieu = { root, cle }` dit où l'on est (roue et branches) ; `selCle` = case choisie.
+- `components/Roue.js` : dessin en pixels, sans échelle. Zoomer = changer de roue : `preparer(A, B, w)` associe chaque case de la
+  roue de w à la même case dans la roue du dessous, `glisse` dessine l'entre-deux à l'instant `S.tr.t` (0 à 1), poussé par la
+  molette, les doigts ou une animation. `viserCran` garde la même personne visée d'un cran à l'autre ; un geste = une génération
+  (l'élan du pavé tactile est ignoré). `habiller` prépare couleurs et textes (`versions`, même façon d'écrire sur tout un cercle).
+- `lib/texteRoue.js` : taille du texte, coupe des noms, place d'un texte et d'une photo dans une case.
+- `components/Repere.js` : toute la famille en petit, avec sa place en rouge. `components/Branches.js` : les mêmes ancêtres en
+  cartes (HTML), 2 à 4 générations selon l'écran, bouton « … ancêtres » au bout des lignes ; de gauche à droite, ou de bas en haut
+  sur téléphone.
+- `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne ; `cle` = le chemin exact suivi.
+- `model.roueDe({ root, avail, rond, fratries, bord })` donne la roue et la garde en mémoire. `locate` (`App.js`) choisit la roue où
+  le nom d'une personne est écrit : vérifié pour les 3 017 personnes du 23 décembre 2026. `wheelLayout.js` ne sert plus qu'aux
+  lignées et au dessin ancien. Supprimés : `Wheel.js`, `Tree.js`, `roundLayout.js`, `fullLayout.js`, `treeLayout.js`.
 - Ronds de profil : `lib/photos.js` (`portraitDe` = photo validée, sinon meilleur `portrait` ou `photo` de confiance 50 et
   plus, ceux dont le visage est cadré d'abord ; `cadrage` = style CSS), `components/Rond.js` (fil, carte du téléphone),
-  `disque` dans `Wheel.js` (roue, visage toujours droit). Cadrage : `images.details.visage = { x, y, r }`, centre du visage
+  `disque` dans `Roue.js` (roue, visage toujours droit). Cadrage : `images.details.visage = { x, y, r }`, centre du visage
   en part de la largeur et de la hauteur, rayon en part de la largeur ; à remplir à chaque portrait ajouté, sinon le haut
-  de l'image est pris. `rond` dans `buildRound` réserve la place du rond (`caser` : à côté, au-dessous ou au bout du
+  de l'image est pris. `rond` dans `construireRoue` réserve la place du rond (`caser` : à côté, au-dessous ou au bout du
   texte). Réglage gardé : `roue-photos`.
 - Textes lisibles (23 décembre 2026) : `lib/model.js` : `enClair` (abréviations de dates en toutes lettres), `years(p, true)`
   (version longue ; la courte reste sur la roue), `sous` et `epoque` (rois, présidents, Flandre en phrase), `auDessus` (nombre
@@ -285,7 +285,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   passé quelque chose (238 dates exactes le 23 décembre 2026). `components/CeJour.js` : bloc dans Récits, ligne à côté de la roue.
 - Récits : `imagesDuRecit` (`lib/recits.js`) : portraits des `ids` (trois au plus), sinon un document, sinon la vue du lieu nommé
   dans le titre ou plusieurs fois dans le texte (`vuesDesLieux`, `COURANT`). Précédent et suivant suivent la liste affichée.
-- `components/Imprimer.js` : page A4 ou A3 dessinée dans un canevas (`Wheel` hors écran, propriété `finesse`, méthode `dessin()`
+- `components/Imprimer.js` : page A4 ou A3 dessinée dans un canevas (`Roue` hors écran, propriété `finesse`, méthode `dessin()`
   qui attend les photos), puis image ou impression (`@page` et `.impression-page` dans `globals.css`). Les photos sont
   redemandées avec `?impression` et `crossOrigin` : un site qui refuse donne une silhouette.
 - Souvenirs : table `souvenirs` (migration `20261223135202_souvenirs`), sans aucune règle d'accès : lecture et écriture seulement par
