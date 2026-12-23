@@ -33,6 +33,8 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D3 | Réglages repliés au départ sur ordinateur (le panneau cache le haut gauche de la roue), et réduits à l'essentiel | roue entièrement visible à l'ouverture | fait (23 décembre) |
 | D4 | Téléphone : onglets qui débordent (« Constellation » touche le bord), taille des boutons, fiche | tout s'utilise d'une main, boutons de 44 px | fait (23 décembre) |
 | D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | fait (23 décembre) |
+| D6 | Roue : cases de même taille sur chaque cercle, lien père/mère constant, bouton « Frères et sœurs », téléphone (carte courte, commandes en bas) | tous les ancêtres écrits sur les 9 écrans testés | fait (23 décembre) |
+| D7 | Photos de profil : ronds sur la roue, plus de portraits affichés | à mesurer | en cours (Roman, 23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;

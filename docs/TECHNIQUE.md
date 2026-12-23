@@ -242,15 +242,16 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de `RING_OK`, du trait sous 2,2 px et de
 « une taille par cercle ».
 
-- Texte (`components/Wheel.js`) : `NAME` = 13 px, `SUB` = 11 px, fixes à l'écran. `labels` prépare pour chaque case
-  plusieurs versions (nom, dates et fonction ; nom et dates ; nom seul ; sur 1, 2 ou 3 lignes ; prénom seul pour un frère,
-  une sœur ou un renvoi). `place(w, s)` rend la plus complète qui tient à l'échelle `s`, en travers de la case ou le long
-  du rayon (calcul exact des coins), ou rien. Pendant un geste, l'image est agrandie ; le texte revient à sa taille à l'arrêt.
-- Roue courte (`lib/wheelLayout.js`, `maxGen` fini) : largeurs d'anneaux `W_CENTER`, `W_SIBS`, `W_GENS` ; la place de chaque
-  case vient de la largeur réelle du nom (`LETTERS` : lettres de Hanken Grotesk 600 ; à refaire si la police change).
-  L'ancêtre est servi avant ses frères et sœurs. `root` = une seule personne au centre.
-- `model.geoFor({ root, gens, direct })` donne la roue à afficher et la garde en mémoire. `App.js` : `root`, `wheelGens`,
-  `openWheel` (« Voir sa roue »), `locate` (trouve la roue où montrer une personne), lien `#r=<id>` et bouton retour.
-- Cadrage : `homeView` (roue entière, décalée si la fiche est ouverte ; anneaux d'au moins 66 px, 72 sur téléphone).
-- Mise en page : boutons de zoom `.zoom` en bas à droite ; `.chemin` = chemin de la roue ou choix de la branche (forme
-  Arbre) ; la fiche est dans la grille, sous la barre du haut.
+- Roue courte : `lib/roundLayout.js` (`buildRound`), en pixels à l'écran (échelle 1 = cadrage d'ouverture). Sans frères ni
+  sœurs : parts égales à chaque génération, parent inconnu = case « père inconnu » (sorte 3, `id` nul). Avec : blocs de
+  fratrie, `ANC` et `SIB` = épaisseurs minimales, un même facteur pour tout le cercle. `ringFor` choisit le sens du texte
+  d'un cercle et sa longueur d'après la largeur réelle des noms (`LETTERS` : Hanken Grotesk 600 ; à refaire si la police
+  change). `gens: 'auto'` prend le plus de générations qui tiennent dans `avail` (rayon libre, calculé dans `App.js`).
+- Roue complète (« Toutes ») : `lib/wheelLayout.js`, ancienne géométrie proportionnelle.
+- `components/Wheel.js` : `labels` = versions du texte par rang ; `ranks` = même contenu pour tout un cercle ; `place` =
+  la version qui tient ; `tree` = familles (enfant, père, mère, fratrie) ; `filOf` = cases du fil d'une personne ; le reste
+  s'efface (`FADE`). Bords et traits : `PERE`, `MERE`, `NOIR`.
+- `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne.
+- `model.geoFor({ root, gens, direct, avail })` donne la roue et la garde en mémoire. `App.js` : `root`, `wheelGens`,
+  `direct`, `openWheel`, `locate` (trouve la roue où montrer une personne), `inset` (place prise par la fiche et les
+  barres), `carte` (téléphone), lien `#r=<id>` et bouton retour, choix des fratries gardé (`roue-fratries`).

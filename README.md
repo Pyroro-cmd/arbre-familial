@@ -4,13 +4,13 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-- **Roue** : au départ, Carole et Olivier au centre et 4 générations (5 ou toutes dans les réglages). Chaque case
-  porte le premier prénom et le nom, puis les dates et la fonction s'il y a la place, toujours à la même taille à
-  l'écran ; une case trop petite garde sa couleur, et le nom vient au survol, au toucher ou en zoomant.
-  « Voir sa roue » (dans la fiche, ou double clic) met n'importe quelle personne au centre avec ses propres ancêtres ;
-  le chemin en haut et le bouton retour du navigateur ramènent en arrière. Un trait au bord de la roue : la branche
-  continue. Chaque fratrie est rangée sous ses deux parents ; la recherche ouvre la bonne roue ; couleurs par lignée ou
-  par branche ; légende « Familles alliées » et réglages repliés au départ.
+- **Roue** : Carole et Olivier au centre et autant de générations que l'écran en montre en entier. Sur un même cercle,
+  toutes les cases ont la même taille et le texte ne change jamais de taille. Bord bleu : un père ; bord rose : une mère ;
+  un trait relie chaque enfant à ses parents, et la case dit « mère de Gérard ». Toucher une personne montre son fil
+  complet jusqu'à Carole ou Olivier (à gauche de la roue, en haut sur téléphone, et dans la fiche) et efface le reste.
+  « Voir sa roue » (ou double clic) la met au centre avec ses propres ancêtres ; le bouton retour ramène en arrière.
+  Le bouton « Frères et sœurs » les affiche ou les enlève. Sur téléphone : roue entière, commandes en bas, carte courte
+  au toucher. La recherche ouvre la bonne roue ; couleurs par lignée ou par branche.
 - **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
   (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du

@@ -81,9 +81,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Pas de pastilles « à savoir » sur la roue (choix de Nils, 9 décembre 2026 : jugées pas
   jolies).
-- Roue (Roman, 23 décembre 2026 ; remplace « une taille par cercle » du 15 décembre) : **texte à taille fixe à l'écran**,
-  noms 13 px, dates et fonction 11 px, à tous les zooms ; si le nom ne tient pas, la case garde sa couleur (nom au
-  survol, au toucher ou en zoomant). 4 générations au départ ; on avance de roue en roue avec « Voir sa roue ».
+- Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **cases de même taille sur un
+  même cercle** (ancêtres entre eux, frères et sœurs entre eux) ; **texte à taille fixe à l'écran**, noms 13 px, reste
+  11 px ; la roue s'adapte aux noms, jamais l'inverse. **Parenté toujours visible** : bleu = père, rose = mère, trait de
+  l'enfant vers ses parents, fil écrit jusqu'à Carole ou Olivier. Bouton « Frères et sœurs » pour les enlever.
 - Textes du site (Roman, 23 décembre 2026) : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes) ; ne pas en ajouter.
 - Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
@@ -159,9 +160,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Onglets : Arbre (formes Roue, Arbre, Ancien), Carte (Lieux, Berceaux, Trajets, Origines,
   voyages remarquables), Lignées, Métiers, Récits, Constellation ; envoi de photos sur `/photos`,
   validation sur `/photos/valider`.
-- Roue (23 décembre 2026) : prénom + nom, dates et fonction selon la place, taille fixe ; 4 générations au départ (5 ou
-  toutes dans les réglages) ; « Voir sa roue » (fiche) ou double clic met une personne au centre, chemin en haut, lien
-  `#r=<id>` ; trait au bord = la branche continue ; fratries sous les parents ; implexes avec « Voir l'autre occurrence ».
+- Roue (23 décembre 2026) : autant de générations que l'écran en montre en entier (3 sur téléphone, 4 ou 5 sur
+  ordinateur), réglable ; « Voir sa roue » ou double clic met une personne au centre, lien `#r=<id>` ; le fil à gauche (en
+  haut sur téléphone) ; frères et sœurs affichés au départ sur ordinateur, enlevés sur téléphone (choix gardé) ; téléphone :
+  carte courte au toucher. « Toutes » les générations garde l'ancienne géométrie (cases inégales).
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
 - Arbre : une branche à la fois (‹ ›) ou tout l'arbre ; Récits : récit au hasard + « Récit suivant » ;
@@ -217,6 +219,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : roue refaite pour la cohérence : sur chaque cercle, tous les ancêtres ont la même taille de case (et les frères et sœurs entre eux) ; lien de parenté constant (bord bleu = père, bord rose = mère, trait de l'enfant vers ses parents, « mère de Gérard » écrit dans la case, fil complet « sa mère, son père… » à gauche de la roue, en haut sur téléphone, et dans la fiche) ; bouton « Frères et sœurs » pour les enlever ; toucher une personne laisse son fil en couleur et efface le reste ; téléphone : roue entière sans glisser, commandes en bas, carte courte au toucher. Testé sur 9 tailles d'écran et 3 510 roues.
 - 2026-12-23, Nils : mère d'Angélique Dodet trouvée : morte à Chaumont (Haute-Marne) le 6 janvier 1895 chez son gendre Sédille, architecte (fiche corrigée). Foyer Certain-Dodet trouvé au recensement du Havre de 1876 (rue Saint-Jacques, vue 280) : lui déjà employé des postes, elle marchande de fruits, une domestique ; ajouté à 3 fiches. En attente : Gallica (contrôle à passer par Nils) pour la médaille de 1876 et une faillite éventuelle. Traces : `scripts/archives/2026-12-23-deces-faucheron-chaumont.*` et `2026-12-23-recensement-havre-1876.*`.
 - 2026-12-23, Nils : **sœur d'Angélique Dodet trouvée** : Marie Caroline Dodet (Paris 1850 - Verzy, Marne, 1900), femme de l'arpenteur-géomètre Léon Lucien Sédille ; fiche `dodet_mc` créée et reliée (2 927 personnes). Leur mère Victoire Faucheron n'est pas morte à Verzy ; reste Chaumont. Archives de la Marne : liens seulement, pas de copie d'images. Trace : `scripts/archives/2026-12-23-marie-caroline-dodet.*`.
 - 2026-12-23, Roman : design, tâches D1 à D5 faites. Roue : texte à taille fixe à l'écran (noms 13 px, dates 11 px), 4 générations au départ, entière à l'écran sur ordinateur (122 noms écrits sur 123 ; avant : 26 lisibles) ; bouton « Voir sa roue » dans la fiche (ou double clic) : la personne passe au centre, chemin en haut, bouton retour du navigateur ; les 2 924 personnes sont atteignables sans zoomer. Réglages repliés, boutons de zoom en bas à droite, fiche sous la barre du haut, téléphone (onglets entiers, boutons de 44 px), 8 tailles de texte au lieu de 25 dans tout le site.
@@ -226,4 +229,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : délibérations de Saint-Yon 1880-1884 (table et séances clés) : rien sur Angélique Dodet ; le Dr Cortyl ne dirige l'asile que depuis le 16 juillet 1882 (avant : Dr Rousselin) ; pression du préfet pour faire sortir des malades (10 juillet 1882) ; enquête sur les familles décidée après sa mort (21 avril 1883). Recherches en ligne de N1 closes, restent les courriels.
 - 2026-12-23, Nils : Almanach du commerce du Havre (Nutrisco, cherchable par mot) : « Dodet et Certain », parc aux huîtres et restaurant en 1869 (gendre et beau-père associés), Certain seul en 1870, puis étal de fruits n° 2 place du Vieux-Marché de 1877 à 1884 ; mère à l'étal 92 ; ajouté à 4 fiches. *Le Petit Havre* de 1882 pas cherchable par mot. Trace : `scripts/archives/2026-12-23-almanach-havre-certain-dodet.*`.
 - 2026-12-23, Nils : Angélique Dodet : aucune naissance, aucun mort-né ni décès d'enfant du couple en 1882-1883 (Le Havre et Saint-Étienne-du-Rouvray) : piste d'une folie liée à un accouchement sans appui ; transcription de son décès au Havre (7 avril 1884, n° 864) ajoutée à sa fiche, adresse confirmée 40 rue d'Albanie, noms des témoins corrigés. Trace : `scripts/archives/2026-12-23-angelique-dodet-transcription.*`.
-- 2026-12-23, Roman : travail réparti pour avancer en même temps : Roman = design et ergonomie (code), Nils = recherches et contenu ; tâches, fichiers de chacun et états dans `docs/REPARTITION.md`. Roue mesurée : 12 tailles de texte et 26 noms lisibles (11 px ou plus) sur 4 008 cases à l'ouverture, car la taille dépend de la case ; piste : taille fixe à l'écran, puis roue recentrée sur un ancêtre (à valider par Roman). Vimont et génération 5 passent à Nils. Aucun code changé.

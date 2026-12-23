@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { years, relation, contextAt, firstYear } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
+import Fil from './Fil';
 
 const ARC_KINDS = [
   ['fonction', 'Fonctions et mandats'],
@@ -138,7 +139,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, avecFil = true }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -229,6 +230,13 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </Row>
         )}
       </dl>
+
+      {avecFil && rel && rel.text && id !== 'carole' && id !== 'olivier' && (
+        <section>
+          <h3>Le fil jusqu'à {(rel.root || '') === 'olivier' ? 'Olivier' : 'Carole'}</h3>
+          <Fil model={model} id={id} onOpen={onOpen} />
+        </section>
+      )}
 
       {p.note && <p className="note">{p.note}</p>}
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}

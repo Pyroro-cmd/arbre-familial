@@ -3,7 +3,8 @@ import { renderFrame } from '@/lib/canvasFrame';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, deep, THREAD, BRANCHES } from '@/lib/colors';
 import { shortName, firstName } from '@/lib/names';
-import { years, relation, pathToRoot } from '@/lib/model';
+import { NAME, SUB, LH_NAME, LH_SUB, EDGE, nameCuts } from '@/lib/roundLayout';
+import { years, relation } from '@/lib/model';
 
 const TAU = Math.PI * 2;
 const RAD = Math.PI / 180;
@@ -19,17 +20,16 @@ function remap(a, s, side) {
 }
 
 // Taille du texte : la même partout et à tous les zooms, en pixels à l'écran (décision du 23 décembre
-// 2026, Roman). Une taille pour les noms, une pour les dates et la fonction. Une case trop petite pour
+// 2026, Roman) : NAME pour les noms, SUB pour le reste (lib/roundLayout.js). Une case trop petite pour
 // son nom garde seulement sa couleur ; le nom vient au survol, au toucher ou en zoomant.
-const NAME = 13;
-const SUB = 11;
-const LH_NAME = 15.5; // hauteur d'une ligne de nom
-const LH_SUB = 13; // hauteur d'une ligne de dates ou de fonction
-const PAD = 3; // marge entre le texte et le bord de la case
-const FICHE = 410; // largeur de la fiche ouverte (app/globals.css)
+const PAD = 2; // marge entre le texte et le bord de la case
 const DBL = 350; // deux touchers en moins de 350 ms : ouvrir la roue de la personne
+// Parenté : bleu = père, rose = mère, partout (bord des cases, traits, textes).
+export const PERE = '#2F6DB5', MERE = '#C2417C';
+const ROLE = { pere: { c: PERE, ink: '#123A6B', mot: 'père' }, mere: { c: MERE, ink: '#7D1D4B', mot: 'mère' } };
+const NOIR = '#4A5670'; // traits entre frères et sœurs, et de l'enfant vers ses parents
 
-const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMode, selected, onSelect, onOpenWheel, fontFamily, onHover }, ref) {
+const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMode, selected, onSelect, onOpenWheel, fontFamily, onHover, inset }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
   const st = useRef({ s: 0.03, tx: 0, ty: 0, w: 800, h: 600, dpr: 1, dirty: true, pulse: null, anim: null });
@@ -38,22 +38,24 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   const P = model.P;
   const root = data.root || null; // roue d'une seule personne (sinon Carole et Olivier)
   const side = root ? 'both' : sideAsked;
-  const short = data.rings.length <= 7; // roue courte (5 générations) : elle tient entière à l'écran
+  const short = !!data.round; // roue courte : en pixels, cases égales, entière à l'écran
 
   // Cases à dessiner (avec angles remappés selon le côté)
   const items = useMemo(() => {
     const out = [];
     for (const row of data.w) {
-      const [id, r0, r1, a0, s, kind, br, ring, lines, grp] = row;
+      const [id, r0, r1, a0, s, kind, br, ring, lines, grp, more] = row;
       const mid = (a0 + s / 2) % 360;
       const isC = mid >= 90 && mid < 270;
       if (side === 'c' && !isC) continue;
       if (side === 'o' && isC) continue;
       const [b0, bs] = remap(a0, s, side);
-      const p = P[id];
+      const p = id ? P[id] : null;
       const w = { id, r0, r1, a0: b0, s: bs, kind, br, ring, lines, p, blk: grp ? grp[0] : -1, anc: grp ? !!grp[1] : kind !== 1, up: grp ? grp[2] : -1 };
-      w.lin = model.lineage ? model.lineage.of(id) : null;
-      w.col = wedgeColor(colorMode, w, p, w.lin);
+      w.role = more ? more.role : w.anc && kind !== 1 && p ? (p.sx === 'F' ? 'mere' : 'pere') : null;
+      w.dir = more ? more.dir : null;
+      w.lin = model.lineage && id ? model.lineage.of(id) : null;
+      w.col = kind === 3 ? { fill: '#DFE5EC', stroke: '#FFFFFF', ink: '#5B677C', base: '#C5CCD6' } : wedgeColor(colorMode, w, p, w.lin);
       w.mid = (b0 + bs / 2) * RAD;
       w.rm = (r0 + r1) / 2;
       out.push(w);
@@ -62,9 +64,58 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   }, [data, side, colorMode, P, model.noticesBy, model.lineage]);
 
   const centerR = data.rings[0];
-  // roue courte : ancêtres du bord dont on connaît les parents (la branche continue)
   const lastRing = useMemo(() => Math.max(...items.map((w) => w.ring)), [items]);
+  // au bord de la roue courte, ancêtres dont on connaît les parents (la branche continue)
   const goesOn = (w) => short && w.kind === 0 && w.ring === lastRing && ((w.p && w.p.par) || []).some((x) => P[x.id]);
+
+  // Familles : pour chaque enfant, sa case (et celles de ses frères et sœurs) et celles de ses deux
+  // parents. Elles servent aux traits de parenté, aux textes « mère de Gérard » et au fil.
+  const tree = useMemo(() => {
+    const own = new Map(); // fratrie -> case de l'ancêtre
+    const sibs = new Map(); // fratrie -> cases des frères et sœurs
+    const fams = new Map(); // fratrie de l'enfant -> { pere, mere }
+    for (const w of items) {
+      if (w.blk < 0) continue;
+      if (w.anc) own.set(w.blk, w);
+      else { if (!sibs.has(w.blk)) sibs.set(w.blk, []); sibs.get(w.blk).push(w); }
+      if (w.anc && w.role && w.up >= 0) {
+        if (!fams.has(w.up)) fams.set(w.up, { blk: w.up });
+        fams.get(w.up)[w.role] = w;
+      }
+    }
+    const roots = root ? [root] : ['carole', 'olivier'];
+    for (const w of items) {
+      if (!w.role || !w.id) continue;
+      const c = own.get(w.up);
+      w.child = c ? c.id : roots.find((x) => P[x] && P[x].par.some((y) => y.id === w.id)) || null;
+    }
+    for (const f of fams.values()) { f.child = own.get(f.blk) || null; f.sibs = sibs.get(f.blk) || []; }
+    return { own, fams };
+  }, [items, P, root]);
+
+  // Le fil d'une case : de la personne jusqu'au centre, et tous ses ancêtres jusqu'au bord.
+  const filOf = (w) => {
+    if (!w) return null;
+    const rows = new Set([w]), fams = new Set();
+    let c = tree.own.get(w.blk);
+    if (c) rows.add(c);
+    for (let n = 0, up = w.up; up >= 0 && n < 60; n++) {
+      fams.add(up);
+      c = tree.own.get(up);
+      if (!c) break;
+      rows.add(c);
+      up = c.up;
+    }
+    const climb = (blk, n) => {
+      const f = tree.fams.get(blk);
+      if (!f || n > 60) return;
+      fams.add(blk);
+      for (const x of [f.pere, f.mere]) if (x) { rows.add(x); climb(x.blk, n + 1); }
+    };
+    climb(w.blk, 0);
+    return { rows, fams };
+  };
+
   // rayon de cadrage : celui qui contient 97 % des cases (les rayons isolés débordent)
   const maxR = useMemo(() => {
     const r = data.w.map((w) => w[2]).sort((a, b) => a - b);
@@ -89,85 +140,104 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     };
   }, [fontFamily]);
 
-  // Versions possibles du texte de chaque case, de la plus complète à la plus courte, avec leur
-  // largeur et leur hauteur en pixels : nom, dates et fonction ; nom et dates ; nom seul. À chaque
-  // fois, sur une ligne ou avec le nom coupé en deux.
+  // Versions possibles du texte de chaque case, de la plus complète (rang 0) à la plus courte, avec
+  // leur largeur et leur hauteur en pixels. Un ancêtre dit toujours de qui il est le père ou la mère
+  // dès qu'il y a la place : « Bernadette van Hille / mère de Carole / née 1930 ».
   const labels = useMemo(() => {
     const res = new Map();
     for (const w of items) {
       let lines = (w.lines || []).filter((l) => l && l[0]);
+      if (w.kind === 3) {
+        res.set(w, [{ ls: lines, bw: widthOf(lines[0][0], false) * SUB, bh: LH_SUB, rank: 0 }]);
+        continue;
+      }
       if (!lines.length) lines = [[w.p ? w.p.n : w.id, 1]];
       // si la première ligne n'est pas le nom (cas rare), on le remet en tête
       if (!lines[0][1] && w.p) lines = [[(w.kind === 2 ? '↺ ' : '') + w.p.n, 1], ...lines];
-      const names = [[lines[0][0]]];
-      // coupure possible à un espace ou après un trait d'union (« Claude- / Marguerite »)
-      const words = lines[0][0].split(/ |(?<=-)/);
-      const join = (ws) => ws.join(' ').replace(/- /g, '-');
-      // en deux ou trois lignes, coupées là où la ligne la plus longue est la plus courte
-      const wide = (ls) => Math.max(...ls.map((t) => widthOf(t, true)));
-      const best = (cuts) => cuts.filter((ls) => ls[0] !== '↺').sort((x, y) => wide(x) - wide(y))[0];
-      const n = words.length;
-      const two = [], three = [];
-      const sp = lines[0][0].split(' '); // d'abord une coupure à un espace (« Rose-Marie / Piat »)
-      const spaced = best(sp.slice(1).map((_, i) => [sp.slice(0, i + 1).join(' '), sp.slice(i + 1).join(' ')]));
-      if (spaced) names.push(spaced);
-      for (let i = 1; i < n; i++) {
-        two.push([join(words.slice(0, i)), join(words.slice(i))]);
-        for (let j = i + 1; j < n; j++) three.push([join(words.slice(0, i)), join(words.slice(i, j)), join(words.slice(j))]);
-      }
-      if (best(two)) names.push(best(two));
-      if (best(three)) names.push(best(three));
+      const names = nameCuts(lines[0][0], (t) => widthOf(t, true));
+      const [dates, ...more] = lines.slice(1).map((l) => l[0]);
+      const R = w.role && ROLE[w.role];
+      const fin = w.role && w.kind === 0 && !((w.p && w.p.par) || []).some((x) => P[x.id]) ? ['parents inconnus'] : [];
+      const role = R && [w.child ? `${R.mot} ${/^[AEÉÈIOUY]/.test(firstName(P[w.child].n)) ? "d'" : 'de '}${firstName(P[w.child].n)}` : R.mot, 0, R.ink];
+      const mot = R && [R.mot, 0, R.ink];
+      const subs = R
+        ? [[role, dates, ...more, ...fin], [role, dates], [mot, dates], [role], [mot], []]
+        : [[dates, ...more], [dates], null, null, null, []];
+      const vs = [];
+      subs.forEach((sub, rank) => sub && names.forEach((nm) => {
+        const ls = [...nm.map((t) => [t, 1]), ...sub.filter(Boolean).map((t) => (Array.isArray(t) ? t : [t, 0]))];
+        const bw = Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB)));
+        vs.push({ ls, bw, bh: nm.length * LH_NAME + (ls.length - nm.length) * LH_SUB, rank });
+      }));
       // frère, sœur ou renvoi : le prénom seul si le nom entier ne tient pas
       const alone = w.p && !(w.kind === 0 && w.anc) ? (w.kind === 2 ? '↺ ' : '') + firstName(w.p.n) : null;
-      const rest = lines.slice(1).map((l) => l[0]);
-      const subs = rest.length > 1 ? [rest, rest.slice(0, 1), []] : rest.length ? [rest, []] : [[]];
-      const vs = [];
-      subs.forEach((sub, rank) => names.forEach((nm) => {
-        const ls = [...nm.map((t) => [t, 1]), ...sub.map((t) => [t, 0])];
-        const bw = Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB)));
-        vs.push({ ls, bw, bh: nm.length * LH_NAME + sub.length * LH_SUB, rank });
-      }));
-      if (alone && alone !== lines[0][0]) vs.push({ ls: [[alone, 1]], bw: widthOf(alone, true) * NAME, bh: LH_NAME, rank: 3 });
+      if (alone && alone !== lines[0][0]) nameCuts(alone, (t) => widthOf(t, true)).forEach((nm) => vs.push({ ls: nm.map((t) => [t, 1]), bw: Math.max(...nm.map((t) => widthOf(t, true))) * NAME, bh: nm.length * LH_NAME, rank: 6 }));
       res.set(w, vs);
     }
     return res;
-  }, [items, widthOf]);
+  }, [items, widthOf, P, tree]);
 
-  // Place du texte dans une case à l'échelle s : droit en travers de la case (arc) ou le long du
-  // rayon. Renvoie la version la plus complète qui tient, ou null.
-  const place = (w, s) => {
-    const r0 = w.r0 * s + PAD, r1 = w.r1 * s - PAD;
-    const half = Math.min((w.s * RAD) / 2, Math.PI * 0.48);
+  // Place du texte dans une case à l'échelle s : droit en travers de la case ('arc') ou le long du
+  // rayon ('ray'), d'abord dans le sens choisi pour tout le cercle. Renvoie la version la plus
+  // complète qui tient (à partir du rang demandé), ou null.
+  const place = (w, s, from = 0) => {
+    const r0 = w.r0 * s + (w.role ? EDGE : PAD), r1 = w.r1 * s - PAD;
+    const half = Math.min((w.s * RAD) / 2, Math.PI * 0.46);
     const tan = Math.tan(half);
     if (r1 - r0 < LH_NAME || (w.r1 * s) * w.s * RAD < LH_NAME) return null;
-    for (const v of labels.get(w)) {
-      // en travers : les coins du haut restent sous le bord, ceux du bas entre les deux côtés
+    const mid = (r0 + r1) / 2;
+    const arc = (v) => {
+      // les coins du haut restent sous le bord, ceux du bas entre les deux côtés
       const top = Math.sqrt(Math.max(0, r1 * r1 - (v.bw * v.bw) / 4)) - v.bh / 2;
       const low = Math.max(r0 + v.bh / 2, (v.bw / 2 + PAD) / tan + v.bh / 2);
-      if (low <= top) return { v, arc: true, rc: Math.max(low, Math.min(top, (w.rm * s))) };
-      // le long du rayon : le bout du côté du centre est le plus étroit
+      return low <= top + 0.5 ? { v, arc: true, rc: Math.max(low, Math.min(top, mid)) } : null;
+    };
+    const ray = (v) => {
+      // le bout du côté du centre est le plus étroit
       const far = r1 - v.bw / 2;
-      const near = Math.max(r0 + v.bw / 2, (v.bh / 2 + 1) / tan + v.bw / 2);
-      if (near <= far) return { v, arc: false, rc: Math.max(near, Math.min(far, w.rm * s)) };
+      const near = Math.max(r0 + v.bw / 2, (v.bh / 2 + 0.5) / tan + v.bw / 2);
+      return near <= far + 0.5 ? { v, arc: false, rc: Math.max(near, Math.min(far, mid)) } : null;
+    };
+    const vs = labels.get(w).filter((v) => v.rank >= from);
+    if (w.dir) {
+      const [a, b] = w.dir === 'arc' ? [arc, ray] : [ray, arc];
+      for (const v of vs) { const l = a(v); if (l) return l; }
+      for (const v of vs) { const l = b(v); if (l) return l; }
+      return null;
     }
+    for (const v of vs) { const l = arc(v) || ray(v); if (l) return l; }
     return null;
   };
+  // Même contenu sur tout un cercle de la roue courte : si presque toutes les cases ne peuvent pas
+  // porter les dates, aucune ne les porte.
+  const rankCache = useRef({});
+  const ranks = (s) => {
+    if (!short) return null;
+    const c = rankCache.current;
+    if (c.labels === labels && c.s === s) return c.map;
+    const by = new Map();
+    for (const w of items) {
+      if (w.kind === 3) continue;
+      const k = w.ring + (w.anc ? 'a' : 's');
+      const l = place(w, s);
+      if (!by.has(k)) by.set(k, []);
+      by.get(k).push(l ? l.v.rank : 6);
+    }
+    const map = new Map([...by].map(([k, v]) => [k, Math.min(5, v.sort((a, b) => a - b)[Math.ceil(v.length * 0.85) - 1])]));
+    rankCache.current = { labels, s, map };
+    return map;
+  };
+  const labelOf = (w, s) => { const m = ranks(s); return place(w, s, (m && m.get(w.ring + (w.anc ? 'a' : 's'))) || 0); };
 
   // index par anneau pour la recherche de case sous le pointeur
   const byId = useMemo(() => {
     const m = new Map();
     for (const w of items) {
+      if (!w.id) continue;
       if (!m.has(w.id) || (m.get(w.id).kind === 2 && w.kind !== 2)) m.set(w.id, w);
     }
     return m;
   }, [items]);
-
-  const thread = useMemo(() => {
-    if (!selected) return null;
-    const path = pathToRoot(model, selected, root ? [root] : undefined);
-    if (!path) return null;
-    return path;
-  }, [selected, model, root]);
 
   // ---- rendu ----
   const draw = () => {
@@ -188,10 +258,16 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const pad = Math.max(w.r1 - w.r0, w.rm * w.s * RAD);
       return x + pad > vx0 && x - pad < vx1 && y + pad > vy0 && y - pad < vy1;
     };
+    // personne choisie : son fil reste en couleur, le reste s'efface
+    const sel = selected && (S.selW && S.selW.id === selected && S.selItems === items ? S.selW : byId.get(selected));
+    const fil = sel ? filOf(sel) : null;
+    const hot = !fil && hover && hover.w && hover.w.id ? filOf(hover.w) : null; // survol : ses liens ressortent
+    const FADE = 0.36;
     // cases
     for (const w of items) {
       if (!visible(w)) continue;
       const a0 = w.a0 * RAD, a1 = (w.a0 + w.s) * RAD;
+      ctx.globalAlpha = fil && !fil.rows.has(w) ? FADE : 1;
       ctx.beginPath();
       ctx.arc(0, 0, w.r1, a0, a1);
       ctx.arc(0, 0, w.r0, a1, a0, true);
@@ -209,16 +285,68 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         ctx.lineWidth = Math.min(1.2 * px, 12);
         ctx.stroke();
       }
-      if (goesOn(w)) {
-        // un trait au bord : cet ancêtre a des parents connus, sa roue continue
-        const m = Math.min(0.12 * (a1 - a0), (3 * px) / w.r1);
+      const wide = w.rm * s * (a1 - a0); // largeur de la case à l'écran
+      if (w.role && wide > 7) {
+        // bord du côté du centre : bleu pour un père, rose pour une mère
+        const m = Math.min(0.1 * (a1 - a0), px / w.r0);
         ctx.beginPath();
-        ctx.arc(0, 0, w.r1 + 5 * px, a0 + m, a1 - m);
+        const e = (fil || hot) && (fil || hot).rows.has(w) ? 5 : 3; // plus épais sur le fil
+        ctx.arc(0, 0, w.r0 + (e / 2) * px, a0 + m, a1 - m);
+        ctx.strokeStyle = w.id ? ROLE[w.role].c : '#B4BFCD';
+        ctx.lineWidth = e * px;
+        ctx.stroke();
+      }
+      if (goesOn(w)) {
+        // trait foncé au bord : cet ancêtre a des parents connus, sa roue continue
+        const m = Math.min(0.12 * (a1 - a0), (6 * px) / w.r1);
+        ctx.beginPath();
+        ctx.arc(0, 0, w.r1 - 1.5 * px, a0 + m, a1 - m);
         ctx.strokeStyle = deep(w.col.base || '#8D99AB');
         ctx.lineWidth = 3 * px;
         ctx.stroke();
       }
     }
+    // Traits de parenté : de chaque enfant (et de sa fratrie) vers le point où se touchent les bords
+    // colorés de ses deux parents (bleu d'un côté, rose de l'autre).
+    const line = (f, on) => {
+      const { pere, mere, child, sibs } = f;
+      const some = pere || mere;
+      if (!visible(some) && !(pere && mere && visible(mere)) && !(child && visible(child))) return;
+      if (some.rm * s * some.s * RAD < 7) return; // trop serré pour un trait
+      const rOut = some.r0;
+      const rIn = child ? child.r1 : sibs.length ? sibs[0].r1 : centerR;
+      const y = (rIn + rOut) / 2;
+      const near = (a, b) => a + Math.round((b - a) / TAU) * TAU; // même tour que b
+      const af = pere && pere.mid;
+      const am = mere && (pere ? near(mere.mid, af + 0.01) : mere.mid);
+      const amUp = pere && mere && am < af ? am + TAU : am;
+      const m = pere && mere ? (af + (pere.s * RAD) / 2 + amUp - (mere.s * RAD) / 2) / 2 : pere ? af : am;
+      ctx.lineCap = 'round';
+      const seg = (a, r0, r1) => { ctx.moveTo(Math.cos(a) * r0, Math.sin(a) * r0); ctx.lineTo(Math.cos(a) * r1, Math.sin(a) * r1); };
+      const arcTo = (a, b) => { ctx.moveTo(Math.cos(Math.min(a, b)) * y, Math.sin(Math.min(a, b)) * y); ctx.arc(0, 0, y, Math.min(a, b), Math.max(a, b)); };
+      // enfant et fratrie
+      ctx.beginPath();
+      const ends = [m];
+      if (child) { const a = near(child.mid, m); ends.push(a); seg(a, rIn, y); } else seg(m, centerR, y);
+      if (rOut > rIn + px) for (const b of sibs) { const a = near(b.mid, m); ends.push(a); seg(a, rIn, y); }
+      const lo = Math.min(...ends), hi = Math.max(...ends);
+      if (hi - lo > 1e-4) arcTo(lo, hi);
+      if (rOut > y) seg(m, y, rOut);
+      ctx.strokeStyle = NOIR;
+      ctx.lineWidth = (on ? 3.5 : 1.8) * px;
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(Math.cos(m) * rOut, Math.sin(m) * rOut, (on ? 4.5 : 3.2) * px, 0, TAU);
+      ctx.fillStyle = NOIR;
+      ctx.fill();
+      ctx.lineCap = 'butt';
+    };
+    for (const f of tree.fams.values()) {
+      const on = fil ? fil.fams.has(f.blk) : hot ? hot.fams.has(f.blk) : false;
+      ctx.globalAlpha = fil && !on ? FADE : 1;
+      line(f, on);
+    }
+    ctx.globalAlpha = 1;
     // centre
     const drawHalf = (from, to, fill) => {
       ctx.beginPath();
@@ -240,8 +368,9 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       // lignes centrées sur (x, y0), à taille fixe à l'écran
       ctx.fillStyle = ink;
       let y = y0 - (lines.reduce((h, [, b]) => h + (b ? LH_NAME : LH_SUB), 0) * px) / 2;
-      for (const [t, b] of lines) {
+      for (const [t, b, c] of lines) {
         const h = (b ? LH_NAME : LH_SUB) * px;
+        ctx.fillStyle = c || ink;
         ctx.font = `${b ? 600 : 400} ${(b ? NAME : SUB) * px}px ${fontFamily}`;
         ctx.fillText(t, x, y + h / 2);
         y += h;
@@ -264,8 +393,9 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     // étiquettes : la version la plus complète qui tient dans la case, toujours à la même taille
     for (const w of items) {
       if (!visible(w)) continue;
-      const lay = place(w, s);
+      const lay = labelOf(w, s);
       if (!lay) continue;
+      ctx.globalAlpha = fil && !fil.rows.has(w) ? FADE + 0.1 : 1;
       const rc = lay.rc * px;
       ctx.save();
       ctx.translate(Math.cos(w.mid) * rc, Math.sin(w.mid) * rc);
@@ -275,60 +405,10 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       write(lay.v.ls, 0, 0, w.col.ink);
       ctx.restore();
     }
+    ctx.globalAlpha = 1;
     // pas de pastilles « à savoir » sur la roue (jugées pas jolies, 9 décembre 2026) :
     // l'anecdote et les récits restent dans la fiche
-    // fil rouge
-    if (thread && selected && short) {
-      // roue courte : les cases du chemin sont entourées de rouge, pour ne pas barrer les noms
-      for (const id of thread) {
-        const w = id !== selected && id !== root && byId.get(id);
-        if (!w) continue;
-        const a0 = w.a0 * RAD, a1 = (w.a0 + w.s) * RAD, k = 2 * px;
-        ctx.beginPath();
-        ctx.arc(0, 0, w.r1 - k, a0 + k / w.r1, a1 - k / w.r1);
-        ctx.arc(0, 0, w.r0 + k, a1 - k / w.r0, a0 + k / w.r0, true);
-        ctx.closePath();
-        ctx.lineWidth = 2 * px;
-        ctx.strokeStyle = THREAD;
-        ctx.stroke();
-      }
-    } else if (thread && selected) {
-      const pts = [];
-      for (const id of thread) {
-        if (id === root) { pts.push([0, 0]); continue; }
-        if (!root && (id === 'carole' || id === 'olivier')) {
-          const x = side === 'both' ? (id === 'carole' ? -centerR * 0.47 : centerR * 0.47) : 0;
-          if (side === 'both' || (side === 'c') === (id === 'carole')) pts.push([x, 0]);
-          continue;
-        }
-        const w = byId.get(id);
-        if (w) pts.push([Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm]);
-      }
-      if (pts.length > 1) {
-        ctx.lineJoin = 'round';
-        ctx.lineCap = 'round';
-        ctx.beginPath();
-        pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
-        ctx.strokeStyle = 'rgba(255,255,255,0.95)';
-        ctx.lineWidth = 8 * px;
-        ctx.stroke();
-        ctx.strokeStyle = THREAD;
-        ctx.lineWidth = 3.5 * px;
-        ctx.stroke();
-        for (const [x, y] of pts) {
-          ctx.beginPath();
-          ctx.arc(x, y, 4.5 * px, 0, TAU);
-          ctx.fillStyle = THREAD;
-          ctx.fill();
-          ctx.lineWidth = 2 * px;
-          ctx.strokeStyle = '#fff';
-          ctx.stroke();
-        }
-      }
-    }
-    // case choisie
     // case choisie : l'occurrence touchée (implexe) si elle est encore dans la roue, sinon la première
-    const sel = selected && (S.selW && S.selW.id === selected && S.selItems === items ? S.selW : byId.get(selected));
     if (sel) {
       const a0 = sel.a0 * RAD, a1 = (sel.a0 + sel.s) * RAD;
       ctx.beginPath();
@@ -369,30 +449,26 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     }
   };
 
-  // Cadrage d'ouverture. Roue courte : entière à l'écran, sauf si ses anneaux devenaient trop minces
-  // pour un nom (téléphone) ; on la fait alors glisser. Roue complète : les premières générations.
-  const topBar = root ? 48 : 0; // place du chemin affiché en haut
-  const homeScale = () => {
+  // Cadrage d'ouverture. Roue courte : déjà calculée en pixels pour la place libre (échelle 1).
+  // Roue complète : les premières générations.
+  const homeView = () => {
     const S = st.current;
-    const m = Math.min(S.w, S.h - topBar);
+    const I = { top: 0, bottom: 0, left: 0, right: 0, ...inset };
+    // centre de l'écran, décalé juste assez pour rester dans la place libre (fiche, barres)
+    const mid = (size, a, b, R) => {
+      const lo = a + R, hi = size - b - R;
+      return (lo <= hi ? Math.min(hi, Math.max(lo, size / 2)) : (a + size - b) / 2) - size / 2;
+    };
     if (short) {
-      const R = data.rings[data.rings.length - 1];
-      const ring = (R - data.rings[0]) / (data.rings.length - 1);
-      return Math.min(Math.max((m / 2 - 10) / R, (S.w < 760 ? 72 : 66) / ring), 105 / ring);
+      const R = data.R + 3;
+      return { s: 1, tx: mid(S.w, I.left, I.right, R), ty: mid(S.h, I.top, I.bottom, R) };
     }
+    const m = Math.min(S.w, S.h);
     const ring = data.rings[2] - data.rings[1];
     const want = (ring * m) / (2 * 78);
     let R = data.rings[Math.min(2, data.rings.length - 1)];
     for (let k = 2; k <= 5 && k < data.rings.length; k++) if (data.rings[k] <= want) R = data.rings[k];
-    return (m / (2 * Math.min(maxR, R))) * 0.98;
-  };
-  // sur grand écran, la fiche ouverte cache la droite : la roue se décale juste assez
-  const homeView = (open) => {
-    const S = st.current;
-    const s = homeScale();
-    const R = Math.min(data.rings[data.rings.length - 1] * s, S.w / 2);
-    const over = open && S.w > 900 ? Math.max(0, S.w / 2 + R + 14 - (S.w - FICHE)) : 0;
-    return { s, tx: -Math.min(over, Math.max(0, S.w / 2 - R - 14) + 60), ty: topBar / 2 };
+    return { s: (m / (2 * Math.min(maxR, R))) * 0.98, tx: -I.right / 2, ty: (I.top - I.bottom) / 2 };
   };
   const go = (to, ms = 600) => {
     const S = st.current;
@@ -400,7 +476,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   };
   const fit = () => {
     const S = st.current;
-    Object.assign(S, homeView(!!selected), { anim: null, before: null, dirty: true, atHome: true });
+    Object.assign(S, homeView(), { anim: null, dirty: true, atHome: true });
   };
 
   const fnRef = useRef({});
@@ -430,7 +506,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   useEffect(() => {
     st.current.dirty = true;
     st.current.content = true;
-  }, [items, labels, selected, hover, thread]);
+  }, [items, labels, selected, hover]);
 
   // taille
   useEffect(() => {
@@ -459,28 +535,10 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   useEffect(() => { fit(); /* nouvelle roue : on recadre */ // eslint-disable-next-line
   }, [data, side]);
   // fiche ouverte ou fermée : la roue courte, si on ne l'a pas déplacée, se recentre dans la place libre
+  const ins = inset ? [inset.top, inset.bottom, inset.left, inset.right].join() : '';
   useEffect(() => {
-    if (short && st.current.atHome && st.current.w >= 760) go(homeView(!!selected), 350); // eslint-disable-next-line
-  }, [!!selected]);
-  // téléphone : la fiche couvre le bas ; on remonte la case touchée si elle est cachée, et on revient
-  // au même endroit quand la fiche se ferme
-  useEffect(() => {
-    const S = st.current;
-    if (S.w >= 760) return;
-    if (!selected) {
-      if (S.before && !S.anim) go(S.before, 350);
-      S.before = null;
-      return;
-    }
-    const w = S.selW && S.selW.id === selected && S.selItems === items ? S.selW : byId.get(selected);
-    if (!w) return;
-    const free = Math.max(120, S.h * 0.38); // hauteur laissée libre par la fiche (62 %)
-    const y = S.h / 2 + S.ty + Math.sin(w.mid) * w.rm * S.s;
-    if (y < free - 30 && y > 30) return;
-    if (!S.before) S.before = { s: S.s, tx: S.tx, ty: S.ty };
-    go({ s: S.s, tx: S.tx, ty: S.ty + free * 0.6 - y }, 350);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selected]);
+    if (short && st.current.atHome) go(homeView(), 350); // eslint-disable-next-line
+  }, [ins]);
 
   const toWorld = (sx, sy) => {
     const S = st.current;
@@ -499,7 +557,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     for (const w of items) {
       if (r < w.r0 || r >= w.r1) continue;
       const d = (((a - w.a0) % 360) + 360) % 360;
-      if (d < w.s) return { id: w.id, w };
+      if (d < w.s) return w.id ? { id: w.id, w } : null;
     }
     return null;
   };
@@ -521,7 +579,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   useImperativeHandle(ref, () => ({
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
     fit: () => go({ s: (Math.min(st.current.w, st.current.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 }),
-    home: () => { st.current.atHome = true; go(homeView(!!selected)); },
+    home: () => { st.current.atHome = true; go(homeView()); },
     focus: (id) => focusItem(byId.get(id)),
     // implexe : nombre de cases de la personne, et passage à la case suivante
     count: (id) => items.reduce((n, w) => n + (w.id === id ? 1 : 0), 0),
@@ -534,7 +592,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       return focusItem(list[(i + 1) % list.length]);
     },
     has: (id) => byId.has(id) || id === root || (!root && (id === 'carole' || id === 'olivier')),
-  }), [byId, items, maxR, labels, selected]);
+  }), [byId, items, maxR, labels, selected, ins]);
 
   // centre la roue sur une case précise (et la retient comme case choisie)
   function focusItem(w) {
@@ -546,17 +604,19 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
     // on zoome juste assez pour lire toute la case ; si on la lit déjà, on ne bouge pas
     const lim = (Math.min(S.w, S.h) / (2 * maxR)) * 120;
-    const h = homeView(true);
+    const h = homeView();
     let ns = h.s;
-    const need = short ? 1 : 0; // roue courte : le nom et les dates suffisent
+    const need = short ? 5 : 1; // roue courte : le nom suffit
     while (ns < lim) { const l = place(w, ns); if (l && l.v.rank <= need) break; ns *= 1.12; }
-    if (short && ns <= h.s * 1.3 && S.w >= 760) {
+    const I = { top: 0, bottom: 0, left: 0, right: 0, ...inset };
+    const sx = S.w / 2 + h.tx + x, sy = S.h / 2 + h.ty + y;
+    if (short && sx > I.left + 20 && sx < S.w - I.right - 20 && sy > I.top + 20 && sy < S.h - I.bottom - 20) {
       S.atHome = true;
       go(h, 500);
     } else {
       // laisser la place à la fiche : à droite sur grand écran, en bas sur téléphone
-      const shift = S.w > 900 ? -FICHE / 2 : 0;
-      const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
+      const shift = (I.left - I.right) / 2;
+      const shiftY = (I.top - I.bottom) / 2;
       S.atHome = false;
       go({ s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY }, 900);
     }
@@ -611,7 +671,6 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       S.ty += dy;
       S.anim = null;
       S.atHome = false;
-      S.before = null;
       S.dirty = true;
       last = p;
       F().setHover(null);
@@ -624,6 +683,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       if (ptrs.size === 0 && moved < 6) {
         const h = F().hit(p[0], p[1]);
         const S = st.current;
+        F().setHover(null);
         S.selW = h && h.w ? h.w : null;
         S.selItems = F().items;
         S.dirty = true;
