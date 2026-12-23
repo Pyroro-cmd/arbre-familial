@@ -624,3 +624,22 @@ de large) ; lien d'une vue : `/ark:/77977/<id>/daogrp/0/<vue>`.
 Dans la visionneuse, `/visualizer/api?arkName=<ark>&uuid=<image>` donne la liste des images par paquets d'une quinzaine (repartir
 de la dernière) ; image : `/images/<uuid>.jpg` ; lien direct : `/ark:/33518/<ark>/<uuid>`. À Roubaix, la table de l'année est
 au début du registre, ou au début de la bobine suivante.
+
+## Actes des générations 3 et 4 (N6) (23 décembre 2026, Nils)
+
+**Fait (premier lot, neuf actes lus)** : quatre mariages du Nord (van Hille-Piat, Roubaix 1890 ; Leman-Trentesaux, Tourcoing 1894 ;
+Trentesaux-Destombes, Tourcoing 1862 ; Leman-Lecomte, Bousbecque 1868), le mariage Rabourdin-Besnard (Dreux, 28 mai 1892) et quatre
+naissances (Rose Clémentine Piat, Marguerite Trentesaux, Émile Leman, Eugénie Besnard). 19 frères et sœurs créés.
+Trace : `scripts/archives/2026-12-23-actes-generations-3-4-nord-dreux.*`.
+
+**Corrigé** : mariage van Hille-Piat à Roubaix et non à Lomme (table de Lomme 1890 lue en entier) ; Henri Rabourdin né le 30 novembre 1862 ;
+Marguerite Trentesaux née le 8 juillet 1871, morte le 19 janvier 1950 ; Marie Élise Lecomte vivante en 1894.
+
+**Doutes** : William van Hille né le 17 février 1867 (acte de mariage) ou le 27 (arbres) ; Achille van Renynghe né en 1840 ou vers 1848.
+
+**Reste** :
+- Jollivet (Paris, 7 avril 1870) : naissance ; Lepeuvre (Conflans, 1832 et 1917) : Yvelines.
+- Julien Bouchard (Beaune, 7 avril ou 4 juillet 1833), Clara Cuginaud (Bordeaux, 1844), leur mariage (22 juillet 1862), Émilie Bouchard (Bordeaux, 9 juin 1881).
+- Justa Élise van Renynghe (Poperinge, 1838) et la naissance de William (Dixmude, 1867) : Belgique.
+- Pennehouat, Perrot, les deux Boncors : Lanrivain, Saint-Nicolas-du-Pélem, Rostrenen (site des Côtes-d'Armor en panne le 23 décembre).
+- Décès : Jean Trentesaux (Tourcoing, 22 juillet 1901), Marie Louise Destombes (Tourcoing, 9 octobre 1913), Marie Élise Lecomte (1927 ?).

@@ -72,7 +72,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | fait (23 décembre) : parents, grands-parents et quatre arrière-grands-parents, 17 fiches |
 | N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | fait (23 décembre) : 13 personnes sur 14 ont leurs parents (162 fiches) ; pour Marie Rose Le Coedic, une piste à confirmer quand les archives des Côtes-d'Armor remarcheront |
 | N7 | Fiches en une seule liste chronologique, ligne métier / mandat en haut : **toutes les fiches (près de 3 000)**. Dates `d` déjà posées sur les « Archives et faits » ; restent les métiers cachés dans les notes à remettre dans `job`, dans l'ordre | toutes les fiches relues | plus tard (demande de Nils) |
-| N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | en cours (Nils, 23 décembre) |
+| N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | en cours (Nils, 23 décembre) : 11 sur 21 faits (Nord, Dreux) ; reste Paris, Conflans, Beaune, Bordeaux, Belgique et Côtes-d'Armor |
 
 ## Demandes à l'autre
 
@@ -105,7 +105,7 @@ Format : date, de qui, pour qui, quoi.
     Jeanne Claude Jacquot (née en 1773) ; acte de naissance de Mathurine Pinsivy en image (arbre « clarinette19 », N5) ;
   - Louis Benoît van Renynghe (`renynghe_lbj`), Poperinge 1778-1833, fils de Philippe Benoît (1745-1804) et de Marie
     Josèphe Vandewalle (1740-1812) ; Marie-Madeleine du Flocq 1768-1824 (arbre « lvanrenynghe ») ;
-  - Marguerite Trentesaux (`trentesaux_m`) morte à Steenwerck le 19 janvier 1950 (la base dit 1952) ; Auguste Joseph
+  - Marguerite Trentesaux (`trentesaux_m`) morte à Steenwerck le 19 janvier 1950 (**fait le 23 décembre : confirmé par la note en marge de sa naissance**) ; Auguste Joseph
     Destombes (`fv_destombes1790`) mort en 1853 ; plusieurs actes en image (arbre « mezaju ») ;
   - Virginie Louise van Woumen (`woumen_vl`) 1799-1858 (arbre « philippeoryx »).
 - 23 décembre 2026, Roman pour Nils : textes de contenu à reprendre, vus pendant la relecture :
