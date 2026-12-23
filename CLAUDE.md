@@ -173,7 +173,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.**
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D5 (design) en cours chez Roman.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
