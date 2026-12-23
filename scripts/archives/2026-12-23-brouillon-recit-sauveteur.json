@@ -1,0 +1,39 @@
+{
+ "etat": "brouillon, pas publié : accord de Nils attendu ; remplacerait le récit « Sauveteur au Havre » (notices, ord 36)",
+ "data": {
+  "a": 1834,
+  "b": 1888,
+  "p": "1864-1878",
+  "t": "L'homme qui sauva l'évêque de Gibraltar",
+  "th": "Mer",
+  "fi": 90,
+  "x": [
+   "Le 3 août 1876, vers neuf heures et demie du matin, l'« Éclair » va quitter le Grand-Quai du Havre pour Trouville. La famille Trower s'engage sur la passerelle : le père, évêque anglican de Gibraltar, sa femme Élisabeth et leurs filles. Un coup de mer écarte le bateau. La passerelle glisse, et trois personnes tombent à l'eau.",
+   "Quatre hommes se jettent aussitôt dans le bassin, sans prendre le temps d'ôter leurs vêtements. L'un d'eux s'appelle Joseph Désiré Certain. Il a 42 ans et travaille à la poste maritime. Malgré la mer agitée, ils tiennent les naufragés à la surface jusqu'à l'arrivée d'une embarcation. L'évêque, 68 ans, est sauvé. Sa femme, 72 ans, meurt moins d'une heure plus tard, à l'hôtel de l'Amirauté.",
+   "Trois semaines après, le ministre de la Marine lui donne une médaille d'argent. C'est la deuxième : il en avait déjà reçu une en 1864, quand il transportait les dépêches de la poste maritime. En octobre, les sauveteurs du Havre l'élisent à leur conseil d'administration.",
+   "Le 20 décembre 1877, il recommence, à terre cette fois : il arrête des chevaux emportés, au péril de sa vie. Sa fille Marie a un mois. Ce geste lui vaut la médaille d'or.",
+   "La suite est plus sombre. Sa femme, Angélique Dodet, meurt à l'asile en 1883. Deux ans plus tard, il confie ses deux enfants à une grand-tante de Paris. Il meurt au Havre en 1888, à 54 ans. Son fils Joseph Henri, filleul du président des sauveteurs du Havre, fondera la branche parisienne des Certain."
+  ],
+  "hy": "Pour la médaille de 1876, le journal écrit « Jean Certain » : sans doute une erreur, car le métier, la ville et l'année correspondent. Le récit du 20 décembre 1877 n'a pas été retrouvé.",
+  "s": "Journal de Rouen (8 juin 1864, 4 et 27 août 1876, 12 octobre 1876, 21 août 1878) ; état civil du Havre ; albums d'Étienne Certain.",
+  "L": [
+   [
+    "Le sauvetage, Journal de Rouen, 4 août 1876",
+    "https://www.archivesdepartementales76.net/ark:/50278/da0aac55825e38353a4bdfd141096c0f/dao/0/2"
+   ],
+   [
+    "La médaille d'or, Journal de Rouen, 21 août 1878",
+    "https://www.archivesdepartementales76.net/ark:/50278/03d4ee5af1cf42531fe380d91656fcde/dao/0/1"
+   ],
+   [
+    "La médaille de 1864, Journal de Rouen, 8 juin 1864",
+    "https://www.archivesdepartementales76.net/ark:/50278/32552fed7cd548b2ba57e4332b2974af/dao/0/2"
+   ]
+  ],
+  "ids": [
+   "certain_js",
+   "dodet_a",
+   "certain_jh"
+  ]
+ }
+}

@@ -432,6 +432,8 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   (lecture partielle) ; contrat de mariage devant notaire à Conflans-Sainte-Honorine (nom à relire). Rien de plus
   sur sa mère : l'acte confirme seulement qu'elle est morte. La date du 15 juin (et non 19) est confirmée :
   corrigée sur les fiches le 19 décembre 2026.
+- Fiche `dodet_a` = recueil des recherches depuis le 23 décembre 2026 (choix de Nils) : y ajouter toute nouveauté, hypothèses dans « À vérifier ». L'hypothèse
+  de la syphilis n'y est pas écrite (indice trop faible, fiche lue par la famille).
 - Ne rien en déduire sur sa maladie : diagnostic, date d'entrée et demandeur restent inconnus.
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
