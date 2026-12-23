@@ -179,7 +179,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
-- Arbre : 3 083 personnes (23 décembre 2026), aucun lien cassé.
+- Arbre : 3 106 personnes (23 décembre 2026), aucun lien cassé.
 
 ## En cours
 
@@ -197,7 +197,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Étapes C et D faites (20 décembre 2026) : Mémoire des hommes à sa nouvelle adresse ; test de lecture 10 sur 10 justes.
   Suite du plan (`docs/PLAN-ARCHIVES.md`) : lecture par lots ; méthodes AD76, Nord, Yvelines, Paris dans `docs/PISTES.md`.
 - Bilan du 20 décembre 2026 (`docs/PLAN-ARCHIVES.md`, partie 7) : 2 657 ancêtres sans acte lu, 47 bouts de lignée
-  proches (générations 4-7) ; ordre : prolonger ces lignées (Auffret-Cévaër fait le 20 décembre ; Vimont fait le 23 ; reste la génération 5), sourcer les générations 2-5,
+  proches (générations 4-7) ; ordre : prolonger ces lignées (Auffret-Cévaër fait le 20 décembre ; Vimont et génération 5 faits le 23, sauf Le Coedic), sourcer les générations 2-5,
   dates manquantes, fin de l'étape C, dispenses. 1 photo en attente de validation.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée).
@@ -227,6 +227,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : **N5 terminée : 13 personnes sur 14 de la génération 5 ont leurs parents.** Grivot et Dufour trouvés à Chécy (cinq actes lus : mariage de 1822, naissances de 1823, 1826 et 1833, mariage Rabourdin de 1855) : leurs vrais prénoms étaient Louis Augustin et Appoline. 23 fiches créées, 3 106 personnes. Marie Rose Le Coedic : une piste notée « à vérifier ». Méthode des Archives du Loiret notée. Suite : N6. Trace : `scripts/archives/2026-12-23-parents-grivot-dufour.*`.
 - 2026-12-23, Nils : **N5, suite : les quatre du Finistère et Saladin-Hervault ont leurs parents** : quatre actes lus (mariages de Saint-Ségal 1806 et Quimerch 1809, décès de 1851, naissance de Catherine Cévaër, le 6 avril 1820 et non le 20) ; Saladin et Hervo d'après un arbre qui cite l'état civil. 66 fiches créées, 3 083 personnes. Restent Grivot, Dufour et Le Coedic. Trace : `scripts/archives/2026-12-23-parents-finistere-rostrenen.*`.
 - 2026-12-23, Roman : **roue et branches refaites, « on s'y perd une fois qu'on zoome »** (retour de Roman). Zoomer ne grossit plus le dessin : la personne visée passe au centre et ses ancêtres prennent toute la place ; la roue reste entière et les noms sont toujours écrits, même pendant le mouvement. Les deux parents sont exactement au-dessus de l'enfant, avec « parents de Gérard » écrit entre les deux ; plus de traits à suivre. Panneau « Vous êtes ici » : chemin depuis Carole ou Olivier, bouton pour redescendre, petite carte de toute la famille. Fratries trop nombreuses : une case « 5 frères et sœurs ». **Branches** : des cartes lisibles et un bouton « … ancêtres » pour aller plus loin, à la place de la vue d'ensemble. Vérifié : les 3 017 personnes ont leur nom écrit dans une roue ; 8 tailles d'écran. Demande de Nils sur la présentation des fiches vue, à faire ensuite.
 - 2026-12-23, Nils : **N5, suite : familles Fery, Jacquot et Pinsivy** : trois actes lus à Athesans (Haute-Saône), dont le mariage de 1792 qui nomme les quatre grands-parents de Michel Fery ; parents et grands-parents de Joseph Pinsivy d'après un index breton. 45 fiches créées (12 frères et sœurs de Léonie Féry compris), 3 017 personnes ; une filiation fausse d'un arbre en ligne écartée (Girod). Restent Le Coedic (site breton en panne), Saladin, Hervault, Grivot, Dufour et les quatre du Finistère. Présentation chronologique : pour toutes les fiches, plus tard (N7). Trace : `scripts/archives/2026-12-23-parents-fery-pinsivy.*`.
@@ -236,4 +237,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Roman : **la roue s'ouvre complète, avec toutes les générations** (demande de Roman ; avant : 3 ou 4 générations). À l'ouverture, les plus proches sont écrits (3 générations sur ordinateur, parents et grands-parents sur téléphone) et toutes les autres sont de fins cercles de couleur ; en zoomant, les cercles s'épaississent et les noms, photos et dates apparaissent, toujours à la même taille ; cases égales sur un même cercle, trait de l'enfant à ses deux parents jusqu'au bout. Toucher une case trop petite s'en approche. Réponses de Roman aux propositions : oui à P3, P4, P5, P6, P7 (avec import de documents) et P8 ; non à P1 et P2 (`docs/REPARTITION.md`).
 - 2026-12-23, Nils : Angélique Dodet (N1) : recherches en ligne finies ; aucun autre enfant né au Havre entre 1873 et 1877 (fiche complétée), rien dans le *Journal de Rouen* de 1882-1883 ; restent les deux courriels. N4 (parents de Céleste Vimont) commencée. Trace : `scripts/archives/2026-12-23-naissances-certain-havre-1873-1877.*`.
 - 2026-12-23, Nils : Angélique Dodet : point sur ce qui reste à chercher, classé par intérêt (`docs/PISTES.md`) ; priorité aux deux courriels, toujours pas envoyés.
-- 2026-12-23, Nils : récit « L'homme qui sauva l'évêque de Gibraltar » publié à la place de « Sauveteur au Havre » (accord de Nils ; ancien texte gardé dans `scripts/archives/2026-12-23-recit-sauveteur.json`) ; titre et année changés dans `lib/recits.js` pour garder l'étoile et la date (1876).

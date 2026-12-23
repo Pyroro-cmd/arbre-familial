@@ -595,7 +595,21 @@ frères de Catherine, René et Yves, nés en 1819 : absents de la table des nais
 **Pierre Jean Saladin et Marie Françoise Hervault (Hervo) : parents trouvés** par l'arbre « jmeurgey », qui cite l'état civil sur
 Filae : actes à lire (Rostrenen, mariages du 8 février 1797, du 20 octobre 1814 et du 22 octobre 1833).
 
-**Grivot-Dufour (Chécy)** : seulement la date du mariage Rabourdin-Grivot (12 juin 1855) ; aucun arbre ne donne leurs parents.
+**Louis « Auguste » Grivot et « Pauline » Dufour : parents trouvés** (Chécy, cinq actes lus). Leurs vrais prénoms sont Louis Augustin et
+Appoline, d'où l'échec des recherches par nom. Mariage du 22 octobre 1822. Lui : Jean Adrien Grivot × Marie Victoire Adélaïde Belthoise ;
+elle : Claude Dufour (mort en 1818) × Marie Fouqueau (morte en 1815). L'arbre « joelfarcy », qui cite les registres, remonte les Grivot
+jusque vers 1650 (Barthélémy Grivot 1716-1797 × Marie Vibert ; Simon Belletoise 1687-1752 × Catherine Martin) : à reprendre plus tard.
+Reste : mariage Dufour-Fouqueau (avant 1790, registres de Chécy en ligne) ; décès de Louis Augustin (15 juillet 1877) et de Pauline ;
+Adèle Marcelle Victoire Grivot, mariée à Chécy le 30 novembre 1830 avec un Bouillet, sans doute sœur de Louis Augustin ; Ernest Grivot, qui
+signe en 1855 ; Dufour-Rouard, maire de Chécy.
+
+**Marie Rose Le Coedic** : l'arbre « alchrist22 » en donne une née à Saint-Mayeux le 22 octobre 1798, fille de Jacques Le Coedic (1750-1812) et de
+Marie Rose Minguy (morte en 1821), sans mari connu. Très possible, pas prouvé : pas de lien créé. À confirmer par le mariage du 30 mai 1818.
+
+**Méthode des Archives du Loiret** (archives-loiret.fr) : clic « Continue » à faire par la personne, une fois. Même logiciel que l'Eure-et-Loir :
+page `/faire-vos-recherches/archives-numerisees/etat-civil`, moteur `arko_default_61e6b3f775f99`, champ commune
+`arko_default_61e6b4731902f` (valeur `<commune>`, `extras[mode]=input`), `--resultSize=100` ; la liste arrive après quelques secondes. Images :
+`src` du JSON + `/full/900,/0/default.jpg` ; lien d'une vue : `ARKLink` sans la suite `.fiche=…`. Tables 1792-1832 de Chécy : 4 NUM 89/17.
 
 **Finistère, trouver un registre** : `/archive/resultats/etatcivil/tableau/<fonds>/n:138/limit:50/page:<n>?RECH_commune=<commune>&REch_commune=<commune>`
 (fonds : `FRAD029_00003E277` pour Quimerch) ; `/ark:/72506/<id>/manifest` donne les images (une demande à la fois, sinon refus).
