@@ -731,7 +731,8 @@ et Virginie van Woumen, ont maintenant leur mariage (relevé, voir ci-dessous).
 - Ajoutés : Virginie Marie Caroline (× Castelein, 1850), Clémence Louise (× Holvoet, 1829), Thérèse Adélaïde (× Debreyne, 1799), Louis Joseph (× Degrave, 1818),
   Charlotte van Woumen (× Holvoet, 1826).
 - Pas trouvés : naissance de 1799 et décès de 1847 de Charles Robert, dates de Virginie. Pour voir les actes eux-mêmes : Archives de l'État belges
-  (compte gratuit à créer par Nils) ou FamilySearch.
+  (compte créé par Nils le 23 décembre 2026) ou FamilySearch. À faire dès que son ordinateur répond : mariage de Beerst (6 juin 1823), double mariage de
+  Dixmude (13 août 1798), puis naissance (1799) et décès (1847) de Charles Robert.
 
 **Liens directs** : plus aucun élément « Archives et faits » ne pointe vers un accueil ou un formulaire. Les actes des Côtes-d'Armor de 1793 à 1905 sont sur Filae
 avec l'image. Quand l'élément résume plusieurs actes, le lien mène au plus parlant, nommé dans la source, ou à une recherche Filae déjà remplie.
