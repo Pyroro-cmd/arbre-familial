@@ -637,9 +637,21 @@ Marguerite Trentesaux née le 8 juillet 1871, morte le 19 janvier 1950 ; Marie �
 
 **Doutes** : William van Hille né le 17 février 1867 (acte de mariage) ou le 27 (arbres) ; Achille van Renynghe né en 1840 ou vers 1848.
 
+**Deuxième lot (six actes lus, Bordeaux, Paris, Conflans)** : naissances de Geneviève Jollivet (Paris 1er, **16 avril 1870**, et non le 7),
+de Louise Éléonore Lepeuve (Conflans, 18 février 1832), de Clara Cuginaud (Bordeaux, 1er octobre 1844) et d'Émilie Bouchard (9 juin 1881) ;
+mariages Bouchard-Cuginaud (Bordeaux, 22 juillet 1862) et Lepoutre-Bouchard (Bordeaux, **12 janvier 1904**, et non le 14). Un oncle Dagoty
+retrouvé (Joseph Édouard, sans doute le septième enfant). Trace : `scripts/archives/2026-12-23-actes-generations-3-4-bordeaux-paris-conflans.*`.
+
+**Méthode Archives Bordeaux Métropole** (archives.bordeaux-metropole.fr, s'ouvre seul) : liste des registres par
+`/archive/resultats/etatcivil/n:43?rech_commune=Bordeaux&rech_unitdate_debut=1862&rech_unitdate_fin=1862&type=etatcivil` (trois sections par an, deux avant 1853
+environ) ; `/ark:/75241/<id>/manifest` donne toutes les images ; image : `<adresse>/full/900,/0/default.jpg` ; lien d'une vue :
+`/ark:/75241/<id>/daogrp/0/<vue>`. Table de l'année à la fin de chaque registre.
+**Méthode Archives de Paris, compléments** : page « consulter-les-actes-detat-civil », taper la date de l'acte puis « Valider », 100 résultats par
+page ; `/_recherche-api/visionneuse-infos/arko_default_64ca19f9b29b5/<fiche>/arko_default_64ca1b1754490/image/<id>` donne les images.
+**Yvelines** : le clic « Continue » marche aussi dans le navigateur de l'appli ; une recherche sur l'année 1917 ne donne aucun registre en ligne.
+
 **Reste** :
-- Jollivet (Paris, 7 avril 1870) : naissance ; Lepeuvre (Conflans, 1832 et 1917) : Yvelines.
-- Julien Bouchard (Beaune, 7 avril ou 4 juillet 1833), Clara Cuginaud (Bordeaux, 1844), leur mariage (22 juillet 1862), Émilie Bouchard (Bordeaux, 9 juin 1881).
+- Dates exactes des huit frères et sœurs d'Émilie Bouchard (Bordeaux, 1863-1878 : tables décennales 7 E) ; acte de décès de Clara (1921) et de Julien (1921).
 - Justa Élise van Renynghe (Poperinge, 1838) et la naissance de William (Dixmude, 1867) : Belgique.
 - Pennehouat, Perrot, les deux Boncors : Lanrivain, Saint-Nicolas-du-Pélem, Rostrenen (site des Côtes-d'Armor en panne le 23 décembre).
 - Décès : Jean Trentesaux (Tourcoing, 22 juillet 1901), Marie Louise Destombes (Tourcoing, 9 octobre 1913), Marie Élise Lecomte (1927 ?).

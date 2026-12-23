@@ -1,0 +1,3973 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "N6, deuxième lot : Bordeaux, Paris, Conflans",
+ "fiches_creees": {
+  "emgd_jed": {
+   "n": "Joseph Édouard Gautier-Dagoty",
+   "b": "vers 1833",
+   "d": "après le 22 juillet 1862",
+   "note": "Frère d'Émilie Dagoty, témoin du mariage de sa nièce Clara Cuginaud à Bordeaux. Sans doute le septième enfant du miniaturiste, le seul qui manquait.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    }
+   ],
+   "unc": "Âge d'après l'acte de 1862 (29 ans).",
+   "src": [
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Rentier à Bordeaux",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  }
+ },
+ "fiches_modifiees": {
+  "jollivet_e": {
+   "n": "Marie Geneviève Émilie Jollivet",
+   "b": "16 avril 1870, Paris",
+   "d": "6 avril 1911, Cormeilles-en-Parisis",
+   "note": "Prénom d'usage : Geneviève. Morte de la tuberculose.",
+   "sp": "Joseph Henri Certain (15 juin 1895, Paris 1er)",
+   "spl": [
+    {
+     "id": "certain_jh",
+     "n": "Joseph (Henri) Certain"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    },
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "gabriel_c",
+     "n": "Gabriel Joseph Certain"
+    },
+    {
+     "id": "certain_marcel",
+     "n": "Marcel Certain"
+    },
+    {
+     "id": "certain_marie97",
+     "n": "Marie Jeanne Certain"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "unc": "Son acte de mariage et les albums disent « 7 avril » 1870 ; l'acte de naissance donne le 16.",
+   "src": [
+    [
+     "Geneanet, Pierfit, Émilie Jollivet x Joseph Henri Certain",
+     "https://gw.geneanet.org/pierfit?lang=fr&m=P&v=emilie"
+    ],
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Album « La maison Latombe & Certain, Drapiers » (archives d'Étienne Certain), p. 4-10",
+     ""
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "af49",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    }
+   ]
+  },
+  "jollivet_d": {
+   "n": "Marcelin Désiré Jollivet",
+   "b": "12 février 1832, Conflans-Sainte-Honorine",
+   "d": "24 août 1916, Contrisson",
+   "note": "Marié à l'église Saint-Vincent-de-Paul de Paris. Retiré au 26 quai de la République à Conflans, où la famille se réunissait l'été ; il s'y fit construire un caveau. Ses parents lui payèrent un remplaçant pour le service militaire (1854). Marié le 12 janvier 1855 à l'église Saint-Vincent-de-Paul de Paris.",
+   "sp": "Éléonore Lepeuve (12 janvier 1855, Paris)",
+   "spl": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_lm",
+     "n": "Louis Marcellin Jollivet"
+    },
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_mlm",
+     "n": "Marie Louise Marceline Jollivet"
+    },
+    {
+     "id": "jollivet_lfa",
+     "n": "Louis Félix Armand Jollivet"
+    }
+   ],
+   "unc": "Lieu de décès : Contrisson selon l'arbre en ligne, « Paris ? » selon le relevé de 1996. Mort le 24 août 1918 selon le texte d'Étienne Certain reproduit dans le dossier Ceribelli.",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4-8",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "af49",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Épicier fruitier à Paris, rentier",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1832-02-13",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, naissances 1832, acte n° 7 (4E 685, vue 285)",
+     "t": "Acte de naissance du 13 février 1832 à 13 h : né la veille à 23 h chez sa grand-mère, veuve de Pierre Louis Jollivet, à la Fin d'Oise ; fils de Louis Marcelin Jollivet, 27 ans, compagnon d'arches au pont de Pontoise, et de Marie Opportune Cochon, 30 ans. Témoins : Louis Vincent Jollivet, 40 ans, aubergiste, cousin, et un Charlet, 43 ans, oncle. Le père signe (relu le 20 décembre 2026).",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1862",
+     "k": "fait",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès de ses parents (1862, acte 15 ; 1868, acte 26)",
+     "t": "En 1862 et en 1868, il est marchand fruitier à Paris, rue Fontaine-Molière n° 41 ; il déclare la mort de son père puis de sa mère avec son frère Louis Félix Amand.",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+     "conf": 90
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    }
+   ]
+  },
+  "lepeuvre_e": {
+   "n": "Éléonore Lepeuvre",
+   "b": "18 février 1832, Conflans-Sainte-Honorine",
+   "d": "6 avril 1917, Conflans-Sainte-Honorine",
+   "note": "Son père était marchand fruitier, 16 rue Geoffroy-Marie à Paris.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    },
+    {
+     "id": "fv_becasseau1807",
+     "n": "Marie Eléonore Becasseau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [],
+   "unc": "Dite née en 1830 ou vers 1831 dans les albums. Décès à vérifier : les registres de Conflans de 1917 ne sont pas en ligne.",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ],
+    [
+     "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9",
+     "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg"
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Sans profession",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Louise Éléonore Lepeuve le 18 février 1832 à Conflans-Sainte-Honorine, déclarée le lendemain ; fille de Louis Antoine Lepeuve, cultivateur, 22 ans, et de Marie Éléonore Becasseau, 25 ans. Son futur mari, Marcelin Désiré Jollivet, est né dans la même commune six jours plus tôt.",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9 ; lu le 23 décembre 2026",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg",
+     "conf": 90,
+     "d": "1832-02-18"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    }
+   ]
+  },
+  "fv_lepeuve1810": {
+   "n": "Louis Antoine Lepeuve",
+   "b": "1810, Conflans-Sainte-Honorine",
+   "d": "1870, Neuilly-sur-Seine",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_becasseau1807",
+     "n": "Marie Eléonore Becasseau"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_lepeuve1787",
+     "n": "Louis Claude Lepeuve"
+    },
+    {
+     "id": "fv_hure1786",
+     "n": "Marie Louise Clotilde Hure"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9",
+     "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "af50",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Ouvrier maçon, fruitier à Neuilly-sur-Seine",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Louise Éléonore Lepeuve le 18 février 1832 à Conflans-Sainte-Honorine, déclarée le lendemain ; fille de Louis Antoine Lepeuve, cultivateur, 22 ans, et de Marie Éléonore Becasseau, 25 ans. Son futur mari, Marcelin Désiré Jollivet, est né dans la même commune six jours plus tôt.",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9 ; lu le 23 décembre 2026",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg",
+     "conf": 90,
+     "d": "1832-02-18"
+    }
+   ]
+  },
+  "fv_becasseau1807": {
+   "n": "Marie Eléonore Becasseau",
+   "b": "1807, Maurecourt",
+   "d": "1837, Conflans-Sainte-Honorine",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_becasseau1769",
+     "n": "Jean Louis Becasseau"
+    },
+    {
+     "id": "fv_laine1771",
+     "n": "Marie Catherine Lainé"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9",
+     "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "Vigneronne",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Louise Éléonore Lepeuve le 18 février 1832 à Conflans-Sainte-Honorine, déclarée le lendemain ; fille de Louis Antoine Lepeuve, cultivateur, 22 ans, et de Marie Éléonore Becasseau, 25 ans. Son futur mari, Marcelin Désiré Jollivet, est né dans la même commune six jours plus tôt.",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9 ; lu le 23 décembre 2026",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg",
+     "conf": 90,
+     "d": "1832-02-18"
+    }
+   ]
+  },
+  "julien": {
+   "n": "Julien Bouchard",
+   "b": "7 avril 1833, Beaune",
+   "d": "8 nov. 1921",
+   "note": "Négociant en vins (filiale bordelaise puis associé de Bouchard Père & Fils) et peintre ; chevalier de la Légion d'honneur (1912). Mariage le 22 juillet 1862 à Bordeaux. Dossier de Légion d'honneur dans la base Léonore.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    },
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Un arbre le dit né le 4 juillet 1833 : son acte de mariage et son dossier de Légion d'honneur donnent le 7 avril.",
+   "src": [
+    [
+     "Geneanet, arbre de X. Garrigue",
+     "https://gw.geneanet.org/xasimir?lang=fr&n=bouchard&p=julien"
+    ],
+    [
+     "Généalogie Garrigue, les Bouchard de Beaune",
+     "https://famillegarrigue.canalblog.com/archives/2007/09/06/6128452.html"
+    ],
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Base Léonore : dossier de Julien Bouchard (né le 7 avril 1833 à Beaune)",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/45743"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [
+    [
+     "Légion d'honneur, chevalier : dossier Léonore n° 45743",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/45743"
+    ]
+   ],
+   "job": "Négociant en vins, peintre",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Émilie Bouchard à Bordeaux, 52 rue Huguerie, le 9 juin 1881 à 7 h 20 du soir ; fille de Julien Bouchard, négociant, 48 ans, et de Jeanne Clara Marguerite Cuginaud, 36 ans. En marge : mariée à Bordeaux le 12 janvier 1904 avec Joseph Adolphe Eugène Lepoutre ; morte à La Roche-Guyon le 8 décembre 1973.",
+     "s": "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111",
+     "conf": 95,
+     "d": "1881-06-09"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "clara": {
+   "n": "Marguerite Jeanne Clara Cuginaud",
+   "b": "1er octobre 1844, Bordeaux",
+   "d": "1921",
+   "note": "Petite-fille du miniaturiste Pierre-Édouard Dagoty. Mariée à 17 ans. Dans ses actes, ses prénoms sont Jeanne Clara Marguerite.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "cuginaud_nj",
+     "n": "Nicolas Jules Cuginaud"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    },
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "sib": [],
+   "unc": "Frères et sœurs non retrouvés.",
+   "src": [
+    [
+     "Geneanet, arbre de X. Garrigue",
+     "https://gw.geneanet.org/xasimir?lang=fr&n=bouchard&p=julien"
+    ],
+    [
+     "Gazette Drouot, pastel de Pierre-Édouard Dagoty",
+     "https://gazette-drouot.com/en/lots/25001568-late-19th-century-french-school-portrait---"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "dag",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Jeanne Clara Marguerite Cuginaud à Bordeaux le 1er octobre 1844, déclarée le lendemain ; fille de Nicolas Jules Cuginaud, négociant, et de Marie Louise Élisabeth Émilie Dagoty.",
+     "s": "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183",
+     "conf": 95,
+     "d": "1844-10-01"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Émilie Bouchard à Bordeaux, 52 rue Huguerie, le 9 juin 1881 à 7 h 20 du soir ; fille de Julien Bouchard, négociant, 48 ans, et de Jeanne Clara Marguerite Cuginaud, 36 ans. En marge : mariée à Bordeaux le 12 janvier 1904 avec Joseph Adolphe Eugène Lepoutre ; morte à La Roche-Guyon le 8 décembre 1973.",
+     "s": "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111",
+     "conf": 95,
+     "d": "1881-06-09"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "emilie_b": {
+   "n": "Émilie Bouchard",
+   "b": "9 juin 1881, Bordeaux",
+   "d": "8 déc. 1973, La Roche-Guyon",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    }
+   ],
+   "par": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "ch": [
+    {
+     "id": "germ_sib0",
+     "n": "Élisabeth Lepoutre"
+    },
+    {
+     "id": "germ_sib1",
+     "n": "Agnès Lepoutre"
+    },
+    {
+     "id": "germaine",
+     "n": "Germaine Victorine Françoise Lepoutre"
+    },
+    {
+     "id": "germ_sib2",
+     "n": "Raymond Lepoutre"
+    },
+    {
+     "id": "germ_sib3",
+     "n": "Jacques Lepoutre"
+    },
+    {
+     "id": "germ_sib4",
+     "n": "Marguerite « Guitte » Lepoutre"
+    },
+    {
+     "id": "germ_sib5",
+     "n": "Georges Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "bou",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Émilie Bouchard à Bordeaux, 52 rue Huguerie, le 9 juin 1881 à 7 h 20 du soir ; fille de Julien Bouchard, négociant, 48 ans, et de Jeanne Clara Marguerite Cuginaud, 36 ans. En marge : mariée à Bordeaux le 12 janvier 1904 avec Joseph Adolphe Eugène Lepoutre ; morte à La Roche-Guyon le 8 décembre 1973.",
+     "s": "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111",
+     "conf": 95,
+     "d": "1881-06-09"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "joseph_l": {
+   "n": "Joseph Bonami Lepoutre",
+   "b": "19 mars 1879, Roubaix",
+   "d": "18 avril 1947, La Roche-Guyon",
+   "note": "Saint-Cyrien, colonel. Dans ses actes, ses prénoms sont Joseph Adolphe Eugène. Mariage le 12 janvier 1904 à Bordeaux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "wibaux_j",
+     "n": "Jeanne Théodosie Florentine Wibaux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "germ_sib0",
+     "n": "Élisabeth Lepoutre"
+    },
+    {
+     "id": "germ_sib1",
+     "n": "Agnès Lepoutre"
+    },
+    {
+     "id": "germaine",
+     "n": "Germaine Victorine Françoise Lepoutre"
+    },
+    {
+     "id": "germ_sib2",
+     "n": "Raymond Lepoutre"
+    },
+    {
+     "id": "germ_sib3",
+     "n": "Jacques Lepoutre"
+    },
+    {
+     "id": "germ_sib4",
+     "n": "Marguerite « Guitte » Lepoutre"
+    },
+    {
+     "id": "germ_sib5",
+     "n": "Georges Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "unc": "Des arbres donnent le mariage au 14 janvier : c'est peut-être la date de la cérémonie à l'église.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "lep",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "Bordeaux, carrefour de trois branches : ce Roubaisien épouse à Bordeaux en 1904 Émilie Bouchard, fille d'un négociant beaunois installé à Bordeaux (Julien Bouchard) et de Clara Cuginaud, petite-fille du miniaturiste Pierre-Édouard Dagoty. Lepoutre, Bouchard et Dagoty se rejoignent par le commerce du vin.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Officier",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1914",
+     "k": "document",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Livre « Lettres de Joseph Lepoutre à Émilie son épouse » : guerre de 1914-1918, Balkans 1919-1920, 1939 ; sa photo en uniforme est en couverture.",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "img": "joseph_l/geneanet-livre-lettres-1846223.jpg",
+     "conf": 85
+    },
+    {
+     "d": "1914",
+     "k": "fait",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Colonel ; a participé à la Grande Guerre (d'après l'arbre d'Eric Lepoutre, qui donne les mêmes dates et la même épouse).",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "conf": 70
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "cuginaud_nj": {
+   "n": "Nicolas Jules Cuginaud",
+   "b": "11 août 1811, Brantôme",
+   "d": "19 juin 1893, Bordeaux",
+   "note": "Négociant en vins à Bordeaux, maire de Talence, censeur de la Banque de France. Mariage le 23 septembre 1843 à Bordeaux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    }
+   ],
+   "par": [
+    {
+     "id": "cuginaud_n",
+     "n": "Nicolas Cuginaud"
+    },
+    {
+     "id": "gueudet_c",
+     "n": "Christine Gueudet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Cuginaud",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971506.html"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "Maire de Talence et modèle de son beau-père : son portrait peint en 1845 par Pierre-Édouard Dagoty est au musée des Arts décoratifs de Bordeaux.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en vin à Bordeaux, maire de Talence, rentier, censeur de la Banque de France",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1866",
+     "k": "fonction",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Maire de Talence de 1866 à 1868.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "1845",
+     "k": "oeuvre",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Son portrait (1845, huile sur toile) par son beau-père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Jeanne Clara Marguerite Cuginaud à Bordeaux le 1er octobre 1844, déclarée le lendemain ; fille de Nicolas Jules Cuginaud, négociant, et de Marie Louise Élisabeth Émilie Dagoty.",
+     "s": "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183",
+     "conf": 95,
+     "d": "1844-10-01"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "emilie_gd": {
+   "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty",
+   "b": "15 juillet 1820, Bordeaux",
+   "d": "9 avril 1887, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "cuginaud_nj",
+     "n": "Nicolas Jules Cuginaud"
+    }
+   ],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Gautier-Dagoty",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971633.html"
+    ],
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1845",
+     "k": "oeuvre",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Son portrait (1845, huile sur toile) par son père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "",
+     "k": "document",
+     "s": "Gazette Drouot",
+     "t": "Elle possédait un portrait au pastel de son père, resté dans la famille Bouchard puis vendu chez Drouot.",
+     "u": "https://drouot.com/en/l/25001568-ecole-francaise-de-la-fin-du-x"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Jeanne Clara Marguerite Cuginaud à Bordeaux le 1er octobre 1844, déclarée le lendemain ; fille de Nicolas Jules Cuginaud, négociant, et de Marie Louise Élisabeth Émilie Dagoty.",
+     "s": "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183",
+     "conf": 95,
+     "d": "1844-10-01"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "bernard": {
+   "n": "Bernard Bouchard",
+   "b": "9 juillet 1784, Beaune",
+   "d": "11 oct. 1866, Beaune",
+   "note": "Négociant en vins ; propriétaire du château de Beaune (1820). Mariage le 2 septembre 1811 à Beaune.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "par": [
+    {
+     "id": "apj",
+     "n": "Antoine-Philibert-Joseph Bouchard"
+    },
+    {
+     "id": "dechaux_r",
+     "n": "Rose Judith Théodorine Dechaux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ],
+   "unc": "Selon une généalogie familiale, le château aurait été acheté par son beau-père Morelot, qui le lui aurait donné.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Bouchard Père & Fils, le domaine",
+     "https://bouchard-pereetfils.com/fr/le-domaine"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "bou",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "Châtelain de Beaune : en 1820, il achète le château de Beaune, forteresse royale de Louis XI, dont les souterrains deviennent les caves de la maison.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en vin",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1820",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1820, il devient propriétaire du château de Beaune, forteresse construite sur ordre de Louis XI ; la famille transforme ses galeries souterraines en caves de vieillissement.",
+     "u": "https://bouchard-pereetfils.com/en/le-domaine"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "morelot_t": {
+   "n": "Théodorine Morelot",
+   "b": "16 avril 1791, Beaune",
+   "d": "7 janv. 1866, Beaune",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "morelot_s",
+     "n": "Simon Étienne Hugues Morelot"
+    },
+    {
+     "id": "moyne_l",
+     "n": "Jeanne Louise Marie Moyne"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "morelot_t_sib0",
+     "n": "Louis-Romain Morelot"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "af46",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "jul_sib0": {
+   "n": "Théodore Simon Étienne Bouchard",
+   "b": "1812",
+   "d": "v. 1885",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Le couple aurait eu dix enfants : liste incomplète.",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Rentier à Paris",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "jul_sib1": {
+   "n": "Antonin Bouchard",
+   "b": "1826",
+   "d": "1917",
+   "note": "Dirige Bouchard Père & Fils avec Julien.",
+   "sp": "Eugénie Courcelles (1860)",
+   "spl": [],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Le couple aurait eu dix enfants : liste incomplète.",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant à Beaune",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "emi_sib0": {
+   "n": "Bernard Bouchard",
+   "b": "1863",
+   "d": "1954",
+   "note": "Associé de Bouchard Père & Fils (1889).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "bou",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "jos_sib1": {
+   "n": "François-Bonami Lepoutre",
+   "b": "1876",
+   "d": "1965",
+   "note": "",
+   "sp": "Lucie Bourlet",
+   "spl": [],
+   "par": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "wibaux_j",
+     "n": "Jeanne Théodosie Florentine Wibaux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "lep",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Horticulteur à Tourcoing",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "pf51_sib1": {
+   "n": "Adolphe-François-Benjamin Lepoutre",
+   "b": "1839",
+   "d": "1911",
+   "note": "",
+   "sp": "Catherine Louise Pollet (1862)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fba",
+     "n": "François-Benjamin-Adolphe Lepoutre"
+    },
+    {
+     "id": "parent_jp",
+     "n": "Justine Pauline Parent"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "pf51_sib0",
+     "n": "Justine-Pauline Lepoutre"
+    },
+    {
+     "id": "pf51_sib2",
+     "n": "Pierre-François-Joseph Lepoutre"
+    },
+    {
+     "id": "pf51_sib3",
+     "n": "Justine-Clémence Lepoutre"
+    },
+    {
+     "id": "pf51_sib4",
+     "n": "Clémence Lepoutre"
+    },
+    {
+     "id": "pf51_sib5",
+     "n": "Pauline Lepoutre"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "man8rove, François Benjamin Lepoutre",
+     "https://man8rove.com/fr/profile/meztf7p9o-francois-benjamin-lepoutre"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "lep",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "wibaux_j": {
+   "n": "Jeanne Théodosie Florentine Wibaux",
+   "b": "9 mai 1854, Roubaix",
+   "d": "17 oct. 1930, Lomme",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    }
+   ],
+   "par": [
+    {
+     "id": "wibaux_b",
+     "n": "Bonami Désiré Joseph Wibaux"
+    },
+    {
+     "id": "bulteau_v",
+     "n": "Victorine Angélique Joséphine Bulteau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "wibj_sib0",
+     "n": "Marie Angélique Félicité Wibaux"
+    },
+    {
+     "id": "wibj_sib1",
+     "n": "Victorine Élise Wibaux"
+    },
+    {
+     "id": "wibj_sib2",
+     "n": "Félicité Angélique Wibaux"
+    },
+    {
+     "id": "wibj_sib3",
+     "n": "Bonami Willebaud Jean-Marie Wibaux"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Wikipedia : Pierre Wibaux (1858-1913)",
+     "https://en.wikipedia.org/wiki/Pierre_Wibaux"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "Cousine germaine probable de Pierre Wibaux, le Roubaisien devenu « roi du bétail » du Montana (ville et comté de Wibaux), fils de son oncle Achille. Par elle, Carole est apparentée à ce pionnier de l'Ouest américain.",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1854-05-10",
+     "k": "document",
+     "s": "Archives du Nord, Roubaix, naissances 1854, acte n° 615 (5 Mi 047 R 026, vue 179)",
+     "t": "Acte de naissance du 10 mai 1854 à 15 h : née la veille, 9 mai, à 18 h, rue de la Fosse-aux-Chênes à Roubaix, fille de Bonami Joseph Wibaux, 30 ans, filateur et fabricant, et de Victorine Angélique Joséphine Bulteau, 33 ans, fabricante. Prénoms donnés : Jeanne Théodosie Florentine Marie Joseph. Témoins : Louis Désiré Joseph Montaigne, 68 ans, propriétaire à Roubaix, « cousin de l'enfant », et Théodore Louis Joseph Wibaux, 34 ans, professeur à l'institution de Marcq-en-Barœul, son oncle paternel (lu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/bkdtgph40m5c/ccf1b1fc-a03f-436f-a2fa-1dab7a9caa86",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "pe_dagoty": {
+   "n": "Pierre-Édouard Dagoty",
+   "b": "12 sept. 1775, Florence",
+   "d": "29 janv. 1871, Bordeaux",
+   "note": "Peintre miniaturiste à Bordeaux, maire de Cadarsac. Cousin germain du porcelainier Pierre-Louis Dagoty. Mariage le 24 juin 1812 à Bordeaux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "par": [
+    {
+     "id": "edouard",
+     "n": "Arnaud-Éloi dit « Édouard » Gautier-Dagoty"
+    },
+    {
+     "id": "rousselain_m",
+     "n": "Marie Rousselain"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "sib": [
+    {
+     "id": "pe_halfbro",
+     "n": "Philippe-Jacques-Joseph Gautier-Dagoty"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneastar, Pierre-Édouard Dagoty",
+     "https://www.geneastar.org/celebrite/gautierjean/pierre-edouard-dagoty"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ],
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Bibliothèques de la Défense : dépêches de la Délégation (Tours puis Bordeaux, 10 déc. 1870 - 11 févr. 1871)",
+     "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/995a33d8-5d32-4672-94e3-9cc5e5e6d75e"
+    ]
+   ],
+   "line": "dag",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "Né sous Louis XVI, mort sous la IIIᵉ République naissante : il s'éteint à Bordeaux le 29 janvier 1871, alors que la délégation du gouvernement de la Défense nationale siège dans la ville (10 décembre 1870 - 11 février 1871).",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Peintre miniaturiste, maire de Cadarsac",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1846",
+     "k": "fonction",
+     "s": "Wikipédia",
+     "t": "Maire de Cadarsac (Gironde) de 1846 à 1848, où il se retire à 70 ans.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "",
+     "k": "titre",
+     "s": "Wikipédia",
+     "t": "Décoré de l'ordre du Lys.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "",
+     "k": "fait",
+     "s": "Wikipédia",
+     "t": "Élève de l'Académie des beaux-arts de Florence : deuxième prix pour une étude de nu et premier prix de peinture (deuxième classe) pour « L'ombre de Samuel apparaissant à Saül ».",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "1800",
+     "k": "fait",
+     "s": "Wikipédia",
+     "t": "Surnommé « l'Isabey bordelais », il est le miniaturiste le plus réputé de Bordeaux en son temps. Il passe par Venise en 1800 avant Paris, Toulouse, puis Bordeaux vers 1806.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "1845",
+     "k": "oeuvre",
+     "s": "Wikipédia",
+     "t": "Le musée des Arts décoratifs et du Design de Bordeaux conserve ses portraits de sa fille Émilie Cuginaud et de son gendre Nicolas-Jules Cuginaud (1845, huile sur toile).",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "1844",
+     "k": "oeuvre",
+     "s": "Tansey Miniatures Foundation",
+     "t": "Il expose « Diane au repos » et le portrait de sa femme à la Société philomathique de Bordeaux en 1844. Ses miniatures figurent dans la collection de la Tansey Miniatures Foundation.",
+     "u": "https://tansey-miniatures.com/en/collection/11465/artist"
+    },
+    {
+     "d": "1872",
+     "k": "document",
+     "s": "Gazette Drouot",
+     "t": "Un portrait de lui au pastel est passé en vente chez Drouot. Il venait de sa fille Émilie Cuginaud, puis de la famille Bouchard (Antoine Bouchard, 1872-1939).",
+     "u": "https://drouot.com/en/l/25001568-ecole-francaise-de-la-fin-du-x"
+    },
+    {
+     "d": "1871",
+     "k": "fait",
+     "s": "Wikipédia",
+     "t": "Inhumé au cimetière de la Chartreuse à Bordeaux, puis transféré au cimetière de Caudéran.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    }
+   ]
+  },
+  "ferrand_jc": {
+   "n": "Jeanne Clara Ferrand",
+   "b": "1796, Bordeaux",
+   "d": "1891, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_ferrand0",
+     "n": "Jean Baptiste Ferrand"
+    },
+    {
+     "id": "fv_carriere0",
+     "n": "Marie Catherine Carriere"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Rentière",
+   "anc": "c"
+  },
+  "emgd_sib0": {
+   "n": "Julia Gautier-Dagoty",
+   "b": "1813",
+   "d": "1838",
+   "note": "Portraitiste.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "Sept enfants selon Wikipédia, six retrouvés.",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "Peintre comme son père : Julia Dagoty fait des portraits à ses côtés à Bordeaux dans les années 1830.",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1830",
+     "k": "fait",
+     "s": "Proantic",
+     "t": "Portraitiste, elle travaille avec son père Pierre-Édouard Dagoty à Bordeaux dans les années 1830 ; un dessin signé « Julia Dagoty » et daté de 1830 est passé dans le commerce d'art.",
+     "u": "https://www.proantic.com/en/649570-portrait-of-a-man-drawing-signed-julia-dagoty-dated-1830.html"
+    }
+   ]
+  },
+  "emgd_sib1": {
+   "n": "Zuléma Gautier-Dagoty",
+   "b": "1814",
+   "d": "",
+   "note": "",
+   "sp": "Augustin Clavel",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "Sept enfants selon Wikipédia, six retrouvés.",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "emgd_sib2": {
+   "n": "Eduardo Gautier-Dagoty",
+   "b": "1816",
+   "d": "1817",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "Sept enfants selon Wikipédia, six retrouvés.",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "emgd_sib3": {
+   "n": "Jeanne-Hélène Gautier-Dagoty",
+   "b": "1819",
+   "d": "1833",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "Sept enfants selon Wikipédia, six retrouvés.",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "emgd_sib4": {
+   "n": "Marie-Joséphine-Eugénie Gautier-Dagoty",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_jed",
+     "n": "Joseph Édouard Gautier-Dagoty"
+    }
+   ],
+   "unc": "Sept enfants selon Wikipédia, six retrouvés.",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  }
+ },
+ "avant": {
+  "jollivet_e": {
+   "n": "Marie Geneviève Émilie Jollivet",
+   "b": "7 avril 1870, Paris",
+   "d": "6 avril 1911, Cormeilles-en-Parisis",
+   "note": "",
+   "sp": "Joseph Henri Certain (15 juin 1895, Paris 1er)",
+   "spl": [
+    {
+     "id": "certain_jh",
+     "n": "Joseph (Henri) Certain"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    },
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "gabriel_c",
+     "n": "Gabriel Joseph Certain"
+    },
+    {
+     "id": "certain_marcel",
+     "n": "Marcel Certain"
+    },
+    {
+     "id": "certain_marie97",
+     "n": "Marie Jeanne Certain"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "unc": "Prénoms complets d'après le relevé de 1996 : Marie Geneviève Émilie ; prénom d'usage Geneviève. Morte de la tuberculose.",
+   "src": [
+    [
+     "Geneanet, Pierfit, Émilie Jollivet x Joseph Henri Certain",
+     "https://gw.geneanet.org/pierfit?lang=fr&m=P&v=emilie"
+    ],
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Album « La maison Latombe & Certain, Drapiers » (archives d'Étienne Certain), p. 4-10",
+     ""
+    ]
+   ],
+   "line": "af49",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "jollivet_d": {
+   "n": "Marcelin Désiré Jollivet",
+   "b": "12 février 1832, Conflans-Sainte-Honorine",
+   "d": "24 août 1916, Contrisson",
+   "note": "Marié à l'église Saint-Vincent-de-Paul de Paris. Retiré au 26 quai de la République à Conflans, où la famille se réunissait l'été ; il s'y fit construire un caveau. Ses parents lui payèrent un remplaçant pour le service militaire (1854). Marié le 12 janvier 1855 à l'église Saint-Vincent-de-Paul de Paris.",
+   "sp": "Éléonore Lepeuve (12 janvier 1855, Paris)",
+   "spl": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_lm",
+     "n": "Louis Marcellin Jollivet"
+    },
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_mlm",
+     "n": "Marie Louise Marceline Jollivet"
+    },
+    {
+     "id": "jollivet_lfa",
+     "n": "Louis Félix Armand Jollivet"
+    }
+   ],
+   "unc": "Lieu de décès : Contrisson selon l'arbre en ligne, « Paris ? » selon le relevé de 1996. Mort le 24 août 1918 selon le texte d'Étienne Certain reproduit dans le dossier Ceribelli.",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4-8",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ]
+   ],
+   "line": "af49",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Épicier fruitier à Paris, rentier",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1832-02-13",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, naissances 1832, acte n° 7 (4E 685, vue 285)",
+     "t": "Acte de naissance du 13 février 1832 à 13 h : né la veille à 23 h chez sa grand-mère, veuve de Pierre Louis Jollivet, à la Fin d'Oise ; fils de Louis Marcelin Jollivet, 27 ans, compagnon d'arches au pont de Pontoise, et de Marie Opportune Cochon, 30 ans. Témoins : Louis Vincent Jollivet, 40 ans, aubergiste, cousin, et un Charlet, 43 ans, oncle. Le père signe (relu le 20 décembre 2026).",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1862",
+     "k": "fait",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès de ses parents (1862, acte 15 ; 1868, acte 26)",
+     "t": "En 1862 et en 1868, il est marchand fruitier à Paris, rue Fontaine-Molière n° 41 ; il déclare la mort de son père puis de sa mère avec son frère Louis Félix Amand.",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+     "conf": 90
+    }
+   ]
+  },
+  "lepeuvre_e": {
+   "n": "Éléonore Lepeuvre",
+   "b": "1832, Conflans-Sainte-Honorine",
+   "d": "6 avril 1917, Conflans-Sainte-Honorine",
+   "note": "Son père était marchand fruitier, 16 rue Geoffroy-Marie à Paris.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    },
+    {
+     "id": "fv_becasseau1807",
+     "n": "Marie Eléonore Becasseau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [],
+   "unc": "Dite née en 1830 ou vers 1831 dans les albums ; lieu de décès donné comme « Paris ? » en 1996. Fille d'Antoine Lepeuve, marchand fruitier 16 rue Geoffroy-Marie à Paris.",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Sans profession",
+   "anc": "o"
+  },
+  "fv_lepeuve1810": {
+   "n": "Louis Antoine Lepeuve",
+   "b": "1810, Conflans-Sainte-Honorine",
+   "d": "1870, Neuilly-sur-Seine",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_becasseau1807",
+     "n": "Marie Eléonore Becasseau"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_lepeuve1787",
+     "n": "Louis Claude Lepeuve"
+    },
+    {
+     "id": "fv_hure1786",
+     "n": "Marie Louise Clotilde Hure"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "af50",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Ouvrier maçon, fruitier à Neuilly-sur-Seine",
+   "anc": "o"
+  },
+  "fv_becasseau1807": {
+   "n": "Marie Eléonore Becasseau",
+   "b": "1807, Maurecourt",
+   "d": "1837, Conflans-Sainte-Honorine",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_becasseau1769",
+     "n": "Jean Louis Becasseau"
+    },
+    {
+     "id": "fv_laine1771",
+     "n": "Marie Catherine Lainé"
+    }
+   ],
+   "ch": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "Vigneronne",
+   "anc": "o"
+  },
+  "julien": {
+   "n": "Julien Bouchard",
+   "b": "1833, Beaune",
+   "d": "8 nov. 1921",
+   "note": "Négociant en vins (filiale bordelaise puis associé de Bouchard Père & Fils) et peintre ; chevalier de la Légion d'honneur (1912). Mariage le 22 juillet 1862. Dossier de Légion d'honneur dans la base Léonore.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    },
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Naissance le 7 avril ou le 4 juillet 1833 selon les sources.",
+   "src": [
+    [
+     "Geneanet, arbre de X. Garrigue",
+     "https://gw.geneanet.org/xasimir?lang=fr&n=bouchard&p=julien"
+    ],
+    [
+     "Généalogie Garrigue, les Bouchard de Beaune",
+     "https://famillegarrigue.canalblog.com/archives/2007/09/06/6128452.html"
+    ],
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Base Léonore : dossier de Julien Bouchard (né le 7 avril 1833 à Beaune)",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/45743"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [
+    [
+     "Légion d'honneur, chevalier : dossier Léonore n° 45743",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/45743"
+    ]
+   ],
+   "job": "Négociant en Vins et Peintre",
+   "anc": "c"
+  },
+  "clara": {
+   "n": "Marguerite Jeanne Clara Cuginaud",
+   "b": "1844, Bordeaux",
+   "d": "1921",
+   "note": "Petite-fille du miniaturiste Pierre-Édouard Dagoty.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "cuginaud_nj",
+     "n": "Nicolas Jules Cuginaud"
+    },
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    }
+   ],
+   "ch": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    },
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "sib": [],
+   "unc": "Frères et sœurs non retrouvés.",
+   "src": [
+    [
+     "Geneanet, arbre de X. Garrigue",
+     "https://gw.geneanet.org/xasimir?lang=fr&n=bouchard&p=julien"
+    ],
+    [
+     "Gazette Drouot, pastel de Pierre-Édouard Dagoty",
+     "https://gazette-drouot.com/en/lots/25001568-late-19th-century-french-school-portrait---"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "dag",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "emilie_b": {
+   "n": "Émilie Bouchard",
+   "b": "9 juin 1881, Bordeaux",
+   "d": "8 déc. 1973, La Roche-Guyon",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    }
+   ],
+   "par": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "ch": [
+    {
+     "id": "germ_sib0",
+     "n": "Élisabeth Lepoutre"
+    },
+    {
+     "id": "germ_sib1",
+     "n": "Agnès Lepoutre"
+    },
+    {
+     "id": "germaine",
+     "n": "Germaine Victorine Françoise Lepoutre"
+    },
+    {
+     "id": "germ_sib2",
+     "n": "Raymond Lepoutre"
+    },
+    {
+     "id": "germ_sib3",
+     "n": "Jacques Lepoutre"
+    },
+    {
+     "id": "germ_sib4",
+     "n": "Marguerite « Guitte » Lepoutre"
+    },
+    {
+     "id": "germ_sib5",
+     "n": "Georges Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "emi_sib0",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ]
+   ],
+   "line": "bou",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "joseph_l": {
+   "n": "Joseph Bonami Lepoutre",
+   "b": "19 mars 1879, Roubaix",
+   "d": "18 avril 1947, La Roche-Guyon",
+   "note": "Officier (Saint-Cyr), colonel. Mariage le 14 janvier 1904 à Bordeaux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "wibaux_j",
+     "n": "Jeanne Théodosie Florentine Wibaux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "germ_sib0",
+     "n": "Élisabeth Lepoutre"
+    },
+    {
+     "id": "germ_sib1",
+     "n": "Agnès Lepoutre"
+    },
+    {
+     "id": "germaine",
+     "n": "Germaine Victorine Françoise Lepoutre"
+    },
+    {
+     "id": "germ_sib2",
+     "n": "Raymond Lepoutre"
+    },
+    {
+     "id": "germ_sib3",
+     "n": "Jacques Lepoutre"
+    },
+    {
+     "id": "germ_sib4",
+     "n": "Marguerite « Guitte » Lepoutre"
+    },
+    {
+     "id": "germ_sib5",
+     "n": "Georges Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "lep",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "Bordeaux, carrefour de trois branches : ce Roubaisien épouse à Bordeaux en 1904 Émilie Bouchard, fille d'un négociant beaunois installé à Bordeaux (Julien Bouchard) et de Clara Cuginaud, petite-fille du miniaturiste Pierre-Édouard Dagoty. Lepoutre, Bouchard et Dagoty se rejoignent par le commerce du vin.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Officier",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1914",
+     "k": "document",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Livre « Lettres de Joseph Lepoutre à Émilie son épouse » : guerre de 1914-1918, Balkans 1919-1920, 1939 ; sa photo en uniforme est en couverture.",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "img": "joseph_l/geneanet-livre-lettres-1846223.jpg",
+     "conf": 85
+    },
+    {
+     "d": "1914",
+     "k": "fait",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Colonel ; a participé à la Grande Guerre (d'après l'arbre d'Eric Lepoutre, qui donne les mêmes dates et la même épouse).",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "conf": 70
+    }
+   ]
+  },
+  "cuginaud_nj": {
+   "n": "Nicolas Jules Cuginaud",
+   "b": "11 août 1811, Brantôme",
+   "d": "19 juin 1893, Bordeaux",
+   "note": "Négociant en vins à Bordeaux, maire de Talence, censeur de la Banque de France. Mariage le 23 septembre 1843 à Bordeaux.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "emilie_gd",
+     "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty"
+    }
+   ],
+   "par": [
+    {
+     "id": "cuginaud_n",
+     "n": "Nicolas Cuginaud"
+    },
+    {
+     "id": "gueudet_c",
+     "n": "Christine Gueudet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Cuginaud",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971506.html"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "Maire de Talence et modèle de son beau-père : son portrait peint en 1845 par Pierre-Édouard Dagoty est au musée des Arts décoratifs de Bordeaux.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en vin à Bordeaux, maire de Talence, rentier, censeur de la Banque de France",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1866",
+     "k": "fonction",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Maire de Talence de 1866 à 1868.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "1845",
+     "k": "oeuvre",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Son portrait (1845, huile sur toile) par son beau-père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    }
+   ]
+  },
+  "emilie_gd": {
+   "n": "Émilie (Marie Louise Élisabeth) Gautier-Dagoty",
+   "b": "15 juillet 1820, Bordeaux",
+   "d": "9 avril 1887, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "cuginaud_nj",
+     "n": "Nicolas Jules Cuginaud"
+    }
+   ],
+   "par": [
+    {
+     "id": "pe_dagoty",
+     "n": "Pierre-Édouard Dagoty"
+    },
+    {
+     "id": "ferrand_jc",
+     "n": "Jeanne Clara Ferrand"
+    }
+   ],
+   "ch": [
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "sib": [
+    {
+     "id": "emgd_sib0",
+     "n": "Julia Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib1",
+     "n": "Zuléma Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib2",
+     "n": "Eduardo Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib3",
+     "n": "Jeanne-Hélène Gautier-Dagoty"
+    },
+    {
+     "id": "emgd_sib4",
+     "n": "Marie-Joséphine-Eugénie Gautier-Dagoty"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Gautier-Dagoty",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971633.html"
+    ],
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Wikipédia, Pierre-Édouard Dagoty",
+     "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    ]
+   ],
+   "line": "dag",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1845",
+     "k": "oeuvre",
+     "s": "Wikipédia, article Pierre-Édouard Dagoty",
+     "t": "Son portrait (1845, huile sur toile) par son père Pierre-Édouard Dagoty est conservé au musée des Arts décoratifs et du Design de Bordeaux.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_Dagoty"
+    },
+    {
+     "d": "",
+     "k": "document",
+     "s": "Gazette Drouot",
+     "t": "Elle possédait un portrait au pastel de son père, resté dans la famille Bouchard puis vendu chez Drouot.",
+     "u": "https://drouot.com/en/l/25001568-ecole-francaise-de-la-fin-du-x"
+    }
+   ]
+  },
+  "bernard": {
+   "n": "Bernard Bouchard",
+   "b": "9 juillet 1784, Beaune",
+   "d": "11 oct. 1866, Beaune",
+   "note": "Négociant en vins ; propriétaire du château de Beaune (1820). Mariage le 2 septembre 1811 à Beaune.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "par": [
+    {
+     "id": "apj",
+     "n": "Antoine-Philibert-Joseph Bouchard"
+    },
+    {
+     "id": "dechaux_r",
+     "n": "Rose Judith Théodorine Dechaux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ],
+   "unc": "Selon une généalogie familiale, le château aurait été acheté par son beau-père Morelot, qui le lui aurait donné.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Bouchard Père & Fils, le domaine",
+     "https://bouchard-pereetfils.com/fr/le-domaine"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "bou",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "Châtelain de Beaune : en 1820, il achète le château de Beaune, forteresse royale de Louis XI, dont les souterrains deviennent les caves de la maison.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en vin",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1820",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1820, il devient propriétaire du château de Beaune, forteresse construite sur ordre de Louis XI ; la famille transforme ses galeries souterraines en caves de vieillissement.",
+     "u": "https://bouchard-pereetfils.com/en/le-domaine"
+    }
+   ]
+  },
+  "morelot_t": {
+   "n": "Théodorine Morelot",
+   "b": "16 avril 1791, Beaune",
+   "d": "7 janv. 1866, Beaune",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    }
+   ],
+   "par": [
+    {
+     "id": "morelot_s",
+     "n": "Simon Étienne Hugues Morelot"
+    },
+    {
+     "id": "moyne_l",
+     "n": "Jeanne Louise Marie Moyne"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    }
+   ],
+   "sib": [
+    {
+     "id": "morelot_t_sib0",
+     "n": "Louis-Romain Morelot"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ]
+   ],
+   "line": "af46",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "jul_sib0": {
+   "n": "Théodore Simon Étienne Bouchard",
+   "b": "1812",
+   "d": "v. 1885",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "jul_sib1",
+     "n": "Antonin Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Le couple aurait eu dix enfants : liste incomplète.",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "jul_sib1": {
+   "n": "Antonin Bouchard",
+   "b": "1826",
+   "d": "1917",
+   "note": "Dirige Bouchard Père & Fils avec Julien.",
+   "sp": "Eugénie Courcelles (1860)",
+   "spl": [],
+   "par": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "morelot_t",
+     "n": "Théodorine Morelot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "jul_sib0",
+     "n": "Théodore Simon Étienne Bouchard"
+    },
+    {
+     "id": "jul_sib2",
+     "n": "Louis Bouchard"
+    },
+    {
+     "id": "jul_sib3",
+     "n": "Agathe Bouchard"
+    }
+   ],
+   "unc": "Le couple aurait eu dix enfants : liste incomplète.",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ]
+   ],
+   "line": "bou",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "emi_sib0": {
+   "n": "Bernard Bouchard",
+   "b": "1863",
+   "d": "1954",
+   "note": "Associé de Bouchard Père & Fils (1889).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "julien",
+     "n": "Julien Bouchard"
+    },
+    {
+     "id": "clara",
+     "n": "Marguerite Jeanne Clara Cuginaud"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "emilie_b",
+     "n": "Émilie Bouchard"
+    },
+    {
+     "id": "emi_sib1",
+     "n": "Philippe Bouchard"
+    },
+    {
+     "id": "emi_sib2",
+     "n": "Agathe Bouchard"
+    },
+    {
+     "id": "emi_sib3",
+     "n": "Marie-Thérèse Bouchard"
+    },
+    {
+     "id": "emi_sib4",
+     "n": "Jean Bouchard"
+    },
+    {
+     "id": "emi_sib5",
+     "n": "Louise Bouchard"
+    },
+    {
+     "id": "emi_sib6",
+     "n": "Marie Bouchard"
+    },
+    {
+     "id": "emi_sib7",
+     "n": "Madeleine Bouchard"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ]
+   ],
+   "line": "bou",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "jos_sib1": {
+   "n": "François-Bonami Lepoutre",
+   "b": "1876",
+   "d": "1965",
+   "note": "",
+   "sp": "Lucie Bourlet",
+   "spl": [],
+   "par": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "wibaux_j",
+     "n": "Jeanne Théodosie Florentine Wibaux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ]
+   ],
+   "line": "lep",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "pf51_sib1": {
+   "n": "Adolphe-François-Benjamin Lepoutre",
+   "b": "1839",
+   "d": "1911",
+   "note": "",
+   "sp": "Catherine Louise Pollet (1862)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fba",
+     "n": "François-Benjamin-Adolphe Lepoutre"
+    },
+    {
+     "id": "parent_jp",
+     "n": "Justine Pauline Parent"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    },
+    {
+     "id": "pf51_sib0",
+     "n": "Justine-Pauline Lepoutre"
+    },
+    {
+     "id": "pf51_sib2",
+     "n": "Pierre-François-Joseph Lepoutre"
+    },
+    {
+     "id": "pf51_sib3",
+     "n": "Justine-Clémence Lepoutre"
+    },
+    {
+     "id": "pf51_sib4",
+     "n": "Clémence Lepoutre"
+    },
+    {
+     "id": "pf51_sib5",
+     "n": "Pauline Lepoutre"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "man8rove, François Benjamin Lepoutre",
+     "https://man8rove.com/fr/profile/meztf7p9o-francois-benjamin-lepoutre"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ]
+   ],
+   "line": "lep",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": ""
+  },
+  "wibaux_j": {
+   "n": "Jeanne Théodosie Florentine Wibaux",
+   "b": "9 mai 1854, Roubaix",
+   "d": "17 oct. 1930, Lomme",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pf1851",
+     "n": "Pierre-François Lepoutre"
+    }
+   ],
+   "par": [
+    {
+     "id": "wibaux_b",
+     "n": "Bonami Désiré Joseph Wibaux"
+    },
+    {
+     "id": "bulteau_v",
+     "n": "Victorine Angélique Joséphine Bulteau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "sib": [
+    {
+     "id": "wibj_sib0",
+     "n": "Marie Angélique Félicité Wibaux"
+    },
+    {
+     "id": "wibj_sib1",
+     "n": "Victorine Élise Wibaux"
+    },
+    {
+     "id": "wibj_sib2",
+     "n": "Félicité Angélique Wibaux"
+    },
+    {
+     "id": "wibj_sib3",
+     "n": "Bonami Willebaud Jean-Marie Wibaux"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Wikipedia : Pierre Wibaux (1858-1913)",
+     "https://en.wikipedia.org/wiki/Pierre_Wibaux"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "Cousine germaine probable de Pierre Wibaux, le Roubaisien devenu « roi du bétail » du Montana (ville et comté de Wibaux), fils de son oncle Achille. Par elle, Carole est apparentée à ce pionnier de l'Ouest américain.",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1854-05-10",
+     "k": "document",
+     "s": "Archives du Nord, Roubaix, naissances 1854, acte n° 615 (5 Mi 047 R 026, vue 179)",
+     "t": "Acte de naissance du 10 mai 1854 à 15 h : née la veille, 9 mai, à 18 h, rue de la Fosse-aux-Chênes à Roubaix, fille de Bonami Joseph Wibaux, 30 ans, filateur et fabricant, et de Victorine Angélique Joséphine Bulteau, 33 ans, fabricante. Prénoms donnés : Jeanne Théodosie Florentine Marie Joseph. Témoins : Louis Désiré Joseph Montaigne, 68 ans, propriétaire à Roubaix, « cousin de l'enfant », et Théodore Louis Joseph Wibaux, 34 ans, professeur à l'institution de Marcq-en-Barœul, son oncle paternel (lu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/bkdtgph40m5c/ccf1b1fc-a03f-436f-a2fa-1dab7a9caa86",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
