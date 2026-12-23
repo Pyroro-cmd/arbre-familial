@@ -433,6 +433,14 @@ Ce qu'on peut en tirer, sans preuve individuelle :
 Source qui trancherait : le registre d'entrées de Saint-Yon (« registre de la loi » de 1838 :
 date d'entrée, certificats, notes mensuelles) et son dossier, aux AD76 ou au centre hospitalier du
 Rouvray (cote à trouver) ; arrêté préfectoral de placement d'office si c'en était un.
+**Recherche du 23 décembre 2026 (Nils)** : ce registre n'est **pas en ligne** et n'apparaît pas dans l'inventaire des AD76. Le fonds
+HDEPOT 6 (Rouvray) ne contient que les délibérations de la commission de surveillance (L1 à L20 et suite) ; l'inventaire dit que
+l'hôpital a été très bombardé pendant la guerre : perte possible. Carbonel (*Clio*, note 16) cite des « archives non cotées du
+centre hospitalier du Rouvray » : c'est à l'hôpital qu'il faut demander. Volume des délibérations 1880-1884 (HDEPOT 6 / L8,
+`/ark:/50278/vtab5543ded8e9ce477`, 207 vues) : table alphabétique des matières en fin de volume (vues 187-206) : ni Certain ni
+Dodet aux lettres C et D (lettres A, S et T à Z pas lues en détail ; corps du volume pas lu) ; elle signale une enquête sur les
+ressources des familles des aliénés (lettre E, page à relire). Prochaine étape : courriel à l'hôpital du Rouvray et aux AD76
+(texte préparé pour Nils, envoi par lui) ; demander aussi les arrêtés de placement d'office 1881-1883.
 
 ## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
 
