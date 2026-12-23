@@ -444,6 +444,19 @@ Dodet aux lettres C et D (lettres A, S et T à Z pas lues en détail ; corps du 
 ressources des familles des aliénés (lettre E, page à relire). Prochaine étape : courriel à l'hôpital du Rouvray et aux AD76
 (texte préparé pour Nils, envoi par lui) ; demander aussi les arrêtés de placement d'office 1881-1883.
 
+**Que chercher de nouveau (23 décembre 2026, Nils)**, maintenant que l'entrée se place entre le 18 décembre 1881 et le 25 février 1883 :
+1. Décès « Certain » au Havre en 1882 et début 1883 (enfant mort-né ou mort jeune : les mort-nés sont aux décès, pas aux
+   naissances, donc non vus le 18 décembre) et naissances à Saint-Étienne-du-Rouvray en 1882-1883 : trancherait la piste d'une
+   folie liée à un accouchement. AD76, en ligne.
+2. Presse du Havre, 1882 à février 1883 (Nutrisco, Gallica) : fait divers, vente du fonds, faillite ; « rue d'Albanie », « Certain ».
+3. Délibérations de Saint-Yon, L8 : seulement les séances de 1882 à début 1883, plus l'enquête sur les ressources des familles.
+4. Conseil de famille et tutelle de Joseph Henri et Marie (justice de paix du Havre, 1883, 1885, 1888) : non cherché.
+5. Succession de Jean-Baptiste Désiré Dodet (Paris, mort le 21 mai 1885) : ses petits-enfants héritent à la place de leur mère ;
+   déclaration, inventaire notarié, frères et sœurs éventuels d'Angélique (Archives de Paris, Minutier central).
+6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888).
+7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
+8. Recensement de 1886 : où vivent le veuf et sa mère.
+
 ## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
 
 - Archives du Finistère : le navigateur de l'appli passe (contrôle « robot » automatique). Recherche état civil
