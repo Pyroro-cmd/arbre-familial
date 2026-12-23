@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-23",
+ "par": "Roman",
+ "objet": "Gérard et Bernadette van Hille : une seule petite phrase sur leurs cartes au lieu de mentions répétées de leur parenté (demande de Roman)",
+ "fiches": [
+  {
+   "id": "gerard",
+   "champ": "note",
+   "avant": "Fils d'André Paul van Hille et de Jeanne Leman : cousin germain de Bernadette, son épouse (leurs pères Noël et André sont frères). Ils sont aussi cousins éloignés par le député Pierre-François Lepoutre, dont ils descendent tous deux à la sixième génération (Gérard par sa mère, Jeanne Leman ; Bernadette par sa mère, Germaine Lepoutre).",
+   "apres": "Gérard et Bernadette sont tous deux nés van Hille."
+  },
+  {
+   "id": "gerard",
+   "champ": "anecdote",
+   "avant": "Deux fois cousin de sa femme : cousin germain de Bernadette par leurs pères (André et Noël, fils de William van Hille), et cousin éloigné par leurs mères, qui descendent toutes deux du député Pierre-François Lepoutre (Jeanne Leman par Catherine, la fille du député ; Germaine Lepoutre par son fils Pierre-François).",
+   "apres": ""
+  },
+  {
+   "id": "bernadette",
+   "champ": "note",
+   "avant": "",
+   "apres": "Gérard et Bernadette sont tous deux nés van Hille."
+  },
+  {
+   "id": "carole",
+   "champ": "anecdote",
+   "avant": "Six arrière-grands-parents au lieu de huit : ses parents Gérard et Bernadette sont cousins germains, donc William van Hille et Rose-Marie Piat sont deux fois ses arrière-grands-parents. Elle descend aussi deux fois du député Pierre-François Lepoutre, par son père et par sa mère. Une famille de Tourcoing et de Roubaix : sur 579 ancêtres de Carole dont le lieu de naissance est connu, 190 sont nés à Tourcoing et 83 à Roubaix, près de la moitié. Elle compte 2 025 ancêtres distincts sur 20 générations, jusqu'à Willem van Hille, vers 1300 à Zedelgem.",
+   "apres": "Six arrière-grands-parents au lieu de huit : William van Hille et Rose-Marie Piat comptent deux fois. Elle descend aussi deux fois du député Pierre-François Lepoutre, par son père et par sa mère. Une famille de Tourcoing et de Roubaix : sur 579 ancêtres de Carole dont le lieu de naissance est connu, 190 sont nés à Tourcoing et 83 à Roubaix, près de la moitié. Elle compte 2 025 ancêtres distincts sur 20 générations, jusqu'à Willem van Hille, vers 1300 à Zedelgem."
+  }
+ ],
+ "recits": [
+  {
+   "titre": "Épouser sa cousine pour garder la terre",
+   "avant": "Ce n'est pas une exception. Son oncle Jean-Baptiste épouse sa cousine Sophie Cadock ; plus tard, les parents de Carole, Bernadette et Gérard, sont eux aussi cousins germains. Dans les familles de notables flamands, ces mariages permettaient de garder dans la parenté les terres, les offices et les sièges municipaux.",
+   "apres": "Ce n'est pas une exception. Son oncle Jean-Baptiste épouse sa cousine Sophie Cadock. Dans les familles de notables flamands, ces mariages permettaient de garder dans la parenté les terres, les offices et les sièges municipaux."
+  },
+  {
+   "titre": "Un notaire de Tourcoing et ses descendants",
+   "avant": "Par Jeanne Leman, Gérard van Hille descend du député Lepoutre, comme Bernadette par sa mère Germaine Lepoutre : les deux cousins germains sont aussi cousins éloignés par Linselles. Dans ce petit monde, il est presque impossible de ne pas être parent de ses voisins.",
+   "apres": "Par Jeanne Leman, Gérard van Hille descend du député Lepoutre, comme Bernadette par sa mère Germaine Lepoutre. Dans ce petit monde, il est presque impossible de ne pas être parent de ses voisins."
+  }
+ ]
+}

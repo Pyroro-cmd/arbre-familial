@@ -211,7 +211,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
 
-      {p.note && <p className="note">{p.note}</p>}
+      {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman) */}
+      {p.note && <p className={'note' + (id === 'gerard' || id === 'bernadette' ? ' petite' : '')}>{p.note}</p>}
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
 
       {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}

@@ -272,6 +272,7 @@ a { color: #1F4FA3; }
 .row dt { color: var(--mute); font-size: 14px; padding-top: 1px; }
 .row dd { margin: 0; }
 .note { margin: 10px 0; }
+.note.petite { font-size: 13px; color: var(--mute); }
 .unc { font-size: 14px; color: var(--mute); }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
 .actions button { border: 1.5px solid var(--ink); background: #fff; border-radius: 20px; padding: 7px 14px; font-weight: 600; font-size: 14px; }
