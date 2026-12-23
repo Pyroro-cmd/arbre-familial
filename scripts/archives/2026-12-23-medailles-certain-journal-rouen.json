@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "personne": "certain_js",
+ "elements": [
+  {
+   "k": "fait",
+   "s": "Journal de Rouen, 27 août 1876, page 2 (Archives de la Seine-Maritime) ; lu le 23 décembre 2026",
+   "t": "Médaille d'argent de 1re classe du ministre de la Marine (décision du 22 août 1876) pour un sauvetage dans l'avant-port du Havre le 3 août 1876. Le journal le nomme « Jean Certain », employé de la poste maritime : prénom sans doute mal imprimé, car le métier, la ville et l'année correspondent à la médaille connue de la famille.",
+   "u": "https://www.archivesdepartementales76.net/ark:/50278/1cb819c65846648e576398194009aa83/dao/0/2",
+   "conf": 85
+  },
+  {
+   "k": "fait",
+   "s": "Journal de Rouen, 12 octobre 1876, page 2 (Archives de la Seine-Maritime) ; lu le 23 décembre 2026",
+   "t": "« Joseph Certain » est élu au conseil d'administration de la Société des sauveteurs de la ville et de l'arrondissement du Havre, lors de l'assemblée générale tenue deux jours avant la nouvelle, vers le 10 octobre 1876.",
+   "u": "https://www.archivesdepartementales76.net/ark:/50278/6a892d7dfb5ad71d0df279828a0cb3a3/dao/0/2",
+   "conf": 90
+  },
+  {
+   "k": "fait",
+   "s": "Journal de Rouen, 21 août 1878, page 1 (Archives de la Seine-Maritime) ; lu le 23 décembre 2026",
+   "t": "Médaille d'honneur en or, sur rapport du ministre de l'Intérieur : Joseph Désiré Certain, employé de la poste maritime au Havre, a couru de sérieux dangers en arrêtant des chevaux emportés, le 20 décembre 1877. Le journal précise qu'il a déjà deux médailles d'argent.",
+   "u": "https://www.archivesdepartementales76.net/ark:/50278/03d4ee5af1cf42531fe380d91656fcde/dao/0/1",
+   "conf": 95
+  }
+ ],
+ "decorations": [
+  [
+   "Médaille d'honneur en or, 1878 (chevaux emportés arrêtés au Havre le 20 décembre 1877)",
+   "https://www.archivesdepartementales76.net/ark:/50278/03d4ee5af1cf42531fe380d91656fcde/dao/0/1"
+  ],
+  [
+   "Médaille d'argent de 1re classe, ministère de la Marine, 1876 (sauvetage dans l'avant-port du Havre)",
+   "https://www.archivesdepartementales76.net/ark:/50278/1cb819c65846648e576398194009aa83/dao/0/2"
+  ]
+ ],
+ "note": "Membre de la Société de sauvetage havraise : médaille d'argent « Courage et dévouement 1876 » du ministère de la Marine. Médaille d'or en 1878 pour avoir arrêté des chevaux emportés."
+}

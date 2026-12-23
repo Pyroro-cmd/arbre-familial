@@ -487,8 +487,14 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
    tables ; image directe `/_recherche-images/show/<a>/image/<b>/<n>/full/full/0/default.jpg` (n commence à 0).
 6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888 ; surtout 1870-1876, quand il
-   passe des huîtres à la poste), et sa médaille de sauvetage de 1876 : à chercher sur Gallica (*Archives commerciales de la France*,
-   *Annales du sauvetage maritime*, *Journal officiel*). Gallica demande un contrôle « humain » : fait par Nils lui-même.
+   passe des huîtres à la poste)) : pas trouvée. Gallica
+   abandonné : son contrôle « humain » revient sans cesse (Nils, 23 décembre 2026).
+   **Journal de Rouen (AD76), cherchable dans le texte, 1762-1947** : `/archive/resultats/journalderouen/n:114?RECH_year=AAAA&rech_all=mots`
+   (guillemets pour une expression), texte d'une page : `/ark:/50278/<ark>/dao/0/<page>/iiif/alternative` (minuscules, mal reconnu) ;
+   environ une requête toutes les 2 secondes, sinon erreur 429. **À utiliser pour toutes les familles de Seine-Maritime.** Trouvé pour Joseph Désiré :
+   médaille d'argent (27 août 1876), conseil des sauveteurs du Havre (12 octobre 1876), médaille d'or (21 août 1878). Reste : l'autre
+   médaille d'argent (avant août 1878 ; 16 numéros de 1875 parcourus pages 1 à 3, rien), le récit du 20 décembre 1877, sa mort (juin 1888). Rien sur Angélique ;
+   la rue d'Albanie y apparaît comme une rue de cabarets et de rixes, avec un poste de police (1882-1883).
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
 8. Recensement de 1886 : **pas en ligne pour Le Havre** aux AD76 (entre 1882 et 1891, seul 1891 est proposé ; vu le 23 décembre 2026).
 
