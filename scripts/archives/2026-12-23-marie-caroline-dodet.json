@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "nouvelle_fiche": {
+  "id": "dodet_mc",
+  "name": "Marie Caroline Dodet",
+  "sex": "F",
+  "birth": "17 avril 1850, Paris",
+  "death": "20 mars 1900, Verzy (Marne)",
+  "job": "",
+  "note": "Sœur d'Angélique Dodet. Même prénom que sa tante Marie Caroline Faucheron (« tante Charlet »). Installée à Verzy avec son mari, arpenteur-géomètre. Enfants connus : Lucien Alphonse Sédille, géomètre (né vers 1871), et une fille mariée à Louis Malarme, géomètre (né vers 1866).",
+  "uncertain": "Date et lieu de son mariage inconnus ; prénom de sa fille, Mme Malarme, inconnu.",
+  "anecdote": "",
+  "spouse_text": "Léon Lucien Sédille (25 décembre 1844, Paris - 23 décembre 1897, Verzy), arpenteur-géomètre",
+  "line": "all",
+  "gen": 4,
+  "direct": false,
+  "imp": false,
+  "anc": "",
+  "parents": [
+   {
+    "id": "dodet_j",
+    "n": "Jean-Baptiste Désiré Dodet"
+   },
+   {
+    "id": "faucheron_vp",
+    "n": "Victoire Pierrette Faucheron"
+   }
+  ],
+  "children": [],
+  "siblings": [
+   {
+    "id": "dodet_a",
+    "n": "Angélique Dodet"
+   }
+  ],
+  "spouses": [],
+  "sources": [
+   [
+    "Archives de la Marne, Verzy, décès 1900, acte n° 16 (2 E 726/18, vues 321-322)",
+    "https://archives.marne.fr/ark:/86869/rktp6s901wc2/98adfc88-1b9b-4368-8aa5-34ed9f662b9d"
+   ],
+   [
+    "Archives de la Marne, Verzy, décès 1897, acte n° 37 (2 E 726/18, vue 298)",
+    "https://archives.marne.fr/ark:/86869/rktp6s901wc2/8b1b5d72-ba73-41a9-be78-db913c6faa46"
+   ]
+  ],
+  "decorations": [],
+  "archives": [
+   {
+    "k": "document",
+    "s": "Archives de la Marne, Verzy, décès 1900, acte n° 16 (2 E 726/18, vues 321-322) ; lu le 23 décembre 2026",
+    "t": "Acte de décès de Marie Caroline Dodet : morte à Verzy (Marne) le 20 mars 1900 à 5 h du soir, chez son gendre Louis Malarme ; 49 ans, sans profession, née à Paris le 17 avril 1850, fille de Jean-Baptiste Désiré Dodet et de Victoire Pierrette Faucheron, veuve de Léon Lucien Sédille. Déclarants : son gendre Louis Malarme, 33 ans, et son fils Lucien Alphonse Sédille, 28 ans, géomètres à Verzy.",
+    "u": "https://archives.marne.fr/ark:/86869/rktp6s901wc2/98adfc88-1b9b-4368-8aa5-34ed9f662b9d",
+    "conf": 95
+   },
+   {
+    "k": "document",
+    "s": "Archives de la Marne, Verzy, décès 1897, acte n° 37 (2 E 726/18, vue 298) ; lu le 23 décembre 2026",
+    "t": "Mort de son mari Léon Lucien Sédille, arpenteur-géomètre, à Verzy le 23 décembre 1897 : 53 ans (il les aurait eus deux jours plus tard), né à Paris le 25 décembre 1844, fils de Denis Jean-Baptiste Sédille et de Marie Jacqueline Sophie de Ville Chabrol. Déclarants : son fils Lucien Alphonse, 26 ans, et son gendre Louis Malarme, 31 ans, arpenteurs-géomètres à Verzy.",
+    "u": "https://archives.marne.fr/ark:/86869/rktp6s901wc2/8b1b5d72-ba73-41a9-be78-db913c6faa46",
+    "conf": 95
+   }
+  ]
+ },
+ "dodet_a": {
+  "k": "fait",
+  "s": "Archives de la Marne, Verzy, décès 1900, acte n° 16 (2 E 726/18, vues 321-322) ; lu le 23 décembre 2026",
+  "t": "Angélique avait une sœur, Marie Caroline Dodet (née à Paris le 17 avril 1850, morte à Verzy, Marne, le 20 mars 1900), femme de l'arpenteur-géomètre Léon Lucien Sédille. En 1885 et en 1895, les successions des parents Dodet reviennent donc sans doute à Marie Caroline et aux enfants d'Angélique.",
+  "u": "https://archives.marne.fr/ark:/86869/rktp6s901wc2/98adfc88-1b9b-4368-8aa5-34ed9f662b9d",
+  "conf": 95
+ },
+ "faucheron_vp.uncertain": "Lieu de décès incertain : Chaumont selon le relevé de 1996, Verzy (Champagne) selon un texte d'Étienne Certain ; l'arbre en ligne indiquait Paris (tombe au cimetière des Batignolles). Vérifié : ni à Verzy (table des décès 1893-1902), ni dans le 16e arrondissement (janvier à septembre 1895), où elle habitait, 101 rue de la Tour. Verzy vient sans doute d'une confusion avec sa fille Marie Caroline Dodet, qui y est morte en 1900. Date : le 6 janvier selon la table des successions, le 10 selon la fiche du même service."
+}

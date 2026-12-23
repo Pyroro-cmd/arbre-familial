@@ -474,9 +474,13 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    n° 1715, 15 novembre n° 1967 (testament enregistré en février 1895, inventaire en juin, renonciation en octobre, cession en janvier
    1896, liquidation en mai 1896). Registres des déclarations pas en ligne (d'après la page du site). La mère n'est ni à Faucheron ni
    à Dodet dans la table des décès du 16e, 1er janvier-16 septembre 1895 (V4E 10016) : morte ailleurs, à chercher à Verzy (Marne) et
-   Chaumont. Verzy, repéré mais pas encore lu (accord de Nils attendu sur les conditions du site, qui interdisent de diffuser les
-   images : mettre un lien, pas de copie) : table décennale 1893-1902, 125 M 157, https://archives.marne.fr/ark:/86869/bzs7gd2mt3q0
-   (21 vues) ; actes 1893-1902, 2 E 726/18, https://archives.marne.fr/ark:/86869/rktp6s901wc2 (344 vues).
+   Chaumont. **Verzy lu le 23 décembre 2026 : elle n'y est pas** (table 1893-1902, 125 M 157, vue 16), mais on y trouve **une sœur
+   d'Angélique, Marie Caroline Dodet** (Paris 17 avril 1850 - Verzy 20 mars 1900, acte n° 16, 2 E 726/18, vues 321-322), veuve de
+   Léon Lucien Sédille, arpenteur-géomètre (Paris 25 décembre 1844 - Verzy 23 décembre 1897, acte n° 37, vue 298) ; enfants : Lucien
+   Alphonse Sédille et Mme Louis Malarme (aucun mariage Sédille ou Malarme à Verzy en 1893-1902). Fiche `dodet_mc` créée. Reste : décès de la
+   mère à Chaumont (plusieurs communes de ce nom), mariage Sédille-Dodet (vers 1865-1871, Paris ?), descendance Sédille et Malarme
+   (papiers de famille ?). Archives de la Marne : conditions acceptées par Nils, images à ne pas diffuser (lien seulement) ; liste des
+   vues par `/iiif/ark:/86869/<ark>/manifest.json`, image `/images/<uuid>.jpg`, lien direct `/ark:/86869/<ark>/<uuid>`.
    Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
    tables ; image directe `/_recherche-images/show/<a>/image/<b>/<n>/full/full/0/default.jpg` (n commence à 0).
 6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888).

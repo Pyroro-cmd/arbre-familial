@@ -169,7 +169,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   l'agrandit, double toucher = zoom, aide en bas, cadrage qui évite le panneau des réglages, étiquettes adaptées au téléphone.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
-- Arbre : 2 926 personnes (20 décembre 2026), aucun lien cassé.
+- Arbre : 2 927 personnes (23 décembre 2026), aucun lien cassé.
 
 ## En cours
 
@@ -195,7 +195,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## Pistes (une ligne chacune ; détail dans `docs/PISTES.md`)
 
 - Angélique Dodet : internement à Saint-Yon (contexte établi le 18 décembre 2026 ; encore au Havre au
-  recensement de décembre 1881 ; registre d'entrées de l'asile pas en ligne, à demander à l'hôpital du Rouvray, courriels prêts), succession de 1883, frères et sœurs possibles. Successions de ses parents (1885, 1895) : références trouvées, à lire en salle aux Archives de Paris.
+  recensement de décembre 1881 ; registre d'entrées de l'asile pas en ligne, à demander à l'hôpital du Rouvray, courriels prêts), succession de 1883. Sœur trouvée le 23 décembre 2026 (Marie Caroline, Mme Sédille, à Verzy). Successions de ses parents (1885, 1895) : références trouvées, à lire en salle aux Archives de Paris.
 - Branche Certain : derniers actes à lire, deux dates de mariage à trancher, devenir de
   Jean-Baptiste Alexandre Saint-Requier ; Louis Certain, fermier à Étainhus, et sa veuve
   Suzanne-Angélique Acher (mémoire de 1789-1790) : parenté à chercher.
@@ -217,6 +217,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : **sœur d'Angélique Dodet trouvée** : Marie Caroline Dodet (Paris 1850 - Verzy, Marne, 1900), femme de l'arpenteur-géomètre Léon Lucien Sédille ; fiche `dodet_mc` créée et reliée (2 927 personnes). Leur mère Victoire Faucheron n'est pas morte à Verzy ; reste Chaumont. Archives de la Marne : liens seulement, pas de copie d'images. Trace : `scripts/archives/2026-12-23-marie-caroline-dodet.*`.
 - 2026-12-23, Roman : design, tâches D1 à D5 faites. Roue : texte à taille fixe à l'écran (noms 13 px, dates 11 px), 4 générations au départ, entière à l'écran sur ordinateur (122 noms écrits sur 123 ; avant : 26 lisibles) ; bouton « Voir sa roue » dans la fiche (ou double clic) : la personne passe au centre, chemin en haut, bouton retour du navigateur ; les 2 924 personnes sont atteignables sans zoomer. Réglages repliés, boutons de zoom en bas à droite, fiche sous la barre du haut, téléphone (onglets entiers, boutons de 44 px), 8 tailles de texte au lieu de 25 dans tout le site.
 - 2026-12-23, Nils : décès de Victoire Faucheron (janvier 1895) : registres de Verzy repérés aux Archives de la Marne (table 125 M 157, actes 2 E 726/18), pas encore lus : accord de Nils attendu sur les conditions du site (pas de diffusion des images). Liens dans `docs/PISTES.md`.
 - 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.
@@ -226,4 +227,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : Angélique Dodet : aucune naissance, aucun mort-né ni décès d'enfant du couple en 1882-1883 (Le Havre et Saint-Étienne-du-Rouvray) : piste d'une folie liée à un accouchement sans appui ; transcription de son décès au Havre (7 avril 1884, n° 864) ajoutée à sa fiche, adresse confirmée 40 rue d'Albanie, noms des témoins corrigés. Trace : `scripts/archives/2026-12-23-angelique-dodet-transcription.*`.
 - 2026-12-23, Roman : travail réparti pour avancer en même temps : Roman = design et ergonomie (code), Nils = recherches et contenu ; tâches, fichiers de chacun et états dans `docs/REPARTITION.md`. Roue mesurée : 12 tailles de texte et 26 noms lisibles (11 px ou plus) sur 4 008 cases à l'ouverture, car la taille dépend de la case ; piste : taille fixe à l'écran, puis roue recentrée sur un ancêtre (à valider par Roman). Vimont et génération 5 passent à Nils. Aucun code changé.
 - 2026-12-23, Nils : Angélique Dodet : liste ordonnée de ce qui reste à chercher (décès et mort-nés du Havre 1882-1883, presse, délibérations de Saint-Yon 1882, tutelle des enfants, succession Dodet 1885, faillite, hôpital du Havre) dans `docs/PISTES.md`.
-- 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.
