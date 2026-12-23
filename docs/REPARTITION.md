@@ -40,7 +40,7 @@ D1 change une partie du choix de Nils du 15 décembre (une taille par cercle) et
 
 | N° | Tâche | Résultat attendu | État |
 |---|---|---|---|
-| N1 | Angélique Dodet : corriger la phrase sur Carbonel, envoyer les courriels (hôpital du Rouvray, AD76), puis points 1 à 3 de « Que chercher de nouveau » (`docs/PISTES.md`) | courriels partis, 3 recherches faites ou closes | en cours (Nils, 23 décembre) |
+| N1 | Angélique Dodet : corriger la phrase sur Carbonel, envoyer les courriels (hôpital du Rouvray, AD76), puis points 1 à 3 de « Que chercher de nouveau » (`docs/PISTES.md`) | courriels partis, 3 recherches faites ou closes | 3 recherches faites (23 décembre) ; restent les courriels à envoyer |
 | N2 | Noël : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
 | N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | à faire |
 | N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | à faire (repris de Roman) |

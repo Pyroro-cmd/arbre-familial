@@ -352,7 +352,8 @@ Frédéric Carbonel, « Folles et vagabondes dans les asiles de la Seine-Inféri
 32, 2010, p. 233-252 (https://journals.openedition.org/clio/9911). Aucune des deux ne donne de noms de
 malades (le rapport donne des cas sous initiales : « Mme D... », née L..., n'est pas Angélique).
 Ce qu'on peut en tirer, sans preuve individuelle :
-- Médecin en chef et directeur de Saint-Yon à sa mort : le Dr Édouard Cortyl (rapport 1882-1886) ;
+- Médecin en chef et directeur de Saint-Yon à sa mort : le Dr Édouard Cortyl (rapport 1882-1886), en poste depuis le 16 juillet 1882
+  seulement ; avant lui, le Dr Rousselin (délibérations, L8) ;
   Giraud ne prend la tête de l'asile qu'en 1887 (Carbonel).
 - Entrée à l'asile entre fin 1877 (naissance de Marie, elle est marchande de fruits au Havre) et
   février 1883 : séjour de moins de 5 ans et 3 mois (resserré le 23 décembre 2026 : sans doute 14 mois au plus, voir recensement de 1881). Sur les 113 mortes de 1883, 70 avaient moins de
@@ -458,7 +459,14 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    place du Vieux-Marché ; absent en 1885 ; la mère, étal 92 (poisson). Donc pas de trace d'une fermeture en 1882. À chercher :
    dissolution de la société Dodet et Certain (vers 1869-1870, tribunal de commerce). Méthode : `/services/ContentSearch?ark=<ark
    sans préfixe>&query=Certain` (réponse par page ; `PAG_n` = vue n), arks dans `scripts/archives/2026-12-23-almanach-*`.
-3. Délibérations de Saint-Yon, L8 : seulement les séances de 1882 à début 1883, plus l'enquête sur les ressources des familles.
+3. **Fait le 23 décembre 2026 : délibérations de Saint-Yon, L8** (`/ark:/50278/vtab5543ded8e9ce477/dao/0/<vue>`, page paire p = vue
+   p/2+2). Table des matières lue : tout est administratif (budget, marchés, personnel), ni Certain ni Dodet. Corps du volume : seules
+   les pages utiles et les séances clés lues, pas tout. Résultats : (a) médecins : Dr Rousselin directeur-médecin en chef de Saint-Yon
+   encore le 13 mars 1882 (vue 116) ; **le Dr (Édouard) Cortyl prend son poste le 16 juillet 1882**, Kéraval médecin adjoint le
+   1er septembre 1882 à la place du Dr Germain Cortyl (vue 132) ; (b) 10 juillet 1882 (vue 130) : le préfet, inquiet du nombre
+   d'aliénés assistés, demande aux médecins de signaler ceux qui pourraient sortir ; (c) 12 février et 12 mars 1883 (vues 145, 147) :
+   débuts de séance lus, rien sur les malades ; (d) 21 avril 1883 (vue 154) : enquête décidée sur les familles qui cachent leurs
+   ressources, après la mort d'Angélique : règle générale, aucun nom.
 4. Conseil de famille et tutelle de Joseph Henri et Marie (justice de paix du Havre, 1883, 1885, 1888) : non cherché.
 5. Succession de Jean-Baptiste Désiré Dodet (Paris, mort le 21 mai 1885) : ses petits-enfants héritent à la place de leur mère ;
    déclaration, inventaire notarié, frères et sœurs éventuels d'Angélique (Archives de Paris, Minutier central).
