@@ -355,7 +355,7 @@ Ce qu'on peut en tirer, sans preuve individuelle :
 - Médecin en chef et directeur de Saint-Yon à sa mort : le Dr Édouard Cortyl (rapport 1882-1886) ;
   Giraud ne prend la tête de l'asile qu'en 1887 (Carbonel).
 - Entrée à l'asile entre fin 1877 (naissance de Marie, elle est marchande de fruits au Havre) et
-  février 1883 : séjour de moins de 5 ans et 3 mois. Sur les 113 mortes de 1883, 70 avaient moins de
+  février 1883 : séjour de moins de 5 ans et 3 mois (resserré le 23 décembre 2026 : sans doute 14 mois au plus, voir recensement de 1881). Sur les 113 mortes de 1883, 70 avaient moins de
   5 ans de séjour (tableau « Durée du séjour des aliénées décédées », p. 42 : moins d'1 mois 8, 1-3 mois 6, 3-6 mois 8,
   6 mois-1 an 10, 1-2 ans 15, 2-5 ans 23, 5 ans et plus 43).
 - Mourir à 35 ans y était peu fréquent : en 1883, 7 mortes de 30 à 35 ans et 7 de 35 à 40 ans sur 113
@@ -394,18 +394,20 @@ Ce qu'on peut en tirer, sans preuve individuelle :
   (4 E 9906, vues 110-111), y a-t-il d'autres enfants Certain-Dodet après Marie (une naissance après 1877
   repousserait la date d'entrée) ; table des décès 1873-1882 pour des enfants morts jeunes ; acte de
   mariage de Joseph Henri (1895) : mentions sur sa mère.
-- **Recensements du Havre (idée du 21 décembre 2026, Nils, pas encore faite)** : 1872, 1876 et 1881 peuvent montrer le foyer
-  Certain-Dodet (adresse, métiers) et surtout dater l'entrée d'Angélique à Saint-Yon (absente du foyer en 1881 = déjà internée).
-  Adresses connues : 10 rue Saint-Jacques (naissance de Marie, 17 novembre 1877) ; rue d'Albanie en 1883 (lecture incertaine) ;
-  adresse de 1871 à relire sur l'acte de naissance de Joseph Henri (n° 1433). Où chercher : Archives municipales du Havre
-  (avenio.lehavre.fr, registres par canton + table des rues ; lien d'entrée donné sur le forum Geneanet :
-  https://avenio.lehavre.fr/4DCGI/Web_RegistresLance/ILUMP31534) ; AD76 (listes nominatives 1836-1936, en ligne mais
-  inaccessibles hors de France) ; Filae (index par nom de 1872 lacunaire, 1906, 1911, 1921, 1931). Le 21 décembre, aucun
-  navigateur n'était joignable (message envoyé du téléphone) : à reprendre depuis l'ordinateur (navigateur intégré).
-  Nouvel essai le 21 décembre (matin) : depuis l'ordinateur de Nils, ni le navigateur intégré ni Chrome n'ouvrent
-  archives.lehavre.fr, avenio.lehavre.fr, les AD76 ni les Archives de Paris, alors que Google s'ouvre (et renvoie de
-  google.fr vers google.com). Cause probable : connexion vue comme hors de France (VPN, réseau d'entreprise, étranger) ;
-  les AD76 bloquent les connexions étrangères. À refaire depuis une connexion française.
+- **Recensements du Havre, lus le 23 décembre 2026 (Nils, navigateur intégré, AD76)** : **1881, 6 M 301, canton sud, quartier
+  de l'Arsenal, vue 203, ménage 673, 40 rue d'Albanie** : Joseph Désiré Certain (48 ans, marchand de fruits), Angélique Désirée
+  Dodet (34 ans, idem), Joseph Henri (11), Marie Joséphine (5 ou 6, peu lisible), veuve Certain née Saint-Requier Honorine
+  (marchande de marée, âge à relire, 75 ou 76). Lien : `/ark:/50278/b1b341fe115ad2dfd213c753fef1b697/dao/0/203`.
+  **Conséquence** : date de référence du recensement = 18 décembre 1881, donc Angélique est sans doute entrée à Saint-Yon
+  entre cette date et le 25 février 1883 (14 mois au plus, et non plus « moins de 5 ans et 3 mois »). Réserve : une liste
+  nominative peut inclure une absente ; colonne observations vide. La rue d'Albanie de l'acte de décès est confirmée.
+  Une folie liée à la naissance de Marie (1877) devient peu probable. Chercher son entrée dans les registres de 1882-1883.
+  Lu sans la trouver : 1881, rue Saint-Jacques (vues 104-130) et rue d'Albanie côté Notre-Dame (vues 70-93) ; 1876 (6 M 253,
+  canton sud, ark a1d380d9495959138221b57e32e21e9b), rue Saint-Jacques, vues 275-279 (n° 10 compris).
+  Reste : 1876, fin de la rue Saint-Jacques (280-300) et rue d'Albanie (vues 392-420) ; 1886 (veuf et ses parents ?). 1872 n'est pas
+  dans les résultats des AD76. Le lien avenio.lehavre.fr répond « 403 ».
+  Méthode : manifeste `/ark:/50278/<id>/manifest`, puis montage de bandes IIIF : marge gauche `pct:11,14,10,80` pour les rues,
+  `pct:22,13,33,82` pour les noms, 6 vues par écran.
 - **Vérifié le 18 décembre 2026 (Nils, navigateur intégré)** : table décennale des naissances du Havre 1873-1882
   (4 E 9906, vues 110-111) : 14 naissances « Certain » après Marie (17 novembre 1877) jusqu'à fin 1882 ; pour chacune,
   le nom de la mère lu dans la table alphabétique de fin de registre semestriel (colonnes : n° d'acte, nom,

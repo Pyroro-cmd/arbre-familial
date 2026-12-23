@@ -188,8 +188,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Pistes (une ligne chacune ; détail dans `docs/PISTES.md`)
 
-- Angélique Dodet : internement à Saint-Yon (contexte établi le 18 décembre 2026 ; reste le registre
-  d'entrées de l'asile et les recensements du Havre 1872-1881), succession de 1883, frères et sœurs possibles.
+- Angélique Dodet : internement à Saint-Yon (contexte établi le 18 décembre 2026 ; encore au Havre au
+  recensement de décembre 1881 ; reste le registre d'entrées de l'asile, 1882-1883), succession de 1883, frères et sœurs possibles.
 - Branche Certain : derniers actes à lire, deux dates de mariage à trancher, devenir de
   Jean-Baptiste Alexandre Saint-Requier ; Louis Certain, fermier à Étainhus, et sa veuve
   Suzanne-Angélique Acher (mémoire de 1789-1790) : parenté à chercher.
@@ -211,6 +211,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : foyer Certain-Dodet trouvé au recensement du Havre de 1881 (AD76, 6 M 301, vue 203, 40 rue d'Albanie) : Angélique Dodet y est encore, marchande de fruits, avec mari, deux enfants et belle-mère ; son entrée à Saint-Yon se place donc sans doute entre le 18 décembre 1881 et le 25 février 1883. Élément ajouté à 5 fiches. Trace : `scripts/archives/2026-12-23-recensement-havre-1881.*`.
 - 2026-12-21, Nils : recensements du Havre pas encore lus : depuis l'ordinateur de Nils, aucun site d'archives ne s'ouvre (Le Havre, AD76, Paris) alors que Google répond ; connexion sans doute vue comme étrangère (VPN ?). Noté dans `docs/PISTES.md`.
 - 2026-12-21, Nils : idée retenue : chercher le foyer Certain-Dodet dans les recensements du Havre de 1872, 1876 et 1881 (adresses connues, sources et lien d'entrée notés dans `docs/PISTES.md`) pour dater l'entrée d'Angélique à Saint-Yon ; pas fait faute de navigateur joignable (message depuis le téléphone).
 - 2026-12-20, Roman : Gérard van Hille, prises de contact prêtes à envoyer par Roman : 3 brouillons Gmail (Affaires maritimes du Havre avec son passeport, AFCAN, service archives d'Ouest-France pour Le Marin) et 4 formulaires remplis dans le navigateur de l'appli (TotalEnergies, Worms & Cie, INA, page de discussion Wikipédia), rien n'est envoyé. Instant V retiré : la chaîne est liée à la famille (même adresse que Roman). Textes simplifiés dans le document privé des courriers.
@@ -220,4 +221,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-20, Roman : Gérard van Hille : accord de Roman pour mettre le fait, le récit et le portrait sur sa fiche ; la règle commune demande aussi l'accord de Nils (question posée). Démarches pour une preuve officielle (relevé des services du marin et rôles d'équipage via les Affaires maritimes du Havre, archives Total-Elf et Worms, Le Marin, origine du film) et façon de corriger Wikipédia et l'AFCAN (page de discussion, sources publiées, sans retirer Rigolet) notées dans `docs/recits/gerard-van-hille-pierre-guillaumat.md`.
 - 2026-12-20, Roman : documentaire de Gérard lu (fichier envoyé par Roman ; son transcrit, images regardées) : film « Profession : commandant de pétrolier géant », Gérard interviewé comme « commandant du plus gros pétrolier du monde », le commentaire nomme le « Pierre Guillaumat » ; nom du commandant jamais dit, identification par la famille (« Palo »). Film vers 1978-1981. Détails (équipage breton de Paimpol-Plougrescant, route Antifer-golfe Persique, citations) et récit réécrit dans `docs/recits/gerard-van-hille-pierre-guillaumat.md`. Transcription et images envoyées à Roman, pas dans le dépôt. Fiche de Gérard : attend l'accord de Nils.
 - 2026-12-20, Roman : bilan de l'arbre fait dans la base (fiches incomplètes par génération) et ordre des prochaines étapes écrit dans `docs/PLAN-ARCHIVES.md` (partie 7) : d'abord prolonger les 47 bouts de lignée proches, puis sourcer les ancêtres des générations 2 à 5. 1 photo envoyée attend sa validation sur `/photos/valider`.
-- 2026-12-20, Roman : mariage Laurent-Charlet absent de Nogent-les-Vierges (Archives de l'Oise, table décennale 2MITD/A82, mariages 1833-1852, lettre L : aucun Baptiste Charles Laurent) ; site de l'Oise ouvert dans le Chrome de Roman (il a accepté les conditions de réutilisation). Pistes restantes notées dans `docs/PISTES.md`.
