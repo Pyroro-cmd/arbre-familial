@@ -7,7 +7,7 @@
 // taille normale ; après, la case se complète (« mère de Gérard », dates, photo).
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, THREAD } from '@/lib/colors';
-import { shortName, firstName } from '@/lib/names';
+import { shortName, prenom } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
 import { TAU, deQui } from '@/lib/roue';
 import { portraitDe } from '@/lib/photos';
@@ -29,7 +29,7 @@ const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm »
 const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, fontFamily, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
-  const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true });
+  const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true, bouge: 0 });
   const [hover, setHover] = useState(null);
   const P = model.P;
 
@@ -60,9 +60,9 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       const ls = [...nm.map((t) => [t, 1]), ...subs.filter(Boolean)];
       out.push({ ls, rang, bw: Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB))), bh: nm.length * LH_NAME + (ls.length - nm.length) * LH_SUB });
     });
-    const f = firstName(it.p.n), dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
+    const f = prenom(P, it.id), dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
     if (it.kind === 1) { if (it.g > 1) put(shortName(P, it.id), [dates], 0); put(f, [dates], 1); put(f, [], NOM); put(simple, [], 5); return out; }
-    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(firstName(P[e].n))}`, 0, R.ink];
+    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(prenom(P, e))}`, 0, R.ink];
     const long = e && it.g > 3 ? [`${R.mot} ${deQui(shortName(P, e))}`, 0, R.ink] : court;
     if (it.kind === 2) put(nom, [['suite ailleurs dans la roue', 0]], 0);
     put(nom, [long, dates], 0);
@@ -129,8 +129,9 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     return (gr.seuil = s);
   };
   const poser = (it, s, f, secours) => {
-    for (const d of f.d ? [f.d, 0] : [0]) for (const v of vs(it)) {
-      if (v.rang < f.rang) continue;
+    // le nom entier passe avant la photo : « Joseph Désiré Certain » sans photo plutôt que « Joseph Certain » avec
+    for (const [d, max] of f.d ? [[f.d, NOM], [0, NOM], [f.d, 9], [0, 9]] : [[0, 9]]) for (const v of vs(it)) {
+      if (v.rang < f.rang || v.rang > max) continue;
       const c = tient(it, s, f.mode, v, d);
       if (!c) continue;
       const plus = (it.r1 * s - PAD - c.r1) / 2, bout = f.mode === 'bout', m = it.mid;
@@ -222,11 +223,15 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   const centre = (ctx, c0) => {
     const { root } = geo;
     if (!root) {
-      ecrire(ctx, [['Carole', 1]], -c0 * 0.49, 0, ENCRE);
-      ecrire(ctx, [['Olivier', 1]], c0 * 0.49, 0, ENCRE);
+      const k = Math.min(1, (c0 - 5) / (Math.max(widthOf('Carole', true), widthOf('Olivier', true)) * NAME));
+      ctx.save();
+      ctx.scale(k, k);
+      ecrire(ctx, [['Carole', 1]], (-c0 * 0.5) / k, 0, ENCRE);
+      ecrire(ctx, [['Olivier', 1]], (c0 * 0.5) / k, 0, ENCRE);
+      ctx.restore();
       return;
     }
-    const nom = shortName(P, root), f = firstName(P[root].n), large = c0 * 1.72;
+    const nom = shortName(P, root), f = prenom(P, root), large = c0 * 1.72;
     const tient = (ls) => ls.length <= 2 && ls.every((t) => widthOf(t, true) * NAME <= large);
     const ls = nameCuts(nom, (t) => widthOf(t, true)).filter((x) => x.length > 1 || !nom.includes(' ')).find(tient)
       || [[f.split('-')[0], nom.slice(f.length).trim()], [f], [f.split('-')[0]]].find((x) => x.every(Boolean) && tient(x)) || [f.split('-')[0]];
@@ -252,7 +257,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   // Traits d'une famille : de l'enfant vers son père (bleu) et vers sa mère (rose), en équerre dans l'espace entre les deux cercles.
   const famille = (ctx, it, s, gros) => {
     // les frères et sœurs de Carole et d'Olivier forment un cercle autour d'eux : ils partagent les mêmes parents, le trait part de ce cercle
-    const r0 = (it.g === 0 ? H.autour || it.r1 : it.r1) * s, r1 = (it.parents[0] || it.parents[1]).r0 * s, m = lerp(r0, r1, 0.5), a = it.mid;
+    const r0 = (it.g === 0 ? H.autour || it.r1 : it.r1) * s, r1 = (it.parents[0] || it.parents[1]).r0 * s, m = lerp(r0, r1, [0.5, 0.78, 0.24][it.etage || 0]), a = it.mid; // etage : deux familles voisines qui se croisent ne se confondent pas
     const pt = (t, r) => [Math.cos(t) * r, Math.sin(t) * r];
     it.parents.forEach((p, i) => {
       if (!p) return;
@@ -272,7 +277,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const c = canvasRef.current;
     if (!c) return;
     const ctx = c.getContext('2d'), S = st.current, { s, w: W, h: Ht, dpr } = S;
-    const ox = W / 2 + S.x, oy = Ht / 2 + S.y;
+    const ox = W / 2 + S.x, oy = Ht / 2 + S.y, now = performance.now();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.clearRect(0, 0, c.width, c.height);
@@ -323,20 +328,34 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     }
     ctx.globalAlpha = sel && sk ? (sk[0] === 'c' || sk[0] === 'o' || geo.root ? 1 : FADE) : 1;
     if (geo.c0 * s < 400) centre(ctx, geo.c0 * s);
-    // Une grande case dont le nom sortirait de l'écran le garde dans la partie que l'on voit, comme un nom de pays sur une carte.
-    const I = libre(), bord = 74, xa = I.left + bord - ox, xb = W - I.right - bord - ox, ya = I.top + bord - oy, yb = Ht - I.bottom - bord - oy, RIEN = { r: 0, a: 0 };
+    // Une grande case dont le nom est sorti de l'écran le ramène dans la partie que l'on voit, comme un nom de pays sur une
+    // carte. Tant que l'on bouge, les noms restent accrochés à leur case ; ils ne glissent qu'après, lentement, et seulement
+    // s'ils ne se voient plus.
+    const I = libre(), xa = I.left - ox, xb = W - I.right - ox, ya = I.top - oy, yb = Ht - I.bottom - oy;
+    const calme = now - S.bouge > 160 && !S.anim, pas = 1 - Math.exp(-Math.min(60, now - (S.image || now)) / 260), RIEN = { r: 0, a: 0 };
+    S.image = now;
     const suit = (it, l, z) => {
       const ep = (it.r1 - it.r0) * s, large = (it.a1 - it.a0) * it.rm * s;
-      if (ep < 190 && large < 190) return RIEN;
-      const rt = l.d ? (l.rc + l.rd) / 2 * z : l.rc * z, x = Math.cos(it.mid) * rt, y = Math.sin(it.mid) * rt;
-      const nx = Math.max(xa, Math.min(xb, x)), ny = Math.max(ya, Math.min(yb, y));
-      if ((nx === x && ny === y) || xb < xa || yb < ya) return RIEN;
-      const demiT = l.v.bw / 2 + 24, demiR = l.v.bh / 2 + l.d / 2 + 8, [mr, ma] = l.mode === 'bout' ? [demiT, demiR] : [demiR, demiT];
-      let a = Math.atan2(ny, nx);
-      while (a < it.mid - Math.PI) a += TAU;
-      while (a > it.mid + Math.PI) a -= TAU;
-      const R0 = Math.min(rt, it.r0 * s + mr), R1 = Math.max(rt, it.r1 * s - mr), r = Math.max(R0, Math.min(R1, Math.hypot(nx, ny))), da = Math.max(0, it.demi - ma / r);
-      return { r: r - rt, a: Math.max(-da, Math.min(da, a - it.mid)) };
+      if (ep < 190 && large < 190) { it.dep = null; return RIEN; }
+      const rt = l.d ? (l.rc + l.rd) / 2 * z : l.rc * z, demiT = (l.v.bw + (l.d && l.mode !== 'dessous' ? l.d + 4 : 0)) / 2 + 12, demiR = l.v.bh / 2 + l.d / 2 + 8, [mr, ma] = l.mode === 'bout' ? [demiT, demiR] : [demiR, demiT];
+      const d = it.dep || (it.dep = { r: 0, a: 0, va: 0, vr: 0 });
+      const vu = (r, a, m) => { const x = Math.cos(it.mid + a) * r, y = Math.sin(it.mid + a) * r; return x > xa + m && x < xb - m && y > ya + m && y < yb - m; };
+      if (calme && (ep < 0.45 * Math.min(xb - xa, yb - ya) || large < 0.7 * (xb - xa)) && vu(rt, 0, 34)) d.vr = d.va = 0; // la case entière se voit : retour à sa place
+      else if (calme && !vu(rt + d.r * s, d.a, 34)) {
+        // il ne se voit plus : sa place d'origine si elle se voit, sinon la partie visible de la case
+        let r = rt, a = 0;
+        if (!vu(rt, 0, 34)) {
+          const x = Math.max(xa + 90, Math.min(xb - 90, Math.cos(it.mid) * rt)), y = Math.max(ya + 90, Math.min(yb - 90, Math.sin(it.mid) * rt));
+          r = Math.hypot(x, y); a = Math.atan2(y, x) - it.mid;
+          a -= TAU * Math.round(a / TAU);
+        }
+        const R0 = Math.min(rt, it.r0 * s + mr), R1 = Math.max(rt, it.r1 * s - mr);
+        r = Math.max(R0, Math.min(R1, r));
+        const da = Math.max(0, it.demi - ma / r);
+        d.vr = (r - rt) / s; d.va = Math.max(-da, Math.min(da, a));
+      }
+      if (calme && (Math.abs(d.vr - d.r) * s > 0.4 || Math.abs(d.va - d.a) * rt > 0.4)) { d.r += (d.vr - d.r) * pas; d.a += (d.va - d.a) * pas; S.dirty = true; }
+      return { r: d.r * s, a: d.a };
     };
     // textes
     for (const it of vus) {
@@ -413,7 +432,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const r = Math.hypot(v.x - cx, v.y - cy), max = geo.R * (s < 2 ? 2 * (s - 1) : s), q = r > max ? max / r : 1;
     return { s, x: cx + (v.x - cx) * q, y: cy + (v.y - cy) * q };
   };
-  const mettre = (v) => { const S = st.current; Object.assign(S, borner(v), { anim: null, dirty: true }); S.chezSoi = S.s < 1.001; };
+  const mettre = (v) => { const S = st.current; Object.assign(S, borner(v), { anim: null, dirty: true, bouge: performance.now() }); S.chezSoi = S.s < 1.001; };
   const aller = (v, ms = 700) => { const S = st.current, b = borner(v); S.anim = { de: { s: S.s, x: S.x, y: S.y }, a: b, t0: performance.now(), ms }; S.chezSoi = b.s < 1.001; };
   // Jusqu'où zoomer à cet endroit : la case la plus proche bien lisible, avec ses voisines autour. Au-delà, elle remplirait
   // l'écran et on ne saurait plus où l'on est.
@@ -497,7 +516,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
         S.dirty = true;
         if (k >= 1) { Object.assign(S, a); S.anim = null; }
       }
-      if (S.dirty) { S.dirty = false; fn.current.draw(); S.vu = false; }
+      if (S.bouge && now - S.bouge > 170) { S.bouge = 0; S.dirty = true; } // le mouvement est fini : les noms peuvent se replacer
+      if (S.dirty) { S.dirty = false; fn.current.draw(); S.vu = false; } else S.image = 0;
       if (!S.vu && now - (S.dit || 0) > 60) { S.vu = true; S.dit = now; if (fn.current.onVue) fn.current.onVue(fn.current.regarder()); }
       raf = requestAnimationFrame(loop);
     };
@@ -531,7 +551,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   };
 
   useImperativeHandle(ref, () => ({
-    zoom: (f) => aller(vers(st.current.w / 2 + (libre().left - libre().right) / 2, st.current.h / 2, f), 260),
+    zoom: (f) => aller(vers(st.current.w / 2 + (libre().left - libre().right) / 2, st.current.h / 2, f), 380),
     home: () => aller(depart()),
     has: (id) => H.items.some((x) => x.id === id),
     // montrer une personne : key = sa case exacte, quand elle en a plusieurs
@@ -584,7 +604,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       doigts.set(e.pointerId, p);
       if (doigts.size === 2 && pince) {
         // deux doigts : zoomer et déplacer en même temps
-        const n = ecart(), v = F().vers(pince.x, pince.y, n.d / pince.d);
+        const n = ecart(), v = F().vers(pince.x, pince.y, (n.d / pince.d) ** 0.8);
         F().mettre({ s: v.s, x: v.x + n.x - pince.x, y: v.y + n.y - pince.y });
         pince = n;
         return;
@@ -592,7 +612,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       const dx = p[0] - dernier[0], dy = p[1] - dernier[1];
       bouge += Math.abs(dx) + Math.abs(dy);
       dernier = p;
-      if (bouge < 5) return;
+      if (bouge < 7) return;
       F().mettre({ s: S.s, x: S.x + dx, y: S.y + dy });
       setHover(null);
       c.style.cursor = 'grabbing';
@@ -608,7 +628,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 20) {
         // deux touchers : se rapprocher de cet endroit
         clearTimeout(tap.plus);
-        F().aller(F().vers(tap.x, tap.y, 2.6), 420);
+        F().aller(F().vers(tap.x, tap.y, 2.2), 560);
         tap = null;
         return;
       }
@@ -620,7 +640,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const wheel = (e) => {
       e.preventDefault();
       const p = pos(e), d = e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY;
-      F().mettre(F().vers(p[0], p[1], Math.exp(-Math.max(-160, Math.min(160, d)) * (e.ctrlKey ? 0.012 : 0.0026))));
+      F().mettre(F().vers(p[0], p[1], Math.exp(-Math.max(-160, Math.min(160, d)) * (e.ctrlKey ? 0.008 : 0.0018))));
       setHover(null);
     };
     const leave = () => setHover(null);

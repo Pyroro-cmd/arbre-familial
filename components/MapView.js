@@ -14,7 +14,7 @@ const OUEST = [[-5.5, 42.5], [12, 52]];
 const petit = () => window.innerWidth <= 760;
 const cadre = () => (petit() ? OUEST : EUROPE);
 // place libre : à droite du panneau sur grand écran, sous le panneau sur téléphone
-const padOf = (panel) => (petit() ? { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 180) + 24, bottom: 110, left: 16, right: 16 }
+const padOf = (panel) => (petit() ? { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 60) + 24, bottom: 84, left: 16, right: 16 }
   : window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 });
 
 // Noms de pays et de villes en français (le fond de carte les donne en anglais et dans la langue locale).
@@ -31,13 +31,12 @@ function dominant(counter) {
   return best;
 }
 
-export default function MapView({ model, person, voyage, year: yearProp, onOpen }) {
+export default function MapView({ model, mode, setMode, person, voyage, year: yearProp, onOpen }) {
   const el = useRef(null);
   const panel = useRef(null);
   const [plus, setPlus] = useState(false); // téléphone : le reste du panneau, replié au départ pour laisser voir la carte
   const mapRef = useRef(null);
   const [ready, setReady] = useState(false);
-  const [mode, setMode] = useState('lieux');
   const [year, setYear] = useState(yearProp || Y1);
   const [playing, setPlaying] = useState(false);
   const [branches, setBranches] = useState(() => new Set(BRANCH_ORDER));

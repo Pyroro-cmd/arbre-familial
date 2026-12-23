@@ -1,7 +1,10 @@
 # Répartition du travail (23 décembre 2026)
 
 But : Roman et Nils avancent en même temps sans faire deux fois la même chose.
-Idée simple : **Roman = ce qu'on voit (code), Nils = ce qu'on raconte (recherches et contenu).**
+Idée simple : **Roman surtout ce qu'on voit, Nils surtout ce qu'on raconte (recherches et contenu).**
+
+**Depuis le 23 décembre 2026 (Roman) : Nils peut modifier lui-même tout le code et publier, sans demander ni attendre de confirmation.**
+Le tableau dit qui s'occupe de quoi d'habitude ; ce n'est plus une interdiction.
 
 ## Qui touche à quoi
 
@@ -15,7 +18,8 @@ Exception : Gérard van Hille (« Palo ») et la validation des photos (`/photos
 
 Règles :
 1. Avant de commencer une tâche, mettre son état à « en cours (prénom, date) » ci-dessous et pousser.
-2. Besoin de quelque chose chez l'autre : l'écrire dans « Demandes à l'autre », ne pas le faire soi-même.
+2. Besoin de quelque chose chez l'autre : le faire soi-même, ou l'écrire dans « Demandes à l'autre » si on préfère. Avant de toucher à
+   un fichier du domaine de l'autre, regarder si une tâche « en cours » le concerne ; si oui, attendre qu'elle soit poussée.
 3. Une tâche finie passe à « fait (date) ».
 
 ## Lot de Roman : design et ergonomie
@@ -41,6 +45,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D11 | Zoom et branches clairs : zoomer remonte une branche, noms toujours écrits, « parents de … », « Vous êtes ici », branches en cartes | 3 017 personnes sur 3 017 avec leur nom écrit | fait (23 décembre) |
 | D12 | Fiche en ordre chronologique et ligne « métier / mandat » en haut (demande de Nils, voir plus bas) | une seule liste, triée sur `d` | fait (23 décembre) |
 | D13 | Roue comme une carte fixe : vrai zoom et déplacement, petite carte avec le cadre de la vue, parents exactement au-dessus de l'enfant (retour de Roman : la version D11 « on ne sait jamais où on est ») | 3 106 personnes sur 3 106 avec leur nom écrit | fait (23 décembre) |
+| D14 | Branches lointaines plus grandes, choix « Les deux / Carole / Olivier », prénoms entiers, noms stables, dessin retiré, menu sur téléphone | cases 1,5 à 2 fois plus grandes, 4 fois ou plus avec un seul côté ; 3 125 personnes avec leur nom | fait (23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
@@ -78,8 +83,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 
 Format : date, de qui, pour qui, quoi.
 
-- **23 décembre 2026, Roman : accord donné d'avance aux demandes de Nils écrites ici** ; le Claude de Roman les fait sans redemander
-  (restent à confirmer : supprimer des données, changer une table existante).
+- **23 décembre 2026, Roman pour Nils : tu peux modifier le code toi-même et publier, sans me demander.**
 - **(Fait le 23 décembre 2026)** **23 décembre 2026, Nils pour Roman : fiche individuelle, nouvelle présentation demandée par Nils, pour toutes les fiches (près de 3 000), pas urgent** (`components/Fiche.js`) :
   1. enlever les titres « Fonctions et mandats », « Titres et distinctions », « Faits », « Œuvres », « Documents et archives »,
      « À vérifier » : une seule liste, **du plus ancien en haut au plus récent en bas** ;

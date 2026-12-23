@@ -4,14 +4,17 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-Quatre onglets : **Arbre** (Roue, Branches, Dessin, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
+Quatre onglets : **Arbre** (Roue, Branches, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
+Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à droite).
 - **Roue** : Carole et Olivier au centre, tous leurs ancêtres autour, sur une image fixe qui se lit comme une carte : on **zoome**
   (molette, deux doigts, double toucher ou boutons + et −) et on la **déplace** en la faisant glisser ; rien n'y change de place.
   Au-dessus de chaque personne, son père (trait bleu) et sa mère (trait rose). Les noms sont dessinés dans leur case et grandissent
   avec le zoom ; la case se complète ensuite (« mère de Gérard », dates, photo). Une petite carte montre, par un cadre rouge,
   l'endroit affiché : on peut y toucher un endroit pour y aller ; « Vous êtes ici » dit de quel côté de la famille on se trouve, et
   « Voir toute la roue » ramène au départ. Toucher une personne, ou chercher un nom, l'amène à l'écran, ouvre sa fiche et trace son
-  fil jusqu'à Carole ou Olivier ; « Voir ses ancêtres » la cadre avec ses ancêtres. Bouton « Frères et sœurs ».
+  fil jusqu'à Carole ou Olivier ; « Voir ses ancêtres » la cadre avec ses ancêtres. « Les deux / Carole / Olivier » montre toute la
+  famille ou un seul côté (les cases sont alors deux fois plus larges, ou plus). Bouton « Frères et sœurs ».
+- **Noms** : prénom double en entier ; un deuxième prénom est ajouté quand deux personnes proches dans le temps portent le même nom.
 - **Branches** : les mêmes ancêtres en cartes, une génération par colonne ; au bout de chaque ligne, un bouton dit combien
   d'ancêtres on connaît encore et y mène.
 - **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
@@ -107,4 +110,4 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 
 ## Vue Arbre
 
-Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, même point de départ que la roue), Dessin (arbre à l'encre sur parchemin, `components/Crown.js`, 3, 5 ou toutes les générations), Portraits, Lignées, Constellation.
+Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, « Les deux / Carole / Olivier » choisit le départ), Portraits, Lignées, Constellation.

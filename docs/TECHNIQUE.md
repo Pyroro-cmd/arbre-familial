@@ -19,7 +19,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 ### Organisation du code
 
 - `app/page.js` : page principale ; `components/App.js` : coquille, onglets et réglages.
-- Roue : `components/Roue.js` + `lib/roue.js` ; branches en cartes : `Branches.js` ; dessin ancien : `Crown.js` + `lib/wheelLayout.js`
+- Roue : `components/Roue.js` + `lib/roue.js` ; branches en cartes : `Branches.js` ; `lib/wheelLayout.js` ne sert qu'aux lignées
   (voir « Roue et mise en page depuis le 23 décembre 2026 » ; ce qui parle plus bas de `Wheel.js` et `Tree.js` est ancien).
 - Autres onglets : `MapView.js` (carte ; mode « Origines » avec `lib/origines.js` et
   `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
@@ -87,7 +87,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 - Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
   navigateur et par an) avant d'ouvrir le site.
-- Onglets (depuis le 23 décembre 2026) : Arbre (Roue, Branches, Dessin, Portraits, Lignées, Constellation), Carte, Métiers,
+- Onglets (depuis le 23 décembre 2026) : Arbre (Roue, Branches, Portraits, Lignées, Constellation), Carte, Métiers,
   Récits. Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
@@ -110,8 +110,6 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   case proportionnelle à la hauteur de son texte, ancêtre 2,2 fois plus large qu'un frère ou
   une sœur (constantes `S_MIN` et `ANC_W` de l'ancien outil `ops.py`). Un frère ou une sœur qui
   est aussi un ancêtre ailleurs (cousins mariés) devient un renvoi « déjà présent(e) ».
-  L'arbre ancien (`Crown.js`) garde l'ancienne règle (chacun exactement sous la jonction de ses
-  parents, frères et sœurs à côté) via `wheelGeo.couronne` (`layout: 'jonction'`).
 - Implexes sur la roue (13 décembre 2026, demande de Nils) : quand la personne a plusieurs cases (ancêtre
   redessiné ou case « déjà présent(e) »), la fiche montre « Voir l'autre occurrence » (« Voir l'occurrence
   suivante » s'il y en a plus de deux) ; le bouton centre la roue sur la case suivante et l'entoure. La roue
@@ -119,16 +117,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   forme Roue (pas Arbre ni Ancien). 730 personnes ont plusieurs cases dans la roue complète.
 - Roue sans noms de branches (supprimés le 9 décembre 2026 : ni sur les cases, ni autour du
   cercle, jugés pas jolis) : seuls les noms des personnes sont écrits.
-- Arbre ancien (`components/Crown.js`) : couronne en dôme (rayon qui croît de moins en moins
-  vite), part de la couronne proportionnelle au nombre d'ancêtres de chaque côté, branches qui
-  rayonnent depuis le centre de la couronne, touffes de feuillage au bout des branches.
-  Étiquettes compactes à taille fixe à l'écran (« Prénom NOM » et dates), posées par priorité
-  sans jamais se chevaucher ; sinon une baie marque la personne.
-- Fluidité (`lib/canvasFrame.js`) : pendant un glisser ou un zoom, la roue, l'arbre et l'arbre
-  ancien déplacent l'image de la dernière vue au lieu de tout redessiner ; vue nette 150 ms
-  après l'arrêt. Mesuré en glissant sur la roue : de 29 à 57 images par seconde. Les
-  géométries « 5 générations » et « ancêtres seulement » sont calculées à la demande ; la
-  constellation ne redessine plus quand rien ne bouge.
+- Arbre ancien (`components/Crown.js`) et `lib/canvasFrame.js` : supprimés le 23 décembre 2026 (demande de Roman) ; dans l'historique git
+  jusqu'au commit `6e1938c`.
 - Forme Arbre, ergonomie (20 décembre 2026, Roman) : en vue d'ensemble, les étiquettes de branche sont
   cliquables (`S.branchHits`, `zoomBranch` : zoom animé jusqu'à des noms lisibles, branche entière si elle tient,
   sinon sa base en bas de l'écran) ; double toucher sur le fond = zoom × 2 animé (`zoomAnim`) ; aide « Touchez un
@@ -245,18 +235,26 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Troisième version (23 décembre 2026 au soir) : une image fixe, avec un vrai zoom et un vrai déplacement. La deuxième (zoomer =
   changer de roue) a été refusée par Roman : « on ne sait jamais où on est ». Ne pas y revenir.
 - Géométrie : `lib/roue.js` (`construireRoue`), en pixels au zoom 1 (rayon `R` = place libre). Cercles 1 à 3 (`droit`) : parts
-  égales. Au-delà : arbre rangé (chaque couple exactement au-dessus de son enfant, jamais décalé), cases de même largeur sur un
-  même cercle (`LARGE`). `lire` = cercles écrits dès l'ouverture (`lireMax` : 3 à l'écran, 6 pour l'impression). Les premiers
-  cercles lointains sont plus épais (`poids`). Une case : `{ id, key, g, kind, role, enfant, a0, a1, mid, r0, r1 }` ; `kind` : 0 ancêtre,
-  1 frère ou sœur, 2 déjà dessiné ailleurs, 3 parent inconnu.
+  égales. Au-delà, `placer` : des cases de même largeur sur un même cercle (`w[g]`, d'après le cercle le plus chargé), jamais l'une sur
+  l'autre, et chaque couple tiré le plus près possible au-dessus de son enfant (moindres carrés, cercle après cercle). Si deux familles
+  voisines se croisent quand même, leurs traits passent à des hauteurs différentes (`etage`). `poids` : l'épaisseur diminue peu à peu ;
+  à l'écran, les cercles du centre ne prennent qu'un peu plus de la moitié du rayon (`PLACE`, `serre`). `lire` = cercles écrits dès
+  l'ouverture (`lireMax` : 3 à l'écran, 6 pour l'impression, qui garde des noms à taille normale). Une case :
+  `{ id, key, g, kind, role, enfant, etage, a0, a1, mid, r0, r1 }` ; `kind` : 0 ancêtre, 1 frère ou sœur, 2 déjà dessiné ailleurs, 3 parent
+  inconnu. Essayé et écarté : couples exactement centrés (cases trois fois plus petites).
+- Un seul côté : `cote` dans `App.js` (`null`, « carole », « olivier », adresse `#c=`) ; la roue a alors ce centre, et `pre` (« c » ou « o »)
+  complète les clés des cases.
 - Clé d'une case = chemin depuis le centre (`p` père, `m` mère ; `c` ou `o` au début pour le couple ; `/n` pour un frère). Chemin complet
   d'une personne : `cleDe`, `suivre`. Dans `App.js`, `lieu = { root, cle }` ne sert plus qu'aux branches ; `selCle` = case choisie.
 - `components/Roue.js` : vue `{ s, x, y }` (zoom, décalage du centre). `seuil(gr)` = zoom où les noms d'un cercle tiennent à 13 px ;
   avant, le même texte est dessiné plus petit (un trait sous 4 px, rien sous 1,9 px) ; après, la case se complète. `plafond` arrête
-  le zoom quand la case visée est bien lisible (sinon elle remplit l'écran et on se perd). `suit` garde le nom d'une grande case
-  dans la partie visible. `borner` : la roue ne quitte pas l'écran et revient à sa place en dézoomant. `montrer` amène une case à
+  le zoom quand la case visée est bien lisible (sinon elle remplit l'écran et on se perd). `suit` ramène le nom d'une grande case
+  dans la partie visible, mais seulement une fois le mouvement fini (`S.bouge`), lentement, et s'il ne se voyait plus. `borner` : la roue ne quitte pas l'écran et revient à sa place en dézoomant. `montrer` amène une case à
   l'écran, `cadrer` montre une personne avec autant de générations d'ancêtres que l'on peut en lire. `onVue` dit à `App.js` ce que
   l'on regarde. `touchend` est annulé : sinon le téléphone envoie un second toucher à la fiche qui vient de s'ouvrir.
+- `lib/names.js` : `prenom` et `shortName` (prénom double, homonymes distingués, calculés une fois pour tout l'arbre).
+- Téléphone (760 px et moins) : `.barre-tel` (menu, titre, loupe) remplace les onglets, `.menu` les contient tous ; le mode de la carte
+  (`mapMode`) est dans `App.js` ; le panneau de la carte n'est qu'un bouton tant qu'il est replié (`.map-panel.court`).
 - `lib/texteRoue.js` : taille du texte, coupe des noms, place d'un texte et d'une photo dans une case.
 - `components/Repere.js` : toute la roue en petit, avec le cadre de la vue (`vue(v)`) ; y toucher ou y glisser déplace la roue (`aLEndroit`).
   `components/Branches.js` : les mêmes ancêtres en
@@ -264,9 +262,9 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   sur téléphone.
 - `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne ; `cle` = le chemin exact suivi.
 - `model.roueDe({ root, avail, rond, fratries, bord, lireMax })` donne la roue et la garde en mémoire. Avec les frères et sœurs, les
-  3 106 personnes du 23 décembre 2026 y sont toutes, chacune avec son nom ; `locate` (`App.js`) les affiche au besoin.
+  3 125 personnes du 23 décembre 2026 y sont toutes, chacune avec son nom ; `locate` (`App.js`) les affiche au besoin.
   `wheelLayout.js` ne sert plus qu'aux
-  lignées et au dessin ancien. Supprimés : `Wheel.js`, `Tree.js`, `roundLayout.js`, `fullLayout.js`, `treeLayout.js`.
+  lignées. Supprimés : `Crown.js`, `canvasFrame.js`, `Wheel.js`, `Tree.js`, `roundLayout.js`, `fullLayout.js`, `treeLayout.js`.
 - Ronds de profil : `lib/photos.js` (`portraitDe` = photo validée, sinon meilleur `portrait` ou `photo` de confiance 50 et
   plus, ceux dont le visage est cadré d'abord ; `cadrage` = style CSS), `components/Rond.js` (fil, carte du téléphone),
   `disque` dans `Roue.js` (roue, visage toujours droit). Cadrage : `images.details.visage = { x, y, r }`, centre du visage
@@ -285,8 +283,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Quatre onglets, portraits, « Ce jour-là », récits illustrés, impression, souvenirs (23 décembre 2026, Roman)
 
 - `App.js` : `VIEWS` = les quatre onglets ; `SOUS` = la barre de l'onglet Arbre ; `DANS_ARBRE` = vues qui en font partie
-  (`roue`, `portraits`, `lignees`, `ciel`) ; les anciens liens `#v=lignees` et `#v=ciel` marchent. Branches et Dessin = `shape`
-  et `look`, comme avant. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
+  (`roue`, `portraits`, `lignees`, `ciel`) ; les anciens liens `#v=lignees` et `#v=ciel` marchent. Roue ou Branches = `shape`. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
 - `components/Portraits.js` : visages par génération (`niveau` : générations au-dessus de Carole ou d'Olivier), puis les ancêtres
   proches sans photo.
 - `lib/cejour.js` : `dateExacte` lit « 23 déc. 1903, Capinghem » ; `ceJour` donne le jour même, sinon le prochain jour où il s'est

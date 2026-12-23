@@ -4,7 +4,7 @@
 // connaît encore et mène plus loin. Le point de départ est le même que celui de la roue.
 import { useMemo } from 'react';
 import { years, auDessus } from '@/lib/model';
-import { shortName, firstName } from '@/lib/names';
+import { shortName, prenom } from '@/lib/names';
 import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 
@@ -65,7 +65,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
 
   return (
     <div className={'branches' + (phone ? ' br-tel' : '')} style={decale ? { transform: `translateX(${-decale}px)` } : undefined}>
-      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}>‹ Revenir {dessous.id ? 'chez ' + firstName(P[dessous.id].n) : 'à Carole et Olivier'}</button>}
+      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}>‹ Revenir {dessous.id ? 'chez ' + prenom(P, dessous.id) : 'à Carole et Olivier'}</button>}
       <svg width={stage.w} height={stage.h} aria-hidden="true">
         {liens.map((c) => <path key={c.key} d={trait(c)} className={c.id ? 'tr-' + c.role : 'tr-vide'} />)}
       </svg>
@@ -74,13 +74,13 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
         if (!c.id) return <div key={c.key} className="br-carte br-vide" style={b}>{c.role === 'pere' ? 'Père inconnu' : 'Mère inconnue'}</div>;
         const p = P[c.id], sait = parentsDe(P, c.id).some(Boolean);
         const n = bout && sait ? auDessus(model, c.id).n : 0;
-        const dates = (phone ? c.g > 0 : b.height >= 62) && years(p);
+        const dates = (phone ? c.g > 0 : b.height >= (shortName(P, c.id).length > 20 ? 84 : 62)) && years(p);
         return (
           <div key={c.key} className={'br-carte' + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
             <button className="br-nom" onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
               <Rond p={p} />
               <span>
-                {c.role && <small>{c.role === 'pere' ? 'père' : 'mère'} {deQui(firstName(P[c.enfant].n))}</small>}
+                {c.role && <small>{c.role === 'pere' ? 'père' : 'mère'} {deQui(prenom(P, c.enfant))}</small>}
                 <strong>{shortName(P, c.id)}</strong>
                 {dates && <em>{dates}</em>}
               </span>
