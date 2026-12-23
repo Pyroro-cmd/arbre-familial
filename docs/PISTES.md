@@ -684,6 +684,13 @@ la mère est bien Françoise Floho dans les deux. **Pas trouvé** : le mariage d
 1726 trop pâle pour une lecture rapide, à relire vues 282-305 ; 1725 et avant pas regardé). Autres enfants : 1730 à début 1733 parcourus par les marges,
 rien vu ; la suite (vues 446-843) reste à faire. Piste : Michelle Boncors, femme de Louis Allano (fille Marie baptisée le 7 juillet 1728, vue 339), sans doute proche de Marin ;
 la famille Allio ou Allioux est marraine ou parrain des deux côtés.
+**Mariage Boncors-Floho, essais du 23 décembre 2026 (soir), sans résultat** : Pontivy, mariages repérés en marge, lecture rapide de janvier 1725 à février 1726
+(vues 263-281) et de la fin de 1726 au début de 1727 (vues 294-303) ; pas lus : mars à août 1726 (vues 282-293, vues pliées en partie), 1724 et avant.
+Noyal-Pontivy (registre 1703-1731 `vta544883ad6c1b1`, 685 vues, sans noms en marge avant 1727) : lu seulement du 10 au 28 janvier 1727 environ (vues 539-542).
+Geneanet : quatre arbres ont le couple (« patrickdehant », « moustric », « mummanou », « mummanou1 »), aucun n'a la date du mariage ni les parents ;
+« mummanou » dit Marin né à Noyal-Pontivy, sans source. **Piste** : les Floho sont une famille de Noyal-Pontivy ; Jean Floho (1672-1713) s'y marie en 1703 avec
+Françoise Rescourio et en 1706 avec Guillemette Le Moign (arbre « greg35510 ») : Françoise pourrait être leur fille, rien ne le prouve.
+Suite la moins coûteuse : index Filae du Morbihan, enrichi en décembre 2025 des parents et conjoints (à ouvrir avec un compte connecté), sinon Noyal en 1726 (vues 515-537).
 **Méthode Archives du Morbihan** (sans clic ni compte) : liste par `rechercher.patrimoines-archives.morbihan.fr/archive/resultats/etatcivil/n:6?REch_commune=Pontivy&RECH_unitdate_debut=1700&RECH_unitdate_fin=1760&type=etatcivil`
 (attention aux majuscules) ; images par `/ark:/15049/<id>/manifest` ; lien d'une vue : `/ark:/15049/<id>/daogrp/0/<vue>`. Registres de Pontivy :
 1694-1714 `vta5e84bec798705e08`, 1714-1743 `vta89d4fd5dd3643205`, 1744-1747 `vta31619fbbc8eac3f3`. Noms écrits dans les marges : les lire en bandes étroites.
