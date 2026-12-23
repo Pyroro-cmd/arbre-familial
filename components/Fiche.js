@@ -138,7 +138,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -198,6 +198,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {fam && <span className="tag" style={{ '--b': fam.c }}>Famille {fam.nom}</span>}
         {!inWheel && <span className="tag mute">Hors de la roue</span>}
       </div>
+      {onWheel && <button className="voir-roue" onClick={onWheel}>Voir sa roue <small>ses parents et ses ancêtres</small></button>}
 
       {gal.length > 0 && (
         <section className="galerie" aria-label="Images">

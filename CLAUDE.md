@@ -81,9 +81,10 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Pas de pastilles « à savoir » sur la roue (choix de Nils, 9 décembre 2026 : jugées pas
   jolies).
-- Roue : **une seule taille de texte par cercle**, quelle que soit la largeur de la case ; les
-  cases trop étroites passent ensemble à une taille plus petite, la même pour toutes (choix de
-  Nils, 15 décembre 2026 ; remplace la règle du 9 décembre par parents et fratries).
+- Roue (Roman, 23 décembre 2026 ; remplace « une taille par cercle » du 15 décembre) : **texte à taille fixe à l'écran**,
+  noms 13 px, dates et fonction 11 px, à tous les zooms ; si le nom ne tient pas, la case garde sa couleur (nom au
+  survol, au toucher ou en zoomant). 4 générations au départ ; on avance de roue en roue avec « Voir sa roue ».
+- Textes du site (Roman, 23 décembre 2026) : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes) ; ne pas en ajouter.
 - Roue : pas de conjoint dans les cases, pas de prénoms du milieu (« Monique Pennehouat ») ;
   légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
 - Forme Arbre : une branche à la fois au départ (van Hille), en entier, avec ‹ › pour passer
@@ -158,8 +159,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Onglets : Arbre (formes Roue, Arbre, Ancien), Carte (Lieux, Berceaux, Trajets, Origines,
   voyages remarquables), Lignées, Métiers, Récits, Constellation ; envoi de photos sur `/photos`,
   validation sur `/photos/valider`.
-- Roue : premier prénom + nom, dates et fonction dans chaque case (sans conjoint) ; une taille de
-  texte par cercle ; fratries sous les parents ; implexes avec « Voir l'autre occurrence ».
+- Roue (23 décembre 2026) : prénom + nom, dates et fonction selon la place, taille fixe ; 4 générations au départ (5 ou
+  toutes dans les réglages) ; « Voir sa roue » (fiche) ou double clic met une personne au centre, chemin en haut, lien
+  `#r=<id>` ; trait au bord = la branche continue ; fratries sous les parents ; implexes avec « Voir l'autre occurrence ».
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
 - Arbre : une branche à la fois (‹ ›) ou tout l'arbre ; Récits : récit au hasard + « Récit suivant » ;
@@ -173,7 +175,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D5 (design) en cours chez Roman.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D5 (design) faites le 23 décembre ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -215,6 +217,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : design, tâches D1 à D5 faites. Roue : texte à taille fixe à l'écran (noms 13 px, dates 11 px), 4 générations au départ, entière à l'écran sur ordinateur (122 noms écrits sur 123 ; avant : 26 lisibles) ; bouton « Voir sa roue » dans la fiche (ou double clic) : la personne passe au centre, chemin en haut, bouton retour du navigateur ; les 2 924 personnes sont atteignables sans zoomer. Réglages repliés, boutons de zoom en bas à droite, fiche sous la barre du haut, téléphone (onglets entiers, boutons de 44 px), 8 tailles de texte au lieu de 25 dans tout le site.
 - 2026-12-23, Nils : décès de Victoire Faucheron (janvier 1895) : registres de Verzy repérés aux Archives de la Marne (table 125 M 157, actes 2 E 726/18), pas encore lus : accord de Nils attendu sur les conditions du site (pas de diffusion des images). Liens dans `docs/PISTES.md`.
 - 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.
 - 2026-12-23, Nils : textes à jour des deux courriels sur Angélique Dodet redonnés à Nils (phrase sur Carbonel corrigée ; tutelle des enfants, justice de paix du Havre 1883-1888, ajoutée pour les AD76) ; pas encore envoyés.
@@ -224,4 +227,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Roman : travail réparti pour avancer en même temps : Roman = design et ergonomie (code), Nils = recherches et contenu ; tâches, fichiers de chacun et états dans `docs/REPARTITION.md`. Roue mesurée : 12 tailles de texte et 26 noms lisibles (11 px ou plus) sur 4 008 cases à l'ouverture, car la taille dépend de la case ; piste : taille fixe à l'écran, puis roue recentrée sur un ancêtre (à valider par Roman). Vimont et génération 5 passent à Nils. Aucun code changé.
 - 2026-12-23, Nils : Angélique Dodet : liste ordonnée de ce qui reste à chercher (décès et mort-nés du Havre 1882-1883, presse, délibérations de Saint-Yon 1882, tutelle des enfants, succession Dodet 1885, faillite, hôpital du Havre) dans `docs/PISTES.md`.
 - 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.
-- 2026-12-23, Nils : registre d'entrées de Saint-Yon : pas en ligne, absent de l'inventaire des AD76 (HDEPOT 6 = délibérations seulement) ; archives non cotées à l'hôpital du Rouvray d'après Carbonel ; table du volume 1880-1884 : ni Certain ni Dodet aux lettres C et D. Courriels à l'hôpital et aux AD76 préparés, à envoyer par Nils. Détail dans `docs/PISTES.md`.

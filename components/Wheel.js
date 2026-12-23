@@ -1,7 +1,8 @@
 'use client';
 import { renderFrame } from '@/lib/canvasFrame';
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
-import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
+import { wedgeColor, deep, THREAD, BRANCHES } from '@/lib/colors';
+import { shortName, firstName } from '@/lib/names';
 import { years, relation, pathToRoot } from '@/lib/model';
 
 const TAU = Math.PI * 2;
@@ -17,24 +18,27 @@ function remap(a, s, side) {
   return [a, s];
 }
 
-const FS = 14; // taille normale du texte au centre de la roue, en pixels
-const FMAX = 17; // taille maximale d'un nom à l'écran quand on zoome fort
-// Tailles de référence : une échelle fixe où chaque taille vaut 0,75 fois la précédente.
-// La plus grande est réglée sur les prénoms du premier anneau ; chaque case prend la plus
-// grande taille de l'échelle qui tient, et ses dates, fonction et conjoint la taille suivante.
-// À l'écran, on ne voit donc que 3 ou 4 tailles à la fois.
-const STEP = 0.75;
-const DK = STEP; // dates, fonction et conjoint : une taille de l'échelle en dessous du nom
-const GREEK = 2.2; // en dessous (pixels), le texte est figuré par un trait fin, invisible sinon
+// Taille du texte : la même partout et à tous les zooms, en pixels à l'écran (décision du 23 décembre
+// 2026, Roman). Une taille pour les noms, une pour les dates et la fonction. Une case trop petite pour
+// son nom garde seulement sa couleur ; le nom vient au survol, au toucher ou en zoomant.
+const NAME = 13;
+const SUB = 11;
+const LH_NAME = 15.5; // hauteur d'une ligne de nom
+const LH_SUB = 13; // hauteur d'une ligne de dates ou de fonction
+const PAD = 3; // marge entre le texte et le bord de la case
+const FICHE = 410; // largeur de la fiche ouverte (app/globals.css)
+const DBL = 350; // deux touchers en moins de 350 ms : ouvrir la roue de la personne
 
-const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected, onSelect, fontFamily, onHover }, ref) {
+const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMode, selected, onSelect, onOpenWheel, fontFamily, onHover }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
   const st = useRef({ s: 0.03, tx: 0, ty: 0, w: 800, h: 600, dpr: 1, dirty: true, pulse: null, anim: null });
   const [hover, setHover] = useState(null);
 
   const P = model.P;
-  const data = model.wheelGeo[view];
+  const root = data.root || null; // roue d'une seule personne (sinon Carole et Olivier)
+  const side = root ? 'both' : sideAsked;
+  const short = data.rings.length <= 7; // roue courte (5 générations) : elle tient entière à l'écran
 
   // Cases à dessiner (avec angles remappés selon le côté)
   const items = useMemo(() => {
@@ -58,14 +62,16 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   }, [data, side, colorMode, P, model.noticesBy, model.lineage]);
 
   const centerR = data.rings[0];
+  // roue courte : ancêtres du bord dont on connaît les parents (la branche continue)
+  const lastRing = useMemo(() => Math.max(...items.map((w) => w.ring)), [items]);
+  const goesOn = (w) => short && w.kind === 0 && w.ring === lastRing && ((w.p && w.p.par) || []).some((x) => P[x.id]);
   // rayon de cadrage : celui qui contient 97 % des cases (les rayons isolés débordent)
   const maxR = useMemo(() => {
     const r = data.w.map((w) => w[2]).sort((a, b) => a - b);
     return r[Math.floor(r.length * 0.97)] || data.rings[data.rings.length - 1];
   }, [data]);
 
-  // Étiquettes : une seule taille de texte partout (FS pixels à l'écran), pour ne pas
-  // créer de hiérarchie. À chaque image, on garde la version la plus complète qui tient.
+  // largeur d'un texte de taille 1
   const measure = useRef(null);
   const widthOf = useMemo(() => {
     const cache = new Map();
@@ -82,104 +88,70 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       return v;
     };
   }, [fontFamily]);
-  // Comme sur l'ancien site : chaque case porte toutes ses lignes (nom complet, dates, fonction,
-  // conjoint). La taille du texte est calculée une fois pour toutes sur la case elle-même, en
-  // unités du dessin : elle suit donc le zoom, et rien n'est jamais caché.
-  const layouts = useMemo(() => {
+
+  // Versions possibles du texte de chaque case, de la plus complète à la plus courte, avec leur
+  // largeur et leur hauteur en pixels : nom, dates et fonction ; nom et dates ; nom seul. À chaque
+  // fois, sur une ligne ou avec le nom coupé en deux.
+  const labels = useMemo(() => {
     const res = new Map();
     for (const w of items) {
       let lines = (w.lines || []).filter((l) => l && l[0]);
       if (!lines.length) lines = [[w.p ? w.p.n : w.id, 1]];
       // si la première ligne n'est pas le nom (cas rare), on le remet en tête
       if (!lines[0][1] && w.p) lines = [[(w.kind === 2 ? '↺ ' : '') + w.p.n, 1], ...lines];
-      const len = (w.r1 - w.r0) * 0.9; // longueur disponible le long du rayon
-      const thick = w.rm * w.s * RAD * 0.9; // épaisseur disponible
-      const sr = Math.min(w.s * RAD, Math.PI * 0.95);
-      const chord = 2 * w.r0 * Math.sin(sr / 2) * 0.88; // largeur droite au bord intérieur
-      const sag = w.r1 * (1 - Math.cos(sr / 2)); // la courbure mange un peu de hauteur
-      const fitOf = (ls) => {
-        let wmax = 0;
-        for (const [t, b] of ls) wmax = Math.max(wmax, b ? widthOf(t, true) : widthOf(t, false) * DK);
-        wmax = Math.max(wmax, 0.01);
-        const nb = ls.filter(([, b], i) => i === 0 || b).length; // lignes à la taille du nom
-        const hUnits = 1.18 * (nb + (ls.length - nb) * DK); // hauteur du bloc pour une taille 1
-        // texte le long du rayon (cases fines) ou le long de l'arc (cases larges près du centre) :
-        // on garde le sens qui donne le plus grand texte
-        const fRad = Math.min(len / wmax, thick / hUnits);
-        const fArc = Math.min(chord / wmax, Math.max(0, (w.r1 - w.r0) * 0.88 - sag) / hUnits);
-        const arc = fArc > fRad * 1.15;
-        return { lines: ls, f: arc ? fArc : fRad, arc };
-      };
-      // comme sur l'ancien site, un nom long peut passer sur deux lignes si le texte y gagne
-      let best = fitOf(lines);
-      const words = lines[0][0].split(' ');
-      if (words.length >= 2) {
-        let cut = 1, gap = Infinity;
-        for (let i = 1; i < words.length; i++) {
-          const d = Math.abs(widthOf(words.slice(0, i).join(' '), true) - widthOf(words.slice(i).join(' '), true));
-          if (d < gap) { gap = d; cut = i; }
-        }
-        const two = fitOf([[words.slice(0, cut).join(' '), 1], [words.slice(cut).join(' '), 1], ...lines.slice(1)]);
-        if (two.f > best.f * 1.08) best = two;
+      const names = [[lines[0][0]]];
+      // coupure possible à un espace ou après un trait d'union (« Claude- / Marguerite »)
+      const words = lines[0][0].split(/ |(?<=-)/);
+      const join = (ws) => ws.join(' ').replace(/- /g, '-');
+      // en deux ou trois lignes, coupées là où la ligne la plus longue est la plus courte
+      const wide = (ls) => Math.max(...ls.map((t) => widthOf(t, true)));
+      const best = (cuts) => cuts.filter((ls) => ls[0] !== '↺').sort((x, y) => wide(x) - wide(y))[0];
+      const n = words.length;
+      const two = [], three = [];
+      const sp = lines[0][0].split(' '); // d'abord une coupure à un espace (« Rose-Marie / Piat »)
+      const spaced = best(sp.slice(1).map((_, i) => [sp.slice(0, i + 1).join(' '), sp.slice(i + 1).join(' ')]));
+      if (spaced) names.push(spaced);
+      for (let i = 1; i < n; i++) {
+        two.push([join(words.slice(0, i)), join(words.slice(i))]);
+        for (let j = i + 1; j < n; j++) three.push([join(words.slice(0, i)), join(words.slice(i, j)), join(words.slice(j))]);
       }
-      const one = fitOf(lines);
-      res.set(w, { lines: best.lines, f: best.f > 0 ? best.f : 0, arc: best.arc, one });
+      if (best(two)) names.push(best(two));
+      if (best(three)) names.push(best(three));
+      // frère, sœur ou renvoi : le prénom seul si le nom entier ne tient pas
+      const alone = w.p && !(w.kind === 0 && w.anc) ? (w.kind === 2 ? '↺ ' : '') + firstName(w.p.n) : null;
+      const rest = lines.slice(1).map((l) => l[0]);
+      const subs = rest.length > 1 ? [rest, rest.slice(0, 1), []] : rest.length ? [rest, []] : [[]];
+      const vs = [];
+      subs.forEach((sub, rank) => names.forEach((nm) => {
+        const ls = [...nm.map((t) => [t, 1]), ...sub.map((t) => [t, 0])];
+        const bw = Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB)));
+        vs.push({ ls, bw, bh: nm.length * LH_NAME + sub.length * LH_SUB, rank });
+      }));
+      if (alone && alone !== lines[0][0]) vs.push({ ls: [[alone, 1]], bw: widthOf(alone, true) * NAME, bh: LH_NAME, rank: 3 });
+      res.set(w, vs);
     }
-    // Tailles harmonisées :
-    // 1. échelle fixe de tailles, la plus grande réglée sur le premier anneau ;
-    // 2. les deux parents d'une même personne ont la même taille (Bernadette = Gérard Émile) :
-    //    la plus grande qui tient dans les deux cases ;
-    // 3. dans une fratrie, frères et sœurs prennent une seule taille, celle de l'ancêtre si elle
-    //    tient chez au moins les trois quarts d'entre eux, sinon la suivante qui tient ; ceux qui
-    //    manquent encore de place (nom très long, fratrie nombreuse) descendent seuls.
-    // Règle (choix de Nils, 15 décembre 2026) : une seule taille par cercle, quelle que soit la
-    // largeur de la case. La taille du cercle est la plus grande de l'échelle qui tient dans
-    // presque toutes ses cases (RING_OK) ; les cases trop étroites descendent ensemble aux tailles
-    // suivantes de la même échelle, donc toutes les petites cases d'un cercle ont la même taille.
-    // Un cercle n'a jamais un texte plus grand que le cercle qui est plus près du centre.
-    const RING_OK = 0.8;
-    const inner = Math.min(...items.map((w) => w.ring));
-    const fits = items.filter((w) => w.ring === inner && w.kind !== 2).map((w) => res.get(w).f).filter((f) => f > 0).sort((a, b) => a - b);
-    const top = fits.length ? fits[Math.floor(fits.length * (1 - RING_OK))] : 0;
-    if (top > 0) {
-      const lvl = new Map(); // case -> rang dans l'échelle (0 = la plus grande)
-      const lvOf = (f) => (!(f > 0) ? 99 : f >= top ? 0 : Math.ceil(Math.log(f / top) / Math.log(STEP) - 1e-9));
-      const rings = new Map();
-      for (const w of items) {
-        lvl.set(w, lvOf(res.get(w).f));
-        if (!rings.has(w.ring)) rings.set(w.ring, []);
-        rings.get(w.ring).push(w);
-      }
-      let prev = 0;
-      for (const r of [...rings.keys()].sort((a, b) => a - b)) {
-        const ws = rings.get(r);
-        // la taille du cercle se règle sur les cases des ancêtres (les plus larges) ; dans les
-        // anneaux extérieurs, les frères et sœurs n'ont souvent qu'un mince quartier
-        const anc = ws.filter((w) => w.kind === 0 && w.anc);
-        const ks = (anc.length ? anc : ws.filter((w) => w.kind !== 2)).map((w) => lvl.get(w)).filter((k) => k < 99).sort((a, b) => a - b);
-        let base = ks.length ? ks[Math.min(ks.length - 1, Math.floor((ks.length - 1) * RING_OK))] : prev;
-        base = Math.max(base, prev);
-        prev = base;
-        // dans les cases trop étroites, une seule taille plus petite : celle qui tient dans presque
-        // toutes ; les très rares cases encore trop étroites descendent d'un cran de plus
-        const over = ws.map((w) => lvl.get(w)).filter((k) => k > base && k < 99).sort((a, b) => a - b);
-        const small = over.length ? over[Math.min(over.length - 1, Math.floor((over.length - 1) * RING_OK))] : base;
-        for (const w of ws) {
-          const k = lvl.get(w);
-          lvl.set(w, k <= base ? base : k <= small ? small : k);
-        }
-      }
-      for (const w of items) {
-        const lay = res.get(w);
-        if (!(lay.f > 0)) continue;
-        lay.f = top * STEP ** lvl.get(w);
-        // si la taille finale tient sur une ligne, le nom reste sur une ligne
-        if (lay.one && lay.one.f >= lay.f) { lay.lines = lay.one.lines; lay.arc = lay.one.arc; }
-      }
-    }
-    res.top = top;
     return res;
   }, [items, widthOf]);
+
+  // Place du texte dans une case à l'échelle s : droit en travers de la case (arc) ou le long du
+  // rayon. Renvoie la version la plus complète qui tient, ou null.
+  const place = (w, s) => {
+    const r0 = w.r0 * s + PAD, r1 = w.r1 * s - PAD;
+    const half = Math.min((w.s * RAD) / 2, Math.PI * 0.48);
+    const tan = Math.tan(half);
+    if (r1 - r0 < LH_NAME || (w.r1 * s) * w.s * RAD < LH_NAME) return null;
+    for (const v of labels.get(w)) {
+      // en travers : les coins du haut restent sous le bord, ceux du bas entre les deux côtés
+      const top = Math.sqrt(Math.max(0, r1 * r1 - (v.bw * v.bw) / 4)) - v.bh / 2;
+      const low = Math.max(r0 + v.bh / 2, (v.bw / 2 + PAD) / tan + v.bh / 2);
+      if (low <= top) return { v, arc: true, rc: Math.max(low, Math.min(top, (w.rm * s))) };
+      // le long du rayon : le bout du côté du centre est le plus étroit
+      const far = r1 - v.bw / 2;
+      const near = Math.max(r0 + v.bw / 2, (v.bh / 2 + 1) / tan + v.bw / 2);
+      if (near <= far) return { v, arc: false, rc: Math.max(near, Math.min(far, w.rm * s)) };
+    }
+    return null;
+  };
 
   // index par anneau pour la recherche de case sous le pointeur
   const byId = useMemo(() => {
@@ -192,10 +164,10 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
 
   const thread = useMemo(() => {
     if (!selected) return null;
-    const path = pathToRoot(model, selected);
+    const path = pathToRoot(model, selected, root ? [root] : undefined);
     if (!path) return null;
     return path;
-  }, [selected, model]);
+  }, [selected, model, root]);
 
   // ---- rendu ----
   const draw = () => {
@@ -237,6 +209,15 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
         ctx.lineWidth = Math.min(1.2 * px, 12);
         ctx.stroke();
       }
+      if (goesOn(w)) {
+        // un trait au bord : cet ancêtre a des parents connus, sa roue continue
+        const m = Math.min(0.12 * (a1 - a0), (3 * px) / w.r1);
+        ctx.beginPath();
+        ctx.arc(0, 0, w.r1 + 5 * px, a0 + m, a1 - m);
+        ctx.strokeStyle = deep(w.col.base || '#8D99AB');
+        ctx.lineWidth = 3 * px;
+        ctx.stroke();
+      }
     }
     // centre
     const drawHalf = (from, to, fill) => {
@@ -247,84 +228,75 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       ctx.fillStyle = fill;
       ctx.fill();
     };
-    if (side === 'both') {
+    if (root) drawHalf(0, TAU, wedgeColor(colorMode, { kind: 0, ring: 0, br: model.branchOf[root] }, P[root], model.lineage.of(root)).fill);
+    else if (side === 'both') {
       drawHalf(Math.PI / 2, Math.PI * 1.5, BRANCHES.c.c);
       drawHalf(-Math.PI / 2, Math.PI / 2, BRANCHES.o.c);
     } else drawHalf(0, TAU, side === 'c' ? BRANCHES.c.c : BRANCHES.o.c);
     ctx.fillStyle = '#141B2B';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    const fs = FS * px, lh = FS * 1.25 * px;
-    ctx.font = `600 ${fs}px ${fontFamily}`;
-    const half = centerR * s * (side === 'both' ? 0.9 : 1.7); // largeur disponible au centre, en pixels
-    const nameAt = (t1, t2, x) => {
-      if (widthOf(t2, true) * FS <= half) {
-        ctx.fillText(t1, x, -lh / 2);
-        ctx.fillText(t2, x, lh / 2);
-      } else if (widthOf(t1, true) * FS <= half) ctx.fillText(t1, x, 0);
+    const write = (lines, x, y0, ink) => {
+      // lignes centrées sur (x, y0), à taille fixe à l'écran
+      ctx.fillStyle = ink;
+      let y = y0 - (lines.reduce((h, [, b]) => h + (b ? LH_NAME : LH_SUB), 0) * px) / 2;
+      for (const [t, b] of lines) {
+        const h = (b ? LH_NAME : LH_SUB) * px;
+        ctx.font = `${b ? 600 : 400} ${(b ? NAME : SUB) * px}px ${fontFamily}`;
+        ctx.fillText(t, x, y + h / 2);
+        y += h;
+      }
     };
-    if (side !== 'o') nameAt('Carole', 'van HILLE', side === 'both' ? -centerR * 0.47 : 0);
-    if (side !== 'c') nameAt('Olivier', 'CERTAIN', side === 'both' ? centerR * 0.47 : 0);
+    const room = centerR * s * (side === 'both' && !root ? 0.92 : 1.7); // largeur disponible au centre, en pixels
+    const nameAt = (words, x) => {
+      const fit = (ls) => ls.every(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB) <= room) && ls.length * LH_NAME < centerR * s * 1.7;
+      const v = [words, words.slice(0, 2), words.slice(0, 1)].find(fit);
+      if (v) write(v, x, 0, '#141B2B');
+    };
+    if (root) {
+      const [f, ...r] = shortName(P, root).split(' ');
+      nameAt([[f, 1], ...(r.length ? [[r.join(' '), 1]] : []), ...(years(P[root]) ? [[years(P[root]), 0]] : [])], 0);
+    } else {
+      if (side !== 'o') nameAt([['Carole', 1]], side === 'both' ? -centerR * 0.47 : 0);
+      if (side !== 'c') nameAt([['Olivier', 1]], side === 'both' ? centerR * 0.47 : 0);
+    }
 
-    // étiquettes : nom complet, dates, fonction et conjoint sur chaque case, quel que soit le zoom.
-    // La taille vient de la case (voir layouts) ; on la plafonne seulement quand on zoome fort.
-    // plafond quand on zoome fort : la plus grande taille de l'échelle qui reste sous FMAX
-    // pixels, pour ne pas créer une taille de plus
-    const top = layouts.top || 0;
-    const capW = top > 0 && top * s > FMAX ? top * STEP ** Math.ceil(Math.log(FMAX / (top * s)) / Math.log(STEP)) : top > 0 ? top : FMAX * px;
+    // étiquettes : la version la plus complète qui tient dans la case, toujours à la même taille
     for (const w of items) {
-      const lay = layouts.get(w);
-      if (!lay || !lay.f || !visible(w)) continue;
-      const f = Math.min(lay.f, capW); // taille du nom, en unités du dessin
-      const fpx = f * s; // la même, en pixels
-      const { lines } = lay;
-      const n = lines.length;
-      const lh = f * 1.18;
-      // positions verticales : le nom puis les lignes plus petites, bloc centré dans la case
-      const hs = lines.map(([, b], i) => (i === 0 || b ? lh : lh * DK));
-      const total = hs.reduce((a, b) => a + b, 0);
+      if (!visible(w)) continue;
+      const lay = place(w, s);
+      if (!lay) continue;
+      const rc = lay.rc * px;
       ctx.save();
-      if (lay.arc) {
-        // bloc droit centré dans la case, posé perpendiculairement au rayon, jamais à l'envers
-        const rc = (w.r0 + w.r1) / 2 - (w.r1 * (1 - Math.cos(Math.min(w.s * RAD, Math.PI * 0.95) / 2))) / 2;
-        ctx.translate(Math.cos(w.mid) * rc, Math.sin(w.mid) * rc);
-        ctx.rotate(Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2);
-      } else {
-        const left = Math.cos(w.mid) < -0.0001;
-        ctx.translate(Math.cos(w.mid) * w.rm, Math.sin(w.mid) * w.rm);
-        ctx.rotate(left ? w.mid + Math.PI : w.mid);
-      }
-      if (fpx < GREEK) {
-        // trop petit pour être tracé lettre à lettre : un trait de la longueur du texte
-        ctx.globalAlpha = 0.45;
-        ctx.fillStyle = w.col.ink;
-        let y = -total / 2;
-        lines.forEach(([t, b], i) => {
-          const k = i === 0 || b ? 1 : DK;
-          const tw = (b ? widthOf(t, true) : widthOf(t, false)) * f * k;
-          ctx.fillRect(-tw / 2, y + hs[i] * 0.3, tw, Math.max(f * k * 0.45, 0.6 * px));
-          y += hs[i];
-        });
-        ctx.restore();
-        continue;
-      }
-      ctx.fillStyle = w.col.ink;
-      let y = -total / 2;
-      lines.forEach(([t, b], i) => {
-        const k = i === 0 || b ? 1 : DK;
-        ctx.font = `${b ? 600 : 400} ${f * k}px ${fontFamily}`;
-        ctx.fillText(t, 0, y + hs[i] / 2);
-        y += hs[i];
-      });
+      ctx.translate(Math.cos(w.mid) * rc, Math.sin(w.mid) * rc);
+      // jamais à l'envers
+      if (lay.arc) ctx.rotate(Math.sin(w.mid) > 0.0001 ? w.mid - Math.PI / 2 : w.mid + Math.PI / 2);
+      else ctx.rotate(Math.cos(w.mid) < -0.0001 ? w.mid + Math.PI : w.mid);
+      write(lay.v.ls, 0, 0, w.col.ink);
       ctx.restore();
     }
     // pas de pastilles « à savoir » sur la roue (jugées pas jolies, 9 décembre 2026) :
     // l'anecdote et les récits restent dans la fiche
     // fil rouge
-    if (thread && selected) {
+    if (thread && selected && short) {
+      // roue courte : les cases du chemin sont entourées de rouge, pour ne pas barrer les noms
+      for (const id of thread) {
+        const w = id !== selected && id !== root && byId.get(id);
+        if (!w) continue;
+        const a0 = w.a0 * RAD, a1 = (w.a0 + w.s) * RAD, k = 2 * px;
+        ctx.beginPath();
+        ctx.arc(0, 0, w.r1 - k, a0 + k / w.r1, a1 - k / w.r1);
+        ctx.arc(0, 0, w.r0 + k, a1 - k / w.r0, a0 + k / w.r0, true);
+        ctx.closePath();
+        ctx.lineWidth = 2 * px;
+        ctx.strokeStyle = THREAD;
+        ctx.stroke();
+      }
+    } else if (thread && selected) {
       const pts = [];
       for (const id of thread) {
-        if (id === 'carole' || id === 'olivier') {
+        if (id === root) { pts.push([0, 0]); continue; }
+        if (!root && (id === 'carole' || id === 'olivier')) {
           const x = side === 'both' ? (id === 'carole' ? -centerR * 0.47 : centerR * 0.47) : 0;
           if (side === 'both' || (side === 'c') === (id === 'carole')) pts.push([x, 0]);
           continue;
@@ -397,21 +369,38 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     }
   };
 
-  // Cadrage d'ouverture : les premières générations, assez grandes pour lire prénom et NOM.
-  // Le bouton « Tout voir » montre ensuite la roue entière.
-  const fit = () => {
+  // Cadrage d'ouverture. Roue courte : entière à l'écran, sauf si ses anneaux devenaient trop minces
+  // pour un nom (téléphone) ; on la fait alors glisser. Roue complète : les premières générations.
+  const topBar = root ? 48 : 0; // place du chemin affiché en haut
+  const homeScale = () => {
     const S = st.current;
-    // on garde des anneaux d'au moins ~78 px de large, pour que prénom et NOM tiennent
+    const m = Math.min(S.w, S.h - topBar);
+    if (short) {
+      const R = data.rings[data.rings.length - 1];
+      const ring = (R - data.rings[0]) / (data.rings.length - 1);
+      return Math.min(Math.max((m / 2 - 10) / R, (S.w < 760 ? 72 : 66) / ring), 105 / ring);
+    }
     const ring = data.rings[2] - data.rings[1];
-    const want = (ring * Math.min(S.w, S.h)) / (2 * 78);
+    const want = (ring * m) / (2 * 78);
     let R = data.rings[Math.min(2, data.rings.length - 1)];
     for (let k = 2; k <= 5 && k < data.rings.length; k++) if (data.rings[k] <= want) R = data.rings[k];
-    R = Math.min(maxR, R);
-    S.s = (Math.min(S.w, S.h) / (2 * R)) * 0.98;
-    S.minS = S.s * 0.97; // on ne dézoome jamais au point de rendre les noms illisibles
-    S.tx = 0;
-    S.ty = 0;
-    S.dirty = true;
+    return (m / (2 * Math.min(maxR, R))) * 0.98;
+  };
+  // sur grand écran, la fiche ouverte cache la droite : la roue se décale juste assez
+  const homeView = (open) => {
+    const S = st.current;
+    const s = homeScale();
+    const R = Math.min(data.rings[data.rings.length - 1] * s, S.w / 2);
+    const over = open && S.w > 900 ? Math.max(0, S.w / 2 + R + 14 - (S.w - FICHE)) : 0;
+    return { s, tx: -Math.min(over, Math.max(0, S.w / 2 - R - 14) + 60), ty: topBar / 2 };
+  };
+  const go = (to, ms = 600) => {
+    const S = st.current;
+    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms };
+  };
+  const fit = () => {
+    const S = st.current;
+    Object.assign(S, homeView(!!selected), { anim: null, before: null, dirty: true, atHome: true });
   };
 
   const fnRef = useRef({});
@@ -441,7 +430,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
   useEffect(() => {
     st.current.dirty = true;
     st.current.content = true;
-  }, [items, layouts, selected, hover, thread]);
+  }, [items, labels, selected, hover, thread]);
 
   // taille
   useEffect(() => {
@@ -467,8 +456,31 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  useEffect(() => { fit(); /* nouvelle vue : on recadre */ // eslint-disable-next-line
-  }, [view, side]);
+  useEffect(() => { fit(); /* nouvelle roue : on recadre */ // eslint-disable-next-line
+  }, [data, side]);
+  // fiche ouverte ou fermée : la roue courte, si on ne l'a pas déplacée, se recentre dans la place libre
+  useEffect(() => {
+    if (short && st.current.atHome && st.current.w >= 760) go(homeView(!!selected), 350); // eslint-disable-next-line
+  }, [!!selected]);
+  // téléphone : la fiche couvre le bas ; on remonte la case touchée si elle est cachée, et on revient
+  // au même endroit quand la fiche se ferme
+  useEffect(() => {
+    const S = st.current;
+    if (S.w >= 760) return;
+    if (!selected) {
+      if (S.before && !S.anim) go(S.before, 350);
+      S.before = null;
+      return;
+    }
+    const w = S.selW && S.selW.id === selected && S.selItems === items ? S.selW : byId.get(selected);
+    if (!w) return;
+    const free = Math.max(120, S.h * 0.38); // hauteur laissée libre par la fiche (62 %)
+    const y = S.h / 2 + S.ty + Math.sin(w.mid) * w.rm * S.s;
+    if (y < free - 30 && y > 30) return;
+    if (!S.before) S.before = { s: S.s, tx: S.tx, ty: S.ty };
+    go({ s: S.s, tx: S.tx, ty: S.ty + free * 0.6 - y }, 350);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected]);
 
   const toWorld = (sx, sy) => {
     const S = st.current;
@@ -478,6 +490,7 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     const [x, y] = toWorld(sx, sy);
     const r = Math.hypot(x, y);
     if (r < centerR) {
+      if (root) return { id: root };
       if (side === 'c') return { id: 'carole' };
       if (side === 'o') return { id: 'olivier' };
       return { id: x < 0 ? 'carole' : 'olivier' };
@@ -501,21 +514,14 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     S.ty = oy - (oy - S.ty) * k;
     S.s = ns;
     S.anim = null;
+    S.atHome = false;
     S.dirty = true;
   };
 
   useImperativeHandle(ref, () => ({
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
-    fit: () => {
-      const S = st.current;
-      const to = { s: (Math.min(S.w, S.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 };
-      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
-    },
-    home: () => {
-      const S = st.current;
-      const to = { s: S.minS ? S.minS / 0.97 : S.s, tx: 0, ty: 0 };
-      S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 600 };
-    },
+    fit: () => go({ s: (Math.min(st.current.w, st.current.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 }),
+    home: () => { st.current.atHome = true; go(homeView(!!selected)); },
     focus: (id) => focusItem(byId.get(id)),
     // implexe : nombre de cases de la personne, et passage à la case suivante
     count: (id) => items.reduce((n, w) => n + (w.id === id ? 1 : 0), 0),
@@ -527,8 +533,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       const i = list.indexOf(cur);
       return focusItem(list[(i + 1) % list.length]);
     },
-    has: (id) => byId.has(id),
-  }), [byId, items, maxR]);
+    has: (id) => byId.has(id) || id === root || (!root && (id === 'carole' || id === 'olivier')),
+  }), [byId, items, maxR, labels, selected]);
 
   // centre la roue sur une case précise (et la retient comme case choisie)
   function focusItem(w) {
@@ -538,25 +544,34 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
     S.selW = w;
     S.selItems = items;
     const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
-    const thick = Math.max(w.r1 - w.r0, Math.min(w.rm * w.s * RAD, (w.r1 - w.r0) * 3));
-    const ns = Math.min(Math.min(S.w, S.h) * 0.2 / thick, (Math.min(S.w, S.h) / (2 * maxR)) * 120);
-    // laisser la place à la fiche à droite sur grand écran
-    const shift = S.w > 900 ? -S.w * 0.16 : 0;
-    const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
-    const to = { s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY };
-    S.anim = { from: { s: S.s, tx: S.tx, ty: S.ty }, to, t0: performance.now(), ms: 900 };
+    // on zoome juste assez pour lire toute la case ; si on la lit déjà, on ne bouge pas
+    const lim = (Math.min(S.w, S.h) / (2 * maxR)) * 120;
+    const h = homeView(true);
+    let ns = h.s;
+    const need = short ? 1 : 0; // roue courte : le nom et les dates suffisent
+    while (ns < lim) { const l = place(w, ns); if (l && l.v.rank <= need) break; ns *= 1.12; }
+    if (short && ns <= h.s * 1.3 && S.w >= 760) {
+      S.atHome = true;
+      go(h, 500);
+    } else {
+      // laisser la place à la fiche : à droite sur grand écran, en bas sur téléphone
+      const shift = S.w > 900 ? -FICHE / 2 : 0;
+      const shiftY = S.w < 760 ? -S.h * 0.27 : 0;
+      S.atHome = false;
+      go({ s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY }, 900);
+    }
     S.pulse = { id, t: performance.now() + 700 };
     S.dirty = true;
     return true;
   }
 
-  fnRef.current = { draw, hit, zoomAt, onSelect, onHover, setHover, items };
+  fnRef.current = { draw, hit, zoomAt, onSelect, onOpenWheel, onHover, setHover, items };
   // ---- interactions ----
   useEffect(() => {
     const c = canvasRef.current;
     const F = () => fnRef.current;
     const ptrs = new Map();
-    let moved = 0, last = null, pinch = null;
+    let moved = 0, last = null, pinch = null, tap = null;
     const pos = (e) => {
       const r = c.getBoundingClientRect();
       return [e.clientX - r.left, e.clientY - r.top];
@@ -595,6 +610,8 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
       S.tx += dx;
       S.ty += dy;
       S.anim = null;
+      S.atHome = false;
+      S.before = null;
       S.dirty = true;
       last = p;
       F().setHover(null);
@@ -610,7 +627,10 @@ const Wheel = forwardRef(function Wheel({ model, view, side, colorMode, selected
         S.selW = h && h.w ? h.w : null;
         S.selItems = F().items;
         S.dirty = true;
-        F().onSelect(h ? h.id : null);
+        const now = performance.now();
+        // la roue a pu glisser entre les deux touchers (fiche qui s'ouvre) : on garde la première personne
+        if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 14 && F().onOpenWheel) { const { id } = tap; tap = null; F().onOpenWheel(id); }
+        else { tap = h ? { id: h.id, t: now, x: p[0], y: p[1] } : null; F().onSelect(h ? h.id : null); }
       }
       c.style.cursor = 'grab';
     };

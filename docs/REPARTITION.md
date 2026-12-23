@@ -28,13 +28,16 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 
 | N° | Tâche | Objectif chiffré | État |
 |---|---|---|---|
-| D1 | Roue lisible : taille fixe à l'écran (nom environ 13 px, dates 11 px), quel que soit le zoom ; si le nom ne tient pas, la case reste en couleur et le nom s'affiche au survol ou au toucher | 2 tailles au lieu de 12, aucun texte sous 11 px | en cours (Roman, 23 décembre) |
-| D2 | Explorer une branche : toucher un ancêtre puis « Voir sa roue » le met au centre avec 4 ou 5 générations ; chemin en haut (« Carole › Gérard › … ») pour revenir | n'importe quel ancêtre atteint sans zoomer | en cours (Roman, 23 décembre) |
-| D3 | Réglages repliés au départ sur ordinateur (le panneau cache le haut gauche de la roue), et réduits à l'essentiel | roue entièrement visible à l'ouverture | en cours (Roman, 23 décembre) |
-| D4 | Téléphone : onglets qui débordent (« Constellation » touche le bord), taille des boutons, fiche | tout s'utilise d'une main, boutons de 44 px | en cours (Roman, 23 décembre) |
-| D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | en cours (Roman, 23 décembre) |
+| D1 | Roue lisible : taille fixe à l'écran (nom environ 13 px, dates 11 px), quel que soit le zoom ; si le nom ne tient pas, la case reste en couleur et le nom s'affiche au survol ou au toucher | 2 tailles au lieu de 12, aucun texte sous 11 px | fait (23 décembre) |
+| D2 | Explorer une branche : toucher un ancêtre puis « Voir sa roue » le met au centre avec 4 ou 5 générations ; chemin en haut (« Carole › Gérard › … ») pour revenir | n'importe quel ancêtre atteint sans zoomer | fait (23 décembre) |
+| D3 | Réglages repliés au départ sur ordinateur (le panneau cache le haut gauche de la roue), et réduits à l'essentiel | roue entièrement visible à l'ouverture | fait (23 décembre) |
+| D4 | Téléphone : onglets qui débordent (« Constellation » touche le bord), taille des boutons, fiche | tout s'utilise d'une main, boutons de 44 px | fait (23 décembre) |
+| D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | fait (23 décembre) |
 
-D1 change une partie du choix de Nils du 15 décembre (une taille par cercle) et du principe « rien n'est jamais caché ».
+D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
+Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
+téléphone : 28 ancêtres sur 28, mais la roue dépasse sur les côtés (on la fait glisser). Petit portable
+(1366 × 680) : 103 noms sur 123. Les 2 924 personnes de la roue sont atteignables avec la recherche ou « Voir sa roue ».
 
 ## Lot de Nils : recherches et contenu
 

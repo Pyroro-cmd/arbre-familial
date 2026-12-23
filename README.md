@@ -4,12 +4,13 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-- **Roue** : 2 916 personnes, chacune avec son premier prénom et son nom (sans prénoms du milieu),
-  ses dates et sa fonction écrits dans sa case (lisibles en zoomant), sans le conjoint ; une seule
-  taille de texte par cercle (les cases trop étroites d'un cercle passent ensemble à une taille plus
-  petite) ; légende « Familles alliées » repliée au départ ; chaque fratrie est rangée
-  sous ses deux parents (frères et sœurs à côté de l'ancêtre, sur le même anneau), avec le fil rouge entre la personne choisie et Carole ou Olivier,
-  la recherche qui centre la personne trouvée, les couleurs par branche (grand-parent) ou par nom.
+- **Roue** : au départ, Carole et Olivier au centre et 4 générations (5 ou toutes dans les réglages). Chaque case
+  porte le premier prénom et le nom, puis les dates et la fonction s'il y a la place, toujours à la même taille à
+  l'écran ; une case trop petite garde sa couleur, et le nom vient au survol, au toucher ou en zoomant.
+  « Voir sa roue » (dans la fiche, ou double clic) met n'importe quelle personne au centre avec ses propres ancêtres ;
+  le chemin en haut et le bouton retour du navigateur ramènent en arrière. Un trait au bord de la roue : la branche
+  continue. Chaque fratrie est rangée sous ses deux parents ; la recherche ouvre la bonne roue ; couleurs par lignée ou
+  par branche ; légende « Familles alliées » et réglages repliés au départ.
 - **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
   (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
