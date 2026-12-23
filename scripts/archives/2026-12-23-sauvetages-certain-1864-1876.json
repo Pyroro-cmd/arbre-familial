@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "personne": "certain_js",
+ "elements": [
+  {
+   "k": "fait",
+   "s": "Journal de Rouen, 8 juin 1864, page 2 (Archives de la Seine-Maritime) ; lu le 23 décembre 2026",
+   "t": "Médaille d'argent de 2e classe du ministre de la Marine, pour faits de sauvetage : Joseph Désiré Certain, entrepreneur du transport des dépêches de la poste maritime au Havre. Il a 30 ans et travaille donc déjà pour la poste, trois ans avant son mariage.",
+   "u": "https://www.archivesdepartementales76.net/ark:/50278/32552fed7cd548b2ba57e4332b2974af/dao/0/2",
+   "conf": 90
+  },
+  {
+   "k": "fait",
+   "s": "Journal de Rouen, 4 août 1876, page 2, d'après le Courrier du Havre du 3 août (Archives de la Seine-Maritime) ; lu le 23 décembre 2026",
+   "t": "Récit du sauvetage du 3 août 1876, vers 9 h 30, sur le Grand-Quai du Havre : à l'embarquement du bateau de Trouville, le steamer Éclair, la passerelle glisse et trois voyageurs tombent à l'eau, M. Trower, évêque anglican de Gibraltar, sa femme Élisabeth et une de leurs filles. Joseph Désiré Certain et trois marins se jettent à l'eau tout habillés et les maintiennent à la surface malgré la mer agitée. M. Trower, 68 ans, est sauvé ; sa femme, 72 ans, meurt moins d'une heure après.",
+   "u": "https://www.archivesdepartementales76.net/ark:/50278/da0aac55825e38353a4bdfd141096c0f/dao/0/2",
+   "conf": 95
+  }
+ ],
+ "decorations": [
+  [
+   "Médaille d'argent de 2e classe, ministère de la Marine, 1864 (sauvetage)",
+   "https://www.archivesdepartementales76.net/ark:/50278/32552fed7cd548b2ba57e4332b2974af/dao/0/2"
+  ]
+ ]
+}

@@ -492,8 +492,12 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    **Journal de Rouen (AD76), cherchable dans le texte, 1762-1947** : `/archive/resultats/journalderouen/n:114?RECH_year=AAAA&rech_all=mots`
    (guillemets pour une expression), texte d'une page : `/ark:/50278/<ark>/dao/0/<page>/iiif/alternative` (minuscules, mal reconnu) ;
    environ une requête toutes les 2 secondes, sinon erreur 429. **À utiliser pour toutes les familles de Seine-Maritime.** Trouvé pour Joseph Désiré :
-   médaille d'argent (27 août 1876), conseil des sauveteurs du Havre (12 octobre 1876), médaille d'or (21 août 1878). Reste : l'autre
-   médaille d'argent (avant août 1878 ; 16 numéros de 1875 parcourus pages 1 à 3, rien), le récit du 20 décembre 1877, sa mort (juin 1888). Rien sur Angélique ;
+   médaille d'argent (27 août 1876), conseil des sauveteurs du Havre (12 octobre 1876), médaille d'or (21 août 1878). **Suite du même jour** :
+   l'autre médaille d'argent (8 juin 1864, « entrepreneur du transport des dépêches de la poste maritime ») et le récit du 3 août 1876
+   (4 août 1876, page 2 : famille Trower, évêque anglican de Gibraltar). Il est donc lié à la poste maritime dès 1864 ; les huîtres (1868-1870) sont
+   une parenthèse. Pas trouvés : récit du 20 décembre 1877 (numéros du 21 au 26), avis de décès (4 au 8 juin 1888), faillite (expressions exactes) ;
+   la reconnaissance du texte est mauvaise, donc absence non prouvée. À voir : récit du sauvetage de 1864 (1863-1864), fonds de l'évêque Trower
+   (journaux anglais d'août 1876). Rien sur Angélique ;
    la rue d'Albanie y apparaît comme une rue de cabarets et de rixes, avec un poste de police (1882-1883).
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
 8. Recensement de 1886 : **pas en ligne pour Le Havre** aux AD76 (entre 1882 et 1891, seul 1891 est proposé ; vu le 23 décembre 2026).
