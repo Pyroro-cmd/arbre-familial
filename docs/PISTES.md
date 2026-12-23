@@ -690,7 +690,12 @@ Noyal-Pontivy (registre 1703-1731 `vta544883ad6c1b1`, 685 vues, sans noms en mar
 Geneanet : quatre arbres ont le couple (« patrickdehant », « moustric », « mummanou », « mummanou1 »), aucun n'a la date du mariage ni les parents ;
 « mummanou » dit Marin né à Noyal-Pontivy, sans source. **Piste** : les Floho sont une famille de Noyal-Pontivy ; Jean Floho (1672-1713) s'y marie en 1703 avec
 Françoise Rescourio et en 1706 avec Guillemette Le Moign (arbre « greg35510 ») : Françoise pourrait être leur fille, rien ne le prouve.
-Suite la moins coûteuse : index Filae du Morbihan, enrichi en décembre 2025 des parents et conjoints (à ouvrir avec un compte connecté), sinon Noyal en 1726 (vues 515-537).
+**Filae (23 décembre 2026, compte de Nils, navigateur de l'appli)** : mariage pas indexé (essayé : Boncors, Boncorse, Boncoise, Bon*, Bonco*, conjoint ou mère Floho).
+La Françoise Floho fille de Jean et de Guillemette Le Moign est morte enfant (1714-1715) : cette filiation-là est écartée. Le nom est aussi écrit Boncorse,
+Boncoise, Boucosse. Trouvé : Julienne (1732-1807) à Lorient, veuve de François Cojan, mariée à Lorient (date à chercher, registres de Lorient vers 1755-1775) ;
+son beau-frère Jacques Le Ray, marin, 57 ans en 1807, est peut-être le mari d'une autre sœur Boncors. Thérèse Boncors, femme de François Jannic à Carhaix en 1797,
+est sans doute Thérèse Louise (1764) : à prouver. Recherche Filae : `filae.com/search?ln=…&fn=…&pln=…&mln=…&sy=…&ey=…&nf=0&ps=50&idf=true`, `*` accepté.
+Suite : Noyal en 1726 (vues 515-537), page par page.
 **Méthode Archives du Morbihan** (sans clic ni compte) : liste par `rechercher.patrimoines-archives.morbihan.fr/archive/resultats/etatcivil/n:6?REch_commune=Pontivy&RECH_unitdate_debut=1700&RECH_unitdate_fin=1760&type=etatcivil`
 (attention aux majuscules) ; images par `/ark:/15049/<id>/manifest` ; lien d'une vue : `/ark:/15049/<id>/daogrp/0/<vue>`. Registres de Pontivy :
 1694-1714 `vta5e84bec798705e08`, 1714-1743 `vta89d4fd5dd3643205`, 1744-1747 `vta31619fbbc8eac3f3`. Noms écrits dans les marges : les lire en bandes étroites.

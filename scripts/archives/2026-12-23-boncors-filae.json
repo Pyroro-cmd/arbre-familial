@@ -1,0 +1,1354 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "Boncors sur Filae : Julienne à Lorient, enfants d'Augustin à Rostrenen",
+ "fiches_creees": {
+  "bon_jul32": {
+   "n": "Julienne Boncors",
+   "b": "30 avril 1732, Pontivy",
+   "d": "31 mai 1807, Lorient",
+   "note": "Sœur de Jean François Boncors.",
+   "sp": "François Cojan (à Lorient)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_mad27",
+     "n": "Madeleine Boncors"
+    },
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1732, 1 Mi EC 178 R5, vue 424",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/424"
+    ],
+    [
+     "État civil de Lorient (Morbihan), décès an VI, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=259139BC-6098-4F2E-B820-9418D189EF3E&idActe=985D7FC4-10F8-4CAF-8278-DDE4E5BE5BED&baseType=4&withImage=true"
+    ],
+    [
+     "État civil de Lorient (Morbihan), décès 1807, acte 75, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=3C7C9E2E-D010-4968-8182-CADA25F432AC&idActe=15E17F8C-6106-4F69-8152-E6D2E5F8A8F7&baseType=4&withImage=true"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Julienne Boncors à Pontivy, le 30 avril 1732, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Louis Le Roux.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1732, 1 Mi EC 178 R5, vue 424 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/424",
+     "conf": 95,
+     "d": "1732-04-30"
+    },
+    {
+     "k": "document",
+     "t": "Décès à Lorient, le 30 août 1798 au soir, de François Cojan, invalide de la Marine, 71 ans, né à Pontivy. L'acte dit qu'il s'est marié à Lorient avec Julienne Boncors ; ils habitent rue de la Corderie. Le déclarant est Pierre Le Guen, tonnelier, leur gendre.",
+     "s": "État civil de Lorient (Morbihan), décès an VI, sur Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=259139BC-6098-4F2E-B820-9418D189EF3E&idActe=985D7FC4-10F8-4CAF-8278-DDE4E5BE5BED&baseType=4&withImage=true",
+     "conf": 90,
+     "d": "1798-08-30"
+    },
+    {
+     "k": "document",
+     "t": "Décès de Julienne Boncors (écrit « Boncorse ») à Lorient, le 31 mai 1807, à 75 ans. Née à Pontivy, fille de Marin et de Françoise Floho, veuve de François Cojan. Les déclarants sont son gendre Pierre Le Guen, maître tonnelier de la Marine, et son beau-frère Jacques Le Ray, marin.",
+     "s": "État civil de Lorient (Morbihan), décès 1807, acte 75, sur Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=3C7C9E2E-D010-4968-8182-CADA25F432AC&idActe=15E17F8C-6106-4F69-8152-E6D2E5F8A8F7&baseType=4&withImage=true",
+     "conf": 90,
+     "d": "1807-05-31"
+    }
+   ]
+  },
+  "bon_ada93": {
+   "n": "Augustin Adolphe Boncors",
+   "b": "5 décembre 1793, Rostrenen",
+   "d": "30 décembre 1793, Rostrenen",
+   "note": "Frère de Julien René Corentin Boncors, mort à un mois.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "bon_auj96",
+     "n": "Augustin Joseph Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "État civil de Rostrenen (Côtes-d'Armor), naissances an II, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=D5FF177A-66A9-4ED9-8E1E-308767D8493D&idActe=95C217ED-DD42-4299-838B-C91A665BAECF&baseType=4&withImage=true"
+    ],
+    [
+     "État civil de Rostrenen (Côtes-d'Armor), décès an II, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=380911E8-FD7F-46A6-8B94-1DBFC7514D26&idActe=12779840-F743-4124-91C0-6CB27DB3F082&baseType=4&withImage=true"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Augustin Adolphe Boncors à Rostrenen, le 5 décembre 1793 (15 frimaire an II). Son père Augustin est perruquier ; sa mère est Marie Jeanne Le Roux.",
+     "s": "État civil de Rostrenen (Côtes-d'Armor), naissances an II, sur Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=D5FF177A-66A9-4ED9-8E1E-308767D8493D&idActe=95C217ED-DD42-4299-838B-C91A665BAECF&baseType=4&withImage=true",
+     "conf": 95,
+     "d": "1793-12-05"
+    },
+    {
+     "k": "document",
+     "t": "Décès d'Augustin Adolphe Boncors (écrit « Augustin Rodolphe ») à Rostrenen, le 30 décembre 1793, à environ un mois. Son père Augustin et Jean Boncors signent l'acte.",
+     "s": "État civil de Rostrenen (Côtes-d'Armor), décès an II, sur Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=380911E8-FD7F-46A6-8B94-1DBFC7514D26&idActe=12779840-F743-4124-91C0-6CB27DB3F082&baseType=4&withImage=true",
+     "conf": 90,
+     "d": "1793-12-30"
+    }
+   ]
+  },
+  "bon_auj96": {
+   "n": "Augustin Joseph Boncors",
+   "b": "30 mars 1796, Rostrenen",
+   "d": "",
+   "note": "Frère de Julien René Corentin Boncors.",
+   "sp": "Jeanne Sébastienne Madec",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "bon_ada93",
+     "n": "Augustin Adolphe Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "Son installation à Morlaix est très probable, pas prouvée.",
+   "src": [
+    [
+     "État civil de Rostrenen (Côtes-d'Armor), naissances an IV, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=2AB35F45-87CE-47E8-919C-FE9F64F2E04D&idActe=EE2DB650-E0DD-4218-A4FE-20F9C31339EF&baseType=4&withImage=true"
+    ],
+    [
+     "État civil de Morlaix (Finistère), 1832, index Filae",
+     "https://www.filae.com/viewer?filaeDocId=97C940A1-26CD-4992-B6C4-BCD5EBDA5584&idActe=3813F549-95DF-4B74-9CD4-E18610119511&baseType=4&withImage=true"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Augustin Joseph Boncors à Rostrenen, le 30 mars 1796 (10 germinal an IV) à huit heures du matin. Son père Augustin, perruquier, a 36 ans ; sa mère est Marie Jeanne Le Roux.",
+     "s": "État civil de Rostrenen (Côtes-d'Armor), naissances an IV, sur Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=2AB35F45-87CE-47E8-919C-FE9F64F2E04D&idActe=EE2DB650-E0DD-4218-A4FE-20F9C31339EF&baseType=4&withImage=true",
+     "conf": 95,
+     "d": "1796-03-30"
+    },
+    {
+     "k": "document",
+     "t": "À Morlaix, en 1832, Augustin Joseph Boncors perd sa femme Jeanne Sébastienne Madec, 27 ans, et leur fille Marie Antoinette, née la même année. Même nom et même âge que le fils d'Augustin : très probablement lui.",
+     "s": "État civil de Morlaix (Finistère), 1832, index Filae ; lu le 23 décembre 2026",
+     "u": "https://www.filae.com/viewer?filaeDocId=97C940A1-26CD-4992-B6C4-BCD5EBDA5584&idActe=3813F549-95DF-4B74-9CD4-E18610119511&baseType=4&withImage=true",
+     "conf": 75,
+     "d": "1832-01-01"
+    }
+   ]
+  }
+ },
+ "actes": [
+  {
+   "k": "document",
+   "t": "Baptême de Julienne Boncors à Pontivy, le 30 avril 1732, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Louis Le Roux.",
+   "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1732, 1 Mi EC 178 R5, vue 424 ; lu le 23 décembre 2026",
+   "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/424",
+   "conf": 95,
+   "d": "1732-04-30",
+   "personnes": [
+    "bon_jul32",
+    "fv_boncors0",
+    "fv_riou0"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès à Lorient, le 30 août 1798 au soir, de François Cojan, invalide de la Marine, 71 ans, né à Pontivy. L'acte dit qu'il s'est marié à Lorient avec Julienne Boncors ; ils habitent rue de la Corderie. Le déclarant est Pierre Le Guen, tonnelier, leur gendre.",
+   "s": "État civil de Lorient (Morbihan), décès an VI, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=259139BC-6098-4F2E-B820-9418D189EF3E&idActe=985D7FC4-10F8-4CAF-8278-DDE4E5BE5BED&baseType=4&withImage=true",
+   "conf": 90,
+   "d": "1798-08-30",
+   "personnes": [
+    "bon_jul32"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès de Julienne Boncors (écrit « Boncorse ») à Lorient, le 31 mai 1807, à 75 ans. Née à Pontivy, fille de Marin et de Françoise Floho, veuve de François Cojan. Les déclarants sont son gendre Pierre Le Guen, maître tonnelier de la Marine, et son beau-frère Jacques Le Ray, marin.",
+   "s": "État civil de Lorient (Morbihan), décès 1807, acte 75, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=3C7C9E2E-D010-4968-8182-CADA25F432AC&idActe=15E17F8C-6106-4F69-8152-E6D2E5F8A8F7&baseType=4&withImage=true",
+   "conf": 90,
+   "d": "1807-05-31",
+   "personnes": [
+    "bon_jul32",
+    "fv_boncors0",
+    "fv_riou0"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance d'Augustin Adolphe Boncors à Rostrenen, le 5 décembre 1793 (15 frimaire an II). Son père Augustin est perruquier ; sa mère est Marie Jeanne Le Roux.",
+   "s": "État civil de Rostrenen (Côtes-d'Armor), naissances an II, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=D5FF177A-66A9-4ED9-8E1E-308767D8493D&idActe=95C217ED-DD42-4299-838B-C91A665BAECF&baseType=4&withImage=true",
+   "conf": 95,
+   "d": "1793-12-05",
+   "personnes": [
+    "bon_ada93",
+    "boncors_al",
+    "leroux_mj"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès d'Augustin Adolphe Boncors (écrit « Augustin Rodolphe ») à Rostrenen, le 30 décembre 1793, à environ un mois. Son père Augustin et Jean Boncors signent l'acte.",
+   "s": "État civil de Rostrenen (Côtes-d'Armor), décès an II, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=380911E8-FD7F-46A6-8B94-1DBFC7514D26&idActe=12779840-F743-4124-91C0-6CB27DB3F082&baseType=4&withImage=true",
+   "conf": 90,
+   "d": "1793-12-30",
+   "personnes": [
+    "bon_ada93",
+    "boncors_al"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Décès de Marie Josèphe Boncors, fille d'Augustin, à Rostrenen, le 4 juin 1794, à trois ans et onze mois. L'acte dit son père « perruquier et membre du comité de surveillance » de Rostrenen. Pendant la Révolution, ce comité surveillait les suspects dans chaque commune.",
+   "s": "État civil de Rostrenen (Côtes-d'Armor), décès an II, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=30ED9406-334E-4DAD-A76C-88818A5FA8AE&idActe=9E54AD7E-5654-4065-92D4-1063DFC334FD&baseType=4&withImage=true",
+   "conf": 90,
+   "d": "1794-06-04",
+   "personnes": [
+    "bon_mjo90",
+    "boncors_al",
+    "leroux_mj"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Naissance d'Augustin Joseph Boncors à Rostrenen, le 30 mars 1796 (10 germinal an IV) à huit heures du matin. Son père Augustin, perruquier, a 36 ans ; sa mère est Marie Jeanne Le Roux.",
+   "s": "État civil de Rostrenen (Côtes-d'Armor), naissances an IV, sur Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=2AB35F45-87CE-47E8-919C-FE9F64F2E04D&idActe=EE2DB650-E0DD-4218-A4FE-20F9C31339EF&baseType=4&withImage=true",
+   "conf": 95,
+   "d": "1796-03-30",
+   "personnes": [
+    "bon_auj96",
+    "boncors_al",
+    "leroux_mj"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "À Morlaix, en 1832, Augustin Joseph Boncors perd sa femme Jeanne Sébastienne Madec, 27 ans, et leur fille Marie Antoinette, née la même année. Même nom et même âge que le fils d'Augustin : très probablement lui.",
+   "s": "État civil de Morlaix (Finistère), 1832, index Filae ; lu le 23 décembre 2026",
+   "u": "https://www.filae.com/viewer?filaeDocId=97C940A1-26CD-4992-B6C4-BCD5EBDA5584&idActe=3813F549-95DF-4B74-9CD4-E18610119511&baseType=4&withImage=true",
+   "conf": 75,
+   "d": "1832-01-01",
+   "personnes": [
+    "bon_auj96"
+   ]
+  }
+ ],
+ "champs_modifies": {
+  "bon_mjo90": {
+   "d": "4 juin 1794, Rostrenen",
+   "unc": "Naissance d'après un index, acte à lire."
+  },
+  "boncors_al": {
+   "job": "Perruquier"
+  }
+ },
+ "avant": {
+  "bon_gen88": {
+   "n": "Geneviève Reine Josèphe Boncors",
+   "b": "16 juillet 1788, Rostrenen",
+   "d": "6 avril 1849, Rostrenen",
+   "note": "Sœur de Julien René Corentin Boncors.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    }
+   ]
+  },
+  "bon_jrc_sib0": {
+   "n": "Marie Louise Boncors",
+   "b": "12 août 1786, Rostrenen",
+   "d": "9 mai 1848, Rostrenen",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    }
+   ]
+  },
+  "bon_jrc_sib1": {
+   "n": "Élisabeth Jeanne Louise Boncors",
+   "b": "1792",
+   "d": "",
+   "note": "",
+   "sp": "Pierre Marie Le Borgne (21 août 1816, Rostrenen)",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors, commerçant, né à Rostrenen le 12 décembre 1799, et de Jeanne Marie Angélique Georges, née à Rostrenen le 14 septembre 1799, à Rostrenen, le 28 février 1821. Le père de la mariée, Dominique Georges, est aubergiste. Parmi les témoins : Pierre Marie Le Borgne, perruquier à Carhaix, beau-frère du marié. Les époux signent.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814",
+     "conf": 95,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "bon_mad27": {
+   "n": "Madeleine Boncors",
+   "b": "24 octobre 1727, Pontivy",
+   "d": "",
+   "note": "Sœur aînée de Jean François Boncors.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Madeleine Boncors à Pontivy, le 24 octobre 1727, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Sébastien Le Bihan ; marraine : Madeleine Pinet.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324",
+     "conf": 90,
+     "d": "1727-10-24"
+    }
+   ]
+  },
+  "bon_mjo90": {
+   "n": "Marie Josèphe Boncors",
+   "b": "31 juillet 1790, Rostrenen",
+   "d": "",
+   "note": "Sœur de Julien René Corentin Boncors.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    }
+   ]
+  },
+  "boncors_al": {
+   "n": "Augustin Louis Boncors",
+   "b": "27 août 1761, Rostrenen",
+   "d": "23 novembre 1804, Rostrenen",
+   "note": "",
+   "sp": "Marie Jeanne Le Roux (12 octobre 1785, Rostrenen)",
+   "spl": [
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    },
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "ch": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_al_half",
+     "n": "Julien René Boncors"
+    }
+   ],
+   "unc": "D'après un index, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814"
+    ]
+   ],
+   "line": "af60",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors, commerçant, né à Rostrenen le 12 décembre 1799, et de Jeanne Marie Angélique Georges, née à Rostrenen le 14 septembre 1799, à Rostrenen, le 28 février 1821. Le père de la mariée, Dominique Georges, est aubergiste. Parmi les témoins : Pierre Marie Le Borgne, perruquier à Carhaix, beau-frère du marié. Les époux signent.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814",
+     "conf": 95,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "boncors_jf": {
+   "n": "Jean François Boncors",
+   "b": "30 novembre 1729, Pontivy",
+   "d": "",
+   "note": "",
+   "sp": "Geneviève Tual (5 février 1755), Ursule Yvonne Rolland (1774), puis Louise Geffroy (1776)",
+   "spl": [
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "bon_al_half",
+     "n": "Julien René Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_mad27",
+     "n": "Madeleine Boncors"
+    }
+   ],
+   "unc": "Un arbre en ligne donne sa mère comme Marie Riou ; son acte de mariage la nomme Françoise Floho.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ],
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Baptême de Jean François Boncors à Pontivy, le 30 novembre 1729, jour de sa naissance. Il est le fils de Marin Boncors et de Françoise Floho. Parrain : Jean-Baptiste Allio ; marraine : Anne Françoise Oger.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374",
+     "conf": 95,
+     "d": "1729-11-30"
+    }
+   ]
+  },
+  "boncors_jrc": {
+   "n": "Julien René Corentin Boncors",
+   "b": "12 décembre 1799, Rostrenen",
+   "d": "4 mai 1855, Rostrenen",
+   "note": "",
+   "sp": "Jeanne Marie Angélique Georges (28 février 1821, Rostrenen)",
+   "spl": [
+    {
+     "id": "georges_jma",
+     "n": "Jeanne Marie Angélique Georges"
+    }
+   ],
+   "par": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "leroux_mj",
+     "n": "Marie Jeanne Le Roux"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_aug",
+     "n": "Auguste Marie Boncors"
+    },
+    {
+     "id": "bon_ma21",
+     "n": "Marie Anne Boncors"
+    },
+    {
+     "id": "bon_jjd",
+     "n": "Julien Jean Dominique Boncors"
+    },
+    {
+     "id": "bon_ml27",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_ae27",
+     "n": "Auguste Emmanuel Boncors"
+    },
+    {
+     "id": "bon_pm28",
+     "n": "Pierre Marie Boncors"
+    },
+    {
+     "id": "bon_ja29",
+     "n": "Jean Marie Ange Boncors"
+    },
+    {
+     "id": "bon_mf37",
+     "n": "Marie Françoise Boncors"
+    },
+    {
+     "id": "bon_ad53",
+     "n": "Adolphe Jean Marie Boncors"
+    }
+   ],
+   "sib": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, naissances 1833, acte 11, 5 Mi EC 1470, vue 84",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538317908"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814"
+    ]
+   ],
+   "line": "af60",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Commerçant, aubergiste",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors et de Jeanne Marie Angélique Georges à Rostrenen, le 28 février 1821. Il meurt le 4 mai 1855, elle le 23 décembre 1877. Sept enfants morts avant eux : Marie Anne (2 novembre 1821), Marie Louise (31 mai 1827), Auguste Emmanuel (16 juin 1827), Pierre Marie (9 avril 1828), Jean Marie Ange (13 mars 1829), Marie Françoise (20 mai 1837) et Adolphe Jean Marie (20 avril 1853) ; et deux enfants sans prénom en 1822 et 1823. Un autre fils, Julien Jean Dominique, se marie deux fois et meurt le 19 décembre 1895.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1821-02-28"
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Auguste Marie Boncors à Rostrenen, le 8 mars 1833 à deux heures du matin. Ses parents, Julien René Corentin Boncors et Jeanne Marie Angélique Georges, sont aubergistes ; ils ont tous deux 33 ans.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, naissances 1833, acte 11, 5 Mi EC 1470, vue 84 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538317908",
+     "conf": 95,
+     "d": "1833-03-08"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors, commerçant, né à Rostrenen le 12 décembre 1799, et de Jeanne Marie Angélique Georges, née à Rostrenen le 14 septembre 1799, à Rostrenen, le 28 février 1821. Le père de la mariée, Dominique Georges, est aubergiste. Parmi les témoins : Pierre Marie Le Borgne, perruquier à Carhaix, beau-frère du marié. Les époux signent.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814",
+     "conf": 95,
+     "d": "1821-02-28"
+    }
+   ]
+  },
+  "fv_boncors0": {
+   "n": "Marin Boncors",
+   "b": "",
+   "d": "entre 1755 et 1776",
+   "note": "Habitant de Pontivy. Nom écrit aussi Martin.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    },
+    {
+     "id": "bon_mad27",
+     "n": "Madeleine Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ],
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374"
+    ],
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324"
+    ]
+   ],
+   "line": "af60",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Baptême de Jean François Boncors à Pontivy, le 30 novembre 1729, jour de sa naissance. Il est le fils de Marin Boncors et de Françoise Floho. Parrain : Jean-Baptiste Allio ; marraine : Anne Françoise Oger.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374",
+     "conf": 95,
+     "d": "1729-11-30"
+    },
+    {
+     "k": "document",
+     "t": "Baptême de Madeleine Boncors à Pontivy, le 24 octobre 1727, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Sébastien Le Bihan ; marraine : Madeleine Pinet.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324",
+     "conf": 90,
+     "d": "1727-10-24"
+    }
+   ]
+  },
+  "fv_riou0": {
+   "n": "Françoise Floho",
+   "b": "",
+   "d": "avant 1755",
+   "note": "Un arbre en ligne l'appelle Marie Riou ; l'acte de mariage de son fils, en 1755, la nomme Françoise Floho.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    },
+    {
+     "id": "bon_mad27",
+     "n": "Madeleine Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ],
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374"
+    ],
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Baptême de Jean François Boncors à Pontivy, le 30 novembre 1729, jour de sa naissance. Il est le fils de Marin Boncors et de Françoise Floho. Parrain : Jean-Baptiste Allio ; marraine : Anne Françoise Oger.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374",
+     "conf": 95,
+     "d": "1729-11-30"
+    },
+    {
+     "k": "document",
+     "t": "Baptême de Madeleine Boncors à Pontivy, le 24 octobre 1727, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Sébastien Le Bihan ; marraine : Madeleine Pinet.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324",
+     "conf": 90,
+     "d": "1727-10-24"
+    }
+   ]
+  },
+  "leroux_mj": {
+   "n": "Marie Jeanne Le Roux",
+   "b": "",
+   "d": "av. 1816",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    }
+   ],
+   "par": [
+    {
+     "id": "leroux_mi",
+     "n": "Michel Le Roux"
+    },
+    {
+     "id": "dubois_mj",
+     "n": "Marie Josèphe Dubois"
+    }
+   ],
+   "ch": [
+    {
+     "id": "bon_jrc_sib0",
+     "n": "Marie Louise Boncors"
+    },
+    {
+     "id": "bon_jrc_sib1",
+     "n": "Élisabeth Jeanne Louise Boncors"
+    },
+    {
+     "id": "boncors_jrc",
+     "n": "Julien René Corentin Boncors"
+    },
+    {
+     "id": "bon_gen88",
+     "n": "Geneviève Reine Josèphe Boncors"
+    },
+    {
+     "id": "bon_mjo90",
+     "n": "Marie Josèphe Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Boncors et de Marie Jeanne Le Roux, fille de Michel Le Roux et de Marie Josèphe Dubois, à Rostrenen, le 12 octobre 1785. Il meurt le 23 novembre 1804. Filles : Marie Louise (12 août 1786 - 9 mai 1848), Geneviève Reine Josèphe (16 juillet 1788 - 6 avril 1849), Marie Josèphe (31 juillet 1790) et Élisabeth Jeanne Louise, mariée le 21 août 1816 avec Pierre Marie Le Borgne.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1785-10-12"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien René Corentin Boncors, commerçant, né à Rostrenen le 12 décembre 1799, et de Jeanne Marie Angélique Georges, née à Rostrenen le 14 septembre 1799, à Rostrenen, le 28 février 1821. Le père de la mariée, Dominique Georges, est aubergiste. Parmi les témoins : Pierre Marie Le Borgne, perruquier à Carhaix, beau-frère du marié. Les époux signent.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1821, acte 3, 5 Mi EC 1471, vue 164 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025538326814",
+     "conf": 95,
+     "d": "1821-02-28"
+    }
+   ]
+  }
+ }
+}
