@@ -60,6 +60,9 @@ async function loadData() {
   return { ...base, wheels, voyages, frise, ciel, allies };
 }
 
+// titre d'un récit écrit comme dans une adresse (même règle dans widget-du-jour/faire.mjs)
+const adresse = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 function readHash() {
   if (typeof window === 'undefined') return {};
   return Object.fromEntries(new URLSearchParams(window.location.hash.slice(1)));
@@ -101,6 +104,7 @@ export default function App() {
   const pendingFocus = useRef(null); // personne à montrer dès que la vue est prête
   const pendingCadre = useRef(null); // … et à cadrer avec tous ses ancêtres
   const lastRoot = useRef(null);
+  const recitVoulu = useRef(null); // récit demandé par l'adresse
   const sousRef = useRef(null);
   const champ = useRef(null); // le champ de recherche
 
@@ -115,6 +119,7 @@ export default function App() {
     const h = readHash();
     if (h.v && CONNUES.includes(h.v)) setView(h.v);
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
+    recitVoulu.current = h.n || null;
     // une personne de départ : pour les branches ; sur la roue, on la montre avec ses ancêtres
     if (h.r && h.f === 'arbre') { setLieu({ root: h.r, cle: undefined }); lastRoot.current = h.r; } // le chemin est cherché une fois l'arbre chargé
     else if (h.r) { setSelected(h.r); pendingCadre.current = h.r; }
@@ -122,6 +127,14 @@ export default function App() {
     if (h.f === 'arbre') { setShape('arbre'); if (GP_OF[h.b]) { setLieu({ root: GP_OF[h.b], cle: undefined }); lastRoot.current = GP_OF[h.b]; } }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
+  // une adresse avec un récit (#v=recits&n=le-debut-du-titre) : le widget du téléphone s'en sert
+  useEffect(() => {
+    const n = model && recitVoulu.current;
+    if (!n) return;
+    recitVoulu.current = null;
+    const i = (model.raw.notices || []).findIndex((x) => adresse(x.t).startsWith(n));
+    if (i >= 0) setNoticeReq(i);
+  }, [model]);
   // une adresse avec une personne : son chemin, ou le départ si elle est inconnue ou sans parents connus
   useEffect(() => {
     if (!model || cle !== undefined) return;

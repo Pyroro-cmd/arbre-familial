@@ -299,3 +299,11 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   Fichiers : compartiment `souvenirs` (25 Mo, types limités), dépôt possible seulement à l'adresse réservée par
   `souvenir_creer`, pendant 3 heures (`depot_souvenir_ok`) ; adresses impossibles à deviner, jamais listées. États : `envoi`,
   `en attente`, `validé`, `refusé` ; rien n'est effacé. `components/Souvenirs.js` : affichage, formulaire, enregistreur (20 minutes).
+
+## Widget du jour (23 décembre 2026, Roman)
+
+- Dossier `widget-du-jour/` : `modele.js` (dessin, repères `@DATES@` et `@FAITS@`), `faits.json` (77 faits), `faire.mjs` (fabrique `widget.js`
+  à partir de `public/data/` et de `lib/`, pour avoir les mêmes noms que la roue), `widget.json`, `preview.json`, `look.json`. Étapes : `LISEZMOI.md`.
+- Le widget ne se connecte à rien : les dates sont écrites dedans. Il ouvre le site avec `#p=<id>` (personne) et `#v=recits&n=<début du titre>` (récit ;
+  `adresse` et `recitVoulu` dans `components/App.js`, même règle d'écriture dans `faire.mjs`).
+- Chaque compte Claude a son propre artefact (type « iPhone widget ») ; un widget ne se partage pas.

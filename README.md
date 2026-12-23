@@ -32,6 +32,8 @@ Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à 
   ou en image (bouton à côté de la roue, dans « Réglages » sur téléphone, et sur chaque fiche).
 - **Souvenirs** : sur chaque fiche, écrire un souvenir, enregistrer sa voix ou importer un document (photo d'un papier, PDF,
   Word). Visible après validation sur `/photos/valider`.
+- **Widget du jour** (iPhone, iPad, dans l'app Claude) : une date de la famille et un fait insolite chaque jour. Il se crée avec
+  son propre compte Claude, pas depuis le site : voir `widget-du-jour/LISEZMOI.md`.
 - **Implexes** : sur la roue, la fiche d'une personne présente plusieurs fois (ancêtre commun à plusieurs
   branches) a un bouton « Voir l'autre occurrence » qui amène à son autre case.
 - **Icône** : une miniature de la roue sert d'icône dans les favoris, raccourcis et sur l'écran

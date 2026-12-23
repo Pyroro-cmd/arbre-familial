@@ -46,6 +46,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D12 | Fiche en ordre chronologique et ligne « métier / mandat » en haut (demande de Nils, voir plus bas) | une seule liste, triée sur `d` | fait (23 décembre) |
 | D13 | Roue comme une carte fixe : vrai zoom et déplacement, petite carte avec le cadre de la vue, parents exactement au-dessus de l'enfant (retour de Roman : la version D11 « on ne sait jamais où on est ») | 3 106 personnes sur 3 106 avec leur nom écrit | fait (23 décembre) |
 | D14 | Branches lointaines plus grandes, choix « Les deux / Carole / Olivier », prénoms entiers, noms stables, dessin retiré, menu sur téléphone | cases 1,5 à 2 fois plus grandes, 4 fois ou plus avec un seul côté ; 3 125 personnes avec leur nom | fait (23 décembre) |
+| D15 | Widget du jour pour iPhone et iPad : une date de la famille et un fait insolite par jour (`widget-du-jour/`) | 304 dates, 77 faits ; toutes les tailles contrôlées | fait chez Roman (23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
@@ -78,6 +79,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | fait (23 décembre) : 13 personnes sur 14 ont leurs parents (162 fiches) ; pour Marie Rose Le Coedic, une piste à confirmer quand les archives des Côtes-d'Armor remarcheront |
 | N7 | Fiches en une seule liste chronologique, ligne métier / mandat en haut : **toutes les fiches (près de 3 000)**. Dates `d` déjà posées sur les « Archives et faits » ; restent les métiers cachés dans les notes à remettre dans `job`, dans l'ordre | toutes les fiches relues | plus tard (demande de Nils) |
 | N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | en cours (Nils, 23 décembre) : 16 sur 21 faits (Nord, Dreux, Bordeaux, Paris, Conflans) ; reste les cinq des Côtes-d'Armor (site en panne) ; à compléter en Belgique |
+| N8 | Poser le widget du jour sur son téléphone : demander à son Claude de suivre `widget-du-jour/LISEZMOI.md` | widget posé, grand carré | à faire (5 minutes, demande de Roman du 23 décembre) |
 
 ## Demandes à l'autre
 
