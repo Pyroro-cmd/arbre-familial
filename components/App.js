@@ -55,7 +55,7 @@ export default function App() {
   const [err, setErr] = useState(null);
   const [view, setView] = useState('roue');
   const [selected, setSelected] = useState(null);
-  const [wheelGens, setWheelGens] = useState('auto'); // générations de la roue : 'auto' (autant que l'écran en montre en entier) | 4 | 5 | 'all'
+  const [wheelGens, setWheelGens] = useState('all'); // générations de la roue : 'all' (toutes, au départ) | 5 | 4 | 'auto' (autant que l'écran en écrit en grand)
   const [root, setRoot] = useState(null); // roue d'une seule personne (null = Carole et Olivier)
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [treeGens, setTreeGens] = useState('all'); // 3 | 5 | 'all'
@@ -365,7 +365,7 @@ export default function App() {
                   </div>
                 ) : (
                   <div className="seg">
-                    {[['auto', 'Auto'], [4, '4'], [5, '5'], ['all', 'Toutes']].map(([k, t]) => (
+                    {[['all', 'Toutes'], [5, '5'], [4, '4'], ['auto', 'Proches']].map(([k, t]) => (
                       <button key={k} className={wheelGens === k ? 'on' : ''} onClick={() => setWheelGens(k)}>{t}</button>
                     ))}
                   </div>
@@ -386,7 +386,7 @@ export default function App() {
                   <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')} title="Une couleur par grand-parent de Carole ou d'Olivier">Par grand-parent</button>
                 </div>
               </div>
-              {shape === 'cercle' && !all && <label className="check">
+              {shape === 'cercle' && <label className="check">
                 <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
                 Photos sur la roue
               </label>}
@@ -397,7 +397,7 @@ export default function App() {
               <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.5)} aria-label="Zoomer">+</button>
               <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.5)} aria-label="Dézoomer">−</button>
               <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>Recentrer</button>
-              {(shape === 'arbre' || all) && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>}
+              {shape === 'arbre' && <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.fit()}>Tout voir</button>}
             </div>
             <div className={'legend' + (showKey ? '' : ' closed')}>
               <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>

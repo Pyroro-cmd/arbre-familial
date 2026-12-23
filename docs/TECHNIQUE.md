@@ -247,7 +247,13 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   fratrie, `ANC` et `SIB` = épaisseurs minimales, un même facteur pour tout le cercle. `ringFor` choisit le sens du texte
   d'un cercle et sa longueur d'après la largeur réelle des noms (`LETTERS` : Hanken Grotesk 600 ; à refaire si la police
   change). `gens: 'auto'` prend le plus de générations qui tiennent dans `avail` (rayon libre, calculé dans `App.js`).
-- Roue complète (« Toutes ») : `lib/wheelLayout.js`, ancienne géométrie proportionnelle.
+- Roue complète (« Toutes », celle de l'ouverture) : `lib/fullLayout.js` (`buildComplete`). Angles : une largeur par génération
+  (`W`), couples au-dessus de l'enfant, puis rangement du cercle sans changer l'ordre (`ranger`). Rayons : deux états, « serré »
+  (`z0`, ouverture, échelle 1) et « lisible » (`z1`, échelle `sm`) ; `zoneAt(full, i, s)` donne les rayons d'un cercle en
+  pixels à l'échelle s. `suite` et `choix` décident combien de générations sont écrites à l'ouverture. Dans `Wheel.js` :
+  `poser(s)` met les rayons du zoom courant, `modele` choisit pour tout un cercle le même modèle (sens du texte, photo,
+  contenu ; gardé par paliers de zoom de 4 %), `lien` trace l'enfant vers ses parents, `approche` zoome sur une case trop
+  petite quand on la touche. `lib/wheelLayout.js` ne sert plus qu'aux lignées et au dessin ancien.
 - `components/Wheel.js` : `labels` = versions du texte par rang ; `ranks` = même contenu pour tout un cercle ; `place` =
   la version qui tient ; `tree` = familles (enfant, père, mère, fratrie) ; `filOf` = cases du fil d'une personne ; le reste
   s'efface (`FADE`). Bords et traits : `PERE`, `MERE`, `NOIR`.

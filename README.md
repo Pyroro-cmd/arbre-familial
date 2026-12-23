@@ -4,7 +4,8 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-- **Roue** : Carole et Olivier au centre et autant de générations que l'écran en montre en entier. Sur un même cercle,
+- **Roue** : Carole et Olivier au centre et toutes les générations autour ; les plus proches sont écrites, les autres sont
+  de fins cercles qui s'ouvrent en zoomant (réglable : 5, 4 ou les plus proches). Sur un même cercle,
   toutes les cases ont la même taille et le texte ne change jamais de taille. Bord bleu : un père ; bord rose : une mère ;
   un trait relie chaque enfant à ses parents, et la case dit « mère de Gérard ». Toucher une personne montre son fil
   complet jusqu'à Carole ou Olivier (à gauche de la roue, en haut sur téléphone, et dans la fiche) et efface le reste.

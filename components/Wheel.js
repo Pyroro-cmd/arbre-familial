@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef }
 import { wedgeColor, deep, THREAD, BRANCHES } from '@/lib/colors';
 import { shortName, firstName } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, nameCuts, caser } from '@/lib/roundLayout';
+import { zoneAt } from '@/lib/fullLayout';
 import { portraitDe } from '@/lib/photos';
 import { years, relation } from '@/lib/model';
 
@@ -39,7 +40,8 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   const P = model.P;
   const root = data.root || null; // roue d'une seule personne (sinon Carole et Olivier)
   const side = root ? 'both' : sideAsked;
-  const short = !!data.round; // roue courte : en pixels, cases égales, entière à l'écran
+  const short = !!data.round; // roue en pixels : cases égales, entière à l'écran à l'ouverture
+  const full = data.complete || null; // toutes les générations : les rayons dépendent du zoom (lib/fullLayout.js)
 
   // Cases à dessiner (avec angles remappés selon le côté)
   const items = useMemo(() => {
@@ -57,6 +59,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       w.dir = more ? more.dir : null;
       w.mode = more ? more.mode : null;
       w.rond = more ? more.rond : 0;
+      w.zi = more && more.zi != null ? more.zi : -1;
       w.photo = w.rond ? portraitDe(p) : null;
       w.lin = model.lineage && id ? model.lineage.of(id) : null;
       w.col = kind === 3 ? { fill: '#DFE5EC', stroke: '#FFFFFF', ink: '#5B677C', base: '#C5CCD6' } : wedgeColor(colorMode, w, p, w.lin);
@@ -67,10 +70,20 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     return out;
   }, [data, side, colorMode, P, model.noticesBy, model.lineage]);
 
-  const centerR = data.rings[0];
+  // rayons d'une case à l'écran, à l'échelle s, et rayon du centre
+  const bords = (w, s) => (full ? zoneAt(full, w.zi, s) : [w.r0 * s, w.r1 * s]);
+  const centre = (s) => (full ? zoneAt(full, -1, s)[1] : data.rings[0] * s);
+  // roue complète : les rayons des cases, en unités du dessin, sont ceux du zoom courant
+  const geoS = useRef({});
+  const poser = (s) => {
+    if (!full || (geoS.current.items === items && geoS.current.s === s)) return;
+    const Z = full.z0.map((_, i) => zoneAt(full, i, s));
+    for (const w of items) { const [a, b] = Z[w.zi]; w.r0 = a / s; w.r1 = b / s; w.rm = (w.r0 + w.r1) / 2; }
+    geoS.current = { items, s };
+  };
   const lastRing = useMemo(() => Math.max(...items.map((w) => w.ring)), [items]);
   // au bord de la roue courte, ancêtres dont on connaît les parents (la branche continue)
-  const goesOn = (w) => short && w.kind === 0 && w.ring === lastRing && ((w.p && w.p.par) || []).some((x) => P[x.id]);
+  const goesOn = (w) => short && !full && w.kind === 0 && w.ring === lastRing && ((w.p && w.p.par) || []).some((x) => P[x.id]);
 
   // Familles : pour chaque enfant, sa case (et celles de ses frères et sœurs) et celles de ses deux
   // parents. Elles servent aux traits de parenté, aux textes « mère de Gérard » et au fil.
@@ -174,6 +187,13 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         vs.push({ ls, bw, bh: nm.length * LH_NAME + (ls.length - nm.length) * LH_SUB, rank });
       }));
       // frère, sœur ou renvoi : le prénom seul si le nom entier ne tient pas
+      // roue complète : prénom simple et nom, puis prénom seul, plutôt qu'une case vide
+      if (full && w.p && w.kind === 0 && w.anc) {
+        const f = firstName(w.p.n), nom = shortName(P, w.id).slice(f.length).trim();
+        for (const [t, rank] of [[`${f.split('-')[0]} ${nom}`, 6], [f, 7], [f.split('-')[0], 7]]) {
+          if (t !== lines[0][0]) nameCuts(t, (x) => widthOf(x, true)).forEach((nm) => vs.push({ ls: nm.map((x) => [x, 1]), bw: Math.max(...nm.map((x) => widthOf(x, true))) * NAME, bh: nm.length * LH_NAME, rank }));
+        }
+      }
       const alone = w.p && !(w.kind === 0 && w.anc) ? (w.kind === 2 ? '↺ ' : '') + firstName(w.p.n) : null;
       if (alone && alone !== lines[0][0]) nameCuts(alone, (t) => widthOf(t, true)).forEach((nm) => vs.push({ ls: nm.map((t) => [t, 1]), bw: Math.max(...nm.map((t) => widthOf(t, true))) * NAME, bh: nm.length * LH_NAME, rank: 6 }));
       res.set(w, vs);
@@ -185,10 +205,11 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
   // rayon ('ray'), d'abord dans le sens choisi pour tout le cercle. Renvoie la version la plus
   // complète qui tient (à partir du rang demandé), ou null.
   const place = (w, s, from = 0) => {
-    const r0 = w.r0 * s + (w.role ? EDGE : PAD), r1 = w.r1 * s - PAD;
+    const [q0, q1] = bords(w, s);
+    const r0 = q0 + (w.role ? EDGE : PAD), r1 = q1 - PAD;
     const half = Math.min((w.s * RAD) / 2, Math.PI * 0.46);
     const tan = Math.tan(half);
-    if (r1 - r0 < LH_NAME || (w.r1 * s) * w.s * RAD < LH_NAME) return null;
+    if (r1 - r0 < LH_NAME || q1 * w.s * RAD < LH_NAME) return null;
     const mid = (r0 + r1) / 2;
     const arc = (v) => {
       // les coins du haut restent sous le bord, ceux du bas entre les deux côtés
@@ -202,6 +223,21 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const near = Math.max(r0 + v.bw / 2, (v.bh / 2 + 0.5) / tan + v.bw / 2);
       return near <= far + 0.5 ? { v, arc: false, rc: Math.max(near, Math.min(far, mid)) } : null;
     };
+    if (full) {
+      // le même modèle pour tout le cercle (sens du texte, photo, contenu) ; à défaut, le nom sans photo
+      const m = modele(w.zi, w.anc, s);
+      if (!m) return null;
+      for (const d of m.d ? [m.d, 0] : [0]) {
+        for (const v of labels.get(w)) {
+          if (v.rank < m.rank || (m.rank === 2 && v.rank === 3)) continue; // le même contenu que ses voisins
+          const c = caser(m.mode, r0, half, v.bw, v.bh, d);
+          if (c.r1 > r1 + 0.5) continue;
+          const plus = (r1 - c.r1) / 2;
+          return { v, arc: m.mode !== 'bout', mode: m.mode, rc: c.rt + plus, rd: d ? c.rd + (m.mode === 'dessous' ? plus * 0.7 : plus) : 0, d };
+        }
+      }
+      return null;
+    }
     const vs = labels.get(w).filter((v) => v.rank >= from);
     if (w.mode && s >= 0.99) {
       // roue courte : texte et rond de profil, à la même place sur tout le cercle
@@ -224,11 +260,53 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     for (const v of vs) { const l = arc(v) || ray(v); if (l) return l; }
     return null;
   };
+  // Roue complète : le meilleur modèle d'un cercle à l'échelle s, celui qui écrit au moins le nom dans
+  // presque toutes ses cases, puis avec une photo, puis avec le plus de texte. null = cercle trop fin.
+  const zones = useMemo(() => {
+    const m = new Map();
+    for (const w of items) { const k = w.zi + (w.anc ? 'a' : 's'); if (!m.has(k)) m.set(k, []); m.get(k).push(w); }
+    // un échantillon suffit pour décider
+    for (const [k, l] of m) if (l.length > 32) m.set(k, l.filter((_, i) => i % Math.ceil(l.length / 32) === 0));
+    return m;
+  }, [items]);
+  const modeles = useRef({});
+  const modele = (zi, anc, s) => {
+    // calculé par paliers de zoom de 4 % (le palier au-dessous : ce qui y tient tient aussi ici)
+    const cran = Math.floor(Math.log(s) / 0.04 + 1e-6);
+    s = Math.exp(cran * 0.04);
+    let c = modeles.current;
+    if (c.labels !== labels) c = modeles.current = { labels, m: new Map() };
+    const k = cran + '|' + zi + (anc ? 'a' : 's');
+    if (c.m.has(k)) return c.m.get(k);
+    const l = zones.get(zi + (anc ? 'a' : 's')) || [];
+    let best = null;
+    if (l.length) {
+      const [q0, q1] = bords(l[0], s);
+      const r0 = q0 + (anc && zi >= 0 ? EDGE : PAD), r1 = q1 - PAD;
+      const ph = anc && l.some((w) => w.rond) ? [46, 40, 34, 30, 26, 22].filter((d) => d <= r1 - r0) : [];
+      if (r1 - r0 >= LH_NAME && q1 * l[0].s * RAD >= LH_NAME) {
+        for (const mode of ['cote', 'dessous', 'bout']) for (const d of [...ph, 0]) {
+          if (mode === 'dessous' && !d) continue;
+          const rk = l.map((w) => {
+            const half = Math.min((w.s * RAD) / 2, Math.PI * 0.46);
+            const v = labels.get(w).find((x) => caser(mode, r0, half, x.bw, x.bh, d).r1 <= r1 + 0.5);
+            return v ? v.rank : 9;
+          }).sort((a, b) => a - b);
+          const r = rk[Math.min(rk.length - 1, Math.floor(rk.length * 0.85))];
+          if (r > 6) continue;
+          const note = (d ? 9 + d / 12 : 0) + (6 - r) * 3 + (mode === 'bout' ? 0 : 1.5);
+          if (!best || note > best.note) best = { mode, d, rank: Math.min(r, 5), note };
+        }
+      }
+    }
+    c.m.set(k, best);
+    return best;
+  };
   // Même contenu sur tout un cercle de la roue courte : si presque toutes les cases ne peuvent pas
   // porter les dates, aucune ne les porte.
   const rankCache = useRef({});
   const ranks = (s) => {
-    if (!short) return null;
+    if (!short || full) return null;
     const c = rankCache.current;
     if (c.labels === labels && c.s === s) return c.map;
     const by = new Map();
@@ -275,6 +353,8 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     const ctx = c.getContext('2d');
     const S = st.current;
     const { s, tx, ty, w: W, h: H, dpr } = S;
+    poser(s);
+    const centerR = centre(s) / s;
     const cx = W / 2 + tx, cy = H / 2 + ty;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, c.width, c.height);
@@ -301,9 +381,10 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       ctx.arc(0, 0, w.r1, a0, a1);
       ctx.arc(0, 0, w.r0, a1, a0, true);
       ctx.closePath();
-      ctx.fillStyle = w.col.fill;
+      ctx.fillStyle = full && w.kind === 2 && (w.r1 - w.r0) * s < 13 ? '#D3DAE4' : w.col.fill;
       ctx.fill();
-      if (w.kind === 2) {
+      const epais = (w.r1 - w.r0) * s, large = w.rm * s * (a1 - a0); // taille de la case à l'écran
+      if (w.kind === 2 && (!full || (epais > 12 && large > 8))) {
         ctx.setLineDash([5 * px, 4 * px]);
         ctx.strokeStyle = w.col.stroke;
         ctx.lineWidth = 1.4 * px;
@@ -311,15 +392,14 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         ctx.setLineDash([]);
       } else {
         ctx.strokeStyle = '#FFFFFF';
-        ctx.lineWidth = Math.min(1.2 * px, 12);
+        ctx.lineWidth = full ? Math.min(1.2, 0.16 * large, 0.16 * epais) * px : Math.min(1.2 * px, 12);
         ctx.stroke();
       }
-      const wide = w.rm * s * (a1 - a0); // largeur de la case à l'écran
-      if (w.role && wide > 7) {
+      if (w.role && large > 7 && (!full || epais > 15)) {
         // bord du côté du centre : bleu pour un père, rose pour une mère
         const m = Math.min(0.1 * (a1 - a0), px / w.r0);
         ctx.beginPath();
-        const e = (fil || hot) && (fil || hot).rows.has(w) ? 5 : 3; // plus épais sur le fil
+        const e = Math.min((fil || hot) && (fil || hot).rows.has(w) ? 5 : 3, (w.r1 - w.r0) * s * 0.3); // plus épais sur le fil
         ctx.arc(0, 0, w.r0 + (e / 2) * px, a0 + m, a1 - m);
         ctx.strokeStyle = w.id ? ROLE[w.role].c : '#B4BFCD';
         ctx.lineWidth = e * px;
@@ -335,13 +415,51 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         ctx.stroke();
       }
     }
+    // Roue complète : un trait courbe de l'enfant à ses parents, qui peuvent être décalés sur leur cercle ;
+    // les frères et sœurs sont reliés entre eux par un arc au bord de leurs cases.
+    const lien = (f, on) => {
+      const { pere, mere, child, sibs } = f;
+      const some = pere || mere;
+      const rOut = some.r0, rIn = child ? child.r1 : sibs.length ? sibs[0].r1 : centerR;
+      if ((rOut - rIn) * s < 4) return;
+      const near = (a, b) => a + Math.round((b - a) / TAU) * TAU;
+      const am = child ? child.mid : near((pere || mere).mid, 0);
+      const pp = pere && near(pere.mid, am) + (pere.s * RAD) / 2, mm = mere && near(mere.mid, am) - (mere.s * RAD) / 2;
+      const m = pere && mere ? (pp + mm) / 2 : some.mid + Math.round((am - some.mid) / TAU) * TAU;
+      const a = child ? child.mid : m;
+      const y = (rIn + rOut) / 2;
+      const pt = (t, r) => [Math.cos(t) * r, Math.sin(t) * r];
+      ctx.beginPath();
+      ctx.moveTo(...pt(a, rIn));
+      // courbe en S qui reste dans l'espace entre les deux cercles, même quand le décalage est grand
+      const ecart = Math.abs(a - m) * y * s;
+      const n = ecart < 2 ? 1 : Math.min(40, 8 + Math.round(ecart / 12));
+      for (let i = 1; i <= n; i++) { const k = i / n; ctx.lineTo(...pt(a + (m - a) * k * k * (3 - 2 * k), rIn + (rOut - rIn) * k)); }
+      ctx.strokeStyle = NOIR;
+      const large = some.rm * s * some.s * RAD; // largeur de la case du parent : trait fin quand tout est serré
+      ctx.lineWidth = (on ? Math.max(1.4, Math.min(3.5, large * 0.12)) : large < 20 ? 1 : 1.6) * px;
+      ctx.stroke();
+      if (sibs.length) {
+        const all = [a, ...sibs.map((b) => near(b.mid, a))];
+        ctx.beginPath();
+        ctx.arc(0, 0, rIn + 2 * px, Math.min(...all), Math.max(...all));
+        ctx.stroke();
+      }
+      if (some.rm * s * some.s * RAD > 14) {
+        ctx.beginPath();
+        ctx.arc(...pt(m, rOut), (on && large > 24 ? 4.5 : 3) * px, 0, TAU);
+        ctx.fillStyle = NOIR;
+        ctx.fill();
+      }
+    };
     // Traits de parenté : de chaque enfant (et de sa fratrie) vers le point où se touchent les bords
     // colorés de ses deux parents (bleu d'un côté, rose de l'autre).
     const line = (f, on) => {
       const { pere, mere, child, sibs } = f;
       const some = pere || mere;
       if (!visible(some) && !(pere && mere && visible(mere)) && !(child && visible(child))) return;
-      if (some.rm * s * some.s * RAD < 7) return; // trop serré pour un trait
+      if (some.rm * s * some.s * RAD < (full ? 11 : 7) && !on) return; // trop serré pour un trait
+      if (full) { lien(f, on); return; }
       const rOut = some.r0;
       const rIn = child ? child.r1 : sibs.length ? sibs[0].r1 : centerR;
       const y = (rIn + rOut) / 2;
@@ -462,7 +580,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const tient = (ls) => ls.length <= 2 && ls.every((t) => widthOf(t, true) * NAME <= room);
       const cut = nameCuts(shortName(P, root), (t) => widthOf(t, true)).filter((ls) => ls.length > 1 || !r.length).find(tient) || [[f.split('-')[0], r.join(' ')], [f], [f.split('-')[0]]].find((ls) => ls.every(Boolean) && tient(ls)) || [f.split('-')[0]];
       const mots = cut.map((t) => [t, 1]);
-      const ph = data.round && portraitDe(P[root]);
+      const ph = short && portraitDe(P[root]);
       if (ph && centerR * s > 44) {
         // au centre : le portrait au-dessus du nom
         disque(0, -centerR * 0.4, centerR * 0.4, ph, '#141B2B');
@@ -580,6 +698,8 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         S.dirty = true;
         if (k >= 1) S.anim = null;
       }
+      // roue complète : les cercles changent d'épaisseur avec le zoom, on ne peut pas étirer l'image précédente
+      if (fnRef.current.full && S._snap && S._snap._s !== S.s) S.content = true;
       renderFrame(S, canvasRef.current, () => fnRef.current.draw && fnRef.current.draw(), null);
       raf = requestAnimationFrame(loop);
     };
@@ -629,6 +749,8 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     return [(sx - S.w / 2 - S.tx) / S.s, (sy - S.h / 2 - S.ty) / S.s];
   };
   const hit = (sx, sy) => {
+    poser(st.current.s);
+    const centerR = centre(st.current.s) / st.current.s;
     const [x, y] = toWorld(sx, sy);
     const r = Math.hypot(x, y);
     if (r < centerR) {
@@ -648,6 +770,23 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
 
   const zoomAt = (sx, sy, f) => {
     const S = st.current;
+    if (full) {
+      // le point sous le doigt garde son angle et sa place dans son cercle
+      const ns = Math.min(Math.max(S.s * f, 0.8), full.smax * 1.15);
+      const ox = sx - S.w / 2 - S.tx, oy = sy - S.h / 2 - S.ty, r = Math.hypot(ox, oy);
+      const L = (s) => [0, centre(s), ...full.z0.flatMap((_, i) => zoneAt(full, i, s))];
+      const A = L(S.s), B = L(ns);
+      let i = 1;
+      while (i < A.length - 1 && r > A[i]) i++;
+      const k = r > A[i] ? (r - A[i] + B[i]) / r : (B[i - 1] + ((B[i] - B[i - 1]) * (r - A[i - 1])) / Math.max(1e-6, A[i] - A[i - 1])) / Math.max(r, 1e-6);
+      S.tx = sx - S.w / 2 - ox * k;
+      S.ty = sy - S.h / 2 - oy * k;
+      S.s = ns;
+      S.anim = null;
+      S.atHome = false;
+      S.dirty = true;
+      return;
+    }
     const fitS = (Math.min(S.w, S.h) / (2 * maxR)) * 0.96;
     const ns = Math.min(Math.max(S.s * f, fitS * 0.8), fitS * 120);
     const k = ns / S.s;
@@ -662,7 +801,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
 
   useImperativeHandle(ref, () => ({
     zoom: (f) => zoomAt(st.current.w / 2, st.current.h / 2, f),
-    fit: () => go({ s: (Math.min(st.current.w, st.current.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 }),
+    fit: () => go(full ? homeView() : { s: (Math.min(st.current.w, st.current.h) / (2 * maxR)) * 0.96, tx: 0, ty: 0 }),
     home: () => { st.current.atHome = true; go(homeView()); },
     focus: (id) => focusItem(byId.get(id)),
     // implexe : nombre de cases de la personne, et passage à la case suivante
@@ -685,16 +824,19 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
     const id = w.id;
     S.selW = w;
     S.selItems = items;
-    const x = Math.cos(w.mid) * w.rm, y = Math.sin(w.mid) * w.rm;
     // on zoome juste assez pour lire toute la case ; si on la lit déjà, on ne bouge pas
-    const lim = (Math.min(S.w, S.h) / (2 * maxR)) * 120;
+    const lim = full ? full.smax : (Math.min(S.w, S.h) / (2 * maxR)) * 120;
     const h = homeView();
     let ns = h.s;
     const need = short ? 5 : 1; // roue courte : le nom suffit
     while (ns < lim) { const l = place(w, ns); if (l && l.v.rank <= need) break; ns *= 1.12; }
+    ns = Math.min(ns, Math.max(lim, h.s));
+    // place de la case à l'écran, à ce zoom et à l'ouverture
+    const au = (s) => { const [a, b] = bords(w, s); return [(Math.cos(w.mid) * (a + b)) / 2, (Math.sin(w.mid) * (a + b)) / 2]; };
+    const [x, y] = au(h.s), [nx, ny] = au(ns);
     const I = { top: 0, bottom: 0, left: 0, right: 0, ...inset };
     const sx = S.w / 2 + h.tx + x, sy = S.h / 2 + h.ty + y;
-    if (short && sx > I.left + 20 && sx < S.w - I.right - 20 && sy > I.top + 20 && sy < S.h - I.bottom - 20) {
+    if (short && ns === h.s && sx > I.left + 20 && sx < S.w - I.right - 20 && sy > I.top + 20 && sy < S.h - I.bottom - 20) {
       S.atHome = true;
       go(h, 500);
     } else {
@@ -702,14 +844,17 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
       const shift = (I.left - I.right) / 2;
       const shiftY = (I.top - I.bottom) / 2;
       S.atHome = false;
-      go({ s: ns, tx: -x * ns + shift, ty: -y * ns + shiftY }, 900);
+      go({ s: ns, tx: -nx + shift, ty: -ny + shiftY }, 900);
     }
     S.pulse = { id, t: performance.now() + 700 };
     S.dirty = true;
     return true;
   }
 
-  fnRef.current = { draw, hit, zoomAt, onSelect, onOpenWheel, onHover, setHover, items };
+  // case trop petite pour être lue : on s'en approche en la touchant
+  // (labels.has : la roue a pu changer entre-temps, après un double toucher)
+  const approche = (w) => { if (w && full && labels.has(w) && !labelOf(w, st.current.s)) { focusItem(w); return true; } return false; };
+  fnRef.current = { draw, hit, zoomAt, onSelect, onOpenWheel, onHover, setHover, items, full, approche };
   // ---- interactions ----
   useEffect(() => {
     const c = canvasRef.current;
@@ -774,7 +919,7 @@ const Wheel = forwardRef(function Wheel({ model, data, side: sideAsked, colorMod
         const now = performance.now();
         // la roue a pu glisser entre les deux touchers (fiche qui s'ouvre) : on garde la première personne
         if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 14 && F().onOpenWheel) { const { id } = tap; tap = null; F().onOpenWheel(id); }
-        else { tap = h ? { id: h.id, t: now, x: p[0], y: p[1] } : null; F().onSelect(h ? h.id : null); }
+        else { tap = h ? { id: h.id, t: now, x: p[0], y: p[1] } : null; F().onSelect(h ? h.id : null); if (h) setTimeout(() => F().approche(h.w), 90); /* la fiche s'est ouverte : on connaît la place libre */ }
       }
       c.style.cursor = 'grab';
     };

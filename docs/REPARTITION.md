@@ -43,18 +43,20 @@ Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à
 téléphone : 28 ancêtres sur 28, mais la roue dépasse sur les côtés (on la fait glisser). Petit portable
 (1366 × 680) : 103 noms sur 123. Les 2 924 personnes de la roue sont atteignables avec la recherche ou « Voir sa roue ».
 
-### Propositions d'amélioration (23 décembre 2026), Roman choisit
+### Propositions d'amélioration (23 décembre 2026) : choix de Roman
 
-| N° | Proposition | Pourquoi |
-|---|---|---|
-| P1 | « Où suis-je ? » : on choisit son nom une fois, et la parenté s'écrit pour soi (« l'arrière-grand-père de ta mère ») | tout est écrit par rapport à Carole et Olivier, pas à la personne qui regarde |
-| P2 | Page d'accueil : trois entrées (voir l'arbre, lire une histoire, ajouter une photo) et une photo du jour | un visiteur arrive sur la roue sans savoir par où commencer |
-| P3 | Mur des portraits : tous les visages connus, par génération | 63 portraits, dispersés dans les fiches |
-| P4 | « Ce jour-là » : naissances, mariages et décès d'ancêtres à la date du jour | une raison de revenir sur le site |
-| P5 | Récits illustrés (portrait, lieu ou document en haut) et bouton « Récit suivant » qui suit l'ordre, avec « Au hasard » à part | 101 textes sans image ; « suivant » tire aujourd'hui au sort (choix de Nils du 15 décembre, à voir avec lui) |
-| P6 | Imprimer ou enregistrer en PDF la roue d'une personne | à offrir ou à afficher à Noël |
-| P7 | Souvenirs : écrire un souvenir ou enregistrer sa voix sur une fiche | garder la parole des anciens |
-| P8 | Réunir Lignées et Constellation dans l'onglet Arbre (4 onglets au lieu de 6) | onglets serrés sur téléphone, Constellation dit la même chose que la roue |
+En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les générations (D10, fait le 23 décembre).
+
+| N° | Proposition | Pourquoi | Choix et état |
+|---|---|---|---|
+| P1 | « Où suis-je ? » : on choisit son nom une fois, et la parenté s'écrit pour soi (« l'arrière-grand-père de ta mère ») | tout est écrit par rapport à Carole et Olivier, pas à la personne qui regarde | non |
+| P2 | Page d'accueil : trois entrées (voir l'arbre, lire une histoire, ajouter une photo) et une photo du jour | un visiteur arrive sur la roue sans savoir par où commencer | non |
+| P3 | Mur des portraits : tous les visages connus, par génération | 63 portraits, dispersés dans les fiches | oui, en cours (Roman, 23 décembre) |
+| P4 | « Ce jour-là » : naissances, mariages et décès d'ancêtres à la date du jour | une raison de revenir sur le site | oui, en cours (Roman, 23 décembre) |
+| P5 | Récits illustrés (portrait, lieu ou document en haut) et bouton « Récit suivant » qui suit l'ordre, avec « Au hasard » à part | 101 textes sans image ; « suivant » tire aujourd'hui au sort (choix de Nils du 15 décembre) | oui, en cours (Roman, 23 décembre) |
+| P6 | Imprimer ou enregistrer en PDF la roue d'une personne | à offrir ou à afficher à Noël | oui, en cours (Roman, 23 décembre) |
+| P7 | Souvenirs : écrire un souvenir, enregistrer sa voix ou importer un document sur une fiche | garder la parole des anciens | oui, avec l'import de documents, en cours (Roman, 23 décembre) |
+| P8 | Réunir Lignées et Constellation dans l'onglet Arbre (4 onglets au lieu de 6) | onglets serrés sur téléphone, Constellation dit la même chose que la roue | oui, en cours (Roman, 23 décembre) |
 
 ## Lot de Nils : recherches et contenu
 
