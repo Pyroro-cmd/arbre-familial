@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-23, Nils : Angélique Dodet : aucune naissance, aucun mort-né ni décès d'enfant du couple en 1882-1883 (Le Havre et Saint-Étienne-du-Rouvray) : piste d'une folie liée à un accouchement sans appui ; transcription de son décès au Havre (7 avril 1884, n° 864) ajoutée à sa fiche, adresse confirmée 40 rue d'Albanie, noms des témoins corrigés. Trace : `scripts/archives/2026-12-23-angelique-dodet-transcription.*`.
 - 2026-12-23, Roman : travail réparti pour avancer en même temps : Roman = design et ergonomie (code), Nils = recherches et contenu ; tâches, fichiers de chacun et états dans `docs/REPARTITION.md`. Roue mesurée : 12 tailles de texte et 26 noms lisibles (11 px ou plus) sur 4 008 cases à l'ouverture, car la taille dépend de la case ; piste : taille fixe à l'écran, puis roue recentrée sur un ancêtre (à valider par Roman). Vimont et génération 5 passent à Nils. Aucun code changé.
 - 2026-12-23, Nils : Angélique Dodet : liste ordonnée de ce qui reste à chercher (décès et mort-nés du Havre 1882-1883, presse, délibérations de Saint-Yon 1882, tutelle des enfants, succession Dodet 1885, faillite, hôpital du Havre) dans `docs/PISTES.md`.
 - 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.

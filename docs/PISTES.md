@@ -445,9 +445,12 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
 (texte préparé pour Nils, envoi par lui) ; demander aussi les arrêtés de placement d'office 1881-1883.
 
 **Que chercher de nouveau (23 décembre 2026, Nils)**, maintenant que l'entrée se place entre le 18 décembre 1881 et le 25 février 1883 :
-1. Décès « Certain » au Havre en 1882 et début 1883 (enfant mort-né ou mort jeune : les mort-nés sont aux décès, pas aux
-   naissances, donc non vus le 18 décembre) et naissances à Saint-Étienne-du-Rouvray en 1882-1883 : trancherait la piste d'une
-   folie liée à un accouchement. AD76, en ligne.
+1. **Fait le 23 décembre 2026 : aucun enfant du couple trouvé pour 1882-1883.** Décès du Havre, tables décennales 4 E 9921 (vues
+   131-132) et 4 E 9923 (vue 156) : en 1882, un seul « Certain », Louise Marie, morte le 12 juin 1882 à 20 jours, fille de Fernand
+   Certain et d'Hortense Duval (acte n° 1671) ; aucun mort-né ; rien début 1883. Naissances du Havre 1883-1892 (4 E 9908, vue 130) :
+   aucune mère Dodet. Naissances de Saint-Étienne-du-Rouvray 1873-1892 (4 E 10029 et 10032) : aucun « Certain ». La piste d'une folie
+   liée à un accouchement n'a donc aucun appui (fausse couche ou naissance ailleurs non exclues). Trouvé au passage : transcription
+   de l'acte de décès d'Angélique au Havre le 7 avril 1884 (n° 864, vue 223) : 40 rue d'Albanie ; simple envoi groupé de l'asile.
 2. Presse du Havre, 1882 à février 1883 (Nutrisco, Gallica) : fait divers, vente du fonds, faillite ; « rue d'Albanie », « Certain ».
 3. Délibérations de Saint-Yon, L8 : seulement les séances de 1882 à début 1883, plus l'enquête sur les ressources des familles.
 4. Conseil de famille et tutelle de Joseph Henri et Marie (justice de paix du Havre, 1883, 1885, 1888) : non cherché.

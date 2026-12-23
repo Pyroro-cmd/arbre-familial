@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "personnes": [
+  "dodet_a"
+ ],
+ "element_ajoute": {
+  "k": "document",
+  "s": "Archives de la Seine-Maritime, état civil du Havre, décès 1er semestre 1884, acte n° 864, vue 223 (transcription), lu le 23 décembre 2026",
+  "t": "Son acte de décès est recopié dans les registres du Havre, sa ville de domicile, le 7 avril 1884, en même temps que ceux d'autres personnes mortes à l'asile. Il donne son adresse : 40 rue d'Albanie, celle du foyer au recensement de décembre 1881.",
+  "u": "https://www.archivesdepartementales76.net/ark:/50278/bbbeacc4b38cd7899c187df9d60b3d53/dao/0/223",
+  "conf": 95
+ },
+ "corrections": "Élément du décès (acte n° 65) : « rue d'Albanie, lecture incertaine » -> « 40 rue d'Albanie » ; « Godebout » -> « Tranquille Godebout » ; « Ferdinand Caille » -> « Ferdinand Cécille »."
+}
