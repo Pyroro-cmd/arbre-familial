@@ -436,7 +436,9 @@ Rouvray (cote à trouver) ; arrêté préfectoral de placement d'office si c'en 
 **Recherche du 23 décembre 2026 (Nils)** : ce registre n'est **pas en ligne** et n'apparaît pas dans l'inventaire des AD76. Le fonds
 HDEPOT 6 (Rouvray) ne contient que les délibérations de la commission de surveillance (L1 à L20 et suite) ; l'inventaire dit que
 l'hôpital a été très bombardé pendant la guerre : perte possible. Carbonel (*Clio*, note 16) cite des « archives non cotées du
-centre hospitalier du Rouvray » : c'est à l'hôpital qu'il faut demander. Volume des délibérations 1880-1884 (HDEPOT 6 / L8,
+centre hospitalier du Rouvray », mais seulement pour le « Registre K de la commission de surveillance » (séance du 12 février 1895),
+donc des délibérations, sans doute versées depuis aux AD76 (L11 couvre 1893-1899) : **ce n'est pas une preuve que l'hôpital garde
+des registres d'entrées**. La demande à l'hôpital reste logique (il a succédé à l'asile), sans certitude. Volume des délibérations 1880-1884 (HDEPOT 6 / L8,
 `/ark:/50278/vtab5543ded8e9ce477`, 207 vues) : table alphabétique des matières en fin de volume (vues 187-206) : ni Certain ni
 Dodet aux lettres C et D (lettres A, S et T à Z pas lues en détail ; corps du volume pas lu) ; elle signale une enquête sur les
 ressources des familles des aliénés (lettre E, page à relire). Prochaine étape : courriel à l'hôpital du Rouvray et aux AD76

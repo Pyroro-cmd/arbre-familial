@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.
 - 2026-12-23, Nils : registre d'entrées de Saint-Yon : pas en ligne, absent de l'inventaire des AD76 (HDEPOT 6 = délibérations seulement) ; archives non cotées à l'hôpital du Rouvray d'après Carbonel ; table du volume 1880-1884 : ni Certain ni Dodet aux lettres C et D. Courriels à l'hôpital et aux AD76 préparés, à envoyer par Nils. Détail dans `docs/PISTES.md`.
 - 2026-12-23, Nils : foyer Certain-Dodet trouvé au recensement du Havre de 1881 (AD76, 6 M 301, vue 203, 40 rue d'Albanie) : Angélique Dodet y est encore, marchande de fruits, avec mari, deux enfants et belle-mère ; son entrée à Saint-Yon se place donc sans doute entre le 18 décembre 1881 et le 25 février 1883. Élément ajouté à 5 fiches. Trace : `scripts/archives/2026-12-23-recensement-havre-1881.*`.
 - 2026-12-21, Nils : recensements du Havre pas encore lus : depuis l'ordinateur de Nils, aucun site d'archives ne s'ouvre (Le Havre, AD76, Paris) alors que Google répond ; connexion sans doute vue comme étrangère (VPN ?). Noté dans `docs/PISTES.md`.
