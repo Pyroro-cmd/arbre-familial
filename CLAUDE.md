@@ -81,12 +81,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - Pas de pastilles « à savoir » sur la roue (choix de Nils, 9 décembre 2026 : jugées pas
   jolies).
-- Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **cases de même taille sur un
-  même cercle** (ancêtres entre eux, frères et sœurs entre eux) ; **texte à taille fixe à l'écran**, noms 13 px, reste
-  11 px ; la roue s'adapte aux noms, jamais l'inverse ; **roue complète à l'ouverture**, toutes les générations. **Zoomer = la personne visée passe au centre** : la roue reste
-  entière et tous les noms écrits, jamais de case vide qui grossit. **Parenté toujours visible** : bleu = père, rose = mère, les deux parents
-  juste au-dessus de l'enfant avec « parents de Gérard » entre les deux (plus de traits), fil écrit jusqu'à Carole ou Olivier. Frères et sœurs enlevés
-  au départ, bouton « Frères et sœurs » pour les remettre.
+- Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **une image fixe, comme une carte** : on
+  zoome et on déplace l'écran, rien ne change de place. **Ne pas revenir au zoom qui change de personne au centre ni aux étiquettes
+  « parents de … »** (essayés et refusés : « on ne sait jamais où on est »). **Roue complète à l'ouverture** ; cases de même taille sur un
+  même cercle ; père et mère exactement au-dessus de l'enfant, reliés par un trait bleu et un trait rose ; noms jusqu'à 13 px, qui
+  grandissent avec le zoom ; petite carte avec le cadre de la vue et « Vous êtes ici ». Frères et sœurs enlevés au départ, bouton pour les remettre.
 - Photos de profil (Roman, 23 décembre 2026) : en avoir le plus possible ; toujours **afficher la photo**, pas seulement un
   lien, même pour les portraits trouvés sur Geneanet, dans un livre ou une vente. Rond de profil sur la roue, silhouette sans
   photo. Restent valables : personnes décédées seulement, image regardée et identité vérifiée, source et auteur écrits,
@@ -116,6 +115,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Mémoire partagée = ce fichier, mis à jour et poussé à chaque réponse.
 - Accords (Roman, 20 décembre 2026) : Roman et Nils ont les mêmes droits ; quand une règle demande l'accord de l'un
   d'eux, l'accord de l'un ou de l'autre est valable (aucun ne remplace l'autre).
+  Roman accepte d'avance les demandes de Nils écrites dans `docs/REPARTITION.md` (23 décembre 2026) : les faire sans lui redemander,
+  sauf suppression de données ou changement d'une table existante.
 - Claude in Chrome (Roman, 18 décembre 2026) : extension installée dans le Chrome de Roman ; à utiliser pour
   les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be,
   Mémoire des hommes, Archives des Yvelines et d'Eure-et-Loir après un clic de Roman sur « Continue », Archives de l'Oise dont Roman a
@@ -140,7 +141,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   AD76 `/ark:/50278/<id>/dao/0/<vue>`, ou image IIIF `…/FOND.TIF/full/full/0/default.jpg`),
   jamais vers l'accueil du site si un lien direct existe.
 - Fiches (Nils, 23 décembre 2026) : toutes les infos en une seule liste, du plus ancien au plus récent, sans rubriques ; en haut, une
-  ligne courte métier / mandat (`job` : métiers séparés par des virgules, dans l'ordre des dates). Données prêtes, affichage demandé à Roman ; vaut pour toutes les fiches, pas urgent (N7).
+  ligne courte métier / mandat (`job` : métiers séparés par des virgules, dans l'ordre des dates). Affichage fait par Roman le 23 décembre pour toutes les fiches ; tout nouvel élément doit avoir sa date `d`.
 - Fratries (choix de Nils, 13 décembre 2026) : **toujours créer une fiche pour chaque frère et sœur d'un
   ancêtre direct**, reliée aux parents et aux autres frères et sœurs, même si l'on ne connaît qu'une date. Seuls
   les enfants mort-nés (ou sans prénom) n'ont pas de fiche : ils sont notés dans un élément « Archives et faits »
@@ -171,13 +172,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Dessin, Portraits, Lignées, Constellation), Carte (Lieux, Berceaux,
   Trajets, Origines, voyages remarquables), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
   souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
-- Roue (23 décembre 2026, deuxième version) : 2 à 4 générations écrites selon l'écran, toutes les autres en bordure de couleur ; zoom
-  (molette, deux doigts, double toucher) = une génération vers la personne visée ; « Vous êtes ici » (fil, retour, petite carte de la
-  famille), lien `#r=<id>` ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : carte courte au toucher.
+- Roue (23 décembre 2026, troisième version) : image fixe, zoom (molette, deux doigts, double toucher, + et −) et déplacement ; petite
+  carte avec le cadre de la vue, « Vous êtes ici », « Voir toute la roue » ; toucher ou chercher quelqu'un l'amène à l'écran et trace son
+  fil ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : carte courte au toucher.
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
 - Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
-- Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
+- Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » en une liste par ordre de date, ligne métier / mandat en haut,
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Arbre : 3 106 personnes (23 décembre 2026), aucun lien cassé.
 
@@ -185,7 +186,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 - **Répartition (23 décembre 2026) : Roman = design et ergonomie (`components/`, `app/`, `lib/`) ; Nils = recherches et
   contenu (base, `scripts/archives/`, `people.json`, `docs/PISTES.md`). Lire `docs/REPARTITION.md` avant de commencer
-  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D11 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
+  une tâche, y noter « en cours », et passer par « Demandes à l'autre » pour ce qui est chez l'autre.** Tâches D1 à D13 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -227,6 +228,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Roman : **la roue redevient une carte fixe** (retour de Roman sur la version précédente : « on ne sait jamais où on est »). On zoome et on déplace l'écran, rien ne change de place ; plus de roue qui change de centre ni d'étiquettes « parents de … ». Chaque couple est exactement au-dessus de son enfant, relié par un trait bleu (père) et rose (mère) ; les noms grandissent avec le zoom au lieu d'apparaître d'un coup ; le zoom s'arrête quand on lit bien ; petite carte avec un cadre rouge et « Vous êtes ici ». **Fiches : demande de Nils faite** (une seule liste par ordre de date, avec l'année à gauche ; métier et mandats entre parenthèses en haut). Roman accepte d'avance les demandes de Nils. Impression A4 et A3 plus lisible (4 à 6 générations écrites). Corrigé : sur téléphone, un toucher ouvrait parfois une image de la fiche. Vérifié : 3 106 personnes sur 3 106 avec leur nom, 7 tailles d'écran.
 - 2026-12-23, Nils : **N5 terminée : 13 personnes sur 14 de la génération 5 ont leurs parents.** Grivot et Dufour trouvés à Chécy (cinq actes lus : mariage de 1822, naissances de 1823, 1826 et 1833, mariage Rabourdin de 1855) : leurs vrais prénoms étaient Louis Augustin et Appoline. 23 fiches créées, 3 106 personnes. Marie Rose Le Coedic : une piste notée « à vérifier ». Méthode des Archives du Loiret notée. Suite : N6. Trace : `scripts/archives/2026-12-23-parents-grivot-dufour.*`.
 - 2026-12-23, Nils : **N5, suite : les quatre du Finistère et Saladin-Hervault ont leurs parents** : quatre actes lus (mariages de Saint-Ségal 1806 et Quimerch 1809, décès de 1851, naissance de Catherine Cévaër, le 6 avril 1820 et non le 20) ; Saladin et Hervo d'après un arbre qui cite l'état civil. 66 fiches créées, 3 083 personnes. Restent Grivot, Dufour et Le Coedic. Trace : `scripts/archives/2026-12-23-parents-finistere-rostrenen.*`.
 - 2026-12-23, Roman : **roue et branches refaites, « on s'y perd une fois qu'on zoome »** (retour de Roman). Zoomer ne grossit plus le dessin : la personne visée passe au centre et ses ancêtres prennent toute la place ; la roue reste entière et les noms sont toujours écrits, même pendant le mouvement. Les deux parents sont exactement au-dessus de l'enfant, avec « parents de Gérard » écrit entre les deux ; plus de traits à suivre. Panneau « Vous êtes ici » : chemin depuis Carole ou Olivier, bouton pour redescendre, petite carte de toute la famille. Fratries trop nombreuses : une case « 5 frères et sœurs ». **Branches** : des cartes lisibles et un bouton « … ancêtres » pour aller plus loin, à la place de la vue d'ensemble. Vérifié : les 3 017 personnes ont leur nom écrit dans une roue ; 8 tailles d'écran. Demande de Nils sur la présentation des fiches vue, à faire ensuite.
@@ -236,4 +238,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : **parents de Céleste Hortense Vimont trouvés (N4)** : Étienne Noël Vimont et Victoire Célestine Hoddé, cultivateurs au Boullay-les-Deux-Églises ; plus personne sans parents à la génération 4. 17 fiches créées (10 ancêtres directs jusqu'à la génération 7, 7 frères et sœurs), 2 fiches complétées ; 2 944 personnes. Méthode des Archives d'Eure-et-Loir notée. Trace : `scripts/archives/2026-12-23-parents-celeste-vimont.*`.
 - 2026-12-23, Roman : **la roue s'ouvre complète, avec toutes les générations** (demande de Roman ; avant : 3 ou 4 générations). À l'ouverture, les plus proches sont écrits (3 générations sur ordinateur, parents et grands-parents sur téléphone) et toutes les autres sont de fins cercles de couleur ; en zoomant, les cercles s'épaississent et les noms, photos et dates apparaissent, toujours à la même taille ; cases égales sur un même cercle, trait de l'enfant à ses deux parents jusqu'au bout. Toucher une case trop petite s'en approche. Réponses de Roman aux propositions : oui à P3, P4, P5, P6, P7 (avec import de documents) et P8 ; non à P1 et P2 (`docs/REPARTITION.md`).
 - 2026-12-23, Nils : Angélique Dodet (N1) : recherches en ligne finies ; aucun autre enfant né au Havre entre 1873 et 1877 (fiche complétée), rien dans le *Journal de Rouen* de 1882-1883 ; restent les deux courriels. N4 (parents de Céleste Vimont) commencée. Trace : `scripts/archives/2026-12-23-naissances-certain-havre-1873-1877.*`.
-- 2026-12-23, Nils : Angélique Dodet : point sur ce qui reste à chercher, classé par intérêt (`docs/PISTES.md`) ; priorité aux deux courriels, toujours pas envoyés.

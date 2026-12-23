@@ -5,12 +5,13 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 
 ## Ce que contient le site
 Quatre onglets : **Arbre** (Roue, Branches, Dessin, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
-- **Roue** : Carole et Olivier au centre, leurs ancêtres autour. Au-dessus de chaque personne, ses deux parents (bord bleu : le
-  père, bord rose : la mère), avec l'étiquette « parents de Gérard ». Les générations les plus proches sont écrites ; toutes les
-  autres forment la bordure en couleur. **Zoomer sur quelqu'un** (molette, deux doigts ou double toucher) le fait passer au
-  centre, avec ses ancêtres tout autour : la roue reste entière et les noms sont toujours écrits. Dézoomer redescend d'une
-  génération. « Vous êtes ici » montre le chemin depuis Carole ou Olivier et un repère de toute la famille. Toucher une
-  personne ouvre sa fiche ; toucher la bordure ou chercher un nom ouvre la bonne roue. Bouton « Frères et sœurs ».
+- **Roue** : Carole et Olivier au centre, tous leurs ancêtres autour, sur une image fixe qui se lit comme une carte : on **zoome**
+  (molette, deux doigts, double toucher ou boutons + et −) et on la **déplace** en la faisant glisser ; rien n'y change de place.
+  Au-dessus de chaque personne, son père (trait bleu) et sa mère (trait rose). Les noms sont dessinés dans leur case et grandissent
+  avec le zoom ; la case se complète ensuite (« mère de Gérard », dates, photo). Une petite carte montre, par un cadre rouge,
+  l'endroit affiché : on peut y toucher un endroit pour y aller ; « Vous êtes ici » dit de quel côté de la famille on se trouve, et
+  « Voir toute la roue » ramène au départ. Toucher une personne, ou chercher un nom, l'amène à l'écran, ouvre sa fiche et trace son
+  fil jusqu'à Carole ou Olivier ; « Voir ses ancêtres » la cadre avec ses ancêtres. Bouton « Frères et sœurs ».
 - **Branches** : les mêmes ancêtres en cartes, une génération par colonne ; au bout de chaque ligne, un bouton dit combien
   d'ancêtres on connaît encore et y mène.
 - **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
@@ -29,7 +30,7 @@ Quatre onglets : **Arbre** (Roue, Branches, Dessin, Portraits, Lignées, Constel
 - **Souvenirs** : sur chaque fiche, écrire un souvenir, enregistrer sa voix ou importer un document (photo d'un papier, PDF,
   Word). Visible après validation sur `/photos/valider`.
 - **Implexes** : sur la roue, la fiche d'une personne présente plusieurs fois (ancêtre commun à plusieurs
-  branches) a un bouton « Voir l'autre occurrence » qui ouvre la roue où se trouve son autre case.
+  branches) a un bouton « Voir l'autre occurrence » qui amène à son autre case.
 - **Icône** : une miniature de la roue sert d'icône dans les favoris, raccourcis et sur l'écran
   d'accueil (`app/icon.png`, `app/apple-icon.png`, dessinées par `scripts/icone.py`).
 - **Signalements** : chaque fiche permet de proposer une correction (table `corrections` dans Supabase).
@@ -58,6 +59,8 @@ La photo apparaît sur le site au plus tard 10 minutes après.
 ## Archives et faits
 Chaque fiche peut avoir une section « Archives et faits » (colonne `archives` de la table `persons`) :
 fonctions, titres, faits, œuvres, documents et points à vérifier, chacun avec sa source.
+Tout est dans une seule liste, du plus ancien au plus récent (champ `d`, date de tri), avec l'année à gauche ; sans date, à la fin.
+En haut de la fiche, une ligne courte entre parenthèses donne le métier et les mandats (champ `job`).
 Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).
 
 Images d'archives et indice de confiance (plan `docs/PLAN-ARCHIVES.md`) : un élément peut porter

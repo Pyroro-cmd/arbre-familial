@@ -7,14 +7,10 @@ import Fil from './Fil';
 import Souvenirs from './Souvenirs';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
-const ARC_KINDS = [
-  ['fonction', 'Fonctions et mandats'],
-  ['titre', 'Titres et distinctions'],
-  ['fait', 'Faits'],
-  ['oeuvre', 'Œuvres'],
-  ['document', 'Documents et archives'],
-  ['verifier', 'À vérifier'],
-];
+// « Archives et faits » : une seule liste, du plus ancien au plus récent (demande de Nils, 23 décembre 2026). `d` est la date
+// de tri (AAAA, AAAA-MM ou AAAA-MM-JJ) ; sans date, à la fin. `pos` garde la place dans la base : « Retirer » s'en sert.
+const enOrdre = (arc) => (arc || []).map((a, pos) => ({ a, pos, d: a.d || '' })).sort((x, y) => (!x.d - !y.d) || (x.d < y.d ? -1 : x.d > y.d ? 1 : x.pos - y.pos));
+const minuscule = (t) => (/^\p{Lu}[\p{Ll}'’]/u.test(t) ? t[0].toLowerCase() + t.slice(1) : t).replace(/« /g, '«\u00A0').replace(/ »/g, '\u00A0»');
 
 function Chips({ list, P, onOpen }) {
   if (!list || !list.length) return null;
@@ -79,7 +75,7 @@ function RetirerImage({ imageId, onDone }) {
 // Indice de confiance d'un élément ajouté automatiquement (0 à 100).
 function Confiance({ conf }) {
   const [cls, label] = conf >= 80 ? ['sur', 'sûr'] : conf >= 50 ? ['probable', 'probable'] : ['averifier', 'à vérifier'];
-  return <span className={'conf conf-' + cls} title={`Indice de confiance : ${conf} sur 100`}>{label}</span>;
+  return <span className={'conf conf-' + cls} title={conf ? `Indice de confiance : ${conf} sur 100` : 'Information à vérifier'}>{label}</span>;
 }
 
 // « Ce n'est pas la bonne personne » : retire l'élément (code de l'administrateur).
@@ -170,6 +166,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         <div>
           <h2>{p.n}</h2>
           {years(p) && <p className="dates">{years(p, true)}</p>}
+          {p.job && <p className="metier-mandat" title="Métier et mandats, dans l'ordre du temps">({minuscule(p.job)})</p>}
           {rel && rel.text && <p className="rel">{rel.text}</p>}
         </div>
       </div>
@@ -178,7 +175,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {br && br !== BRANCHES.c && br !== BRANCHES.o && <span className="tag" style={{ '--b': br.c }}>Côté {br.qui.replace(/,.*/, '')}</span>}
         {!inWheel && <span className="tag mute">Pas sur la roue</span>}
       </div>
-      {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>tout autour, sur la roue</small></button>}
+      {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>sur la roue</small></button>}
 
       {gal.length > 0 && (
         <section className="galerie" aria-label="Images">
@@ -201,7 +198,6 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       <dl className="facts">
         <Row label="Naissance">{capital(enClair(p.b))}</Row>
         <Row label="Décès">{capital(enClair(p.d))}</Row>
-        <Row label="Métier">{capital(p.job)}</Row>
         <Row label="Mariage">{p.sp}</Row>
         {ctx && (ctx.head || ctx.flandre) && (
           <Row label={`En ${by}`}>{epoque(ctx, !br || br.cote === 'c')}</Row>
@@ -245,37 +241,29 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           {p.arc.some((a) => a.conf != null) && (
             <p className="arc-aide">L'étiquette dit si le document parle bien de cette personne :<Confiance conf={90} />,<Confiance conf={60} /> ou<Confiance conf={20} />.</p>
           )}
-          {ARC_KINDS.map(([k, label]) => {
-            const items = p.arc.filter((a) => a.k === k);
-            if (!items.length) return null;
-            return (
-              <div key={k} className={'arc arc-' + k}>
-                <h4>{label}</h4>
-                <ul>
-                  {items.map((a) => {
-                    const pos = p.arc.indexOf(a);
-                    if (gone.includes(pos)) return null;
-                    const img = docUrl(a.img);
-                    return (
-                      <li key={pos}>
-                        {img && (
-                          <a className="arc-img" href={img} target="_blank" rel="noreferrer">
-                            <img src={img} alt={a.t} loading="lazy" />
-                          </a>
-                        )}
-                        {a.t}{' '}
-                        {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : <small>{a.s}</small>}
-                        {a.conf != null && <Confiance conf={a.conf} />}
-                        {admin && (a.img || a.conf != null) && (
-                          <Retirer id={id} pos={pos} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            );
-          })}
+          <ol className="fil-temps">
+            {enOrdre(p.arc).filter((x) => !gone.includes(x.pos)).map(({ a, pos, d }, i, l) => {
+              const img = docUrl(a.img), an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
+              return (
+                <li key={pos} className={a.k === 'verifier' ? 'arc-verifier' : undefined}>
+                  <time dateTime={d || undefined}>{an === avant ? '' : an ? +an : 'Sans date'}</time>
+                  <div>
+                    {img && (
+                      <a className="arc-img" href={img} target="_blank" rel="noreferrer">
+                        <img src={img} alt={a.t} loading="lazy" />
+                      </a>
+                    )}
+                    {a.t}{' '}
+                    {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : a.s ? <small>{a.s}</small> : null}
+                    {(a.conf != null || a.k === 'verifier') && <Confiance conf={a.k === 'verifier' ? 0 : a.conf} />}
+                    {admin && (a.img || a.conf != null) && (
+                      <Retirer id={id} pos={pos} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
           {!admin ? <button className="linkbtn retirer" onClick={() => setAdmin(true)}>Un élément ne concerne pas cette personne ?</button> : (
             <p className="arc-aide">
               <button className="linkbtn" onClick={() => setForm(true)}>Signalez-le ici</button>, nous le corrigerons. Avec le code de l'administrateur, un lien

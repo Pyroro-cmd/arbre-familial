@@ -5,9 +5,8 @@
 import { useMemo } from 'react';
 import { years, auDessus } from '@/lib/model';
 import { shortName, firstName } from '@/lib/names';
-import { parentsDe } from '@/lib/roue';
+import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
-import { deQui } from './Roue';
 
 export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRetour }) {
   const P = model.P;

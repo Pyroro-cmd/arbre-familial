@@ -1,37 +1,36 @@
 'use client';
-// La roue : une personne (ou Carole et Olivier) au centre, ses ancêtres autour. Géométrie dans lib/roue.js.
+// La roue : Carole et Olivier au centre, tous leurs ancêtres autour. Géométrie dans lib/roue.js.
 //
-// Zoomer change de roue : la personne visée glisse au centre et ses ancêtres prennent toute la place ; dézoomer
-// redescend d'une génération. La transition suit le doigt ou la molette (S.tr.t va de 0, la roue du dessous, à 1, la
-// roue du dessus) et les noms restent écrits du début à la fin. La roue tient donc toujours entière à l'écran.
+// C'est une image fixe, comme une carte (Roman, 23 décembre 2026) : on zoome vers le pointeur ou entre les deux doigts, on
+// la déplace en la faisant glisser, et rien n'y change jamais de place. Dézoomer à fond ramène toujours à la même vue.
+// Les noms sont dessinés dans leur case dès qu'ils font quelques pixels et grandissent avec le zoom jusqu'à leur
+// taille normale ; après, la case se complète (« mère de Gérard », dates, photo).
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
-import { wedgeColor, THREAD, BRANCHES } from '@/lib/colors';
+import { wedgeColor, THREAD } from '@/lib/colors';
 import { shortName, firstName } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
-import { TAU, parentsDe } from '@/lib/roue';
+import { TAU, deQui } from '@/lib/roue';
 import { portraitDe } from '@/lib/photos';
-import { years, relation, auDessus } from '@/lib/model';
+import { years, relation } from '@/lib/model';
 
-// Parenté : bleu = père, rose = mère, partout (bord des cases, mots, fil).
+// Parenté : bleu = père, rose = mère, partout (bord des cases, traits, mots, fil).
 export const PERE = '#2F6DB5', MERE = '#C2417C';
 const ROLE = { pere: { c: PERE, ink: '#123A6B', mot: 'père', vide: 'père inconnu' }, mere: { c: MERE, ink: '#7D1D4B', mot: 'mère', vide: 'mère inconnue' } };
-const ENCRE = '#141B2B', NOIR = '#3E4A62';
+const ENCRE = '#141B2B', NOIR = '#4A5670';
 const FADE = 0.3; // une personne est choisie : ce qui n'est ni son fil ni ses ancêtres s'efface
-const DBL = 350; // deux touchers en moins de 350 ms : aller chez cette personne
-const LO = Math.PI / 2, HI = LO + TAU; // tous les angles de la roue sont dans cet intervalle
+const DBL = 320; // deux touchers en moins de 320 ms : se rapprocher
+const LISIBLE = 9; // taille des noms, en pixels, à partir de laquelle on les lit sans effort
+const TRAIT = 1.9, MICRO = 4; // au-dessous de MICRO pixels, un nom est figuré par un trait ; au-dessous de TRAIT, rien
 const GP = { cpp: 'vanhille', cpm: 'leman', cmp: 'vanhille', cmm: 'lepoutre', opp: 'certain', opm: 'rabourdin', omp: 'pennehouat', omm: 'auffret' };
 const lerp = (a, b, t) => a + (b - a) * t;
-const borne = (x) => Math.max(0, Math.min(1, x));
 const doux = (t) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
 const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm » (l'ancêtre dont il est le frère)
-export const deQui = (n) => (/^[aeiouyéèêàâîôûAEIOUYÉÈ]/.test(n) ? "d'" : 'de ') + n;
 
-const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMode, photos = true, selected, onSelect, onRoot, fontFamily, inset, finesse = 0 }, ref) {
+const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, fontFamily, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
-  const st = useRef({ w: 800, h: 600, dpr: 1, x: 0, y: 0, dirty: true, tr: null, pulse: null, visee: null, phare: 0 });
+  const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true });
   const [hover, setHover] = useState(null);
-  const [mot, setMot] = useState('');
   const P = model.P;
 
   // ---- textes ----
@@ -52,105 +51,107 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
     };
   }, [fontFamily]);
 
-  // Versions du texte d'une case, de la plus complète (rang 0) à la plus courte. Un ancêtre dit toujours s'il est
-  // le père ou la mère ; de qui, c'est l'étiquette juste au-dessous qui le dit.
+  // Versions du texte d'une case, de la plus complète (rang 0) à la plus courte. On dit toujours de qui la personne est
+  // le père ou la mère : par son prénom près du centre, par son nom entier plus loin, où les prénoms se répètent.
+  const NOM = 3; // rang du nom entier seul
   const versions = (it) => {
     const out = [];
     const put = (nom, subs, rang) => nameCuts(nom, (t) => widthOf(t, true)).forEach((nm) => {
       const ls = [...nm.map((t) => [t, 1]), ...subs.filter(Boolean)];
       out.push({ ls, rang, bw: Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB))), bh: nm.length * LH_NAME + (ls.length - nm.length) * LH_SUB });
     });
-    if (it.kind === 4) {
-      const n = it.sibs.length, f = it.sibs.filter((x) => P[x].sx === 'F').length, t = n === f ? `${n} sœur${n > 1 ? 's' : ''}` : !f ? `${n} frère${n > 1 ? 's' : ''}` : `${n} frères et sœurs`;
-      for (const [x, rang] of [[t, 0], ...(n === f || !f ? [] : [[`${n} frères, sœurs`, 1]])]) nameCuts(x, (y) => widthOf(y, false) * (SUB / NAME)).forEach((nm) => out.push({ ls: nm.map((y) => [y, 0]), rang, bw: Math.max(...nm.map((y) => widthOf(y, false))) * SUB, bh: nm.length * LH_SUB }));
-      return out;
-    }
-    const f = firstName(it.p.n), dates = years(it.p) && [years(it.p), 0];
-    if (it.kind === 1) { put(f, [dates], 0); put(f, [], 2); put(f.split(' ')[0].split('-')[0], [], 4); return out; }
-    const nom = shortName(P, it.id), R = ROLE[it.role], mot = [R.mot, 0, R.ink];
-    put(nom, [mot, dates], 0);
-    put(nom, [mot], 1);
-    put(nom, [], 2);
-    put(`${f.split('-')[0]} ${nom.slice(f.length).trim()}`, [], 3);
-    put(f, [], 4);
+    const f = firstName(it.p.n), dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
+    if (it.kind === 1) { if (it.g > 1) put(shortName(P, it.id), [dates], 0); put(f, [dates], 1); put(f, [], NOM); put(simple, [], 5); return out; }
+    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(firstName(P[e].n))}`, 0, R.ink];
+    const long = e && it.g > 3 ? [`${R.mot} ${deQui(shortName(P, e))}`, 0, R.ink] : court;
+    if (it.kind === 2) put(nom, [['suite ailleurs dans la roue', 0]], 0);
+    put(nom, [long, dates], 0);
+    put(nom, [long], 1);
+    if (long !== court) put(nom, [court], 2);
+    put(nom, [], NOM);
+    put(`${simple} ${nom.slice(f.length).trim()}`, [], 4);
+    put(f, [], 5);
     return out;
   };
 
-  // Une géométrie prête à dessiner : couleurs, photos, textes. Gardée tant que rien ne change.
-  const garde = useMemo(() => new WeakMap(), [colorMode, photos, widthOf, model]); // eslint-disable-line
-  const habiller = (g, abs) => {
-    if (garde.has(g)) return garde.get(g);
-    const items = g.cases.map((c) => {
-      const p = c.id ? P[c.id] : null;
-      const long = abs == null ? null : abs + socle(c.key);
-      const br = long == null ? model.branchOf[g.root] || 'c' : GP[long.slice(0, 3)] || (long[0] === 'o' ? 'o' : 'c');
-      const col = c.kind === 3 ? { fill: '#DDE3EB', ink: '#5B677C' } : wedgeColor(colorMode, { kind: c.kind === 1 || c.kind === 4 ? 1 : 0, ring: long == null ? c.g + 2 : long.length - 1, br }, p, id0(c.id));
-      return { ...c, p, mid: (c.a0 + c.a1) / 2, fill: c.kind === 2 ? '#D3DAE4' : col.fill, ink: col.ink, photo: photos && p && c.lu && c.kind !== 4 ? portraitDe(p) : null };
-    });
-    // même façon d'écrire sur tout un cercle : sens du texte, photo, contenu
+  const ligneeDe = (id) => (model.lineage && id ? model.lineage.of(id) : null);
+  // Cases prêtes à dessiner, et groupes : les cases d'un même cercle (ancêtres d'un côté, frères et sœurs de l'autre)
+  // s'écrivent toutes de la même façon.
+  const H = useMemo(() => {
     const groupes = new Map();
-    for (const it of items) if (it.lu && it.g + it.kind > 0) { const k = it.g + '|' + (it.kind === 1 ? 1 : it.kind === 4 ? 4 : 0); if (!groupes.has(k)) groupes.set(k, []); groupes.get(k).push(it); }
-    for (const l of groupes.values()) {
-      const vrais = l.filter((it) => it.id);
-      const r0 = l[0].r0 + (l[0].kind === 1 || l[0].kind === 4 ? PAD : EDGE), r1 = l[0].r1 - PAD;
-      const demi = (it) => Math.min((it.a1 - it.a0) / 2, Math.PI * 0.46);
-      const vs = new Map(vrais.map((it) => [it, versions(it)]));
-      const tient = (it, m, v, d) => { const c = caser(m, r0, demi(it), v.bw, v.bh, d); return c.r1 <= r1 + 0.5 ? c : null; };
-      let best = null;
-      const ds = photos && !l[0].kind ? [46, 40, 34, 30, 26, 22].filter((d) => d <= r1 - r0) : [];
-      for (const mode of ['cote', 'dessous', 'bout']) for (const d of [...ds, 0]) {
-        if (mode === 'dessous' && !d) continue;
-        const rk = vrais.map((it) => { const v = vs.get(it).find((x) => tient(it, mode, x, d)); return v ? v.rang : 9; }).sort((a, b) => a - b);
-        const r = rk[Math.min(rk.length - 1, Math.floor(rk.length * 0.88))];
-        if (r > 4 && !l[0].kind) continue;
-        const note = (d ? 9 + d / 12 : 0) + (r > 2 ? -30 : r > 1 ? -8 : 0) + // le nom entier passe avant la photo
-           (6 - r) * 3 + (mode === 'bout' ? 0 : 1.5);
-        if (!best || note > best.note) best = { mode, d, rang: Math.min(r, 2), note };
+    const items = geo.cases.map((c) => {
+      const p = c.id ? P[c.id] : null, long = cle == null ? null : cle + socle(c.key);
+      const br = long == null ? model.branchOf[geo.root] || 'c' : GP[long.slice(0, 3)] || (long[0] === 'o' ? 'o' : 'c');
+      const col = c.kind === 3 ? { fill: '#DDE3EB', ink: '#5B677C' } : wedgeColor(colorMode, { kind: c.kind === 1 ? 1 : 0, ring: long == null ? c.g + 2 : long.length - 1, br }, p, ligneeDe(c.id));
+      const it = { ...c, p, fill: c.kind === 2 ? '#E9EDF2' : col.fill, ink: col.ink, photo: photos && p && !c.kind ? portraitDe(p) : null, demi: Math.min((c.a1 - c.a0) / 2, Math.PI * 0.46), rm: (c.r0 + c.r1) / 2 };
+      if (c.g + c.kind > 0) {
+        const k = c.g + '|' + (c.kind === 1 ? 1 : 0);
+        if (!groupes.has(k)) groupes.set(k, { l: [], g: c.g, frere: c.kind === 1, r0: c.r0, r1: c.r1, paliers: new Map() });
+        it.gr = groupes.get(k);
+        it.gr.l.push(it);
       }
-      for (const it of l) {
-        if (!it.id) {
-          const t = ROLE[it.role].vide, bw = widthOf(t, false) * SUB;
-          const m = caser('cote', r0, demi(it), bw, LH_SUB, 0).r1 <= r1 ? 'cote' : 'bout', c = caser(m, r0, demi(it), bw, LH_SUB, 0);
-          if (c.r1 <= r1 + 0.5) it.lay = poser(it, { ls: [[t, 0]], bw }, m, c.rt + (r1 - c.r1) / 2, 0, 0);
-          continue;
-        }
-        if (!best) continue;
-        for (const d of best.d ? [best.d, 0] : [0]) {
-          const v = vs.get(it).find((x) => x.rang >= best.rang && tient(it, best.mode, x, d));
-          if (!v) continue;
-          const c = tient(it, best.mode, v, d), plus = (r1 - c.r1) / 2;
-          it.lay = poser(it, v, best.mode, c.rt + plus, d ? c.rd + (best.mode === 'dessous' ? plus * 0.7 : plus) : 0, d);
-          break;
-        }
-      }
+      return it;
+    });
+    const parCle = new Map(items.map((x) => [x.key, x]));
+    for (const it of items) { // familles : l'enfant et ses deux parents
+      if (it.kind === 1 || it.kind === 3) continue;
+      const b = it.key, pere = parCle.get(b + 'p'), mere = parCle.get(b + 'm');
+      if ((pere && pere.id) || (mere && mere.id)) it.parents = [pere && pere.id ? pere : null, mere && mere.id ? mere : null];
     }
-    // étiquettes entre un enfant et ses parents ; « parents de Gérard » si toutes tiennent sur le cercle, sinon « ses parents »
-    const place = (b) => (b.a1 - b.a0) * ((b.r0 + b.r1) / 2) - 10;
-    const long = (t) => [...t].reduce((a, c) => a + widthOf(c, true) * SUB, 0);
-    const bandes = g.bandes.map((b) => ({ ...b, mid: (b.a0 + b.a1) / 2 }));
-    for (const n of new Set(bandes.map((b) => b.g))) {
-      const l = bandes.filter((b) => b.g === n);
-      const plein = (b) => `parents ${deQui(firstName(P[b.id].n))}`;
-      const tous = l.every((b) => b.fin || long(plein(b)) <= place(b));
-      for (const b of l) b.texte = b.fin ? ['parents inconnus', 'inconnus'].find((t) => long(t) <= place(b)) : tous ? plein(b) : ['ses parents', 'parents'].find((t) => long(t) <= place(b));
-    }
-    const h = { geo: g, items, bandes, fines: items.filter((x) => !x.lu), ecrits: items.filter((x) => x.lu), parCle: new Map(items.map((x) => [x.key, x])) };
-    garde.set(g, h);
-    return h;
-  };
-  const id0 = (id) => (model.lineage && id ? model.lineage.of(id) : null);
-  // sens du texte : jamais à l'envers
-  function poser(it, v, mode, rc, rd, d) {
-    const bout = mode === 'bout', m = it.mid;
-    return { v, mode, rc, rd, d, rot: bout ? (Math.cos(m) < -0.0001 ? m + Math.PI : m) : Math.sin(m) > 0.0001 ? m - Math.PI / 2 : m + Math.PI / 2 };
-  }
+    const autour = Math.max(0, ...items.filter((x) => x.g === 0 && x.kind === 1).map((x) => x.r1));
+    return { items, parCle, autour, groupes: [...groupes.values()], familles: items.filter((x) => x.parents) };
+  }, [geo, cle, colorMode, photos, model, widthOf]); // eslint-disable-line
 
-  const H = useMemo(() => habiller(geo, cle), [geo, cle, garde]); // eslint-disable-line
-  const selIt = useMemo(() => {
-    if (!selected) return null;
-    const { id, key } = selected;
-    return (key != null && H.parCle.get(key)) || H.ecrits.find((x) => x.id === id) || H.items.find((x) => x.id === id) || null;
-  }, [H, selected]);
+  const vs = (it) => it.vs || (it.vs = it.id ? versions(it) : [{ ls: [[ROLE[it.role].vide, 0]], rang: NOM, bw: widthOf(ROLE[it.role].vide, false) * SUB, bh: LH_SUB }]);
+  // place d'un texte (et d'une photo de diamètre d) dans une case, à l'échelle s ; null s'il ne tient pas
+  const tient = (it, s, mode, v, d) => { const c = caser(mode, it.r0 * s + (it.kind === 1 ? PAD : EDGE), it.demi, v.bw, v.bh, d); return c.r1 <= it.r1 * s - PAD + 0.5 ? c : null; };
+  // façon d'écrire d'un groupe à l'échelle s : sens du texte, photo, contenu ; null si les noms ne tiennent pas encore
+  const facon = (gr, s) => {
+    if (gr.r1 * s - gr.r0 * s < LH_NAME) return null;
+    const vrais = gr.vrais || (gr.vrais = (() => { const l = gr.l.filter((x) => x.id && x.kind !== 2); return l.length > 40 ? l.filter((_, i) => i % Math.ceil(l.length / 40) === 0) : l.length ? l : gr.l; })());
+    const ds = photos && !gr.frere ? [46, 38, 30, 24].filter((d) => d <= (gr.r1 - gr.r0) * s - EDGE - PAD) : [];
+    let best = null;
+    for (const mode of ['cote', 'dessous', 'bout']) for (const d of [...ds, 0]) {
+      if (mode === 'dessous' && !d) continue;
+      const rk = vrais.map((it) => { const v = vs(it).find((x) => tient(it, s, mode, x, d)); return v ? v.rang : 9; }).sort((a, b) => a - b);
+      const r = rk[Math.min(rk.length - 1, Math.floor(rk.length * 0.86))];
+      if (r > NOM) continue; // le nom entier d'abord
+      const note = (d ? 5 + d / 12 : 0) + (NOM - r) * 4 + (mode === 'bout' ? 0 : 1.5);
+      if (!best || note > best.note) best = { mode, d, rang: r, note };
+    }
+    return best;
+  };
+  // échelle à partir de laquelle les noms d'un groupe tiennent à leur taille normale
+  const seuil = (gr) => {
+    if (gr.seuil) return gr.seuil;
+    let s = 0.6;
+    while (s < 200 && !facon(gr, s)) s *= 1.06;
+    return (gr.seuil = s);
+  };
+  const poser = (it, s, f, secours) => {
+    for (const d of f.d ? [f.d, 0] : [0]) for (const v of vs(it)) {
+      if (v.rang < f.rang) continue;
+      const c = tient(it, s, f.mode, v, d);
+      if (!c) continue;
+      const plus = (it.r1 * s - PAD - c.r1) / 2, bout = f.mode === 'bout', m = it.mid;
+      return { v, mode: f.mode, rc: c.rt + plus, d, rd: d ? c.rd + (f.mode === 'dessous' ? plus * 0.7 : plus) : 0, rot: bout ? (Math.cos(m) < -0.0001 ? m + Math.PI : m) : Math.sin(m) > 0.0001 ? m - Math.PI / 2 : m + Math.PI / 2 };
+    }
+    // case plus étroite que ses voisines : le texte le plus court, dans le sens où il tient
+    if (!secours) for (const mode of ['bout', 'cote']) { const p = poser(it, s, { mode, d: 0, rang: 0 }, true); if (p) return p; }
+    return null;
+  };
+  // texte d'une case à l'échelle s : { l, k } ; k < 1 = le même texte dessiné plus petit, dans une case encore trop petite
+  const texte = (it, s) => {
+    const gr = it.gr, s1 = seuil(gr), petit = s < s1;
+    const cran = petit ? 'p' : Math.floor(Math.log(s / s1) / 0.08), sc = petit ? s1 : s1 * Math.exp(cran * 0.08);
+    let pal = gr.paliers.get(cran);
+    if (!pal) { pal = { f: facon(gr, sc), lays: new Map() }; gr.paliers.set(cran, pal); if (gr.paliers.size > 14) gr.paliers.delete([...gr.paliers.keys()].find((x) => x !== 'p' && x !== cran)); }
+    if (!pal.f) return null;
+    if (!pal.lays.has(it)) pal.lays.set(it, poser(it, sc, pal.f));
+    const l = pal.lays.get(it);
+    return l && { l, k: petit ? s / s1 : 1, z: petit ? s / s1 : s / sc };
+  };
+  const taille = (it, s) => (it.gr ? NAME * Math.min(1, s / seuil(it.gr)) : NAME); // taille du nom à l'écran
 
   // photos déjà chargées ; quand une photo arrive, la roue se redessine
   const imgs = useRef(new Map());
@@ -168,13 +169,14 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
     return im.complete && im.naturalWidth ? im : null;
   };
 
+  const selIt = useMemo(() => {
+    if (!selected) return null;
+    const { id, key } = selected;
+    const k = key != null && H.parCle.get(key);
+    return (k && k.id === id && k) || H.items.find((x) => x.id === id && x.kind !== 2) || H.items.find((x) => x.id === id) || null;
+  }, [H, selected]);
+
   // ---- dessin ----
-  const secteur = (ctx, a0, a1, r0, r1) => {
-    if (r0 < 0.5) { if (a1 - a0 < TAU - 0.01) ctx.moveTo(0, 0); } else ctx.moveTo(Math.cos(a0) * r1, Math.sin(a0) * r1);
-    ctx.arc(0, 0, r1, a0, a1);
-    if (r0 >= 0.5) ctx.arc(0, 0, r0, a1, a0, true);
-    ctx.closePath();
-  };
   const ecrire = (ctx, ls, x, y0, ink) => {
     let y = y0 - ls.reduce((h, [, b]) => h + (b ? LH_NAME : LH_SUB), 0) / 2;
     ctx.textAlign = 'center';
@@ -217,54 +219,8 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
     if (im) { ctx.beginPath(); ctx.arc(0, 0, rad, 0, TAU); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 2; ctx.stroke(); }
     ctx.restore();
   };
-  // texte d'une case, à sa place dans la case telle qu'elle est maintenant (q : position courante, src : sa vraie place)
-  const etiquette = (ctx, src, q, al) => {
-    const l = src.lay;
-    if (!l || al <= 0.02) return;
-    const mid = (q.a0 + q.a1) / 2, k = (q.r1 - q.r0) / (src.r1 - src.r0);
-    const rc = q.r0 + (l.rc - src.r0) * k, rot = l.rot + mid - src.mid;
-    ctx.globalAlpha = al;
-    if (l.d) {
-      const rd = q.r0 + (l.rd - src.r0) * k, o = l.mode === 'cote' ? -(l.v.bw + 4) / 2 : 0;
-      disque(ctx, Math.cos(mid) * rd + Math.cos(rot) * o, Math.sin(mid) * rd + Math.sin(rot) * o, l.d / 2, src.photo, src.ink);
-    }
-    ctx.save();
-    ctx.translate(Math.cos(mid) * rc, Math.sin(mid) * rc);
-    ctx.rotate(rot);
-    ecrire(ctx, l.v.ls, l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0, 0, src.ink);
-    ctx.restore();
-  };
-  // étiquette « parents de Gérard », écrite le long du cercle
-  const bande = (ctx, b, al) => {
-    if (al <= 0.02) return;
-    ctx.globalAlpha = al * (b.fin ? 0.55 : 1);
-    ctx.beginPath();
-    secteur(ctx, b.a0, b.a1, b.r0, b.r1);
-    ctx.fillStyle = '#FFFFFF';
-    ctx.fill();
-    if (!b.texte) return;
-    ctx.globalAlpha = al;
-    ctx.font = `600 ${SUB}px ${fontFamily}`;
-    ctx.fillStyle = b.fin ? '#66728A' : NOIR;
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    const r = (b.r0 + b.r1) / 2, bas = Math.sin(b.mid) > 0.05, s = bas ? -1 : 1; // en bas, le texte se lit dans l'autre sens
-    const cs = [...b.texte], ws = cs.map((c) => widthOf(c, true) * SUB);
-    let a = b.mid - (s * ws.reduce((x, y) => x + y, 0)) / 2 / r;
-    cs.forEach((c, i) => {
-      const m = a + (s * ws[i]) / 2 / r;
-      ctx.save();
-      ctx.translate(Math.cos(m) * r, Math.sin(m) * r);
-      ctx.rotate(m + (s * Math.PI) / 2);
-      ctx.fillText(c, 0, 0.5);
-      ctx.restore();
-      a += (s * ws[i]) / r;
-    });
-  };
-  const centre = (ctx, h, al) => {
-    if (al <= 0.02) return;
-    ctx.globalAlpha = al;
-    const { root, c0 } = h.geo;
+  const centre = (ctx, c0) => {
+    const { root } = geo;
     if (!root) {
       ecrire(ctx, [['Carole', 1]], -c0 * 0.49, 0, ENCRE);
       ecrire(ctx, [['Olivier', 1]], c0 * 0.49, 0, ENCRE);
@@ -280,207 +236,269 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
       ecrire(ctx, ls.map((t) => [t, 1]), 0, c0 * 0.02 + 4 + (ls.length * LH_NAME) / 2, ENCRE);
     } else ecrire(ctx, [...ls.map((t) => [t, 1]), ...(ls.length < 3 && years(P[root]) ? [[years(P[root]), 0]] : [])], 0, 0, ENCRE);
   };
-  // cases : q = { it, a0, a1, r0, r1, al, fin } ; les fines sont remplies couleur par couleur, sans trait
-  const cases = (ctx, l) => {
-    const par = new Map();
-    for (const q of l) {
-      if (!q.fin || q.al <= 0.02) continue;
-      const k = q.it.fill + '|' + Math.round(q.al * 12);
-      if (!par.has(k)) par.set(k, []);
-      par.get(k).push(q);
+  // contour d'une case, à l'échelle s ; une case étroite est tracée avec des droites
+  const tracer = (ctx, it, s) => {
+    const r0 = it.r0 * s, r1 = it.r1 * s, large = (it.a1 - it.a0) * r1;
+    if (large < 40 || large * large < r1 * 1.2) {
+      const c0 = Math.cos(it.a0), s0 = Math.sin(it.a0), c1 = Math.cos(it.a1), s1 = Math.sin(it.a1);
+      ctx.moveTo(c0 * r1, s0 * r1); ctx.lineTo(c1 * r1, s1 * r1); ctx.lineTo(c1 * r0, s1 * r0); ctx.lineTo(c0 * r0, s0 * r0);
+    } else {
+      if (r0 > 0.5) ctx.moveTo(Math.cos(it.a0) * r1, Math.sin(it.a0) * r1); else if (it.a1 - it.a0 < TAU - 0.01) ctx.moveTo(0, 0);
+      ctx.arc(0, 0, r1, it.a0, it.a1);
+      if (r0 > 0.5) ctx.arc(0, 0, r0, it.a1, it.a0, true);
     }
-    for (const [k, qs] of par) {
-      ctx.globalAlpha = +k.split('|')[1] / 12;
-      ctx.fillStyle = k.split('|')[0];
-      ctx.beginPath();
-      for (const q of qs) { const e = Math.min(0.45 / q.r1, (q.a1 - q.a0) * 0.12); secteur(ctx, q.a0 + e, q.a1 - e, q.r0, q.r1); }
-      ctx.fill();
-    }
-    for (const q of l) {
-      if (q.fin || q.al <= 0.02 || q.a1 - q.a0 < 1e-4) continue;
-      ctx.globalAlpha = q.al * (q.it.kind === 3 ? 0.6 : 1);
-      ctx.beginPath();
-      secteur(ctx, q.a0, q.a1, q.r0, q.r1);
-      ctx.fillStyle = q.it.fill;
-      ctx.fill();
-      if (q.it.g || q.it.kind) { ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.min(1.2, (q.r1 - q.r0) * 0.12, (q.a1 - q.a0) * q.r1 * 0.12); ctx.stroke(); }
-      if (q.it.role && q.r0 > 20) {
-        // bord du côté du centre : bleu pour un père, rose pour une mère
-        const e = Math.min(4, (q.r1 - q.r0) * 0.25);
-        ctx.beginPath();
-        ctx.arc(0, 0, q.r0 + e / 2, q.a0 + 0.5 / q.r0, q.a1 - 0.5 / q.r0);
-        ctx.strokeStyle = q.it.id ? ROLE[q.it.role].c : '#B4BFCD';
-        ctx.lineWidth = e;
-        ctx.stroke();
-      }
-    }
+    ctx.closePath();
   };
-  const contour = (ctx, q, c, large) => {
-    ctx.globalAlpha = 1;
-    ctx.beginPath();
-    secteur(ctx, q.a0, q.a1, q.r0, q.r1);
-    ctx.strokeStyle = c;
-    ctx.lineWidth = large;
-    ctx.stroke();
+  // Traits d'une famille : de l'enfant vers son père (bleu) et vers sa mère (rose), en équerre dans l'espace entre les deux cercles.
+  const famille = (ctx, it, s, gros) => {
+    // les frères et sœurs de Carole et d'Olivier forment un cercle autour d'eux : ils partagent les mêmes parents, le trait part de ce cercle
+    const r0 = (it.g === 0 ? H.autour || it.r1 : it.r1) * s, r1 = (it.parents[0] || it.parents[1]).r0 * s, m = lerp(r0, r1, 0.5), a = it.mid;
+    const pt = (t, r) => [Math.cos(t) * r, Math.sin(t) * r];
+    it.parents.forEach((p, i) => {
+      if (!p) return;
+      ctx.beginPath();
+      ctx.moveTo(...pt(a, r0));
+      ctx.lineTo(...pt(a, m));
+      if (Math.abs(p.mid - a) * m > 0.4) ctx.arc(0, 0, m, a, p.mid, p.mid < a);
+      ctx.lineTo(...pt(p.mid, r1));
+      ctx.strokeStyle = i ? MERE : PERE;
+      ctx.lineWidth = gros;
+      ctx.stroke();
+    });
+    if (it.parents[0] && it.parents[1]) { ctx.beginPath(); ctx.moveTo(...pt(a, r0)); ctx.lineTo(...pt(a, m)); ctx.strokeStyle = NOIR; ctx.lineWidth = gros; ctx.stroke(); }
   };
 
   const draw = () => {
     const c = canvasRef.current;
     if (!c) return;
-    const ctx = c.getContext('2d'), S = st.current;
+    const ctx = c.getContext('2d'), S = st.current, { s, w: W, h: Ht, dpr } = S;
+    const ox = W / 2 + S.x, oy = Ht / 2 + S.y;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1;
     ctx.clearRect(0, 0, c.width, c.height);
-    ctx.setTransform(S.dpr, 0, 0, S.dpr, S.dpr * (S.w / 2 + S.x), S.dpr * (S.h / 2 + S.y));
-    if (S.tr) { glisse(ctx, S.tr); ctx.globalAlpha = 1; return; }
-    // une personne est choisie : son fil (vers le centre) et ses ancêtres restent en couleur
-    const sel = selIt, sk = sel && socle(sel.key);
-    const garder = (key, it) => !sel || it === sel || key.startsWith(sk) || sk.startsWith(key);
-    // survol d'une case écrite : dans la bordure, seuls ses ancêtres restent en couleur
-    const ph = !sel && hover && hover.it && hover.it.lu && hover.it.g ? socle(hover.it.key) : null;
-    const fond = S.fondu == null ? 1 : S.fondu;
-    const l = H.items.map((it) => ({ it, a0: it.a0, a1: it.a1, r0: it.r0, r1: it.r1, fin: !it.lu, al: fond * (garder(it.kind === 1 ? it.key : socle(it.key), it) ? (ph && !it.lu && !it.key.startsWith(ph) ? 0.25 : 1) : FADE) }));
-    cases(ctx, l);
-    H.bandes.forEach((b) => bande(ctx, b, fond * (garder(b.key, null) ? 1 : FADE)));
-    centre(ctx, H, fond);
-    l.forEach((q) => !q.fin && etiquette(ctx, q.it, q, q.al < 0.9 ? q.al + 0.12 : q.al));
+    ctx.setTransform(dpr, 0, 0, dpr, dpr * ox, dpr * oy);
+    const vis = (it) => {
+      const r = it.rm * s, pad = Math.max(it.r1 - it.r0, (it.a1 - it.a0) * it.r1) * s, x = Math.cos(it.mid) * r + ox, y = Math.sin(it.mid) * r + oy;
+      return x + pad > 0 && x - pad < W && y + pad > 0 && y - pad < Ht;
+    };
+    const vus = H.items.filter(vis);
+    // une personne est choisie, ou survolée : son fil jusqu'au centre et ses ancêtres
+    const sel = selIt, sk = sel ? socle(sel.key) : null;
+    const garde = (it) => !sel || it === sel || (it.kind !== 1 && (it.key.startsWith(sk) || sk.startsWith(it.key)));
+    // cases, couleur par couleur
+    const par = new Map();
+    for (const it of vus) { const k = it.fill + (garde(it) ? '|1' : '|' + FADE); if (!par.has(k)) par.set(k, []); par.get(k).push(it); }
+    for (const [k, l] of par) {
+      const [f, al] = k.split('|');
+      ctx.globalAlpha = +al;
+      ctx.fillStyle = f;
+      ctx.beginPath();
+      for (const it of l) tracer(ctx, it, s);
+      ctx.fill();
+    }
+    // séparations blanches et bord du côté du centre : bleu pour un père, rose pour une mère
+    for (const it of vus) {
+      if (!it.g && !it.kind) continue;
+      const large = (it.a1 - it.a0) * it.r0 * s, epais = (it.r1 - it.r0) * s;
+      if (large < 7 || epais < 7) continue;
+      ctx.globalAlpha = garde(it) ? 1 : FADE;
+      if (it.kind === 2) { ctx.beginPath(); tracer(ctx, it, s); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#8D99AB'; ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); }
+      else { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.min(1.2, large * 0.05); ctx.stroke(); }
+      if (it.role && it.id) {
+        const e = Math.min(4, epais * 0.12, large * 0.16), m = Math.min(1 / (it.r0 * s), (it.a1 - it.a0) * 0.05);
+        ctx.beginPath();
+        ctx.arc(0, 0, it.r0 * s + e / 2, it.a0 + m, it.a1 - m);
+        ctx.strokeStyle = ROLE[it.role].c;
+        ctx.lineWidth = e;
+        ctx.stroke();
+      }
+    }
+    // traits de parenté, dès que les cases sont assez grandes pour les suivre
+    ctx.lineJoin = 'round';
+    for (const it of H.familles) {
+      const p = it.parents[0] || it.parents[1], jeu = (p.r0 - (it.g === 0 && H.autour ? H.autour : it.r1)) * s, large = (p.a1 - p.a0) * p.r0 * s;
+      if (jeu < 2.6 || large < 3.5 || !(vis(it) || (it.parents[0] && vis(it.parents[0])) || (it.parents[1] && vis(it.parents[1])))) continue;
+      ctx.globalAlpha = garde(it) && garde(p) ? 1 : FADE;
+      famille(ctx, it, s, Math.max(0.8, Math.min(2.4, jeu * 0.16)));
+    }
+    ctx.globalAlpha = sel && sk ? (sk[0] === 'c' || sk[0] === 'o' || geo.root ? 1 : FADE) : 1;
+    if (geo.c0 * s < 400) centre(ctx, geo.c0 * s);
+    // Une grande case dont le nom sortirait de l'écran le garde dans la partie que l'on voit, comme un nom de pays sur une carte.
+    const I = libre(), bord = 74, xa = I.left + bord - ox, xb = W - I.right - bord - ox, ya = I.top + bord - oy, yb = Ht - I.bottom - bord - oy, RIEN = { r: 0, a: 0 };
+    const suit = (it, l, z) => {
+      const ep = (it.r1 - it.r0) * s, large = (it.a1 - it.a0) * it.rm * s;
+      if (ep < 190 && large < 190) return RIEN;
+      const rt = l.d ? (l.rc + l.rd) / 2 * z : l.rc * z, x = Math.cos(it.mid) * rt, y = Math.sin(it.mid) * rt;
+      const nx = Math.max(xa, Math.min(xb, x)), ny = Math.max(ya, Math.min(yb, y));
+      if ((nx === x && ny === y) || xb < xa || yb < ya) return RIEN;
+      const demiT = l.v.bw / 2 + 24, demiR = l.v.bh / 2 + l.d / 2 + 8, [mr, ma] = l.mode === 'bout' ? [demiT, demiR] : [demiR, demiT];
+      let a = Math.atan2(ny, nx);
+      while (a < it.mid - Math.PI) a += TAU;
+      while (a > it.mid + Math.PI) a -= TAU;
+      const R0 = Math.min(rt, it.r0 * s + mr), R1 = Math.max(rt, it.r1 * s - mr), r = Math.max(R0, Math.min(R1, Math.hypot(nx, ny))), da = Math.max(0, it.demi - ma / r);
+      return { r: r - rt, a: Math.max(-da, Math.min(da, a - it.mid)) };
+    };
+    // textes
+    for (const it of vus) {
+      if (!it.gr) continue;
+      const t = texte(it, s);
+      if (!t) continue;
+      const { l, k, z } = t, f = NAME * k, dep = suit(it, l, z);
+      if (f < TRAIT) continue;
+      const al = garde(it) ? 1 : FADE + 0.12, rc = l.rc * z + dep.r, m = it.mid + dep.a, rot = l.rot + dep.a;
+      ctx.globalAlpha = al;
+      if (l.d && f >= MICRO) {
+        const rd = l.rd * z + dep.r, o = l.mode === 'cote' ? (-(l.v.bw + 4) / 2) * k : 0;
+        disque(ctx, Math.cos(m) * rd + Math.cos(rot) * o, Math.sin(m) * rd + Math.sin(rot) * o, (l.d / 2) * k, it.photo, it.ink);
+      }
+      ctx.save();
+      ctx.translate(Math.cos(m) * rc, Math.sin(m) * rc);
+      ctx.rotate(rot);
+      if (k < 1) ctx.scale(k, k);
+      const dx = l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0;
+      if (f >= MICRO) ecrire(ctx, l.v.ls, dx, 0, it.ink);
+      else {
+        // trop petit pour être lu : un trait à la place du nom, qui annonce qu'il est là
+        ctx.globalAlpha = al * 0.3;
+        ctx.fillStyle = it.ink;
+        const n = l.v.ls.length;
+        l.v.ls.forEach(([x, b], i) => { const lg = widthOf(x, !!b) * (b ? NAME : SUB); ctx.fillRect(dx - lg / 2, (i - n / 2) * LH_NAME + 4, lg, 6); });
+      }
+      ctx.restore();
+    }
+    ctx.globalAlpha = 1;
+    // le fil : du centre jusqu'à la personne choisie ou survolée, en traits épais
+    const fil = sel || (hover && hover.it);
+    if (fil && fil.g) {
+      const k = socle(fil.key);
+      ctx.lineCap = 'round';
+      for (const it of H.familles) {
+        if (!k.startsWith(it.key) || it.key === k) continue;
+        const lettre = k[it.key.length], i = lettre === 'p' ? 0 : lettre === 'm' ? 1 : -1;
+        if (i < 0 || !it.parents[i]) continue;
+        famille(ctx, { ...it, parents: i ? [null, it.parents[1]] : [it.parents[0], null] }, s, Math.max(2.2, Math.min(5, (it.parents[i].r0 - it.r1) * s * 0.4)));
+      }
+      ctx.lineCap = 'butt';
+    }
+    const contour = (it, c1, large) => { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = c1; ctx.lineWidth = large; ctx.stroke(); };
     if (sel) {
-      contour(ctx, sel, THREAD, 3);
+      contour(sel, THREAD, 3);
       const pl = S.pulse;
       if (pl && pl.id === sel.id) {
         const k = (performance.now() - pl.t) / 1500;
         if (k >= 1) S.pulse = null;
         else {
           S.dirty = true;
-          if (k > 0) {
-            const r = (sel.r0 + sel.r1) / 2;
-            ctx.beginPath();
-            ctx.arc(Math.cos(sel.mid) * r, Math.sin(sel.mid) * r, 20 + 60 * k, 0, TAU);
-            ctx.strokeStyle = `rgba(224,17,43,${1 - k})`;
-            ctx.lineWidth = 4;
-            ctx.stroke();
-          }
+          if (k > 0) { ctx.beginPath(); ctx.arc(Math.cos(sel.mid) * sel.rm * s, Math.sin(sel.mid) * sel.rm * s, 20 + 60 * k, 0, TAU); ctx.strokeStyle = `rgba(224,17,43,${1 - k})`; ctx.lineWidth = 4; ctx.stroke(); }
         }
       }
     }
-    if (hover && hover.it && hover.it !== sel && (hover.it.g || hover.it.kind)) contour(ctx, hover.it, ENCRE, hover.it.lu ? 2 : 1.5);
-    ctx.globalAlpha = 1;
+    if (hover && hover.it && hover.it !== sel && (hover.it.g || hover.it.kind)) contour(hover.it, ENCRE, 2);
   };
 
-  // ---- passage d'une roue à l'autre ----
-  // A : la roue du dessous, où w est une case ; B : la roue de w. Chaque case de B part de la même case dans A.
-  const preparer = (A, B, w) => {
-    const b0 = socle(w.key), pris = new Set();
-    const paires = B.items.map((it) => {
-      const k = it.key === '' ? w.key : b0 + it.key, a = A.parCle.get(k);
-      if (a) pris.add(k);
-      return { it, a };
-    });
-    return { A, B, w, paires, outs: A.items.filter((it) => !pris.has(it.key)) };
-  };
-  const glisse = (ctx, tr) => {
-    const { A, B, w, paires, outs } = tr.m, t = doux(borne(tr.t));
-    const s0 = lerp(w.a0, LO, t), s1 = lerp(w.a1, HI, t);
-    const F = (x) => (x <= w.a0 ? LO + ((x - LO) * (s0 - LO)) / (w.a0 - LO || 1) : x >= w.a1 ? HI - ((HI - x) * (HI - s1)) / (HI - w.a1 || 1) : s0 + ((x - w.a0) * (s1 - s0)) / (w.a1 - w.a0));
-    const l = outs.map((it) => ({ it, a0: F(it.a0), a1: F(it.a1), r0: it.r0, r1: it.r1, fin: !it.lu, al: borne(1 - 1.7 * t), src: it }));
-    const p = paires.map(({ it, a }) => (a
-      ? { it, a, a0: lerp(a.a0, it.a0, t), a1: lerp(a.a1, it.a1, t), r0: lerp(a.r0, it.r0, t), r1: lerp(a.r1, it.r1, t), fin: !a.lu && !it.lu, al: 1 }
-      : { it, a0: it.a0, a1: it.a1, r0: it.r0, r1: it.r1, fin: !it.lu, al: borne(2 * t - 1) }));
-    cases(ctx, l);
-    cases(ctx, p);
-    // les noms passent de leur ancienne place à la nouvelle d'un coup, au milieu du voyage : il y en a toujours un d'écrit
-    const avant = borne(1 - (t - 0.47) / 0.08), apres = borne((t - 0.49) / 0.08);
-    A.bandes.forEach((b) => bande(ctx, b, borne(1 - 5 * t)));
-    B.bandes.forEach((b) => bande(ctx, b, borne(5 * t - 4)));
-    centre(ctx, A, borne(1 - 3 * t));
-    centre(ctx, B, borne(3 * t - 2));
-    l.forEach((q) => !q.fin && etiquette(ctx, q.it, q, Math.min(q.al, borne(1 - 2.6 * t))));
-    p.forEach((q) => {
-      if (q.fin) return;
-      if (q.a && q.a.lu) etiquette(ctx, q.a, q, q.it.key === '' ? borne(1 - 3 * t) : avant);
-      if (q.it.lu && q.it.key !== '') etiquette(ctx, q.it, q, q.a ? apres : borne(3 * t - 2));
-    });
-    // la personne visée reste entourée pendant le voyage
-    const v = tr.vise && p.find((q) => (q.a && q.a.key === tr.vise) || false);
-    if (v && t < 0.98) contour(ctx, v, ENCRE, 2);
-  };
-
-  const aParents = (id) => parentsDe(P, id).some(Boolean);
-  const dire = (t) => { setMot(t); clearTimeout(st.current.motT); st.current.motT = setTimeout(() => setMot(''), 2600); };
-  // préparer une montée vers la case w (ou une descente), à l'arrêt : la molette, le doigt ou une animation la font avancer
-  const monter = (w, vise) => {
-    if (!w || !w.id) return false;
-    if (!aParents(w.id)) { dire(`Les parents ${deQui(firstName(P[w.id].n))} ne sont pas connus : la branche s'arrête ici.`); return false; }
-    const abs = cle == null || w.kind === 1 ? null : cle + w.key;
-    const B = habiller(geoDe(w.id), abs);
-    st.current.tr = { m: preparer(H, B, w), t: 0, sens: 1, vise, fin: () => onRoot(w.id, abs) };
-    return true;
-  };
-  const descendre = () => {
-    if (!dessous) return false;
-    const A = habiller(geoDe(dessous.id), dessous.cle);
-    const w = A.parCle.get(dessous.key);
-    if (!w) { onRoot(dessous.id, dessous.cle); return false; }
-    st.current.tr = { m: preparer(A, H, w), t: 1, sens: -1, fin: () => onRoot(dessous.id, dessous.cle) };
-    return true;
-  };
-  const finir = (ok, ms = 520) => {
-    const tr = st.current.tr;
-    if (!tr) return;
-    const but = ok ? (tr.sens > 0 ? 1 : 0) : tr.sens > 0 ? 0 : 1;
-    tr.auto = { de: tr.t, a: but, t0: performance.now(), ms: Math.max(160, ms * Math.abs(but - tr.t)), ok };
-    st.current.dirty = true;
-  };
-  // une nouvelle roue arrive : si c'est la fin d'un voyage, rien à faire ; sinon on y va en glissant
-  const avant = useRef(null);
-  useEffect(() => {
-    const S = st.current, prev = avant.current;
-    avant.current = { H, cle };
-    S.dirty = true;
-    if (!prev || prev.H === H) return;
-    const fini = S.tr && S.tr.fait;
-    S.tr = null;
-    setHover(null);
-    if (fini || finesse || prev.H.geo.root === H.geo.root) return;
-    let w = cle != null && prev.cle != null && cle.startsWith(prev.cle) ? prev.H.parCle.get(cle.slice(prev.cle.length)) : prev.H.ecrits.find((x) => x.id === H.geo.root && x.g + x.kind > 0);
-    if (w && w.id === H.geo.root) S.tr = { m: preparer(prev.H, H, w), t: 0, sens: 1, fin: () => {} };
-    else {
-      w = cle != null && prev.cle != null && prev.cle.startsWith(cle) ? H.parCle.get(prev.cle.slice(cle.length)) : null;
-      if (w) S.tr = { m: preparer(H, prev.H, w), t: 1, sens: -1, fin: () => {} };
-    }
-    if (S.tr) { S.tr.libre = true; finir(true, 700); } else S.fonduT = performance.now();
-  }, [H]); // eslint-disable-line
-
-  // ---- place dans l'écran ----
-  const chezSoi = () => {
-    const S = st.current, I = { top: 0, bottom: 0, left: 0, right: 0, ...inset }, R = geo.R + 3;
+  // ---- vue : échelle s (1 = la roue entière) et décalage x, y du centre de la roue par rapport au centre de l'écran ----
+  const libre = () => ({ top: 0, bottom: 0, left: 0, right: 0, ...inset });
+  const depart = () => {
+    const S = st.current, I = libre(), R = geo.R + 3;
     // au centre de l'écran, décalé juste assez pour rester dans la place libre (panneau, fiche, barres)
     const mid = (size, a, b) => { const lo = a + R, hi = size - b - R; return (lo <= hi ? Math.min(hi, Math.max(lo, size / 2)) : (a + size - b) / 2) - size / 2; };
-    return [mid(S.w, I.left, I.right), mid(S.h, I.top, I.bottom)];
+    return { s: 1, x: mid(S.w, I.left, I.right), y: mid(S.h, I.top, I.bottom) };
   };
+  const SMAX = useMemo(() => Math.min(160, Math.max(12, ...H.groupes.filter((g) => g.l.length > 3).map((g) => seuil(g))) * 1.9), [H]); // eslint-disable-line
+  // la roue ne quitte jamais l'écran ; en dézoomant, on revient peu à peu à la vue de départ
+  const borner = (v) => {
+    const d = depart(), s = Math.max(1, Math.min(SMAX, v.s));
+    // le point sous le pointeur ne bouge pas en zoomant ; en dézoomant, la roue revient d'elle-même à sa place
+    const I = libre(), k = Math.min(1, s - 1), cx = lerp(d.x, (I.left - I.right) / 2, k), cy = lerp(d.y, (I.top - I.bottom) / 2, k);
+    const r = Math.hypot(v.x - cx, v.y - cy), max = geo.R * (s < 2 ? 2 * (s - 1) : s), q = r > max ? max / r : 1;
+    return { s, x: cx + (v.x - cx) * q, y: cy + (v.y - cy) * q };
+  };
+  const mettre = (v) => { const S = st.current; Object.assign(S, borner(v), { anim: null, dirty: true }); S.chezSoi = S.s < 1.001; };
+  const aller = (v, ms = 700) => { const S = st.current, b = borner(v); S.anim = { de: { s: S.s, x: S.x, y: S.y }, a: b, t0: performance.now(), ms }; S.chezSoi = b.s < 1.001; };
+  // Jusqu'où zoomer à cet endroit : la case la plus proche bien lisible, avec ses voisines autour. Au-delà, elle remplirait
+  // l'écran et on ne saurait plus où l'on est.
+  const plafond = (px, py) => {
+    const S = st.current, dx = px - S.w / 2 - S.x, dy = py - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
+    let a = Math.atan2(dy, dx), best = null, bd = Infinity;
+    if (a < Math.PI / 2) a += TAU;
+    for (const it of H.items) {
+      if (!it.gr) continue;
+      const da = Math.max(0, it.a0 - a, a - it.a1) * r, dr = Math.max(0, it.r0 - r, r - it.r1), d = da * da + dr * dr;
+      if (d < bd) { bd = d; best = it; }
+    }
+    if (!best) return SMAX;
+    const lisible = seuil(best.gr); // près du centre, où tout est écrit d'emblée : la case peut prendre la moitié de l'écran
+    return Math.min(SMAX, lisible < 2 ? Math.max(3, (0.5 * Math.min(S.w, S.h)) / Math.min(best.r1 - best.r0, (best.a1 - best.a0) * best.rm)) : lisible * 1.8);
+  };
+  // zoomer d'un facteur f autour d'un point de l'écran, qui reste sous le pointeur
+  const vers = (px, py, f) => {
+    const S = st.current, s = Math.max(1, f > 1 ? Math.max(S.s, Math.min(plafond(px, py), S.s * f)) : S.s * f), k = s / S.s, ox = px - S.w / 2, oy = py - S.h / 2;
+    return { s, x: ox - (ox - S.x) * k, y: oy - (oy - S.y) * k };
+  };
+  // amener une case au milieu de la place libre, assez près pour la lire
+  const montrer = (it, { pres = 1, force = false } = {}) => {
+    const S = st.current, I = libre();
+    if (!it) return false;
+    const s = Math.min(SMAX, Math.max(force ? 0 : S.s, it.gr ? seuil(it.gr) * pres : 1, 1));
+    const px = (v) => [S.w / 2 + v.x + Math.cos(it.mid) * it.rm * v.s, S.h / 2 + v.y + Math.sin(it.mid) * it.rm * v.s];
+    const [x, y] = px(S), dans = x > I.left + 40 && x < S.w - I.right - 40 && y > I.top + 30 && y < S.h - I.bottom - 30;
+    if (!force && dans && taille(it, S.s) >= LISIBLE) return true; // on la lit déjà : on ne bouge pas
+    aller({ s, x: (I.left - I.right) / 2 - Math.cos(it.mid) * it.rm * s, y: (I.top - I.bottom) / 2 - Math.sin(it.mid) * it.rm * s }, 900);
+    return true;
+  };
+  // cadrer une personne et ses ancêtres : autant de générations que l'on peut en lire d'un coup, au moins ses parents
+  const cadrer = (it) => {
+    const k = socle(it.key), tous = H.items.filter((x) => x.kind !== 1 && x.id && x.key.startsWith(k));
+    if (k.length < 2 && !geo.root) return aller(depart());
+    for (let n = Math.min(6, Math.max(...tous.map((x) => x.g)) - it.g); n > 1; n--) {
+      const v = boite(tous.filter((x) => x.g <= it.g + n)), loin = tous.find((x) => x.g === it.g + n);
+      if (loin && taille(loin, v.s) >= 7) return aller(v, 900);
+    }
+    const v = boite(tous.filter((x) => x.g <= it.g + 1));
+    return aller(v, 900);
+  };
+  // vue qui fait tenir ces cases dans la place libre
+  const boite = (l) => {
+    const S = st.current, I = libre();
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    for (const q of l) for (const a of [q.a0, q.mid, q.a1]) for (const r of [q.r0, q.r1]) { const x = Math.cos(a) * r, y = Math.sin(a) * r; x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    const W = S.w - I.left - I.right - 40, Ht = S.h - I.top - I.bottom - 40, s = Math.max(1, Math.min(SMAX, W / (x1 - x0), Ht / (y1 - y0), 1.6 * Math.max(...l.map((q) => (q.gr ? seuil(q.gr) : 1)))));
+    return { s, x: (I.left - I.right) / 2 - ((x0 + x1) / 2) * s, y: (I.top - I.bottom) / 2 - ((y0 + y1) / 2) * s };
+  };
+
   const ins = inset ? [inset.top, inset.bottom, inset.left, inset.right].join() : '';
-  useEffect(() => { const S = st.current; const [x, y] = chezSoi(); if (Math.hypot(x - S.x, y - S.y) > 1) S.va = { x0: S.x, y0: S.y, x, y, t0: performance.now() }; S.dirty = true; }, [ins, geo]); // eslint-disable-line
+  useEffect(() => { if (st.current.chezSoi) aller(depart(), 380); st.current.dirty = true; }, [ins, geo]); // eslint-disable-line
   useEffect(() => { st.current.dirty = true; }, [H, selIt, hover]);
+
+  // ce que l'on regarde : la case la plus proche du milieu de la place libre (pour « Vous êtes ici » et la petite carte)
+  const regarder = () => {
+    const S = st.current, I = libre(), px = (I.left + S.w - I.right) / 2 - S.w / 2 - S.x, py = (I.top + S.h - I.bottom) / 2 - S.h / 2 - S.y;
+    let best = null, bd = Infinity;
+    if (S.s > 1.25) for (const it of H.items) {
+      if (!it.id || !it.g || it.kind) continue;
+      const d = Math.hypot(Math.cos(it.mid) * it.rm * S.s - px, Math.sin(it.mid) * it.rm * S.s - py);
+      if (d < bd) { bd = d; best = it; }
+    }
+    return { s: S.s, it: best, lu: !!best && taille(best, S.s) >= 6, cadre: { x: -(S.w / 2 + S.x - I.left) / S.s / geo.R, y: -(S.h / 2 + S.y - I.top) / S.s / geo.R, w: (S.w - I.left - I.right) / S.s / geo.R, h: (S.h - I.top - I.bottom) / S.s / geo.R } };
+  };
 
   const fn = useRef({});
   useEffect(() => {
     let raf;
     const loop = () => {
       const S = st.current, now = performance.now();
-      if (S.va) { const k = Math.min(1, (now - S.va.t0) / 380), e = doux(k); S.x = lerp(S.va.x0, S.va.x, e); S.y = lerp(S.va.y0, S.va.y, e); S.dirty = true; if (k >= 1) S.va = null; }
-      if (S.fonduT) { const k = (now - S.fonduT) / 300; S.fondu = Math.min(1, 0.15 + k * 0.85); S.dirty = true; if (k >= 1) { S.fonduT = null; S.fondu = null; } }
-      const tr = S.tr;
-      if (tr && tr.auto) {
-        const k = Math.min(1, (now - tr.auto.t0) / tr.auto.ms);
-        tr.t = lerp(tr.auto.de, tr.auto.a, k);
+      if (S.anim) {
+        const { de, a, t0, ms } = S.anim, k = Math.min(1, (now - t0) / ms), e = doux(k);
+        // zoom régulier, et le point visé avance en ligne droite dans le dessin
+        const s = Math.exp(lerp(Math.log(de.s), Math.log(a.s), e)), q = Math.abs(a.s - de.s) < 1e-3 ? e : (1 / de.s - 1 / s) / (1 / de.s - 1 / a.s);
+        S.s = s;
+        S.x = lerp(de.x / de.s, a.x / a.s, q) * s;
+        S.y = lerp(de.y / de.s, a.y / a.s, q) * s;
         S.dirty = true;
-        if (k >= 1) {
-          const ok = tr.auto.ok;
-          tr.auto = null;
-          if (!ok || tr.libre) S.tr = null;
-          else { tr.fait = true; S.repos = now; tr.fin(); }
-        }
-      } else if (tr && tr.fait && now - S.repos > 1500) { S.tr = null; S.dirty = true; } else if (tr && !tr.fait && !tr.doigt && now - tr.vu > 130) fn.current.finir(tr.sens > 0 ? tr.t > 0.22 : tr.t < 0.78, 420); // la molette s'est arrêtée
-      if (S.dirty) { S.dirty = false; fn.current.draw(); }
+        if (k >= 1) { Object.assign(S, a); S.anim = null; }
+      }
+      if (S.dirty) { S.dirty = false; fn.current.draw(); S.vu = false; }
+      if (!S.vu && now - (S.dit || 0) > 60) { S.vu = true; S.dit = now; if (fn.current.onVue) fn.current.onVue(fn.current.regarder()); }
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
@@ -494,146 +512,121 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
       S.dpr = finesse || Math.min(2, window.devicePixelRatio || 1); // finesse : points par pixel, pour l'impression
       c.width = Math.round(r.width * S.dpr); c.height = Math.round(r.height * S.dpr);
       c.style.width = r.width + 'px'; c.style.height = r.height + 'px';
-      [S.x, S.y] = fn.current.chezSoi();
-      S.va = null;
-      S.dirty = true;
+      fn.current.mettre(S.chezSoi ? fn.current.depart() : S);
     });
     ro.observe(el);
     return () => ro.disconnect();
   }, []); // eslint-disable-line
 
   // ---- gestes ----
-  const polaire = (x, y) => {
-    const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y;
-    let a = Math.atan2(dy, dx);
-    if (a < LO) a += TAU;
-    return [Math.hypot(dx, dy), a];
-  };
   const toucher = (x, y) => {
-    const [r, a] = polaire(x, y);
-    return H.items.find((it) => it.id && r >= it.r0 && r < it.r1 && a >= it.a0 && a < it.a1) || null;
+    const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
+    let a = Math.atan2(dy, dx);
+    if (a < Math.PI / 2) a += TAU;
+    // une case très fine se touche à quelques pixels près
+    const jeu = Math.min(3, 0.5 * S.s) / S.s / Math.max(1, r);
+    let best = null, bd = Infinity;
+    for (const it of H.items) if (it.id && r >= it.r0 && r < it.r1 && a >= it.a0 - jeu && a < it.a1 + jeu) { const d = Math.max(0, it.a0 - a, a - it.a1); if (d < bd) { bd = d; best = it; } }
+    return best;
   };
-  // la personne visée par un zoom à cet endroit : la case touchée, sinon la case écrite la plus proche au même angle
-  const viser = (x, y) => {
-    const it = toucher(x, y);
-    if (it) return it;
-    const [r, a] = polaire(x, y);
-    return H.ecrits.filter((w) => w.id && w.g && a >= w.a0 && a < w.a1).sort((p, q) => Math.abs((p.r0 + p.r1) / 2 - r) - Math.abs((q.r0 + q.r1) / 2 - r))[0] || null;
-  };
-  // zoomer d'un cran : une génération vers la personne visée. La même visée est gardée d'un cran à l'autre.
-  const viserCran = (x, y) => {
-    const S = st.current, now = performance.now();
-    const v = S.visee;
-    let but = null;
-    if (v && now - v.t < 2500 && Math.hypot(x - v.x, y - v.y) < 24 && cle != null && v.abs.startsWith(cle) && v.abs !== cle) but = v.abs.slice(cle.length);
-    else {
-      const it = viser(x, y);
-      if (!it) return false;
-      but = socle(it.key);
-      if (!but) return false; // déjà au centre
-    }
-    S.visee = { abs: (cle || '') + but, x, y, t: now };
-    return monter(H.parCle.get(but[0]), but);
-  };
-  const zoomer = (d, x, y) => {
-    // d > 0 : vers les ancêtres. Une transition en cours avance ou recule.
-    const S = st.current, now = performance.now();
-    if (S.tr && (S.tr.auto || S.tr.fait)) return;
-    if (!S.tr) {
-      if (now - (S.repos || 0) < 260) return;
-      if (d > 0 ? !viserCran(x, y) : !descendre()) return;
-    }
-    const tr = S.tr;
-    if (S.visee) S.visee.t = now;
-    tr.vu = now;
-    tr.t = borne(tr.t + d);
-    S.dirty = true;
-    if ((tr.sens > 0 && tr.t >= 1) || (tr.sens < 0 && tr.t <= 0)) finir(true);
-    else if ((tr.sens > 0 && tr.t <= 0 && d < 0) || (tr.sens < 0 && tr.t >= 1 && d > 0)) S.tr = null;
-  };
-  // aller directement chez quelqu'un de visible (double toucher)
-  const aller = (it) => { if (st.current.tr) return; if (monter(it, null)) finir(true, 520 + 60 * it.g); };
 
   useImperativeHandle(ref, () => ({
-    focus: (id) => { st.current.pulse = { id, t: performance.now() + (st.current.tr ? 650 : 150) }; st.current.dirty = true; return true; },
-    has: (id) => geo.lus.has(id),
-    descendre: () => { if (!st.current.tr && descendre()) finir(true); },
+    zoom: (f) => aller(vers(st.current.w / 2 + (libre().left - libre().right) / 2, st.current.h / 2, f), 260),
+    home: () => aller(depart()),
+    has: (id) => H.items.some((x) => x.id === id),
+    // montrer une personne : key = sa case exacte, quand elle en a plusieurs
+    focus: (id, key) => {
+      const k = key != null && H.parCle.get(key), it = (k && k.id === id && k) || H.items.find((x) => x.id === id && x.kind !== 2) || H.items.find((x) => x.id === id);
+      if (!it) return false;
+      montrer(it, { pres: 1.12 });
+      st.current.pulse = { id, t: performance.now() + 700 };
+      return true;
+    },
+    cadrer: (id, key) => { const it = (key != null && H.parCle.get(key)) || H.items.find((x) => x.id === id && !x.kind) || H.items.find((x) => x.id === id); if (it) cadrer(it); return !!it; },
+    // aller à un endroit de la petite carte : u, v = place en rayons de la roue
+    aLEndroit: (u, v) => { const S = st.current, I = libre(), s = Math.max(S.s, 3); aller({ s, x: (I.left - I.right) / 2 - u * geo.R * s, y: (I.top - I.bottom) / 2 - v * geo.R * s }, 450); },
     // dessin fini, photos comprises, pour l'impression
     dessin: async () => {
-      const S = st.current;
-      Object.assign(S, { x: 0, y: 0, tr: null, va: null, fondu: null });
+      Object.assign(st.current, depart(), { anim: null });
       draw();
       for (let n = 0; n < 80 && [...imgs.current.values()].some((im) => !im.complete && !im.ko); n++) await new Promise((r) => setTimeout(r, 100));
       draw();
       return canvasRef.current;
     },
-  }), [H, dessous, selIt]); // eslint-disable-line
+  }), [H, ins, SMAX]); // eslint-disable-line
 
-  fn.current = { draw, toucher, zoomer, aller, finir, chezSoi, onSelect, H };
+  // case touchée : si on ne peut pas encore lire son nom, on s'en approche
+  const approcher = (it) => { if (it && it.gr && taille(it, st.current.s) < LISIBLE) montrer(it, { pres: 1.12 }); };
+  fn.current = { draw, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
   useEffect(() => {
     const c = canvasRef.current, F = () => fn.current, S = st.current;
     const doigts = new Map();
     let bouge = 0, dernier = null, pince = null, tap = null;
     const pos = (e) => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-    const ecart = () => { const [a, b] = [...doigts.values()]; return { d: Math.hypot(a[0] - b[0], a[1] - b[1]), x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2 }; };
+    const ecart = () => { const [a, b] = [...doigts.values()]; return { d: Math.max(20, Math.hypot(a[0] - b[0], a[1] - b[1])), x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2 }; };
     const down = (e) => {
       c.setPointerCapture(e.pointerId);
+      if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur(); // referme le clavier
       doigts.set(e.pointerId, pos(e));
       if (doigts.size === 1) bouge = 0;
       dernier = pos(e);
+      S.anim = null;
       if (doigts.size === 2) { pince = ecart(); bouge = 99; }
     };
     const move = (e) => {
       const p = pos(e);
       if (!doigts.size) {
-        if (S.tr) return;
         const it = F().toucher(p[0], p[1]);
-        setHover((h) => (it ? { it, x: p[0], y: p[1] } : h ? null : h));
-        c.style.cursor = it ? 'pointer' : 'default';
+        setHover((h) => (it ? (h && h.it === it && Math.hypot(h.x - p[0], h.y - p[1]) < 3 ? h : { it, x: p[0], y: p[1] }) : h ? null : h));
+        c.style.cursor = it ? 'pointer' : 'grab';
         return;
       }
       doigts.set(e.pointerId, p);
       if (doigts.size === 2 && pince) {
-        // écarter les doigts : monter ; les rapprocher : redescendre. Doubler l'écart fait une génération.
-        const n = ecart(), d = Math.log2(n.d / Math.max(20, pince.d)) * 1.15;
-        if (Math.abs(d) < 0.02) return;
-        F().zoomer(d, n.x, n.y);
-        if (S.tr) S.tr.doigt = true;
-        pince = { ...n };
+        // deux doigts : zoomer et déplacer en même temps
+        const n = ecart(), v = F().vers(pince.x, pince.y, n.d / pince.d);
+        F().mettre({ s: v.s, x: v.x + n.x - pince.x, y: v.y + n.y - pince.y });
+        pince = n;
         return;
       }
-      bouge += Math.abs(p[0] - dernier[0]) + Math.abs(p[1] - dernier[1]);
+      const dx = p[0] - dernier[0], dy = p[1] - dernier[1];
+      bouge += Math.abs(dx) + Math.abs(dy);
       dernier = p;
+      if (bouge < 5) return;
+      F().mettre({ s: S.s, x: S.x + dx, y: S.y + dy });
+      setHover(null);
+      c.style.cursor = 'grabbing';
     };
     const up = (e) => {
       const p = pos(e);
       doigts.delete(e.pointerId);
-      if (pince && doigts.size < 2) { pince = null; if (S.tr) { S.tr.doigt = false; S.tr.vu = 0; } }
+      if (doigts.size < 2) pince = null;
+      if (doigts.size === 1) dernier = [...doigts.values()][0];
       if (doigts.size || bouge > 8 || e.type === 'pointercancel') return;
-      const it = F().toucher(p[0], p[1]), now = performance.now();
+      const now = performance.now();
       setHover(null);
-      // la roue a pu glisser entre les deux touchers (fiche qui s'ouvre) : on garde la première personne
-      if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 16) {
-        const w = F().H.items.find((x) => x.key === tap.key && x.id === tap.id);
+      if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 20) {
+        // deux touchers : se rapprocher de cet endroit
+        clearTimeout(tap.plus);
+        F().aller(F().vers(tap.x, tap.y, 2.6), 420);
         tap = null;
-        if (w && w.key) { F().onSelect(null); F().aller(w); }
         return;
       }
-      // « 5 frères et sœurs » : chez cette personne, sa fratrie est autour d'elle, avec les noms
-      if (it && it.kind === 4) { tap = null; F().onSelect(null); F().aller(F().H.parCle.get(socle(it.key))); return; }
-      tap = it ? { id: it.id, key: it.key, t: now, x: p[0], y: p[1] } : null;
-      F().onSelect(it ? it.id : null, it ? it.key : null, it ? it.lu : true);
+      const it = F().toucher(p[0], p[1]);
+      tap = { t: now, x: p[0], y: p[1] };
+      F().onSelect(it ? it.id : null, it ? it.key : null);
+      if (it) tap.plus = setTimeout(() => F().approcher(it), DBL + 10); // la fiche s'est ouverte : on connaît la place libre
     };
     const wheel = (e) => {
       e.preventDefault();
+      const p = pos(e), d = e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY;
+      F().mettre(F().vers(p[0], p[1], Math.exp(-Math.max(-160, Math.min(160, d)) * (e.ctrlKey ? 0.012 : 0.0026))));
       setHover(null);
-      // un geste = une génération : la fin de course du pavé tactile, après l'arrivée, ne compte pas
-      const p = pos(e), brut = e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY, now = performance.now(), calme = now - (S.evt || 0) > 90;
-      S.evt = now;
-      if (!S.tr && !calme && (Math.abs(brut) < 10 || now - (S.repos || 0) < 700)) return;
-      F().zoomer(Math.max(-0.5, Math.min(0.5, -brut / (e.ctrlKey ? 45 : 230))), p[0], p[1]);
     };
     const leave = () => setHover(null);
+    // sans cela, le téléphone envoie un second toucher à ce qui vient d'apparaître sous le doigt (la fiche)
+    const fin = (e) => { if (e.cancelable) e.preventDefault(); };
+    c.addEventListener('touchend', fin, { passive: false });
     c.addEventListener('pointerdown', down);
     c.addEventListener('pointermove', move);
     c.addEventListener('pointerup', up);
@@ -641,6 +634,7 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
     c.addEventListener('pointerleave', leave);
     c.addEventListener('wheel', wheel, { passive: false });
     return () => {
+      c.removeEventListener('touchend', fin);
       c.removeEventListener('pointerdown', down);
       c.removeEventListener('pointermove', move);
       c.removeEventListener('pointerup', up);
@@ -651,20 +645,23 @@ const Roue = forwardRef(function Roue({ model, geo, geoDe, cle, dessous, colorMo
   }, []);
 
   const hp = hover && hover.it && P[hover.it.id];
-  const lien = useMemo(() => (hp ? relation(model, hover.it.id).text : ''), [hp, model]); // eslint-disable-line
-  const n = useMemo(() => (hp ? auDessus(model, hover.it.id).n : 0), [hp, model]); // eslint-disable-line
+  const info = useMemo(() => {
+    if (!hp) return null;
+    const it = hover.it, e = it.role && it.enfant && P[it.enfant];
+    return { lien: relation(model, it.id).text, de: e ? `${it.role === 'pere' ? 'Père' : 'Mère'} ${deQui(shortName(P, it.enfant))}` : '' };
+  }, [hp, model]); // eslint-disable-line
   return (
     <div ref={wrapRef} className="wheel-wrap">
       <canvas ref={canvasRef} className="wheel" role="img" aria-label={geo.root ? `Roue des ancêtres ${deQui(P[geo.root].n)}` : 'Roue des ancêtres de Carole van Hille et Olivier Certain'} />
       {hp && (
         <div className="tip" style={{ left: Math.min(hover.x + 16, st.current.w - 300), ...(hover.y > st.current.h - 170 ? { bottom: st.current.h - hover.y + 14 } : { top: hover.y + 16 }) }}>
-          <strong>{hover.it.kind === 4 ? `Frères et sœurs ${deQui(shortName(P, hover.it.id))}` : hp.n}</strong>
-          {hover.it.kind !== 4 && years(hp) && <span className="tip-y">{years(hp, true)}</span>}
-          {hover.it.kind !== 4 && lien && <span className="tip-r">{lien}</span>}
-          <span className="tip-a">{hover.it.kind === 4 ? `${hover.it.sibs.map((x) => firstName(P[x].n)).join(', ')}. Touchez pour les voir.` : n ? `Zoomez ici pour voir ses ${n > 1 ? n.toLocaleString('fr-FR') + ' ancêtres' : 'parents'}` : 'Ses parents ne sont pas connus'}</span>
+          <strong>{shortName(P, hover.it.id)}</strong>
+          {years(hp) && <span className="tip-y">{years(hp, true)}</span>}
+          {info.de && <span className="tip-r">{info.de}</span>}
+          {info.lien && <span className="tip-y">{info.lien}</span>}
+          {hover.it.kind === 2 && <span className="tip-a">Déjà dessiné ailleurs dans la roue, avec ses ancêtres.</span>}
         </div>
       )}
-      {mot && <p className="roue-mot" role="status">{mot}</p>}
     </div>
   );
 });

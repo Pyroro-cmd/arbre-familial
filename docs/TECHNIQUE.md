@@ -242,24 +242,30 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de `RING_OK`, du trait sous 2,2 px et de
 « une taille par cercle ».
 
-- Géométrie : `lib/roue.js` (`construireRoue`). Une roue = un centre (une personne, ou le couple), des cercles écrits, puis la
-  bordure (toutes les autres générations, fins cercles sans texte). Cercles écrits : parts strictement égales, les deux parents
-  exactement au-dessus de l'enfant (`lv`, `z`, `lire` = nombre de cercles écrits, choisi pour que tous les noms tiennent). Bordure :
-  cases égales rangées au plus près de l'enfant (`ranger`). Frères et sœurs seulement dans les cercles écrits, une case chacun
-  si les prénoms tiennent, sinon une case « 5 frères et sœurs » (sorte 4). Étiquettes « parents de Gérard » : `bandes`.
-- Clé d'une case = chemin depuis le centre (`p` père, `m` mère ; `c` ou `o` au début pour le couple). Chemin complet d'une personne :
-  `cleDe`, `suivre`. Dans `App.js`, `lieu = { root, cle }` dit où l'on est (roue et branches) ; `selCle` = case choisie.
-- `components/Roue.js` : dessin en pixels, sans échelle. Zoomer = changer de roue : `preparer(A, B, w)` associe chaque case de la
-  roue de w à la même case dans la roue du dessous, `glisse` dessine l'entre-deux à l'instant `S.tr.t` (0 à 1), poussé par la
-  molette, les doigts ou une animation. `viserCran` garde la même personne visée d'un cran à l'autre ; un geste = une génération
-  (l'élan du pavé tactile est ignoré). `habiller` prépare couleurs et textes (`versions`, même façon d'écrire sur tout un cercle).
+- Troisième version (23 décembre 2026 au soir) : une image fixe, avec un vrai zoom et un vrai déplacement. La deuxième (zoomer =
+  changer de roue) a été refusée par Roman : « on ne sait jamais où on est ». Ne pas y revenir.
+- Géométrie : `lib/roue.js` (`construireRoue`), en pixels au zoom 1 (rayon `R` = place libre). Cercles 1 à 3 (`droit`) : parts
+  égales. Au-delà : arbre rangé (chaque couple exactement au-dessus de son enfant, jamais décalé), cases de même largeur sur un
+  même cercle (`LARGE`). `lire` = cercles écrits dès l'ouverture (`lireMax` : 3 à l'écran, 6 pour l'impression). Les premiers
+  cercles lointains sont plus épais (`poids`). Une case : `{ id, key, g, kind, role, enfant, a0, a1, mid, r0, r1 }` ; `kind` : 0 ancêtre,
+  1 frère ou sœur, 2 déjà dessiné ailleurs, 3 parent inconnu.
+- Clé d'une case = chemin depuis le centre (`p` père, `m` mère ; `c` ou `o` au début pour le couple ; `/n` pour un frère). Chemin complet
+  d'une personne : `cleDe`, `suivre`. Dans `App.js`, `lieu = { root, cle }` ne sert plus qu'aux branches ; `selCle` = case choisie.
+- `components/Roue.js` : vue `{ s, x, y }` (zoom, décalage du centre). `seuil(gr)` = zoom où les noms d'un cercle tiennent à 13 px ;
+  avant, le même texte est dessiné plus petit (un trait sous 4 px, rien sous 1,9 px) ; après, la case se complète. `plafond` arrête
+  le zoom quand la case visée est bien lisible (sinon elle remplit l'écran et on se perd). `suit` garde le nom d'une grande case
+  dans la partie visible. `borner` : la roue ne quitte pas l'écran et revient à sa place en dézoomant. `montrer` amène une case à
+  l'écran, `cadrer` montre une personne avec autant de générations d'ancêtres que l'on peut en lire. `onVue` dit à `App.js` ce que
+  l'on regarde. `touchend` est annulé : sinon le téléphone envoie un second toucher à la fiche qui vient de s'ouvrir.
 - `lib/texteRoue.js` : taille du texte, coupe des noms, place d'un texte et d'une photo dans une case.
-- `components/Repere.js` : toute la famille en petit, avec sa place en rouge. `components/Branches.js` : les mêmes ancêtres en
+- `components/Repere.js` : toute la roue en petit, avec le cadre de la vue (`vue(v)`) ; y toucher ou y glisser déplace la roue (`aLEndroit`).
+  `components/Branches.js` : les mêmes ancêtres en
   cartes (HTML), 2 à 4 générations selon l'écran, bouton « … ancêtres » au bout des lignes ; de gauche à droite, ou de bas en haut
   sur téléphone.
 - `components/Fil.js` + `filDe` / `auDessus` (`lib/model.js`) : le fil écrit, en liste ou en ligne ; `cle` = le chemin exact suivi.
-- `model.roueDe({ root, avail, rond, fratries, bord })` donne la roue et la garde en mémoire. `locate` (`App.js`) choisit la roue où
-  le nom d'une personne est écrit : vérifié pour les 3 017 personnes du 23 décembre 2026. `wheelLayout.js` ne sert plus qu'aux
+- `model.roueDe({ root, avail, rond, fratries, bord, lireMax })` donne la roue et la garde en mémoire. Avec les frères et sœurs, les
+  3 106 personnes du 23 décembre 2026 y sont toutes, chacune avec son nom ; `locate` (`App.js`) les affiche au besoin.
+  `wheelLayout.js` ne sert plus qu'aux
   lignées et au dessin ancien. Supprimés : `Wheel.js`, `Tree.js`, `roundLayout.js`, `fullLayout.js`, `treeLayout.js`.
 - Ronds de profil : `lib/photos.js` (`portraitDe` = photo validée, sinon meilleur `portrait` ou `photo` de confiance 50 et
   plus, ceux dont le visage est cadré d'abord ; `cadrage` = style CSS), `components/Rond.js` (fil, carte du téléphone),
@@ -267,6 +273,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   en part de la largeur et de la hauteur, rayon en part de la largeur ; à remplir à chaque portrait ajouté, sinon le haut
   de l'image est pris. `rond` dans `construireRoue` réserve la place du rond (`caser` : à côté, au-dessous ou au bout du
   texte). Réglage gardé : `roue-photos`.
+- Fiche (`components/Fiche.js`) : `enOrdre` trie une copie de `arc` sur `d` et garde `pos`, la place dans la base (« Retirer » s'en sert) ;
+  `minuscule` écrit `job` entre parenthèses sous les dates.
 - Textes lisibles (23 décembre 2026) : `lib/model.js` : `enClair` (abréviations de dates en toutes lettres), `years(p, true)`
   (version longue ; la courte reste sur la roue), `sous` et `epoque` (rois, présidents, Flandre en phrase), `auDessus` (nombre
   d'ancêtres et lignée la plus longue). `lib/names.js` : `USUEL` = prénom d'usage. Carte : `enFrancais` (noms du fond de carte),

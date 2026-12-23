@@ -4,7 +4,8 @@
 // dans un cadre hors de l'écran, puis posée sur la page.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import Roue, { PERE, MERE, deQui } from './Roue';
+import Roue, { PERE, MERE } from './Roue';
+import { deQui } from '@/lib/roue';
 import { auDessus, relation, years, capital } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
@@ -34,7 +35,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
   const [etat, setEtat] = useState('Dessin de la page…');
   const wheel = useRef(null);
   const { R, finesse } = FORMATS[format];
-  const geo = useMemo(() => model.roueDe({ bord, fratries, avail: R, rond: photos ? 30 : 0, root }), [model, bord, fratries, R, root, photos]);
+  const geo = useMemo(() => model.roueDe({ bord, fratries, avail: R, rond: photos ? 30 : 0, root, lireMax: 6 }), [model, bord, fratries, R, root, photos]);
   const D = 2 * (Math.max(R, geo.R) + 6);
 
   useEffect(() => {
@@ -136,7 +137,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         </div>
       </div>
       <div className="impression-atelier" style={{ width: D, height: D }} aria-hidden="true">
-        <Roue ref={wheel} model={model} geo={geo} geoDe={() => geo} cle={cle} colorMode={colorMode} photos={photos} selected={null} onSelect={() => {}} onRoot={() => {}} fontFamily={fontFamily} finesse={finesse} />
+        <Roue ref={wheel} model={model} geo={geo} cle={cle} colorMode={colorMode} photos={photos} selected={null} onSelect={() => {}} fontFamily={fontFamily} finesse={finesse} />
       </div>
       {image && createPortal(<><style>{`@page { size: ${format} landscape; margin: 0; }`}</style><img className="impression-page" src={image} alt="" /></>, document.body)}
     </div>

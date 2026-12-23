@@ -39,7 +39,8 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D9 | Relire tout le site comme un membre de la famille qui l'ouvre pour la première fois : corriger ce qui n'est pas clair (écrans et textes de l'interface, pas le contenu des fiches) | une trentaine de textes et d'écrans clarifiés, propositions P1 à P8 | fait (23 décembre) |
 | D10 | La roue s'ouvre complète, avec toutes les générations | 20 générations visibles à l'ouverture | fait (23 décembre) |
 | D11 | Zoom et branches clairs : zoomer remonte une branche, noms toujours écrits, « parents de … », « Vous êtes ici », branches en cartes | 3 017 personnes sur 3 017 avec leur nom écrit | fait (23 décembre) |
-| D12 | Fiche en ordre chronologique et ligne « métier / mandat » en haut (demande de Nils, voir plus bas) | une seule liste, triée sur `d` | à faire |
+| D12 | Fiche en ordre chronologique et ligne « métier / mandat » en haut (demande de Nils, voir plus bas) | une seule liste, triée sur `d` | fait (23 décembre) |
+| D13 | Roue comme une carte fixe : vrai zoom et déplacement, petite carte avec le cadre de la vue, parents exactement au-dessus de l'enfant (retour de Roman : la version D11 « on ne sait jamais où on est ») | 3 106 personnes sur 3 106 avec leur nom écrit | fait (23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
@@ -77,7 +78,9 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 
 Format : date, de qui, pour qui, quoi.
 
-- **23 décembre 2026, Nils pour Roman : fiche individuelle, nouvelle présentation demandée par Nils, pour toutes les fiches (près de 3 000), pas urgent** (`components/Fiche.js`) :
+- **23 décembre 2026, Roman : accord donné d'avance aux demandes de Nils écrites ici** ; le Claude de Roman les fait sans redemander
+  (restent à confirmer : supprimer des données, changer une table existante).
+- **(Fait le 23 décembre 2026)** **23 décembre 2026, Nils pour Roman : fiche individuelle, nouvelle présentation demandée par Nils, pour toutes les fiches (près de 3 000), pas urgent** (`components/Fiche.js`) :
   1. enlever les titres « Fonctions et mandats », « Titres et distinctions », « Faits », « Œuvres », « Documents et archives »,
      « À vérifier » : une seule liste, **du plus ancien en haut au plus récent en bas** ;
   2. tout en haut de la fiche, une seule ligne très courte « Métier / mandat », entre parenthèses, dans l'ordre des dates, par
