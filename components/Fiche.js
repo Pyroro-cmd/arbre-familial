@@ -1,5 +1,6 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
@@ -26,8 +27,17 @@ function Chips({ list, P, onOpen }) {
   );
 }
 
-// Grande image avec sa légende, sa source, sa licence et son badge.
+// Les fenêtres (image, formulaires) s'ouvrent au-dessus de toute la page. Rangées dans la fiche, elles restaient coincées dans son
+// panneau et coupées (Safari).
+const Fenetre = ({ children }) => createPortal(children, document.body);
+
+// Grande image avec sa légende, sa source, sa licence et son badge. Se ferme avec ×, un clic à côté ou la touche Échap.
 function Visionneuse({ im, id, onClose, onRemoved }) {
+  useEffect(() => {
+    const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); onClose(); } };
+    window.addEventListener('keydown', k, true);
+    return () => window.removeEventListener('keydown', k, true);
+  }, [onClose]);
   return (
     <div className="modal visionneuse" role="dialog" aria-label="Image" onClick={onClose}>
       <figure className="modal-card" onClick={(e) => e.stopPropagation()}>
@@ -37,6 +47,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
           <div><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
           {(im.s || im.l) && (
             <small className="credit">
+              {im.k !== 'document' && "D'où vient l'image : "}
               {im.u ? <a href={im.u} target="_blank" rel="noreferrer">{im.s || 'Source'}</a> : im.s}
               {im.l ? ` (${im.l})` : ''}
             </small>
@@ -177,12 +188,17 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       </div>
       {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>sur la roue</small></button>}
 
+      {profil && profil.k !== 'document' && (
+        <p className="origine">Photo : {profil.u ? <a href={profil.u} target="_blank" rel="noreferrer">{profil.s || 'voir la source'}</a> : profil.s || 'album de la famille'}{profil.l ? ` (${profil.l})` : ''}</p>
+      )}
+
       {gal.length > 0 && (
         <section className="galerie" aria-label="Images">
           {gal.map((im) => (
             <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${labelOf(im)}${textOf(im) ? ' : ' + textOf(im) : ''}`}>
               <img src={im.src} alt={im.t || labelOf(im)} loading="lazy" onError={() => setGoneImg((g) => [...g, im.key])} />
               <span>{labelOf(im)}</span>
+              {im.s && im.k !== 'document' && <small>{im.s}</small>}
             </button>
           ))}
         </section>
@@ -215,27 +231,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {p.note && <p className={'note' + (id === 'gerard' || id === 'bernadette' ? ' petite' : '')}>{p.note}</p>}
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
 
-      {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}
-      {p.par.length > 0 && (<section><h3>Parents</h3><Chips list={p.par} P={P} onOpen={onOpen} /></section>)}
-      {p.ch.length > 0 && (<section><h3>Enfants</h3><Chips list={p.ch} P={P} onOpen={onOpen} /></section>)}
-      {p.sib.length > 0 && (<section><h3>Frères et sœurs</h3><Chips list={p.sib} P={P} onOpen={onOpen} /></section>)}
-
-      <div className="actions">
-        {others > 1 && onOther && (
-          <button onClick={onOther} title={`Présent(e) ${others} fois dans la roue (ancêtre commun à plusieurs branches)`}>
-            {others === 2 ? "Voir l'autre occurrence" : `Voir l'occurrence suivante (${others} dans la roue)`}
-          </button>
-        )}
-        {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
-        {onPrint && <button onClick={onPrint}>Imprimer sa roue</button>}
-        <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
-        {!p.photo && !photoSent ? <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>
-          : <a className="btn-link" href={`/photos?p=${id}`}>Envoyer d'autres photos</a>}
-      </div>
-      {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
-
-      <Souvenirs id={id} p={p} />
-
+      {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
       {p.arc && p.arc.length > 0 && (
         <section className="archives">
           <h3>Archives et faits</h3>
@@ -273,6 +269,28 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           )}
         </section>
       )}
+
+      {p.spl.length > 0 && (<section><h3>{p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Époux' : 'Épouse'}</h3><Chips list={p.spl} P={P} onOpen={onOpen} /></section>)}
+      {p.par.length > 0 && (<section><h3>Parents</h3><Chips list={p.par} P={P} onOpen={onOpen} /></section>)}
+      {p.ch.length > 0 && (<section><h3>Enfants</h3><Chips list={p.ch} P={P} onOpen={onOpen} /></section>)}
+      {p.sib.length > 0 && (<section><h3>Frères et sœurs</h3><Chips list={p.sib} P={P} onOpen={onOpen} /></section>)}
+
+      <div className="actions">
+        {others > 1 && onOther && (
+          <button onClick={onOther} title={`Présent(e) ${others} fois dans la roue (ancêtre commun à plusieurs branches)`}>
+            {others === 2 ? "Voir l'autre occurrence" : `Voir l'occurrence suivante (${others} dans la roue)`}
+          </button>
+        )}
+        {hasPlaces && <button onClick={() => onMap(id)}>Voir ses lieux sur la carte</button>}
+        {onPrint && <button onClick={onPrint}>Imprimer sa roue</button>}
+        <button onClick={() => setForm(true)}>Signaler une erreur ou compléter</button>
+        {!p.photo && !photoSent ? <button onClick={() => setPhotoForm(true)}>Envoyer une photo</button>
+          : <a className="btn-link" href={`/photos?p=${id}`}>Envoyer d'autres photos</a>}
+      </div>
+      {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
+
+      <Souvenirs id={id} p={p} />
+
       {notices.length > 0 && (
         <section>
           <h3>Récits où l'on parle {p.sx === 'F' ? "d'elle" : 'de lui'}</h3>
@@ -312,11 +330,11 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
       {vue && (
-        <Visionneuse im={vue} id={id} onClose={() => setVue(null)}
-          onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} />
+        <Fenetre><Visionneuse im={vue} id={id} onClose={() => setVue(null)}
+          onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} /></Fenetre>
       )}
-      {photoForm && <PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} />}
-      {form && <CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} />}
+      {photoForm && <Fenetre><PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} /></Fenetre>}
+      {form && <Fenetre><CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} /></Fenetre>}
     </aside>
   );
 }

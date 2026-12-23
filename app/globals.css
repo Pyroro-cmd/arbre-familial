@@ -782,6 +782,8 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .vignette { flex: 0 0 auto; width: 92px; border: 0; padding: 0; background: none; cursor: zoom-in; text-align: left; }
 .vignette img { display: block; width: 92px; height: 70px; object-fit: cover; border-radius: 8px; border: 1px solid #E2DCCD; background: #F3EFE6; }
 .vignette span { display: block; font-size: 13px; color: #555; margin-top: 2px; }
+.vignette small { display: block; font-size: 11px; color: var(--mute); }
+.origine { margin: 10px 0 0; font-size: 13px; color: var(--mute); }
 .visionneuse figure { margin: 0; max-width: min(92vw, 900px); }
 .visionneuse figure img { display: block; max-width: 100%; max-height: 72vh; margin: 0 auto; border-radius: 8px; }
 .visionneuse figcaption { margin-top: 8px; font-size: 14px; display: grid; gap: 4px; }
