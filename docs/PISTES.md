@@ -604,7 +604,7 @@ Adèle Marcelle Victoire Grivot, mariée à Chécy le 30 novembre 1830 avec un B
 signe en 1855 ; Dufour-Rouard, maire de Chécy.
 
 **Marie Rose Le Coedic** : l'arbre « alchrist22 » en donne une née à Saint-Mayeux le 22 octobre 1798, fille de Jacques Le Coedic (1750-1812) et de
-Marie Rose Minguy (morte en 1821), sans mari connu. Très possible, pas prouvé : pas de lien créé. À confirmer par le mariage du 30 mai 1818.
+Marie Rose Minguy (morte en 1821), sans mari connu. **Confirmé le 23 décembre 2026** par l'index Généarmor du mariage du 30 mai 1818, qui nomme ses parents : liens créés (voir « Côtes-d'Armor » dans N6).
 
 **Méthode des Archives du Loiret** (archives-loiret.fr) : clic « Continue » à faire par la personne, une fois. Même logiciel que l'Eure-et-Loir :
 page `/faire-vos-recherches/archives-numerisees/etat-civil`, moteur `arko_default_61e6b3f775f99`, champ commune
@@ -650,8 +650,28 @@ environ) ; `/ark:/75241/<id>/manifest` donne toutes les images ; image : `<adres
 page ; `/_recherche-api/visionneuse-infos/arko_default_64ca19f9b29b5/<fiche>/arko_default_64ca1b1754490/image/<id>` donne les images.
 **Yvelines** : le clic « Continue » marche aussi dans le navigateur de l'appli ; une recherche sur l'année 1917 ne donne aucun registre en ligne.
 
+**Troisième lot (Côtes-d'Armor, index seulement)** : cinq derniers ancêtres (deux Pennehouat, Perrot, deux Boncors) et Marie Rose Le Coedic.
+51 fiches créées, dont 8 ancêtres directs. Trace : `scripts/archives/2026-12-23-index-cotes-darmor.*`.
+
+**Méthode Côtes-d'Armor** : `genearmor.cotesdarmor.fr/recherche` (gratuit, sans compte) : index du Centre généalogique, par nom, prénom et commune,
+avec les parents ; réponse en 10 à 60 secondes ; ne pas remplir le nom du conjoint (erreur du site). Pour les actes : la salle virtuelle
+(`sallevirtuelle.cotesdarmor.fr/EC/ecx/connexion.aspx`) remarche ; elle demande d'accepter des conditions de réutilisation (accord de Nils ou Roman
+à demander, pas encore donné).
+
+**Doutes et pistes, Côtes-d'Armor** (rien de créé) :
+- Parents de Jean François Boncors : Martin Boncors × Marie Riou (arbre) ou Marin Boncors × Françoise Floho (index du mariage de 1755).
+- Jean Saladin mort le 4 février 1844 (arbre) ou le 2 (index).
+- Louis Marie Pennehouat (1832), frères et sœurs possibles : Rolland (× Guervenou), Joseph Marie (× Le Cam), Marie Catherine (Bothoa, 8 mai 1833 ;
+  père écrit « Pierre »). Son mariage avec Marie Renée Perrot n'est pas dans l'index.
+- Julien Perrot (1806), frères et sœurs possibles à Kerien : Marie (1808), Marie Renée (1810), Marie Louise (1813), enfants de Claude et d'Anne Riou ;
+  Jean Marie (1805, père écrit « Eusèbe »). Fiches à créer après lecture.
+- François Louis Léopold Boncors (× Jeanne Marie Bougeard), sans doute frère d'Auguste ; son fils Ange Marie épouse Louise Félicie en 1904, d'où
+  Georges Léopold Ange Marie (8 novembre 1905) : lien possible avec le poète Auguste Boncors, né en 1905.
+- Demi-frères et sœurs de Jeanne Marie Angélique Georges (père remarié le 28 mai 1807 avec Marguerite Catherine Jégouic) : Eugène et Marie Angélique
+  (morts en octobre 1817), Rosalie Marie (mariée en 1840, morte le 6 mai 1898).
+
 **Reste** :
 - Dates exactes des huit frères et sœurs d'Émilie Bouchard (Bordeaux, 1863-1878 : tables décennales 7 E) ; acte de décès de Clara (1921) et de Julien (1921).
 - Justa Élise van Renynghe (Poperinge, 1838) et la naissance de William (Dixmude, 1867) : Belgique.
-- Pennehouat, Perrot, les deux Boncors : Lanrivain, Saint-Nicolas-du-Pélem, Rostrenen (site des Côtes-d'Armor en panne le 23 décembre).
+- Pennehouat, Perrot, Boncors, Saladin, Le Coedic : actes eux-mêmes à lire (voir ci-dessous).
 - Décès : Jean Trentesaux (Tourcoing, 22 juillet 1901), Marie Louise Destombes (Tourcoing, 9 octobre 1913), Marie Élise Lecomte (1927 ?).
