@@ -474,7 +474,10 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    n° 1715, 15 novembre n° 1967 (testament enregistré en février 1895, inventaire en juin, renonciation en octobre, cession en janvier
    1896, liquidation en mai 1896). Registres des déclarations pas en ligne (d'après la page du site). La mère n'est ni à Faucheron ni
    à Dodet dans la table des décès du 16e, 1er janvier-16 septembre 1895 (V4E 10016) : morte ailleurs, à chercher à Verzy (Marne) et
-   Chaumont. Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
+   Chaumont. Verzy, repéré mais pas encore lu (accord de Nils attendu sur les conditions du site, qui interdisent de diffuser les
+   images : mettre un lien, pas de copie) : table décennale 1893-1902, 125 M 157, https://archives.marne.fr/ark:/86869/bzs7gd2mt3q0
+   (21 vues) ; actes 1893-1902, 2 E 726/18, https://archives.marne.fr/ark:/86869/rktp6s901wc2 (344 vues).
+   Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
    tables ; image directe `/_recherche-images/show/<a>/image/<b>/<n>/full/full/0/default.jpg` (n commence à 0).
 6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888).
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).

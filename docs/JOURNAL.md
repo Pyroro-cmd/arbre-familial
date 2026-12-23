@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-23, Nils : décès de Victoire Faucheron (janvier 1895) : registres de Verzy repérés aux Archives de la Marne (table 125 M 157, actes 2 E 726/18), pas encore lus : accord de Nils attendu sur les conditions du site (pas de diffusion des images). Liens dans `docs/PISTES.md`.
 - 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.
 - 2026-12-23, Nils : textes à jour des deux courriels sur Angélique Dodet redonnés à Nils (phrase sur Carbonel corrigée ; tutelle des enfants, justice de paix du Havre 1883-1888, ajoutée pour les AD76) ; pas encore envoyés.
 - 2026-12-23, Nils : délibérations de Saint-Yon 1880-1884 (table et séances clés) : rien sur Angélique Dodet ; le Dr Cortyl ne dirige l'asile que depuis le 16 juillet 1882 (avant : Dr Rousselin) ; pression du préfet pour faire sortir des malades (10 juillet 1882) ; enquête sur les familles décidée après sa mort (21 avril 1883). Recherches en ligne de N1 closes, restent les courriels.
