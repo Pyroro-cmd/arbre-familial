@@ -451,7 +451,13 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    aucune mère Dodet. Naissances de Saint-Étienne-du-Rouvray 1873-1892 (4 E 10029 et 10032) : aucun « Certain ». La piste d'une folie
    liée à un accouchement n'a donc aucun appui (fausse couche ou naissance ailleurs non exclues). Trouvé au passage : transcription
    de l'acte de décès d'Angélique au Havre le 7 avril 1884 (n° 864, vue 223) : 40 rue d'Albanie ; simple envoi groupé de l'asile.
-2. Presse du Havre, 1882 à février 1883 (Nutrisco, Gallica) : fait divers, vente du fonds, faillite ; « rue d'Albanie », « Certain ».
+2. **Presse, en partie faite le 23 décembre 2026** (Nutrisco, https://nutrisco-patrimoine.lehavre.fr) : *Le Petit Havre* n'y commence
+   que le 1er septembre 1882 (121 numéros en 1882) et n'est pas en mode texte pour ces années : aucune recherche par mot possible, il
+   faudrait lire les images (chronique locale). **Mais l'Almanach du commerce du Havre est cherchable** (1865-1889) : 1869 « Dodet et
+   Certain », parc aux huîtres et restaurant ; 1870 Certain seul ; 1872-1876 rien ; 1877 à 1884 « Certain, fruitier », étal 2 de la
+   place du Vieux-Marché ; absent en 1885 ; la mère, étal 92 (poisson). Donc pas de trace d'une fermeture en 1882. À chercher :
+   dissolution de la société Dodet et Certain (vers 1869-1870, tribunal de commerce). Méthode : `/services/ContentSearch?ark=<ark
+   sans préfixe>&query=Certain` (réponse par page ; `PAG_n` = vue n), arks dans `scripts/archives/2026-12-23-almanach-*`.
 3. Délibérations de Saint-Yon, L8 : seulement les séances de 1882 à début 1883, plus l'enquête sur les ressources des familles.
 4. Conseil de famille et tutelle de Joseph Henri et Marie (justice de paix du Havre, 1883, 1885, 1888) : non cherché.
 5. Succession de Jean-Baptiste Désiré Dodet (Paris, mort le 21 mai 1885) : ses petits-enfants héritent à la place de leur mère ;
