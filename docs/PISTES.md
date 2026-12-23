@@ -461,7 +461,10 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    faudrait lire les images (chronique locale). **Mais l'Almanach du commerce du Havre est cherchable** (1865-1889) : 1869 « Dodet et
    Certain », parc aux huîtres et restaurant ; 1870 Certain seul ; 1872-1876 rien ; 1877 à 1884 « Certain, fruitier », étal 2 de la
    place du Vieux-Marché ; absent en 1885 ; la mère, étal 92 (poisson). Donc pas de trace d'une fermeture en 1882. À chercher :
-   dissolution de la société Dodet et Certain (vers 1869-1870, tribunal de commerce). Méthode : `/services/ContentSearch?ark=<ark
+   dissolution de la société Dodet et Certain (vers 1869-1870, tribunal de commerce). **Date de l'association (analyse du 23 décembre 2026) : après le mariage
+   d'après tout ce qui est lu.** Août 1867 : Certain « employé » au Havre, Dodet propriétaire à Paris ; septembre 1868 : Certain marchand
+   d'huîtres en gros au 4 rue de l'Église (adresse de la société en 1869), Dodet « rentier » au Havre ; 1869 : société ; 1870 : Certain seul. À vérifier :
+   almanachs de 1867 et 1868 (résultat jamais noté), contrat de mariage du 6 août 1867, acte de société au tribunal de commerce du Havre. Méthode : `/services/ContentSearch?ark=<ark
    sans préfixe>&query=Certain` (réponse par page ; `PAG_n` = vue n), arks dans `scripts/archives/2026-12-23-almanach-*`.
 3. **Fait le 23 décembre 2026 : délibérations de Saint-Yon, L8** (`/ark:/50278/vtab5543ded8e9ce477/dao/0/<vue>`, page paire p = vue
    p/2+2). Table des matières lue : tout est administratif (budget, marchés, personnel), ni Certain ni Dodet. Corps du volume : seules
