@@ -35,6 +35,8 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D5 | Même style sur Fiche, Carte, Lignées, Métiers, Récits (titres, boutons, textes) | mêmes tailles de texte partout | fait (23 décembre) |
 | D6 | Roue : cases de même taille sur chaque cercle, lien père/mère constant, bouton « Frères et sœurs », téléphone (carte courte, commandes en bas) | tous les ancêtres écrits sur les 9 écrans testés | fait (23 décembre) |
 | D7 | Photos de profil : ronds sur la roue, plus de portraits affichés | 22 personnes avec portrait avant, 61 après | fait (23 décembre) |
+| D8 | Portraits : tableaux, dessins, gravures et bustes, pas seulement des photos | portraits sûrs ajoutés, douteux écartés | en cours (Roman, 23 décembre) |
+| D9 | Relire tout le site comme un membre de la famille qui l'ouvre pour la première fois : corriger ce qui n'est pas clair (écrans et textes de l'interface, pas le contenu des fiches) | aucun mot incompris, propositions classées | en cours (Roman, 23 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
