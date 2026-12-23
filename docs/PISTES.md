@@ -585,8 +585,20 @@ fiche. **Marie Rose Le Coedic : parents pas trouvés** ; ils sont sûrement nomm
 aussi : mariage Fery-Pinsivy (Mûr-de-Bretagne, 12 avril 1836). Au 23 décembre 2026, l'ancienne salle virtuelle des Côtes-d'Armor est en
 panne (erreur du serveur) et ces deux communes ne sont pas encore sur le nouveau moteur (recherche.archives.cotesdarmor.fr) : réessayer.
 
-**Saladin-Hervault (Rostrenen) et Grivot-Dufour (Chécy)** : rien dans les arbres « dlp2010 » et « 081261 » ; passer par les actes
-(naissance de Marie Françoise Saladin, 1840 ; mariage Rabourdin-Grivot, Chécy, 1855).
+**Jérôme Auffret et Louise Guédès : parents trouvés** (acte lu, Saint-Ségal, 7 janvier 1806 ; les arbres en ligne disent 7 février).
+**Jean Louis Cévaër et Marie Louise Guillamot : parents trouvés** (acte lu, Quimerch, 15 septembre 1809). Naissance de Catherine
+Cévaër lue : 6 avril 1820, pas le 20. Le « Sébastien Cévaër » témoin en 1846 est sans doute le cousin du père, déjà témoin en 1809.
+**Pas repris** : l'arbre « annie3849 » donne à Yves Guillamot (1738) et à Françoise Riou (1747) des parents nés en 1723-1732, et deux
+frères de Catherine, René et Yves, nés en 1819 : absents de la table des naissances de Quimerch de 1819. Reste à lire : décès de Jérôme
+(janvier 1827), de Louise (31 octobre 1834) ; mariages de 1779, 1780 et 1782 ; famille Mazé (François, oncle de Jérôme).
+
+**Pierre Jean Saladin et Marie Françoise Hervault (Hervo) : parents trouvés** par l'arbre « jmeurgey », qui cite l'état civil sur
+Filae : actes à lire (Rostrenen, mariages du 8 février 1797, du 20 octobre 1814 et du 22 octobre 1833).
+
+**Grivot-Dufour (Chécy)** : seulement la date du mariage Rabourdin-Grivot (12 juin 1855) ; aucun arbre ne donne leurs parents.
+
+**Finistère, trouver un registre** : `/archive/resultats/etatcivil/tableau/<fonds>/n:138/limit:50/page:<n>?RECH_commune=<commune>&REch_commune=<commune>`
+(fonds : `FRAD029_00003E277` pour Quimerch) ; `/ark:/72506/<id>/manifest` donne les images (une demande à la fois, sinon refus).
 
 **Méthode des Archives de la Haute-Saône** (archives.haute-saone.fr, s'ouvre seul) : liste des registres par
 `/archive/resultats/etatcivil2/n:119?RECH_commune=<commune>&RECH_date_debut=…&RECH_date_fin=…&type=etatcivil2` (anciens registres
