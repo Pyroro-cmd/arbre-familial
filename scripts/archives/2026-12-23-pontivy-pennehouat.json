@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "Naissance de Louis Marie Pennehouat ; Boncors et Floho à Pontivy",
+ "fiches_creees": {
+  "bon_mad27": {
+   "n": "Madeleine Boncors",
+   "b": "24 octobre 1727, Pontivy",
+   "d": "",
+   "note": "Sœur aînée de Jean François Boncors.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324",
+     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Madeleine Boncors à Pontivy, le 24 octobre 1727, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Sébastien Le Bihan ; marraine : Madeleine Pinet.",
+     "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324 ; lu le 23 décembre 2026",
+     "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324",
+     "conf": 90,
+     "d": "1727-10-24"
+    }
+   ]
+  }
+ },
+ "actes": [
+  {
+   "k": "document",
+   "t": "Naissance de Louis Marie Pennehouat (écrit « Pennehoat ») le 3 novembre 1832 à sept heures du matin, au village de Guernangroch, à Saint-Nicolas-du-Pélem. Son père Guillaume, laboureur, a 62 ans ; sa mère Anne Le Neun, 44 ans.",
+   "s": "Archives départementales des Côtes-d'Armor, Saint-Nicolas-du-Pélem, naissances 1832, acte 92, 5 Mi EC 312, vue 50 ; lu le 23 décembre 2026",
+   "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025480076580",
+   "conf": 95,
+   "d": "1832-11-03",
+   "personnes": [
+    "fv_pennehouat1832",
+    "fv_pennehouat1771",
+    "fv_leneun1789"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Baptême de Jean François Boncors à Pontivy, le 30 novembre 1729, jour de sa naissance. Il est le fils de Marin Boncors et de Françoise Floho. Parrain : Jean-Baptiste Allio ; marraine : Anne Françoise Oger.",
+   "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1729, 1 Mi EC 178 R5, vue 374 ; lu le 23 décembre 2026",
+   "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/374",
+   "conf": 95,
+   "d": "1729-11-30",
+   "personnes": [
+    "boncors_jf",
+    "fv_boncors0",
+    "fv_riou0"
+   ]
+  },
+  {
+   "k": "document",
+   "t": "Baptême de Madeleine Boncors à Pontivy, le 24 octobre 1727, jour de sa naissance. Elle est la fille de Marin Boncors et de Françoise Floho. Parrain : Sébastien Le Bihan ; marraine : Madeleine Pinet.",
+   "s": "Archives départementales du Morbihan, Pontivy, baptêmes 1727, 1 Mi EC 178 R5, vue 324 ; lu le 23 décembre 2026",
+   "u": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta89d4fd5dd3643205/daogrp/0/324",
+   "conf": 90,
+   "d": "1727-10-24",
+   "personnes": [
+    "bon_mad27",
+    "fv_boncors0",
+    "fv_riou0"
+   ]
+  }
+ ],
+ "champs_modifies": {
+  "fv_pennehouat1832": {
+   "b": "3 novembre 1832, Saint-Nicolas-du-Pélem",
+   "unc": ""
+  },
+  "fv_pennehouat1771": {
+   "job": "Laboureur"
+  },
+  "fv_leneun1789": {
+   "job": "Ménagère"
+  },
+  "boncors_jf": {
+   "b": "30 novembre 1729, Pontivy"
+  }
+ },
+ "avant": {
+  "fv_boncors0": {
+   "n": "Marin Boncors",
+   "b": "",
+   "d": "entre 1755 et 1776",
+   "note": "Habitant de Pontivy. Nom écrit aussi Martin.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ]
+   ],
+   "line": "af60",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    }
+   ]
+  },
+  "fv_riou0": {
+   "n": "Françoise Floho",
+   "b": "",
+   "d": "avant 1755",
+   "note": "Un arbre en ligne l'appelle Marie Riou ; l'acte de mariage de son fils, en 1755, la nomme Françoise Floho.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "boncors_jf",
+     "n": "Jean François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    }
+   ]
+  },
+  "fv_pennehouat1832": {
+   "n": "Louis Marie Pennehouat",
+   "b": "1832, Saint-Nicolas-du-Pélem",
+   "d": "24 septembre 1902, Lanrivain",
+   "note": "",
+   "sp": "Marie Renée Perrot",
+   "spl": [
+    {
+     "id": "fv_perrot1838",
+     "n": "Marie Renée Perrot"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pennehouat1771",
+     "n": "Guillaume Pennehouat"
+    },
+    {
+     "id": "fv_leneun1789",
+     "n": "Anne Le Néun"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    },
+    {
+     "id": "pen_jo63",
+     "n": "Joseph Marie Pennehouat"
+    },
+    {
+     "id": "pen_lo65",
+     "n": "Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_jm67",
+     "n": "Jean Marie Pennehouat"
+    }
+   ],
+   "sib": [],
+   "unc": "Né en 1832 ou 1833 d'après son âge à sa mort (69 ans), plus tard d'après celui de 1860 (25 ans) : acte de naissance à chercher.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Lanrivain, naissances 1860, acte 39, 5 Mi EC 711, vue 341",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482372295"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Lanrivain, mariages 1890, acte 1, 5 Mi EC 1810, vue 99",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Lanrivain, décès 1902, acte 31, 5 Mi EC 1995, vue 43",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=092663674734255"
+    ]
+   ],
+   "line": "pen",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Maréchal-ferrant, forgeron",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Lanrivain ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1860-06-06"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Guillaume Marie Pennehouat à Lanrivain, le 6 juin 1860 à dix heures du matin. Son père Louis, 25 ans, est maréchal-ferrant ; sa mère Marie Renée Perrot, 22 ans, est fileuse (« filandière »). Le premier témoin est Rolland Marie Pennehouat, charpentier, 43 ans.",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, naissances 1860, acte 39, 5 Mi EC 711, vue 341 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482372295",
+     "conf": 95,
+     "d": "1860-06-06"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Guillaume Marie Pennehouat, maréchal-ferrant, 29 ans, et de Léonie Anne Marie Féry, institutrice, 30 ans, à Lanrivain, le 15 janvier 1890. Louis Pennehouat, maréchal-ferrant, est présent ; sa femme Marie Renée Perrot est morte, comme les deux parents de la mariée. Le premier témoin est Théophile Marie Désiré Féry, huissier à Saint-Nicolas-du-Pélem, frère de la mariée.",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, mariages 1890, acte 1, 5 Mi EC 1810, vue 99 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+     "conf": 95,
+     "d": "1890-01-15"
+    },
+    {
+     "k": "document",
+     "t": "Décès de Louis Pennehouat, forgeron, au bourg de Lanrivain, le 24 septembre 1902 à sept heures du soir, à 69 ans. Né à Saint-Nicolas-du-Pélem, fils de Guillaume et d'Anne Le Neun, veuf de Marie Renée Perrot. Deux de ses fils le déclarent : Guillaume, forgeron mécanicien, et Joseph, forgeron à Magoar.",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, décès 1902, acte 31, 5 Mi EC 1995, vue 43 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=092663674734255",
+     "conf": 95,
+     "d": "1902-09-24"
+    }
+   ]
+  },
+  "fv_pennehouat1771": {
+   "n": "Guillaume Pennehouat",
+   "b": "1771, Lanrivain",
+   "d": "av. 1852",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_leneun1789",
+     "n": "Anne Le Néun"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pennehouat0",
+     "n": "Rolland Pennehouat"
+    },
+    {
+     "id": "fv_leperon0",
+     "n": "Marie Le Péron"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_pennehouat1832",
+     "n": "Louis Marie Pennehouat"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "pen",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_leneun1789": {
+   "n": "Anne Le Néun",
+   "b": "1789",
+   "d": "1863",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pennehouat1771",
+     "n": "Guillaume Pennehouat"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_leneun0",
+     "n": "Marc Le Néun"
+    },
+    {
+     "id": "fv_leflohic0",
+     "n": "Anne Le Flohic"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_pennehouat1832",
+     "n": "Louis Marie Pennehouat"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "af58",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "boncors_jf": {
+   "n": "Jean François Boncors",
+   "b": "1730, Pontivy",
+   "d": "",
+   "note": "",
+   "sp": "Geneviève Tual (5 février 1755), Ursule Yvonne Rolland (1774), puis Louise Geffroy (1776)",
+   "spl": [
+    {
+     "id": "tual_g",
+     "n": "Geneviève Tual"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_boncors0",
+     "n": "Marin Boncors"
+    },
+    {
+     "id": "fv_riou0",
+     "n": "Françoise Floho"
+    }
+   ],
+   "ch": [
+    {
+     "id": "boncors_al",
+     "n": "Augustin Louis Boncors"
+    },
+    {
+     "id": "bon_al_half",
+     "n": "Julien René Boncors"
+    },
+    {
+     "id": "bon_al_sib0",
+     "n": "Joseph Boncors"
+    },
+    {
+     "id": "bon_jj56",
+     "n": "Jean Joseph Boncors"
+    },
+    {
+     "id": "bon_jq57",
+     "n": "Jacquette Françoise Boncors"
+    },
+    {
+     "id": "bon_jc59",
+     "n": "Jean Jacques Boncors"
+    },
+    {
+     "id": "bon_jm60",
+     "n": "Joseph Marie Boncors"
+    },
+    {
+     "id": "bon_tl64",
+     "n": "Thérèse Louise Boncors"
+    },
+    {
+     "id": "bon_mi65",
+     "n": "Michel Ange Boncors"
+    },
+    {
+     "id": "bon_yf67",
+     "n": "Yves François Boncors"
+    }
+   ],
+   "sib": [],
+   "unc": "Un arbre en ligne donne sa mère comme Marie Riou ; son acte de mariage la nomme Françoise Floho.",
+   "src": [
+    [
+     "Geneanet, arbre de J.-F. Logéat « Logéat migrant » (captures du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=auffret&p=marie+anne+julie"
+    ],
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Marie Anne Julie Auffret (Auffret, Boncors, Georges, Saladin)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=auffret+l+offret&p=marie+anne+julie&m=A&t=L&v=14"
+    ],
+    [
+     "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire",
+     "https://genearmor.cotesdarmor.fr/recherche"
+    ],
+    [
+     "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42",
+     "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834"
+    ]
+   ],
+   "line": "af60",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors et de Geneviève Tual à Rostrenen, le 5 février 1755. Enfants : Jean Joseph (1756), Jacquette Françoise (1757-1759), Jean Jacques (1759), Joseph Marie (1760), Augustin Louis (27 août 1761), Thérèse Louise (1764), Michel Ange (1765), Yves François (1767) et un second Joseph Marie (15 juin 1771 - 13 novembre 1823). Veuf, il se remarie avec Ursule Yvonne Rolland (19 janvier 1774), puis avec Louise Geffroy (2 juin 1776).",
+     "s": "Généarmor, index du Centre généalogique des Côtes-d'Armor, Rostrenen ; actes à lire ; lu le 23 décembre 2026",
+     "u": "https://genearmor.cotesdarmor.fr/recherche",
+     "conf": 80,
+     "d": "1755-02-05"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Jean François Boncors, 25 ans, de la ville de Pontivy, et de Geneviève Tual, 18 ans, à Rostrenen, le 5 février 1755. Il est le fils de Marin Boncors et de Françoise Floho, déjà morte. Son père a donné son accord devant notaire à Pontivy le 24 janvier. Joseph Tual et Geneviève Nédellec, les parents de la mariée, sont présents, ainsi que Jean Marie Floho.",
+     "s": "Archives départementales des Côtes-d'Armor, Rostrenen, mariages 1755, 5 Mi 277, vue 42 ; lu le 23 décembre 2026",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=051734338589834",
+     "conf": 95,
+     "d": "1755-02-05"
+    }
+   ]
+  }
+ }
+}

@@ -666,9 +666,8 @@ naissance (Marie Renée Perrot : née le 27 novembre 1838, déclarée le 29).
 `scripts/archives/2026-12-23-actes-cotes-darmor.*`. Mère de Jean François Boncors corrigée : Françoise Floho (acte de 1755), et non Marie Riou.
 
 **Doutes et pistes, Côtes-d'Armor** (rien de créé) :
-- Parents de Jean François Boncors : réglé par l'acte de 1755, Marin (ou Martin) Boncors et Françoise Floho, de Pontivy. Suite : registres de Pontivy (Morbihan),
-  naissance vers 1730. Jean Marie Floho, témoin, est sans doute un parent.
-- Louis Marie Pennehouat : **naissance trouvée, à mettre sur la fiche** : 3 novembre 1832 à sept heures du matin, village de Guernangroch, Saint-Nicolas-du-Pélem ;
+- Parents de Jean François Boncors : réglé par l'acte de 1755, Marin (ou Martin) Boncors et Françoise Floho, de Pontivy. Voir « Pontivy » ci-dessous.
+- Louis Marie Pennehouat : **naissance trouvée et mise sur la fiche** : 3 novembre 1832 à sept heures du matin, village de Guernangroch, Saint-Nicolas-du-Pélem ;
   père Guillaume, laboureur, 62 ans, mère Anne Le Neun, 44 ans (acte 92, 5 Mi EC 312, vue 50, `consult.aspx?image=090025480076580`) ; Rolland Marie, charpentier, témoin en 1860, est peut-être son frère.
 - Jean Saladin mort le 4 février 1844 (arbre) ou le 2 (index).
 - Louis Marie Pennehouat (1832), frères et sœurs possibles : Rolland (× Guervenou), Joseph Marie (× Le Cam), Marie Catherine (Bothoa, 8 mai 1833 ;
@@ -679,6 +678,15 @@ naissance (Marie Renée Perrot : née le 27 novembre 1838, déclarée le 29).
   Georges Léopold Ange Marie (8 novembre 1905) : lien possible avec le poète Auguste Boncors, né en 1905.
 - Demi-frères et sœurs de Jeanne Marie Angélique Georges (père remarié le 28 mai 1807 avec Marguerite Catherine Jégouic) : Eugène et Marie Angélique
   (morts en octobre 1817), Rosalie Marie (mariée en 1840, morte le 6 mai 1898).
+
+**Pontivy (23 décembre 2026)** : baptêmes de Jean François Boncors (30 novembre 1729, vue 374) et de sa sœur Madeleine (24 octobre 1727, vue 324) ;
+la mère est bien Françoise Floho dans les deux. **Pas trouvé** : le mariage de Marin et Françoise, sans doute avant 1727 (marges de 1727-1729 parcourues ;
+1726 trop pâle pour une lecture rapide, à relire vues 282-305 ; 1725 et avant pas regardé). Autres enfants : 1730 à début 1733 parcourus par les marges,
+rien vu ; la suite (vues 446-843) reste à faire. Piste : Michelle Boncors, femme de Louis Allano (fille Marie baptisée le 7 juillet 1728, vue 339), sans doute proche de Marin ;
+la famille Allio ou Allioux est marraine ou parrain des deux côtés.
+**Méthode Archives du Morbihan** (sans clic ni compte) : liste par `rechercher.patrimoines-archives.morbihan.fr/archive/resultats/etatcivil/n:6?REch_commune=Pontivy&RECH_unitdate_debut=1700&RECH_unitdate_fin=1760&type=etatcivil`
+(attention aux majuscules) ; images par `/ark:/15049/<id>/manifest` ; lien d'une vue : `/ark:/15049/<id>/daogrp/0/<vue>`. Registres de Pontivy :
+1694-1714 `vta5e84bec798705e08`, 1714-1743 `vta89d4fd5dd3643205`, 1744-1747 `vta31619fbbc8eac3f3`. Noms écrits dans les marges : les lire en bandes étroites.
 
 **Reste** :
 - Dates exactes des huit frères et sœurs d'Émilie Bouchard (Bordeaux, 1863-1878 : tables décennales 7 E) ; acte de décès de Clara (1921) et de Julien (1921).
