@@ -572,6 +572,28 @@ de naissance (an VII ; nom dans la table, acte pas vu dans les vues 11 à 94 de 
 Roubaix ni à Leers de 1823 à 1832) ; le décès de Catherine Selosse ; les parents de Guillaume Agache, d'après l'arbre
 « favrejhas » : Guillaume (1677) × Marie Josèphe Deledalle (1687-1763), mariés en 1714.
 
+**Pierre Fery et Jeanne Claude Jacquot : parents trouvés** (Athesans, Haute-Saône, trois actes lus sur l'image). Mariage du 28 mai
+1792 : lui fils de feu Claude Ferri, sabotier, et de Jeanne Rochet ; elle fille de Didier Jacquot, manouvrier, et de Françoise Girod.
+D'après l'arbre « clarinette19 » : parents de Didier, François Jacquot × Marguerite Bourquenot (Grandvillars, 1726). **Erreur de cet
+arbre, pas reprise** : Françoise Girod (vers 1747) ne peut pas être la fille de Servais Girod (né en 1734, marié en 1764). Reste :
+baptême de Pierre Fery (vers 1765-1770, peut-être Ronchamp ou Vouhenans, où vivent ses frères), mariage Jacquot-Girod (Gouhenans,
+22 janvier 1771), baptême de Didier (Villafans, 3 mai 1744), décès de Pierre (Secenans, 14 novembre 1837).
+
+**Joseph Pinsivy (Pensivy) : parents trouvés**, Hervé Pensivy × Julienne Hervo (arbre « beat75 », d'après l'index Corail-Net), puis
+Louis Pensivy × Michelle Caillibotte et Olivier Hervo × Yvonne Tréguier. Demi-frères et demi-sœurs : listés dans la fiche du père, sans
+fiche. **Marie Rose Le Coedic : parents pas trouvés** ; ils sont sûrement nommés dans son mariage (Saint-Mayeux, 30 mai 1818). À lire
+aussi : mariage Fery-Pinsivy (Mûr-de-Bretagne, 12 avril 1836). Au 23 décembre 2026, l'ancienne salle virtuelle des Côtes-d'Armor est en
+panne (erreur du serveur) et ces deux communes ne sont pas encore sur le nouveau moteur (recherche.archives.cotesdarmor.fr) : réessayer.
+
+**Saladin-Hervault (Rostrenen) et Grivot-Dufour (Chécy)** : rien dans les arbres « dlp2010 » et « 081261 » ; passer par les actes
+(naissance de Marie Françoise Saladin, 1840 ; mariage Rabourdin-Grivot, Chécy, 1855).
+
+**Méthode des Archives de la Haute-Saône** (archives.haute-saone.fr, s'ouvre seul) : liste des registres par
+`/archive/resultats/etatcivil2/n:119?RECH_commune=<commune>&RECH_date_debut=…&RECH_date_fin=…&type=etatcivil2` (anciens registres
+d'église : ajouter `/paroissiaux` après `etatcivil2`). `/ark:/77977/<id>/manifest` donne toutes les images ; image :
+`<adresse>/full/900,/0/default.jpg`, sans jamais demander plus grand que l'original (les registres d'église font environ 2 000 points
+de large) ; lien d'une vue : `/ark:/77977/<id>/daogrp/0/<vue>`.
+
 **Méthode des Archives du Nord** : registres d'une commune par la recherche « état civil » avec le nom de la commune et l'année.
 Dans la visionneuse, `/visualizer/api?arkName=<ark>&uuid=<image>` donne la liste des images par paquets d'une quinzaine (repartir
 de la dernière) ; image : `/images/<uuid>.jpg` ; lien direct : `/ark:/33518/<ark>/<uuid>`. À Roubaix, la table de l'année est

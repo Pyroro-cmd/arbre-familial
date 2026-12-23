@@ -1,0 +1,4541 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "N5, deuxième partie : Fery, Jacquot, Pinsivy, Le Coedic",
+ "fiches_creees": {
+  "ferri_cl": {
+   "n": "Claude Ferri",
+   "b": "",
+   "d": "avant le 28 mai 1792",
+   "note": "Sabotier, comme ses fils Pierre et Jean Claude. Connu par l'acte de mariage de Pierre, en 1792.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "rochet_j",
+     "n": "Jeanne Rochet"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "ferri_jc",
+     "n": "Jean Claude Ferri"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Sabotier",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    }
+   ]
+  },
+  "rochet_j": {
+   "n": "Jeanne Rochet",
+   "b": "",
+   "d": "",
+   "note": "Connue par l'acte de mariage de son fils Pierre, en 1792.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "ferri_cl",
+     "n": "Claude Ferri"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "ferri_jc",
+     "n": "Jean Claude Ferri"
+    }
+   ],
+   "sib": [],
+   "unc": "Un arbre en ligne l'appelle Anne ; l'acte dit Jeanne. Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    }
+   ]
+  },
+  "ferri_jc": {
+   "n": "Jean Claude Ferri",
+   "b": "",
+   "d": "après le 28 mai 1792",
+   "note": "Frère de Pierre Fery et témoin de son mariage. Sabotier à Ronchamp en 1792.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "ferri_cl",
+     "n": "Claude Ferri"
+    },
+    {
+     "id": "rochet_j",
+     "n": "Jeanne Rochet"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Sabotier",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    }
+   ]
+  },
+  "jacquot_did": {
+   "n": "Didier Jacquot",
+   "b": "3 mai 1744, Villafans",
+   "d": "22 février 1812, Athesans",
+   "note": "Ouvrier payé à la journée, à Athesans.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "girod_jf",
+     "n": "Jeanne Françoise Girod"
+    }
+   ],
+   "par": [
+    {
+     "id": "jacquot_fr",
+     "n": "François Jacquot"
+    },
+    {
+     "id": "bourquenot_m",
+     "n": "Marguerite Bourquenot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    },
+    {
+     "id": "jacquot_jb",
+     "n": "Jeanne Baptiste Jacquot"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jacquot_nic",
+     "n": "Nicolas Jacquot"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6)",
+     "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ],
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Manouvrier",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Jeanne Claude Jacquot à Athesans, le 16 décembre 1773 ; elle est née la veille. Fille de Didier Jacquot et de Françoise Girod (écrit « Giroz »). Parrain : Roch François Vuillemenot, de Moffans ; marraine : Jeanne Claude Girod, d'Athesans.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6",
+     "conf": 95,
+     "d": "1773-12-16"
+    },
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    },
+    {
+     "k": "document",
+     "t": "Didier Jacquot, manouvrier, né à Villafans le 3 mai 1744, mort à Athesans le 22 février 1812 ; marié à Gouhenans le 22 janvier 1771 avec Jeanne Françoise Girod, morte à Athesans le 4 novembre 1810 à 63 ans environ. Deux filles connues : Jeanne Claude (1773) et Jeanne Baptiste (1781-1850).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 70,
+     "d": "1771-01-22"
+    },
+    {
+     "k": "document",
+     "t": "L'arbre donne pour parents à Didier Jacquot : François Jacquot, forgeron, né vers 1700, mort à Pont-de-Roide le 17 février 1759, et Marguerite Bourquenot, née en 1705, mariés à Grandvillars le 22 septembre 1726. Actes à lire.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 55,
+     "d": "1726-09-22"
+    }
+   ]
+  },
+  "girod_jf": {
+   "n": "Jeanne Françoise Girod",
+   "b": "vers 1747",
+   "d": "4 novembre 1810, Athesans",
+   "note": "Nom écrit aussi Giroz.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    },
+    {
+     "id": "jacquot_jb",
+     "n": "Jeanne Baptiste Jacquot"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne. Cet arbre lui donne pour père Servais Girod, né en 1734 et marié en 1764 : impossible si elle est née vers 1747. Ses parents restent à trouver.",
+   "src": [
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6)",
+     "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ],
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Jeanne Claude Jacquot à Athesans, le 16 décembre 1773 ; elle est née la veille. Fille de Didier Jacquot et de Françoise Girod (écrit « Giroz »). Parrain : Roch François Vuillemenot, de Moffans ; marraine : Jeanne Claude Girod, d'Athesans.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6",
+     "conf": 95,
+     "d": "1773-12-16"
+    },
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    },
+    {
+     "k": "document",
+     "t": "Didier Jacquot, manouvrier, né à Villafans le 3 mai 1744, mort à Athesans le 22 février 1812 ; marié à Gouhenans le 22 janvier 1771 avec Jeanne Françoise Girod, morte à Athesans le 4 novembre 1810 à 63 ans environ. Deux filles connues : Jeanne Claude (1773) et Jeanne Baptiste (1781-1850).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 70,
+     "d": "1771-01-22"
+    }
+   ]
+  },
+  "jacquot_fr": {
+   "n": "François Jacquot",
+   "b": "vers 1700",
+   "d": "17 février 1759, Pont-de-Roide",
+   "note": "Marié à Grandvillars en 1726.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "bourquenot_m",
+     "n": "Marguerite Bourquenot"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "jacquot_nic",
+     "n": "Nicolas Jacquot"
+    },
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    }
+   ],
+   "sib": [],
+   "unc": "Lien et dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Forgeron",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "L'arbre donne pour parents à Didier Jacquot : François Jacquot, forgeron, né vers 1700, mort à Pont-de-Roide le 17 février 1759, et Marguerite Bourquenot, née en 1705, mariés à Grandvillars le 22 septembre 1726. Actes à lire.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 55,
+     "d": "1726-09-22"
+    }
+   ]
+  },
+  "bourquenot_m": {
+   "n": "Marguerite Bourquenot",
+   "b": "1705",
+   "d": "",
+   "note": "Mariée à Grandvillars en 1726.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "jacquot_fr",
+     "n": "François Jacquot"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "jacquot_nic",
+     "n": "Nicolas Jacquot"
+    },
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    }
+   ],
+   "sib": [],
+   "unc": "Lien et dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "L'arbre donne pour parents à Didier Jacquot : François Jacquot, forgeron, né vers 1700, mort à Pont-de-Roide le 17 février 1759, et Marguerite Bourquenot, née en 1705, mariés à Grandvillars le 22 septembre 1726. Actes à lire.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 55,
+     "d": "1726-09-22"
+    }
+   ]
+  },
+  "jacquot_nic": {
+   "n": "Nicolas Jacquot",
+   "b": "1735",
+   "d": "1770",
+   "note": "Frère de Didier Jacquot.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "jacquot_fr",
+     "n": "François Jacquot"
+    },
+    {
+     "id": "bourquenot_m",
+     "n": "Marguerite Bourquenot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "L'arbre donne pour parents à Didier Jacquot : François Jacquot, forgeron, né vers 1700, mort à Pont-de-Roide le 17 février 1759, et Marguerite Bourquenot, née en 1705, mariés à Grandvillars le 22 septembre 1726. Actes à lire.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 55,
+     "d": "1726-09-22"
+    }
+   ]
+  },
+  "jacquot_jb": {
+   "n": "Jeanne Baptiste Jacquot",
+   "b": "11 juillet 1781, Athesans",
+   "d": "1er février 1850, Saulnot",
+   "note": "Sœur de Jeanne Claude Jacquot. Mariée en 1807.",
+   "sp": "Pierre Claude Genin",
+   "spl": [],
+   "par": [
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    },
+    {
+     "id": "girod_jf",
+     "n": "Jeanne Françoise Girod"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Manouvrière",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Didier Jacquot, manouvrier, né à Villafans le 3 mai 1744, mort à Athesans le 22 février 1812 ; marié à Gouhenans le 22 janvier 1771 avec Jeanne Françoise Girod, morte à Athesans le 4 novembre 1810 à 63 ans environ. Deux filles connues : Jeanne Claude (1773) et Jeanne Baptiste (1781-1850).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Didier Jacquot, d'après l'arbre sarah2005 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=jacquot+jaquet&p=didier",
+     "conf": 70,
+     "d": "1771-01-22"
+    }
+   ]
+  },
+  "fery_pf": {
+   "n": "Pierre François Fery",
+   "b": "3 février 1797, Athesans",
+   "d": "",
+   "note": "Frère de Michel Fery.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_jb",
+     "n": "Jean Baptiste Fery"
+    },
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fery_gen",
+     "n": "Généreuse Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Ferry, sabotier, est mort à Secenans (Haute-Saône) le 14 novembre 1837. Enfants connus : Pierre François (3 février 1797), Jean Baptiste (20 mai 1798 - 19 août 1801), Michel (1805-1873) et Généreuse (12 février 1809 - Saulnot, 25 mai 1889).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre",
+     "conf": 70,
+     "d": "1837-11-14"
+    }
+   ]
+  },
+  "fery_jb": {
+   "n": "Jean Baptiste Fery",
+   "b": "20 mai 1798, Athesans",
+   "d": "19 août 1801, Athesans",
+   "note": "Frère de Michel Fery, mort à 3 ans.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_pf",
+     "n": "Pierre François Fery"
+    },
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fery_gen",
+     "n": "Généreuse Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Ferry, sabotier, est mort à Secenans (Haute-Saône) le 14 novembre 1837. Enfants connus : Pierre François (3 février 1797), Jean Baptiste (20 mai 1798 - 19 août 1801), Michel (1805-1873) et Généreuse (12 février 1809 - Saulnot, 25 mai 1889).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre",
+     "conf": 70,
+     "d": "1837-11-14"
+    }
+   ]
+  },
+  "fery_gen": {
+   "n": "Généreuse Fery",
+   "b": "12 février 1809, Athesans",
+   "d": "25 mai 1889, Saulnot",
+   "note": "Sœur de Michel Fery. Mariée en 1837.",
+   "sp": "Pierre Claude Labrosse",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_pf",
+     "n": "Pierre François Fery"
+    },
+    {
+     "id": "fery_jb",
+     "n": "Jean Baptiste Fery"
+    },
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Tailleuse d'habits",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Pierre Ferry, sabotier, est mort à Secenans (Haute-Saône) le 14 novembre 1837. Enfants connus : Pierre François (3 février 1797), Jean Baptiste (20 mai 1798 - 19 août 1801), Michel (1805-1873) et Généreuse (12 février 1809 - Saulnot, 25 mai 1889).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre",
+     "conf": 70,
+     "d": "1837-11-14"
+    }
+   ]
+  },
+  "fery_ama": {
+   "n": "Anne Marie Josèphe Amélie Fery",
+   "b": "1837",
+   "d": "1838",
+   "note": "Sœur de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_abel": {
+   "n": "Abel Alexandre Jérôme Mathurin Joseph Fery",
+   "b": "1839",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_theo": {
+   "n": "Théophile Marie Désiré Fery",
+   "b": "1841",
+   "d": "1914",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "Marie Pauline Thoraval",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_fch": {
+   "n": "François Charles Jean Michel Fery",
+   "b": "1844",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_emi": {
+   "n": "Émilie Cécile Marie Fery",
+   "b": "1846",
+   "d": "",
+   "note": "Sœur de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_pasc": {
+   "n": "Pascal François César Fery",
+   "b": "1848",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_mlo": {
+   "n": "Marie Louise Fery",
+   "b": "1850",
+   "d": "1934",
+   "note": "Sœur de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "Paul Courtin",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_suz": {
+   "n": "Suzanne Marguerite Alexandrine Fery",
+   "b": "1851",
+   "d": "",
+   "note": "Sœur de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_teo": {
+   "n": "Théotisme Suzanne Marie Fery",
+   "b": "1852",
+   "d": "",
+   "note": "Sœur de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_lh": {
+   "n": "Louis Henry Fery",
+   "b": "1855",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Mort en 1888 ou en 1935 selon les arbres en ligne ; acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_fmh": {
+   "n": "François Marie Henri Parfait Fery",
+   "b": "1857",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fery_alex": {
+   "n": "Alexandre Marie Fery",
+   "b": "1862",
+   "d": "",
+   "note": "Frère de Léonie Féry, l'institutrice de Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "pensivy_rose": {
+   "n": "Rose Pinsivy",
+   "b": "1820",
+   "d": "",
+   "note": "Sœur de Mathurine Suzanne Pinsivy.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    }
+   ]
+  },
+  "pensivy_am": {
+   "n": "Anne Marie Pinsivy",
+   "b": "1825",
+   "d": "1825",
+   "note": "Sœur de Mathurine Suzanne Pinsivy, morte bébé.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    }
+   ]
+  },
+  "pensivy_h": {
+   "n": "Hervé Pinsivy",
+   "b": "2 juillet 1724, Saint-Guen",
+   "d": "14 janvier 1784, Mûr-de-Bretagne",
+   "note": "Nom écrit aussi Pensivy. Marié deux fois, père de dix-huit enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "par": [
+    {
+     "id": "pensivy_l",
+     "n": "Louis Pinsivy"
+    },
+    {
+     "id": "caillibotte_m",
+     "n": "Michelle Caillibotte"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    },
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "hervo_j": {
+   "n": "Julienne Hervo",
+   "b": "29 juillet 1738, Saint-Mayeux",
+   "d": "31 août 1788, Mûr-de-Bretagne",
+   "note": "Seconde femme d'Hervé Pinsivy, mère de neuf enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    }
+   ],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne qui cite les registres ; actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    },
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_l": {
+   "n": "Louis Pinsivy",
+   "b": "vers 1704",
+   "d": "1757",
+   "note": "Nom écrit aussi Pensivy.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "caillibotte_m",
+     "n": "Michelle Caillibotte"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "caillibotte_m": {
+   "n": "Michelle Caillibotte",
+   "b": "",
+   "d": "1767",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pensivy_l",
+     "n": "Louis Pinsivy"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "L'arbre en ligne la dit née vers 1682, plus de vingt ans avant son mari : à vérifier.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "hervo_o": {
+   "n": "Olivier Hervo",
+   "b": "1696",
+   "d": "1763",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "treguier_y": {
+   "n": "Yvonne Tréguier",
+   "b": "1709",
+   "d": "1785",
+   "note": "Nom écrit aussi Triguer ou Treguer.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "pensivy_mg": {
+   "n": "Marguerite Pinsivy",
+   "b": "1764",
+   "d": "1821",
+   "note": "Sœur de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_mat": {
+   "n": "Mathurin Pinsivy",
+   "b": "1766",
+   "d": "1834",
+   "note": "Frère de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_den": {
+   "n": "Denis Pinsivy",
+   "b": "1767",
+   "d": "1767",
+   "note": "Frère de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_mar": {
+   "n": "Marie Pinsivy",
+   "b": "1769",
+   "d": "1772",
+   "note": "Sœur de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_jn": {
+   "n": "Jean Pinsivy",
+   "b": "1772",
+   "d": "",
+   "note": "Frère de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_fr": {
+   "n": "François Pinsivy",
+   "b": "1775",
+   "d": "",
+   "note": "Frère de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_jo77": {
+   "n": "Joseph Pinsivy",
+   "b": "10 avril 1777, Mûr-de-Bretagne",
+   "d": "",
+   "note": "Frère de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "pensivy_fse": {
+   "n": "Françoise Pinsivy",
+   "b": "1780",
+   "d": "",
+   "note": "Sœur de Joseph Pinsivy (né en 1770).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche d'Hervé Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Hervé Pensivy, né à Saint-Guen le 2 juillet 1724, mort à Mûr-de-Bretagne le 14 janvier 1784. Marié à Mûr le 12 février 1749 avec Suzanne Le Bris (morte en 1762), dont neuf enfants, puis à Kergrist le 5 octobre 1763 avec Julienne Hervo, dont neuf autres. Fils de Louis Pensivy et de Michelle Caillibotte.",
+     "s": "Geneanet, arbre beat75, fiche d'Hervé Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=herve",
+     "conf": 70,
+     "d": "1763-10-05"
+    }
+   ]
+  },
+  "hervo_je": {
+   "n": "Jeanne Hervo",
+   "b": "1729",
+   "d": "1729",
+   "note": "Sœur de Julienne Hervo.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "hervo_yv": {
+   "n": "Yves Hervo",
+   "b": "1729",
+   "d": "",
+   "note": "Frère de Julienne Hervo.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "hervo_ma": {
+   "n": "Mathieu Hervo",
+   "b": "1731",
+   "d": "",
+   "note": "Frère de Julienne Hervo.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "hervo_mg34": {
+   "n": "Marguerite Hervo",
+   "b": "1734",
+   "d": "1739",
+   "note": "Sœur de Julienne Hervo.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    },
+    {
+     "id": "hervo_mg48",
+     "n": "Marguerite Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  },
+  "hervo_mg48": {
+   "n": "Marguerite Hervo",
+   "b": "1748",
+   "d": "",
+   "note": "Sœur de Julienne Hervo.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "hervo_o",
+     "n": "Olivier Hervo"
+    },
+    {
+     "id": "treguier_y",
+     "n": "Yvonne Tréguier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "hervo_je",
+     "n": "Jeanne Hervo"
+    },
+    {
+     "id": "hervo_yv",
+     "n": "Yves Hervo"
+    },
+    {
+     "id": "hervo_ma",
+     "n": "Mathieu Hervo"
+    },
+    {
+     "id": "hervo_mg34",
+     "n": "Marguerite Hervo"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390)",
+     "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Julienne Hervo, née à Saint-Mayeux le 29 juillet 1738, mariée à Kergrist le 5 octobre 1763 avec Hervé Pensivy, morte à Mûr-de-Bretagne le 31 août 1788. Fille d'Olivier Hervo (1696-1763) et d'Yvonne Tréguier (1709-1785). Frères et sœurs : Jeanne (1729), Yves (1729), Mathieu (1731), Marguerite (1734-1739) et une autre Marguerite (1748).",
+     "s": "Geneanet, arbre beat75, fiche de Julienne Hervo, qui cite les registres de Saint-Mayeux (1712-1744, image 471) et de Kergrist (1740-1772, image 390) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=hervo&p=julienne",
+     "conf": 75,
+     "d": "1738-07-29"
+    }
+   ]
+  }
+ },
+ "fiches_modifiees": {
+  "fery_l": {
+   "n": "Léonie Anne Marie Féry",
+   "b": "28 juin 1859, Saint-Nicolas-du-Pélem",
+   "d": "",
+   "note": "Institutrice à Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_p_sib0",
+     "n": "Henri Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p",
+     "n": "Paul Léon Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p_sib1",
+     "n": "Théophile François Guillaume Marie Pennehouat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "unc": "Ses parents ne figurent pas dans l'arbre Logéat.",
+   "src": [
+    [
+     "Geneanet, J.-F. Logéat, Léonie Anne Marie Féry (capture du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=fery&p=leonie+anne+marie"
+    ],
+    [
+     "Geneanet bibliothèque, mentions Pennehoat à Saint-Nicolas-du-Pélem",
+     "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOAT&size=50"
+    ],
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fv_fery1805": {
+   "n": "Michel Fery",
+   "b": "21 septembre 1805, Athesans",
+   "d": "5 mars 1873, Saint-Nicolas-du-Pélem",
+   "note": "Fils d'un sabotier de Haute-Saône, il devient gendarme à cheval en Bretagne, où il se marie, puis garde particulier et cafetier. Père de treize enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "sib": [
+    {
+     "id": "fery_pf",
+     "n": "Pierre François Fery"
+    },
+    {
+     "id": "fery_jb",
+     "n": "Jean Baptiste Fery"
+    },
+    {
+     "id": "fery_gen",
+     "n": "Généreuse Fery"
+    }
+   ],
+   "unc": "Date de décès d'après des arbres en ligne, acte à lire.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56)",
+     "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56"
+    ],
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel"
+    ],
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Gendarme à cheval, garde particulier, cafetier",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Michel Fery à Athesans, déclarée le 4e jour complémentaire de l'an XIII (21 septembre 1805) : fils de Pierre Fery, sabotier à Athesans, 40 ans, et de Jeanne Claude Jacquot, sa femme. Le père ne sait pas signer.",
+     "s": "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56",
+     "conf": 95,
+     "d": "1805-09-21"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Michel Fery et de Mathurine Suzanne Pinsivy à Mûr-de-Bretagne, le 12 avril 1836 ; il a 30 ans, elle en a 17. Michel meurt à Saint-Nicolas-du-Pélem le 5 mars 1873.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel",
+     "conf": 75,
+     "d": "1836-04-12"
+    },
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fv_pinsivy1819": {
+   "n": "Mathurine Suzanne Pinsivy",
+   "b": "26 mars 1819, Mûr-de-Bretagne",
+   "d": "11 novembre 1887, Lanrivain",
+   "note": "Nom écrit aussi Pensivy. Mariée à 17 ans, mère de treize enfants.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    },
+    {
+     "id": "fery_ama",
+     "n": "Anne Marie Josèphe Amélie Fery"
+    },
+    {
+     "id": "fery_abel",
+     "n": "Abel Alexandre Jérôme Mathurin Joseph Fery"
+    },
+    {
+     "id": "fery_theo",
+     "n": "Théophile Marie Désiré Fery"
+    },
+    {
+     "id": "fery_fch",
+     "n": "François Charles Jean Michel Fery"
+    },
+    {
+     "id": "fery_emi",
+     "n": "Émilie Cécile Marie Fery"
+    },
+    {
+     "id": "fery_pasc",
+     "n": "Pascal François César Fery"
+    },
+    {
+     "id": "fery_mlo",
+     "n": "Marie Louise Fery"
+    },
+    {
+     "id": "fery_suz",
+     "n": "Suzanne Marguerite Alexandrine Fery"
+    },
+    {
+     "id": "fery_teo",
+     "n": "Théotisme Suzanne Marie Fery"
+    },
+    {
+     "id": "fery_lh",
+     "n": "Louis Henry Fery"
+    },
+    {
+     "id": "fery_fmh",
+     "n": "François Marie Henri Parfait Fery"
+    },
+    {
+     "id": "fery_alex",
+     "n": "Alexandre Marie Fery"
+    }
+   ],
+   "sib": [
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "unc": "Dates d'après un index généalogique, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ],
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel"
+    ],
+    [
+     "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "Cafetière, ménagère",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Michel Fery et de Mathurine Suzanne Pinsivy à Mûr-de-Bretagne, le 12 avril 1836 ; il a 30 ans, elle en a 17. Michel meurt à Saint-Nicolas-du-Pélem le 5 mars 1873.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel",
+     "conf": 75,
+     "d": "1836-04-12"
+    },
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fv_fery0": {
+   "n": "Pierre Fery",
+   "b": "vers 1765-1770",
+   "d": "14 novembre 1837, Secenans",
+   "note": "Nom écrit aussi Ferri ou Ferry. Sabotier à Athesans, comme son père et son frère.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "par": [
+    {
+     "id": "ferri_cl",
+     "n": "Claude Ferri"
+    },
+    {
+     "id": "rochet_j",
+     "n": "Jeanne Rochet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fery_pf",
+     "n": "Pierre François Fery"
+    },
+    {
+     "id": "fery_jb",
+     "n": "Jean Baptiste Fery"
+    },
+    {
+     "id": "fery_gen",
+     "n": "Généreuse Fery"
+    }
+   ],
+   "sib": [
+    {
+     "id": "ferri_jc",
+     "n": "Jean Claude Ferri"
+    }
+   ],
+   "unc": "Il a 22 ans à son mariage en 1792, 40 ans à la naissance de Michel en 1805 : les deux âges ne vont pas ensemble. Date de décès d'après un arbre en ligne.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56)",
+     "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56"
+    ],
+    [
+     "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry",
+     "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Sabotier",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Michel Fery à Athesans, déclarée le 4e jour complémentaire de l'an XIII (21 septembre 1805) : fils de Pierre Fery, sabotier à Athesans, 40 ans, et de Jeanne Claude Jacquot, sa femme. Le père ne sait pas signer.",
+     "s": "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56",
+     "conf": 95,
+     "d": "1805-09-21"
+    },
+    {
+     "k": "document",
+     "t": "Pierre Ferry, sabotier, est mort à Secenans (Haute-Saône) le 14 novembre 1837. Enfants connus : Pierre François (3 février 1797), Jean Baptiste (20 mai 1798 - 19 août 1801), Michel (1805-1873) et Généreuse (12 février 1809 - Saulnot, 25 mai 1889).",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Pierre Ferry ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=ferri+ou+ferry&p=pierre",
+     "conf": 70,
+     "d": "1837-11-14"
+    }
+   ]
+  },
+  "fv_jacquot0": {
+   "n": "Jeanne Claude Jacquot",
+   "b": "15 décembre 1773, Athesans",
+   "d": "après le 12 février 1809",
+   "note": "Fille d'un manouvrier d'Athesans. Mariée à 18 ans.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    }
+   ],
+   "par": [
+    {
+     "id": "jacquot_did",
+     "n": "Didier Jacquot"
+    },
+    {
+     "id": "girod_jf",
+     "n": "Jeanne Françoise Girod"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fery_pf",
+     "n": "Pierre François Fery"
+    },
+    {
+     "id": "fery_jb",
+     "n": "Jean Baptiste Fery"
+    },
+    {
+     "id": "fery_gen",
+     "n": "Généreuse Fery"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jacquot_jb",
+     "n": "Jeanne Baptiste Jacquot"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6)",
+     "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80)",
+     "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80"
+    ],
+    [
+     "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56)",
+     "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Baptême de Jeanne Claude Jacquot à Athesans, le 16 décembre 1773 ; elle est née la veille. Fille de Didier Jacquot et de Françoise Girod (écrit « Giroz »). Parrain : Roch François Vuillemenot, de Moffans ; marraine : Jeanne Claude Girod, d'Athesans.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1773-1782, 3 E 31/4 (vue 6) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta0722e39db6fc6f2e/daogrp/0/6",
+     "conf": 95,
+     "d": "1773-12-16"
+    },
+    {
+     "k": "document",
+     "t": "Mariage à Athesans, le 28 mai 1792, du fils de Claude Ferri, sabotier, déjà mort, et de Jeanne Rochet, 22 ans, avec Jeanne Claude Jacquot, 19 ans, fille de Didier Jacquot, manouvrier, et de Françoise Girod. Les deux mariés sont de la paroisse et ne savent pas signer. Le prénom du marié, réécrit dans l'acte, est peu lisible (« Pierre François » sans doute). Témoin : son frère Jean Claude Ferri, sabotier à Ronchamp.",
+     "s": "Archives de la Haute-Saône, Athesans, registre paroissial 1783-1792, 3 E 31/5 (vue 80) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vtab41821aec4b3f087/daogrp/0/80",
+     "conf": 95,
+     "d": "1792-05-28"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Michel Fery à Athesans, déclarée le 4e jour complémentaire de l'an XIII (21 septembre 1805) : fils de Pierre Fery, sabotier à Athesans, 40 ans, et de Jeanne Claude Jacquot, sa femme. Le père ne sait pas signer.",
+     "s": "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56",
+     "conf": 95,
+     "d": "1805-09-21"
+    }
+   ]
+  },
+  "fv_pinsivy0": {
+   "n": "Joseph Pinsivy",
+   "b": "10 avril 1770, Mûr-de-Bretagne",
+   "d": "",
+   "note": "Nom écrit aussi Pensivy. Veuf de Louise Audren, il se remarie à 48 ans avec Marie Rose Le Coedic, qui en a environ 20.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "par": [
+    {
+     "id": "pensivy_h",
+     "n": "Hervé Pinsivy"
+    },
+    {
+     "id": "hervo_j",
+     "n": "Julienne Hervo"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "sib": [
+    {
+     "id": "pensivy_mg",
+     "n": "Marguerite Pinsivy"
+    },
+    {
+     "id": "pensivy_mat",
+     "n": "Mathurin Pinsivy"
+    },
+    {
+     "id": "pensivy_den",
+     "n": "Denis Pinsivy"
+    },
+    {
+     "id": "pensivy_mar",
+     "n": "Marie Pinsivy"
+    },
+    {
+     "id": "pensivy_jn",
+     "n": "Jean Pinsivy"
+    },
+    {
+     "id": "pensivy_fr",
+     "n": "François Pinsivy"
+    },
+    {
+     "id": "pensivy_jo77",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "pensivy_fse",
+     "n": "Françoise Pinsivy"
+    }
+   ],
+   "unc": "Un arbre en ligne le dit mort en 1827, mais un enfant du couple est noté en 1834 : décès à chercher. Naissance d'après un index généalogique (un frère, aussi Joseph, est né le 10 avril 1777).",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Joseph Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Joseph Pensivy, cultivateur, né à Mûr-de-Bretagne le 10 avril 1770, fils d'Hervé Pensivy et de Julienne Hervo. Marié deux fois : à Mûr le 29 novembre 1804 avec Louise Audren (1776-1817), puis à Saint-Mayeux le 30 mai 1818 avec Marie Rose Le Coedic, née vers 1798.",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1818-05-30"
+    },
+    {
+     "k": "fait",
+     "t": "Sept enfants de son premier mariage avec Louise Audren, presque tous morts petits : Mathurin Jean (1805-1806), Mathurin (1806-1810), François Louis (1808-1810), Suzanne (1810), Yves Mathurin (1812-1814), Mathurine Jeanne (1814-1819) et Suzanne (1817-1818).",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1805"
+    },
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    }
+   ]
+  },
+  "fv_lecoedic0": {
+   "n": "Marie Rose Le Coedic",
+   "b": "vers 1798, Saint-Mayeux",
+   "d": "",
+   "note": "Mariée à Saint-Mayeux le 30 mai 1818 ; seconde femme de Joseph Pinsivy.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    },
+    {
+     "id": "pensivy_rose",
+     "n": "Rose Pinsivy"
+    },
+    {
+     "id": "pensivy_am",
+     "n": "Anne Marie Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "Ses parents devraient être nommés dans son acte de mariage, pas encore lu.",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Joseph Pensivy",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1"
+    ],
+    [
+     "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor",
+     "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Joseph Pensivy, cultivateur, né à Mûr-de-Bretagne le 10 avril 1770, fils d'Hervé Pensivy et de Julienne Hervo. Marié deux fois : à Mûr le 29 novembre 1804 avec Louise Audren (1776-1817), puis à Saint-Mayeux le 30 mai 1818 avec Marie Rose Le Coedic, née vers 1798.",
+     "s": "Geneanet, arbre beat75, fiche de Joseph Pensivy ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=joseph&oc=1",
+     "conf": 75,
+     "d": "1818-05-30"
+    },
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fery_l": {
+   "n": "Léonie Anne Marie Féry",
+   "b": "28 juin 1859, Saint-Nicolas-du-Pélem",
+   "d": "",
+   "note": "Institutrice à Saint-Nicolas-du-Pélem.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "pen_guill",
+     "n": "Guillaume Marie Pennehouat"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    },
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "ch": [
+    {
+     "id": "pen_p_sib0",
+     "n": "Henri Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p",
+     "n": "Paul Léon Louis Marie Pennehouat"
+    },
+    {
+     "id": "pen_p_sib1",
+     "n": "Théophile François Guillaume Marie Pennehouat"
+    }
+   ],
+   "sib": [],
+   "unc": "Ses parents ne figurent pas dans l'arbre Logéat.",
+   "src": [
+    [
+     "Geneanet, J.-F. Logéat, Léonie Anne Marie Féry (capture du 7 déc. 2026)",
+     "https://gw.geneanet.org/jlogeat1?lang=en&n=fery&p=leonie+anne+marie"
+    ],
+    [
+     "Geneanet bibliothèque, mentions Pennehoat à Saint-Nicolas-du-Pélem",
+     "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOAT&size=50"
+    ]
+   ],
+   "line": "all",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_fery1805": {
+   "n": "Michel Fery",
+   "b": "1805, Athesans-Étroitefontaine",
+   "d": "1873",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    },
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Gendarme à cheval, garde particulier, cafetier",
+   "anc": "o"
+  },
+  "fv_pinsivy1819": {
+   "n": "Mathurine Suzanne Pinsivy",
+   "b": "1819, Mûr-de-Bretagne",
+   "d": "1887",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    },
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "ch": [
+    {
+     "id": "fery_l",
+     "n": "Léonie Anne Marie Féry"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "Cafetière, ménagère",
+   "anc": "o"
+  },
+  "fv_fery0": {
+   "n": "Pierre Fery",
+   "b": "",
+   "d": "av. 1873",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_jacquot0",
+     "n": "Jeanne Claude Jacquot"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_jacquot0": {
+   "n": "Jeanne Claude Jacquot",
+   "b": "",
+   "d": "av. 1873",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_fery0",
+     "n": "Pierre Fery"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_fery1805",
+     "n": "Michel Fery"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_pinsivy0": {
+   "n": "Joseph Pinsivy",
+   "b": "",
+   "d": "av. 1887",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_lecoedic0",
+     "n": "Marie Rose Le Coedic"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  },
+  "fv_lecoedic0": {
+   "n": "Marie Rose Le Coedic",
+   "b": "",
+   "d": "av. 1887",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "fv_pinsivy0",
+     "n": "Joseph Pinsivy"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_pinsivy1819",
+     "n": "Mathurine Suzanne Pinsivy"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre dlp2010 (Denis), ascendance de Théophile Pennehouat (Pennehouat, Perrot, Le Clech, Féry, Pinsivy)",
+     "https://gw.geneanet.org/dlp2010?lang=fr&n=penhoat+penancoat+pennehouat&p=theophile+francois+guillaume+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o"
+  }
+ }
+}
