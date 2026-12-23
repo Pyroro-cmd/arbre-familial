@@ -1,0 +1,3126 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "tache": "N5, première partie : Vercamer et Agache",
+ "fiches_creees": {
+  "vercamer_jb": {
+   "n": "Jean Baptiste Vercamer",
+   "b": "vers 1767, Poperinge",
+   "d": "",
+   "note": "Cocher à Poperinge quand il se marie, en 1802.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "par": [
+    {
+     "id": "vercamer_jf",
+     "n": "Jean François Vercamer"
+    },
+    {
+     "id": "kesteman_at",
+     "n": "Anne Thérèse Kesteman"
+    }
+   ],
+   "ch": [
+    {
+     "id": "vercamer_n",
+     "n": "Nathalie Justine Vercamer"
+    }
+   ],
+   "sib": [],
+   "unc": "Date de naissance calculée d'après son âge au mariage. Acte connu par une transcription.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ],
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cocher",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Charles Louis Corneille van Renynghe, avocat et propriétaire, et de Nathalie Justine Vercamer, le 10 février 1836 à Poperinge. Elle est née à Poperinge en 1810, fille de Jean Baptiste Vercamer et de Catherine Garmyn, propriétaire à Poperinge.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine",
+     "conf": 85
+    }
+   ]
+  },
+  "garmyn_cj": {
+   "n": "Catherine Josèphe Garmyn",
+   "b": "1777, Proven",
+   "d": "après le 10 février 1836",
+   "note": "Nom écrit aussi Garemijn ou Gaeremyn. Propriétaire à Poperinge au mariage de sa fille, en 1836.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vercamer_jb",
+     "n": "Jean Baptiste Vercamer"
+    }
+   ],
+   "par": [
+    {
+     "id": "garmyn_jfa",
+     "n": "Jean François André Garmyn"
+    },
+    {
+     "id": "lobedry_j",
+     "n": "Joséphine Lobedry"
+    }
+   ],
+   "ch": [
+    {
+     "id": "vercamer_n",
+     "n": "Nathalie Justine Vercamer"
+    }
+   ],
+   "sib": [
+    {
+     "id": "garmyn_at",
+     "n": "Anne Thérèse Garmyn"
+    },
+    {
+     "id": "garmyn_jf",
+     "n": "Jean François Garmyn"
+    },
+    {
+     "id": "garmyn_cb",
+     "n": "Charles Boniface Joseph Garmyn"
+    }
+   ],
+   "unc": "Née le 15 mai 1777 selon la fiche de l'arbre, le 5 novembre 1777 selon la transcription de son mariage.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ],
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Propriétaire",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Charles Louis Corneille van Renynghe, avocat et propriétaire, et de Nathalie Justine Vercamer, le 10 février 1836 à Poperinge. Elle est née à Poperinge en 1810, fille de Jean Baptiste Vercamer et de Catherine Garmyn, propriétaire à Poperinge.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine",
+     "conf": 85
+    }
+   ]
+  },
+  "vercamer_jf": {
+   "n": "Jean François Vercamer",
+   "b": "",
+   "d": "",
+   "note": "Connu par l'acte de mariage de son fils Jean Baptiste, en 1802.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "kesteman_at",
+     "n": "Anne Thérèse Kesteman"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "vercamer_jb",
+     "n": "Jean Baptiste Vercamer"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "kesteman_at": {
+   "n": "Anne Thérèse Kesteman",
+   "b": "",
+   "d": "",
+   "note": "Connue par l'acte de mariage de son fils Jean Baptiste, en 1802.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "vercamer_jf",
+     "n": "Jean François Vercamer"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "vercamer_jb",
+     "n": "Jean Baptiste Vercamer"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "garmyn_jfa": {
+   "n": "Jean François André Garmyn",
+   "b": "15 octobre 1740, Roesbrugge-Haringe",
+   "d": "10 janvier 1793, Proven",
+   "note": "Nom écrit aussi Garemijn ou Gaeremyn.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "lobedry_j",
+     "n": "Joséphine Lobedry"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "garmyn_at",
+     "n": "Anne Thérèse Garmyn"
+    },
+    {
+     "id": "garmyn_jf",
+     "n": "Jean François Garmyn"
+    },
+    {
+     "id": "garmyn_cb",
+     "n": "Charles Boniface Joseph Garmyn"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "sib": [],
+   "unc": "Ses dates et ses parents viennent d'un arbre en ligne qui ne cite pas d'acte.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ],
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Jean François André Gaeremyn",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=gaeremyn&p=jean+francois+andre"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    },
+    {
+     "k": "fait",
+     "t": "Jean François André Garmyn, né à Roesbrugge-Haringe le 15 octobre 1740, mort à Proven le 10 janvier 1793, marié à Proven le 27 avril 1762 avec Joséphine Lobedry. Fils d'André Garmyn et de Pétronille Françoise Kesteman, d'après cet arbre, qui ne cite pas d'acte.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Jean François André Gaeremyn ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=gaeremyn&p=jean+francois+andre",
+     "conf": 60
+    }
+   ]
+  },
+  "lobedry_j": {
+   "n": "Joséphine Lobedry",
+   "b": "",
+   "d": "",
+   "note": "Connue par l'acte de mariage de sa fille Catherine Josèphe, en 1802.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "garmyn_jfa",
+     "n": "Jean François André Garmyn"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "garmyn_at",
+     "n": "Anne Thérèse Garmyn"
+    },
+    {
+     "id": "garmyn_jf",
+     "n": "Jean François Garmyn"
+    },
+    {
+     "id": "garmyn_cb",
+     "n": "Charles Boniface Joseph Garmyn"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "garmyn_at": {
+   "n": "Anne Thérèse Garmyn",
+   "b": "vers 1761",
+   "d": "après le 9 mars 1802",
+   "note": "Sœur de Catherine Josèphe Garmyn.",
+   "sp": "Jacques Joseph Desprivel, marchand à Proven",
+   "spl": [],
+   "par": [
+    {
+     "id": "garmyn_jfa",
+     "n": "Jean François André Garmyn"
+    },
+    {
+     "id": "lobedry_j",
+     "n": "Joséphine Lobedry"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "garmyn_jf",
+     "n": "Jean François Garmyn"
+    },
+    {
+     "id": "garmyn_cb",
+     "n": "Charles Boniface Joseph Garmyn"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "unc": "Date de naissance calculée d'après son âge. Elle serait née avant le mariage de ses parents (avril 1762) : âge ou date à vérifier.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "garmyn_jf": {
+   "n": "Jean François Garmyn",
+   "b": "vers 1768",
+   "d": "après le 9 mars 1802",
+   "note": "Frère de Catherine Josèphe Garmyn, témoin de son mariage.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "garmyn_jfa",
+     "n": "Jean François André Garmyn"
+    },
+    {
+     "id": "lobedry_j",
+     "n": "Joséphine Lobedry"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "garmyn_at",
+     "n": "Anne Thérèse Garmyn"
+    },
+    {
+     "id": "garmyn_cb",
+     "n": "Charles Boniface Joseph Garmyn"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "unc": "Date de naissance calculée d'après son âge.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "garmyn_cb": {
+   "n": "Charles Boniface Joseph Garmyn",
+   "b": "vers 1775",
+   "d": "après le 9 mars 1802",
+   "note": "Frère de Catherine Josèphe Garmyn, témoin de son mariage. Cultivateur à Proven.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "garmyn_jfa",
+     "n": "Jean François André Garmyn"
+    },
+    {
+     "id": "lobedry_j",
+     "n": "Joséphine Lobedry"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "garmyn_at",
+     "n": "Anne Thérèse Garmyn"
+    },
+    {
+     "id": "garmyn_jf",
+     "n": "Jean François Garmyn"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "unc": "Date de naissance calculée d'après son âge.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Jean Baptiste Vercamer, cocher à Poperinge, 35 ans, et de Catherine Josèphe Garmyn, 24 ans, née à Proven, le 9 mars 1802 à Proven. Lui : fils de Jean François Vercamer et d'Anne Thérèse Kesteman. Elle : fille de Jean François André Garmyn et de Joséphine Lobedry. Témoins : ses frères Jean François et Charles Boniface Joseph, son beau-frère Jacques Joseph Desprivel, mari d'Anne Thérèse Garmyn, et son oncle Pierre Garmyn, 72 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Joannes Baptiste Vercamer : acte de mariage de Proven du 9 mars 1802, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=joannes+baptiste",
+     "conf": 85
+    }
+   ]
+  },
+  "agache_jf1758": {
+   "n": "Jean François Joseph Agache",
+   "b": "25 septembre 1758, Roubaix",
+   "d": "18 mars 1813, Roubaix",
+   "note": "Appelé Pierre François à son mariage, Jean François à son décès. Marié à 39 ans, il meurt quand son fils a 14 ans.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    }
+   ],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    }
+   ],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Jour de naissance d'après un arbre en ligne ; l'âge donné par ses actes concorde à un an près.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1813 (vue 25)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7"
+    ],
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Agache à Roubaix, le 18 mars 1813 à 8 h du matin, dans sa maison ; cultivateur, né à Roubaix, mari de Catherine Selosse, fils de Guillaume Agache et de Rufine Leroy, déjà morts. L'acte lui donne 55 ans. Déclarants : son beau-frère Jean Baptiste Selosse, laboureur, 39 ans, et son voisin Jean Baptiste Pollet.",
+     "s": "Archives du Nord, Roubaix, décès 1813 (vue 25) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Joseph Agache à Roubaix, au canton de l'Épeule, le 15 avril 1858 à 6 h du soir ; 59 ans et 6 mois, propriétaire et cultivateur, né à Roubaix, mari de Marie Françoise Spriet, fils de Jean François Agache et de Catherine Selosse, cultivateurs à Roubaix, déjà morts. Déclarants : son gendre Louis Joseph Liagre, marchand et peigneur de laine à Tourcoing, et son voisin Pierre Louis Cornille.",
+     "s": "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "selosse_cj": {
+   "n": "Catherine Josèphe Selosse",
+   "b": "2 décembre 1766, Croix",
+   "d": "avant le 15 avril 1858",
+   "note": "Appelée aussi Marie Catherine. Ses deux parents sont déjà morts quand elle se marie, en 1797.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    }
+   ],
+   "par": [
+    {
+     "id": "selosse_jb",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "gons_cj",
+     "n": "Constance Josèphe Gons"
+    }
+   ],
+   "ch": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    }
+   ],
+   "sib": [
+    {
+     "id": "selosse_mrj",
+     "n": "Marie Rose Josèphe Selosse"
+    },
+    {
+     "id": "selosse_jb1773",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "selosse_pj",
+     "n": "Pierre Joseph Selosse"
+    }
+   ],
+   "unc": "Jour de naissance d'après un fichier en ligne ; l'âge de son acte de mariage concorde. Date de décès inconnue.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1813 (vue 25)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7"
+    ],
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Cultivatrice",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Agache à Roubaix, le 18 mars 1813 à 8 h du matin, dans sa maison ; cultivateur, né à Roubaix, mari de Catherine Selosse, fils de Guillaume Agache et de Rufine Leroy, déjà morts. L'acte lui donne 55 ans. Déclarants : son beau-frère Jean Baptiste Selosse, laboureur, 39 ans, et son voisin Jean Baptiste Pollet.",
+     "s": "Archives du Nord, Roubaix, décès 1813 (vue 25) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Joseph Agache à Roubaix, au canton de l'Épeule, le 15 avril 1858 à 6 h du soir ; 59 ans et 6 mois, propriétaire et cultivateur, né à Roubaix, mari de Marie Françoise Spriet, fils de Jean François Agache et de Catherine Selosse, cultivateurs à Roubaix, déjà morts. Déclarants : son gendre Louis Joseph Liagre, marchand et peigneur de laine à Tourcoing, et son voisin Pierre Louis Cornille.",
+     "s": "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  },
+  "agache_g1721": {
+   "n": "Guillaume Agache",
+   "b": "1721",
+   "d": "1777",
+   "note": "Marié en 1754 avec Marie Rufine Leroy.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne. Le même arbre lui donne pour parents Guillaume Agache (né en 1677) et Marie Josèphe Deledalle (1687-1763), mariés en 1714 : à vérifier.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1813 (vue 25)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535"
+    ],
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Agache à Roubaix, le 18 mars 1813 à 8 h du matin, dans sa maison ; cultivateur, né à Roubaix, mari de Catherine Selosse, fils de Guillaume Agache et de Rufine Leroy, déjà morts. L'acte lui donne 55 ans. Déclarants : son beau-frère Jean Baptiste Selosse, laboureur, 39 ans, et son voisin Jean Baptiste Pollet.",
+     "s": "Archives du Nord, Roubaix, décès 1813 (vue 25) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "leroy_mr": {
+   "n": "Marie Rufine Leroy",
+   "b": "1724",
+   "d": "1807",
+   "note": "Encore cultivatrice à Roubaix en 1797, vingt ans après la mort de son mari.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates d'après un arbre en ligne.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1813 (vue 25)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535"
+    ],
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Cultivatrice",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Agache à Roubaix, le 18 mars 1813 à 8 h du matin, dans sa maison ; cultivateur, né à Roubaix, mari de Catherine Selosse, fils de Guillaume Agache et de Rufine Leroy, déjà morts. L'acte lui donne 55 ans. Déclarants : son beau-frère Jean Baptiste Selosse, laboureur, 39 ans, et son voisin Jean Baptiste Pollet.",
+     "s": "Archives du Nord, Roubaix, décès 1813 (vue 25) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "selosse_jb": {
+   "n": "Jean Baptiste Selosse",
+   "b": "",
+   "d": "avant le 26 septembre 1797",
+   "note": "Cultivateur à Croix. Marié à Roubaix le 26 août 1762, d'après le fichier Selosse.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "gons_cj",
+     "n": "Constance Josèphe Gons"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "selosse_mrj",
+     "n": "Marie Rose Josèphe Selosse"
+    },
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    },
+    {
+     "id": "selosse_jb1773",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "selosse_pj",
+     "n": "Pierre Joseph Selosse"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  },
+  "gons_cj": {
+   "n": "Constance Josèphe Gons",
+   "b": "",
+   "d": "avant le 26 septembre 1797",
+   "note": "De Croix.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "selosse_jb",
+     "n": "Jean Baptiste Selosse"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "selosse_mrj",
+     "n": "Marie Rose Josèphe Selosse"
+    },
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    },
+    {
+     "id": "selosse_jb1773",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "selosse_pj",
+     "n": "Pierre Joseph Selosse"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  },
+  "agache_amj": {
+   "n": "Anne Marie Josèphe Agache",
+   "b": "1755",
+   "d": "",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_ej": {
+   "n": "Eulalie Josèphe Agache",
+   "b": "1756",
+   "d": "1756",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813). Sans doute jumelle de Victoire Josèphe.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_vj": {
+   "n": "Victoire Josèphe Agache",
+   "b": "1756",
+   "d": "1756",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813). Sans doute jumelle d'Eulalie Josèphe.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_mh": {
+   "n": "Marie Henriette Agache",
+   "b": "1757",
+   "d": "1774",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_maj": {
+   "n": "Marie Agnès Josèphe Agache",
+   "b": "1759",
+   "d": "1789",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_vaj": {
+   "n": "Victoire Aimée Josèphe Agache",
+   "b": "1760",
+   "d": "1796",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_as": {
+   "n": "Aimable Sévère Agache",
+   "b": "1762",
+   "d": "1796",
+   "note": "Frère de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_mj": {
+   "n": "Michel Joseph Agache",
+   "b": "1763",
+   "d": "1764",
+   "note": "Frère de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_mrj": {
+   "n": "Marie Rose Josèphe Agache",
+   "b": "1764",
+   "d": "1840",
+   "note": "Sœur de Jean François Joseph Agache (1758-1813).",
+   "sp": "Michel François Joseph Gons",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_lj",
+     "n": "Louis Joseph Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "agache_lj": {
+   "n": "Louis Joseph Agache",
+   "b": "1766",
+   "d": "1767",
+   "note": "Frère de Jean François Joseph Agache (1758-1813).",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "agache_g1721",
+     "n": "Guillaume Agache"
+    },
+    {
+     "id": "leroy_mr",
+     "n": "Marie Rufine Leroy"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "agache_amj",
+     "n": "Anne Marie Josèphe Agache"
+    },
+    {
+     "id": "agache_ej",
+     "n": "Eulalie Josèphe Agache"
+    },
+    {
+     "id": "agache_vj",
+     "n": "Victoire Josèphe Agache"
+    },
+    {
+     "id": "agache_mh",
+     "n": "Marie Henriette Agache"
+    },
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "agache_maj",
+     "n": "Marie Agnès Josèphe Agache"
+    },
+    {
+     "id": "agache_vaj",
+     "n": "Victoire Aimée Josèphe Agache"
+    },
+    {
+     "id": "agache_as",
+     "n": "Aimable Sévère Agache"
+    },
+    {
+     "id": "agache_mj",
+     "n": "Michel Joseph Agache"
+    },
+    {
+     "id": "agache_mrj",
+     "n": "Marie Rose Josèphe Agache"
+    }
+   ],
+   "unc": "Dates d'après un arbre en ligne, actes à lire.",
+   "src": [
+    [
+     "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Pierre François, dit Jean François Joseph Agache : né à Roubaix le 25 septembre 1758, mort à Roubaix le 18 mars 1813, marié à Croix le 26 septembre 1797. L'arbre donne aussi ses parents, Guillaume (1721-1777) et Marie Rufine Leroy (1724-1807), et ses dix frères et sœurs.",
+     "s": "Geneanet, arbre de Jean Hervé Favre (favrejhas), fiche de Jean François Joseph Agache (1758-1813) ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/favrejhas?lang=fr&n=agache&oc=1&p=jean+francois+joseph",
+     "conf": 75
+    }
+   ]
+  },
+  "selosse_mrj": {
+   "n": "Marie Rose Josèphe Selosse",
+   "b": "15 décembre 1763, Croix",
+   "d": "",
+   "note": "Sœur de Catherine Josèphe Selosse.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "selosse_jb",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "gons_cj",
+     "n": "Constance Josèphe Gons"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    },
+    {
+     "id": "selosse_jb1773",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "selosse_pj",
+     "n": "Pierre Joseph Selosse"
+    }
+   ],
+   "unc": "Dates d'après un fichier en ligne, acte à lire.",
+   "src": [
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  },
+  "selosse_jb1773": {
+   "n": "Jean Baptiste Selosse",
+   "b": "7 décembre 1773, Croix",
+   "d": "22 août 1825, Croix",
+   "note": "Frère de Catherine Josèphe Selosse. Témoin de son mariage en 1797, il déclare la mort de son beau-frère en 1813.",
+   "sp": "Constance Desbucquoy",
+   "spl": [],
+   "par": [
+    {
+     "id": "selosse_jb",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "gons_cj",
+     "n": "Constance Josèphe Gons"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "selosse_mrj",
+     "n": "Marie Rose Josèphe Selosse"
+    },
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    },
+    {
+     "id": "selosse_pj",
+     "n": "Pierre Joseph Selosse"
+    }
+   ],
+   "unc": "Dates d'après un fichier en ligne ; les âges de deux actes concordent.",
+   "src": [
+    [
+     "Archives du Nord, Croix, mariages an VI, premier acte (vue 251)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1813 (vue 25)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535"
+    ],
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "s": "Archives du Nord, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Agache à Roubaix, le 18 mars 1813 à 8 h du matin, dans sa maison ; cultivateur, né à Roubaix, mari de Catherine Selosse, fils de Guillaume Agache et de Rufine Leroy, déjà morts. L'acte lui donne 55 ans. Déclarants : son beau-frère Jean Baptiste Selosse, laboureur, 39 ans, et son voisin Jean Baptiste Pollet.",
+     "s": "Archives du Nord, Roubaix, décès 1813 (vue 25) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/jp67vhf53c0d/c2f62673-4a1f-4106-b4b8-b0d0ff0ba535",
+     "conf": 95
+    },
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  },
+  "selosse_pj": {
+   "n": "Pierre Joseph Selosse",
+   "b": "23 septembre 1779, Croix",
+   "d": "",
+   "note": "Frère de Catherine Josèphe Selosse.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "selosse_jb",
+     "n": "Jean Baptiste Selosse"
+    },
+    {
+     "id": "gons_cj",
+     "n": "Constance Josèphe Gons"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "selosse_mrj",
+     "n": "Marie Rose Josèphe Selosse"
+    },
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    },
+    {
+     "id": "selosse_jb1773",
+     "n": "Jean Baptiste Selosse"
+    }
+   ],
+   "unc": "Date d'après un fichier en ligne, acte à lire.",
+   "src": [
+    [
+     "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche)",
+     "http://lille.genealogie.free.fr/selosse/familles/a652.htm"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "k": "fait",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ]
+  }
+ },
+ "fiches_modifiees": {
+  "vercamer_n": {
+   "n": "Nathalie Justine Vercamer",
+   "b": "1810, Poperinge",
+   "d": "7 août 1878, Poperinge",
+   "note": "Propriétaire. Fille d'un cocher de Poperinge et d'une propriétaire de Proven, elle épouse à 25 ou 26 ans l'avocat et bourgmestre Charles van Renynghe.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "renynghe_cl",
+     "n": "Charles-Louis-Cornil van Renynghe"
+    }
+   ],
+   "par": [
+    {
+     "id": "vercamer_jb",
+     "n": "Jean Baptiste Vercamer"
+    },
+    {
+     "id": "garmyn_cj",
+     "n": "Catherine Josèphe Garmyn"
+    }
+   ],
+   "ch": [
+    {
+     "id": "renynghe_je",
+     "n": "Justa Élise van Renynghe"
+    },
+    {
+     "id": "ren_sib0",
+     "n": "Julius van Renynghe"
+    },
+    {
+     "id": "ren_sib1",
+     "n": "Achille van Renynghe"
+    },
+    {
+     "id": "ren_sib2",
+     "n": "Sidonie van Renynghe"
+    }
+   ],
+   "sib": [],
+   "unc": "Née le 2 janvier 1810 selon la fiche de l'arbre, le 2 juin 1810 selon la transcription de son mariage : acte à lire. Appelée Vercammen-Garmyn par Wikipédia en néerlandais : Garmyn est le nom de sa mère.",
+   "src": [
+    [
+     "Musea Brugge, plaque funéraire de C.-L. Van Renynghe",
+     "https://www.museabrugge.be/collection/work/id/0020_GRO0530_III"
+    ],
+    [
+     "Wikipédia, Charles van Renynghe",
+     "https://fr.wikipedia.org/wiki/Charles_van_Renynghe"
+    ],
+    [
+     "Geneanet, base Pierfit, Robert Charles Ghislain van Woumen (sources : Tablettes des Flandres t. 4 et 10)",
+     "https://gw.geneanet.org/pierfit?lang=fr&n=van+woumen&oc=0&p=robert+charles+ghislain"
+    ],
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Propriétaire",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Charles Louis Corneille van Renynghe, avocat et propriétaire, et de Nathalie Justine Vercamer, le 10 février 1836 à Poperinge. Elle est née à Poperinge en 1810, fille de Jean Baptiste Vercamer et de Catherine Garmyn, propriétaire à Poperinge.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine",
+     "conf": 85
+    },
+    {
+     "k": "fait",
+     "t": "Nathalie Justine Vercamer est morte à Poperinge le 7 août 1878, à 68 ans.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine",
+     "conf": 70
+    }
+   ]
+  },
+  "agache_jf": {
+   "n": "Jean François Agache",
+   "b": "vers octobre 1798, Roubaix",
+   "d": "15 avril 1858, Roubaix",
+   "note": "Prénoms complets : Jean François Joseph. Il habite le canton de l'Épeule, à Roubaix. Il a aussi une fille mariée à Louis Joseph Liagre, marchand et peigneur de laine à Tourcoing.",
+   "sp": "Marie Françoise Spriet",
+   "spl": [
+    {
+     "id": "spriet_mf",
+     "n": "Marie Françoise Spriet"
+    }
+   ],
+   "par": [
+    {
+     "id": "agache_jf1758",
+     "n": "Jean François Joseph Agache"
+    },
+    {
+     "id": "selosse_cj",
+     "n": "Catherine Josèphe Selosse"
+    }
+   ],
+   "ch": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "Mois de naissance calculé d'après son âge au décès ; son nom est dans la table des naissances de l'an VII, l'acte reste à trouver. Date et lieu de son mariage inconnus : ni à Roubaix ni à Leers entre 1823 et 1832. La base Pierfit (né en 1799, mort en 1863) se trompe ou parle d'un homonyme.",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Geneanet, base Pierfit, index « Jean François » (Agache 1799-1863)",
+     "https://gw.geneanet.org/pierfit?lang=en&m=P&v=jean+francois"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7"
+    ],
+    [
+     "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur et propriétaire",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mort de Jean François Joseph Agache à Roubaix, au canton de l'Épeule, le 15 avril 1858 à 6 h du soir ; 59 ans et 6 mois, propriétaire et cultivateur, né à Roubaix, mari de Marie Françoise Spriet, fils de Jean François Agache et de Catherine Selosse, cultivateurs à Roubaix, déjà morts. Déclarants : son gendre Louis Joseph Liagre, marchand et peigneur de laine à Tourcoing, et son voisin Pierre Louis Cornille.",
+     "s": "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Joseph Piat, commis négociant, né à Roubaix le 3 août 1835, et d'Adèle Clémentine Agache, née à Roubaix le 23 février 1840, le 8 août 1860 à Roubaix. Le père de la mariée est mort le 15 avril 1858 ; sa mère, Marie Françoise Spriet, est présente. Contrat signé le 26 juillet 1860 chez maître Lanvin, notaire à Roubaix. Témoins : Pierre Joseph et Louis Piat, frères du marié ; Louis Liagre, beau-frère de la mariée, et Louis Agache, négociant à Lille, son cousin germain.",
+     "s": "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4",
+     "conf": 95
+    }
+   ]
+  },
+  "agache_ac": {
+   "n": "Adèle Clémentine Agache",
+   "b": "23 février 1840, Roubaix",
+   "d": "1887",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "piat_au",
+     "n": "Augustin Piat"
+    }
+   ],
+   "par": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    },
+    {
+     "id": "spriet_mf",
+     "n": "Marie Françoise Spriet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "piat_rm",
+     "n": "Rose-Marie Piat"
+    },
+    {
+     "id": "piat_sib2",
+     "n": "Auguste François Piat"
+    },
+    {
+     "id": "piat_sib0",
+     "n": "Adèle Julienne Piat"
+    },
+    {
+     "id": "piat_sib1",
+     "n": "Paul Piat"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Ancestry, fiche Rose-Marie Piat (naissance, décès, parents)",
+     "https://www.ancestry.com/genealogy/records/results?firstName=rose&lastName=piat"
+    ],
+    [
+     "MyHeritage, Clémentine Agache",
+     "https://www.myheritage.fr/names/cl%C3%A9mentine_agache"
+    ],
+    [
+     "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Joseph Piat, commis négociant, né à Roubaix le 3 août 1835, et d'Adèle Clémentine Agache, née à Roubaix le 23 février 1840, le 8 août 1860 à Roubaix. Le père de la mariée est mort le 15 avril 1858 ; sa mère, Marie Françoise Spriet, est présente. Contrat signé le 26 juillet 1860 chez maître Lanvin, notaire à Roubaix. Témoins : Pierre Joseph et Louis Piat, frères du marié ; Louis Liagre, beau-frère de la mariée, et Louis Agache, négociant à Lille, son cousin germain.",
+     "s": "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4",
+     "conf": 95
+    }
+   ]
+  },
+  "piat_au": {
+   "n": "Augustin Piat",
+   "b": "3 août 1835, Roubaix",
+   "d": "1903",
+   "note": "",
+   "sp": "Adèle Clémentine Agache (8 août 1860, Roubaix)",
+   "spl": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "par": [
+    {
+     "id": "piat_pj",
+     "n": "Pierre Joseph Piat"
+    },
+    {
+     "id": "desmettre_cj",
+     "n": "Catherine Joseph Desmettre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "piat_rm",
+     "n": "Rose-Marie Piat"
+    },
+    {
+     "id": "piat_sib2",
+     "n": "Auguste François Piat"
+    },
+    {
+     "id": "piat_sib0",
+     "n": "Adèle Julienne Piat"
+    },
+    {
+     "id": "piat_sib1",
+     "n": "Paul Piat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "piat_au_sib0",
+     "n": "Pierre Joseph Piat"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Ancestry, fiche Rose-Marie Piat (naissance, décès, parents)",
+     "https://www.ancestry.com/genealogy/records/results?firstName=rose&lastName=piat"
+    ],
+    [
+     "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4"
+    ]
+   ],
+   "line": "af0",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Commis négociant",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Joseph Piat, commis négociant, né à Roubaix le 3 août 1835, et d'Adèle Clémentine Agache, née à Roubaix le 23 février 1840, le 8 août 1860 à Roubaix. Le père de la mariée est mort le 15 avril 1858 ; sa mère, Marie Françoise Spriet, est présente. Contrat signé le 26 juillet 1860 chez maître Lanvin, notaire à Roubaix. Témoins : Pierre Joseph et Louis Piat, frères du marié ; Louis Liagre, beau-frère de la mariée, et Louis Agache, négociant à Lille, son cousin germain.",
+     "s": "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4",
+     "conf": 95
+    }
+   ]
+  },
+  "spriet_mf": {
+   "n": "Marie Françoise Spriet",
+   "b": "1801, Leers",
+   "d": "1876, Roubaix",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    }
+   ],
+   "par": [
+    {
+     "id": "spriet_jb",
+     "n": "Jean Baptiste Spriet"
+    },
+    {
+     "id": "bracaval_ma",
+     "n": "Marie Anne Bracaval"
+    }
+   ],
+   "ch": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4"
+    ],
+    [
+     "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Augustin Joseph Piat, commis négociant, né à Roubaix le 3 août 1835, et d'Adèle Clémentine Agache, née à Roubaix le 23 février 1840, le 8 août 1860 à Roubaix. Le père de la mariée est mort le 15 avril 1858 ; sa mère, Marie Françoise Spriet, est présente. Contrat signé le 26 juillet 1860 chez maître Lanvin, notaire à Roubaix. Témoins : Pierre Joseph et Louis Piat, frères du marié ; Louis Liagre, beau-frère de la mariée, et Louis Agache, négociant à Lille, son cousin germain.",
+     "s": "Archives du Nord, Roubaix, mariages 1860, acte n° 246 (vue 173) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/ktsc80gw76bj/650d99cc-1834-4fcb-8517-dcf3414600d4",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "t": "Mort de Jean François Joseph Agache à Roubaix, au canton de l'Épeule, le 15 avril 1858 à 6 h du soir ; 59 ans et 6 mois, propriétaire et cultivateur, né à Roubaix, mari de Marie Françoise Spriet, fils de Jean François Agache et de Catherine Selosse, cultivateurs à Roubaix, déjà morts. Déclarants : son gendre Louis Joseph Liagre, marchand et peigneur de laine à Tourcoing, et son voisin Pierre Louis Cornille.",
+     "s": "Archives du Nord, Roubaix, décès 1858, acte n° 487 (5 Mi 047 R 074, vue 304) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/t3vs26hnkl4q/a94cd65b-08dc-4dd6-bd60-306c3493ffa7",
+     "conf": 95
+    }
+   ]
+  },
+  "renynghe_cl": {
+   "n": "Charles-Louis-Cornil van Renynghe",
+   "b": "4 nov. 1803, Poperinge",
+   "d": "1er juillet 1871, Poperinge",
+   "note": "Avocat, bourgmestre de Poperinge (1833-1871), conseiller provincial, député catholique d'Ypres (1847-1871). Formé à l'université de Gand. Sa plaque funéraire est conservée aux Musées de Bruges. Les Archives de l'État en Belgique conservent le fonds familial van Renynghe de Voxvrie (dont un arbre généalogique du XXe siècle).",
+   "sp": "Nathalie Justine Vercamer (10 février 1836)",
+   "spl": [
+    {
+     "id": "vercamer_n",
+     "n": "Nathalie Justine Vercamer"
+    }
+   ],
+   "par": [
+    {
+     "id": "renynghe_lbj",
+     "n": "Louis Benoît Joseph van Renynghe"
+    },
+    {
+     "id": "duflocq_mm",
+     "n": "Marie Madeleine Du Flocq"
+    }
+   ],
+   "ch": [
+    {
+     "id": "renynghe_je",
+     "n": "Justa Élise van Renynghe"
+    },
+    {
+     "id": "ren_sib0",
+     "n": "Julius van Renynghe"
+    },
+    {
+     "id": "ren_sib1",
+     "n": "Achille van Renynghe"
+    },
+    {
+     "id": "ren_sib2",
+     "n": "Sidonie van Renynghe"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Musea Brugge, plaque funéraire de C.-L. Van Renynghe",
+     "https://www.museabrugge.be/collection/work/id/0020_GRO0530_III"
+    ],
+    [
+     "Wikipédia, Charles van Renynghe",
+     "https://fr.wikipedia.org/wiki/Charles_van_Renynghe"
+    ],
+    [
+     "Wikipedia (nl), Charles-Louis Van Renynghe",
+     "https://nl.wikipedia.org/wiki/Charles-Louis_Van_Renynghe"
+    ],
+    [
+     "Unionisme.be, biographie de Charles Van Renynghe",
+     "https://unionisme.be/personne/Van_Renynghe/"
+    ],
+    [
+     "Musea Brugge, plaque funéraire de Charles-Louis Van Renynghe",
+     "https://www.museabrugge.be/en/collection/work/id/0020_GRO0525_III"
+    ],
+    [
+     "Archives de l'État en Belgique, inventaire du fonds familial van Renynghe de Voxvrie (TBO 110)",
+     "https://agatha.arch.be/data/ead/BE-A0513_102221_100669"
+    ],
+    [
+     "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit",
+     "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "verifier",
+     "t": "La liste des élus de la circonscription d'Ypres le donne élu représentant (catholique) dès l'élection de 1845 ; l'arbre indique 1847.",
+     "s": "Wikipédia (anglais), circonscription d'Ypres",
+     "u": "https://en.wikipedia.org/wiki/Ypres_(Chamber_of_Representatives_constituency)"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Charles Louis Corneille van Renynghe, avocat et propriétaire, et de Nathalie Justine Vercamer, le 10 février 1836 à Poperinge. Elle est née à Poperinge en 1810, fille de Jean Baptiste Vercamer et de Catherine Garmyn, propriétaire à Poperinge.",
+     "s": "Geneanet, arbre de Jean Guiannotte (guiannotte123), fiche de Nathalie Justine Vercamer : acte de mariage de Poperinge du 10 février 1836, transcrit ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/guiannotte123?lang=fr&n=vercamer&p=nathalie+justine",
+     "conf": 85
+    }
+   ]
+  }
+ },
+ "avant": {
+  "vercamer_n": {
+   "n": "Nathalie Justine Vercamer",
+   "b": "1810",
+   "d": "1878",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "renynghe_cl",
+     "n": "Charles-Louis-Cornil van Renynghe"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "renynghe_je",
+     "n": "Justa Élise van Renynghe"
+    },
+    {
+     "id": "ren_sib0",
+     "n": "Julius van Renynghe"
+    },
+    {
+     "id": "ren_sib1",
+     "n": "Achille van Renynghe"
+    },
+    {
+     "id": "ren_sib2",
+     "n": "Sidonie van Renynghe"
+    }
+   ],
+   "sib": [],
+   "unc": "Appelée Vercammen-Garmyn par Wikipédia (nl).",
+   "src": [
+    [
+     "Musea Brugge, plaque funéraire de C.-L. Van Renynghe",
+     "https://www.museabrugge.be/collection/work/id/0020_GRO0530_III"
+    ],
+    [
+     "Wikipédia, Charles van Renynghe",
+     "https://fr.wikipedia.org/wiki/Charles_van_Renynghe"
+    ],
+    [
+     "Geneanet, base Pierfit, Robert Charles Ghislain van Woumen (sources : Tablettes des Flandres t. 4 et 10)",
+     "https://gw.geneanet.org/pierfit?lang=fr&n=van+woumen&oc=0&p=robert+charles+ghislain"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "agache_jf": {
+   "n": "Jean François Agache",
+   "b": "1798, Roubaix",
+   "d": "1858",
+   "note": "",
+   "sp": "Marie Françoise Spriet",
+   "spl": [
+    {
+     "id": "spriet_mf",
+     "n": "Marie Françoise Spriet"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "Né en 1798 ou 1799. La base Pierfit le donne né en 1799, mort en 1863, marié en 1826 avec Marie Françoise Spriet (ici : 1798-1858).",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Geneanet, base Pierfit, index « Jean François » (Agache 1799-1863)",
+     "https://gw.geneanet.org/pierfit?lang=en&m=P&v=jean+francois"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "agache_ac": {
+   "n": "Adèle Clémentine Agache",
+   "b": "1840, Roubaix",
+   "d": "1887",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "piat_au",
+     "n": "Augustin Piat"
+    }
+   ],
+   "par": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    },
+    {
+     "id": "spriet_mf",
+     "n": "Marie Françoise Spriet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "piat_rm",
+     "n": "Rose-Marie Piat"
+    },
+    {
+     "id": "piat_sib2",
+     "n": "Auguste François Piat"
+    },
+    {
+     "id": "piat_sib0",
+     "n": "Adèle Julienne Piat"
+    },
+    {
+     "id": "piat_sib1",
+     "n": "Paul Piat"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Ancestry, fiche Rose-Marie Piat (naissance, décès, parents)",
+     "https://www.ancestry.com/genealogy/records/results?firstName=rose&lastName=piat"
+    ],
+    [
+     "MyHeritage, Clémentine Agache",
+     "https://www.myheritage.fr/names/cl%C3%A9mentine_agache"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "piat_au": {
+   "n": "Augustin Piat",
+   "b": "1835, Roubaix",
+   "d": "1903",
+   "note": "",
+   "sp": "Adèle Clémentine Agache (8 août 1860, Roubaix)",
+   "spl": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "par": [
+    {
+     "id": "piat_pj",
+     "n": "Pierre Joseph Piat"
+    },
+    {
+     "id": "desmettre_cj",
+     "n": "Catherine Joseph Desmettre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "piat_rm",
+     "n": "Rose-Marie Piat"
+    },
+    {
+     "id": "piat_sib2",
+     "n": "Auguste François Piat"
+    },
+    {
+     "id": "piat_sib0",
+     "n": "Adèle Julienne Piat"
+    },
+    {
+     "id": "piat_sib1",
+     "n": "Paul Piat"
+    }
+   ],
+   "sib": [
+    {
+     "id": "piat_au_sib0",
+     "n": "Pierre Joseph Piat"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Ancestry, fiche Rose-Marie Piat (naissance, décès, parents)",
+     "https://www.ancestry.com/genealogy/records/results?firstName=rose&lastName=piat"
+    ]
+   ],
+   "line": "af0",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "spriet_mf": {
+   "n": "Marie Françoise Spriet",
+   "b": "1801, Leers",
+   "d": "1876, Roubaix",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "id": "agache_jf",
+     "n": "Jean François Agache"
+    }
+   ],
+   "par": [
+    {
+     "id": "spriet_jb",
+     "n": "Jean Baptiste Spriet"
+    },
+    {
+     "id": "bracaval_ma",
+     "n": "Marie Anne Bracaval"
+    }
+   ],
+   "ch": [
+    {
+     "id": "agache_ac",
+     "n": "Adèle Clémentine Agache"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, branches Piat",
+     "https://gw.geneanet.org/favrejhas?m=N&v=piat"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c"
+  },
+  "renynghe_cl": {
+   "n": "Charles-Louis-Cornil van Renynghe",
+   "b": "4 nov. 1803, Poperinge",
+   "d": "1er juillet 1871, Poperinge",
+   "note": "Avocat, bourgmestre de Poperinge (1833-1871), conseiller provincial, député catholique d'Ypres (1847-1871). Formé à l'université de Gand. Sa plaque funéraire est conservée aux Musées de Bruges. Les Archives de l'État en Belgique conservent le fonds familial van Renynghe de Voxvrie (dont un arbre généalogique du XXe siècle).",
+   "sp": "Nathalie Justine Vercamer (10 février 1836)",
+   "spl": [
+    {
+     "id": "vercamer_n",
+     "n": "Nathalie Justine Vercamer"
+    }
+   ],
+   "par": [
+    {
+     "id": "renynghe_lbj",
+     "n": "Louis Benoît Joseph van Renynghe"
+    },
+    {
+     "id": "duflocq_mm",
+     "n": "Marie Madeleine Du Flocq"
+    }
+   ],
+   "ch": [
+    {
+     "id": "renynghe_je",
+     "n": "Justa Élise van Renynghe"
+    },
+    {
+     "id": "ren_sib0",
+     "n": "Julius van Renynghe"
+    },
+    {
+     "id": "ren_sib1",
+     "n": "Achille van Renynghe"
+    },
+    {
+     "id": "ren_sib2",
+     "n": "Sidonie van Renynghe"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Musea Brugge, plaque funéraire de C.-L. Van Renynghe",
+     "https://www.museabrugge.be/collection/work/id/0020_GRO0530_III"
+    ],
+    [
+     "Wikipédia, Charles van Renynghe",
+     "https://fr.wikipedia.org/wiki/Charles_van_Renynghe"
+    ],
+    [
+     "Wikipedia (nl), Charles-Louis Van Renynghe",
+     "https://nl.wikipedia.org/wiki/Charles-Louis_Van_Renynghe"
+    ],
+    [
+     "Unionisme.be, biographie de Charles Van Renynghe",
+     "https://unionisme.be/personne/Van_Renynghe/"
+    ],
+    [
+     "Musea Brugge, plaque funéraire de Charles-Louis Van Renynghe",
+     "https://www.museabrugge.be/en/collection/work/id/0020_GRO0525_III"
+    ],
+    [
+     "Archives de l'État en Belgique, inventaire du fonds familial van Renynghe de Voxvrie (TBO 110)",
+     "https://agatha.arch.be/data/ead/BE-A0513_102221_100669"
+    ]
+   ],
+   "line": "all",
+   "gen": 5,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "k": "verifier",
+     "t": "La liste des élus de la circonscription d'Ypres le donne élu représentant (catholique) dès l'élection de 1845 ; l'arbre indique 1847.",
+     "s": "Wikipédia (anglais), circonscription d'Ypres",
+     "u": "https://en.wikipedia.org/wiki/Ypres_(Chamber_of_Representatives_constituency)"
+    }
+   ]
+  }
+ }
+}

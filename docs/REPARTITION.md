@@ -66,13 +66,23 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N2 | Noël : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
 | N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | à faire |
 | N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | fait (23 décembre) : parents, grands-parents et quatre arrière-grands-parents, 17 fiches |
-| N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | en cours (Nils, 23 décembre) : Vercamer et Agache d'abord |
+| N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | en cours (Nils, 23 décembre) : Vercamer et Agache faits (28 fiches) ; suite : Fery et Jacquot |
 | N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | à faire |
 
 ## Demandes à l'autre
 
 Format : date, de qui, pour qui, quoi.
 
+- **23 décembre 2026, Nils pour Roman : fiche individuelle, nouvelle présentation demandée par Nils** (`components/Fiche.js`) :
+  1. enlever les titres « Fonctions et mandats », « Titres et distinctions », « Faits », « Œuvres », « Documents et archives »,
+     « À vérifier » : une seule liste, **du plus ancien en haut au plus récent en bas** ;
+  2. tout en haut de la fiche, une seule ligne très courte « Métier / mandat », entre parenthèses, dans l'ordre des dates, par
+     exemple « (cordonnier, vendeur de poissons, maire d'Orléans) » : c'est le champ `job`, déjà raccourci et mis en ordre.
+  Les données sont prêtes : chaque élément de `archives` a maintenant un champ `d` (`AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`), donc un tri
+  sur le texte de `d` suffit ; `d` vide ou absent = sans date, à mettre en bas. Attention : trier une copie seulement à
+  l'affichage, car « Retirer » se sert de la position dans `arc`. Garder une petite mention « à vérifier » sur les éléments
+  `k = verifier`. Tout nouvel élément (moissonneuse comprise) devrait recevoir un `d`.
+- 23 décembre 2026, Nils pour Roman (information) : métiers en capitales corrigés, et « Fermière » mis pour Marie-Angélique Delputte.
 - 23 décembre 2026, Roman pour Nils : nouveau, bouton « Ajouter un souvenir ou un document » sur chaque fiche (écrire, enregistrer
   une voix, importer un papier). À utiliser le 24 et le 25 décembre avec les anciens (N2) ; tout attend une validation sur
   `/photos/valider` (même code que les photos).

@@ -138,6 +138,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   le document lui-même quand il est en ligne (visionneuse avec le numéro de vue, par exemple
   AD76 `/ark:/50278/<id>/dao/0/<vue>`, ou image IIIF `…/FOND.TIF/full/full/0/default.jpg`),
   jamais vers l'accueil du site si un lien direct existe.
+- Fiches (Nils, 23 décembre 2026) : toutes les infos en une seule liste, du plus ancien au plus récent, sans rubriques ; en haut, une
+  ligne courte métier / mandat (`job` : métiers séparés par des virgules, dans l'ordre des dates). Données prêtes, affichage demandé à Roman.
 - Fratries (choix de Nils, 13 décembre 2026) : **toujours créer une fiche pour chaque frère et sœur d'un
   ancêtre direct**, reliée aux parents et aux autres frères et sœurs, même si l'on ne connaît qu'une date. Seuls
   les enfants mort-nés (ou sans prénom) n'ont pas de fiche : ils sont notés dans un élément « Archives et faits »
@@ -158,7 +160,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Accès : code commun vérifié par `middleware.js` et les fonctions `acces_jeton` / `acces_ok`
   (seul le haché est gardé, dans `admin_config`).
 - Base : table `persons` (≈2 900 personnes ; JSON `parents`, `children`, `siblings`, `spouses`,
-  `archives` = éléments « Archives et faits » `{k, t, s, u, conf, img}`), `images` (galerie),
+  `archives` = éléments « Archives et faits » `{k, t, s, u, conf, img, d}`, `d` = date de tri, à toujours remplir), `images` (galerie),
   `photo_proposals`, `corrections`, `trouvailles`, `souvenirs` (fermée : passer par ses fonctions). Fonctions Edge `deposer-document` et
   `moissonneuse` (jeton `x-jeton`, jamais écrit dans le dépôt).
 
@@ -178,7 +180,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   l'agrandit, double toucher = zoom, aide en bas, cadrage qui évite le panneau des réglages, étiquettes adaptées au téléphone.
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » avec
   badge de confiance et lien direct vers le document, signalement d'erreur.
-- Arbre : 2 944 personnes (23 décembre 2026), aucun lien cassé.
+- Arbre : 2 972 personnes (23 décembre 2026), aucun lien cassé.
 
 ## En cours
 
@@ -226,6 +228,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : **fiches en ordre chronologique** (demande de Nils) : une date de tri (`d`) ajoutée aux 366 éléments « Archives et faits » (24 sans date connue), 33 métiers raccourcis et remis dans l'ordre ; l'affichage (une seule liste, ligne métier / mandat en haut) est demandé à Roman dans `docs/REPARTITION.md`. Copie de secours remise à égalité avec la base (11 éléments récents y manquaient). **N5 commencée : parents de Nathalie Vercamer et de Jean François Agache trouvés**, 28 fiches créées, 2 972 personnes. Traces : `scripts/archives/2026-12-23-fiches-chronologie.*` et `2026-12-23-parents-vercamer-agache.*`.
 - 2026-12-23, Roman : propositions P3 à P8 faites. **Quatre onglets** (Arbre, Carte, Métiers, Récits), l'onglet Arbre réunit Roue, Branches, Dessin, **Portraits** (63 visages par génération, puis 20 proches dont la photo manque), Lignées et Constellation ; **« Ce jour-là »** (en haut des Récits et à côté de la roue) ; **récits illustrés** (portraits, document ou lieu), précédent et suivant dans l'ordre, « au hasard » à part ; **imprimer** une roue en A4 ou A3 (papier, PDF, image) ; **souvenirs** sur chaque fiche : écrire, enregistrer sa voix, importer un document, après validation. Nouvelle table `souvenirs` et nouveau compartiment de fichiers (migration `20261223135202_souvenirs`), aucune table existante modifiée ; accès vérifié : rien n'est lisible ni déposable sans le code. Testé sur 7 tailles d'écran.
 - 2026-12-23, Nils : **parents de Céleste Hortense Vimont trouvés (N4)** : Étienne Noël Vimont et Victoire Célestine Hoddé, cultivateurs au Boullay-les-Deux-Églises ; plus personne sans parents à la génération 4. 17 fiches créées (10 ancêtres directs jusqu'à la génération 7, 7 frères et sœurs), 2 fiches complétées ; 2 944 personnes. Méthode des Archives d'Eure-et-Loir notée. Trace : `scripts/archives/2026-12-23-parents-celeste-vimont.*`.
 - 2026-12-23, Roman : **la roue s'ouvre complète, avec toutes les générations** (demande de Roman ; avant : 3 ou 4 générations). À l'ouverture, les plus proches sont écrits (3 générations sur ordinateur, parents et grands-parents sur téléphone) et toutes les autres sont de fins cercles de couleur ; en zoomant, les cercles s'épaississent et les noms, photos et dates apparaissent, toujours à la même taille ; cases égales sur un même cercle, trait de l'enfant à ses deux parents jusqu'au bout. Toucher une case trop petite s'en approche. Réponses de Roman aux propositions : oui à P3, P4, P5, P6, P7 (avec import de documents) et P8 ; non à P1 et P2 (`docs/REPARTITION.md`).
@@ -235,4 +238,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Roman : **relecture complète du site comme un visiteur qui l'ouvre pour la première fois** (D9) : mode d'emploi à côté de la roue, dates en toutes lettres (« vers 1340 »), « 7 générations avant elle », rois et présidents en phrase (« sous Louis XV »), fiche rangée (famille avant les boutons, sources repliées, un seul lien pour signaler), carte en français et lisible sur téléphone (elle montrait surtout l'Afrique), pourcentages des Origines corrigés (barres toutes pleines), noms de Constellation qui ne se chevauchent plus, fiabilité des récits en mots. Portraits (D8) : 63 personnes, dont Émile Rabourdin (buste, Salon de 1907) et Achille Wibaux (photo de 1900) ; portraits de Dixmude copiés chez nous. Contrôle GitHub « Contexte à jour » corrigé : il ne bloque plus un envoi qui ne touche que `docs/`. Propositions P1 à P8 dans `docs/REPARTITION.md`. Trace : `scripts/archives/2026-12-23-portraits-suite.*`.
 - 2026-12-23, Nils : fiche d'Angélique Dodet refaite en recueil des recherches : 28 éléments (12 anciens gardés, 16 ajoutés : parents, sœur, tantes, enfants, mari, adresses, rue d'Albanie, asile, hypothèses, ce qui reste à chercher) ; âge corrigé (35 ans) aussi dans le récit « L'asile, puis l'exil vers Paris ». Brouillon d'un récit « L'homme qui sauva l'évêque de Gibraltar » (remplacerait « Sauveteur au Havre »), accord de Nils attendu. Traces : `scripts/archives/2026-12-23-fiche-angelique-dodet.*` et `2026-12-23-brouillon-recit-sauveteur.json`.
 - 2026-12-23, Nils : Joseph Désiré Certain, suite (*Journal de Rouen*) : première médaille d'argent le 8 juin 1864 (il transporte déjà les dépêches de la poste maritime) et récit complet du sauvetage du 3 août 1876 : l'évêque anglican de Gibraltar, M. Trower, sauvé au Grand-Quai du Havre, sa femme morte peu après. Ni faillite, ni avis de décès trouvés. Trace : `scripts/archives/2026-12-23-sauvetages-certain-1864-1876.*`.
-- 2026-12-23, Roman : photos de profil : rond sur chaque case de la roue (visage toujours droit ; silhouette si aucune photo), dans le fil et sur la carte du téléphone ; portraits passés de 22 à 61 personnes, tous affichés chez nous (Geneanet « Photos anciennes » et arbres publics, livre Coronari), dont Guillaume Pennehouat et Léonie Féry, premiers visages du côté d'Olivier. Frères et sœurs enlevés au départ sur tous les écrans. Écartés : pas la bonne personne ou filigrane d'agence. Pour les parents et grands-parents, seules les photos de famille manquent. Trace : `scripts/archives/2026-12-23-portraits.*`.

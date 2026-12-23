@@ -556,3 +556,23 @@ est mauvaise, donc ce n'est pas une preuve. « Administration hospitalière » d
   Agache (né le 25 pluviôse an XII, fils de Jean François et d'Angélique Leper, × Agnès Marie Françoise Parent).
   Leers 1826 (5 Mi 043 R 051, table annuelle vue 156) : aucun Agache. À faire : naissance de leur fille Adèle
   Clémentine (Roubaix, 1840), puis tables décennales de Roubaix et Leers 1823-1842.
+
+## Génération 5 sans parents (N5) (23 décembre 2026, Nils)
+
+**Nathalie Justine Vercamer : parents trouvés.** Jean Baptiste Vercamer, cocher, né à Poperinge vers 1767, et Catherine Josèphe
+Garmyn, née à Proven en 1777, mariés à Proven le 9 mars 1802 ; second acte : mariage de Nathalie à Poperinge le 10 février 1836.
+Les deux actes sont lus dans leur transcription (arbre Geneanet « guiannotte123 »), pas sur l'image. Reste à voir : son acte de
+naissance (2 janvier ou 2 juin 1810). Ancêtres donnés par le même arbre sans acte, pas mis dans la base : André Garmyn ×
+Pétronille Françoise Kesteman (1695-1777) ; André Garemijn (mort en 1733) × Marie Pétronelle Deneve (1663-1740) ; Jean Kesteman
+(1645-1712) × Jeanne Becuwe (vers 1668-1716).
+
+**Jean François Agache : parents trouvés.** Mort à Roubaix le 15 avril 1858 (acte 487) ; fils de Jean François Joseph Agache
+(1758-1813) et de Catherine Josèphe Selosse, mariés à Croix le 5 vendémiaire an VI (26 septembre 1797). Reste à trouver : son acte
+de naissance (an VII ; nom dans la table, acte pas vu dans les vues 11 à 94 de `bpnjxcmst9qk`) ; le mariage Agache-Spriet (ni à
+Roubaix ni à Leers de 1823 à 1832) ; le décès de Catherine Selosse ; les parents de Guillaume Agache, d'après l'arbre
+« favrejhas » : Guillaume (1677) × Marie Josèphe Deledalle (1687-1763), mariés en 1714.
+
+**Méthode des Archives du Nord** : registres d'une commune par la recherche « état civil » avec le nom de la commune et l'année.
+Dans la visionneuse, `/visualizer/api?arkName=<ark>&uuid=<image>` donne la liste des images par paquets d'une quinzaine (repartir
+de la dernière) ; image : `/images/<uuid>.jpg` ; lien direct : `/ark:/33518/<ark>/<uuid>`. À Roubaix, la table de l'année est
+au début du registre, ou au début de la bobine suivante.
