@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "but": "Chercher d'autres enfants d'Angélique Dodet",
+ "resultat": "aucun",
+ "source": "AD76, Le Havre, tables annuelles des naissances",
+ "naissances_certain": [
+  {
+   "date": "1873-01-19",
+   "prenoms": "Jeanne Charlotte",
+   "mere": "Certain (enfant naturel reconnu le 29 janvier)",
+   "cote": "4 E 8848, vues 430-431"
+  },
+  {
+   "date": "1873-05-30",
+   "prenoms": "Eugénie Adèle",
+   "mere": "Ros",
+   "cote": "4 E 8848"
+  },
+  {
+   "date": "1873-06-19",
+   "prenoms": "Georges Auguste",
+   "mere": "La Mare",
+   "cote": "4 E 8848"
+  },
+  {
+   "date": "1874-11-28",
+   "prenoms": "Alice Jeanne Julia",
+   "mere": "« Mar… » (fin illisible)",
+   "cote": "4 E 8855, vue 410"
+  },
+  {
+   "date": "1875-04-08",
+   "prenoms": "Marguerite Alphonsine",
+   "mere": "Motte",
+   "cote": "4 E 8860, vue 69"
+  },
+  {
+   "date": "1875-08-12",
+   "prenoms": "Henri Eugène François",
+   "mere": "Simon",
+   "cote": "4 E 8861, vue 383"
+  },
+  {
+   "date": "1875-12-30",
+   "prenoms": "Jeanne Maria",
+   "mere": "La Mare",
+   "cote": "4 E 8861, vue 383"
+  },
+  {
+   "date": "1876-02-20",
+   "prenoms": "Berthe Marguerite",
+   "mere": "Ros (Bérénice Eugénie, × François Auguste Certain, marin, 15 juillet 1861)",
+   "cote": "4 E 8866, vue 129, acte 486"
+  },
+  {
+   "date": "1876-12-23",
+   "prenoms": "Élisée Gaston",
+   "mere": "Motte",
+   "cote": "4 E 8867, vue 381"
+  },
+  {
+   "date": "1877-07-22",
+   "prenoms": "Berthe Albertine",
+   "mere": "Ros",
+   "cote": "4 E 8873, vue 401"
+  }
+ ],
+ "journal_de_rouen": "93 numéros de 1882 à mars 1883 (pages 2-3) cherchés avec « aliénée, folle, Saint-Yon, marchande de fruits » : rien sur elle",
+ "fiche_modifiee": {
+  "k": "fait",
+  "t": "Ses enfants : Angèle Désirée (4 septembre - 30 novembre 1868) ; un enfant sans prénom, sans doute mort-né, le 5 avril 1870 ; Joseph Henri (1871-1956) ; Marie Joséphine Angélique, dite « Taraine » (1877-1932). Elle perd donc ses deux premiers enfants en moins de deux ans. Entre 1873 et 1877, aucun autre enfant du couple n'est né au Havre : les dix autres petits Certain nés dans la ville ont une autre mère. À sa mort, Joseph Henri a 11 ans et Marie 5 ans.",
+  "s": "Archives de la Seine-Maritime, état civil du Havre, naissances 1868, acte n° 1808 ; index Filae pour 1870 ; tables des naissances du Havre 1873-1877, lues le 23 décembre 2026",
+  "u": "https://www.archivesdepartementales76.net/ark:/50278/397e901f74979ea7809762990c20eae3/dao/0/126",
+  "conf": 85
+ }
+}

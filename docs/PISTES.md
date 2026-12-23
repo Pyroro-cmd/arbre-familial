@@ -512,6 +512,13 @@ vérifiées (4 E 9906) ; rubriques « Administration hospitalière » et « Regi
 (d) Tutelle (justice de paix du Havre), jugement d'interdiction éventuel (tribunal civil du Havre), contrat Jozon du 6 août 1867. (e) Famille :
 lettres, albums, médailles, noms Sédille et Malarme.
 
+**Suite du 23 décembre 2026 (Nils) : le point (c) est fait, sauf le mariage Sédille-Dodet.** Naissances « Certain » du Havre 1873-1877 :
+onze lignes mais dix enfants (Jeanne Charlotte y est deux fois), aucun d'Angélique ; mères Ros, La Mare, Motte, Simon… (liste et cotes dans
+`scripts/archives/2026-12-23-naissances-certain-havre-1873-1877.json` ; une mère mal lue, « Mar… », 1874). *Journal de Rouen*, 1882 à
+mars 1883 : 93 numéros cherchés (« aliénée », « folle », « Saint-Yon », « marchande de fruits »), rien sur elle ; la reconnaissance du texte
+est mauvaise, donc ce n'est pas une preuve. « Administration hospitalière » des AD76 : rien pour Le Havre (seulement Rouen et le Rouvray).
+« Registres d'écrou » : rien vu pour Le Havre en 1880-1884, début de liste non lu. **Il ne reste que les courriels.**
+
 ## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
 
 - Archives du Finistère : le navigateur de l'appli passe (contrôle « robot » automatique). Recherche état civil
