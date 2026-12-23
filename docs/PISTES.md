@@ -468,11 +468,17 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    débuts de séance lus, rien sur les malades ; (d) 21 avril 1883 (vue 154) : enquête décidée sur les familles qui cachent leurs
    ressources, après la mort d'Angélique : règle générale, aucun nom.
 4. Conseil de famille et tutelle de Joseph Henri et Marie (justice de paix du Havre, 1883, 1885, 1888) : non cherché.
-5. Succession de Jean-Baptiste Désiré Dodet (Paris, mort le 21 mai 1885) : ses petits-enfants héritent à la place de leur mère ;
-   déclaration, inventaire notarié, frères et sœurs éventuels d'Angélique (Archives de Paris, Minutier central).
+5. **Références trouvées le 23 décembre 2026 (Archives de Paris), déclarations à lire en salle** (elles nomment les héritiers, donc
+   d'éventuels frères et sœurs d'Angélique) : père, 6e bureau, 26 octobre 1885, n° 1685 (« Dte et Ép. », lu directe et épouse ;
+   inventaire et donation en août 1885) ; mère, 9e bureau, 5 juillet 1895, n° 1004, et 6e bureau, 5 juillet n° 1086, 1er octobre
+   n° 1715, 15 novembre n° 1967 (testament enregistré en février 1895, inventaire en juin, renonciation en octobre, cession en janvier
+   1896, liquidation en mai 1896). Registres des déclarations pas en ligne (d'après la page du site). La mère n'est ni à Faucheron ni
+   à Dodet dans la table des décès du 16e, 1er janvier-16 septembre 1895 (V4E 10016) : morte ailleurs, à chercher à Verzy (Marne) et
+   Chaumont. Méthode : archives.paris.fr, « Archives fiscales », « Successions » : fichier 1858-1899 (une fiche par image) puis
+   tables ; image directe `/_recherche-images/show/<a>/image/<b>/<n>/full/full/0/default.jpg` (n commence à 0).
 6. Faillite éventuelle de Joseph Désiré Certain, marchand (tribunal de commerce du Havre, 1868-1888).
 7. Hôpital du Havre : passage avant le transfert à l'asile (Archives municipales du Havre).
-8. Recensement de 1886 : où vivent le veuf et sa mère.
+8. Recensement de 1886 : **pas en ligne pour Le Havre** aux AD76 (entre 1882 et 1891, seul 1891 est proposé ; vu le 23 décembre 2026).
 
 ## Lignée Auffret-Cévaër (Saint-Ségal, Finistère) (20 décembre 2026, Roman)
 

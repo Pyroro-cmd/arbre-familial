@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-23",
+ "auteur": "Nils",
+ "elements": [
+  {
+   "personnes": [
+    "dodet_j",
+    "faucheron_vp",
+    "dodet_a"
+   ],
+   "k": "document",
+   "s": "Archives de Paris, table des décès et des successions, 6e bureau, lettre D, 1883-1887 (DQ8 1653, image 95, mai 1885, n° 41) ; fichier des successions déclarées 1885-1897 (DQ7 13062, image 50) ; lu le 23 décembre 2026",
+   "t": "Succession de Jean-Baptiste Désiré Dodet, mort le 21 mai 1885, 79 avenue de Clichy à Paris, époux Faucheron : inventaire et donation enregistrés en août 1885, déclaration du 26 octobre 1885 (6e bureau, n° 1685), en « directe et épouse » : ses héritiers sont donc sa veuve et ses descendants. Les noms ne sont pas dans la table ; ils sont dans la déclaration, à lire en salle aux Archives de Paris.",
+   "u": "https://archives.paris.fr/_recherche-images/show/3432/image/3362/94/full/full/0/default.jpg",
+   "conf": 90
+  },
+  {
+   "personnes": [
+    "faucheron_vp",
+    "dodet_a"
+   ],
+   "k": "document",
+   "s": "Archives de Paris, table des décès et des successions, 9e bureau, lettre F, 1894-1901 (DQ8 2926, image 6, janvier 1895, n° 36) ; fichier des successions déclarées 1885-1897 (DQ7 13069, image 43) ; lu le 23 décembre 2026",
+   "t": "Succession de Victoire Pierrette Faucheron, veuve Dodet, 101 rue de la Tour à Paris : testament enregistré en février 1895, inventaire en juin 1895, renonciation en octobre 1895, cession en janvier 1896, liquidation en mai 1896. Quatre déclarations : 9e bureau, 5 juillet 1895, n° 1004 ; 6e bureau, 5 juillet 1895, n° 1086, 1er octobre 1895, n° 1715, et 15 novembre 1895, n° 1967.",
+   "u": "https://archives.paris.fr/_recherche-images/show/1574/image/1505/5/full/full/0/default.jpg",
+   "conf": 90
+  }
+ ],
+ "faucheron_vp.uncertain": "Lieu de décès incertain : Chaumont selon le relevé de 1996, Verzy (Champagne) selon un texte d'Étienne Certain ; l'arbre en ligne indiquait Paris (tombe au cimetière des Batignolles). Son décès n'est pas dans la table du 16e arrondissement (janvier à septembre 1895), où elle habitait, 101 rue de la Tour : elle est donc sans doute morte ailleurs. Date : le 6 janvier selon la table des successions, le 10 selon la fiche du même service."
+}

@@ -193,7 +193,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## Pistes (une ligne chacune ; détail dans `docs/PISTES.md`)
 
 - Angélique Dodet : internement à Saint-Yon (contexte établi le 18 décembre 2026 ; encore au Havre au
-  recensement de décembre 1881 ; registre d'entrées de l'asile pas en ligne, à demander à l'hôpital du Rouvray, courriels prêts), succession de 1883, frères et sœurs possibles.
+  recensement de décembre 1881 ; registre d'entrées de l'asile pas en ligne, à demander à l'hôpital du Rouvray, courriels prêts), succession de 1883, frères et sœurs possibles. Successions de ses parents (1885, 1895) : références trouvées, à lire en salle aux Archives de Paris.
 - Branche Certain : derniers actes à lire, deux dates de mariage à trancher, devenir de
   Jean-Baptiste Alexandre Saint-Requier ; Louis Certain, fermier à Étainhus, et sa veuve
   Suzanne-Angélique Acher (mémoire de 1789-1790) : parenté à chercher.
@@ -215,6 +215,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-23, Nils : successions des parents d'Angélique Dodet repérées aux Archives de Paris : père (26 octobre 1885, n° 1685), mère (quatre déclarations en 1895, testament, renonciation) ; ajouté à 3 fiches ; les déclarations, à lire en salle, nommeront les héritiers. La mère n'est pas morte dans le 16e : Verzy ou Chaumont à vérifier. Recensement du Havre de 1886 pas en ligne. Trace : `scripts/archives/2026-12-23-successions-dodet-faucheron.*`.
 - 2026-12-23, Nils : textes à jour des deux courriels sur Angélique Dodet redonnés à Nils (phrase sur Carbonel corrigée ; tutelle des enfants, justice de paix du Havre 1883-1888, ajoutée pour les AD76) ; pas encore envoyés.
 - 2026-12-23, Nils : délibérations de Saint-Yon 1880-1884 (table et séances clés) : rien sur Angélique Dodet ; le Dr Cortyl ne dirige l'asile que depuis le 16 juillet 1882 (avant : Dr Rousselin) ; pression du préfet pour faire sortir des malades (10 juillet 1882) ; enquête sur les familles décidée après sa mort (21 avril 1883). Recherches en ligne de N1 closes, restent les courriels.
 - 2026-12-23, Nils : Almanach du commerce du Havre (Nutrisco, cherchable par mot) : « Dodet et Certain », parc aux huîtres et restaurant en 1869 (gendre et beau-père associés), Certain seul en 1870, puis étal de fruits n° 2 place du Vieux-Marché de 1877 à 1884 ; mère à l'étal 92 ; ajouté à 4 fiches. *Le Petit Havre* de 1882 pas cherchable par mot. Trace : `scripts/archives/2026-12-23-almanach-havre-certain-dodet.*`.
@@ -224,4 +225,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : correction : Carbonel (*Clio*, note 16) ne cite à l'hôpital du Rouvray que le registre K des délibérations, pas de registres d'entrées ; phrase du courriel à corriger avant envoi, `docs/PISTES.md` corrigé.
 - 2026-12-23, Nils : registre d'entrées de Saint-Yon : pas en ligne, absent de l'inventaire des AD76 (HDEPOT 6 = délibérations seulement) ; archives non cotées à l'hôpital du Rouvray d'après Carbonel ; table du volume 1880-1884 : ni Certain ni Dodet aux lettres C et D. Courriels à l'hôpital et aux AD76 préparés, à envoyer par Nils. Détail dans `docs/PISTES.md`.
 - 2026-12-23, Nils : foyer Certain-Dodet trouvé au recensement du Havre de 1881 (AD76, 6 M 301, vue 203, 40 rue d'Albanie) : Angélique Dodet y est encore, marchande de fruits, avec mari, deux enfants et belle-mère ; son entrée à Saint-Yon se place donc sans doute entre le 18 décembre 1881 et le 25 février 1883. Élément ajouté à 5 fiches. Trace : `scripts/archives/2026-12-23-recensement-havre-1881.*`.
-- 2026-12-21, Nils : recensements du Havre pas encore lus : depuis l'ordinateur de Nils, aucun site d'archives ne s'ouvre (Le Havre, AD76, Paris) alors que Google répond ; connexion sans doute vue comme étrangère (VPN ?). Noté dans `docs/PISTES.md`.
