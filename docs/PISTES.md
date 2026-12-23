@@ -710,8 +710,8 @@ Suite : Noyal en 1726 (vues 515-537), page par page.
 
 Au départ, 10 ancêtres de la génération 5 sur 56 n'avaient aucun acte. **Huit en ont maintenant** (Filae, compte de Nils) : César Auguste Besnard,
 Marie Marguerite Hache, Marie Anne Scholastique Ligneau (avec son mari Antoine Alexandre Rabourdin), Victorine Bulteau, Pierre Joseph Piat et Catherine Desmettre
-(actes lus), François Benjamin Lepoutre et Justine Pauline Parent (relevés seulement). Restent en Belgique : Charles Robert van Hille (1799-1847)
-et Virginie van Woumen (mariage de 1823, sans doute à Dixmude ou à Beerst).
+(actes lus), François Benjamin Lepoutre et Justine Pauline Parent (relevés seulement). Les deux derniers, Charles Robert van Hille (1799-1847)
+et Virginie van Woumen, ont maintenant leur mariage (relevé, voir ci-dessous).
 - Doutes levés : parents de Catherine Desmettre = Josse et Augustine Desmettre ; mort de Victorine Bulteau = 22 octobre 1857 (celle de 1864
   est une homonyme belge) ; naissance d'Antoine Alexandre Rabourdin = 24 septembre 1804.
 - À lire encore, à Roubaix (Archives du Nord, pas indexés sur Filae) : naissance de Justine Parent (1814), mariage de 1836, décès de 1873 et 1882,
@@ -722,3 +722,19 @@ et Virginie van Woumen (mariage de 1823, sans doute à Dixmude ou à Beerst).
 - Filae : les actes « Archives de … » s'ouvrent avec `baseType=4&withImage=true` (image), les « Relevés associatifs » avec
   `baseType=2&withImage=false` (texte seul ; l'autre adresse donne une erreur). Filtres utiles : `mln` (nom de la mère), `ffn` (prénom du père) : toute
   une fratrie en une recherche.
+
+## Van Hille et van Woumen sur Filae, liens directs (23 décembre 2026, Nils)
+
+**Écrire « Vanhille » en un mot** : sous « van Hille », presque rien ne sort. Relevés du CHGW (Dixmude, Beerst, Poperinge), texte seul, sans image.
+- Charles Robert van Hille × Virginie van Woumen : Beerst, 6 juin 1823. Double mariage du 13 août 1798 à Dixmude (Pierre Clément et Caroline van Hille
+  avec Marie-Angéline et Louis Joseph van Woumen) : la date de 1793 pour Caroline est écartée.
+- Ajoutés : Virginie Marie Caroline (× Castelein, 1850), Clémence Louise (× Holvoet, 1829), Thérèse Adélaïde (× Debreyne, 1799), Louis Joseph (× Degrave, 1818),
+  Charlotte van Woumen (× Holvoet, 1826).
+- Pas trouvés : naissance de 1799 et décès de 1847 de Charles Robert, dates de Virginie. Pour voir les actes eux-mêmes : Archives de l'État belges
+  (compte gratuit à créer par Nils) ou FamilySearch.
+
+**Liens directs** : plus aucun élément « Archives et faits » ne pointe vers un accueil ou un formulaire. Les actes des Côtes-d'Armor de 1793 à 1905 sont sur Filae
+avec l'image. Quand l'élément résume plusieurs actes, le lien mène au plus parlant, nommé dans la source, ou à une recherche Filae déjà remplie.
+Encore sans acte à eux : les huit enfants Boncors-Tual nés entre 1756 et 1774 (lien : mariage des parents), Jean Marie Pennehouat (1867), Anna Julie Boncors (1882).
+- À lire : date du mariage de Henri Louis Marie Pennehouat (Rostrenen, vers 1920). « J. Boncors, prêtre de Lanrivain » signe les fiançailles de 1785 : un frère ?
+- La Thérèse Boncors morte à Carhaix en 1823 (50 ans) serait née vers 1773 : sans doute pas Thérèse Louise (1764).
