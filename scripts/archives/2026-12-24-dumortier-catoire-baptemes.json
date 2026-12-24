@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Baptêmes de Marie Christine Dumortier (1727) et de Marie Jeanne Catoire (1721)",
+ "fiches_creees": {},
+ "avant": {
+  "fv_bourgeois1699": {
+   "arc": [
+    {
+     "d": "1721-08-26",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 40",
+     "t": "Mariage de Charles Antoine Catoire et de Jeanne Françoise Bourgeois à Tourcoing, le 26 août 1721, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/3562a9db-ee2d-4b70-8776-bc916b7cec87",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_catoire1697": {
+   "arc": [
+    {
+     "d": "1721-08-26",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 40",
+     "t": "Mariage de Charles Antoine Catoire et de Jeanne Françoise Bourgeois à Tourcoing, le 26 août 1721, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/3562a9db-ee2d-4b70-8776-bc916b7cec87",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_catoire1721": {
+   "b": "1721, Tourcoing",
+   "unc": "Naissance à vérifier : son acte de mariage de 1758 lui donne 34 ans, donc née vers 1724 ; ses parents se sont mariés en août 1721.",
+   "arc": [
+    {
+     "d": "1758-11-28",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 454",
+     "t": "Mariage d'Arnould Joseph Trentesaux, journalier, 23 ans, natif de Néchin et installé à Tourcoing depuis un an, et de Marie Jeanne Joseph Catoire, 34 ans, à Tourcoing, le 28 novembre 1758. Il est dit fils d'Antoine et de feue Angélique Florin ; elle est fille de Charles Antoine et de Jeanne Françoise Bourgeois.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/339bb369-4234-4577-8312-c9eace47f6b3",
+     "conf": 95
+    },
+    {
+     "d": "1759-09-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "conf": 95
+    },
+    {
+     "d": "1760-11-24",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "conf": 95
+    },
+    {
+     "d": "1763-01-26",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_desbonnets0_1": {
+   "arc": [
+    {
+     "d": "1722-04-14",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 164",
+     "t": "Mariage de Jacques Dumortier et de Marie Joseph Desbonnets à Tourcoing, le 14 avril 1722, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_dumortier1690": {
+   "arc": [
+    {
+     "d": "1722-04-14",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 164",
+     "t": "Mariage de Jacques Dumortier et de Marie Joseph Desbonnets à Tourcoing, le 14 avril 1722, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_dumortier1727": {
+   "b": "1727, Tourcoing",
+   "unc": "Mère à vérifier : son acte de mariage de 1761 la nomme Marie Joseph Desrumaux, et non Desbonnets.",
+   "arc": [
+    {
+     "d": "1761-09-10",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 509",
+     "t": "Mariage de Sébastien Joseph Fouant, peigneur, 24 ans, et de Marie Christine Joseph Dumortier, 33 ans, à Tourcoing, le 10 septembre 1761. Il est fils de Charles Louis et de feue Jeanne Françoise Roussel ; elle est dite fille de feu Jacques et de feue Marie Joseph Desrumaux.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/5a2b0fe7-6829-4b43-bb6a-3231889f52c2",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}

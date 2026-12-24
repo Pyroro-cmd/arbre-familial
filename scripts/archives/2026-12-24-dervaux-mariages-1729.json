@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Deux mariages Dervaux-Delecourt de 1729",
+ "fiches_creees": {},
+ "avant": {
+  "fv_delecourt1676": {
+   "arc": null
+  },
+  "fv_delecourt1708": {
+   "arc": [
+    {
+     "d": "1729-05-10",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 106",
+     "t": "Mariage de Jean Antoine Dervaux et de Marie Joseph Delecourt à Tourcoing, le 10 mai 1729, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/81bebfaa-2121-48aa-ac09-cf69cf4a68b4",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_dephalempi0": {
+   "arc": null
+  },
+  "fv_dervaux1662": {
+   "arc": [
+    {
+     "d": "1688-02-23",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 106",
+     "t": "Mariage de Jean Dervaux et de Catherine Lemerre à Tourcoing, le 23 février 1688, d'après la table des mariages. La table écrit « Catherine Lemaire ».",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/81bebfaa-2121-48aa-ac09-cf69cf4a68b4",
+     "conf": 75
+    }
+   ]
+  },
+  "fv_dervaux1701": {
+   "arc": [
+    {
+     "d": "1729-05-10",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 106",
+     "t": "Mariage de Jean Antoine Dervaux et de Marie Joseph Delecourt à Tourcoing, le 10 mai 1729, d'après la table des mariages.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/81bebfaa-2121-48aa-ac09-cf69cf4a68b4",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_dervaux1733": {
+   "arc": [
+    {
+     "d": "1733-05-08",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, baptêmes 1730-1736, vue 55, acte n° 143",
+     "t": "Baptême de Marie Anne Joseph Catherine Dervaux à Tourcoing, le 8 mai 1733. Fille de Jean François Dervaux et de Marie Françoise Delecourt. La veille, une autre petite Marie Catherine Joseph Dervaux, fille de Jean Antoine Dervaux et de Marie Joseph Delecourt, y est baptisée : les deux ont été confondues.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/gkt2d1bx6fn8/6249ccc7-2519-4cd7-b2dd-7cbedf1ccee1",
+     "conf": 95
+    },
+    {
+     "d": "1755-05-13",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 383",
+     "t": "Mariage d'Adrien Joseph Six, laboureur, 24 ans, et de Marie Catherine Dervaux, 22 ans, à Tourcoing, le 13 mai 1755. Il est fils d'Adrien et d'Aldegonde Delmotte ; elle est dite fille de feu Jean et de feue Marie Françoise Delecourt.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/76cb7263-f18e-4e86-8db0-abd83ca1bc8a",
+     "conf": 95
+    },
+    {
+     "d": "1769-11-21",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, sépultures 1769, vue 26",
+     "t": "Marie Anne Catherine Joseph Dervaux, fileuse, épouse d'Adrien Joseph Six, est morte le 19 novembre 1769 à 37 ans et enterrée le 21 à Tourcoing, en présence de son mari et de son frère, François Joseph Dervaux. Elle est dite fille de feu Jean François Dervaux et de feue Marie Françoise Delecourt.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/vcwm42k7lnsq/2a2d71c9-3c37-45e3-a086-5b80ebaa16a1",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_lemerre0": {
+   "arc": [
+    {
+     "d": "1688-02-23",
+     "k": "document",
+     "s": "Archives du Nord, table des mariages de Tourcoing 1629-1792, vue 106",
+     "t": "Mariage de Jean Dervaux et de Catherine Lemerre à Tourcoing, le 23 février 1688, d'après la table des mariages. La table écrit « Catherine Lemaire ».",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/81bebfaa-2121-48aa-ac09-cf69cf4a68b4",
+     "conf": 75
+    }
+   ]
+  }
+ }
+}

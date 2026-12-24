@@ -680,12 +680,15 @@ Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
   Marie Françoise Delecourt (mariés à Tourcoing le 8 février 1729), d'après son baptême (8 mai 1733, n° 143), son mariage (1755) et son décès (19 novembre 1769).
   L'arbre la donne à Jean Antoine Dervaux et Marie Joseph Delecourt, parents d'une autre Marie Catherine Joseph baptisée la veille (n° 142). À faire : changer ses parents ;
   sept Dervaux et alliés quittent alors la lignée directe (`fv_dervaux1701`, `1662`, `1631`, `1597`, `fv_lemerre0`, `fv_ledru0`, `fv_delemotte0_1`), sans être effacés.
-  Mère de Jean François : une Honoré (table), peut-être Marie Honoré, mariée le 2 mai 1689 avec Guillaume Dervaux. La mère de Marie Françoise Delecourt est une « de Phalempin »,
-  comme celle de Marie Joseph : sans doute deux sœurs, donc les ancêtres Delecourt et de Phalempin resteraient les mêmes. À prouver.
-- Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : mère Desbonnets ou Desrumaux.
+  **Actes de 1729 lus** : Jean François est fils de Guillaume Dervaux et de Marie Honoré (mariés le 2 mai 1689, `svc964bnkf02`, vue 9, parents non nommés). Marie Françoise
+  et Marie Joseph Delecourt sont sœurs, toutes deux filles d'Antoine et de Marie Jeanne Phalempin : les ancêtres Delecourt et Phalempin restent donc les mêmes.
+  À créer après accord : Jean François, Marie Françoise, Guillaume, Marie Honoré. Suite : naissance de Guillaume et de Marie Honoré (table des baptêmes 1595-1709, `h3dz4f12ltg5`).
+- Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : réglé, mère Desbonnets (baptême du 26 février 1727).
 - Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne
   Joseph Desplechin), Marie Thérèse (23 ans, mariée le 21 juin 1746 avec Pierre Joseph Rose), Anne Marie (28 ans, mariée le 12 juillet 1746). Mariage non trouvé entre 1709 et 1717.
 - Pas trouvés : mariage de Charles Louis Delreux et d'Angélique Decraene (pas à Leers), sépulture de Pierre Decraene en 1762 à Tourcoing.
+- Frères et sœurs de Marie Jeanne Catoire à créer après lecture des actes (table des baptêmes, vue 104 ; père Charles, mère Bourgeois) : Georges (28 janvier 1725), Georges (18 décembre 1726),
+  Jean (juin 1729), un enfant du 15 juillet 1723 au prénom illisible. Baptêmes de Tourcoing : 1719-1730 `ng45lsqm6tkp`, 1730-1736 `gkt2d1bx6fn8`.
 - Philippe Honoré et Jeanne Dalle : la table a un Philippe Honoré marié en 1680 avec Jeanne Dael, de Neuville ; il aurait 17 ans, donc non retenu.
 
 ## Actes des générations 3 et 4 (N6) (23 décembre 2026, Nils)
