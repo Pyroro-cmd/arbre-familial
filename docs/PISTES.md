@@ -672,9 +672,8 @@ au début du registre, ou au début de la bobine suivante.
 - Leers : 1700-1739 `dfpz1s92wq4j`, 1740-1751 `pfxmgzbc56v3`, 1751-1802 `nzqgkp5w2864`, avec une table alphabétique 1740-1792 à la fin (baptêmes vue 600,
   mariages vue 631, décès vue 648).
 
-**Conditions du site (24 décembre 2026, réponse de Nils attendue)** : la visionneuse demande d'accepter les conditions de réutilisation ; sans cela, les images répondent maintenant « 403 ». Usage non
-commercial gratuit, à condition de citer « Archives départementales du Nord, cote » et la date de dernière mise à jour, sans déformer les informations. Les lectures du 24 décembre ont été faites par les
-adresses directes des images, sans passer par cet écran. Si Nils accepte : ajouter les cotes aux sources déjà écrites (table des baptêmes 1595-1709 = 1 Mi 333 R 002).
+**Conditions du site : acceptées par Nils le 24 décembre 2026.** Usage non commercial gratuit ; toujours citer « Archives départementales du Nord, cote ». La cote se lit dans le titre de la page ou dans
+`/visualizer/api?arkName=…&uuid=…` (`referenceCode`). La date de mise à jour demandée n'est pas indiquée par le site : écrire la date de consultation. Cotes ajoutées à toutes les sources déjà écrites.
 
 **Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 54 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
 Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
@@ -684,10 +683,14 @@ Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
   Marie Françoise Delecourt (`to_delecourtmf`), mariés le 8 février 1729 ; preuves : baptême (8 mai 1733, n° 143), mariage (1755), décès (19 novembre 1769). L'ancienne filiation la confondait
   avec sa cousine baptisée la veille (n° 142). Jean Antoine Dervaux, Marie Joseph Delecourt (sœur de Marie Françoise) et les ascendants de Jean Antoine jusqu'à Guillaume (1597) gardent leur fiche,
   mais ne sont plus ancêtres directs. Pour revenir en arrière : `scripts/archives/2026-12-24-dervaux-correction-parents.json`, partie « avant ».
-  Suite : naissances de Guillaume Dervaux et de Marie Honoré, mariés le 2 mai 1689 (table des baptêmes 1595-1709, `h3dz4f12ltg5` ; baptêmes 1664-1694, `z94mrc35wgfn`). Pas encore lu : navigateur non
-  joignable le 24 décembre à 14 h 40. Piste web : Guillaume né le 21 ou le 29 septembre 1663, fils de Jean Dervaux (1630-1682) et de Catherine Lemettre (1627-1679) ; Ancestry le marie avec Marie
-  Françoise Honoré (1663-1743), l'arbre Geneanet « cortyl » avec Marie Claire Lerouge (1er février 1695). La table des mariages a aussi un Guillaume Dervaux marié en 1690 avec Marie Monté : au moins deux
-  hommes du même nom. À trancher par les actes (parents, veuvage de 1695, décès de Marie Honoré, dite morte en 1743) ; autres enfants Dervaux-Delecourt dans la table des baptêmes
+  **Guillaume Dervaux et Marie Honoré (24 décembre 2026)** : cinq enfants, Antoine (1690), Philippe (1691), Michel (1695), Jean François (30 octobre 1698, l'ancêtre), Joseph (1701, table seulement).
+  Table des baptêmes `h3dz4f12ltg5` (1650-1659 vues 313-355, 1660-1669 vues 356-418, 1670-1679 dès 419, 1680-1689 vers 480-538, 1690-1699 dès 540, 1700-1709 vers 600-624). Un seul Guillaume Dervaux entre
+  1650 et 1669 : 29 septembre 1663, Jean et Lemettre (vue 376) ; frère Jean (8 mai 1661), sœur Catherine (12 février 1667). Trois Guillaume ont des enfants dans les années 1690 : épouses Honoré, Monnier (mariage
+  du 16 janvier 1690) et Lerouge (1695). Pour : parrains Jean, Antoine et Catherine Dervaux ; le père du mari de Marie Monnier, un Jean Dervaux, est parrain et « avo » (grand-père, lecture probable) le 3 janvier
+  1691, alors que les arbres en ligne font mourir le mari de Catherine Lemettre en 1682. Contre : pas de preuve directe. À lire : décès de Jean Dervaux (1682 ?), sépultures des trois Guillaume (table `0dtgv3p4zsj9`),
+  baptême de 1663 (`nrs2fhvt1mql`), Guillaume nés vers 1670. Marie Honoré : quatre possibles, 20 février 1661 (Jacques, Lefebvre), 12 décembre 1663 (André, Destombes), 4 décembre 1666 (Jacques, Dupuis ?),
+  9 septembre 1668 (Philippe, Destombes), vue 395 ; chercher une fratrie avec Philippe, Jeanne et Jacqueline ; années 1650 à regarder ;
+  autres enfants Dervaux-Delecourt dans la table des baptêmes
   (`3phxm28vwck9`, vues 176 et 177) : la table ne dit que « Jean » et « Delecourt », donc lire chaque acte pour savoir de quel couple il s'agit.
 - Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : réglé, mère Desbonnets (baptême du 26 février 1727).
 - Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne
