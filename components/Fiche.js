@@ -41,14 +41,14 @@ function Proches({ titre, list, P, onOpen }) {
 // Synthèse d'une vie à partir de ses archives (Nils, 24 décembre 2026) : textes écrits d'avance, lus une seule fois, à la première fiche ouverte.
 let lesSyntheses = null;
 function useSynthese(id) {
-  const [tout, setTout] = useState(null);
+  const [tout, setTout] = useState(undefined); // undefined : pas encore lu ; null : introuvable
   useEffect(() => {
     let vivant = true;
     if (!lesSyntheses) lesSyntheses = fetch('/data/syntheses.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    lesSyntheses.then((d) => { if (vivant) setTout(d); }).catch(() => { lesSyntheses = null; }); // sans réseau : la fiche s'affiche sans synthèse
+    lesSyntheses.then((d) => { if (vivant) setTout(d); }).catch(() => { lesSyntheses = null; if (vivant) setTout(null); }); // sans réseau : la fiche montre la note
     return () => { vivant = false; };
   }, [id]);
-  return (tout && tout[id]) || null;
+  return tout === undefined ? undefined : (tout && tout[id]) || null;
 }
 
 // Un élément d'« Archives et faits » : l'histoire d'abord, sa preuve dessous, en petit. Un texte long est coupé à quatre lignes.
@@ -203,7 +203,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
     if (!cible || cible.pos == null) return undefined;
     let el = null;
     const t = setTimeout(() => {
-      el = boite.current && boite.current.querySelector(`[data-pos="${cible.pos}"]`);
+      el = boite.current && (boite.current.querySelector(`[data-pos="${cible.pos}"]`) || (['savoir', 'note'].includes(cible.pos) && boite.current.querySelector('#f-vie')));
       if (!el) return;
       el.scrollIntoView({ block: 'center' });
       el.classList.add('trouve');
@@ -227,13 +227,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const plie = archives.length > DEBUT + 3 && deplie !== id && !(cible && archives.findIndex((x) => x.pos === cible.pos) >= DEBUT);
   // du côté de quel grand-parent : utile seulement pour les ancêtres plus lointains
   const cle = cleDe(P, id), cote = br && br !== BRANCHES.c && br !== BRANCHES.o && !(cle && cle.length <= 3) ? br.qui.replace(/,.*/, '') : '';
-  const vie = !!(p.an || p.note || p.unc || images.length);
+  const petite = id === 'gerard' || id === 'bernadette';
+  const vie = !!(synthese || p.an || p.note || p.unc || images.length);
   const aller = (k) => {
     if (k === 'f-famille') setFamille(true);
     setTimeout(() => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 0);
   };
   const sommaire = [
-    (vie || archives.length > 0) && [vie ? 'f-vie' : synthese ? 'f-synthese' : 'f-archives', 'Sa vie'],
+    (vie || archives.length > 0) && [vie ? 'f-vie' : 'f-archives', 'Sa vie'],
     (p.spl.length + p.par.length + p.ch.length + p.sib.length > 0) && ['f-famille', 'Famille'],
     notices.length > 1 && ['ses-recits', 'Récits'],
     persoBy[id] && ['f-perso', 'Personnalités'],
@@ -291,15 +292,18 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
 
       <section id="f-vie" className="sa-vie">
         {vie && <h3>Sa vie</h3>}
-        {p.an && (
+        {/* Une seule histoire (Nils, 24 décembre 2026) : la synthèse quand il y en a une, sinon « À savoir » et la note. Les deux restent dans la base. */}
+        {synthese && <div className="synthese">{synthese.map((t, i) => <p key={i}>{t}</p>)}</div>}
+        {synthese === null && p.an && (
           <div className="asavoir" data-pos="savoir">
             <strong>À savoir</strong>
             <p>{p.an}</p>
           </div>
         )}
-        {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman) */}
-        {p.note && <p data-pos="note" className={'note' + (id === 'gerard' || id === 'bernadette' ? ' petite' : '')}>{p.note}</p>}
+        {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman), même avec une synthèse */}
+        {p.note && (petite || synthese === null) && <p data-pos="note" className={'note' + (petite ? ' petite' : '')}>{p.note}</p>}
         {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
+        {synthese && <p className="arc-aide">Texte écrit par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>}
         {images.length > 0 && (
           <div className="galerie" role="group" aria-label="Images">
             {images.map((im) => (
@@ -315,14 +319,6 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           <p className="origine">Photo du haut : {profil.u ? <a href={profil.u} target="_blank" rel="noreferrer">{profil.s || 'voir la source'}</a> : profil.s || 'album de la famille'}{profil.l ? ` (${profil.l})` : ''}</p>
         )}
       </section>
-
-      {synthese && (
-        <section className="synthese" id="f-synthese">
-          <h3>Ce que disent les sources</h3>
-          {synthese.map((t, i) => <p key={i}>{t}</p>)}
-          <p className="arc-aide">Synthèse écrite par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>
-        </section>
-      )}
 
       {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
       {archives.length > 0 && (

@@ -409,7 +409,7 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .volet > summary:hover h3 { text-decoration: underline; }
 .volet > summary + h4 { margin-top: 4px; }
 .synthese p { margin: 0 0 10px; }
-.synthese .arc-aide { margin: 0; }
+.sa-vie > .arc-aide { margin: 10px 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: grid; text-align: left; border: 0; border-radius: 12px; background: var(--soft); padding: 7px 12px; font-size: 14px; font-weight: 600; transition: background 0.15s; }
 .chip small { font-weight: 400; color: var(--mute); font-size: 13px; }

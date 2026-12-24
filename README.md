@@ -11,7 +11,7 @@ fiche vers le haut pour tout lire, vers le bas pour la fermer ; on balaie un ré
 
 **Fiche d'une personne** : d'abord l'essentiel (qui, naissance, mariage, enfants, décès), le récit ou la personnalité qui la concerne, « Ses ancêtres » et « Ses lieux » ;
 puis un sommaire : sa vie, ses archives, sa famille, ses récits, et comment participer. Les textes longs se déplient avec « Lire la suite ».
-Pour les personnes les mieux documentées, une synthèse, « Ce que disent les sources », replace leur vie dans son époque ; « Sa famille » s'ouvre au toucher.
+Pour les personnes les mieux documentées, « Sa vie » est une synthèse des documents, replacée dans son époque ; « Sa famille » s'ouvre au toucher.
 
 **Questions à poser en famille** (« Plus » sur téléphone, page Récits ou Portraits, ou directement `#v=questions`) : une trentaine de
 questions auxquelles aucune archive ne répond, avec ce que l'on sait déjà. « Raconter » ouvre le formulaire de souvenir de la
