@@ -1028,3 +1028,12 @@ vue 11). Preuves : même façon de signer, Pierre Decultot témoin en 1708 et 17
 
 **Autres Certain de Bléville (4 E 2740, 1750-1754)** : Pierre Certain, mort subitement en mai 1754 à 70 ans (vue 62 ; gendre Philippe Quemin, neveu François Hérault) ; Jacques Certain, 4 ans, enterré le 7 mars 1754
 (vue 59 ; frères Jean et Pierre). Pierre, né vers 1684, pourrait être un frère ou un cousin de François (v. 1688). La sépulture de François n'a pas été vue de 1750 à 1754, mais la lecture était rapide.
+
+**Bléville, 1737-1749 lu page par page (24 décembre 2026, Nils)** : baptême de Jeanne Angélique Gimay (27 août 1715) et sa sépulture (fin avril 1767, 52 ans), deux Marie Jeanne Certain (1737 et 1738),
+baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 1738), mariage de Marie Vivier (14 avril 1744). Pas de sépulture de François Certain ; quelques pages tachées (1740, 1749).
+- **Méthode rapide** : les noms sont en marge ; n'afficher que les 950 premiers points de chaque page, huit demi-pages par capture.
+- **Autres Certain** : Pierre (v. 1684-1754), époux de Marie Madeleine Doucé, parrain de la première Marie Jeanne ; ses enfants Jean-Baptiste (novembre 1737), Pierre André (février 1740), une fille
+  mariée à Philippe Quemin en novembre 1747 (4 E 2740, 1745-1749, vues 56-57), Marie Anne, morte en juillet 1741 à 20 ans. Jean, mort en juin 1738 à 58 ans (4 E 2739, vue 60), avec un fils Jean. Jean et Geneviève Mollet :
+  Marie Anne, baptisée le 24 janvier 1767 (vue 33). Pierre et Charles, parrains des filles de François, sont sans doute ses frères : à prouver par leurs mariages.
+- **Gimay** : Jacques Hérouard, beau-frère de Jeanne Angélique (témoin en 1736 et 1767) ; un Guillaume Hérouard naît en novembre 1741 de Jacques et de Marie Gimay (vue 17, à relire). Marie Fery, veuve Gimay, morte en juin 1741 (vue 9).
+- **À lire ensuite** : Bléville 1755-1766 (sépulture de François, mariage Le Bret-Certain), 1715-1734 (mariage de Jacques Gimay, frères et sœurs, mariages de Pierre et Charles Certain), 1690-1714 (baptême de François, mariage Certain-Morin).

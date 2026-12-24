@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Branche Certain : baptêmes, mariage et sépulture lus à Bléville (1715-1767)",
+ "fiches_creees": {
+  "co_certmj1": {
+   "n": "Marie Jeanne Certain",
+   "b": "25 janvier 1737, Bléville (Le Havre)",
+   "d": "3 juin 1737, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "certain_f1688"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Certain",
+     "id": "co_certmj2"
+    },
+    {
+     "n": "Jean-Baptiste François Certain",
+     "id": "fv_certain1744"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1737-01-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 42, lu le 24 décembre 2026",
+     "t": "Naissance et baptême de Marie Jeanne Certain à Bléville, le 25 janvier 1737. Parrain : Pierre Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/42",
+     "conf": 95
+    },
+    {
+     "d": "1737-06-03",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 46, lu le 24 décembre 2026",
+     "t": "Marie Jeanne Certain meurt à Bléville le 3 juin 1737, à quatre mois. Son père François est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/46",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certmj2": {
+   "n": "Marie Jeanne Certain",
+   "b": "15 février 1738, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "certain_f1688"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Certain",
+     "id": "co_certmj1"
+    },
+    {
+     "n": "Jean-Baptiste François Certain",
+     "id": "fv_certain1744"
+    }
+   ],
+   "unc": "Peut-être l'épouse de Jérôme Le Bret, cordier, beau-frère de Jean-Baptiste François en 1767 : à prouver.",
+   "src": [],
+   "line": "ce",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1738-02-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 56, lu le 24 décembre 2026",
+     "t": "Naissance et baptême d'une seconde Marie Jeanne Certain à Bléville, le 15 février 1738. Parrain : Charles Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/56",
+     "conf": 95
+    }
+   ]
+  },
+  "co_vivierma": {
+   "n": "Marie Vivier",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "Nicolas Sery (14 avril 1744, Bléville)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Vivier",
+     "id": "co_vivierj"
+    },
+    {
+     "n": "Marguerite Martin",
+     "id": "co_martinm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marguerite Catherine Vivier",
+     "id": "fv_vivier1734"
+    },
+    {
+     "n": "Marie Anne Vivier",
+     "id": "co_viviermn"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1744-04-14",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1741-1744, vue 66, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 14 avril 1744, de Marie Vivier, fille de Jean et de Marguerite Martin, avec Nicolas Sery, laboureur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/38ceceb9e643130806e9e8c06c7062b7/dao/0/66",
+     "conf": 95
+    }
+   ]
+  },
+  "co_viviermn": {
+   "n": "Marie Anne Vivier",
+   "b": "20 juin 1738, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Vivier",
+     "id": "co_vivierj"
+    },
+    {
+     "n": "Marguerite Martin",
+     "id": "co_martinm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Vivier",
+     "id": "co_vivierma"
+    },
+    {
+     "n": "Marguerite Catherine Vivier",
+     "id": "fv_vivier1734"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1738-06-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 61, lu le 24 décembre 2026",
+     "t": "Naissance et baptême de Marie Anne Vivier à Bléville, le 20 juin 1738, fille de Jean Vivier et de Marguerite Martin.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/61",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "certain_f1688": {
+   "ch": [
+    {
+     "id": "fv_certain1744",
+     "n": "Jean-Baptiste François Certain"
+    }
+   ],
+   "unc": "",
+   "arc": [
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    },
+    {
+     "d": "1751",
+     "k": "verifier",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), recherche par nom et par conjoint ; lien : recherche sur Filae",
+     "t": "Baptême et sépulture pas encore trouvés. Les registres de Bléville de 1750 à 1754 ont été parcourus rapidement le 24 décembre 2026, ainsi que les baptêmes de 1689. L'année 1687 est trop pâle pour être lue avec certitude.",
+     "u": "https://www.filae.com/search?ln=Certain&fn=&sy=1700&ey=1792&pn=Le%20Havre&pln=&pfn=&mln=Gimay&mfn=&fln=&ffn=&nf=0&ps=50&pi=0&hmtr=false&gmsr=false&idf=true",
+     "conf": 50
+    }
+   ]
+  },
+  "co_gimayj": {
+   "arc": [
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_martinm": {
+   "ch": [
+    {
+     "n": "Marguerite Catherine Vivier",
+     "id": "fv_vivier1734"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1767-07-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1765-1769, vue 38, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 27 juillet 1767, de Jean-Baptiste François Certain, cordier, 23 ans, et de Marguerite Catherine Vivier, domestique, 33 ans, fille de Jean Vivier (présent) et de Marguerite Martin. Il est mineur et ses parents sont morts : sa famille a choisi pour tuteur son cousin germain André Certain. Un beau-frère, Jérôme Le Bret, cordier, est témoin.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8b25e8336c475d965ae7793ece957afa/dao/0/38",
+     "conf": 95
+    }
+   ]
+  },
+  "co_toustainj": {
+   "arc": [
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_vivierj": {
+   "ch": [
+    {
+     "n": "Marguerite Catherine Vivier",
+     "id": "fv_vivier1734"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1767-07-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1765-1769, vue 38, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 27 juillet 1767, de Jean-Baptiste François Certain, cordier, 23 ans, et de Marguerite Catherine Vivier, domestique, 33 ans, fille de Jean Vivier (présent) et de Marguerite Martin. Il est mineur et ses parents sont morts : sa famille a choisi pour tuteur son cousin germain André Certain. Un beau-frère, Jérôme Le Bret, cordier, est témoin.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8b25e8336c475d965ae7793ece957afa/dao/0/38",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_certain1744": {
+   "b": "19 août 1743, Le Havre",
+   "sib": [],
+   "unc": "L'arbre en ligne le donnait né en 1744 ; le relevé de 1996 donne le 19 août 1743 à Bléville.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1767-07-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1765-1769, vue 38, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 27 juillet 1767, de Jean-Baptiste François Certain, cordier, 23 ans, et de Marguerite Catherine Vivier, domestique, 33 ans, fille de Jean Vivier (présent) et de Marguerite Martin. Il est mineur et ses parents sont morts : sa famille a choisi pour tuteur son cousin germain André Certain. Un beau-frère, Jérôme Le Bret, cordier, est témoin.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8b25e8336c475d965ae7793ece957afa/dao/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1826-02-01",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), décès de Bléville 1826, acte n° 87",
+     "t": "Acte de décès à Bléville, daté du 1er février 1826 dans l'index : Jean-Baptiste François Certain, 82 ans, époux de Marguerite Catherine Vivier (morte au Havre en 1818), fils de François Certain et de Jeanne Angélique Gimay. L'arbre donne le 30 janvier 1826 : sans doute le jour du décès, l'acte ayant été dressé le 1er février (à vérifier sur l'image).",
+     "u": "https://www.filae.com/viewer?filaeDocId=07C0AE16-4E6F-467F-863F-4AC341BE2E20&idActe=8B5F8D71-6567-46C3-B35B-D0FDCBD6D33E&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1850-02-09",
+     "k": "verifier",
+     "s": "Archives de Seine-Maritime, état civil de Bléville, 1850 (4 E 8010), décès n° 10",
+     "t": "Une Marie Rose Certain meurt à Bléville le 9 février 1850, à 85 ans (née vers 1764), fille de feu Jean-Baptiste Certain et de feue Marie Geneviève Mollet, veuve de Pierre Augustin Letailleur. Ce Jean-Baptiste pourrait être lui (premier mariage avant celui de 1767 avec Marie Catherine Vivier) ou un parent du même nom : à vérifier dans les registres de Bléville vers 1760-1765.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/3ebe25d67b2b26077fcf1682ce9a2f86/dao/0/1",
+     "conf": 35
+    }
+   ]
+  },
+  "fv_vivier1734": {
+   "sib": []
+  },
+  "gimay_ja": {
+   "b": "v. 1710",
+   "d": "1767, Le Havre",
+   "ch": [
+    {
+     "id": "fv_certain1744",
+     "n": "Jean-Baptiste François Certain"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
