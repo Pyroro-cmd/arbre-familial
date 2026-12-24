@@ -160,10 +160,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const ctx = contextAt(model.raw.frise, by);
   const notices = (model.noticesBy[id] || []).map((i) => [i, model.raw.notices[i]]);
   const hasPlaces = model.raw.geo.ev.some((e) => e.ids.includes(id));
-  const initials = p.n.split(' ').filter((w) => /^[A-ZÉÈÀ]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
   const gal = galerie(p).filter((im) => !goneImg.includes(im.key) && !(im.pos != null && gone.includes(im.pos)));
   // photo de profil : jamais l'image d'un lieu ni d'un métier (ce n'est pas la personne) ;
-  // sans photo de la personne, on garde ses initiales
+  // sans photo de la personne, une case pour l'ajouter
   const profil = gal.find((im) => im.k !== 'lieu' && im.k !== 'metier');
 
   return (
@@ -171,14 +170,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       <button className="close" onClick={onClose} aria-label="Fermer la fiche">×</button>
       <div className="fiche-head">
         {profil ? (
-          <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setVue(profil)}
+          <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8B9087' }} onClick={() => setVue(profil)}
             title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
             <img src={profil.src} onError={() => setGoneImg((g) => [...g, profil.key])} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
             {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
           </button>
         ) : (
-          <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8D99AB' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
-            <span>{initials}<small>+ photo</small></span>
+          <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8B9087' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
+            Ajouter sa photo
           </button>
         )}
         <div>

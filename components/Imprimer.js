@@ -59,7 +59,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         const titrage = getComputedStyle(document.querySelector('.brand h1') || document.body).fontFamily;
         const u = H / 1000; // les textes de la page suivent sa taille
         let y = marge * 1.6;
-        const ecrire = (texte, taille, { police = fontFamily, gras = 400, couleur = '#111A2E', inter = 1.3, apres = 0 } = {}) => {
+        const ecrire = (texte, taille, { police = fontFamily, gras = 400, couleur = '#1C1C1A', inter = 1.3, apres = 0 } = {}) => {
           ctx.font = `${gras} ${taille * u}px ${police}`;
           ctx.fillStyle = couleur;
           ctx.textBaseline = 'top';
@@ -84,22 +84,22 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         if (root) {
           if (years(P[root])) ecrire(capital(years(P[root], true)), 19, { gras: 600, apres: 2 });
           const lien = relation(model, root).text;
-          if (lien) ecrire(lien, 17, { couleur: '#4A566B', apres: 14 });
+          if (lien) ecrire(lien, 17, { couleur: '#585A53', apres: 14 });
           const { n, gens: g } = auDessus(model, root);
           if (n) ecrire(`${n} ancêtre${n > 1 ? 's' : ''} connu${n > 1 ? 's' : ''}, sur ${g} génération${g > 1 ? 's' : ''}.`, 17, { apres: 14 });
         } else ecrire(`${Object.keys(P).length.toLocaleString('fr-FR')} personnes connues dans la famille.`, 17, { apres: 14 });
-        ecrire("Au-dessus de chaque personne : ses deux parents. Chaque cercle remonte d'une génération.", 16, { couleur: '#4A566B', apres: 16 });
+        ecrire("Au-dessus de chaque personne : ses deux parents. Chaque cercle remonte d'une génération.", 16, { couleur: '#585A53', apres: 16 });
         for (const [mot, couleur] of [['bord bleu : un père', PERE], ['bord rose : une mère', MERE]]) {
           ctx.fillStyle = couleur;
           ctx.fillRect(marge * 1.4, y + 8 * u, 26 * u, 5 * u);
-          ctx.fillStyle = '#111A2E';
+          ctx.fillStyle = '#1C1C1A';
           ctx.font = `400 ${16 * u}px ${fontFamily}`;
           ctx.fillText(mot, marge * 1.4 + 36 * u, y);
           y += 24 * u;
         }
         const d = new Date();
         y = H - marge * 1.6 - 18 * u;
-        ecrire(`Arbre de Carole et Olivier, ${jourEcrit(d)} ${d.getFullYear()}`, 13, { couleur: '#4A566B' });
+        ecrire(`Arbre de Carole et Olivier, ${jourEcrit(d)} ${d.getFullYear()}`, 13, { couleur: '#585A53' });
         const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
         if (!vivant || !blob) { if (vivant) setEtat('Cet appareil ne peut pas dessiner une page aussi grande. Essayez en A4.'); return; }
         url = URL.createObjectURL(blob);

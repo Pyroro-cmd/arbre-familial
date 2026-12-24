@@ -12,7 +12,7 @@ const Repere = forwardRef(function Repere({ model, geo, taille = 132, colorMode,
     const ctx = c.getContext('2d'), k = (taille / 2 - 1) / geo.R;
     ctx.scale(dpr * k, dpr * k);
     ctx.translate(taille / 2 / k, taille / 2 / k);
-    ctx.beginPath(); ctx.arc(0, 0, geo.R, 0, Math.PI * 2); ctx.fillStyle = '#EEF2F6'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, geo.R, 0, Math.PI * 2); ctx.fillStyle = '#EFF2EA'; ctx.fill();
     for (const it of geo.cases) {
       if (!it.id) continue;
       const e = Math.max(0, 0.7 / it.r1 / k - (it.a1 - it.a0)) / 2; // une case trop fine garde un peu d'encre

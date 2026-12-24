@@ -257,9 +257,12 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   dans la partie visible, mais seulement une fois le mouvement fini (`S.bouge`), lentement, et s'il ne se voyait plus. `borner` : la roue ne quitte pas l'écran et revient à sa place en dézoomant. `montrer` amène une case à
   l'écran, `cadrer` montre une personne avec autant de générations d'ancêtres que l'on peut en lire. `onVue` dit à `App.js` ce que
   l'on regarde. `touchend` est annulé : sinon le téléphone envoie un second toucher à la fiche qui vient de s'ouvrir.
+- Style (24 décembre 2026) : jetons en haut de `app/globals.css` (`--toile`, `--thread`, `--line`, `--r`), polices dans `app/layout.js`, couleurs des branches et des
+  familles dans `lib/colors.js`, `lib/lineages.js` et `lib/origines.js` (à changer ensemble). Photos de la roue : `avecPhoto` (`Roue.js`) place un rond dans une case
+  dont les voisines n'en ont pas, en écrivant le nom jusqu'à 1,4 fois plus petit ; le nom reste toujours entier.
 - `lib/names.js` : `prenom` et `shortName` (prénom double, homonymes distingués, calculés une fois pour tout l'arbre).
 - Téléphone (760 px et moins) : `.barre-tel` (menu, titre, loupe) remplace les onglets, `.menu` les contient tous ; le mode de la carte
-  (`mapMode`) est dans `App.js` ; le panneau de la carte n'est qu'un bouton tant qu'il est replié (`.map-panel.court`).
+  (`mapMode`) est dans `App.js` ; le panneau de la carte montre les trois choix et leur phrase, le reste est replié (`.map-panel.court`).
 - `lib/texteRoue.js` : taille du texte, coupe des noms, place d'un texte et d'une photo dans une case.
 - `components/Repere.js` : toute la roue en petit, avec le cadre de la vue (`vue(v)`) ; y toucher ou y glisser déplace la roue (`aLEndroit`).
   `components/Branches.js` : les mêmes ancêtres en

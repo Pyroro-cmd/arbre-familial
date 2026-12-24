@@ -20,6 +20,7 @@ import { retablir } from '@/lib/transport';
 import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
+import { portraitDe } from '@/lib/photos';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
@@ -435,7 +436,7 @@ export default function App() {
                 return (
                   <li key={id} role="option" aria-selected={i === qi}>
                     <button className={i === qi ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(id)}>
-                      <i style={{ background: br ? br.c : '#C5CCD6' }} />
+                      <i style={{ background: br ? br.c : '#C5CABD' }} />
                       <span className="r-name">{p.n}</span>
                       <span className="r-sub">{[years(p, true), p.job].filter(Boolean).join(', ')}</span>
                     </button>
@@ -496,7 +497,7 @@ export default function App() {
                     : (
                       <>
                         <p>{cote ? P[cote].n.split(' ')[0] + ' est au centre' : 'Carole et Olivier sont au centre'}. Au-dessus de chaque personne : son père et sa mère.</p>
-                        <p><strong>Zoomez</strong> avec la molette, <strong>déplacez</strong> la roue avec la souris : les noms plus anciens grandissent.</p>
+                        <p><strong>Zoomez</strong> avec la molette, <strong>déplacez</strong> la roue avec la souris : les noms plus anciens grandissent.</p>
                       </>
                     )}
                 {stage && stage.h > 520 && (
@@ -588,7 +589,7 @@ export default function App() {
       {carte && (
         <div className="carte" role="dialog" aria-label={carte.n}>
           <button className="close" onClick={() => setSelected(null)} aria-label="Fermer">×</button>
-          <Rond p={carte} />
+          {portraitDe(carte) ? <Rond p={carte} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(selected)}>Ajouter sa photo</a>}
           <h2>{shortName(P, selected)}</h2>
           <p>{relation(model, selected).text}</p>
           {years(carte) && <p>{years(carte, true)}</p>}

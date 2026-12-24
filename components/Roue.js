@@ -16,7 +16,7 @@ import { years, relation } from '@/lib/model';
 // Parenté : bleu = père, rose = mère, partout (bord des cases, traits, mots, fil).
 export const PERE = '#2F6DB5', MERE = '#C2417C';
 const ROLE = { pere: { c: PERE, ink: '#123A6B', mot: 'père', vide: 'père inconnu' }, mere: { c: MERE, ink: '#7D1D4B', mot: 'mère', vide: 'mère inconnue' } };
-const ENCRE = '#141B2B', NOIR = '#4A5670';
+const ENCRE = '#1C1C1A', NOIR = '#585A53';
 const FADE = 0.3; // une personne est choisie : ce qui n'est ni son fil ni ses ancêtres s'efface
 const DBL = 320; // deux touchers en moins de 320 ms : se rapprocher
 const LISIBLE = 9; // taille des noms, en pixels, à partir de laquelle on les lit sans effort
@@ -81,8 +81,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const items = geo.cases.map((c) => {
       const p = c.id ? P[c.id] : null, long = cle == null ? null : cle + socle(c.key);
       const br = long == null ? model.branchOf[geo.root] || 'c' : GP[long.slice(0, 3)] || (long[0] === 'o' ? 'o' : 'c');
-      const col = c.kind === 3 ? { fill: '#DDE3EB', ink: '#5B677C' } : wedgeColor(colorMode, { kind: c.kind === 1 ? 1 : 0, ring: long == null ? c.g + 2 : long.length - 1, br }, p, ligneeDe(c.id));
-      const it = { ...c, p, fill: c.kind === 2 ? '#E9EDF2' : col.fill, ink: col.ink, photo: photos && p && !c.kind ? portraitDe(p) : null, demi: Math.min((c.a1 - c.a0) / 2, Math.PI * 0.46), rm: (c.r0 + c.r1) / 2 };
+      const col = c.kind === 3 ? { fill: '#E2E6DC', ink: '#585A53' } : wedgeColor(colorMode, { kind: c.kind === 1 ? 1 : 0, ring: long == null ? c.g + 2 : long.length - 1, br }, p, ligneeDe(c.id));
+      const it = { ...c, p, fill: c.kind === 2 ? '#ECEFE7' : col.fill, ink: col.ink, photo: photos && p && !c.kind ? portraitDe(p) : null, demi: Math.min((c.a1 - c.a0) / 2, Math.PI * 0.46), rm: (c.r0 + c.r1) / 2 };
       if (c.g + c.kind > 0) {
         const k = c.g + '|' + (c.kind === 1 ? 1 : 0);
         if (!groupes.has(k)) groupes.set(k, { l: [], g: c.g, frere: c.kind === 1, r0: c.r0, r1: c.r1, paliers: new Map() });
@@ -127,14 +127,26 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     while (s < 200 && !facon(gr, s)) s *= 1.06;
     return (gr.seuil = s);
   };
+  const placer = (it, s, mode, v, d, c) => {
+    const plus = (it.r1 * s - PAD - c.r1) / 2, bout = mode === 'bout', m = it.mid;
+    return { v, mode, rc: c.rt + plus, d, rd: d ? c.rd + (mode === 'dessous' ? plus * 0.7 : plus) : 0, rot: bout ? (Math.cos(m) < -0.0001 ? m + Math.PI : m) : Math.sin(m) > 0.0001 ? m - Math.PI / 2 : m + Math.PI / 2 };
+  };
+  // Une vraie photo se montre dès que possible, même si les cases voisines n'ont pas la place d'un rond : le nom reste entier,
+  // écrit un peu plus petit s'il le faut (q = de combien).
+  const avecPhoto = (it, s, f) => {
+    for (const q of [1, 1.12, 1.25, 1.4]) for (const d of [46, 38, 32]) for (const mode of ['dessous', 'cote', 'bout']) for (const v of vs(it)) {
+      if (v.rang < f.rang || v.rang > NOM) continue;
+      const c = tient(it, s * q, mode, v, d);
+      if (c) return { ...placer(it, s * q, mode, v, d, c), q };
+    }
+    return null;
+  };
   const poser = (it, s, f, secours) => {
     // le nom entier passe avant la photo : « Joseph Désiré Certain » sans photo plutôt que « Joseph Certain » avec
     for (const [d, max] of f.d ? [[f.d, NOM], [0, NOM], [f.d, 9], [0, 9]] : [[0, 9]]) for (const v of vs(it)) {
       if (v.rang < f.rang || v.rang > max) continue;
       const c = tient(it, s, f.mode, v, d);
-      if (!c) continue;
-      const plus = (it.r1 * s - PAD - c.r1) / 2, bout = f.mode === 'bout', m = it.mid;
-      return { v, mode: f.mode, rc: c.rt + plus, d, rd: d ? c.rd + (f.mode === 'dessous' ? plus * 0.7 : plus) : 0, rot: bout ? (Math.cos(m) < -0.0001 ? m + Math.PI : m) : Math.sin(m) > 0.0001 ? m - Math.PI / 2 : m + Math.PI / 2 };
+      if (c) return placer(it, s, f.mode, v, d, c);
     }
     // case plus étroite que ses voisines : le texte le plus court, dans le sens où il tient
     if (!secours) for (const mode of ['bout', 'cote']) { const p = poser(it, s, { mode, d: 0, rang: 0 }, true); if (p) return p; }
@@ -147,9 +159,12 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     let pal = gr.paliers.get(cran);
     if (!pal) { pal = { f: facon(gr, sc), lays: new Map() }; gr.paliers.set(cran, pal); if (gr.paliers.size > 14) gr.paliers.delete([...gr.paliers.keys()].find((x) => x !== 'p' && x !== cran)); }
     if (!pal.f) return null;
-    if (!pal.lays.has(it)) pal.lays.set(it, poser(it, sc, pal.f));
-    const l = pal.lays.get(it);
-    return l && { l, k: petit ? s / s1 : 1, z: petit ? s / s1 : s / sc };
+    if (!pal.lays.has(it)) {
+      const l = poser(it, sc, pal.f);
+      pal.lays.set(it, (it.photo && !(l && l.d) && avecPhoto(it, sc, pal.f)) || l);
+    }
+    const l = pal.lays.get(it), q = (l && l.q) || 1;
+    return l && { l, k: (petit ? s / s1 : 1) / q, z: (petit ? s / s1 : s / sc) / q };
   };
   const taille = (it, s) => (it.gr ? NAME * Math.min(1, s / seuil(it.gr)) : NAME); // taille du nom à l'écran
 
@@ -306,7 +321,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       const large = (it.a1 - it.a0) * it.r0 * s, epais = (it.r1 - it.r0) * s;
       if (large < 7 || epais < 7) continue;
       ctx.globalAlpha = garde(it) ? 1 : FADE;
-      if (it.kind === 2) { ctx.beginPath(); tracer(ctx, it, s); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#8D99AB'; ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); }
+      if (it.kind === 2) { ctx.beginPath(); tracer(ctx, it, s); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#8B9087'; ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); }
       else { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.min(1.2, large * 0.05); ctx.stroke(); }
       if (it.role && it.id) {
         const e = Math.min(4, epais * 0.12, large * 0.16), m = Math.min(1 / (it.r0 * s), (it.a1 - it.a0) * 0.05);
@@ -407,7 +422,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
         if (k >= 1) S.pulse = null;
         else {
           S.dirty = true;
-          if (k > 0) { ctx.beginPath(); ctx.arc(Math.cos(sel.mid) * sel.rm * s, Math.sin(sel.mid) * sel.rm * s, 20 + 60 * k, 0, TAU); ctx.strokeStyle = `rgba(224,17,43,${1 - k})`; ctx.lineWidth = 4; ctx.stroke(); }
+          if (k > 0) { ctx.beginPath(); ctx.arc(Math.cos(sel.mid) * sel.rm * s, Math.sin(sel.mid) * sel.rm * s, 20 + 60 * k, 0, TAU); ctx.strokeStyle = `rgba(200,16,46,${1 - k})`; ctx.lineWidth = 4; ctx.stroke(); }
         }
       }
     }

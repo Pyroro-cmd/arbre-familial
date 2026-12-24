@@ -144,13 +144,13 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           'circle-stroke-color': ['get', 'd'], 'circle-stroke-width': 1 } });
         map.addLayer({ id: 'places-label', type: 'symbol', source: 'places', filter: ['>=', ['get', 'n'], 6], layout: {
           'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-allow-overlap': false },
-          paint: { 'text-color': '#141B2B', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6 } });
+          paint: { 'text-color': '#1C1C1A', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6 } });
         map.addLayer({ id: 'life', type: 'line', source: 'life', paint: { 'line-color': THREAD, 'line-width': 3 } });
         map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round' }, paint: { 'line-color': THREAD, 'line-width': 3, 'line-dasharray': [2, 1.5] } });
         map.addLayer({ id: 'stops', type: 'circle', source: 'stops', paint: { 'circle-color': THREAD, 'circle-radius': 6, 'circle-stroke-color': '#fff', 'circle-stroke-width': 2 } });
         map.addLayer({ id: 'stops-label', type: 'symbol', source: 'stops', layout: {
           'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 12.5, 'text-offset': [0, 1.2], 'text-anchor': 'top', 'text-allow-overlap': true },
-          paint: { 'text-color': '#141B2B', 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
+          paint: { 'text-color': '#1C1C1A', 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
         const clickPlace = (ev) => {
           const f = ev.features && ev.features[0];
           if (!f) return;
@@ -194,7 +194,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     const features = Object.entries(byPl).map(([name, o]) => {
       const br = dominant(o.br);
       // dans les trajets, les lieux ne sont que de petits points gris : ce sont les flèches qui comptent
-      if (mode === 'migrations' && !focusPerson) return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] }, properties: { name, n: o.n, c: '#FFFFFF', d: '#5B667A', r: 3 } };
+      if (mode === 'migrations' && !focusPerson) return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] }, properties: { name, n: o.n, c: '#FFFFFF', d: '#585A53', r: 3 } };
       return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] },
         properties: { name, n: o.n, c: (BRANCHES[br] || BRANCHES.c).c, d: deep((BRANCHES[br] || BRANCHES.c).c), r: Math.min(26, 3.5 + Math.sqrt(o.n) * 2.2) } };
     });
@@ -224,7 +224,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
         properties: { k: r.k, c: R.c, d: deep(R.c), r: 8 + Math.sqrt(r.v) * 40, sw: region === r.k ? 3 : 1.2, label: `${R.nom}\n${pct(r.v)}` } };
     });
     const line = (a, b, label, c, w) => ({ type: 'Feature', geometry: { type: 'LineString', coordinates: [[a[1], a[0]], [b[1], b[0]]] }, properties: { label, d: deep(c), w } });
-    const arrows = SOCLE.map((s) => line(s.de, s.vers, s.label, '#8D99AB', 1.4));
+    const arrows = SOCLE.map((s) => line(s.de, s.vers, s.label, '#8B9087', 1.4));
     origins.rows.filter((r) => r.v >= 0.01 && REGIONS[r.k].centre).forEach((r) => {
       const R = REGIONS[r.k];
       R.fleches.forEach((f) => arrows.push(line(f.de, R.centre, f.label, R.c, region === r.k ? 3.5 : 2)));
