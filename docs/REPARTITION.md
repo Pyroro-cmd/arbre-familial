@@ -51,6 +51,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D17 | Nouveau style du site (couleurs, polices, boîtes) et photos sur la roue ; menu du téléphone et carte plus simples | 30 pages testées, sans erreur ni débordement | fait (24 décembre) ; à relire par Roman et Nils |
 | D18 | « i » doré sur les personnes qui ont un récit : on touche, on lit | roue, petite carte, fiche, branches, portraits, lignées | fait (24 décembre) |
 | D19 | Palette de Roman (bleu nuit, vert d'eau, jaune, orange, terre cuite) et ergonomie de l'arbre | `app/globals.css`, `lib/colors.js`, `lib/lineages.js`, `components/App.js`, `Roue.js` | fait (24 décembre) |
+| D20 | Design plus vivant, moins « poussiéreux » (principes de awesome-design-md : police, formes, blocs de couleur, panneaux posés sur la roue) | `app/globals.css`, `app/layout.js`, `lib/colors.js`, `components/Roue.js`, `App.js`, `Fiche.js`, `Recits.js`, `DESIGN.md` | en cours (Roman, 24 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
