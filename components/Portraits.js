@@ -29,6 +29,17 @@ function niveau(model, id) {
   return { g, cote: path[path.length - 1] === 'carole' ? 'c' : 'o', direct: relation(model, id).anc };
 }
 
+// Les ancêtres les plus proches (jusqu'aux arrière-grands-parents) qui n'ont pas encore de photo.
+export function visagesManquants(model) {
+  const P = model.P, vides = [];
+  let row = ['carole', 'olivier'];
+  for (let g = 1; g <= 3; g++) {
+    row = [...new Set(row.flatMap((id) => P[id].par.map((x) => x.id).filter((x) => P[x])))];
+    for (const id of row) if (!portraitDe(P[id])) vides.push({ id, ...niveau(model, id) });
+  }
+  return vides;
+}
+
 function Visage({ model, id, onOpen, onRecit, vide = false }) {
   const p = model.P[id];
   return (
@@ -45,7 +56,7 @@ function Visage({ model, id, onOpen, onRecit, vide = false }) {
   );
 }
 
-export default function Portraits({ model, onOpen, onRecit }) {
+export default function Portraits({ model, onOpen, onRecit, onQuestions }) {
   const P = model.P;
   const [cote, setCote] = useState('');
   const fin = useRef(null);
@@ -59,13 +70,7 @@ export default function Portraits({ model, onOpen, onRecit }) {
       if (!m.has(n.g)) m.set(n.g, []);
       m.get(n.g).push({ id, ...n, y: firstYear(P[id].b) || firstYear(P[id].d) || 0 });
     }
-    // les ancêtres les plus proches qui n'ont pas encore de photo
-    const vides = [];
-    let row = ['carole', 'olivier'];
-    for (let g = 1; g <= 3; g++) {
-      row = [...new Set(row.flatMap((id) => P[id].par.map((x) => x.id).filter((x) => P[x])))];
-      for (const id of row) if (!portraitDe(P[id])) vides.push({ id, ...niveau(model, id) });
-    }
+    const vides = visagesManquants(model);
     const out = [...m].sort((a, b) => a[0] - b[0]).map(([g, l]) => ({
       g, l: l.sort((a, b) => (b.direct ? 1 : 0) - (a.direct ? 1 : 0) || (a.cote < b.cote ? -1 : a.cote > b.cote ? 1 : 0) || a.y - b.y),
     }));
@@ -106,7 +111,7 @@ export default function Portraits({ model, onOpen, onRecit }) {
       {manque.length > 0 && (
         <section ref={fin}>
           <h3>Il nous manque encore</h3>
-          <p className="pt-aide">Les ancêtres les plus proches sans photo. Vous en avez une, même petite ou abîmée ? <a href="/photos">Envoyez-la ici</a>.</p>
+          <p className="pt-aide">Les ancêtres les plus proches sans photo. Vous en avez une, même petite ou abîmée ? <a href="/photos">Envoyez-la ici</a>. Il manque aussi des histoires : <button className="linkbtn" onClick={onQuestions}>voir les questions à poser en famille</button>.</p>
           <ul>{manque.filter((x) => !cote || x.cote === cote).map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} onRecit={onRecit} vide />)}</ul>
         </section>
       )}

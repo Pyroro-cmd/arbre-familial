@@ -16,6 +16,7 @@ import Portraits from './Portraits';
 import CeJour from './CeJour';
 import Imprimer from './Imprimer';
 import Recherche from './Recherche';
+import Questions from './Questions';
 import { buildModel, years, pathToRoot, relation } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
 import { retablir } from '@/lib/transport';
@@ -48,7 +49,7 @@ const SOUS = [
 const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
-const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE]; // vues possibles dans un lien (#v=…)
+const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions']; // vues possibles dans un lien (#v=…)
 const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
 
 async function loadData() {
@@ -102,6 +103,7 @@ export default function App() {
   const [mini, setMini] = useState(true); // téléphone : carte courte au toucher ; false : fiche entière ; 'rien' : la roue seule
   const [colorMode, setColorMode] = useState('branches'); // branches (une couleur par grand-parent) | lignees (par nom de famille)
   const [mapReq, setMapReq] = useState({});
+  const [raconte, setRaconte] = useState(null); // question à laquelle on répond, { id, q, t }
   const [cible, setCible] = useState(null); // recherche : l'élément de la fiche à montrer, { id, pos, t }
   const [noticeReq, setNoticeReq] = useState(null); // récit demandé : { i, t } (t change à chaque demande, même pour le même récit)
   const [font, setFont] = useState('sans-serif');
@@ -364,6 +366,7 @@ export default function App() {
     setSelected(null);
     setSelCle(null);
   };
+  const versQuestions = () => { etape.current = true; setVenu(null); setSelected(null); setView('questions'); };
   const retour = () => { if (dessous) allerChez(dessous.id, dessous.cle); };
   // la roue a bougé : le cadre de la petite carte suit, et le texte « Vous êtes ici » quand on change d'endroit
   const surVue = (v) => {
@@ -416,7 +419,7 @@ export default function App() {
   );
   const Couleurs = <Legende model={model} mode={colorMode} setMode={choisirCouleurs} cote={cote} onOpen={(id) => { setShowKey(false); if (parentsDe(P, id).some(Boolean)) openWheel(id); else openPerson(id); }} />;
   // téléphone : tout est dans un seul menu ; la barre du haut dit où l'on est
-  const nomVue = [...SOUS, ...VIEWS].find(([k]) => k === (DANS_ARBRE.includes(view) ? sous : view))[1];
+  const nomVue = view === 'questions' ? 'Questions' : [...SOUS, ...VIEWS].find(([k]) => k === (DANS_ARBRE.includes(view) ? sous : view))[1];
   const ouvrir = (v, k) => {
     setMenu(false);
     if (v === 'arbre') allerA(k);
@@ -434,6 +437,7 @@ export default function App() {
         <hr />
         <button className="discret" aria-expanded={autres} onClick={() => setAutres(!autres)}>Voir l'arbre autrement<i /></button>
         {autres && <div>{SOUS.slice(1).map(([k, t]) => <button key={k} className={DANS_ARBRE.includes(view) && sous === k ? 'on' : ''} onClick={() => ouvrir('arbre', k)}>{t}</button>)}</div>}
+        <button className={'discret' + (view === 'questions' ? ' on' : '')} onClick={() => ouvrir('questions')}>Questions à poser en famille</button>
         <a className="discret" href="/photos">Envoyer des photos</a>
       </nav>
     </div>
@@ -548,10 +552,11 @@ export default function App() {
           <MapView model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} demande={mapReq.t} onOpen={(id) => setSelected(id)} />
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
-        {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
+        {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} onQuestions={versQuestions} />}
+        {view === 'questions' && <Questions model={model} onOpen={(id) => { setRaconte(null); setSelected(id); }} onRaconter={(id, q) => { setSelected(id); setRaconte({ id, q, t: Date.now() }); }} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
-          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} retour={venu && { ou: venu.ou, aller: () => window.history.back() }} onOpen={(id) => setSelected(id)}
+          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} retour={venu && { ou: venu.ou, aller: () => window.history.back() }} onOpen={(id) => setSelected(id)} onQuestions={versQuestions}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
             onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}
@@ -574,7 +579,7 @@ export default function App() {
         </div>
       )}
       {fiche && (
-        <Fiche avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} inWheel={inWheel(selected)}
+        <Fiche avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} raconte={view === 'questions' && raconte && raconte.id === selected ? raconte : null} inWheel={inWheel(selected)}
           others={places.length}
           onOther={() => { const i = places.indexOf(filCle), k = places[(i + 1) % places.length]; setSelCle(k); pendingFocus.current = selected; }}
           onOpen={(id) => openPerson(id)}

@@ -57,9 +57,9 @@ function Retirer({ id, onDone }) {
   );
 }
 
-export default function Souvenirs({ id, p }) {
+export default function Souvenirs({ id, p, demande = null }) { // demande : une question à laquelle répondre, { q, t }
   const [liste, setListe] = useState([]);
-  const [form, setForm] = useState(false);
+  const [form, setForm] = useState(false); // true, ou la question à laquelle on répond
   const [envoye, setEnvoye] = useState(false);
   useEffect(() => {
     let vivant = true;
@@ -68,6 +68,7 @@ export default function Souvenirs({ id, p }) {
       .then((j) => vivant && setListe(j.souvenirs || [])).catch(() => {});
     return () => { vivant = false; };
   }, [id]);
+  useEffect(() => { if (demande) { setForm(demande.q); setEnvoye(false); } }, [demande]);
   const e = p.sx === 'F' ? 'e' : '';
   // quelqu'un que des vivants ont pu connaître, ou non
   const connu = (firstYear(p.d) || (firstYear(p.b) || 0) + 90) >= 1940;
@@ -78,14 +79,14 @@ export default function Souvenirs({ id, p }) {
       {envoye && <p className="sent">Merci. Votre souvenir s'affichera ici dès que Roman l'aura validé.</p>}
       {!liste.length && !envoye && <p className="arc-aide">{connu ? `Vous l'avez connu${e}, ou on vous en a parlé ? Racontez, même en deux phrases.` : 'Vous avez une lettre, un papier ou une histoire transmise ? Ajoutez-les.'}</p>}
       <button className="souvenir-plus" onClick={() => { setForm(true); setEnvoye(false); }}>Ajouter un souvenir ou un document</button>
-      {form && <Formulaire id={id} p={p} onDone={(ok) => { setForm(false); if (ok) setEnvoye(true); }} />}
+      {form && <Formulaire id={id} p={p} question={form === true ? '' : form} onDone={(ok) => { setForm(false); if (ok) setEnvoye(true); }} />}
     </section>
   );
 }
 
-function Formulaire({ id, p, onDone }) {
+function Formulaire({ id, p, question = '', onDone }) {
   const [genre, setGenre] = useState('texte');
-  const [titre, setTitre] = useState('');
+  const [titre, setTitre] = useState(question);
   const [texte, setTexte] = useState('');
   const [auteur, setAuteur] = useState('');
   const [fichiers, setFichiers] = useState([]);
@@ -135,6 +136,7 @@ function Formulaire({ id, p, onDone }) {
     <div className="modal" role="dialog" aria-label="Ajouter un souvenir">
       <form className="modal-card souvenir-form" onSubmit={envoyer}>
         <h3>Un souvenir de {p.n}</h3>
+        {question && <p className="souvenir-question">{question}</p>}
         <div className="seg">
           {[['texte', 'Écrire'], ['voix', 'Parler'], ['document', 'Document']].map(([k, t]) => <button type="button" key={k} className={genre === k ? 'on' : ''} disabled={occupe} onClick={() => changer(k)}>{t}</button>)}
         </div>

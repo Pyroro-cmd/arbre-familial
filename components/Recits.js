@@ -72,7 +72,7 @@ function Images({ liste, P, onOpen }) {
   );
 }
 
-export default function Recits({ model, openIndex, demande, retour, onOpen, onMap, onVoyage }) {
+export default function Recits({ model, openIndex, demande, retour, onOpen, onMap, onVoyage, onQuestions }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
   const [cur, setCur] = useState(openIndex ?? null);
@@ -139,6 +139,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
             </select>
           </label>
           <button className="r-hasard" onClick={() => setCur(auHasard(cur))}>Lire un récit au hasard</button>
+          <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
         </header>
         {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
         {groups.map((g) => (

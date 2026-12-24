@@ -126,7 +126,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null, raconte = null }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -314,7 +314,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       </div>
       {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
 
-      <Souvenirs id={id} p={p} />
+      <Souvenirs id={id} p={p} demande={raconte} />
 
       {notices.length > 1 && (
         <section id="ses-recits">

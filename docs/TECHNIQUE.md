@@ -345,6 +345,13 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `components/Recherche.js` : le champ et les trois groupes ; le mot reste écrit après avoir ouvert un récit ou un passage, pour lire les autres.
 - `cible` (`App.js`, `Fiche.js`) : l'élément de la fiche à montrer ; `data-pos` = sa place dans `arc`, ou « savoir », « note », « distinctions ».
 
+## Questions à poser en famille (24 décembre 2026, Roman)
+
+- `lib/questions.js` : les questions, par famille : `[identifiant, question, ce que l'on sait, champ]`. Avec un champ (`job`, `d`, `photo`), la question
+  disparaît quand la fiche est remplie ; sinon l'enlever à la main quand on a la réponse. `components/Questions.js` : la page (vue `questions` d'`App.js`).
+- « Raconter » : `raconte` (`App.js`) → `Fiche` → `Souvenirs` (`demande`) ; la question devient le titre du souvenir.
+- Impression : `window.print()` ; les règles `@media print` laissent passer cette page (`.view-questions`), les autres pages n'impriment que `.impression-page`.
+
 ## Hébergement européen (étude du 24 décembre 2026, rien n'est décidé)
 
 - Aujourd'hui : Vercel (société américaine, fonctions à Washington par défaut, pas de `vercel.json` dans le dépôt) et Supabase

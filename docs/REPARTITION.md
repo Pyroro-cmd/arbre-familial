@@ -54,7 +54,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D20 | Design plus vivant, moins « poussiéreux » (principes de awesome-design-md : police, formes, blocs de couleur, panneaux posés sur la roue) | `app/globals.css`, `app/layout.js`, `lib/colors.js`, `components/Roue.js`, `App.js`, `Fiche.js`, `Recits.js`, `DESIGN.md` | fait (24 décembre) |
 | D21 | Widget du jour redessiné comme le site (`widget-du-jour/`) | page blanche, roue en couleurs, panneau bleu nuit ; toutes les tailles contrôlées | fait chez Roman (24 décembre) ; à mettre à jour chez Nils |
 | D22 | Recherche dans tout le site : personnes, récits, archives et faits, notes (un mot comme « incendie » ou « notaire » doit donner des réponses) | « incendie » : 0 réponse avant, 5 maintenant ; « notaire » : 3 avant, 16 maintenant | fait (24 décembre) |
-| D23 | Page « Questions à poser en famille » : ce qui manque sur les proches, à lire sur le téléphone ou à imprimer pour Noël | une page prête le 24 décembre | en cours (Roman, 24 décembre) |
+| D23 | Page « Questions à poser en famille » : ce qui manque sur les proches, à lire sur le téléphone ou à imprimer pour Noël | 32 questions, version papier avec des lignes pour écrire | fait (24 décembre) ; sert aussi à N2 |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
@@ -81,7 +81,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N° | Tâche | Résultat attendu | État |
 |---|---|---|---|
 | N1 | Angélique Dodet : corriger la phrase sur Carbonel, envoyer les courriels (hôpital du Rouvray, AD76), puis points 1 à 3 de « Que chercher de nouveau » (`docs/PISTES.md`) | courriels partis, 3 recherches faites ou closes | fait (23 décembre) pour les recherches ; restent les deux courriels, à envoyer par Nils |
-| N2 | Noël : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
+| N2 | Noël (feuille prête : page « Questions », `#v=questions`) : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
 | N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | accord de Roman (24 décembre) ; envoi à faire par Nils |
 | N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | fait (23 décembre) : parents, grands-parents et quatre arrière-grands-parents, 17 fiches |
 | N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | fait (23 décembre) : les 14 personnes ont leurs parents (Marie Rose Le Coedic confirmée par un index) |
