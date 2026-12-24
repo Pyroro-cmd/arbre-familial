@@ -186,11 +186,11 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 - **Baptêmes et mariages de Dixmude avant 1796** : pas dans l'index, registres à parcourir. **Leers, Mouscron, Néchin, Dottignies** (Hainaut) : pas dans l'index non plus.
 - **Reste** : registres à lire pour tout ce qui est noté « relevé » ; décès de Charles Robert van Hille en 1893 ; Pauline van Hille morte en 1842 ou 1847 ; baptêmes de Caroline van Hille (juin ou juillet 1773) et de Louis van Renynghe (1771) ; mariage van Renynghe-Vandewalle vers 1770 (peut-être à Oxelaëre, Nord) ; noms Vanderiser et Vandersosse (ou Vandenbosse) ; enfants morts jeunes de Charles Robert et Virginie (1825, 1827) et Jules (1828-1856).
 
-**Hainaut (Néchin, Leers, Mouscron, Dottignies), 24 décembre 2026 : 34 actes ou relevés trouvés, à écrire dans la base** (`scripts/archives/2026-12-24-hainaut-A-APPLIQUER.json` : tout y est, avec les liens).
+**Hainaut (Néchin, Leers, Mouscron, Dottignies), 24 décembre 2026 : 36 actes ou relevés trouvés, à écrire dans la base** (`scripts/archives/2026-12-24-hainaut-A-APPLIQUER.json` : tout y est, avec les liens).
 - Tables alphabétiques très pratiques : elles donnent l'année et la page, et la page est le numéro de l'image. Le verso d'une page est à gauche de l'image suivante. Registres : Mouscron baptêmes 209637, mariages 209638, sépultures 209639 ; Dottignies 209303, 209304, 209305 ; Luingne 209495 ; Néchin film `527_0283_000_00127_000` (A baptêmes, B mariages, C sépultures ; volume 1 : image = 270 moins la page).
 - Leers-Nord : cahiers annuels, sans images pour 1767, 1769 et 1770-1780 (donc pas le baptême de Julien Joseph Delreux, 1776).
 - Dixmude : registres paroissiaux perdus, sauf 1650-1664, 1779 et la garnison (1671-1759).
-- Reste à lire : sépulture de Pierre Toussaint Dujardin (1770), baptême de Jean Baptiste Trentesaux (page 225 à Néchin), sépultures de Néchin (Bracaval 1698, 1730, 1809 ; Mullier 1735 ; Trentesaux 1785), Moulin et Bonte à Luingne et Estaimpuis, Delreux et Decraene à Leers.
+- Reste à lire : sépulture de Pierre Toussaint Dujardin (1770), baptême de Jean Baptiste Trentesaux (page 225 à Néchin), sépultures de Néchin (Bracaval 1698, 1809 ; Trentesaux 1785 ; actes de Pierre Bracaval 1730 et Jeanne Mullier 1735), Moulin et Bonte à Luingne et Estaimpuis, Delreux et Decraene à Leers.
 
 ## Léonore (Légion d'honneur), étape C.1 du plan
 

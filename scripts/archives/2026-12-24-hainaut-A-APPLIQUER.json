@@ -203,6 +203,9 @@
   "fv_dubus0": {
    "nom": "Jossine Dubus",
    "note": "Appelée Jeanne dans l'arbre Geneanet ; son acte de mariage dit Jossine."
+  },
+  "fv_mullier1680": {
+   "d": "février 1735, Néchin"
   }
  },
  "elements": [
@@ -719,6 +722,32 @@
     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1714",
     "t": "Mort de Louis Lecomte à Dottignies, le 10 février 1714.",
     "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_bracaval1673"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1730",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+    "t": "Pierre Bracaval est enterré à Néchin en 1730, d'après la table des registres (le 3, mois à vérifier).",
+    "conf": 80
+   }
+  },
+  {
+   "fiches": [
+    "fv_mullier1680"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1735-02-16",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+    "t": "Jeanne Mullier, veuve de Pierre Bracaval, est enterrée à Néchin le 16 février 1735, d'après la table des registres.",
+    "conf": 80
    }
   }
  ]
