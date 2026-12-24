@@ -80,6 +80,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- **Pas de contour noir** autour des cases et des cartes (Roman, 24 décembre 2026 : « trop brut ») : la case choisie est soulevée par une ombre douce, avec un trait fin de sa propre couleur.
 - **« i » doré** (Roman, 24 décembre 2026 ; remplace en partie le choix de Nils du 9 décembre, « pas de pastilles sur la roue ») : seulement pour un **récit** qui parle de
   la personne, jamais pour « à savoir ». Lettre jaune sur rond bleu nuit, dès que la case est assez grande ; ne cache jamais le nom ni la photo, ouvre le récit au clic, avec un retour à la personne. Pas à l'impression.
 - **Étoile jaune = personnalité connue liée** (Roman, 24 décembre 2026) : sur les cartes et la fiche, **pas sur la roue** ; dire le lien vu depuis le proche et s'il est sûr ; les personnalités vivantes sont acceptées. Liste : `lib/personnalites.js`.
@@ -121,7 +122,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   phrase, déjà écrite sur leurs deux cartes. Ne pas la développer. Pour eux seulement.
 - Carte : pas de frontières ni d'États selon l'année (proposé, refusé par Nils, 24 décembre 2026).
 - Carte (Roman, 24 décembre 2026) : trois choix seulement (Lieux, Trajets, Origines), chacun avec sa question et une phrase, visibles aussi sur téléphone ;
-  chacun doit avoir un dessin différent (ronds, flèches, pourcentages). Pas d'onglet Berceaux. Menu du téléphone : court, une ligne par page.
+  chacun doit avoir un dessin différent (ronds, flèches, pourcentages). Pas d'onglet Berceaux.
 - Widget du jour (Roman, 23 décembre 2026) : dans l'app Claude (iPhone, iPad), simple, une date et un fait par jour ; pas de personne peut-être
   vivante. Chacun a le sien, fait par son Claude à partir de `widget-du-jour/` (étapes dans `LISEZMOI.md`).
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
@@ -268,6 +269,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **contours noirs enlevés** autour des cases et des cartes choisies (roue, Branches, métiers) : une ombre douce et un trait fin de leur propre couleur à la place. Règle dans `DESIGN.md`, « Pièces ».
 - 2026-12-24, Roman : **téléphone refait pour toucher moins** : les pages en bas de l'écran (Arbre, Carte, Métiers, Récits, Plus), la recherche toujours ouverte, les photos sur la roue dès l'ouverture (petites images coupées sur le visage, `app/api/visage`), une petite fiche avec les parents, le conjoint et les enfants en photo (un toucher y mène), pousser et tirer la fiche, balayer les récits. Lien ouvert sur une personne, retour vers un récit et second toucher parasite corrigés. Les deux mauvaises photos en attente refusées (accord de Roman) ; portrait de Gérard retrouvé dans le film de 1982, sur sa fiche. 216 contrôles sur 216 dans chaque moteur. Règles dans `DESIGN.md`, « sur téléphone ».
 - 2026-12-24, Nils : **tables alphabétiques du Havre trouvées** (Notre-Dame et Saint-François, 1578-1772, avec les parents) : aucun Certain de 1637 à 1667, la famille ne vient donc sans doute pas du Havre. Montivilliers, Saint-Sauveur 1646-1667 parcouru : ni Gimay, ni Brindel, ils y arrivent sans doute après 1667. Rien changé dans la base. Suite : les mêmes tables après 1668 (Gimay, Marie Morin), dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Gimay et Brindel dans la même paroisse** (Montivilliers, Saint-Sauveur) : Catherine Gimay y fait baptiser une fille en décembre 1669, Robert Brindel en novembre 1670. Liens de parenté pas prouvés, notés comme tels sur les fiches de Jacques Gimay père et de Jacqueline Brindel. Suite : même paroisse, 1647-1667. Trace : `scripts/archives/2026-12-24-gimay-brindel-montivilliers-1669-1670.*`.
@@ -277,4 +279,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Nils : **Jeanne Tabare n'est plus la mère de François Certain (marié en 1701)**, accord de Nils : sa mère est inconnue, le doute est écrit sur les trois fiches. Aucune fiche supprimée. Lecture de Sanvic 1600-1640 commencée, puis arrêtée : ordinateur de Nils déconnecté ; reprendre à la vue 28. Ensuite Montivilliers pour les Gimay. Trace : `scripts/archives/2026-12-24-certain-tabare-lien-retire.*`.
 - 2026-12-24, Nils : mariage de François Certain et de Marie Lefebvre cherché à Bléville (1639-1652) et à Sanvic (1637-1639, 1643-1649) : pas trouvé. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **les Certain viennent de Sanvic** : François Certain y est témoin d'un mariage le 7 novembre 1644, avec Guillaume Léger, futur parrain de son fils. Le baptême de Guillaume reste introuvable à Bléville et à Sanvic. Madeleine Pillette est baptisée le 6 mars 1650 : ses parents, Jean Pillette et Marie Preudhomme, sont ajoutés (3 475 personnes). Question en attente pour Nils : enlever ou garder le lien entre François (marié en 1701) et Jeanne Tabare. Trace : `scripts/archives/2026-12-24-certain-sanvic-pillette.*`.
-- 2026-12-24, Nils : **branche Certain, les parents de Guillaume** : à Bléville, François Certain et Marie Lefebvre font baptiser François (1650), Marie (1653) et Jean (1655). François et Marie sont les frère et sœur connus de Guillaume ; son baptême à lui, vers 1645, reste à trouver, peut-être à Sanvic. Deux fiches ajoutées (3 473 personnes). Trace : `scripts/archives/2026-12-24-certain-lefebvre-1650-1655.*`.

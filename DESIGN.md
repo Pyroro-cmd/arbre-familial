@@ -84,6 +84,8 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
   il apparaît en zoomant (des petits points partout salissaient la roue).
 - **Étoile d'une personnalité** : étoile bleu nuit sur rond jaune, à côté du « i », sur les cartes et la fiche, jamais sur la roue.
+- **Case ou carte choisie** : jamais de contour noir (Roman, 24 décembre 2026 : « trop dur »). Elle est soulevée par une ombre douce, avec un trait fin (1,5 px) de sa propre
+  couleur, un peu plus foncée ; les autres pâlissent.
 - **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
 - **Branches** : cases pleines de la couleur du grand-parent.
 - **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.

@@ -17,6 +17,8 @@ import { years, relation } from '@/lib/model';
 export const PERE = '#2E4552', MERE = '#C0512F';
 const ROLE = { pere: { c: PERE, mot: 'père', vide: 'père inconnu' }, mere: { c: MERE, mot: 'mère', vide: 'mère inconnue' } };
 const ENCRE = '#1B2A32', NOIR = '#8A979D';
+// le contour d'une case choisie : sa propre couleur, un peu plus foncée (pas de contour noir : Roman, 24 décembre 2026)
+const fonce = (f, q) => { const n = (f[0] === '#' ? [1, 3, 5].map((i) => parseInt(f.slice(i, i + 2), 16)) : f.match(/\d+/g).map(Number)), e = [27, 42, 50]; return `rgb(${e.map((v, i) => Math.round(n[i] + (v - n[i]) * q)).join()})`; };
 const FADE = 0.3; // une personne est choisie : ce qui n'est ni son fil ni ses ancêtres s'efface
 const DBL = 320; // deux touchers en moins de 320 ms : se rapprocher
 const LISIBLE = 9; // taille des noms, en pixels, à partir de laquelle on les lit sans effort
@@ -352,6 +354,14 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     // une personne est choisie, ou survolée : son fil jusqu'au centre et ses ancêtres
     const sel = selIt, sk = sel ? socle(sel.key) : null;
     const garde = (it) => !sel || it === sel || (it.kind !== 1 && (it.key.startsWith(sk) || sk.startsWith(it.key)));
+    // la case choisie est un peu soulevée : une ombre douce sous elle
+    if (sel && vis(sel)) {
+      ctx.save();
+      ctx.shadowColor = 'rgba(27, 42, 50, 0.45)'; ctx.shadowBlur = 16 * dpr; ctx.shadowOffsetY = 3 * dpr;
+      ctx.fillStyle = sel.fill;
+      ctx.beginPath(); tracer(ctx, sel, s); ctx.fill();
+      ctx.restore();
+    }
     // cases, couleur par couleur
     const par = new Map();
     for (const it of vus) { const k = it.fill + (garde(it) ? '|1' : '|' + FADE); if (!par.has(k)) par.set(k, []); par.get(k).push(it); }
@@ -363,6 +373,10 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       for (const it of l) tracer(ctx, it, s);
       ctx.fill();
     }
+    // son contour, sous le « i », la photo et les traits
+    const contour = (it, c1, large) => { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = c1; ctx.lineWidth = large; ctx.stroke(); };
+    ctx.globalAlpha = 1;
+    if (sel && sel.g) contour(sel, fonce(sel.fill, 0.34), 1.5);
     // séparations blanches et petite prise où arrive le trait : bleu nuit pour un père, terre cuite pour une mère
     for (const it of vus) {
       if (!it.g && !it.kind) continue;
@@ -504,20 +518,18 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       }
       ctx.lineCap = 'butt';
     }
-    const contour = (it, c1, large) => { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = c1; ctx.lineWidth = large; ctx.stroke(); };
     if (sel) {
-      contour(sel, ENCRE, 3.5);
       const pl = S.pulse;
       if (pl && pl.id === sel.id) {
         const k = (performance.now() - pl.t) / 1500;
         if (k >= 1) S.pulse = null;
         else {
           S.dirty = true;
-          if (k > 0) { ctx.beginPath(); ctx.arc(Math.cos(sel.mid) * sel.rm * s, Math.sin(sel.mid) * sel.rm * s, 20 + 60 * k, 0, TAU); ctx.strokeStyle = `rgba(27,42,50,${1 - k})`; ctx.lineWidth = 4; ctx.stroke(); }
+          if (k > 0) { ctx.beginPath(); ctx.arc(Math.cos(sel.mid) * sel.rm * s, Math.sin(sel.mid) * sel.rm * s, 20 + 60 * k, 0, TAU); ctx.strokeStyle = `rgba(27,42,50,${0.4 * (1 - k)})`; ctx.lineWidth = 2; ctx.stroke(); }
         }
       }
     }
-    if (hover && hover.it && hover.it !== sel && (hover.it.g || hover.it.kind)) contour(hover.it, ENCRE, 2);
+    if (hover && hover.it && hover.it !== sel && (hover.it.g || hover.it.kind)) contour(hover.it, fonce(hover.it.fill, 0.3), 1.4);
   };
 
   // ---- vue : échelle s (1 = la roue entière) et décalage x, y du centre de la roue par rapport au centre de l'écran ----

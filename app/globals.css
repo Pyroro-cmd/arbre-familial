@@ -203,7 +203,7 @@ html { scrollbar-color: #A9BAC2 transparent; accent-color: var(--eau); caret-col
 .fil-retour:hover { background: var(--toile-2); }
 .repere { position: relative; flex: none; overflow: hidden; border-radius: 50%; cursor: pointer; touch-action: none; }
 .repere canvas { display: block; }
-.repere i { position: absolute; display: none; border: 2px solid var(--ink); border-radius: 4px; background: rgba(27, 42, 50, 0.1); pointer-events: none; }
+.repere i { position: absolute; display: none; border: 1.5px solid var(--nuit); border-radius: 4px; background: rgba(27, 42, 50, 0.1); pointer-events: none; }
 .repere-bloc { display: grid; justify-items: center; padding-top: 4px; }
 .repere-coin { position: absolute; right: 16px; top: 172px; z-index: 9; background: #fff; box-shadow: var(--pose); }
 .has-fiche .repere-coin { right: 426px; }
@@ -249,7 +249,8 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .br-nom { flex: 1; display: flex; align-items: center; gap: 12px; padding: 6px 16px; border: 0; border-radius: 14px; background: var(--b, #E3EAED); text-align: left; overflow: hidden; transition: filter 0.15s; }
 
 .br-nom:hover { filter: brightness(1.05) saturate(1.1); }
-.br-carte.on .br-nom { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--ink); }
+/* carte choisie : soulevée, avec un fin contour de sa propre couleur (pas de contour noir : Roman, 24 décembre 2026) */
+.br-carte.on .br-nom { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--b, #A9BAC2) 62%, var(--ink)), 0 8px 24px rgba(27, 42, 50, 0.26); }
 .br-nom .rond { flex: none; width: 44px; height: 44px; }
 .br-nom > span:last-child { display: grid; }
 .br-nom small { font-size: 13px; line-height: 1.25; color: var(--ink); }
@@ -319,9 +320,9 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .carte-proches { gap: 4px; padding-inline: 10px; }
 .carte-proches button { flex: none; display: grid; justify-items: center; align-content: start; width: 76px; padding: 4px 2px; border: 0; border-radius: 14px; background: none; line-height: 1.25; }
 .carte-proches button:active { background: var(--soft); }
-.carte-proches .rond { width: 52px; height: 52px; margin-bottom: 4px; border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--l, #C4CFD4); }
-.carte-proches .est-pere { --l: var(--pere); }
-.carte-proches .est-mere { --l: var(--mere); }
+.carte-proches .rond { width: 52px; height: 52px; margin-bottom: 4px; border-radius: 50%; box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px var(--l, #C4CFD4); }
+.carte-proches .est-pere { --l: color-mix(in srgb, var(--pere) 65%, #fff); }
+.carte-proches .est-mere { --l: color-mix(in srgb, var(--mere) 75%, #fff); }
 .carte-proches small { font-size: 13px; color: var(--mute); }
 .carte-proches strong { max-width: 100%; overflow: hidden; font-size: 13px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .astuce { position: absolute; left: 50%; bottom: 66px; z-index: 12; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 10px 18px; transform: translateX(-50%); border-radius: var(--rg); background: var(--nuit); color: #fff; font-size: 14px; line-height: 1.35; text-align: center; pointer-events: none; animation: voile 0.4s ease-out; }
@@ -524,7 +525,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .met-table td { text-align: center; border-radius: var(--r); height: 34px; padding: 0; color: var(--ink); }
 .met-table td span { color: var(--line); }
 .met-table td button { width: 100%; height: 100%; border: 0; background: none; color: inherit; font-weight: 600; font-size: 14px; border-radius: var(--r); }
-.met-table td button:hover, .met-table td button.on { outline: 2px solid var(--ink); }
+.met-table td button:hover, .met-table td button.on { outline: 2px solid var(--eau); }
 .met-table td.peu { background: var(--soft); color: var(--mute); }
 .met-branch { display: grid; font-size: 14px; }
 .met-branch span { color: var(--mute); }
