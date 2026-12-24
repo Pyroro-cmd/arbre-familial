@@ -352,6 +352,13 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - « Raconter » : `raconte` (`App.js`) → `Fiche` → `Souvenirs` (`demande`) ; la question devient le titre du souvenir.
 - Impression : `window.print()` ; les règles `@media print` laissent passer cette page (`.view-questions`), les autres pages n'impriment que `.impression-page`.
 
+## Roue avec les frères et sœurs sur téléphone : bug corrigé (24 décembre 2026, Roman)
+
+- Signalé par la famille : sur téléphone, « Frères et sœurs » faisait disparaître toutes les générations après les grands-parents. Cause : le centre
+  (cercle des frères et sœurs, parents, grands-parents) prenait plus que le rayon de la roue ; l'épaisseur des autres cercles devenait négative.
+- Règle dans `construireRoue` (`lib/roue.js`) : le centre ne prend jamais plus de 70 % du rayon sur téléphone, 64 % ailleurs (`max`) ; au-delà, il est réduit
+  d'un bloc. Après un changement de taille, vérifier qu'aucune case n'a `r1 <= r0`, pour tous les rayons de 150 à 540, avec et sans fratries.
+
 ## Hébergement européen (étude du 24 décembre 2026, rien n'est décidé)
 
 - Aujourd'hui : Vercel (société américaine, fonctions à Washington par défaut, pas de `vercel.json` dans le dépôt) et Supabase
