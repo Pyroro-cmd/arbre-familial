@@ -1060,6 +1060,11 @@ baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 
 - **À prouver** : Marie Morin, d'Ingouville, fille de feu Jean Morin et de Marie Lemarchand (marraine le 1er février 1701) : très probablement la femme de François Certain. Jeanne Maugis (morte en mai 1725), femme d'un François Certain : le neveu remarié ou l'oncle.
 - **Lu sans résultat** : baptême de François Certain (v. 1703) à Bléville 1701-1703 et à Ingouville de 1702 à février 1704 ; Sanvic 1696-1700 (très taché) ; Rouelles 1675-1679 ; Manéglise 1680.
 
+**Bléville, 1630-1658 (24 décembre 2026, Nils)** : trace `scripts/archives/2026-12-24-certain-lefebvre-1650-1655.*`. Registre `ad03a6ab35ac82f3006417e9156e2ee3` (4 E 2738, 85 vues), parcouru de 1642 à 1658.
+- **Trouvé** : François Certain et Marie Lefebvre font baptiser François (15 mai 1650, vue 52), Marie (17 février 1653, vue 63) et Jean (22 avril 1655, vue 73).
+- **Pas trouvé** : le baptême de Guillaume (vers 1645) et le mariage de ses parents. Le parrain de François vient de Sanvic : lire Sanvic 1600-1649 (`d1573e966f483130a6f36f30f7f1734a`, 4 E 2994, 118 vues) et 1650-1667 (`56828295ba95ee3dfbaf8ab6ebde20a5`, 51 vues ; aussi pour Martin et Marais).
+- **Reste à lire** : le même registre pour les Vivier, Mollet, Tabare, Pillette et Toustain ; vues 2 à 33 (1630-1640) ; Bléville a aussi des registres de 1546 à 1628.
+
 **Ingouville et Manéglise, XVIIe siècle (24 décembre 2026, Nils)** : trace `scripts/archives/2026-12-24-certain-1681-gimay-maneglise.*`.
 - **Trouvé** : Marie Certain, fille de feu François, se marie à Ingouville le 28 août 1681 devant François et Guillaume Certain (mêmes marques qu'à Bléville). François père est donc très probablement celui de Guillaume : ajouté avec un doute écrit. Mère inconnue.
 - **Trouvé** : les Gimay vivent à Manéglise de 1684 à 1690 : Catherine (1684), Jean (1686), Jeanne (1690). Le mot « Manéglise » du mariage de 1705 est confirmé. Marie Gimay, femme de Jean Fagot, et Catherine Gimay, de Montivilliers, sont peut-être des sœurs de Jacques.
