@@ -19,6 +19,8 @@ const D = {
   bulle: <path d="M4 5h16v11.5h-8.5L7 20v-3.5H4z" />,
   couleurs: <><circle cx="9" cy="9.5" r="5" /><circle cx="15.2" cy="9.5" r="5" /><circle cx="12.1" cy="15" r="5" /></>,
   imprimer: <><path d="M7 9V4h10v5M7 17H4V9h16v8h-3" /><rect x="7" y="14" width="10" height="6" /></>,
+  famille: <><circle cx="8.5" cy="8.5" r="3.2" /><circle cx="16.5" cy="9.5" r="2.6" /><path d="M2.8 19.5c.4-3.6 2.5-5.5 5.700-5.5s5.300 1.900 5.700 5.5M16 14.200c2.900-.2 4.8 1.6 5.200 4.8" /></>,
+  archives: <><path d="M6 3.5h8.5L19 8v12.5H6z" /><path d="M14 3.5V8.5h5M9 12.5h7M9 16.200h7" /></>,
   loupe: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L21 21" /></>,
 };
 export default function Icone({ n, t = 18 }) {

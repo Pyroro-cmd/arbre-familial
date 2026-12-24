@@ -4,21 +4,21 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-Quatre onglets : **Arbre** (Roue, Branches, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
-Sur téléphone : les quatre pages en bas de l'écran, avec « Plus » ; la recherche toujours ouverte en haut ; les photos sur la roue dès l'ouverture.
+Trois onglets : **Arbre** (Roue, Branches, Portraits, Métiers, Lignées, Constellation), **Carte**, **Anecdotes**.
+Sur téléphone : les trois pages en bas de l'écran, avec « Plus » ; la recherche toujours ouverte en haut ; les photos sur la roue dès l'ouverture.
 Toucher quelqu'un montre sa petite fiche, avec ses parents, son conjoint et ses enfants : un toucher sur l'un d'eux y mène. On pousse la petite
-fiche vers le haut pour tout lire, vers le bas pour la fermer ; on balaie un récit sur le côté pour lire le suivant.
+fiche vers le haut pour tout lire, on la tire vers le bas pour la réduire à une ligne, encore une fois pour la fermer ; le panneau de la carte se tire aussi. On balaie une anecdote sur le côté pour lire la suivante.
 
-**Fiche d'une personne** : d'abord l'essentiel (qui, naissance, mariage, enfants, décès), le récit ou la personnalité qui la concerne, « Ses ancêtres » et « Ses lieux » ;
-puis un sommaire : sa vie, ses archives, sa famille, ses récits, et comment participer. Les textes longs se déplient avec « Lire la suite ».
-Pour les personnes les mieux documentées, « Sa vie » est une synthèse des documents, replacée dans son époque ; « Sa famille » s'ouvre au toucher.
+**Fiche d'une personne** : d'abord l'essentiel (qui, naissance, mariage, enfants, décès), le début de sa vie, une anecdote, « Ses ancêtres » et « Ses lieux » ;
+puis des parties repliées, qui disent ce qu'elles contiennent : archives et faits, sa famille, autres anecdotes, personnalités, images, en savoir plus. À la fin, comment participer.
+Pour les personnes les mieux documentées, « Sa vie » est une synthèse des documents, replacée dans son époque ; le premier paragraphe est visible, « Lire la suite » donne le reste.
 
-**Questions à poser en famille** (« Plus » sur téléphone, page Récits ou Portraits, ou directement `#v=questions`) : une trentaine de
+**Questions à poser en famille** (« Plus » sur téléphone, page Anecdotes ou Portraits, ou directement `#v=questions`) : une trentaine de
 questions auxquelles aucune archive ne répond, avec ce que l'on sait déjà. « Raconter » ouvre le formulaire de souvenir de la
 personne (écrire, parler, photographier un papier) ; « Imprimer la feuille » donne une version papier avec des lignes pour écrire.
 
 **Recherche** (en haut de chaque page) : un nom, un lieu, un métier ou n'importe quel mot (« incendie », « notaire »,
-« Légion d'honneur »). Les réponses sont en trois groupes : les personnes, les récits, et les passages des fiches ; toucher un
+« Légion d'honneur »). Les réponses sont en trois groupes : les personnes, les anecdotes, et les passages des fiches ; toucher un
 passage ouvre la fiche au bon endroit.
 - **Roue** : Carole et Olivier au centre, tous leurs ancêtres autour, sur une image fixe qui se lit comme une carte : on **zoome**
   (molette, deux doigts, double toucher ou boutons + et −) et on la **déplace** en la faisant glisser ; rien n'y change de place.
@@ -40,13 +40,13 @@ passage ouvre la fiche au bon endroit.
 - **Portraits** : tous les visages connus, par génération, puis les ancêtres proches dont il manque une photo.
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
 - **Constellation** : les 165 personnes les plus proches en 3D.
-- **Métiers** : parmi ceux qui travaillaient, la part de chaque secteur (terre, textile, commerce…), son évolution d'un siècle à l'autre, branche par branche, la place des femmes, la transmission de père en fils et les charges (échevin, bailli…). Filtres : côté Carole ou Olivier, hommes ou femmes, ancêtres directs. Classement dans `lib/metiers.js`.
-- **Récits** : les notices d'historien, avec leur fiabilité et des images (portraits des personnages, document ancien ou lieu ; toucher un document l'ouvre en grand) ; sur
-  grand écran, un premier récit tiré au hasard est ouvert ; « Récit précédent » et « Récit suivant » suivent l'ordre du temps,
-  « Lire un récit au hasard » est à part. En haut, **« Ce jour-là »** : naissances et décès à la date du jour.
+- **Métiers** (dans l'Arbre) : parmi ceux qui travaillaient, la part de chaque secteur (terre, textile, commerce…), son évolution d'un siècle à l'autre, branche par branche, la place des femmes, la transmission de père en fils et les charges (échevin, bailli…). Filtres : côté Carole ou Olivier, hommes ou femmes, ancêtres directs. Classement dans `lib/metiers.js`.
+- **Anecdotes** : les notices d'historien, avec leur fiabilité et des images (portraits des personnages, document ancien ou lieu ; toucher un document l'ouvre en grand) ; sur
+  grand écran, une première anecdote tirée au hasard est ouverte ; « Anecdote précédente » et « Anecdote suivante » suivent l'ordre du temps,
+  « au hasard » est à part. En haut, **« Ce jour-là »** : naissances et décès à la date du jour.
 - **Imprimer** : la roue de Carole et Olivier ou celle d'une personne, sur une page A4 ou A3, à imprimer, à enregistrer en PDF
   ou en image (bouton à côté de la roue, dans « Réglages » sur téléphone, et sur chaque fiche).
-- **« i » doré** : un récit parle de cette personne ; un clic l'ouvre, un bouton ramène à elle.
+- **« i » doré** : une anecdote parle de cette personne ; un clic l'ouvre, un bouton ramène à elle.
 - **Étoile jaune** (cartes et fiches, pas la roue) : une personnalité connue est liée à cette personne, par la famille, un mariage ou
   une rencontre ; « Voir toutes les personnalités » donne la liste, avec une image quand elle existe (portrait,
   buste, armoiries, œuvre) : la toucher l'agrandit.
@@ -135,4 +135,4 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, « Les deux / Carole / Olivier » choisit le départ), Portraits, Lignées, Constellation.
 
 **Retour et liens** : le bouton « retour » du téléphone ferme la fiche, le menu ou l'image, puis revient à l'écran d'avant. L'adresse de la page peut être
-envoyée à quelqu'un : elle ouvre la même personne ou le même récit, même après la page du code.
+envoyée à quelqu'un : elle ouvre la même personne ou la même anecdote, même après la page du code.

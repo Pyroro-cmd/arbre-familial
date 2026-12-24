@@ -1,18 +1,20 @@
 'use client';
 import Icone from './Icone';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
 import { BRANCHES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
 import { LigneRecit } from './InfoRecit';
-import { BlocPerso, LignePerso } from './Personnalites';
+import { BlocPerso } from './Personnalites';
+import Volet from './Volet';
 import { persoBy } from '@/lib/personnalites';
 import Souvenirs from './Souvenirs';
 import Modale from './Modale';
 import { useGlisser } from '@/lib/glisser';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL, portraitDe } from '@/lib/photos';
 import Rond from './Rond';
+import Croix from './Croix';
 import { shortName, metierEcrit } from '@/lib/names';
 import { cleDe, deQui } from '@/lib/roue';
 
@@ -108,7 +110,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
   return (
     <Modale titre="Image" className="visionneuse" dehors onClose={onClose}>
       <figure className="modal-card">
-        <button className="close" onClick={onClose} aria-label="Fermer l'image"><Icone n="fermer" /></button>
+        <Croix onClick={onClose} quoi="l'image" />
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
           <div>{im.k === 'document' ? textOf(im) : <><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}</>}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
@@ -208,11 +210,13 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [deplie, setDeplie] = useState(null); // la personne dont toutes les archives sont montrées
   const [admin, setAdmin] = useState(false); // liens « Retirer » sous chaque élément
   const [vue, setVue] = useState(null);
-  const [famille, setFamille] = useState(false); // « Sa famille » est repliée à l'ouverture de chaque fiche (Nils, 24 décembre 2026)
+  const [ouverts, setOuverts] = useState({}); // toutes les parties sont repliées à l'ouverture de chaque fiche (Nils, puis Roman, 25 décembre 2026)
+  const [vieOuverte, setVieOuverte] = useState(false);
   const synthese = useSynthese(id);
   const apercuDe = useApercus(id);
   useEffect(() => {
-    setFamille(false);
+    setOuverts({});
+    setVieOuverte(false);
     setForm(false);
     setPhotoForm(false);
     setPhotoSent(false);
@@ -229,13 +233,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const boite = useGlisser({ versBas: onBas, actif: tel }); // téléphone : tirer le haut de la fiche vers le bas la referme
   useEffect(() => {
     if (!cible || cible.pos == null) return undefined;
+    if (['savoir', 'note'].includes(cible.pos)) setVieOuverte(true); else setOuverts({ [cible.pos === 'distinctions' ? 'f-distinctions' : 'f-archives']: true });
     let el = null;
     const t = setTimeout(() => {
       el = boite.current && (boite.current.querySelector(`[data-pos="${cible.pos}"]`) || (['savoir', 'note'].includes(cible.pos) && boite.current.querySelector('#f-vie')));
       if (!el) return;
       el.scrollIntoView({ block: 'center' });
       el.classList.add('trouve');
-    }, 60);
+    }, 90);
     const f = setTimeout(() => el && el.classList.remove('trouve'), 4000);
     return () => { clearTimeout(t); clearTimeout(f); if (el) el.classList.remove('trouve'); };
   }, [cible]);
@@ -275,23 +280,25 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   // du côté de quel grand-parent : utile seulement pour les ancêtres plus lointains
   const cle = cleDe(P, id), cote = br && br !== BRANCHES.c && br !== BRANCHES.o && !(cle && cle.length <= 3) ? br.qui.replace(/,.*/, '') : '';
   const petite = id === 'gerard' || id === 'bernadette';
-  const vie = !!(synthese || p.an || p.note || p.unc || villes.length || portraits.length);
+  const court = shortName(P, id);
+  // l'histoire : la synthèse, sinon « À savoir » puis la note. Un paragraphe au départ, le reste au toucher.
+  const histoire = synthese || (synthese === null ? [p.an, !petite && p.note].filter(Boolean) : []);
+  const suite = histoire.length > 1 || (histoire.length === 1 && (histoire[0].length > 330 || !!p.unc || !!synthese));
+  // ouvrir une partie et y aller
   const aller = (k) => {
-    if (k === 'f-famille') setFamille(true);
+    setOuverts((o) => ({ ...o, [k]: true }));
     setTimeout(() => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 0);
   };
-  const sommaire = [
-    (vie || archives.length > 0) && [vie ? 'f-vie' : 'f-archives', 'Sa vie'],
-    (p.spl.length + p.par.length + p.ch.length + p.sib.length > 0) && ['f-famille', 'Famille'],
-    notices.length > 1 && ['ses-recits', 'Récits'],
-    persoBy[id] && ['f-perso', 'Personnalités'],
-    ['f-participer', 'Participer'],
-  ].filter(Boolean);
+  const volet = (k) => ({ id: k, ouvert: ouverts[k], onBascule: (v) => setOuverts((o) => (!!o[k] === v ? o : { ...o, [k]: v })) });
+  const combien = (n, un, des) => (n ? `${n} ${n > 1 ? des : un}` : '');
+  const annees = archives.map((x) => +x.d.slice(0, 4)).filter(Boolean);
+  const resumeArchives = combien(archives.length + documents.length, 'élément', 'éléments') + (annees.length > 1 && annees[0] !== annees[annees.length - 1] ? `, de ${annees[0]} à ${annees[annees.length - 1]}` : annees.length ? `, ${annees[0]}` : '');
+  const resumeFamille = [combien(p.par.length, 'parent', 'parents'), combien(p.ch.length, 'enfant', 'enfants'), combien(p.sib.length, 'frère ou sœur', 'frères et sœurs')].filter(Boolean).join(', ') || (p.spl.length ? shortName(P, p.spl[0].id) : 'Aucun proche connu');
 
   return (
     <aside className="fiche" ref={boite} aria-label={`Fiche de ${p.n}`}>
       {tel && <button className="poignee" onClick={onBas} aria-label="Réduire la fiche"><i /></button>}
-      <button className="close" onClick={onClose} aria-label="Fermer la fiche"><Icone n="fermer" /></button>
+      <Croix onClick={onClose} quoi="la fiche" />
       <div className="fiche-head" style={br ? { '--b': br.c } : undefined}>
         {profil ? (
           <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setVue(profil)}
@@ -304,120 +311,136 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </button>
         )}
         <div>
-          <h2>{p.n}</h2>
-          {years(p) && <p className="dates">{years(p, true)}</p>}
-          {p.job && <p className="metier-mandat" title="Métier et mandats, dans l'ordre du temps">({metierEcrit(p.job)})</p>}
-          {rel && rel.text && <p className="rel">{rel.text}{cote && <small>du côté {deQui(cote)}</small>}</p>}
+          <h2>{court}</h2>
+          {rel && rel.text && <p className="rel">{rel.text}</p>}
+          {(years(p) || p.job) && <p className="dates">{[years(p, true), metierEcrit(p.job)].filter(Boolean).join(', ')}</p>}
         </div>
       </div>
-      {/* L'essentiel d'abord (Roman, 24 décembre 2026) : sa vie en trois lignes, puis ce qu'il y a à lire et à voir. Règle : DESIGN.md, « Fiche ». */}
+      {/* Peu de choses à la fois (Roman, 25 décembre 2026) : quatre repères, une histoire courte, une anecdote ; tout le reste est là, dans des
+          parties repliées qui disent ce qu'elles contiennent. Règle : DESIGN.md, « Fiche ». */}
       <dl className="facts">
-        <Row label="Naissance">{p.b && <>{capital(enClair(p.b))}{ctx && (ctx.head || ctx.flandre) && <small>{epoque(ctx, !br || br.cote === 'c')}</small>}</>}</Row>
-        <Row label="Mariage">{p.sp || (p.spl.length > 0 && p.spl.map((x, i) => <span key={x.id}>{i > 0 && ', '}{P[x.id] ? <button className="linkbtn" onClick={() => onOpen(x.id)}>{shortName(P, x.id)}</button> : x.n}</span>))}</Row>
-        <Row label="Enfants">{p.ch.length > 0 && <button className="linkbtn" onClick={() => aller('f-famille')}>{p.ch.length > 1 ? `${p.ch.length} enfants connus` : p.ch[0].n && P[p.ch[0].id] ? shortName(P, p.ch[0].id) : 'Un enfant connu'}</button>}</Row>
-        <Row label="Décès">{capital(enClair(p.d))}</Row>
+        <Row label={p.sx === 'F' ? 'Née' : 'Né'}>{capital(enClair(p.b))}</Row>
+        <Row label={p.sx === 'F' ? 'Morte' : 'Mort'}>{capital(enClair(p.d))}</Row>
+        <Row label={p.sx === 'F' ? 'Mariée' : 'Marié'}>{p.sp || (p.spl.length > 0 && p.spl.map((x, i) => <span key={x.id}>{i > 0 && ', '}{P[x.id] ? <button className="linkbtn" onClick={() => onOpen(x.id)}>{shortName(P, x.id)}</button> : x.n}</span>))}</Row>
+        <Row label="Enfants">{p.ch.length > 0 && <button className="linkbtn" onClick={() => aller('f-famille')}>{p.ch.length > 1 ? `${p.ch.length} connus` : p.ch[0].n && P[p.ch[0].id] ? shortName(P, p.ch[0].id) : 'un connu'}</button>}</Row>
       </dl>
-      <LigneRecit model={model} id={id} onRecit={onNotice} onAutres={() => aller('ses-recits')} />
-      <LignePerso model={model} id={id} onVoir={() => aller('f-perso')} />
+
+      <section id="f-vie" className="sa-vie">
+        {/* Une seule histoire (Nils, 24 décembre 2026) : la synthèse quand il y en a une, sinon « À savoir » et la note. Les deux restent dans la base. */}
+        {histoire.length > 0 && <h3>{synthese ? 'Sa vie' : 'À savoir'}</h3>}
+        {(vieOuverte ? histoire : histoire.slice(0, 1)).map((t, i) => <p key={i} data-pos={synthese ? undefined : t === p.an ? 'savoir' : 'note'} className={!vieOuverte && t.length > 330 ? 'vie-courte' : undefined}>{t}</p>)}
+        {vieOuverte && p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
+        {vieOuverte && synthese && <p className="arc-aide">Texte écrit par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>}
+        {suite && <button className="linkbtn vie-suite" aria-expanded={vieOuverte} onClick={() => setVieOuverte(!vieOuverte)}>{vieOuverte ? 'Réduire' : 'Lire la suite'}</button>}
+        {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman), même avec une synthèse */}
+        {petite && p.note && <p data-pos="note" className="note petite">{p.note}</p>}
+        {histoire.length === 0 && p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
+      </section>
+      <LigneRecit model={model} id={id} onRecit={onNotice} />
       {(onWheel || hasPlaces) && (
         <div className="fiche-voir">
           {onWheel && <button onClick={onWheel}><Icone n="arbre" t={20} /> Ses ancêtres</button>}
           {hasPlaces && <button onClick={() => onMap(id)}><Icone n="carte" t={20} /> Ses lieux</button>}
         </div>
       )}
-      {others > 1 && onOther && (
-        <p className="arc-aide">Plusieurs branches descendent {p.sx === 'F' ? "d'elle" : 'de lui'} : {p.sx === 'F' ? 'elle' : 'il'} est à {others} endroits de la roue. <button className="linkbtn" onClick={onOther}>{others === 2 ? "Voir l'autre" : 'Voir le suivant'}</button></p>
-      )}
-      {!inWheel && <p className="arc-aide">{p.sx === 'F' ? 'Elle' : 'Il'} n'est pas sur la roue, qui montre seulement les ancêtres et leurs frères et sœurs.</p>}
 
-      {sommaire.length > 2 && (
-        <nav className="fiche-sommaire" aria-label="Dans cette fiche">
-          {sommaire.map(([k, t]) => <button key={k} onClick={() => aller(k)}>{t}</button>)}
-        </nav>
-      )}
-
-      <section id="f-vie" className="sa-vie">
-        {vie && <h3>Sa vie</h3>}
-        {/* Une seule histoire (Nils, 24 décembre 2026) : la synthèse quand il y en a une, sinon « À savoir » et la note. Les deux restent dans la base. */}
-        {synthese && <div className="synthese">{synthese.map((t, i) => <p key={i}>{t}</p>)}</div>}
-        {synthese === null && p.an && (
-          <div className="asavoir" data-pos="savoir">
-            <strong>À savoir</strong>
-            <p>{p.an}</p>
-          </div>
+      <div className="volets">
+        {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
+        {(archives.length > 0 || documents.length > 0) && (
+          <Volet {...volet('f-archives')} icone="archives" titre="Archives et faits" resume={resumeArchives}>
+            <ol className="fil-temps">
+              {(plie ? archives.slice(0, DEBUT) : archives).map(({ a, pos, d }, i, l) => {
+                const an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
+                return (
+                  <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} image={imageDe[pos]} onApercu={setVue}>
+                    {admin && (a.img || a.conf != null) && <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />}
+                  </Fait>
+                );
+              })}
+            </ol>
+            {rangee(documents, 'Images de ses archives', (im) => im.t)}
+            {plie && <button className="perso-toutes" onClick={() => setDeplie(id)}>Voir les {archives.length - DEBUT} éléments suivants</button>}
+            {p.arc.some((a) => a.conf != null) && (
+              <p className="arc-aide">L'étiquette dit si le document parle bien de cette personne : <Confiance conf={90} /> <Confiance conf={60} /> ou <Confiance conf={20} />.</p>
+            )}
+            {!admin ? <button className="linkbtn retirer" onClick={() => setAdmin(true)}>Un élément ne concerne pas cette personne ?</button> : (
+              <p className="arc-aide">
+                <button className="linkbtn" onClick={() => setForm(true)}>Signalez-le ici</button>, nous le corrigerons. Avec le code de l'administrateur, un lien
+                permet aussi de retirer chaque élément.
+              </p>
+            )}
+          </Volet>
         )}
-        {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman), même avec une synthèse */}
-        {p.note && (petite || synthese === null) && <p data-pos="note" className={'note' + (petite ? ' petite' : '')}>{p.note}</p>}
-        {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
-        {synthese && <p className="arc-aide">Texte écrit par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>}
-        {rangee(villes, 'Ses villes et villages', labelOf)}
-        {profil && (
-          <p className="origine">Photo du haut : {profil.u ? <a href={profil.u} target="_blank" rel="noreferrer">{profil.s || 'voir la source'}</a> : profil.s || 'album de la famille'}{profil.l ? ` (${profil.l})` : ''}</p>
-        )}
-        {portraits.length > 0 && <><p className="origine">{portraits.length > 1 ? 'Ses autres portraits' : 'Un autre portrait'}</p>{rangee(portraits, `Portrait de ${p.n}`, () => null)}</>}
-      </section>
-
-      {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
-      {(archives.length > 0 || documents.length > 0) && (
-        <section className="archives" id="f-archives">
-          <h3>Archives et faits</h3>
-          <ol className="fil-temps">
-            {(plie ? archives.slice(0, DEBUT) : archives).map(({ a, pos, d }, i, l) => {
-              const an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
-              return (
-                <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} image={imageDe[pos]} onApercu={setVue}>
-                  {admin && (a.img || a.conf != null) && <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />}
-                </Fait>
-              );
-            })}
-          </ol>
-          {rangee(documents, 'Images de ses archives', (im) => im.t)}
-          {plie && <button className="perso-toutes" onClick={() => setDeplie(id)}>Voir les {archives.length - DEBUT} éléments suivants</button>}
-          {p.arc.some((a) => a.conf != null) && (
-            <p className="arc-aide">L'étiquette dit si le document parle bien de cette personne : <Confiance conf={90} /> <Confiance conf={60} /> ou <Confiance conf={20} />.</p>
+        <Volet {...volet('f-famille')} icone="famille" titre="Sa famille" resume={resumeFamille}>
+          {avecFil && rel && rel.text && id !== 'carole' && id !== 'olivier' && (
+            <>
+              <h4>Son lien avec {(rel.root || '') === 'olivier' ? 'Olivier' : 'Carole'}</h4>
+              <Fil model={model} id={id} onOpen={onOpen} />
+            </>
           )}
-          {!admin ? <button className="linkbtn retirer" onClick={() => setAdmin(true)}>Un élément ne concerne pas cette personne ?</button> : (
-            <p className="arc-aide">
-              <button className="linkbtn" onClick={() => setForm(true)}>Signalez-le ici</button>, nous le corrigerons. Avec le code de l'administrateur, un lien
-              permet aussi de retirer chaque élément.
-            </p>
+          <Proches titre={p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Son mari' : 'Sa femme'} list={p.spl} P={P} onOpen={onOpen} />
+          <Proches titre="Ses parents" list={p.par} P={P} onOpen={onOpen} />
+          <Proches titre="Ses enfants" list={p.ch} P={P} onOpen={onOpen} />
+          <Proches titre="Ses frères et sœurs" list={p.sib} P={P} onOpen={onOpen} />
+          {others > 1 && onOther && (
+            <p className="arc-aide">Plusieurs branches descendent {p.sx === 'F' ? "d'elle" : 'de lui'} : {p.sx === 'F' ? 'elle' : 'il'} est à {others} endroits de la roue. <button className="linkbtn" onClick={onOther}>{others === 2 ? "Voir l'autre" : 'Voir le suivant'}</button></p>
           )}
-        </section>
-      )}
-
-      {p.spl.length + p.par.length + p.ch.length + p.sib.length > 0 && <section id="f-famille" className="sa-famille">
-        <details className="volet" open={famille} onToggle={(e) => setFamille(e.currentTarget.open)}>
-        <summary><h3>Sa famille</h3><Icone n="droite" t={20} /></summary>
-        {avecFil && rel && rel.text && id !== 'carole' && id !== 'olivier' && (
-          <>
-            <h4>Son lien avec {(rel.root || '') === 'olivier' ? 'Olivier' : 'Carole'}</h4>
-            <Fil model={model} id={id} onOpen={onOpen} />
-          </>
+          {!inWheel && <p className="arc-aide">{p.sx === 'F' ? 'Elle' : 'Il'} n'est pas sur la roue, qui montre seulement les ancêtres et leurs frères et sœurs.</p>}
+        </Volet>
+        {notices.length > 1 && (
+          <Volet {...volet('ses-recits')} icone="recits" titre="Autres anecdotes" resume={notices.length > 2 ? `${notices.length - 1} où l'on parle ${p.sx === 'F' ? "d'elle" : 'de lui'}` : notices[1][1].t}>
+            <ul className="links">
+              {notices.slice(1).map(([i, n]) => <li key={i}><button className="linkbtn" onClick={() => onNotice(i)}>{n.t}</button></li>)}
+            </ul>
+          </Volet>
         )}
-        <Proches titre={p.spl.length > 1 ? 'Conjoints' : p.sx === 'F' ? 'Son mari' : 'Sa femme'} list={p.spl} P={P} onOpen={onOpen} />
-        <Proches titre="Ses parents" list={p.par} P={P} onOpen={onOpen} />
-        <Proches titre="Ses enfants" list={p.ch} P={P} onOpen={onOpen} />
-        <Proches titre="Ses frères et sœurs" list={p.sib} P={P} onOpen={onOpen} />
-        </details>
-      </section>}
-
-      {notices.length > 1 && (
-        <section id="ses-recits">
-          <h3>Récits où l'on parle {p.sx === 'F' ? "d'elle" : 'de lui'}</h3>
+        {persoBy[id] && (
+          <Volet {...volet('f-perso')} icone="etoile" titre={persoBy[id].length > 1 ? 'Personnalités liées' : 'Personnalité liée'} resume={persoBy[id][0].p.nom + (persoBy[id].length > 1 ? ` et ${persoBy[id].length - 1} autre${persoBy[id].length > 2 ? 's' : ''}` : '')}>
+            <BlocPerso model={model} id={id} onOpen={onOpen} onRecit={onNotice} />
+          </Volet>
+        )}
+        {(villes.length > 0 || portraits.length > 0 || profil) && (
+          <Volet {...volet('f-images')} icone="photo" titre="Images" resume={[portraits.length + (profil ? 1 : 0) > 0 && (portraits.length + (profil ? 1 : 0) > 1 ? `${portraits.length + (profil ? 1 : 0)} portraits` : 'son portrait'), ...villes.map(labelOf)].filter(Boolean).slice(0, 4).join(', ')}>
+            {profil && (
+              <p className="origine">Photo du haut : {profil.u ? <a href={profil.u} target="_blank" rel="noreferrer">{profil.s || 'voir la source'}</a> : profil.s || 'album de la famille'}{profil.l ? ` (${profil.l})` : ''}</p>
+            )}
+            {portraits.length > 0 && <><h4>{portraits.length > 1 ? 'Ses autres portraits' : 'Un autre portrait'}</h4>{rangee(portraits, `Portrait de ${p.n}`, () => null)}</>}
+            {villes.length > 0 && <><h4>Ses villes et villages</h4>{rangee(villes, 'Ses villes et villages', labelOf)}</>}
+          </Volet>
+        )}
+        {p.dec && p.dec.length > 0 && (
+          <Volet {...volet('f-distinctions')} data-pos="distinctions" icone="etoile" titre="Distinctions" resume={p.dec.length > 1 ? `${p.dec.length} distinctions` : p.dec[0][0]}>
+            <ul className="links">{p.dec.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
+          </Volet>
+        )}
+        <Volet {...volet('f-plus')} icone="loupe" titre="En savoir plus" resume="Nom complet, époque, sources, signalements">
+          <dl className="details">
+            <Row label="Nom complet">{p.n}</Row>
+            <Row label="À sa naissance">{p.b && ctx && (ctx.head || ctx.flandre) && capital(epoque(ctx, !br || br.cote === 'c'))}</Row>
+            <Row label="Branche">{cote && `Du côté ${deQui(cote)}`}</Row>
+          </dl>
+          {p.src && p.src.length > 0 && (
+            <>
+              <h4>D'où viennent ces informations</h4>
+              <ul className="links">{p.src.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
+            </>
+          )}
+          <h4>Pour chercher plus loin</h4>
           <ul className="links">
-            {notices.map(([i, n]) => (
-              <li key={i}><button className="linkbtn" onClick={() => onNotice(i)}>{n.t}</button></li>
-            ))}
+            {archiveLinks(p).map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
           </ul>
-        </section>
-      )}
-      <BlocPerso model={model} id={id} onOpen={onOpen} onRecit={onNotice} />
-      {p.dec && p.dec.length > 0 && (
-        <section data-pos="distinctions">
-          <h3>Distinctions</h3>
-          <ul className="links">{p.dec.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
-        </section>
-      )}
+          {corr.length > 0 && (
+            <>
+              <h4>Signalements</h4>
+              <ul className="corr">
+                {corr.map((c) => (
+                  <li key={c.id}><p>{c.message}</p><small>{c.author || 'Anonyme'}, {new Date(c.created_at).toLocaleDateString('fr-FR')}</small></li>
+                ))}
+              </ul>
+            </>
+          )}
+        </Volet>
+      </div>
 
       <div id="f-participer" className="participer">
         <Souvenirs id={id} p={p} demande={raconte} />
@@ -429,29 +452,6 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </div>
         {photoSent && <p className="sent">Merci. La photo s'affichera dès qu'elle aura été validée.</p>}
       </div>
-
-      {p.src && p.src.length > 0 && (
-        <details className="plus">
-          <summary>D'où viennent ces informations ({p.src.length} source{p.src.length > 1 ? 's' : ''})</summary>
-          <ul className="links">{p.src.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
-        </details>
-      )}
-      <details className="plus">
-        <summary>Pour chercher plus loin</summary>
-        <ul className="links">
-          {archiveLinks(p).map(([t, u]) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{t}</a></li>)}
-        </ul>
-      </details>
-      {corr.length > 0 && (
-        <section>
-          <h3>Signalements</h3>
-          <ul className="corr">
-            {corr.map((c) => (
-              <li key={c.id}><p>{c.message}</p><small>{c.author || 'Anonyme'}, {new Date(c.created_at).toLocaleDateString('fr-FR')}</small></li>
-            ))}
-          </ul>
-        </section>
-      )}
       {vue && (
         <Visionneuse im={vue.pos != null ? { ...vue, pos: rang(vue.pos) } : vue} id={id} onClose={() => setVue(null)}
           onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} />
@@ -487,6 +487,7 @@ function CorrectionForm({ id, name, onDone }) {
   return (
     <Modale titre="Signaler une erreur" onClose={() => onDone(null)}>
       <form onSubmit={send} className="modal-card">
+        <Croix onClick={() => onDone(null)} />
         <h3>Corriger la fiche de {name}</h3>
         <label>Type
           <select value={kind} onChange={(e) => setKind(e.target.value)}>
@@ -507,7 +508,6 @@ function CorrectionForm({ id, name, onDone }) {
         </label>
         {state && <p className="state">{state}</p>}
         <div className="modal-actions">
-          <button type="button" onClick={() => onDone(null)}>Annuler</button>
           <button type="submit" className="primary">Envoyer</button>
         </div>
       </form>
@@ -566,6 +566,7 @@ function PhotoForm({ id, name, onDone }) {
   return (
     <Modale titre="Envoyer une photo" onClose={() => onDone(false)}>
       <form onSubmit={send} className="modal-card">
+        <Croix onClick={() => onDone(false)} />
         <h3>Une photo de {name}</h3>
         <p className="state">Une photo, un portrait peint ou un dessin. Il s'affichera sur la fiche une fois validé par Roman. Plusieurs images ? <a href={`/photos?p=${id}`}>Envoyez-les ensemble</a>.</p>
         <label>Image (JPG, PNG, WEBP, 8 Mo au plus)
@@ -580,7 +581,6 @@ function PhotoForm({ id, name, onDone }) {
         </label>
         {state && <p className="state">{state}</p>}
         <div className="modal-actions">
-          <button type="button" onClick={() => onDone(false)}>Annuler</button>
           <button type="submit" className="primary">Envoyer la photo</button>
         </div>
       </form>

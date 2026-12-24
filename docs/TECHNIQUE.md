@@ -26,7 +26,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
 - `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
   Synthèses, dans « Sa vie » : `public/data/syntheses.json` (`{ id: [paragraphe, …] }`, 143 personnes le 24 décembre 2026), lu une fois à la première fiche ouverte ; pas dans la base Supabase. Avec une synthèse, `an` (« À savoir ») et `note` ne s'affichent pas, mais restent dans la base (sauf la petite phrase de Gérard et Bernadette) ; `unc` (« Incertain ») s'affiche toujours. Sans synthèse, ou fichier illisible : `an` et `note` comme avant.
-  « Sa famille » est un `<details className="volet">` ; le bouton « Famille » du sommaire et la ligne « Enfants » l'ouvrent (`aller('f-famille')`).
+  Les parties repliées sont des `Volet` (voir « Fiche repliée, croix et panneaux », à la fin).
 - Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
   `app/api/photo-url/route.js` (import depuis une adresse web).
 - `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes). Réponse allégée par `lib/transport.js`
@@ -92,8 +92,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 - Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
   navigateur et par an) avant d'ouvrir le site.
-- Onglets (depuis le 23 décembre 2026) : Arbre (Roue, Branches, Portraits, Lignées, Constellation), Carte, Métiers,
-  Récits. Envoi et validation des photos sur `/photos` et `/photos/valider`.
+- Onglets (depuis le 25 décembre 2026) : Arbre (Roue, Branches, Portraits, Métiers, Lignées, Constellation), Carte,
+  Anecdotes (`#v=recits`). Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
   (texte le long du rayon, ou le long de l'arc pour les cases larges près du centre), donc elle
@@ -298,9 +298,9 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   rien si une image ne se charge pas. Fiche : liens « Retirer » cachés tant qu'on n'a pas touché « Un élément ne concerne pas
   cette personne ? ».
 
-## Quatre onglets, portraits, « Ce jour-là », récits illustrés, impression, souvenirs (23 décembre 2026, Roman)
+## Onglets (trois depuis le 25 décembre 2026, Métiers est dans l'Arbre), portraits, « Ce jour-là », récits illustrés, impression, souvenirs (23 décembre 2026, Roman)
 
-- `App.js` : `VIEWS` = les quatre onglets ; `SOUS` = la barre de l'onglet Arbre ; `DANS_ARBRE` = vues qui en font partie
+- `App.js` : `VIEWS` = les trois onglets ; `SOUS` = la barre de l'onglet Arbre ; `DANS_ARBRE` = vues qui en font partie
   (`roue`, `portraits`, `lignees`, `ciel`) ; les anciens liens `#v=lignees` et `#v=ciel` marchent. Roue ou Branches = `shape`. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
 - `components/Portraits.js` : visages par génération (`niveau` : générations au-dessus de Carole ou d'Olivier), puis les ancêtres
   proches sans photo.
@@ -433,14 +433,24 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Fiche, métiers, récits : l'ordre des informations (24 décembre 2026, Roman)
 
 - `Fiche.js` : `Fait` = un élément d'archive (`LONG` = 260 caractères avant « Lire la suite », `DEBUT` = 8 éléments montrés d'une longue liste ; la recherche ouvre toujours l'élément trouvé).
-  `Proches` = les proches avec leur photo et leur nom d'usage. `sommaire` = les parties présentes ; `aller(id)` y mène. La photo du haut n'est pas répétée dans les images.
-- `Metiers.js` : `Volet` = une question et sa réponse, calculée d'après le choix fait en haut ; `PHRASE` = la phrase du haut selon le premier secteur.
+  `Proches` = les proches avec leur photo et leur nom d'usage. `aller(id)` ouvre une partie et y mène (le sommaire a été retiré le 25 décembre). La photo du haut n'est pas répétée dans les images.
+- `Metiers.js` : un `Volet` (`components/Volet.js`) = une question et sa réponse, calculée d'après le choix fait en haut ; `PHRASE` = la phrase du haut selon le premier secteur.
 - `Recits.js` : `une` = « Pour commencer » (téléphone) : récits marquants avec une image, du plus récent au plus ancien, jamais deux fois la même image.
 - `metierEcrit` (`lib/names.js`) : le métier dans une phrase, sans majuscules au milieu.
+
+## Fiche repliée, croix et panneaux (25 décembre 2026, Roman)
+
+- `components/Volet.js` : une partie repliée (`icone`, `titre`, `resume` = ce qu'elle contient, `ouvert`, `onBascule`), la même pour la fiche et les métiers. Dans `Fiche.js`, `ouverts` = les parties ouvertes, remises à zéro
+  à chaque personne ; `volet(id)` donne les réglages d'une partie ; `cible` (recherche) ouvre celle qui contient le passage : « À savoir » et note dans sa vie, distinctions, sinon archives.
+- `histoire` (`Fiche.js`) = les paragraphes de sa vie (synthèse, sinon « À savoir » et note) ; un seul montré au départ (`vieOuverte`), coupé à six lignes (`.vie-courte`) s'il est long.
+- `components/Croix.js` : la croix de tout le site (`.close`). `components/Tirable.js` : petit panneau avec poignée et croix (réglages, couleurs).
+- `useGlisser` (`lib/glisser.js`) : `reste` = la hauteur qui doit rester visible quand on tire vers le bas (74 px pour la petite fiche). On ferme au-delà de 90 px, ou de la moitié du panneau s'il est petit.
+- `PetiteFiche.js` : `bas` = réduite à une ligne (`.carte.reduite`). `MapView.js` sur téléphone (`tel`) : panneau en bas, `reduit` = les trois choix seulement, `plus` = déplié ; le curseur du temps (`Temps`) est dans le panneau ;
+  `Bulle` = le lieu ou le trajet touché, à la place du panneau (`.a-pop`) ; `padOf` garde libre le bas de la carte.
 
 ### Tests à refaire après un changement d'écran ou de navigation
 
 Dans `scripts/tests/` (Python, Playwright, moteurs WebKit = Safari et Chromium ; envois simulés, rien n'est écrit dans la base) :
-`parcours.py` (245 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
+`parcours.py` (281 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
 `hasard.py` (touchers au hasard), `glisse.py` (pousser, tirer, balayer), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
 

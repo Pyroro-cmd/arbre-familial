@@ -10,7 +10,7 @@ import { shortName } from '@/lib/names';
 import { BRANCHES } from '@/lib/colors';
 
 const PEU = { personnes: 6, recits: 3, faits: 6 }; // réponses montrées d'abord dans chaque groupe, quand il y en a dans plusieurs
-const TITRE = { personnes: 'Personnes', recits: 'Récits', faits: 'Dans les fiches' };
+const TITRE = { personnes: 'Personnes', recits: 'Anecdotes', faits: 'Dans les fiches' };
 
 const Extrait = ({ x }) => <span className="r-sub">{x.map((y, i) => (y.m ? <mark key={i}>{y.t}</mark> : y.t))}</span>;
 
@@ -51,7 +51,7 @@ export default function Recherche({ model, phone, ouverte, setOuverte, champ, on
       <Icone n="loupe" />
       <input
         ref={champ} type="search" value={q} placeholder={phone ? 'Un nom, un lieu, un mot' : 'Chercher un nom, un lieu, un métier, un mot'}
-        aria-label={`Chercher parmi ${nPersonnes.toLocaleString('fr-FR')} personnes, les récits et les archives`}
+        aria-label={`Chercher parmi ${nPersonnes.toLocaleString('fr-FR')} personnes, les anecdotes et les archives`}
         onChange={(e) => { setQ(e.target.value); setVue(true); setIci(0); setTout([]); }}
         onFocus={(e) => { setVue(true); setIci(0); if (phone) setOuverte(true); if (q) e.target.select(); }}
         onBlur={() => setTimeout(() => { setVue(false); setOuverte(false); }, 150)}
@@ -87,7 +87,7 @@ export default function Recherche({ model, phone, ouverte, setOuverte, champ, on
               </ul>
               {g.n > g.l.length && !tout.includes(g.k) && groupes.length > 1 && (
                 <button className="r-plus" onMouseDown={(e) => e.preventDefault()} onClick={() => setTout([...tout, g.k])}>
-                  {g.k === 'recits' ? `Voir les ${g.n} récits` : g.k === 'personnes' ? `Voir plus de personnes (${g.n > 199 ? 'plus de 200' : g.n} en tout)` : `Voir plus de réponses (${g.n} en tout)`}
+                  {g.k === 'recits' ? `Voir les ${g.n} anecdotes` : g.k === 'personnes' ? `Voir plus de personnes (${g.n > 199 ? 'plus de 200' : g.n} en tout)` : `Voir plus de réponses (${g.n} en tout)`}
                 </button>
               )}
             </li>

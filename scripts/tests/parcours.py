@@ -48,7 +48,7 @@ async def tel_retour(s):
     await s.back(); s.ok('retour 2 : la roue seule',await s.n('.app')>0 and not await s.vis('.carte'),s.pg.url)
     await s.pg.touchscreen.tap(x,y); await s.w(1300); await s.t('.carte-actions .plein'); await ouvrir_famille(s); await s.pg.locator('.fiche .chip:not([disabled])').first.tap(); await s.w(900); b=await s.tx('.fiche h2'); await s.back(); s.ok('retour dans la fiche : la personne d\'avant',await s.vis('.fiche') and await s.tx('.fiche h2')!=b,(b,await s.tx('.fiche h2')))
     await ouvrir_famille(s); await s.pg.locator('.fiche .chip:not([disabled])').first.tap(); await s.w(700); await s.t('.fiche > .close',900); s.ok('croix : tout est fermé',not await s.vis('.fiche') and not await s.vis('.carte') and await s.h()=='',await s.h())
-    await s.t('.onglets button:has-text(\"Métiers\")',900); await s.back(); s.ok('après la croix, un onglet, puis retour : la roue',await s.vis('canvas.wheel') and not await s.vis('.carte') and not await s.vis('.fiche'),s.pg.url)
+    await s.t('.sous-tel button:text-is(\"Métiers\")',900); await s.back(); s.ok('après la croix, une autre page, puis retour : la roue',await s.vis('canvas.wheel') and not await s.vis('.carte') and not await s.vis('.fiche'),s.pg.url)
     # menu, recherche, image, formulaire : retour les ferme sans changer de page
     await s.t('.onglets button:has-text("Plus")'); await s.back(); s.ok('retour ferme le menu',not await s.vis('.menu nav') and await s.vis('canvas.wheel'))
     await s.t('.search input'); await s.pg.keyboard.type('moulin'); await s.w(600); await s.back(); s.ok('retour ferme la recherche',not await s.vis('.results') and await s.vis('canvas.wheel'))
@@ -56,30 +56,30 @@ async def tel_retour(s):
     if await s.vis('.carte'): await s.t('.carte-actions .plein')
     await s.t('.fiche .portrait',900); s.ok('grande image',await s.vis('.visionneuse')); await s.back(); s.ok('retour ferme l\'image, la fiche reste',not await s.vis('.visionneuse') and await s.vis('.fiche'))
     await s.pg.locator('.souvenir-plus').scroll_into_view_if_needed(); await s.t('.souvenir-plus'); await s.pg.locator('.souvenir-form textarea').fill('Il sifflait en marchant.'); await s.back(); s.ok('retour ferme le formulaire, la fiche reste',not await s.vis('.souvenir-form') and await s.vis('.fiche')); s.ok('le texte pas envoyé est gardé','Reprendre' in await s.tx('.souvenir-plus'),await s.tx('.souvenir-plus')); await s.t('.souvenir-plus'); s.ok('… et revient',await s.pg.locator('.souvenir-form textarea').input_value()=='Il sifflait en marchant.')
-    await s.t('.modal button:has-text("Annuler")'); await s.t('.fiche .portrait',700); await s.t('.visionneuse .close'); await s.t('.fiche > .close',900); s.ok('après des fenêtres fermées à la croix, tout est propre',not await s.vis('.fiche') and await s.vis('canvas.wheel'),await s.h())
+    await s.t('.modal .close'); await s.t('.fiche .portrait',700); await s.t('.visionneuse .close'); await s.t('.fiche > .close',900); s.ok('après des fenêtres fermées à la croix, tout est propre',not await s.vis('.fiche') and await s.vis('canvas.wheel'),await s.h())
 @parcours(True)
 async def tel_retour_recits(s):
     await s.go('/#v=recits'); s.ok('liste',await s.vis('.recits-list')); await s.t('.recits-list ol button >> nth=3',800); a=await s.tx('.recit h2'); s.ok('l\'adresse contient le récit','n=' in await s.h(),await s.h())
     await s.t('article .r-apres:not(.r-avant)',600); await s.t('.chips .chip',900); s.ok('fiche',await s.vis('.fiche')); await s.back(); s.ok('retour : le récit est là',await s.vis('.recit h2') and not await s.vis('.fiche')); await s.back(); s.ok('retour : la liste',await s.vis('.recits-list'),await s.h())
     await s.t('.recits-list ol button >> nth=3',800); await s.t('.recit > .close',700); s.ok('croix : la liste',await s.vis('.recits-list') and 'n=' not in await s.h(),await s.h()); await s.t('.onglets button:has-text(\"Carte\")',3500); await s.back(); s.ok('carte puis retour : la liste',await s.vis('.recits-list'),await s.h())
-    await s.t('.recits-list ol button >> nth=5',800); t=await s.tx('.recit h2'); await s.t('.onglets button:has-text(\"Métiers\")',900); await s.back(1200); s.ok('retour : le même récit',await s.tx('.recit h2')==t,(t,await s.tx('.recit h2')))
+    await s.t('.recits-list ol button >> nth=5',800); t=await s.tx('.recit h2'); await s.t('.onglets button:has-text(\"Arbre\")',900); await s.t('.sous-tel button:text-is(\"Métiers\")',900); await s.back(1200); await s.back(1200); s.ok('retour : le même récit',await s.tx('.recit h2')==t,(t,await s.tx('.recit h2')))
     await s.t('.onglets button:has-text("Carte")',2500); await s.back(1500); s.ok('encore une fois : le même récit',await s.tx('.recit h2')==t,await s.tx('.recit h2')); await s.back(1000); s.ok('puis la liste',await s.vis('.recits-list') and not await s.vis('.recit'),await s.h())
-    await s.t('.recits-list ol button >> nth=5',800); await s.t('.onglets button:has-text("Récits")',900); s.ok('l\'onglet Récits touché encore : la liste',await s.vis('.recits-list') and not await s.vis('.recit') and 'n=' not in await s.h(),await s.h()); await s.t('.recits-list ol button >> nth=5',800)
+    await s.t('.recits-list ol button >> nth=5',800); await s.t('.onglets button:has-text("Anecdotes")',900); s.ok('l\'onglet Récits touché encore : la liste',await s.vis('.recits-list') and not await s.vis('.recit') and 'n=' not in await s.h(),await s.h()); await s.t('.recits-list ol button >> nth=5',800)
     u=s.pg.url; await s.pg.goto('about:blank'); await s.pg.goto(u); await s.w(3000); s.ok('lien d\'un récit envoyé à quelqu\'un',await s.tx('.recit h2')==t,u)
 @parcours(True)
 async def tel_onglets(s):
     await s.go('/'); s.ok('première visite : une phrase explique la roue','au centre' in (await s.tx('.astuce') or ''),await s.tx('.astuce'))
-    for nom,vue in (('Carte','.map-view'),('Récits','.recits'),('Métiers','.metiers')):
+    for nom,vue in (('Anecdotes','.recits'),('Carte','.map-view')):
         await s.t(f'.onglets button:has-text("{nom}")',900); s.ok('un toucher : '+nom,await s.vis(vue)); s.ok('onglet allumé : '+nom,nom in (await s.tx('.onglets button.on') or ''),await s.tx('.onglets button.on'))
     await s.t('.onglets button:has-text("Plus")'); s.ok('« Plus » ouvert',await s.vis('.menu nav')); await s.photo('plus'); await s.t('.menu nav > button:has-text("Questions")',900); s.ok('Plus > Questions',await s.vis('.questions, .view-questions') and not await s.vis('.menu'))
-    await s.back(); s.ok('retour : page précédente (Métiers)',await s.vis('.metiers'),s.pg.url)
+    await s.back(); s.ok('retour : page précédente (Carte)',await s.vis('.map-view'),s.pg.url)
     await s.t('.onglets button:has-text("Arbre")',900); s.ok('Arbre',await s.vis('canvas.wheel'))
-    for nom,vue in (('Branches','.branches'),('Portraits','.portraits'),('Lignées','.lignees'),('Constellation','.ciel')):
+    for nom,vue in (('Branches','.branches'),('Portraits','.portraits'),('Métiers','.metiers'),('Lignées','.lignees'),('Constellation','.ciel')):
         await s.t(f'.sous-tel button:text-is("{nom}")',900); s.ok('un toucher : '+nom,await s.vis(vue)); s.ok('… et on voit où l\'on est',await s.vis('.sous-tel button.on') and await s.tx('.sous-tel button.on')==nom,await s.tx('.sous-tel button.on'))
     await s.t('.onglets button:has-text("Arbre")',900); s.ok('Arbre, déjà ouvert : revient à la roue',await s.vis('canvas.wheel'))
     await s.t('.onglets button:has-text("Plus")'); await s.pg.touchscreen.tap(200,150); await s.w(400); s.ok('toucher à côté ferme « Plus »',not await s.vis('.menu'))
     await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("couleurs")',900); s.ok('Plus > couleurs',await s.vis('.legend .legende'))
-    await s.t('.onglets button:has-text("Plus")'); await s.t('.onglets button:has-text("Récits")',900); s.ok('« Plus » ouvert, un autre onglet : la page',await s.vis('.recits-list') and not await s.vis('.menu'))
+    await s.t('.onglets button:has-text("Plus")'); await s.t('.onglets button:has-text("Anecdotes")',900); s.ok('« Plus » ouvert, un autre onglet : la page',await s.vis('.recits-list') and not await s.vis('.menu'))
     await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("Personnalités")',900); s.ok('Plus > personnalités',await s.n('dialog[open] li')>10); await s.back(); s.ok('retour : ferme la fenêtre',not await s.vis('dialog[open]') and await s.vis('.recits-list')); await s.t('.r-une button',900); s.ok('« Pour commencer » : un récit',await s.vis('.recit h2')); await s.back()
     await s.t('.logo-tel',900); s.ok('le logo ramène à la roue',await s.vis('canvas.wheel'))
 @parcours(True)
@@ -92,21 +92,25 @@ async def tel_proches(s):
 async def fiche_ordre(s):
     await s.go('/#p=wibaux_j',3000)
     if await s.vis('.carte'): s.ok('petite fiche : dates',"1854" in (await s.tx('.carte-dates') or ''),await s.tx('.carte-dates')); await s.t('.carte-actions .plein')
-    o=await s.pg.evaluate("""()=>{const y=(q)=>{const e=document.querySelector(q);return e?e.getBoundingClientRect().top:null};return ['.fiche-head','.facts','.ligne-recit','.ligne-perso','.fiche-voir','.fiche-sommaire','#f-vie','.archives','#f-famille','#ses-recits','.bloc-perso','.participer'].map(y)}"""); s.ok('l\'essentiel d\'abord, puis sa vie, ses archives, sa famille',None not in o and o==sorted(o),o)
-    for nom,q in (('Famille','#f-famille'),('Récits','#ses-recits'),('Personnalités','#f-perso'),('Participer','#f-participer'),('Sa vie','#f-vie')):
-        await s.t(f'.fiche-sommaire button:has-text("{nom}")',1200); v=await s.pg.evaluate("(q)=>{const e=document.querySelector(q).getBoundingClientRect(),f=document.querySelector('.fiche').getBoundingClientRect(),b=document.querySelector('.fiche-sommaire').getBoundingClientRect();return [Math.round(e.top-f.top),Math.round(f.height),Math.round(b.bottom-f.top)]}",q); s.ok('sommaire > '+nom,v[2]-4<=v[0]<v[1]-60,v)
+    o=await s.pg.evaluate("""()=>{const y=(q)=>{const e=document.querySelector(q);return e?e.getBoundingClientRect().top:null};return ['.fiche-head','.facts','#f-vie','.ligne-recit','.fiche-voir','#f-archives','#f-famille','#ses-recits','#f-perso','#f-images','#f-plus','#f-participer'].map(y)}"""); s.ok('l\'essentiel d\'abord, puis les parties repliées',None not in o and o==sorted(o),o)
+    s.ok('tout est replié à l\'ouverture',await s.n('.volet[open]')==0,await s.n('.volet[open]')); v=await s.pg.locator('.volet').all_inner_texts(); s.ok('chaque partie dit ce qu\'elle contient',len(v)>4 and all('\n' in x.strip() for x in v),v)
+    h=await s.pg.evaluate("(()=>{const f=document.querySelector('.fiche');return f.scrollHeight/f.clientHeight})()"); s.ok('la fiche repliée tient en trois écrans',h<3.2,round(h,2))
+    a=len(await s.tx('#f-vie')); await s.t('.vie-suite',400); s.ok('sa vie se déplie',len(await s.tx('#f-vie'))>a+200); await s.t('.vie-suite',400); s.ok('… et se replie',len(await s.tx('#f-vie'))==a)
+    for nom,q in (('Famille','#f-famille'),('Anecdotes','#ses-recits'),('Personnalités','#f-perso'),('Images','#f-images'),('En savoir plus','#f-plus')):
+        await s.t(q+' > summary',500); s.ok(nom+' s\'ouvre',await s.vis(q+' .volet-corps') and len((await s.tx(q+' .volet-corps')).strip())+await s.n(q+' .volet-corps img')>3); await s.t(q+' > summary',300); s.ok(nom+' se ferme',not await s.vis(q+' .volet-corps'))
+    await s.t('.facts .linkbtn:has-text("connus")',1200); s.ok('« 5 connus » ouvre la famille',await s.vis('#f-famille .volet-corps')); await s.t('#f-archives > summary',500)
     await s.t('.arc-suite',400); s.ok('« Lire la suite » déplie',(await s.tx('.arc-suite'))=='Réduire'); s.ok('… et la source est entière',await s.n('.arc-source:not(.arc-ligne)')>0)
     await s.go('/#p=dodet_a',3000)
     if await s.vis('.carte'): await s.t('.carte-actions .plein')
-    s.ok('longue liste : huit éléments',await s.n('.fil-temps > li')==8,await s.n('.fil-temps > li')); await s.t('.archives .perso-toutes',500); s.ok('… puis tous',await s.n('.fil-temps > li')>20,await s.n('.fil-temps > li'))
+    await s.t('#f-archives > summary',500); s.ok('longue liste : huit éléments',await s.n('.fil-temps > li')==8,await s.n('.fil-temps > li')); await s.t('#f-archives .perso-toutes',500); s.ok('… puis tous',await s.n('.fil-temps > li')>20,await s.n('.fil-temps > li'))
 @parcours(True)
 async def tel_reglages(s):
     await s.go('/'); await s.t('.tools-toggle'); s.ok('réglages ouverts',await s.vis('.wheel-tools .fratries')); await s.photo('reglages')
     await s.t('.wheel-tools .fratries:has-text("Frères")',1200); s.ok('frères et sœurs allumé',await s.pg.locator('.fratries:has-text("Frères")').get_attribute('aria-checked')=='true')
-    await s.t('.tools-toggle:has-text("Fermer")'); s.ok('réglages fermés, commandes revenues',await s.vis('.choix')); await s.photo('fratries')
+    await s.t('.wheel-tools .close'); s.ok('réglages fermés, commandes revenues',await s.vis('.choix')); await s.photo('fratries')
     await s.t('.tools-toggle'); await s.t('.branch-all:has-text("couleurs")'); s.ok('sens des couleurs affiché',await s.vis('.legend .legende')); await s.photo('couleurs')
     c=await s.pg.evaluate("""()=>{const l=document.querySelector('.legend').getBoundingClientRect(),o=[];for(const q of ['.choix','.zoom','.wheel-tools']){const e=document.querySelector(q);if(!e||!e.offsetParent)continue;const r=e.getBoundingClientRect();if(r.left<l.right&&r.right>l.left&&r.top<l.bottom&&r.bottom>l.top)o.push(q)}return o}"""); s.ok('la légende ne couvre pas les commandes',not c,c)
-    await s.t('.legend-toggle'); s.ok('légende fermée',not await s.vis('.legend .legende'))
+    await s.t('.legend .close'); s.ok('légende fermée',not await s.vis('.legend .legende'))
     await s.t('.cotes button:has-text("Carole")',1200); s.ok('côté Carole',await s.h()=='#c=carole'); await s.t('.cotes button:has-text("Olivier")',900); await s.t('.cotes button:has-text("Les deux")',900); s.ok('les deux',await s.h()=='')
     await s.t('.tools-toggle'); await s.t('.branch-all:has-text("Imprimer")',5000); s.ok('fenêtre d\'impression',await s.vis('.impression')); await s.photo('impression'); s.ok('aperçu dessiné',await s.vis('.impression-vue img'),await s.tx('.impression-vue p'))
     await s.t('.impression .close'); s.ok('impression fermée',not await s.vis('.impression'))
@@ -149,7 +153,7 @@ async def tel_carte_personne(s):
     await s.go('/#p=wibaux_j'); await s.t('.carte-actions .plein'); b=s.pg.locator('.fiche-voir button:has-text("lieux")').first
     if await b.count():
         await b.tap(); await s.w(5000); await s.photo('parcours'); t=await s.pg.locator('.map-panel').inner_text(); s.ok('la carte dit de qui on suit le parcours','Wibaux' in t and await s.pg.locator('.map-panel >> text=Wibaux').first.is_visible(),t[:150])
-        await s.t('.onglets button:has-text(\"Récits\")'); await s.t('.onglets button:has-text(\"Carte\")',4000); s.ok('rouvrir la carte par le menu : toute la famille',not await s.n('.map-panel .focus'),await s.n('.map-panel .focus'))
+        await s.t('.onglets button:has-text(\"Anecdotes\")'); await s.t('.onglets button:has-text(\"Carte\")',4000); s.ok('rouvrir la carte par le menu : toute la famille',not await s.n('.map-panel .focus'),await s.n('.map-panel .focus'))
     else: s.ok('bouton carte sur la fiche',False,await s.pg.locator('.fiche .actions').first.inner_text() if await s.n('.fiche .actions') else '')
 @parcours()
 async def fiche_formulaires(s):
@@ -162,14 +166,14 @@ async def fiche_formulaires(s):
     await s.pg.locator('.souvenir-form textarea').fill('Essai automatique'); await s.t('.souvenir-form button[type=submit]',900); s.ok('souvenir envoyé (simulé) : merci',await s.vis('.sent'),await s.tx('.sent')); s.ok('un seul envoi',len([p for p in POSTS if 'souvenirs' in p])==1,POSTS)
     await s.t('.souvenir-plus'); await s.t('.souvenir-form .seg button:has-text("Parler")'); await s.photo('parler'); await s.t('.souvenir-form .seg button:has-text("Document")'); await s.t('.souvenir-form button[type=submit]'); s.ok('document vide : message','fichier' in (await s.pg.locator('.souvenir-form .state').last.inner_text()))
     await s.pg.keyboard.press('Escape'); await s.w(300); s.ok('Échap ferme la fenêtre',not await s.vis('.modal'))
-    if await s.vis('.modal'): await s.t('.modal button:has-text("Annuler")')
+    if await s.vis('.modal'): await s.t('.modal .close')
     await s.pg.evaluate("document.querySelector('.fiche').scrollTop=0")
     for nom in ('erreur','photo'):
         b=s.pg.locator(f'.fiche button:has-text("{nom}")').last
         if not await b.count(): s.ok('bouton '+nom,False,bt); continue
         await b.scroll_into_view_if_needed(); await b.click(); await s.w(400); s.ok('fenêtre '+nom,await s.vis('.modal')); await s.photo('form-'+nom)
         await s.t('.modal button[type=submit]',700); s.ok(nom+' : envoi vide refusé',await s.vis('.modal'))
-        await s.t('.modal button:has-text("Annuler")'); s.ok(nom+' : annuler',not await s.vis('.modal'))
+        await s.t('.modal .close'); s.ok(nom+' : la croix ferme',not await s.vis('.modal'))
 @parcours()
 async def photos_envoi(s):
     await s.go('/photos',2500); inp=s.pg.locator('.drop input[type=file]')
@@ -186,10 +190,10 @@ async def photos_valider(s):
 @parcours()
 async def divers(s):
     await s.go('/#v=questions',2000); n=await s.n('.questions button:has-text("Raconter"), .stage button:has-text("Raconter")'); s.ok('questions : boutons Raconter',n>20,n)
-    await s.t('.stage button:has-text("Raconter")',1200); s.ok('Raconter : fenêtre avec la question',await s.vis('.souvenir-question'),await s.tx('.souvenir-question')); await s.t('.modal button:has-text("Annuler")'); 
+    await s.t('.stage button:has-text("Raconter")',1200); s.ok('Raconter : fenêtre avec la question',await s.vis('.souvenir-question'),await s.tx('.souvenir-question')); await s.t('.modal .close'); 
     if await s.vis('.fiche'): await s.t('.fiche > .close')
     await s.go('/#v=metiers',2000); await s.t('.met-bar',500); s.ok('métier : liste ouverte',await s.vis('.met-open')); await s.t('.met-open button',900); s.ok('métier > personne : fiche',await s.vis('.fiche')); await s.t('.fiche > .close')
-    await s.t('.met-seg button:has-text("Femmes")',500); s.ok('métiers des femmes',await s.n('.met-bar')>0); await s.t('.met-volet summary >> nth=0',400); s.ok('métiers : une question s\'ouvre',await s.vis('.met-table')); await s.pg.locator('.met-table td button').first.click(); await s.w(400); await s.photo('metiers')
+    await s.t('.met-seg button:has-text("Femmes")',500); s.ok('métiers des femmes',await s.n('.met-bar')>0); await s.t('.metiers .volet > summary >> nth=0',400); s.ok('métiers : une question s\'ouvre',await s.vis('.met-table')); await s.pg.locator('.met-table td button').first.click(); await s.w(400); await s.photo('metiers')
     await s.go('/#v=lignees',2000); await s.t('.fam-nav > button:has-text("Certain")',800); s.ok('lignée Certain','Certain' in (await s.tx('.fam-head h2')),await s.tx('.fam-head h2')); await s.t('.allies summary',300); await s.t('.allies-grid button',800); s.ok('famille alliée',await s.vis('.fam-head h2'),await s.tx('.fam-head h2')); await s.photo('allie'); await s.t('.gen-name',900); s.ok('lignée > personne : fiche',await s.vis('.fiche')); 
     await s.go('/#v=portraits',2500); a=await s.n('.portraits li'); await s.t('.portraits .seg button:has-text("Olivier")',500); b=await s.n('.portraits li'); s.ok('portraits : côté Olivier',0<b<a,(a,b)); await s.t('.perso-toutes',900); s.ok('toutes les personnalités',await s.n('dialog[open] li')>10); await s.photo('perso'); await s.pg.keyboard.press('Escape'); await s.w(400); s.ok('Échap ferme les personnalités',not await s.vis('dialog[open]')); s.ok('… et reste sur Portraits',await s.vis('.portraits'))
     await s.t('.linkbtn:has-text("pas encore de photo")',1200); await s.t('.portraits li button',900); s.ok('portrait : fiche',await s.vis('.fiche'))
@@ -200,15 +204,40 @@ async def mac(s):
     await s.pg.keyboard.press('Escape'); await s.w(500); s.ok('Échap ferme la fiche',not await s.vis('.fiche'))
     for _ in range(4): await s.pg.mouse.wheel(0,-400); await s.w(120)
     await s.w(600); s.ok('molette : zoom et « Vous êtes ici »','Vous êtes ici' in (await s.tx('.fil-panneau h2') or ''),await s.tx('.fil-panneau h2')); await s.photo('zoom'); await s.t('.zoom .z-text:has-text("toute")',1200); s.ok('toute la roue',"L'arbre" in (await s.tx('.fil-panneau h2')))
-    for k in ('Carte','Métiers','Récits'): await s.t(f'.tabs button:text-is("{k}")',900)
+    await s.t('.sous button:text-is("Métiers")',900); s.ok('Métiers est dans l\'Arbre',await s.vis('.metiers') and await s.tx('.tabs button.on')=='Arbre',await s.tx('.tabs button.on'))
+    for k in ('Carte','Anecdotes'): await s.t(f'.tabs button:text-is("{k}")',900)
     t=await s.tx('.recit h2'); await s.t('.tabs button:text-is("Arbre")',900)
-    await s.back(); s.ok('retour du navigateur : onglet précédent (Récits), même récit',await s.n('.recits')>0 and await s.tx('.recit h2')==t,(s.pg.url,t,await s.tx('.recit h2')))
+    await s.back(); s.ok('retour du navigateur : onglet précédent (Anecdotes), même récit',await s.n('.recits')>0 and await s.tx('.recit h2')==t,(s.pg.url,t,await s.tx('.recit h2')))
     await s.pg.go_forward(); await s.w(900); s.ok('avancer : la roue',await s.vis('canvas.wheel'))
     await s.go('/#p=gerard'); await ouvrir_famille(s); await s.pg.locator('.fiche .chip:not([disabled])').first.click(); await s.w(700); b=await s.tx('.fiche h2'); await s.back(); s.ok('retour dans la fiche : Gérard','Gérard' in (await s.tx('.fiche h2') or ''),b)
     await s.t('.fiche > .close'); s.ok('fiche fermée',not await s.vis('.fiche') and await s.h()=='',await s.h())
     await s.go('/#p=gerard'); await s.t('.tabs button:text-is("Carte")',4500); await s.photo('carte-fiche'); await s.t('.fiche > .close'); await s.t('.tabs button:text-is("Arbre")',900)
     await s.pg.keyboard.press('Tab'); await s.pg.locator('.search input').click(); await s.pg.keyboard.type('Dixmude'); await s.w(700); await s.pg.keyboard.press('ArrowDown'); await s.pg.keyboard.press('Enter'); await s.w(1200); s.ok('recherche au clavier',await s.vis('.fiche') or await s.vis('.recit'))
     await s.go('/#p=gerard'); await s.t('.fiche .actions button:has-text("mprimer")',5000) if await s.n('.fiche .actions button:has-text("mprimer")') else None; s.ok('imprimer sa roue',await s.vis('.impression-vue img')); await s.pg.keyboard.press('Escape'); await s.w(300); s.ok('Échap ferme l\'impression',not await s.vis('.impression'))
+@parcours(True)
+async def tel_panneaux(s):
+    ht="(q)=>Math.round(document.querySelector(q).getBoundingClientRect().height)"
+    await s.go('/#p=wibaux_j'); a=await s.pg.evaluate(ht,'.carte'); await s.t('.carte .poignee',500); b=await s.pg.evaluate(ht,'.carte'); s.ok('petite fiche réduite : une ligne, avec le nom',b<100<a and await s.vis('.carte h2') and await s.vis('.carte .close'),(a,b)); await s.photo('reduite')
+    await s.t('.carte .poignee',500); s.ok('… et rendue',await s.vis('.carte-actions')); await s.t('.carte .poignee',500); await s.t('.carte .close',700); s.ok('réduite, la croix ferme aussi',not await s.vis('.carte'))
+    await s.go('/#v=carte',4500); a=await s.pg.evaluate(ht,'.map-panel'); await s.t('.map-panel .poignee',500); b=await s.pg.evaluate(ht,'.map-panel'); s.ok('carte : panneau réduit aux trois choix',b<110<a and await s.vis('.map-panel .seg') and not await s.vis('.map-dit'),(a,b)); await s.photo('carte-reduite')
+    await s.t('.map-panel .seg button:has-text("Trajets")',900); s.ok('un choix touché : le panneau revient, avec sa question',await s.vis('.map-dit h2'),await s.tx('.map-dit h2'))
+    await s.t('.map-panel .poignee',400); await s.t('.map-panel .poignee',400); s.ok('la poignée le rend',await s.vis('.map-dit h2'))
+@parcours(None)
+async def croix(s):
+    # la même croix partout : même rond, même taille, jamais le mot « Fermer »
+    vus={}
+    async def note(ou,sel):
+        await s.w(400); e=s.pg.locator(sel).first
+        if not await e.count(): vus[ou]='absente'; return
+        vus[ou]=await e.evaluate("(e)=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return [e.className,Math.round(r.width),Math.round(r.height),c.backgroundColor,c.borderRadius,e.innerText.trim()].join('|')}")
+    await s.go('/#p=pf1851',3000)
+    if s.tel: await note('petite fiche','.carte .close'); await s.t('.carte-actions .plein')
+    await note('fiche','.fiche > .close'); await s.t('.fiche .portrait',700); await note('image','.visionneuse .close'); await s.t('.visionneuse .close')
+    for nom,q in (('souvenir','.souvenir-plus'),('erreur','.participer button:has-text("erreur")'),('photo','.participer button:has-text("photo")')): await s.t(q,700); await note(nom,'.modal .close'); await s.t('.modal .close')
+    if s.tel: await s.go('/'); await s.t('.tools-toggle'); await note('réglages','.wheel-tools .close'); await s.t('.branch-all:has-text("couleurs")'); await note('couleurs','.legend .close')
+    await s.go('/#v=recits&n=le-livre'); await note('anecdote','.recit > .close')
+    await s.go('/#v=portraits'); await s.t('.perso-toutes',700); await note('personnalités','dialog .close')
+    s.ok('la même croix partout',len(set(vus.values()))==1 and 'close' in list(vus.values())[0],vus); t=await s.pg.locator('button:visible').all_inner_texts(); s.ok('jamais le mot Fermer',not [x for x in t if x.strip()=='Fermer'])
 @parcours(True)
 async def tel_tourner(s):
     await s.go('/#p=wibaux_j'); await s.pg.set_viewport_size({'width':844,'height':340}); await s.w(1500); await s.photo('couche'); s.ok('couché : la fiche ou la carte reste',await s.vis('.fiche') or await s.vis('.carte')); await s.pg.set_viewport_size({'width':390,'height':664}); await s.w(1500); s.ok('redressé : la petite carte revient',await s.vis('.carte')); await s.photo('droit')

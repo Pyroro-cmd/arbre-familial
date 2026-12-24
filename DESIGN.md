@@ -35,7 +35,7 @@ couleurs vives sont réservées aux personnes (roue, branches, fiche) et à quel
 
 | Nom | Couleur | Rôle |
 |---|---|---|
-| bleu nuit | `#2E4552` | choix en cours, bouton principal, centre de la roue, bloc « récit », **père** |
+| bleu nuit | `#2E4552` | choix en cours, bouton principal, centre de la roue, bloc « anecdote », **père** |
 | vert d'eau | `#4F9B8F` | interrupteur allumé, barres des métiers, curseur du temps, contour au clavier |
 | jaune | `#E3C577` | « Ce jour-là », lettre du « i », trait sous l'onglet ouvert |
 | orange | `#E8A66C` | branche Leman |
@@ -63,7 +63,7 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 
 ## Place des choses, sur ordinateur
 
-- **Bandeau blanc** : nom et icône, les quatre onglets, la recherche au centre, « Envoyer des photos » à droite.
+- **Bandeau blanc** : nom et icône, les trois onglets (Arbre, Carte, Anecdotes), la recherche au centre, « Envoyer des photos » à droite.
 - **Au-dessus de la roue, on choisit** : la façon de regarder à gauche ; les deux, Carole ou Olivier, frères et sœurs, photos à droite.
 - **Le panneau de gauche aide à comprendre** : où l'on est, le lien de parenté, le sens des couleurs.
 - **La roue occupe toute la page**, les panneaux sont posés dessus. Zoom, « Voir toute la roue » et impression en bas à droite.
@@ -71,17 +71,21 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 
 ## Place des choses, sur téléphone (Roman, 24 décembre 2026 : « trop d'actions »)
 
-- **Une page = un toucher.** Les quatre pages et « Plus » sont en bas, à portée de pouce ; l'onglet ouvert a son icône sur fond jaune. Jamais de menu à ouvrir pour changer de page.
-- **La recherche est toujours ouverte**, en haut. Les façons de regarder l'arbre sont sur une ligne juste dessous.
+- **Une page = un toucher.** Les trois pages (Arbre, Carte, Anecdotes) et « Plus » sont en bas, à portée de pouce ; l'onglet ouvert a son icône sur fond jaune. Jamais de menu à ouvrir pour changer de page.
+- **La recherche est toujours ouverte**, en haut. Les façons de regarder l'arbre, métiers compris, sont sur une ligne juste dessous.
 - **Les photos se voient sans rien toucher** : petits ronds sur la roue dès l'ouverture (voir « Pièces »), dans la recherche, sur la petite fiche et ses proches.
-- **La petite fiche** monte du bas : photo, nom, lien, puis « Sa fiche » en bleu nuit, le récit et l'étoile, puis ses proches en ronds (bord bleu nuit : père ; terre cuite : mère).
-- **Les gestes en plus, jamais seuls** : pousser, tirer et balayer ont toujours un bouton qui fait la même chose.
+- **La petite fiche** monte du bas : photo, nom, lien, puis « Sa fiche » en bleu nuit, l'anecdote et l'étoile, puis ses proches en ronds (bord bleu nuit : père ; terre cuite : mère).
+- **Tout panneau se tire vers le bas** (Roman, 25 décembre 2026) pour laisser voir la roue ou la carte, et porte une petite poignée grise. La petite fiche se réduit à une ligne (visage, nom,
+  lien), puis se ferme si on tire encore ; la fiche entière redevient la petite fiche ; le panneau de la carte, en bas de l'écran, ne garde que ses trois choix ; un lieu touché, les réglages et les couleurs se ferment.
+- **Les gestes en plus, jamais seuls** : pousser, tirer et balayer ont toujours un bouton qui fait la même chose (toucher la poignée réduit ou rend le panneau).
 - Les panneaux arrivent en 0,2 à 0,3 seconde, sans rebond ; rien ne bouge si le téléphone demande moins d'animations.
 
 ## Pièces
 
 - **Case de la roue** : coins arrondis, vrai vide entre voisines ; petite prise bleu nuit (père) ou terre cuite (mère) là où arrive le trait.
-- **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
+- **La croix** (Roman, 25 décembre 2026) : la même partout, un rond blanc de 40 px (44 au doigt) en haut à droite, `components/Croix.js`. Jamais le mot « Fermer », ni « Annuler » dans une fenêtre qui a déjà sa croix.
+- **Le mot « anecdote »**, jamais « récit », dans tout ce qui se lit sur le site (Roman, 25 décembre 2026). Dans le code et les adresses, `recits` reste.
+- **« i » d'une anecdote** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
   il apparaît en zoomant (des petits points partout salissaient la roue).
 - **Étoile d'une personnalité** : étoile bleu nuit sur rond jaune, à côté du « i », sur les cartes et la fiche, jamais sur la roue.
 - **Taille des cases de la roue** (Roman, 24 décembre 2026 : « la différence de taille est trop grande ») : d'un cercle au suivant, une case n'est jamais plus de deux fois plus petite, et environ
@@ -92,15 +96,20 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
   couleur, un peu plus foncée ; les autres pâlissent.
 - **L'essentiel d'abord** (Roman, 24 décembre 2026 : « imaginer un parcours utilisateur classique »). Chaque page répond à une question dans l'ordre où un cousin se la pose, et le
   détail s'ouvre au toucher. Une page = une idée en haut, un seul bouton foncé, le reste plus discret ; pas deux fois la même information.
-  - **Fiche** : qui (photo, nom, dates, métier, lien) ; sa vie en quatre lignes (naissance, mariage, enfants, décès) ; ce qu'il y a à lire (récit, personnalité) et à voir (ses ancêtres, ses lieux) ;
-    sommaire qui reste en haut ; sa vie (une seule histoire : la synthèse quand il y en a une, sinon « À savoir » et la note) ; archives et faits ; « Sa famille », repliée au départ (Nils, 24 décembre 2026), même titre que les autres parties avec une flèche ; récits ; personnalités ; participer ; sources. Les archives restent avant la famille (Nils).
+  - **Fiche** (Roman, 25 décembre 2026 : « beaucoup d'informations partout, il faut les garder mais hiérarchiser »), trois niveaux :
+    1. **visible tout de suite** : qui (photo, nom d'usage, lien, dates et métier) ; né, mort, marié, enfants, sur deux colonnes ; sa vie, le premier paragraphe seulement, puis « Lire la suite » ;
+       une anecdote ; « Ses ancêtres » et « Ses lieux » ;
+    2. **replié, une ligne par partie** : une icône, un titre, et dessous ce qu'on y trouve (« 5 éléments, de 1854 à 1930 »). Archives et faits, sa famille (dans cet ordre, Nils), autres anecdotes,
+       personnalités liées, images, distinctions, en savoir plus (nom complet, époque, sources) ;
+    3. **participer**, à la fin : souvenir, photo, erreur, impression.
+    Repliée, une fiche tient en trois écrans de téléphone au plus. Rien n'est retiré ; une recherche ouvre toute seule la bonne partie.
   - **Un élément d'archive** : l'histoire, coupée à quatre lignes si elle est longue ; dessous, en petit, l'étiquette et la source. Plus de onze éléments : huit, puis un bouton.
-  - **Récits** (téléphone) : « Pour commencer » en images, puis la date du jour, puis tout par siècle. Dans un récit : titre, images, texte ; la fiabilité en un mot en haut, en détail à la fin.
-  - **Métiers** : une phrase, les barres, puis des questions avec leur réponse en une ligne ; le tableau ou la liste s'ouvre au toucher.
+  - **Anecdotes** (téléphone) : « Pour commencer » en images, puis la date du jour, puis tout par siècle. Dans une anecdote : titre, images, texte ; la fiabilité en un mot en haut, en détail à la fin.
+  - **Métiers** (dans l'Arbre depuis le 25 décembre 2026) : une phrase, les barres, puis des questions avec leur réponse en une ligne ; le tableau ou la liste s'ouvre au toucher.
   - **Première visite sur téléphone** : une phrase dit ce que montre la roue ; elle s'efface au premier toucher. Pas de page d'accueil.
-- **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
+- **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; anecdote en bloc bleu nuit ; le reste sur fond blanc.
 - **Branches** : cases pleines de la couleur du grand-parent.
-- **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.
+- **« Ce jour-là »** : bloc jaune. **Anecdote suivante** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.
 - **Choix entre plusieurs** : piste grise arrondie, choix en cours en bleu nuit. **Bouton secondaire** : gris clair, sans bord.
 - **Widget du jour** (`widget-du-jour/modele.js`) : page blanche, roue aux mêmes couleurs, histoire dans un panneau bleu nuit, titre jaune.
 - Page du code d'accès (`middleware.js`) : mêmes couleurs ; c'est la première page que voit la famille.

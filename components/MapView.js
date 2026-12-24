@@ -1,11 +1,13 @@
 'use client';
 import Icone from './Icone';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { useGlisser } from '@/lib/glisser';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD, deep } from '@/lib/colors';
 import { contextAt, epoque, capital } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { direTrajet, distance } from '@/lib/trajets';
 import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
+import Croix from './Croix';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
 // Trois cartes, trois questions (Roman, 24 décembre 2026 : à quatre, on ne voyait pas la différence) ;
@@ -25,7 +27,7 @@ const petit = () => window.innerWidth <= 760;
 // place libre : à droite du panneau sur grand écran, sous le panneau sur téléphone (le panneau est caché quand une fiche prend la place)
 function padOf(panel) {
   const boite = panel && panel.parentNode, w = boite ? boite.clientWidth : window.innerWidth, h = boite ? boite.clientHeight : window.innerHeight;
-  if (petit()) return { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 60) + 24, bottom: 84, left: 16, right: 16 };
+  if (petit()) return { top: 20, bottom: (panel ? Math.min(panel.offsetHeight, h * 0.45) : 60) + 24, left: 16, right: 16 };
   const bas = h < 460; // téléphone couché
   return { top: bas ? 14 : 50, bottom: bas ? 76 : 110, left: (panel && panel.offsetWidth ? panel.offsetWidth + 16 : 0) + 14, right: w < 900 ? 24 : 40 };
 }
@@ -46,10 +48,19 @@ function dominant(counter) {
   return best;
 }
 
-export default function MapView({ model, mode, setMode, person, voyage, year: yearProp, demande, onOpen }) {
+// Un lieu ou une flèche touchés. Téléphone : la bulle est en bas, on la tire vers le bas pour la fermer.
+function Bulle({ style, tel, onFermer, children }) {
+  const ref = useGlisser({ versBas: onFermer, actif: tel });
+  return <div className="map-pop" style={style} ref={ref}>{tel && <button className="poignee" onClick={onFermer} aria-label="Fermer"><i /></button>}{children}</div>;
+}
+
+export default function MapView({ tel, model, mode, setMode, person, voyage, year: yearProp, demande, onOpen }) {
   const el = useRef(null);
-  const panel = useRef(null);
+  const [reduit, setReduit] = useState(false); // téléphone : le panneau tiré vers le bas ne garde que les trois choix
+  const panel = useGlisser({ actif: tel, versBas: () => (plusRef.current ? setPlus(false) : setReduit(true)), versHaut: () => (redRef.current ? setReduit(false) : setPlus(true)), reste: () => (plusRef.current ? panel.current.offsetHeight * 0.45 : 84) });
   const [plus, setPlus] = useState(false); // téléphone : le reste du panneau, replié au départ pour laisser voir la carte
+  const plusRef = useRef(false), redRef = useRef(false);
+  plusRef.current = plus; redRef.current = reduit;
   const mapRef = useRef(null);
   const [ready, setReady] = useState(false);
   const [panne, setPanne] = useState(false); // le fond de carte (openfreemap.org) ne répond pas
@@ -127,6 +138,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
       map = new maplibregl.Map({
         container: el.current, style: STYLE, bounds: cadre(panel.current), fitBoundsOptions: { padding: padOf(panel.current) }, minZoom: 2, maxZoom: 13,
         attributionControl: { compact: true }, cooperativeGestures: false,
+        locale: { 'AttributionControl.ToggleAttribution': "D'où vient le fond de carte", 'NavigationControl.ZoomIn': 'Zoomer', 'NavigationControl.ZoomOut': 'Dézoomer', 'Map.Title': 'Carte' },
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
       mapRef.current = map;
@@ -138,6 +150,9 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
       map.on('load', () => {
         prete = true;
         setPanne(false);
+        // téléphone : l'origine du fond de carte tient dans le « i », à ouvrir au toucher
+        const attrib = tel && el.current && el.current.querySelector('.maplibregl-ctrl-attrib');
+        if (attrib) { attrib.classList.remove('maplibregl-compact-show'); attrib.removeAttribute('open'); }
         enFrancais(map);
         const empty = { type: 'FeatureCollection', features: [] };
         ['places', 'moves', 'route', 'stops', 'life', 'orig', 'orig-arrows'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
@@ -338,14 +353,30 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   const trajet = popup && popup.gens && direTrajet(model.P, popup.f, popup.to, popup.gens);
   const atPlace = popup && popup.name && !popup.text && !popup.gens ? evs.filter((e) => e.pl === popup.name && e.y <= year && (!focusPerson || e.ids.includes(focusPerson))).sort((a, b) => a.y - b.y) : [];
 
+  const Temps = (
+      <div className={'timebar' + (mode === 'origines' || suivi ? ' hidden' : '')}>
+        <button className="play" onClick={() => { if (year >= Y1 - 1) setYear(Y0); setPlaying(!playing); }} aria-label={playing ? 'Pause' : 'Lire la chronologie'}>
+          <Icone n={playing ? 'pause' : 'lecture'} t={20} />
+        </button>
+        <div className="time-main">
+          <div className="time-top">
+            <strong>{yr >= Y1 ? 'De 1300 à aujourd\'hui' : `De 1300 à ${yr}`}</strong>
+            <span>{yr < Y1 ? capital(epoque(ctx)) : 'Lancez la lecture pour voir la famille s\'étendre au fil des siècles'}</span>
+          </div>
+          <input type="range" min={Y0} max={Y1} step={1} value={yr} onChange={(e) => { setPlaying(false); setYear(+e.target.value); }} aria-label="Année" />
+        </div>
+      </div>
+  );
+
   return (
-    <div className="map-view">
+    <div className={'map-view' + (popup ? ' a-pop' : '')}>
       <div ref={el} className="map" />
       {panne && !ready && <p className="map-panne" role="status">Le fond de carte ne se charge pas. Vérifiez la connexion, puis rechargez la page. Le reste du site fonctionne.</p>}
-      <div ref={panel} className={'map-panel' + (plus ? '' : ' court')}>
+      <div ref={panel} className={'map-panel' + (plus ? '' : ' court') + (reduit && tel ? ' reduit' : '')}>
+        {tel && <button className="poignee" onClick={() => { if (plus) setPlus(false); else setReduit(!reduit); }} aria-label={reduit ? 'Agrandir' : 'Réduire'} aria-expanded={!reduit}><i /></button>}
         <div className="seg" role="tablist" aria-label="Affichage de la carte">
           {CARTES.map(([k, t]) => (
-            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); setPlus(false); setActiveVoyage(null); setPopup(null); }}>{t}</button>
+            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); setPlus(false); setReduit(false); setActiveVoyage(null); setPopup(null); }}>{t}</button>
           ))}
         </div>
         <div className="map-dit">
@@ -355,6 +386,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           {suivi && <button className="linkbtn" onClick={() => { setActiveVoyage(null); touteLaCarte(); }}>Revenir à tous les trajets</button>}
           {suiviP && <button className="linkbtn" onClick={() => { setFocusPerson(null); touteLaCarte(); }}>Revenir à toute la famille</button>}
         </div>
+        {tel && Temps}
         <button className="map-plus-btn" onClick={() => setPlus(!plus)} aria-expanded={plus}>
           {plus ? 'Replier' : { lieux: 'Choisir une branche', migrations: 'Choisir une branche ou un grand voyage', origines: 'Voir la liste des régions' }[mode]}
         </button>
@@ -426,21 +458,10 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
         </div>}
         </div>
       </div>
-      <div className={'timebar' + (mode === 'origines' || suivi ? ' hidden' : '')}>
-        <button className="play" onClick={() => { if (year >= Y1 - 1) setYear(Y0); setPlaying(!playing); }} aria-label={playing ? 'Pause' : 'Lire la chronologie'}>
-          <Icone n={playing ? 'pause' : 'lecture'} t={20} />
-        </button>
-        <div className="time-main">
-          <div className="time-top">
-            <strong>{yr >= Y1 ? 'De 1300 à aujourd\'hui' : `De 1300 à ${yr}`}</strong>
-            <span>{yr < Y1 ? capital(epoque(ctx)) : 'Lancez la lecture pour voir la famille s\'étendre au fil des siècles'}</span>
-          </div>
-          <input type="range" min={Y0} max={Y1} step={1} value={yr} onChange={(e) => { setPlaying(false); setYear(+e.target.value); }} aria-label="Année" />
-        </div>
-      </div>
+      {!tel && Temps}
       {popup && (
-        <div className="map-pop" style={{ left: Math.min(popup.x + 12, (el.current?.clientWidth || 800) - 320), top: Math.max(8, popup.y - 10) }}>
-          <button className="close" onClick={() => setPopup(null)} aria-label="Fermer"><Icone n="fermer" /></button>
+        <Bulle tel={tel} onFermer={() => setPopup(null)} style={{ left: Math.min(popup.x + 12, (el.current?.clientWidth || 800) - 320), top: Math.max(8, popup.y - 10) }}>
+          <Croix onClick={() => setPopup(null)} />
           <strong>{trajet ? trajet.titre : popup.name}</strong>
           {popup.text && <p>{popup.text}</p>}
           {trajet && (<>
@@ -459,7 +480,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
               {atPlace.length > 40 && <li><small>et {atPlace.length - 40} autres</small></li>}
             </ul>
           )}
-        </div>
+        </Bulle>
       )}
     </div>
   );

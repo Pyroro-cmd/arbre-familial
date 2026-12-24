@@ -80,10 +80,13 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
-- **L'essentiel d'abord** (Roman, 24 décembre 2026) : chaque page suit l'ordre des questions d'un visiteur, le détail s'ouvre au toucher, un seul bouton foncé par écran. Ordre de la fiche, des récits et des métiers : `DESIGN.md`, « L'essentiel d'abord ».
+- **L'essentiel d'abord** (Roman, 24 décembre 2026) : chaque page suit l'ordre des questions d'un visiteur, le détail s'ouvre au toucher, un seul bouton foncé par écran. Ordre de la fiche, des anecdotes et des métiers : `DESIGN.md`, « L'essentiel d'abord ».
+- **« Anecdote », jamais « récit »**, dans les textes du site ; **Métiers est dans l'onglet Arbre** (Roman, 25 décembre 2026).
+- **Fiche : tout garder, mais replié** (Roman, 25 décembre 2026) : l'essentiel et le début de sa vie visibles, le reste en parties d'une ligne qui disent ce qu'elles contiennent ; images des villes et portraits dans la partie « Images ».
+- **Panneaux et croix** (Roman, 25 décembre 2026) : sur téléphone, toute carte se tire vers le bas pour laisser voir la roue ou la carte ; la même croix ronde partout, jamais le mot « Fermer ».
 - **Pas de contour noir** autour des cases et des cartes (Roman, 24 décembre 2026 : « trop brut ») : la case choisie est soulevée par une ombre douce, avec un trait fin de sa propre couleur.
-- **« i » doré** (Roman, 24 décembre 2026 ; remplace en partie le choix de Nils du 9 décembre, « pas de pastilles sur la roue ») : seulement pour un **récit** qui parle de
-  la personne, jamais pour « à savoir ». Lettre jaune sur rond bleu nuit, dès que la case est assez grande ; ne cache jamais le nom ni la photo, ouvre le récit au clic, avec un retour à la personne. Pas à l'impression.
+- **« i » doré** (Roman, 24 décembre 2026 ; remplace en partie le choix de Nils du 9 décembre, « pas de pastilles sur la roue ») : seulement pour une **anecdote** qui parle de
+  la personne, jamais pour « à savoir ». Lettre jaune sur rond bleu nuit, dès que la case est assez grande ; ne cache jamais le nom ni la photo, ouvre l'anecdote au clic, avec un retour à la personne. Pas à l'impression.
 - **Étoile jaune = personnalité connue liée** (Roman, 24 décembre 2026) : sur les cartes et la fiche, **pas sur la roue** ; dire le lien vu depuis le proche et s'il est sûr ; les personnalités vivantes sont acceptées. Liste : `lib/personnalites.js`.
   Images (champ `img`) : peinture, gravure, buste, statue, armoiries, tombe ou objet libre de droits, avec auteur et licence ; Claude n'ajoute pas de photo trouvée sur internet, une photo se met à la main par Roman ou Nils.
 - Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **une image fixe, comme une carte** : on
@@ -112,8 +115,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   ouverte en haut ; **photos visibles sans rien toucher**, sur la roue dès l'ouverture, **petites** : chacune tient dans sa case ; petite fiche avec les proches en photo ; gestes (pousser, tirer, balayer). Règles : `DESIGN.md`.
 - Roue : pas de conjoint dans les cases ; légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
 - Branches (Roman, 23 décembre 2026 ; remplace la vue d'ensemble de Nils du 15 décembre, jugée incompréhensible) : des cartes lisibles,
-  même point de départ que la roue, bouton « … ancêtres » au bout de chaque ligne. Carte du monde cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
-  ouvert d'office, « Récit suivant » dans l'ordre du temps et « au hasard » à part (Roman, 23 décembre) ; photo de profil jamais prise d'un lieu (choix de
+  même point de départ que la roue, bouton « … ancêtres » au bout de chaque ligne. Carte du monde cadrée sur l'Europe dans tous ses onglets ; Anecdotes : une au hasard
+  ouverte d'office, « Anecdote suivante » dans l'ordre du temps et « au hasard » à part (Roman, 23 décembre) ; photo de profil jamais prise d'un lieu (choix de
   Nils, 15 décembre 2026).
 - Roue : parents au-dessus de toute la fratrie
   (choix de Nils, 9 décembre 2026 : plus simple à comprendre).
@@ -199,21 +202,21 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## État actuel (résumé ; détail dans `docs/TECHNIQUE.md`)
 
 - Site en ligne, réservé à la famille par un code d'accès (depuis le 12 décembre 2026), non indexé.
-- Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Portraits, Lignées, Constellation), Carte (Lieux,
-  Trajets, Origines), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
+- Trois onglets (25 décembre 2026) : Arbre (Roue, Branches, Portraits, Métiers, Lignées, Constellation), Carte (Lieux,
+  Trajets, Origines), Anecdotes ; envoi de photos sur `/photos`, validation des photos et des
   souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
 - Roue (23 décembre 2026, troisième version) : image fixe, zoom (molette, deux doigts, double toucher, + et −) et déplacement ; petite
   carte avec le cadre de la vue, « Vous êtes ici », « Voir toute la roue » ; toucher ou chercher quelqu'un l'amène à l'écran et trace son
   fil ; « Les deux / Carole / Olivier » ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : pages en bas, petite fiche au toucher, photos dès l'ouverture.
   Depuis le 24 décembre : barre de choix en haut, panneau à gauche avec le lien et le sens des couleurs, clavier, cases arrondies.
-- Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
+- Page Métiers (dans l'Arbre) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
-- Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
-- Fiche (nouvel ordre le 24 décembre 2026) : l'essentiel en quatre lignes, récit et personnalité, ses ancêtres et ses lieux, sommaire, sa vie, « Archives et faits » en une liste par ordre de date
-  (textes longs repliés, badge de confiance, lien direct vers le document), sa famille, participer.
+- Branches : cartes par génération, bouton « … ancêtres ». Anecdotes illustrées, « Ce jour-là » en haut. Icône du site = miniature de la roue.
+- Fiche (25 décembre 2026) : l'essentiel, le début de sa vie, une anecdote, ses ancêtres et ses lieux ; puis repliés : « Archives et faits » (une liste par ordre de date, badge de confiance, lien direct vers le document),
+  sa famille, autres anecdotes, personnalités, images, en savoir plus ; participer à la fin.
 - Questions à poser en famille (24 décembre 2026) : `#v=questions`, 32 questions (`lib/questions.js`), à enlever quand on a la réponse ; « Raconter » ouvre le souvenir ; imprimable.
-- Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'un récit ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
-- Recherche (24 décembre 2026) : personnes, récits et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
+- Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'une anecdote ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
+- Recherche (24 décembre 2026) : personnes, anecdotes et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026 ; nouveau dessin le 24, à jour chez Roman et chez Nils ; dates refaites le 24 après les recherches de Nils (celui de Roman peut reprendre les trois fichiers).
 - Arbre : 3 482 personnes (25 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
@@ -275,6 +278,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-25, Roman : **fiches plus lisibles : tout est gardé, mais replié**. On voit d'abord qui c'est, quatre dates, le début de sa vie, une anecdote ; le reste tient en une ligne par partie, qui dit ce qu'elle contient (« 5 éléments, de 1854 à 1930 »). **« Anecdote » remplace « récit »** partout ; **Métiers passe dans l'Arbre** (trois onglets : Arbre, Carte, Anecdotes). **Sur téléphone, tous les panneaux se tirent vers le bas** : la petite fiche se réduit à une ligne puis se ferme, le panneau de la carte (maintenant en bas) ne garde que ses trois choix. **La même croix partout**, plus de « Fermer » ni d'« Annuler » écrits dans les fenêtres. Rien changé dans la base. Règles dans `DESIGN.md`, « L'essentiel d'abord » et « Pièces ».
 - 2026-12-25, Roman : **famille Certain : le baptême de Guillaume est trouvé (Bléville, 19 octobre 1642)**, avec la mort de son père François (30 septembre 1656) et la sienne (5 décembre 1703), grâce à l'arbre d'un cousin, Patrice Fillastre (Geneanet), relu sur les registres. Sept enfants de plus, 16 fiches corrigées, six histoires réécrites. Les deux François sont séparés : Jeanne Maugis est la seconde femme de l'oncle. La mère de François (marié en 1701) est très probablement Jeanne Tabare : lien pas remis, question posée à Roman. **Louis Certain d'Étainhus n'est pas de la famille proche** : fils unique d'un Pierre de Saint-Gilles-de-la-Neuville. Trace : `scripts/archives/2026-12-25-certain-fillastre.*`.
 - 2026-12-25, Roman : **roue : les cartes éloignées sont plus grandes** (« la différence de taille est trop grande ») : le centre est plus petit, les cercles 4 à 8 plus épais et mieux remplis ; Pierre-François Lepoutre (4e génération) prend un tiers de place en plus et son père n'est plus deux fois plus petit que lui ; après un zoom, six générations se lisent d'un coup. Mêmes personnes, mêmes places relatives, impression inchangée. Rien changé dans la base.
 - 2026-12-24, Nils : **fiches : plus jamais « Document » parmi les villes**. La rangée d'images de « Sa vie » ne montre que les villes et villages ; les documents (livre de caisse Lepoutre-Wibaux, papier à lettres, journal de 1873, gravures des Dagoty) sont dans « Archives et faits », sous l'élément dont ils sont la source ; les autres portraits ont leur rangée. En haut d'une fiche, seulement un portrait de la personne : Jean-Baptiste André Gautier-Dagoty n'a plus une de ses œuvres à la place du visage. Rien changé dans la base.
@@ -284,4 +288,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Nils : **« Sa vie » et « Ce que disent les sources » fusionnées** : une seule histoire par fiche. Quand il y a une synthèse, elle remplace « À savoir » et la note, dont les détails utiles ont été repris dans le texte (une cinquantaine de fiches complétées) ; « Incertain », les images et l'origine de la photo restent dessous. Sans synthèse, rien ne change. La petite phrase de Gérard et Bernadette est gardée. Rien changé dans la base.
 - 2026-12-24, Nils : **synthèses sur 143 fiches** (« Ce que disent les sources », au-dessus d'« Archives et faits ») : la vie de la personne d'après ses documents, replacée dans son époque, avec ce qui reste incertain ; 165 fiches examinées, 22 laissées sans synthèse car trop peu à dire. **« Sa famille » est repliée au départ**, avec le même titre que les autres parties ; « Famille » et « Enfants » l'ouvrent. Rien changé dans la base. Textes dans `public/data/syntheses.json`, à relire quand une fiche change.
 - 2026-12-24, Roman : **l'essentiel d'abord**, page par page, en suivant le parcours d'un cousin qui découvre le site. Fiche : sa vie en quatre lignes, puis récit, personnalité, « Ses ancêtres » et « Ses lieux », sommaire qui reste en haut, archives repliées (« Lire la suite », source en petit dessous), proches en photo, « participer » à la fin. Récits : « Pour commencer » en images, accès par siècle, fiabilité en un mot. Métiers : une phrase, les barres, puis des questions avec leur réponse (page quatre fois plus courte). Portraits et envoi de photos simplifiés ; première visite expliquée en une phrase ; « Plus » mène aux personnalités. 245 contrôles sur 245. Rien changé dans la base. Règle dans `DESIGN.md`, « L'essentiel d'abord ».
-- 2026-12-24, Roman : **photos de la roue plus petites à l'ouverture** (« trop grosses ») : chacune tient dans sa case, à sa place, deux fois plus petite qu'avant sur téléphone, sans couvrir les voisines ; un ton sépia clair commun tant qu'elle est minuscule, ses vraies couleurs quand on zoome ; dessin plus net sur téléphone. Règle dans `DESIGN.md`, « Pièces ».

@@ -1,6 +1,6 @@
 'use client';
 import { useMemo, useState } from 'react';
-import Icone from './Icone';
+import Volet from './Volet';
 import { SECTEURS, AUTRES, NOM, EPOQUES, buildMetiers, transmission } from '@/lib/metiers';
 import { years } from '@/lib/model';
 import { BRANCHES, BRANCH_ORDER } from '@/lib/colors';
@@ -44,16 +44,6 @@ function People({ list, P, onOpen, max = 60 }) {
         <button className="linkbtn met-more" onClick={() => setAll(!all)}>{all ? 'Voir moins' : `Voir les ${list.length} personnes`}</button>
       )}
     </>
-  );
-}
-
-// Une question, sa réponse en une phrase ; le détail s'ouvre au toucher (Roman, 24 décembre 2026 : l'essentiel d'abord).
-function Volet({ titre, reponse, children }) {
-  return (
-    <details className="met-sec met-volet">
-      <summary><h3>{titre}</h3><span>{reponse}</span><Icone n="droite" t={18} /></summary>
-      <div>{children}</div>
-    </details>
   );
 }
 
@@ -142,7 +132,7 @@ export default function Metiers({ model, onOpen }) {
           </ul>
         </section>
 
-        <Volet titre="D'un siècle à l'autre" reponse={siecles}>
+        <Volet titre="D'un siècle à l'autre" resume={siecles}>
           <p className="met-note">Part de chaque secteur parmi ceux qui travaillaient, selon le siècle de naissance. Plus la case est foncée, plus la part est grande. Touchez une case pour voir les personnes.</p>
           <div className="met-table-wrap">
             <table className="met-table">
@@ -179,7 +169,7 @@ export default function Metiers({ model, onOpen }) {
         </Volet>
 
         {cote === 'tous' && (
-          <Volet titre="Branche par branche" reponse={branches}>
+          <Volet titre="Branche par branche" resume={branches}>
             <p className="met-note">Les deux secteurs les plus fréquents dans chaque branche (grand-parent de Carole ou d'Olivier).</p>
             <ul className="met-bars">
               {BRANCH_ORDER.map((b) => {
@@ -205,7 +195,7 @@ export default function Metiers({ model, onOpen }) {
           </Volet>
         )}
 
-        <Volet titre="Les métiers les plus fréquents" reponse={`${top.slice(0, 3).map(([l]) => l).join(', ')}…`}>
+        <Volet titre="Les métiers les plus fréquents" resume={`${top.slice(0, 3).map(([l]) => l).join(', ')}…`}>
           <div className="chips">
             {top.map(([l, list]) => (
               <span key={l} className="chip met-chip"><span>{l}</span><small>{list.length} · {NOM[list[0].sect]}</small></span>
@@ -219,7 +209,7 @@ export default function Metiers({ model, onOpen }) {
           )}
         </Volet>
 
-        <Volet titre="Et les femmes ?" reponse={`${pct(wF, pop.F)} % ont un métier écrit, contre ${pct(wM, pop.M)} % des hommes`}>
+        <Volet titre="Et les femmes ?" resume={`${pct(wF, pop.F)} % ont un métier écrit, contre ${pct(wM, pop.M)} % des hommes`}>
           <div className="met-tiles">
             <div className="met-tile"><b>{pct(wM, pop.M)} %</b><span>des hommes de l'arbre ont un métier écrit ({fmt(wM)} sur {fmt(pop.M)})</span></div>
             <div className="met-tile"><b>{pct(wF, pop.F)} %</b><span>des femmes ({fmt(wF)} sur {fmt(pop.F)})</span></div>
@@ -234,7 +224,7 @@ export default function Metiers({ model, onOpen }) {
           {femmes.length ? <People list={femmes} P={P} onOpen={onOpen} max={40} /> : <p className="met-note">Aucune pour ce choix.</p>}
         </Volet>
 
-        <Volet titre="De père en fils" reponse={tr.paires ? `${pct(tr.memeSecteur, tr.paires)} % des enfants restent dans le secteur de leur père` : 'Pas assez de cas connus pour ce choix'}>
+        <Volet titre="De père en fils" resume={tr.paires ? `${pct(tr.memeSecteur, tr.paires)} % des enfants restent dans le secteur de leur père` : 'Pas assez de cas connus pour ce choix'}>
           {tr.paires ? (
             <>
               <div className="met-tiles">
@@ -261,7 +251,7 @@ export default function Metiers({ model, onOpen }) {
           ) : <p className="met-note">Pas assez de pères et d'enfants dont on connaît le métier pour ce choix.</p>}
         </Volet>
 
-        <Volet titre="Au service du village et de la ville" reponse={`${avecCharge.length} personnes ont tenu une charge : échevin, bailli…`}>
+        <Volet titre="Au service du village et de la ville" resume={`${avecCharge.length} personnes ont tenu une charge : échevin, bailli…`}>
           <p>
             {avecCharge.length} personnes ont tenu une charge, le plus souvent en plus de leur métier. Dans la Flandre d'Ancien Régime, les
             <b> échevins</b> jugeaient et géraient la paroisse, le <b>bailli</b> représentait le seigneur, et son <b>lieutenant</b> le
@@ -274,7 +264,7 @@ export default function Metiers({ model, onOpen }) {
           </div>
         </Volet>
 
-        <Volet titre="Ceux qui ne travaillaient pas (ou pas d'un métier écrit)" reponse={`${autres.reduce((n, x) => n + x.list.length, 0)} personnes : rentiers, « au foyer »…`}>
+        <Volet titre="Ceux qui ne travaillaient pas (ou pas d'un métier écrit)" resume={`${autres.reduce((n, x) => n + x.list.length, 0)} personnes : rentiers, « au foyer »…`}>
           <ul className="met-list">
             {autres.map((s) => (
               <li key={s.k}><b>{s.nom}</b> : {s.list.length} ({s.d}){s.list.length > 0 && <> ; par exemple {s.list.slice(0, 3).map((r, i) => (

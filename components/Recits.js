@@ -7,9 +7,10 @@ import Rond from './Rond';
 import CeJour from './CeJour';
 import { useCouche } from '@/lib/retour';
 import { useBalayer } from '@/lib/glisser';
+import Croix from './Croix';
 
 // La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
-const fiabilite = (f) => (f >= 85 ? 'bien documenté' : f >= 65 ? 'en grande partie documenté' : f >= 45 ? 'en partie supposé' : 'surtout une hypothèse');
+const fiabilite = (f) => (f >= 85 ? 'bien documentée' : f >= 65 ? 'en grande partie documentée' : f >= 45 ? 'en partie supposée' : 'surtout une hypothèse');
 
 function Figure({ f }) {
   if (!f) return null;
@@ -140,7 +141,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
     <div className="recits">
       <div className={'recits-list' + (n ? ' has-open' : '')} ref={liste}>
         <header>
-          <h2>Récits</h2>
+          <h2>Anecdotes</h2>
           <p>{N.length} histoires tirées de l'arbre.</p>
           {une.length > 0 && (
             <div className="r-une">
@@ -154,8 +155,8 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
           )}
           <CeJour model={model} onOpen={onOpen} />
           <div className="seg recits-seg">
-            <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
-            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}><Icone n="etoile" t={14} /> Les plus marquants</button>
+            <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Toutes les anecdotes</button>
+            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}><Icone n="etoile" t={14} /> Les plus marquantes</button>
           </div>
           <label className="theme-pick">
             <span>Thème</span>
@@ -164,11 +165,11 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
               {themes.map(([t, k]) => <option key={t} value={t}>{t} ({k})</option>)}
             </select>
           </label>
-          <button className="r-hasard" onClick={() => choisir(auHasard(cur))}><span className="r-long">Lire un récit au hasard</span><span className="r-court">Au hasard</span></button>
+          <button className="r-hasard" onClick={() => choisir(auHasard(cur))}><span className="r-long">Lire une anecdote au hasard</span><span className="r-court">Au hasard</span></button>
           <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
           {groups.length > 3 && <nav className="r-siecles" aria-label="Aller à un siècle">{groups.map((g, i) => <button key={g.h} onClick={() => liste.current.querySelectorAll('.r-cent')[i].scrollIntoView({ behavior: 'smooth', block: 'start' })}>{g.h.replace(' siècle', '')}</button>)}</nav>}
         </header>
-        {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
+        {count === 0 && <p className="r-empty">Aucune anecdote marquante dans ce thème. Choisissez « Toutes les anecdotes » ou un autre thème.</p>}
         {groups.map((g) => (
           <Fragment key={g.h}>
             <h3 className="r-cent">{g.h}</h3>
@@ -178,7 +179,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
                   <button className={cur === i ? 'on' : ''} onClick={() => choisir(i)}>
                     {images[i][0] && images[i][0].id && <Rond p={P[images[i][0].id]} className="r-vig" />}
                     <span className="r-p">{x.p}</span>
-                    <span className="r-t">{star && <span className="r-star" role="img" aria-label="Récit marquant"><Icone n="etoile" t={13} /> </span>}{x.t}</span>
+                    <span className="r-t">{star && <span className="r-star" role="img" aria-label="Anecdote marquante"><Icone n="etoile" t={13} /> </span>}{x.t}</span>
                     <span className="r-th">{x.th}</span>
                   </button>
                 </li>
@@ -189,17 +190,17 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
       </div>
       {!n && (
         <div className="recit-empty">
-          <p>Choisissez un récit dans la liste.</p>
-          <p>Les récits marqués d'une étoile sont les plus marquants.</p>
+          <p>Choisissez une anecdote dans la liste.</p>
+          <p>Une étoile signale les plus marquantes.</p>
         </div>
       )}
       {n && (
         <article className={'recit' + (sens.current < 0 ? ' de-gauche' : '')} key={cur} ref={page}>
-          <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit"><Icone n="fermer" /></button>
+          <Croix onClick={() => setCur(null)} quoi="l'anecdote" />
           {retour && <button className="r-retour" onClick={retour.aller}><Icone n="gauche" t={14} /> Revenir {retour.ou}</button>}
           <div className="r-nav">
-            <button disabled={avant == null} onClick={() => vers(avant, -1)} title={avant != null ? N[avant].t : undefined} aria-label="Récit précédent"><Icone n="gauche" t={14} /> Précédent</button>
-            <button disabled={apres == null} onClick={() => vers(apres, 1)} title={apres != null ? N[apres].t : undefined} aria-label="Récit suivant">Suivant <Icone n="droite" t={14} /></button>
+            <button disabled={avant == null} onClick={() => vers(avant, -1)} title={avant != null ? N[avant].t : undefined} aria-label="Anecdote précédente"><Icone n="gauche" t={14} /> Précédent</button>
+            <button disabled={apres == null} onClick={() => vers(apres, 1)} title={apres != null ? N[apres].t : undefined} aria-label="Anecdote suivante">Suivant <Icone n="droite" t={14} /></button>
           </div>
           <p className="r-meta">{n.p}, {n.th.toLowerCase()} <span className={'conf conf-' + (n.fi >= 65 ? 'sur' : n.fi >= 45 ? 'probable' : 'averifier')}>{fiabilite(n.fi)}</span></p>
           <h2>{n.t}</h2>
@@ -209,7 +210,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
           {n.hy && <p className="hy"><strong>À vérifier : </strong>{n.hy}</p>}
           {(n.ids || []).length > 0 && (
             <>
-              <h3 className="r-sous">Les personnes de ce récit</h3>
+              <h3 className="r-sous">Les personnes de cette anecdote</h3>
               <div className="chips">
                 {n.ids.filter((id) => P[id]).map((id) => (
                   <button key={id} className="chip chip-ph" onClick={() => onOpen(id)}><Rond p={P[id]} /><span>{P[id].n}</span></button>
@@ -229,9 +230,9 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
             </ul>
             </>
           )}
-          <p className="src">Ce récit est {fiabilite(n.fi)} : nous estimons sa fiabilité à {n.fi} %.{n.s ? ` Origine des données : ${n.s}` : ''}</p>
-          {avant != null && <button className="r-apres r-avant" onClick={() => vers(avant, -1)}><Icone n="gauche" t={16} /><small>Récit précédent</small>{N[avant].t}</button>}
-          {apres != null && <button className="r-apres" onClick={() => vers(apres, 1)}><small>Récit suivant</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
+          <p className="src">Cette anecdote est {fiabilite(n.fi)} : nous estimons sa fiabilité à {n.fi} %.{n.s ? ` Origine des données : ${n.s}` : ''}</p>
+          {avant != null && <button className="r-apres r-avant" onClick={() => vers(avant, -1)}><Icone n="gauche" t={16} /><small>Anecdote précédente</small>{N[avant].t}</button>}
+          {apres != null && <button className="r-apres" onClick={() => vers(apres, 1)}><small>Anecdote suivante</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
         </article>
       )}
     </div>

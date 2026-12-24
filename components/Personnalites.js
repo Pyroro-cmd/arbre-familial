@@ -7,6 +7,7 @@ import { shortName } from '@/lib/names';
 import { borner, cadrage } from '@/lib/photos';
 import Icone from './Icone';
 import { useCouche } from '@/lib/retour';
+import Croix from './Croix';
 
 const recitDe = (model, p) => (p.n ? (model.raw.notices || []).findIndex((x) => x.t.startsWith(p.n)) : -1);
 
@@ -43,7 +44,7 @@ function Une({ model, p, lien, proches, onOpen, onRecit }) {
         {(SURETE[p.s] || p.doute) && <em>{p.doute || SURETE[p.s]}</em>}
         {(i >= 0 || p.u) && (
           <p>
-            {i >= 0 && <button className="linkbtn" onClick={() => onRecit(i)}>Lire le récit</button>}
+            {i >= 0 && <button className="linkbtn" onClick={() => onRecit(i)}>Lire l'anecdote</button>}
             {p.u && <a href={p.u} target="_blank" rel="noreferrer">Voir la source</a>}
           </p>
         )}
@@ -68,7 +69,7 @@ export function Fenetre({ model, id, onOpen, onRecit, onClose }) {
     <dialog ref={ref} className="perso-fen" aria-label="Personnalités liées à la famille" onClose={onClose}
       onKeyDown={(e) => { if (e.key === 'Escape') e.stopPropagation(); }} onClick={(e) => { e.stopPropagation(); if (e.target === ref.current) onClose(); }}>
       <div>
-        <button className="close" onClick={onClose} aria-label="Fermer"><Icone n="fermer" /></button>
+        <Croix onClick={onClose} />
         <h2>{toutes ? 'Les personnalités autour de la famille' : shortName(model.P, id)}</h2>
         {toutes
           ? Object.entries(TYPES).map(([k, t]) => (
@@ -99,29 +100,10 @@ export function EtoilePerso({ model, id, onOpen, onRecit, long = false }) {
   );
 }
 
-// En haut de la fiche, une ligne : elle mène au bloc, plus bas.
-export function LignePerso({ model, id, onVoir }) {
-  const l = persoBy[id];
-  if (!l) return null;
-  const n = l.length - 1;
-  return (
-    <button className="ligne-perso" onClick={onVoir}>
-      <span className="info-i etoile-p" aria-hidden="true"><Icone n="etoile" t={16} /></span>
-      <span><small>{l[0].lien || 'Personnalité liée'}</small><strong>{l[0].p.nom}{n > 0 ? ` et ${n} autre${n > 1 ? 's' : ''}` : ''}</strong></span>
-    </button>
-  );
-}
-
 // Dans la fiche : la liste.
 export function BlocPerso({ model, id, onOpen, onRecit }) {
   const l = persoBy[id];
-  if (!l) return null;
-  return (
-    <section className="bloc-perso" id="f-perso">
-      <h3><Icone n="etoile" t={18} /> {l.length > 1 ? 'Personnalités liées' : 'Personnalité liée'}</h3>
-      <ul className="perso-liste">{l.map((x) => <Une key={x.p.nom} model={model} {...x} onOpen={onOpen} onRecit={onRecit} />)}</ul>
-    </section>
-  );
+  return l ? <ul className="perso-liste">{l.map((x) => <Une key={x.p.nom} model={model} {...x} onOpen={onOpen} onRecit={onRecit} />)}</ul> : null;
 }
 
 export function ToutesPerso({ model, onOpen, onRecit }) {

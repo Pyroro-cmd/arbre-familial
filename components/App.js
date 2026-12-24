@@ -2,7 +2,6 @@
 import Icone from './Icone';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { flushSync } from 'react-dom';
 import Roue from './Roue';
 import Branches from './Branches';
 import Repere from './Repere';
@@ -18,30 +17,30 @@ import CeJour from './CeJour';
 import Imprimer from './Imprimer';
 import Recherche from './Recherche';
 import Questions from './Questions';
-import { buildModel, years, pathToRoot, relation } from '@/lib/model';
+import { buildModel, pathToRoot, relation } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
 import { retablir } from '@/lib/transport';
 import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Legende from './Legende';
 import PetiteFiche from './PetiteFiche';
+import Tirable from './Tirable';
 import { Fenetre as Personnalites } from './Personnalites';
 import Astuce from './Astuce';
-import { BRANCHES } from '@/lib/colors';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
 
-// Quatre onglets ; l'onglet Arbre réunit toutes les façons de regarder la famille (Roman, 23 décembre 2026).
+// Trois onglets ; l'onglet Arbre réunit toutes les façons de regarder la famille, métiers compris (Roman, 25 décembre 2026).
 const VIEWS = [
   ['roue', 'Arbre'],
   ['carte', 'Carte'],
-  ['metiers', 'Métiers'],
-  ['recits', 'Récits'],
+  ['recits', 'Anecdotes'],
 ];
 const SOUS = [
   ['cercle', 'Roue'],
   ['arbre', 'Branches'],
   ['portraits', 'Portraits'],
+  ['metiers', 'Métiers'],
   ['lignees', 'Lignées'],
   ['ciel', 'Constellation'],
 ];
@@ -49,7 +48,7 @@ const SOUS = [
 const voirChoisi = (n) => { const b = n && n.querySelector('.on'); if (b) n.scrollLeft = b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2; };
 const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
-const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
+const DANS_ARBRE = ['roue', 'portraits', 'metiers', 'lignees', 'ciel'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions']; // vues possibles dans un lien (#v=…)
 const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
 
@@ -488,7 +487,7 @@ export default function App() {
     <nav className="onglets" aria-label="Pages">
       {VIEWS.map(([k, t], i) => {
         const on = k === 'roue' ? dansArbre : view === k;
-        return <button key={k} className={on && !menu ? 'on' : ''} aria-current={on ? 'page' : undefined} onClick={() => { if (k === 'roue' && dansArbre) { setMenu(false); debut(); } else if (k === 'roue') ouvrir('arbre', 'cercle'); else ouvrir(k); }}><Icone n={['arbre', 'carte', 'metiers', 'recits'][i]} t={23} />{t}</button>;
+        return <button key={k} className={on && !menu ? 'on' : ''} aria-current={on ? 'page' : undefined} onClick={() => { if (k === 'roue' && dansArbre) { setMenu(false); debut(); } else if (k === 'roue') ouvrir('arbre', 'cercle'); else ouvrir(k); }}><Icone n={['arbre', 'carte', 'recits'][i]} t={23} />{t}</button>;
       })}
       <button className={menu || view === 'questions' ? 'on' : ''} aria-expanded={menu} aria-label="Plus : questions, photos, impression" onClick={() => setMenu(!menu)}><Icone n="points" t={23} />Plus</button>
     </nav>
@@ -568,7 +567,7 @@ export default function App() {
                       <p>{cote ? P[cote].n.split(' ')[0] + ' est' : 'Carole et Olivier sont'} au centre. Chaque cercle remonte d'une génération : au-dessus de chacun, son père et sa mère.</p>
                     )}
                 {!selected && Couleurs}
-                <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une histoire à lire</span></p>
+                <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une anecdote à lire</span></p>
                 {(selected || lieuDit) && stage && stage.h > (selected ? 520 : 760) && (
                   <div className="repere-bloc">
                     <Repere ref={repereRef} model={model} geo={geo} taille={stage.h > 760 ? 140 : 112} cle={pre} colorMode={colorMode} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
@@ -578,14 +577,18 @@ export default function App() {
               </aside>
             )}
             {phone && <div className={'choix' + (cartesBr ? ' en-haut' : '')}>{Cotes}</div>}
-            {phone && !cartesBr && <div className={'wheel-tools' + (tools ? '' : ' closed')}>
-              <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools} aria-label="Réglages">{tools ? 'Fermer les réglages' : <Icone n="reglages" t={22} />}</button>
-              {tools && (<>
-              {FratriesBtn}{PhotosBtn}
-              <button className="branch-all" onClick={() => { setShowKey(true); setTools(false); }}>Que veulent dire les couleurs ?</button>
-              <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: cote }); }}>Imprimer la roue</button>
-              </>)}
-            </div>}
+            {phone && !cartesBr && (tools ? (
+              <Tirable className="wheel-tools" onFermer={() => setTools(false)} quoi="les réglages" tel>
+                <h3>Réglages</h3>
+                {FratriesBtn}{PhotosBtn}
+                <button className="branch-all" onClick={() => { setShowKey(true); setTools(false); }}>Que veulent dire les couleurs ?</button>
+                <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: cote }); }}>Imprimer la roue</button>
+              </Tirable>
+            ) : (
+              <div className="wheel-tools closed">
+                <button className="tools-toggle" onClick={() => setTools(true)} aria-expanded={false} aria-label="Réglages"><Icone n="reglages" t={22} /></button>
+              </div>
+            ))}
             <div className="zoom">
               {phone && cartesBr && center && dessous && <button className="z-text z-retour" onClick={retour}><Icone n="gauche" t={14} /> {dessous.id ? prenom(P, dessous.id) : 'Carole et Olivier'}</button>}
               {shape === 'cercle' && <>
@@ -596,15 +599,17 @@ export default function App() {
               </>}
             </div>
             {!cartesBr && !colonne && !carte && !etroit && (phone ? showKey : true) && (
-              <div className={'legend' + (showKey ? '' : ' closed')}>
-                {showKey ? <>{Couleurs}<p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une histoire à lire</span></p></> : null}
-                <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Fermer' : 'Les couleurs'}</button>
-              </div>
+              showKey ? (
+                <Tirable className="legend" onFermer={() => setShowKey(false)} quoi="les couleurs" tel={phone}>
+                  {Couleurs}
+                  <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une anecdote à lire</span></p>
+                </Tirable>
+              ) : <div className="legend closed"><button className="legend-toggle" onClick={() => setShowKey(true)} aria-expanded={false}>Les couleurs</button></div>
             )}
           </>
         )}
         {view === 'carte' && (
-          <MapView model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} demande={mapReq.t} onOpen={(id) => setSelected(id)} />
+          <MapView tel={phone} model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} demande={mapReq.t} onOpen={(id) => setSelected(id)} />
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
         {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} onQuestions={versQuestions} />}

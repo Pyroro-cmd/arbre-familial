@@ -845,7 +845,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
           {years(hp) && <span className="tip-y">{years(hp, true)}</span>}
           {info.de && <span className="tip-r">{info.de}</span>}
           {info.lien && <span className="tip-y">{info.lien}</span>}
-          {onRecit && model.noticesBy[hover.it.id] && <span className={'tip-i' + (hover.info ? ' on' : '')}><i className="info-i">i</i><span>{hover.info ? 'Lire' : 'Un récit'} : {model.raw.notices[model.noticesBy[hover.it.id][0]].t}</span></span>}
+          {onRecit && model.noticesBy[hover.it.id] && <span className={'tip-i' + (hover.info ? ' on' : '')}><i className="info-i">i</i><span>{hover.info ? 'Lire' : 'Une anecdote'} : {model.raw.notices[model.noticesBy[hover.it.id][0]].t}</span></span>}
           {hover.it.kind === 2 && <span className="tip-a">Déjà dessiné ailleurs dans la roue, avec ses ancêtres.</span>}
         </div>
       )}

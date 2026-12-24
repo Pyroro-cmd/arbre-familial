@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import { firstYear } from '@/lib/model';
 import Modale from './Modale';
+import Croix from './Croix';
 
 const FICHIERS = (process.env.NEXT_PUBLIC_SUPABASE_URL || '') + '/storage/v1/object/public/souvenirs/';
 const MAX = 25 * 1024 * 1024;
@@ -145,6 +146,7 @@ function Formulaire({ id, p, question = '', onDone }) {
   return (
     <Modale titre="Ajouter un souvenir" onClose={() => { if (!occupe) onDone(false); }}>
       <form className="modal-card souvenir-form" onSubmit={envoyer}>
+        <Croix disabled={occupe} onClick={() => onDone(false)} />
         <h3>Un souvenir de {p.n}</h3>
         {question && <p className="souvenir-question">{question}</p>}
         <div className="seg">
@@ -177,7 +179,6 @@ function Formulaire({ id, p, question = '', onDone }) {
         </label>
         <p className="state">{etat || 'Visible par la famille seulement, une fois validé par Roman.'}</p>
         <div className="modal-actions">
-          <button type="button" disabled={occupe} onClick={() => onDone(false)}>Annuler</button>
           <button type="submit" className="primary" disabled={occupe}>{occupe ? 'Envoi…' : 'Envoyer'}</button>
         </div>
       </form>

@@ -2,7 +2,6 @@
 // Imprimer la roue d'une personne (ou celle de Carole et Olivier) : une page A4 ou A3 en largeur, avec un titre,
 // à imprimer, à enregistrer en PDF ou en image. La roue est dessinée par Roue.js, à la finesse de l'impression,
 // dans un cadre hors de l'écran, puis posée sur la page.
-import Icone from './Icone';
 import Modale from './Modale';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
@@ -12,6 +11,7 @@ import { auDessus, relation, years, capital } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
 import { jourEcrit } from '@/lib/cejour';
+import Croix from './Croix';
 
 // rayon de la roue en pixels (le texte fait toujours 13 pixels : plus le rayon est grand, plus on lit de générations) ;
 // finesse : points par pixel, environ 300 points par pouce sans dépasser ce qu'un téléphone sait dessiner
@@ -116,7 +116,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
   return (
     <Modale titre="Imprimer la roue" className="impression" onClose={onClose}>
       <div className="modal-card">
-        <button className="close" onClick={onClose} aria-label="Fermer"><Icone n="fermer" /></button>
+        <Croix onClick={onClose} />
         <h3>Imprimer {root ? 'cette roue' : "l'arbre"}</h3>
         <div className="impression-vue" aria-busy={!!etat}>
           {image && <img src={image} alt={`Aperçu de la page : ${titre}`} />}

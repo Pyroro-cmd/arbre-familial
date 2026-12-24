@@ -58,7 +58,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D24 | Revue complète du site : bouton retour, tablette, petit téléphone, téléphone couché, fenêtres, pannes | `lib/retour.js`, `Modale.js`, tests dans `scripts/tests/` | fait (Roman, 24 décembre) |
 | D25 | Téléphone plus direct : pages en bas, petite fiche avec les proches, photos dès l'ouverture, gestes | un toucher au lieu de deux ou trois ; 216 contrôles dans chaque moteur | fait (Roman, 24 décembre) ; à relire sur le site |
 | D26 | Hiérarchie et clarté : parcours d'un visiteur, page par page (fiche, récits, métiers, portraits, envoi de photos, première visite) | l'essentiel sur le premier écran ; page des métiers quatre fois plus courte | fait (Roman, 24 décembre) ; à relire sur le site |
-| D27 | Fiches plus lisibles, « anecdote » au lieu de « récit », Métiers dans l'Arbre, panneaux à glisser, mêmes croix (`Fiche.js`, `PetiteFiche.js`, `App.js`, `MapView.js`, `globals.css`) | rien de perdu, moins de choses à la fois | en cours (Roman, 25 décembre) |
+| D27 | Fiches plus lisibles, « anecdote » au lieu de « récit », Métiers dans l'Arbre, panneaux à glisser, mêmes croix (`Fiche.js`, `PetiteFiche.js`, `App.js`, `MapView.js`, `globals.css`) | rien de perdu, moins de choses à la fois | fait (Roman, 25 décembre) ; à relire sur le site |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
