@@ -266,7 +266,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   dont les voisines n'en ont pas, en écrivant le nom jusqu'à 1,4 fois plus petit ; le nom reste toujours entier.
 - « i » des récits : `components/InfoRecit.js` (bouton, et ligne dorée de la fiche), dessiné dans `Roue.js` (`coin` cherche une place libre ; rien quand la case est
   trop petite ; `recitSous` = le toucher). Liste : `model.noticesBy[id]`, le récit qui cite le moins de monde d'abord. Pour l'ajouter à quelqu'un : mettre son identifiant
-  dans `ids` du récit. `lireRecit` (`App.js`) ajoute une étape à l'historique : le retour ramène à la personne.
+  dans `ids` du récit. Champ `sujet` (liste d'identifiants) : pour ces personnes, ce récit passe devant tous les autres. `lireRecit` (`App.js`) ajoute une étape à l'historique : le retour ramène à la personne.
 - `lib/names.js` : `prenom` et `shortName` (prénom double, homonymes distingués, calculés une fois pour tout l'arbre).
 - Téléphone (760 px et moins) : `.barre-tel` (menu, titre, loupe) remplace les onglets, `.menu` les contient tous ; le mode de la carte
   (`mapMode`) est dans `App.js` ; le panneau de la carte montre les trois choix et leur phrase, le reste est replié (`.map-panel.court`).

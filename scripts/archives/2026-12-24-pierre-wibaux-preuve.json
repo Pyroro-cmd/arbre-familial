@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-24",
+ "qui": "Roman",
+ "quoi": "Pierre Wibaux est bien le fils d'Achille : preuve dans la presse de 1904. Récits qui parlent d'une personne elle-même (champ `sujet`) montrés en premier.",
+ "ajouts": {
+  "wibb_sib1": [
+   {
+    "k": "titre",
+    "d": "1903",
+    "conf": 93,
+    "t": "Il reçoit la Légion d'honneur en 1903, à 86 ans. La même année, l'un de ses fils est décoré aussi, pour ce qu'il a fait aux États-Unis : c'est Pierre, l'éleveur du Montana. Cet article de 1904 confirme donc que Pierre est bien son fils.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+   }
+  ]
+ },
+ "recits_modifies": {
+  "Pierre Wibaux, le cousin cow-boy": {
+   "avant": {
+    "hy": "La parenté repose sur l'identification d'Achille, père de Pierre, avec Achille Joseph Wibaux (né en 1817), fils de Désiré et de Félicité Florin dans l'arbre.",
+    "fi": 80,
+    "L": [
+     [
+      "Pierre Wibaux (Wikipédia)",
+      "https://en.wikipedia.org/wiki/Pierre_Wibaux"
+     ],
+     [
+      "Montana Cowboy Hall of Fame",
+      "https://montanacowboyfame.org/inductees/2012/2/pierre-wibaux"
+     ]
+    ]
+   },
+   "apres": {
+    "hy": "La parenté est confirmée par le Journal de Roubaix du 10 décembre 1904 : à la mort d'Achille Wibaux, il rappelle qu'un de ses fils a été décoré en 1903 pour son œuvre aux États-Unis. Le journal ne donne pas son prénom, mais Pierre a bien reçu la Légion d'honneur cette année-là. L'acte de naissance de Pierre reste à lire.",
+    "fi": 90,
+    "L": [
+     [
+      "Pierre Wibaux (Wikipédia)",
+      "https://en.wikipedia.org/wiki/Pierre_Wibaux"
+     ],
+     [
+      "Montana Cowboy Hall of Fame",
+      "https://montanacowboyfame.org/inductees/2012/2/pierre-wibaux"
+     ],
+     [
+      "Le journal qui parle du père et du fils, 1904 (Bn-R)",
+      "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+     ]
+    ],
+    "s": "Wikipédia ; Journal de Roubaix, 10 décembre 1904 ; arbre."
+   }
+  },
+  "Mort dans l'omnibus de Tourcoing": {
+   "avant": {},
+   "apres": {
+    "sujet": [
+     "fba"
+    ]
+   }
+  },
+  "Le livre de caisse de Mme Lepoutre": {
+   "avant": {},
+   "apres": {
+    "sujet": [
+     "wibaux_j",
+     "pf1851"
+    ]
+   }
+  },
+  "Soixante-dix ans à l'usine": {
+   "avant": {},
+   "apres": {
+    "sujet": [
+     "wibb_sib1"
+    ]
+   }
+  }
+ }
+}
