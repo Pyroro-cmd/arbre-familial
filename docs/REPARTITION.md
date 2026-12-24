@@ -94,6 +94,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N9 | Appliquer le lot du Hainaut ; liens avec des personnalités connues (Rousseau et autres), portraits et histoires | lot en ligne, liens vérifiés ou écartés, récits et portraits ajoutés | fait (24 décembre) ; suites dans `docs/PISTES.md` |
 | N10 | Images des personnalités liées (liste `lib/personnalites.js`) et des personnes marquantes de l'arbre sans portrait | images libres trouvées, vérifiées, créditées ; ce qui est introuvable noté | fait (24 décembre) ; ce qui manque est dans `docs/PISTES.md` |
 | N11 | Contenu : métiers cachés dans les notes (suite de N7), mention « incertain » sur les dates impossibles, images des bibliothèques de Roubaix | métiers remis dans `job` ; doutes écrits sur les fiches | fait (Roman, 24 décembre) |
+| N12 | Famille Certain, suite des actes : Étainhus (Louis Certain et Suzanne-Angélique Acher), tables du Havre après 1668 (Certain, Gimay, Morin) | parenté de Louis établie ou écartée ; tables lues | en cours (Roman, 25 décembre) |
 
 ## Demandes à l'autre
 
