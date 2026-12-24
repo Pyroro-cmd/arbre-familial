@@ -80,6 +80,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Décisions
 
+- **L'essentiel d'abord** (Roman, 24 décembre 2026) : chaque page suit l'ordre des questions d'un visiteur, le détail s'ouvre au toucher, un seul bouton foncé par écran. Ordre de la fiche, des récits et des métiers : `DESIGN.md`, « L'essentiel d'abord ».
 - **Pas de contour noir** autour des cases et des cartes (Roman, 24 décembre 2026 : « trop brut ») : la case choisie est soulevée par une ombre douce, avec un trait fin de sa propre couleur.
 - **« i » doré** (Roman, 24 décembre 2026 ; remplace en partie le choix de Nils du 9 décembre, « pas de pastilles sur la roue ») : seulement pour un **récit** qui parle de
   la personne, jamais pour « à savoir ». Lettre jaune sur rond bleu nuit, dès que la case est assez grande ; ne cache jamais le nom ni la photo, ouvre le récit au clic, avec un retour à la personne. Pas à l'impression.
@@ -204,8 +205,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
 - Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
-- Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » en une liste par ordre de date, ligne métier / mandat en haut,
-  badge de confiance et lien direct vers le document, signalement d'erreur.
+- Fiche (nouvel ordre le 24 décembre 2026) : l'essentiel en quatre lignes, récit et personnalité, ses ancêtres et ses lieux, sommaire, sa vie, « Archives et faits » en une liste par ordre de date
+  (textes longs repliés, badge de confiance, lien direct vers le document), sa famille, participer.
 - Questions à poser en famille (24 décembre 2026) : `#v=questions`, 32 questions (`lib/questions.js`), à enlever quand on a la réponse ; « Raconter » ouvre le souvenir ; imprimable.
 - Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'un récit ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
 - Recherche (24 décembre 2026) : personnes, récits et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
@@ -269,6 +270,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **l'essentiel d'abord**, page par page, en suivant le parcours d'un cousin qui découvre le site. Fiche : sa vie en quatre lignes, puis récit, personnalité, « Ses ancêtres » et « Ses lieux », sommaire qui reste en haut, archives repliées (« Lire la suite », source en petit dessous), proches en photo, « participer » à la fin. Récits : « Pour commencer » en images, accès par siècle, fiabilité en un mot. Métiers : une phrase, les barres, puis des questions avec leur réponse (page quatre fois plus courte). Portraits et envoi de photos simplifiés ; première visite expliquée en une phrase ; « Plus » mène aux personnalités. 245 contrôles sur 245. Rien changé dans la base. Règle dans `DESIGN.md`, « L'essentiel d'abord ».
 - 2026-12-24, Roman : **photos de la roue plus petites à l'ouverture** (« trop grosses ») : chacune tient dans sa case, à sa place, deux fois plus petite qu'avant sur téléphone, sans couvrir les voisines ; un ton sépia clair commun tant qu'elle est minuscule, ses vraies couleurs quand on zoome ; dessin plus net sur téléphone. Règle dans `DESIGN.md`, « Pièces ».
 - 2026-12-24, Roman : **contours noirs enlevés** autour des cases et des cartes choisies (roue, Branches, métiers) : une ombre douce et un trait fin de leur propre couleur à la place. Règle dans `DESIGN.md`, « Pièces ».
 - 2026-12-24, Roman : **téléphone refait pour toucher moins** : les pages en bas de l'écran (Arbre, Carte, Métiers, Récits, Plus), la recherche toujours ouverte, les photos sur la roue dès l'ouverture (petites images coupées sur le visage, `app/api/visage`), une petite fiche avec les parents, le conjoint et les enfants en photo (un toucher y mène), pousser et tirer la fiche, balayer les récits. Lien ouvert sur une personne, retour vers un récit et second toucher parasite corrigés. Les deux mauvaises photos en attente refusées (accord de Roman) ; portrait de Gérard retrouvé dans le film de 1982, sur sa fiche. 216 contrôles sur 216 dans chaque moteur. Règles dans `DESIGN.md`, « sur téléphone ».
@@ -278,4 +280,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Nils : **Montivilliers (Saint-Sauveur 1676-1679), Rouelles 1671-1679, Sainte-Adresse et Graville 1640-1649 parcourus, sans résultat** : ni mariage Gimay-Brindel, ni Certain. Octeville n'est en ligne qu'à partir de 1669. Rien changé dans la base. Suite : Bléville 1630-1640 et Fontaine-la-Mallet, dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Sanvic 1613-1637 et Montivilliers 1675-1679 parcourus, sans résultat** : aucun Certain à Sanvic avant 1637, donc la famille vient sans doute d'ailleurs ; mariage Gimay-Brindel pas trouvé à Sainte-Croix, à Saint-Germain (haut des pages pas vu), ni à Saint-Sauveur jusqu'en avril 1676. Rien changé dans la base. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Jeanne Tabare n'est plus la mère de François Certain (marié en 1701)**, accord de Nils : sa mère est inconnue, le doute est écrit sur les trois fiches. Aucune fiche supprimée. Lecture de Sanvic 1600-1640 commencée, puis arrêtée : ordinateur de Nils déconnecté ; reprendre à la vue 28. Ensuite Montivilliers pour les Gimay. Trace : `scripts/archives/2026-12-24-certain-tabare-lien-retire.*`.
-- 2026-12-24, Nils : mariage de François Certain et de Marie Lefebvre cherché à Bléville (1639-1652) et à Sanvic (1637-1639, 1643-1649) : pas trouvé. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».

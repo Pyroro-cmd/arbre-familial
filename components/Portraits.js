@@ -88,14 +88,12 @@ export default function Portraits({ model, onOpen, onRecit, onQuestions }) {
     <div className="portraits">
       <header>
         <h2>Portraits</h2>
-        <p>{connus} visages connus sur {Object.keys(P).length.toLocaleString('fr-FR')} personnes : photos, tableaux, dessins et bustes. Touchez un visage pour ouvrir sa fiche.</p>
+        <p>{connus} visages retrouvés, du plus proche au plus ancien. Touchez-en un pour lire sa vie.</p>
         <div className="pt-outils">
           <div className="seg">
             {[['', 'Tous'], ['c', 'Côté Carole'], ['o', 'Côté Olivier']].map(([k, t]) => <button key={k} className={cote === k ? 'on' : ''} onClick={() => setCote(k)}>{t}</button>)}
           </div>
-          <a href="/photos">Envoyer des photos</a>
-          <ToutesPerso model={model} onOpen={onOpen} onRecit={onRecit} />
-          {manque.length > 0 && <button className="linkbtn" onClick={() => fin.current && fin.current.scrollIntoView({ behavior: 'smooth' })}>{manque.length} visages proches manquent encore</button>}
+          {manque.length > 0 && <button className="linkbtn" onClick={() => fin.current && fin.current.scrollIntoView({ behavior: 'smooth' })}>{manque.length} proches n'ont pas encore de photo</button>}
         </div>
       </header>
       {groupes.map((gr) => {
@@ -110,11 +108,17 @@ export default function Portraits({ model, onOpen, onRecit, onQuestions }) {
       })}
       {manque.length > 0 && (
         <section ref={fin}>
-          <h3>Il nous manque encore</h3>
-          <p className="pt-aide">Les ancêtres les plus proches sans photo. Vous en avez une, même petite ou abîmée ? <a href="/photos">Envoyez-la ici</a>. Il manque aussi des histoires : <button className="linkbtn" onClick={onQuestions}>voir les questions à poser en famille</button>.</p>
+          <h3>Avez-vous leur photo ?</h3>
+          <a className="btn-plein" href="/photos">Envoyer des photos</a>
+          <p className="pt-aide">Même petite ou abîmée, elle nous sera utile. Il manque aussi des histoires : <button className="linkbtn" onClick={onQuestions}>voir les questions à poser en famille</button>.</p>
           <ul>{manque.filter((x) => !cote || x.cote === cote).map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} onRecit={onRecit} vide />)}</ul>
         </section>
       )}
+      <section>
+        <h3>Et autour de la famille</h3>
+        <p className="pt-aide">Des personnalités connues sont liées à l'arbre, par le sang, un mariage ou une amitié.</p>
+        <ToutesPerso model={model} onOpen={onOpen} onRecit={onRecit} />
+      </section>
     </div>
   );
 }

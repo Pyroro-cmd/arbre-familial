@@ -47,13 +47,13 @@ function Une({ model, p, lien, proches, onOpen, onRecit }) {
             {p.u && <a href={p.u} target="_blank" rel="noreferrer">Voir la source</a>}
           </p>
         )}
-        {p.img && p.img.map((x) => <div key={x.f} className="perso-legende">{x.t}. <a href={x.u} target="_blank" rel="noreferrer">{x.c}</a></div>)}
+        {p.img && p.img.map((x) => <div key={x.f} className="perso-legende">{(grand || proches) && `${x.t}. `}<a href={x.u} target="_blank" rel="noreferrer">{x.c}</a></div>)}
       </div>
     </li>
   );
 }
 
-function Fenetre({ model, id, onOpen, onRecit, onClose }) {
+export function Fenetre({ model, id, onOpen, onRecit, onClose }) {
   const [toutes, setToutes] = useState(!id);
   const ref = useRef(null);
   useCouche(true, onClose);
@@ -99,15 +99,27 @@ export function EtoilePerso({ model, id, onOpen, onRecit, long = false }) {
   );
 }
 
-// Dans la fiche : la liste, et un bouton vers toutes les autres.
+// En haut de la fiche, une ligne : elle mène au bloc, plus bas.
+export function LignePerso({ model, id, onVoir }) {
+  const l = persoBy[id];
+  if (!l) return null;
+  const n = l.length - 1;
+  return (
+    <button className="ligne-perso" onClick={onVoir}>
+      <span className="info-i etoile-p" aria-hidden="true"><Icone n="etoile" t={16} /></span>
+      <span><small>{l[0].lien || 'Personnalité liée'}</small><strong>{l[0].p.nom}{n > 0 ? ` et ${n} autre${n > 1 ? 's' : ''}` : ''}</strong></span>
+    </button>
+  );
+}
+
+// Dans la fiche : la liste.
 export function BlocPerso({ model, id, onOpen, onRecit }) {
   const l = persoBy[id];
   if (!l) return null;
   return (
-    <section className="bloc-perso">
+    <section className="bloc-perso" id="f-perso">
       <h3><Icone n="etoile" t={18} /> {l.length > 1 ? 'Personnalités liées' : 'Personnalité liée'}</h3>
       <ul className="perso-liste">{l.map((x) => <Une key={x.p.nom} model={model} {...x} onOpen={onOpen} onRecit={onRecit} />)}</ul>
-      <ToutesPerso model={model} onOpen={onOpen} onRecit={onRecit} />
     </section>
   );
 }

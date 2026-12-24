@@ -108,9 +108,7 @@ export default function PhotosEnvoi() {
       <a className="back" href="/">Retour à l'arbre</a>
       <h1>Envoyer des photos de famille</h1>
       <p className="lead">
-        Photos, portraits peints, dessins : tout ce qui montre un visage est utile. Choisissez une ou plusieurs images, puis dites qui
-        est dessus. Si le fichier porte le nom de la personne (par exemple « Emile Rabourdin.jpg »), le site la reconnaît tout seul.
-        Roman regarde chaque image avant qu'elle apparaisse sur la fiche.
+        Choisissez une ou plusieurs photos, puis dites qui est dessus. Roman les regarde, et elles apparaissent sur les fiches.
       </p>
       {!P && <p className="lead">{panne ? 'Les fiches ne se chargent pas. Rechargez la page.' : 'Chargement des fiches…'}</p>}
       {P && (
@@ -128,14 +126,17 @@ export default function PhotosEnvoi() {
           >
             <input type="file" multiple accept="image/jpeg,image/png,image/webp" onChange={(e) => { add(e.target.files); e.target.value = ''; }} />
             <strong>Choisir des photos</strong>
-            <span>ou les glisser ici, depuis votre ordinateur ou depuis une autre page web. JPG, PNG ou WEBP, 8 Mo au plus.</span>
+            <span><span className="seul-souris">Ou glissez-les ici. </span>Photos, tableaux, dessins : 8 Mo au plus par image.</span>
           </label>
+          <details className="plus">
+          <summary>L'image est sur un site internet ?</summary>
           <form className="ph-link" onSubmit={(e) => { e.preventDefault(); addUrl(link); }}>
-            <label>Ou coller l'adresse d'une image trouvée en ligne
+            <label>Collez son adresse
               <input type="url" value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://…/portrait.jpg" />
             </label>
             <button type="submit" disabled={!/^https?:\/\//i.test(link)}>Ajouter</button>
           </form>
+          </details>
 
           {items.length > 0 && (
             <ul className="ph-list">

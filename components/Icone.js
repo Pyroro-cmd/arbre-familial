@@ -15,6 +15,10 @@ const D = {
   recits: <path d="M12 6.4C10 4.9 7 4.4 3.5 4.9v13.2c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V4.9C17 4.4 14 4.9 12 6.4zM12 6.4v13.2" />,
   metiers: <><rect x="3.5" y="7.8" width="17" height="11.7" rx="2" /><path d="M9 7.8V5h6v2.8M3.5 13h17" /></>,
   points: <g fill="currentColor" stroke="none"><circle cx="5.5" cy="12" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="18.5" cy="12" r="2" /></g>,
+  photo: <><rect x="3" y="7" width="18" height="12.5" rx="2.5" /><path d="M8.5 7l1.4-2.5h4.2L15.5 7" /><circle cx="12" cy="13.2" r="3.5" /></>,
+  bulle: <path d="M4 5h16v11.5h-8.5L7 20v-3.5H4z" />,
+  couleurs: <><circle cx="9" cy="9.5" r="5" /><circle cx="15.2" cy="9.5" r="5" /><circle cx="12.1" cy="15" r="5" /></>,
+  imprimer: <><path d="M7 9V4h10v5M7 17H4V9h16v8h-3" /><rect x="7" y="14" width="10" height="6" /></>,
   loupe: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L21 21" /></>,
 };
 export default function Icone({ n, t = 18 }) {

@@ -420,9 +420,17 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Vitesse : la roue n'est calculée qu'une fois la taille de l'écran connue (elle l'était deux fois) ; `/api/arbre` est demandé avant le code du site (`preload`, `app/page.js`).
 - `components/Astuce.js` : une phrase d'aide, aux trois premières visites, qui s'efface au premier toucher.
 
+## Fiche, métiers, récits : l'ordre des informations (24 décembre 2026, Roman)
+
+- `Fiche.js` : `Fait` = un élément d'archive (`LONG` = 260 caractères avant « Lire la suite », `DEBUT` = 8 éléments montrés d'une longue liste ; la recherche ouvre toujours l'élément trouvé).
+  `Proches` = les proches avec leur photo et leur nom d'usage. `sommaire` = les parties présentes ; `aller(id)` y mène. La photo du haut n'est pas répétée dans les images.
+- `Metiers.js` : `Volet` = une question et sa réponse, calculée d'après le choix fait en haut ; `PHRASE` = la phrase du haut selon le premier secteur.
+- `Recits.js` : `une` = « Pour commencer » (téléphone) : récits marquants avec une image, du plus récent au plus ancien, jamais deux fois la même image.
+- `metierEcrit` (`lib/names.js`) : le métier dans une phrase, sans majuscules au milieu.
+
 ### Tests à refaire après un changement d'écran ou de navigation
 
 Dans `scripts/tests/` (Python, Playwright, moteurs WebKit = Safari et Chromium ; envois simulés, rien n'est écrit dans la base) :
-`parcours.py` (216 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
+`parcours.py` (245 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
 `hasard.py` (touchers au hasard), `glisse.py` (pousser, tirer, balayer), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
 

@@ -88,6 +88,14 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
   jamais posée par-dessus les voisines, un nom ou un « i ». Très petite, elle prend un ton sépia clair, le même pour toutes ; elle retrouve ses couleurs en grandissant.
 - **Case ou carte choisie** : jamais de contour noir (Roman, 24 décembre 2026 : « trop dur »). Elle est soulevée par une ombre douce, avec un trait fin (1,5 px) de sa propre
   couleur, un peu plus foncée ; les autres pâlissent.
+- **L'essentiel d'abord** (Roman, 24 décembre 2026 : « imaginer un parcours utilisateur classique »). Chaque page répond à une question dans l'ordre où un cousin se la pose, et le
+  détail s'ouvre au toucher. Une page = une idée en haut, un seul bouton foncé, le reste plus discret ; pas deux fois la même information.
+  - **Fiche** : qui (photo, nom, dates, métier, lien) ; sa vie en quatre lignes (naissance, mariage, enfants, décès) ; ce qu'il y a à lire (récit, personnalité) et à voir (ses ancêtres, ses lieux) ;
+    sommaire qui reste en haut ; sa vie ; archives et faits ; sa famille ; récits ; personnalités ; participer ; sources. Les archives restent avant la famille (Nils).
+  - **Un élément d'archive** : l'histoire, coupée à quatre lignes si elle est longue ; dessous, en petit, l'étiquette et la source. Plus de onze éléments : huit, puis un bouton.
+  - **Récits** (téléphone) : « Pour commencer » en images, puis la date du jour, puis tout par siècle. Dans un récit : titre, images, texte ; la fiabilité en un mot en haut, en détail à la fin.
+  - **Métiers** : une phrase, les barres, puis des questions avec leur réponse en une ligne ; le tableau ou la liste s'ouvre au toucher.
+  - **Première visite sur téléphone** : une phrase dit ce que montre la roue ; elle s'efface au premier toucher. Pas de page d'accueil.
 - **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
 - **Branches** : cases pleines de la couleur du grand-parent.
 - **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.

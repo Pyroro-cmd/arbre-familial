@@ -9,6 +9,9 @@ Sur téléphone : les quatre pages en bas de l'écran, avec « Plus » ; la rech
 Toucher quelqu'un montre sa petite fiche, avec ses parents, son conjoint et ses enfants : un toucher sur l'un d'eux y mène. On pousse la petite
 fiche vers le haut pour tout lire, vers le bas pour la fermer ; on balaie un récit sur le côté pour lire le suivant.
 
+**Fiche d'une personne** : d'abord l'essentiel (qui, naissance, mariage, enfants, décès), le récit ou la personnalité qui la concerne, « Ses ancêtres » et « Ses lieux » ;
+puis un sommaire : sa vie, ses archives, sa famille, ses récits, et comment participer. Les textes longs se déplient avec « Lire la suite ».
+
 **Questions à poser en famille** (« Plus » sur téléphone, page Récits ou Portraits, ou directement `#v=questions`) : une trentaine de
 questions auxquelles aucune archive ne répond, avec ce que l'on sait déjà. « Raconter » ouvre le formulaire de souvenir de la
 personne (écrire, parler, photographier un papier) ; « Imprimer la feuille » donne une version papier avec des lignes pour écrire.

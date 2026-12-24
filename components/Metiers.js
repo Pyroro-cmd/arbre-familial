@@ -1,9 +1,12 @@
 'use client';
 import { useMemo, useState } from 'react';
+import Icone from './Icone';
 import { SECTEURS, AUTRES, NOM, EPOQUES, buildMetiers, transmission } from '@/lib/metiers';
 import { years } from '@/lib/model';
 import { BRANCHES, BRANCH_ORDER } from '@/lib/colors';
 
+// la phrase du haut, selon le premier secteur
+const PHRASE = { terre: 'vivaient de la terre' };
 const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
 const fmt = (n) => n.toLocaleString('fr-FR');
 
@@ -41,6 +44,16 @@ function People({ list, P, onOpen, max = 60 }) {
         <button className="linkbtn met-more" onClick={() => setAll(!all)}>{all ? 'Voir moins' : `Voir les ${list.length} personnes`}</button>
       )}
     </>
+  );
+}
+
+// Une question, sa réponse en une phrase ; le détail s'ouvre au toucher (Roman, 24 décembre 2026 : l'essentiel d'abord).
+function Volet({ titre, reponse, children }) {
+  return (
+    <details className="met-sec met-volet">
+      <summary><h3>{titre}</h3><span>{reponse}</span><Icone n="droite" t={18} /></summary>
+      <div>{children}</div>
+    </details>
   );
 }
 
@@ -89,15 +102,20 @@ export default function Metiers({ model, onOpen }) {
   const avecCharge = rows.filter((r) => r.charges.length);
   const autres = AUTRES.map((s) => ({ ...s, list: rows.filter((r) => !r.travaille && r.sect === s.k) }));
 
+  // les réponses en une phrase
+  const pleines = EPOQUES.filter((e) => epN[e.k] >= 10), s1 = bySect[0], part = (e) => pct(cell(s1.k, e.k).length, epN[e.k]);
+  const siecle = (e) => (/^[XVI]/.test(e.nom) ? 'au ' : '') + e.nom.replace(' s.', ' siècle');
+  const siecles = s1 && pleines.length > 1 ? `${s1.nom} : ${part(pleines[0])} % ${siecle(pleines[0])}, ${part(pleines[pleines.length - 1])} % ${siecle(pleines[pleines.length - 1])}` : 'La part de chaque métier, siècle par siècle';
+  const enTete = BRANCH_ORDER.map((b) => { const c = {}; W.forEach((x) => { if (x.branche === b) c[x.sect] = (c[x.sect] || 0) + 1; }); const t = Object.entries(c).sort((x, y) => y[1] - x[1])[0]; return t && t[0]; }).filter(Boolean);
+  const branches = s1 ? `${s1.nom} en tête dans ${enTete.filter((k) => k === s1.k).length} branches sur ${enTete.length}` : '';
+
   return (
     <div className="metiers">
       <div className="met-body">
         <header className="met-head">
           <h2>Les métiers de la famille</h2>
-          <p>
-            {fmt(all.length)} personnes de l'arbre ont une activité connue. Parmi elles, <b>{fmt(all.filter((r) => r.travaille).length)} travaillaient</b> ;
-            les autres vivaient de leurs biens, étaient déclarées « au foyer », ou n'ont qu'une charge connue (échevin, bailli…).
-          </p>
+          <p className="met-phrase">{bySect.length > 0 ? <><b>{pct(bySect[0].list.length, W.length)} %</b> {PHRASE[bySect[0].k] || `travaillaient dans « ${bySect[0].nom.toLowerCase()} »`}.</> : 'Aucun métier connu pour ce choix.'}</p>
+          <p>On connaît le métier de {fmt(W.length)} personnes{cote === 'tous' && qui === 'tous' && !directOnly ? ` sur les ${fmt(Object.keys(P).length)} de l'arbre` : ' pour ce choix'}.</p>
           <div className="met-filters">
             <Seg label="Côté" value={cote} onChange={setCote} options={[['tous', 'Les deux'], ['c', 'Côté Carole'], ['o', 'Côté Olivier']]} />
             <Seg label="Qui" value={qui} onChange={setQui} options={[['tous', 'Tous'], ['M', 'Hommes'], ['F', 'Femmes']]} />
@@ -106,8 +124,8 @@ export default function Metiers({ model, onOpen }) {
         </header>
 
         <section className="met-sec">
-          <h3>Parmi ceux qui travaillaient, quels métiers ?</h3>
-          <p className="met-note">{fmt(W.length)} personnes. Une personne compte une fois, pour le premier métier cité. Touchez une barre pour voir les personnes.</p>
+          <h3>De quoi vivaient-ils ?</h3>
+          <p className="met-note">Touchez une ligne pour voir les personnes.</p>
           {!W.length && <p>Aucune personne avec un métier connu pour ce choix.</p>}
           <ul className="met-bars">
             {bySect.map((s) => (
@@ -124,8 +142,7 @@ export default function Metiers({ model, onOpen }) {
           </ul>
         </section>
 
-        <section className="met-sec">
-          <h3>D'un siècle à l'autre</h3>
+        <Volet titre="D'un siècle à l'autre" reponse={siecles}>
           <p className="met-note">Part de chaque secteur parmi ceux qui travaillaient, selon le siècle de naissance. Plus la case est foncée, plus la part est grande. Touchez une case pour voir les personnes.</p>
           <div className="met-table-wrap">
             <table className="met-table">
@@ -159,11 +176,10 @@ export default function Metiers({ model, onOpen }) {
             return <div className="met-open"><p className="met-note"><b>{NOM[s]}, {EPOQUES.find((x) => x.k === e).nom}</b></p><People list={cell(s, e)} P={P} onOpen={onOpen} /></div>;
           })()}
           <p className="met-note">Une colonne en gris compte moins de 10 personnes : ses pourcentages disent peu de chose.</p>
-        </section>
+        </Volet>
 
         {cote === 'tous' && (
-          <section className="met-sec">
-            <h3>Branche par branche</h3>
+          <Volet titre="Branche par branche" reponse={branches}>
             <p className="met-note">Les deux secteurs les plus fréquents dans chaque branche (grand-parent de Carole ou d'Olivier).</p>
             <ul className="met-bars">
               {BRANCH_ORDER.map((b) => {
@@ -186,11 +202,10 @@ export default function Metiers({ model, onOpen }) {
                 );
               })}
             </ul>
-          </section>
+          </Volet>
         )}
 
-        <section className="met-sec">
-          <h3>Les métiers les plus fréquents</h3>
+        <Volet titre="Les métiers les plus fréquents" reponse={`${top.slice(0, 3).map(([l]) => l).join(', ')}…`}>
           <div className="chips">
             {top.map(([l, list]) => (
               <span key={l} className="chip met-chip"><span>{l}</span><small>{list.length} · {NOM[list[0].sect]}</small></span>
@@ -202,10 +217,9 @@ export default function Metiers({ model, onOpen }) {
               par exemple {plusieurs.slice(0, 3).map((r) => `${r.n} (${r.text.charAt(0).toLowerCase() + r.text.slice(1)})`).join(' ; ')}.
             </p>
           )}
-        </section>
+        </Volet>
 
-        <section className="met-sec">
-          <h3>Et les femmes ?</h3>
+        <Volet titre="Et les femmes ?" reponse={`${pct(wF, pop.F)} % ont un métier écrit, contre ${pct(wM, pop.M)} % des hommes`}>
           <div className="met-tiles">
             <div className="met-tile"><b>{pct(wM, pop.M)} %</b><span>des hommes de l'arbre ont un métier écrit ({fmt(wM)} sur {fmt(pop.M)})</span></div>
             <div className="met-tile"><b>{pct(wF, pop.F)} %</b><span>des femmes ({fmt(wF)} sur {fmt(pop.F)})</span></div>
@@ -218,10 +232,9 @@ export default function Metiers({ model, onOpen }) {
             (une « censière », une « maîtresse de poste »). Voici les activités qu'on a écrites pour elles :
           </p>
           {femmes.length ? <People list={femmes} P={P} onOpen={onOpen} max={40} /> : <p className="met-note">Aucune pour ce choix.</p>}
-        </section>
+        </Volet>
 
-        <section className="met-sec">
-          <h3>De père en fils</h3>
+        <Volet titre="De père en fils" reponse={tr.paires ? `${pct(tr.memeSecteur, tr.paires)} % des enfants restent dans le secteur de leur père` : 'Pas assez de cas connus pour ce choix'}>
           {tr.paires ? (
             <>
               <div className="met-tiles">
@@ -246,10 +259,9 @@ export default function Metiers({ model, onOpen }) {
               <p className="met-note">Part des enfants qui restent dans le secteur du père, selon leur siècle de naissance.</p>
             </>
           ) : <p className="met-note">Pas assez de pères et d'enfants dont on connaît le métier pour ce choix.</p>}
-        </section>
+        </Volet>
 
-        <section className="met-sec">
-          <h3>Au service du village et de la ville</h3>
+        <Volet titre="Au service du village et de la ville" reponse={`${avecCharge.length} personnes ont tenu une charge : échevin, bailli…`}>
           <p>
             {avecCharge.length} personnes ont tenu une charge, le plus souvent en plus de leur métier. Dans la Flandre d'Ancien Régime, les
             <b> échevins</b> jugeaient et géraient la paroisse, le <b>bailli</b> représentait le seigneur, et son <b>lieutenant</b> le
@@ -260,10 +272,9 @@ export default function Metiers({ model, onOpen }) {
               <span key={c} className="chip met-chip"><span>{c}</span><small>{list.length} personne{list.length > 1 ? 's' : ''}</small></span>
             ))}
           </div>
-        </section>
+        </Volet>
 
-        <section className="met-sec">
-          <h3>Ceux qui ne travaillaient pas (ou pas d'un métier écrit)</h3>
+        <Volet titre="Ceux qui ne travaillaient pas (ou pas d'un métier écrit)" reponse={`${autres.reduce((n, x) => n + x.list.length, 0)} personnes : rentiers, « au foyer »…`}>
           <ul className="met-list">
             {autres.map((s) => (
               <li key={s.k}><b>{s.nom}</b> : {s.list.length} ({s.d}){s.list.length > 0 && <> ; par exemple {s.list.slice(0, 3).map((r, i) => (
@@ -272,7 +283,7 @@ export default function Metiers({ model, onOpen }) {
             ))}
             <li><b>Une charge seulement</b> : {rows.filter((r) => !r.sect && r.charges.length).length} (échevin, bailli… sans métier écrit)</li>
           </ul>
-        </section>
+        </Volet>
 
         <p className="met-note met-method">
           Méthode : le métier vient du champ « métier » des fiches et, sinon, du début de la note quand il nomme clairement un métier.

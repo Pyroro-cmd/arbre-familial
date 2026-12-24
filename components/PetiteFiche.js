@@ -8,7 +8,7 @@ import { EtoilePerso } from './Personnalites';
 import { useGlisser } from '@/lib/glisser';
 import { relation, years } from '@/lib/model';
 import { parentsDe } from '@/lib/roue';
-import { shortName, prenom } from '@/lib/names';
+import { shortName, prenom, metierEcrit } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
 
 const Silhouette = () => <span className="rond pt-sil" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="7" /><ellipse cx="20" cy="38" rx="13" ry="12" /></svg></span>;
@@ -44,7 +44,7 @@ export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche
           <button onClick={onFiche}>
             <h2>{shortName(P, id)}</h2>
             <span>{relation(model, id).text}</span>
-            {years(p) && <span>{years(p, true)}</span>}
+            {(years(p) || p.job) && <span className="carte-dates">{[years(p, true), metierEcrit(p.job)].filter(Boolean).join(', ')}</span>}
           </button>
         </div>
         <div className="carte-actions">

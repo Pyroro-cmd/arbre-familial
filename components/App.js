@@ -25,6 +25,7 @@ import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Legende from './Legende';
 import PetiteFiche from './PetiteFiche';
+import { Fenetre as Personnalites } from './Personnalites';
 import Astuce from './Astuce';
 import { BRANCHES } from '@/lib/colors';
 
@@ -96,6 +97,7 @@ export default function App() {
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [cote, setCote] = useState(null); // roue : null = Carole et Olivier, sinon « carole » ou « olivier » seulement
   const [menu, setMenu] = useState(false); // téléphone : le menu ouvert
+  const [perso, setPerso] = useState(false); // la liste des personnalités, depuis « Plus »
   const [hCarte, setHCarte] = useState(250); // hauteur de la petite fiche : la roue lui laisse la place
   const [pres, setPres] = useState(false); // on a zoomé sur la roue
   const [cherche, setCherche] = useState(false); // téléphone : la recherche ouverte dans la barre du haut
@@ -471,10 +473,11 @@ export default function App() {
   const Menu = menu && (
     <div className="menu" role="dialog" aria-label="Plus" onClick={() => setMenu(false)}>
       <nav onClick={(e) => e.stopPropagation()}>
-        <button onClick={() => ouvrir('questions')}>Questions à poser en famille</button>
-        <a href="/photos">Envoyer des photos</a>
-        <button onClick={() => { setMenu(false); allerA('cercle'); setShowKey(true); }}>Que veulent dire les couleurs ?</button>
-        <button onClick={() => { setMenu(false); setImpression({ root: cote }); }}>Imprimer la roue</button>
+        <a href="/photos"><Icone n="photo" t={22} />Envoyer des photos</a>
+        <button onClick={() => ouvrir('questions')}><Icone n="bulle" t={22} />Questions à poser en famille</button>
+        <button onClick={() => { setMenu(false); setPerso(true); }}><Icone n="etoile" t={22} />Personnalités autour de la famille</button>
+        <button onClick={() => { setMenu(false); allerA('cercle'); setShowKey(true); }}><Icone n="couleurs" t={22} />Que veulent dire les couleurs ?</button>
+        <button onClick={() => { setMenu(false); setImpression({ root: cote }); }}><Icone n="imprimer" t={22} />Imprimer la roue</button>
       </nav>
     </div>
   );
@@ -546,7 +549,7 @@ export default function App() {
                 ? <Fil model={model} id={selected || center} cle={filCle} center={cartesBr ? center : null} ligne onOpen={surFil} onHome={cartesBr ? () => allerChez(null) : () => { fermerFiche(); wheelRef.current && wheelRef.current.home(); }} />
                 : phone ? (lieuDit
                   ? <p className="ou-tel"><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong><br />{lieuDit.gens > 3 ? `${lieuDit.gens} générations avant ${lieuDit.de}` : lieuDit.lien}</p>
-                  : <Astuce cle={cartesBr ? 'branches' : 'roue'} haut={cartesBr} key={shape}>{cartesBr ? 'Au-dessus de chaque personne, ses parents. «\u00a0Suite\u00a0» mène à leurs ancêtres.' : 'Touchez quelqu\'un, ou écartez deux doigts pour zoomer.'}</Astuce>)
+                  : <Astuce cle={cartesBr ? 'branches' : 'roue'} haut={cartesBr} key={shape}>{cartesBr ? 'Au-dessus de chaque personne, ses parents. «\u00a0Suite\u00a0» mène à leurs ancêtres.' : <><strong>L'arbre de Carole et Olivier</strong>Ils sont au centre. Autour d'eux, leurs parents, puis leurs grands-parents, et ainsi de suite. Touchez quelqu'un pour le découvrir.</>}</Astuce>)
                 : lieuDit
                   ? <p className="fil fil-ligne fil-aide"><span><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong><br />{lieuDit.gens > 3 ? `${lieuDit.gens} générations avant ${lieuDit.de}` : lieuDit.lien}{lieuDit.gens > 3 && lieuDit.an ? `, vers ${lieuDit.an}` : ''}</span></p>
                   : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</> : <>Zoomez avec deux doigts ou avec la molette,<br />touchez un <i className="info-i">i</i> pour lire une histoire.</>}</span></p>
@@ -631,6 +634,7 @@ export default function App() {
           onNotice={(i) => lireRecit(i, selected, filCle)} />
       )}
       {impression && <Imprimer model={model} root={impression.root} cle={impression.root ? cleDe(P, impression.root) : ''} direct={direct} photos={photos} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
+      {perso && <Personnalites model={model} onOpen={(id) => openPerson(id)} onRecit={(i) => lireRecit(i, null)} onClose={() => setPerso(false)} />}
       {Menu}
       {Onglets}
     </div>

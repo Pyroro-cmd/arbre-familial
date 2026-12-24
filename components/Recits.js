@@ -2,7 +2,7 @@
 import Icone from './Icone';
 import { useMemo, useState, useEffect, useRef, Fragment } from 'react';
 import { keyYear, century, MARQUANTS, imagesDuRecit, vuesDesLieux } from '@/lib/recits';
-import { borner, cadrage } from '@/lib/photos';
+import { borner, cadrage, vignette } from '@/lib/photos';
 import Rond from './Rond';
 import CeJour from './CeJour';
 import { useCouche } from '@/lib/retour';
@@ -121,6 +121,9 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
   const n = cur != null ? N[cur] : null;
   const P = model.P;
   const images = useMemo(() => { const v = vuesDesLieux(P); return N.map((x) => imagesDuRecit(x, P, v)); }, [N, P]);
+  // téléphone : quelques récits marquants, en images, les plus proches de nous d'abord
+  const une = useMemo(() => N.map((n, i) => ({ n, i, y: keyYear(n) })).filter((x) => MARQUANTS.has(x.n.t) && images[x.i][0]).sort((a, b) => (b.y || 0) - (a.y || 0))
+    .filter((x, k, l) => l.findIndex((z) => images[z.i][0].im.src === images[x.i][0].im.src) === k).slice(0, 8), [N, images]); // jamais deux fois le même visage
   // la liste suit le récit ouvert
   const liste = useRef(null);
   useEffect(() => { const b = liste.current && liste.current.querySelector('li .on'); if (b) b.scrollIntoView({ block: 'nearest' }); }, [cur]);
@@ -138,7 +141,17 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
       <div className={'recits-list' + (n ? ' has-open' : '')} ref={liste}>
         <header>
           <h2>Récits</h2>
-          <p>{N.length} histoires tirées de l'arbre, de la plus ancienne à la plus récente. Une barre dit à quel point chacune est sûre.</p>
+          <p>{N.length} histoires tirées de l'arbre.</p>
+          {une.length > 0 && (
+            <div className="r-une">
+              <h3>Pour commencer</h3>
+              <div>{une.map(({ i, n: x }) => { const im = images[i][0].im; return (
+                <button key={i} onClick={() => choisir(i)}>
+                  <img src={im.v ? vignette({ src: im.src, v: im.v }, 384) : im.src} alt="" loading="lazy" onError={(e) => { if (e.currentTarget.src !== im.src) e.currentTarget.src = im.src; }} />
+                  <strong>{x.t}</strong><small>{x.p}</small>
+                </button>); })}</div>
+            </div>
+          )}
           <CeJour model={model} onOpen={onOpen} />
           <div className="seg recits-seg">
             <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
@@ -153,6 +166,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
           </label>
           <button className="r-hasard" onClick={() => choisir(auHasard(cur))}><span className="r-long">Lire un récit au hasard</span><span className="r-court">Au hasard</span></button>
           <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
+          {groups.length > 3 && <nav className="r-siecles" aria-label="Aller à un siècle">{groups.map((g, i) => <button key={g.h} onClick={() => liste.current.querySelectorAll('.r-cent')[i].scrollIntoView({ behavior: 'smooth', block: 'start' })}>{g.h.replace(' siècle', '')}</button>)}</nav>}
         </header>
         {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
         {groups.map((g) => (
@@ -187,12 +201,8 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
             <button disabled={avant == null} onClick={() => vers(avant, -1)} title={avant != null ? N[avant].t : undefined} aria-label="Récit précédent"><Icone n="gauche" t={14} /> Précédent</button>
             <button disabled={apres == null} onClick={() => vers(apres, 1)} title={apres != null ? N[apres].t : undefined} aria-label="Récit suivant">Suivant <Icone n="droite" t={14} /></button>
           </div>
-          <p className="r-meta">{n.p}, {n.th}</p>
+          <p className="r-meta">{n.p}, {n.th.toLowerCase()} <span className={'conf conf-' + (n.fi >= 65 ? 'sur' : n.fi >= 45 ? 'probable' : 'averifier')}>{fiabilite(n.fi)}</span></p>
           <h2>{n.t}</h2>
-          <div className="fiab" title="Fiabilité estimée">
-            <div className="fiab-bar"><i style={{ width: `${n.fi}%` }} /></div>
-            <span>{fiabilite(n.fi)[0].toUpperCase() + fiabilite(n.fi).slice(1)} (fiabilité estimée à {n.fi} %)</span>
-          </div>
           <Images liste={images[cur]} P={P} onOpen={onOpen} />
           {n.x.map((t, i) => <p key={i}>{t}</p>)}
           <Figure f={n.f} />
@@ -219,7 +229,8 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
             </ul>
             </>
           )}
-          {n.s && <p className="src">Origine des données : {n.s}</p>}
+          <p className="src">Ce récit est {fiabilite(n.fi)} : nous estimons sa fiabilité à {n.fi} %.{n.s ? ` Origine des données : ${n.s}` : ''}</p>
+          {avant != null && <button className="r-apres r-avant" onClick={() => vers(avant, -1)}><Icone n="gauche" t={16} /><small>Récit précédent</small>{N[avant].t}</button>}
           {apres != null && <button className="r-apres" onClick={() => vers(apres, 1)}><small>Récit suivant</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
         </article>
       )}
