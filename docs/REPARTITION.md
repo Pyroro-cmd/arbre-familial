@@ -79,13 +79,13 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 |---|---|---|---|
 | N1 | Angélique Dodet : corriger la phrase sur Carbonel, envoyer les courriels (hôpital du Rouvray, AD76), puis points 1 à 3 de « Que chercher de nouveau » (`docs/PISTES.md`) | courriels partis, 3 recherches faites ou closes | fait (23 décembre) pour les recherches ; restent les deux courriels, à envoyer par Nils |
 | N2 | Noël : interroger les anciens (qui est sur les photos, surnoms, métiers, dates), photographier albums et papiers | notes et photos rapportées | à faire, 24-25 décembre |
-| N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | à faire |
+| N3 | Album Certain (16 photos) : vérifier les légendes (photo 2 surtout), envoyer sur `/photos` | 16 photos proposées ; Roman valide | accord de Roman (24 décembre) ; envoi à faire par Nils |
 | N4 | Céleste Hortense Vimont (`fv_vimont1833`), seule personne de la génération 4 sans parents : finir la lettre B des mariages de Dreux 1863-1872, puis 1853-1862 ; sinon son décès (Dreux, 1916). Méthode dans `docs/PISTES.md` | ses parents trouvés, fiches créées | fait (23 décembre) : parents, grands-parents et quatre arrière-grands-parents, 17 fiches |
 | N5 | Génération 5 sans parents : d'abord Nathalie Vercamer (1810-1878) et Jean François Agache (1798-1858), puis Grivot, Dufour, Fery, Jacquot, Pinsivy, Le Coedic, Saladin, Hervault, puis les parents Auffret, Guédès, Cévaër, Guillamot | 14 personnes à traiter | fait (23 décembre) : les 14 personnes ont leurs parents (Marie Rose Le Coedic confirmée par un index) |
 | N7 | Fiches en une seule liste chronologique, ligne métier / mandat en haut : **toutes les fiches (près de 3 000)**. Dates `d` déjà posées sur les « Archives et faits » ; restent les métiers cachés dans les notes à remettre dans `job`, dans l'ordre | toutes les fiches relues | plus tard (demande de Nils) |
 | N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | fait (23 décembre) : 21 sur 21 ont leurs « Archives et faits », tous par des actes lus ; compléments en Belgique dans `docs/PISTES.md` |
 | N8 | Poser le widget du jour sur son téléphone : demander à son Claude de suivre `widget-du-jour/LISEZMOI.md` | widget posé, grand carré | fait (23 décembre) : widget créé, à poser sur le téléphone |
-| N9 | Appliquer le lot du Hainaut ; liens avec des personnalités connues (Rousseau et autres), portraits et histoires | lot en ligne, liens vérifiés ou écartés, récits et portraits ajoutés | en cours (Roman, 24 décembre) |
+| N9 | Appliquer le lot du Hainaut ; liens avec des personnalités connues (Rousseau et autres), portraits et histoires | lot en ligne, liens vérifiés ou écartés, récits et portraits ajoutés | fait (24 décembre) ; suites dans `docs/PISTES.md` |
 
 ## Demandes à l'autre
 

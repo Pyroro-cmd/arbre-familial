@@ -186,7 +186,7 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 - **Baptêmes et mariages de Dixmude avant 1796** : pas dans l'index, registres à parcourir. **Leers, Mouscron, Néchin, Dottignies** (Hainaut) : pas dans l'index non plus.
 - **Reste** : registres à lire pour tout ce qui est noté « relevé » ; décès de Charles Robert van Hille en 1893 ; Pauline van Hille morte en 1842 ou 1847 ; baptêmes de Caroline van Hille (juin ou juillet 1773) et de Louis van Renynghe (1771) ; mariage van Renynghe-Vandewalle vers 1770 (peut-être à Oxelaëre, Nord) ; noms Vanderiser et Vandersosse (ou Vandenbosse) ; enfants morts jeunes de Charles Robert et Virginie (1825, 1827) et Jules (1828-1856).
 
-**Hainaut (Néchin, Leers, Mouscron, Dottignies), 24 décembre 2026 : 36 actes ou relevés trouvés, à écrire dans la base** (`scripts/archives/2026-12-24-hainaut-A-APPLIQUER.json` : tout y est, avec les liens).
+**Hainaut (Néchin, Leers, Mouscron, Dottignies), 24 décembre 2026 : 36 actes ou relevés trouvés, mis sur les fiches le même jour** (`scripts/archives/2026-12-24-hainaut.json`, avec les liens).
 - Tables alphabétiques très pratiques : elles donnent l'année et la page, et la page est le numéro de l'image. Le verso d'une page est à gauche de l'image suivante. Registres : Mouscron baptêmes 209637, mariages 209638, sépultures 209639 ; Dottignies 209303, 209304, 209305 ; Luingne 209495 ; Néchin film `527_0283_000_00127_000` (A baptêmes, B mariages, C sépultures ; volume 1 : image = 270 moins la page).
 - Leers-Nord : cahiers annuels, sans images pour 1767, 1769 et 1770-1780 (donc pas le baptême de Julien Joseph Delreux, 1776).
 - Dixmude : registres paroissiaux perdus, sauf 1650-1664, 1779 et la garnison (1671-1759).
@@ -820,3 +820,11 @@ Claude ne les accepte pas à la place de la famille ; Roman ou Nils doit donner 
 **Van Renynghe, papiers de Bruges** (fonds BE-A0513.362, inventaire en ligne, papiers à lire sur place) : n° 116 à 118 (Louis Benoît), 155 à 161 (Charles-Louis), 261 à 298 (famille du Flocq).
 L'inventaire remonte à Jan van Renynghe et Anna Cheijs, puis Nicolas et Anna Thérèse Bulteel, parents de Nicolas François : deux générations à confirmer par des actes.
 L'inventaire nomme la seconde femme de Louis Benoît Marie Thérèse de Kytspotter, l'acte de décès de 1833 Anne Marie Dekytspotter.
+
+## Personnalités connues (24 décembre 2026, Roman)
+
+- **Rousseau** : Denis Rousseau et Jacqueline Regnault (ou Renault), parents de Marie Anne (vers 1685-1710), mariée en 1700 à Robert Thirouin (1675-1739). Arbres Geneanet anceaume, baspeyras, pierfit, pdelaubier : aucun ne remonte au-delà de Denis. Famille du philosophe : Didier, né à Paris, à Genève vers 1549, citoyen en 1555 ; origine à Montlhéry non prouvée. Prochaine étape : lire le mariage de 1700 (lieu à trouver).
+- **Méthode** : les pages `gw.geneanet.org/<membre>/cousinstar` donnent le premier couple commun ; le chercher ensuite dans l'arbre. Geneastar refuse la lecture automatique.
+- **Couples retrouvés dans l'arbre** : Philippe Delebecque et Marguerite Marie Delespaul (Liénart, Jean Prouvost, Michel Desjoyeaux) ; Jean Castel et Marguerite Lézy (Marcel Lefebvre) ; Michel Courouble et Antoinette Jeanne Castel (Joseph Lefebvre, Laurent Wauquiez) ; Jacques Desreumaux et Pasque Meurisse (Marcel Lefebvre) ; Jacques Pierre Lefebvre et Marie Noëlle Beuscart (Gabriel de Broglie, couple aux dates impossibles dans l'arbre). Peut-être Pierre Delebecque et Jeanne Fremault (Émile Delchambre, champion olympique d'aviron en 1900). Personnes vivantes : pas sur le site.
+- **Pas retrouvés** : Mullier-d'Halluin et Lepoutre-Mullier (Raymond Devos), Roussel-Mouton (Albert Roussel, compositeur), Desplanques-Lamerand (Eugène Motte).
+- **De Gaulle** : Geneastar donne Michel Coisne et Marie Françoise Rouzé, l'arbre Michel Coisne et Marie Lewille : à trancher.

@@ -322,3 +322,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Le widget ne se connecte à rien : les dates sont écrites dedans. Il ouvre le site avec `#p=<id>` (personne) et `#v=recits&n=<début du titre>` (récit ;
   `adresse` et `recitVoulu` dans `components/App.js`, même règle d'écriture dans `faire.mjs`).
 - Chaque compte Claude a son propre artefact (type « iPhone widget ») ; un widget ne se partage pas.
+
+## Appliquer un gros lot et ranger des images libres (24 décembre 2026)
+
+- Gros lot : pousser le JSON sur GitHub, le faire lire par la base avec `net.http_get` (adresse avec le numéro du commit), vérifier son `md5` dans `net._http_response`, puis l'appliquer en une requête.
+- Images libres : fichiers dans `public/images/personnalites/`, adresse complète du site dans `images.path`. Wikimedia répond 429 si l'on va trop vite : un `User-Agent` clair et 12 secondes entre deux images.
