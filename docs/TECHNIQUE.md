@@ -136,7 +136,9 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 - Carte, « Voyages remarquables » (`public/data/voyages.json`, fichier statique, pas dans la
   base) : Wibaux, Canterbury, Smyrne, Florence et, depuis le 12 décembre 2026, les campagnes de
   Josse Benjamin Lepoutre (12 étapes, points au cœur de chaque théâtre d'opérations).
-- Carte, modes Lieux, Berceaux, Trajets (ancien nom « Déplacements ») et Origines. Un berceau
+- Carte, modes Lieux, Trajets (`migrations`) et Origines, décrits dans `CARTES` (`MapView.js`). Depuis le 24 décembre 2026, plus de mode Berceaux : la liste est
+  dans le panneau de Lieux, les grands voyages dans celui de Trajets. Trajets : une flèche par couple de lieux et par branche, épaisseur = nombre de personnes ; couche
+  `moves-doigt` transparente et large pour toucher un trait. Un berceau
   est le lieu où une branche (tout un grand-parent) compte le plus de naissances, pas le plus
   ancien lieu du nom : pour la branche Certain c'est Conflans-Sainte-Honorine (93 naissances),
   Le Havre (5) n'a donc pas de cercle en mode Berceaux mais un point en mode Lieux.

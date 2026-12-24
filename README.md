@@ -17,7 +17,7 @@ Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à 
 - **Noms** : prénom double en entier ; un deuxième prénom est ajouté quand deux personnes proches dans le temps portent le même nom.
 - **Branches** : les mêmes ancêtres en cartes, une génération par colonne ; au bout de chaque ligne, un bouton dit combien
   d'ancêtres on connaît encore et y mène.
-- **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux, berceaux des familles, trajets, lecture chronologique, voyages remarquables
+- **Carte** (cadrée sur l'Europe dans tous les onglets) : lieux (avec le lieu principal de chaque branche), trajets en flèches et grands voyages, origines par région, lecture chronologique
   (Wibaux, Canterbury, Smyrne, Florence, campagnes de Josse Benjamin Lepoutre),
   et **Origines** : origines potentielles des ancêtres en % par région, avec l'histoire du
   peuplement de chaque région et les arrivées de peuples estimées (badge « Estimation »).

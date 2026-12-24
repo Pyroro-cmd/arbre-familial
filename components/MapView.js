@@ -5,6 +5,13 @@ import { contextAt, epoque, capital } from '@/lib/model';
 import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
+// Trois cartes, trois questions (Roman, 24 décembre 2026 : à quatre, on ne voyait pas la différence) ;
+// les berceaux des branches sont une liste dans « Lieux », les voyages remarquables sont dans « Trajets ».
+export const CARTES = [
+  ['lieux', 'Lieux', 'Où ont-ils vécu ?', 'Un rond par ville ou village. Plus il est gros, plus la famille y a eu de naissances, de mariages et de décès.'],
+  ['migrations', 'Trajets', 'Comment ont-ils bougé ?', "Chaque flèche va du lieu de naissance d'un parent à celui de son enfant, ou suit les étapes d'une vie. Touchez-la pour voir qui."],
+  ['origines', 'Origines', 'De quelles régions venons-nous ?', "Le pourcentage de chaque région, calculé d'après les lieux de naissance des ancêtres."],
+];
 const Y0 = 1300, Y1 = 2000;
 // cadrage commun à tous les onglets de la carte (Lieux, Berceaux, Trajets, Origines) :
 // l'Europe, de l'Irlande à la mer Noire (choix de Nils, 15 décembre 2026)
@@ -117,7 +124,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
       map.on('load', () => {
         enFrancais(map);
         const empty = { type: 'FeatureCollection', features: [] };
-        ['places', 'moves', 'cradles', 'route', 'stops', 'life', 'orig', 'orig-arrows'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
+        ['places', 'moves', 'route', 'stops', 'life', 'orig', 'orig-arrows'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
         map.addLayer({ id: 'orig-arrows', type: 'line', source: 'orig-arrows', layout: { 'line-cap': 'round' },
           paint: { 'line-color': ['get', 'd'], 'line-width': ['get', 'w'], 'line-opacity': 0.75, 'line-dasharray': [2, 2] } });
         map.addLayer({ id: 'orig-arrows-label', type: 'symbol', source: 'orig-arrows', layout: {
@@ -127,18 +134,17 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
         map.addLayer({ id: 'orig-label', type: 'symbol', source: 'orig', layout: {
           'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'symbol-sort-key': ['-', 0, ['get', 'r']] },
           paint: { 'text-color': ['get', 'd'], 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
-        map.addLayer({ id: 'moves', type: 'line', source: 'moves', paint: { 'line-color': ['get', 'd'], 'line-width': 1.6, 'line-opacity': 0.5 } });
-        map.addLayer({ id: 'cradles', type: 'circle', source: 'cradles', paint: { 'circle-color': ['get', 'c'], 'circle-opacity': 0.35, 'circle-radius': ['get', 'r'], 'circle-stroke-color': ['get', 'd'], 'circle-stroke-width': 1.5 } });
+        map.addLayer({ id: 'moves', type: 'line', source: 'moves', layout: { 'line-cap': 'round' }, paint: { 'line-color': ['get', 'd'], 'line-width': ['get', 'w'], 'line-opacity': 0.65 } });
+        map.addImage('pointe', pointe(), { sdf: true, pixelRatio: 2 });
+        map.addLayer({ id: 'moves-sens', type: 'symbol', source: 'moves', layout: { 'symbol-placement': 'line-center', 'icon-image': 'pointe', 'icon-size': ['get', 'p'], 'icon-rotation-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+          paint: { 'icon-color': ['get', 'd'], 'icon-halo-color': '#FFFFFF', 'icon-halo-width': 1 } });
+        map.addLayer({ id: 'moves-doigt', type: 'line', source: 'moves', paint: { 'line-width': 18, 'line-opacity': 0 } }); // zone plus large pour le doigt
         map.addLayer({ id: 'places', type: 'circle', source: 'places', paint: {
           'circle-color': ['get', 'c'], 'circle-radius': ['get', 'r'], 'circle-opacity': 0.9,
           'circle-stroke-color': ['get', 'd'], 'circle-stroke-width': 1 } });
         map.addLayer({ id: 'places-label', type: 'symbol', source: 'places', filter: ['>=', ['get', 'n'], 6], layout: {
           'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-allow-overlap': false },
           paint: { 'text-color': '#141B2B', 'text-halo-color': '#FFFFFF', 'text-halo-width': 1.6 } });
-        map.addLayer({ id: 'cradles-label', type: 'symbol', source: 'cradles', layout: {
-          'text-field': ['get', 'label'], 'text-font': ['Noto Sans Bold'], 'text-size': 13,
-          'text-variable-anchor': ['center', 'right', 'left', 'top', 'bottom', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 1.4, 'text-justify': 'auto', 'symbol-sort-key': ['-', 0, ['get', 'r']] },
-          paint: { 'text-color': ['get', 'd'], 'text-halo-color': '#FFFFFF', 'text-halo-width': 2 } });
         map.addLayer({ id: 'life', type: 'line', source: 'life', paint: { 'line-color': THREAD, 'line-width': 3 } });
         map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round' }, paint: { 'line-color': THREAD, 'line-width': 3, 'line-dasharray': [2, 1.5] } });
         map.addLayer({ id: 'stops', type: 'circle', source: 'stops', paint: { 'circle-color': THREAD, 'circle-radius': 6, 'circle-stroke-color': '#fff', 'circle-stroke-width': 2 } });
@@ -155,9 +161,13 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           const f = ev.features[0];
           setPopup({ text: f.properties.text, name: f.properties.label, x: ev.point.x, y: ev.point.y });
         });
-        map.on('click', 'cradles', clickPlace);
+        map.on('click', 'moves-doigt', (ev) => {
+          if (map.queryRenderedFeatures(ev.point, { layers: ['places', 'stops'] }).length) return; // un lieu passe avant un trait
+          const p = ev.features[0].properties;
+          setPopup({ name: `De ${p.f} à ${p.to}`, gens: JSON.parse(p.gens), x: ev.point.x, y: ev.point.y });
+        });
         map.on('click', 'orig', (ev) => { const f = ev.features && ev.features[0]; if (f) setRegion(f.properties.k); });
-        ['places', 'stops', 'cradles', 'orig'].forEach((l) => {
+        ['places', 'stops', 'moves-doigt', 'orig'].forEach((l) => {
           map.on('mouseenter', l, () => (map.getCanvas().style.cursor = 'pointer'));
           map.on('mouseleave', l, () => (map.getCanvas().style.cursor = ''));
         });
@@ -174,7 +184,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     if (!ready || !map) return;
     const byPl = {};
     for (const e of evs) {
-      if (mode === 'origines' || e.y > year) continue;
+      if (mode === 'origines' || activeVoyage || e.y > year) continue;
       if (BRANCH_ORDER.includes(e.br) && !branches.has(e.br)) continue;
       if (focusPerson && !e.ids.includes(focusPerson)) continue;
       const o = (byPl[e.pl] = byPl[e.pl] || { n: 0, br: {}, lat: e.lat, lon: e.lon });
@@ -183,22 +193,24 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     }
     const features = Object.entries(byPl).map(([name, o]) => {
       const br = dominant(o.br);
+      // dans les trajets, les lieux ne sont que de petits points gris : ce sont les flèches qui comptent
+      if (mode === 'migrations' && !focusPerson) return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] }, properties: { name, n: o.n, c: '#FFFFFF', d: '#5B667A', r: 3 } };
       return { type: 'Feature', geometry: { type: 'Point', coordinates: [o.lon, o.lat] },
         properties: { name, n: o.n, c: (BRANCHES[br] || BRANCHES.c).c, d: deep((BRANCHES[br] || BRANCHES.c).c), r: Math.min(26, 3.5 + Math.sqrt(o.n) * 2.2) } };
     });
     map.getSource('places').setData({ type: 'FeatureCollection', features });
-    // migrations
-    const mv = mode === 'migrations' ? geo.moves.filter((m) => m.y <= year && geo.places[m.f] && geo.places[m.to] && m.f !== m.to)
-      .filter((m) => branches.has(model.branchOf[m.id]) || !BRANCH_ORDER.includes(model.branchOf[m.id]))
-      .map((m) => ({ type: 'Feature', geometry: { type: 'LineString', coordinates: [[geo.places[m.f][1], geo.places[m.f][0]], [geo.places[m.to][1], geo.places[m.to][0]]] },
-        properties: { d: deep((BRANCHES[model.branchOf[m.id]] || BRANCHES.c).c) } })) : [];
+    // trajets : une flèche par couple de lieux et par branche, plus épaisse quand plusieurs personnes l'ont fait
+    const groupes = {};
+    if (mode === 'migrations' && !activeVoyage && !focusPerson) for (const m of geo.moves) {
+      const br = model.branchOf[m.id];
+      if (m.y > year || m.f === m.to || !geo.places[m.f] || !geo.places[m.to] || (BRANCH_ORDER.includes(br) && !branches.has(br))) continue;
+      (groupes[[m.f, m.to, br].join('|')] ||= { f: m.f, to: m.to, br, gens: [] }).gens.push([m.id, m.y]);
+    }
+    const point = (n) => [geo.places[n][1], geo.places[n][0]];
+    const mv = Object.values(groupes).map((g) => ({ type: 'Feature', geometry: { type: 'LineString', coordinates: [point(g.f), point(g.to)] },
+      properties: { f: g.f, to: g.to, gens: JSON.stringify(g.gens), d: vif((BRANCHES[g.br] || BRANCHES.c).c), w: Math.min(6, 1 + g.gens.length * 0.7), p: Math.min(1.3, 0.7 + g.gens.length * 0.08) } }));
     map.getSource('moves').setData({ type: 'FeatureCollection', features: mv });
-    // berceaux
-    const cr = mode === 'berceaux' ? cradles.filter((c) => c.key.startsWith('b:') && branches.has(c.key.slice(2))).map((c) => ({
-      type: 'Feature', geometry: { type: 'Point', coordinates: [c.ll[1], c.ll[0]] },
-      properties: { c: c.c, d: deep(c.c), r: 16 + Math.sqrt(c.top[0][1]) * 3.2, label: `${c.nom.replace('Branche ', '')} : ${c.place}`, name: c.place } })) : [];
-    map.getSource('cradles').setData({ type: 'FeatureCollection', features: cr });
-  }, [ready, evs, year, branches, mode, focusPerson, cradles, geo, model.branchOf]);
+  }, [ready, evs, year, branches, mode, focusPerson, activeVoyage, geo, model.branchOf]);
 
   // origines potentielles sur la carte
   useEffect(() => {
@@ -295,28 +307,29 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     return () => cancelAnimationFrame(raf);
   }, [playing]);
 
+  const ditCarte = CARTES.find(([k]) => k === mode) || CARTES[0];
+  const suivi = activeVoyage && voyages.find((v) => v.id === activeVoyage);
   const yr = Math.round(year);
   const ctx = contextAt(model.raw.frise, yr);
   const toggleBranch = (k) => setBranches((s) => { const n = new Set(s); n.has(k) ? n.delete(k) : n.add(k); return n.size ? n : new Set(BRANCH_ORDER); });
-  const atPlace = popup && popup.name && !popup.text ? evs.filter((e) => e.pl === popup.name && e.y <= year && (!focusPerson || e.ids.includes(focusPerson))).sort((a, b) => a.y - b.y) : [];
+  const atPlace = popup && popup.name && !popup.text && !popup.gens ? evs.filter((e) => e.pl === popup.name && e.y <= year && (!focusPerson || e.ids.includes(focusPerson))).sort((a, b) => a.y - b.y) : [];
 
   return (
     <div className="map-view">
       <div ref={el} className="map" />
       <div ref={panel} className={'map-panel' + (plus ? '' : ' court')}>
         <div className="seg" role="tablist" aria-label="Affichage de la carte">
-          {[['lieux', 'Lieux'], ['berceaux', 'Berceaux'], ['migrations', 'Trajets'], ['origines', 'Origines']].map(([k, t]) => (
-            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); setPlus(false); }}>{t}</button>
+          {CARTES.map(([k, t]) => (
+            <button key={k} role="tab" aria-selected={mode === k} className={mode === k ? 'on' : ''} onClick={() => { setMode(k); setRegion(null); setPlus(false); setActiveVoyage(null); setPopup(null); }}>{t}</button>
           ))}
         </div>
-        <p className="hint">
-          {mode === 'lieux' && 'Chaque point est un lieu de naissance, de mariage ou de décès : plus il est gros, plus il y en a eu. Touchez-le pour voir qui.'}
-          {mode === 'berceaux' && 'Le berceau d\'une branche est le lieu où elle compte le plus de naissances. Touchez une ligne pour y aller.'}
-          {mode === 'migrations' && 'Comment la famille s\'est déplacée : chaque trait va du lieu de naissance d\'un parent à celui de son enfant, ou d\'une étape à l\'autre d\'une vie.'}
-          {mode === 'origines' && <><span className="badge-est">Estimation</span> De quelles régions viennent les ancêtres, d'après leurs lieux de naissance. En pointillé : les peuples arrivés là avant les archives, connus par l'histoire.</>}
-        </p>
+        <div className="map-dit">
+          <h2>{suivi ? suivi.titre : ditCarte[2]}</h2>
+          {!suivi && <p className="hint">{mode === 'origines' && <span className="badge-est">Estimation</span>} {ditCarte[3]}</p>}
+          {suivi && <button className="linkbtn" onClick={() => { setActiveVoyage(null); mapRef.current && mapRef.current.fitBounds(cadre(), { padding: padOf(panel.current), duration: 1000 }); }}>Revenir à tous les trajets</button>}
+        </div>
         <button className="map-plus-btn" onClick={() => setPlus(!plus)} aria-expanded={plus}>
-          {plus ? 'Replier' : { lieux: 'Choisir une branche ou un voyage', migrations: 'Choisir une branche ou un voyage', berceaux: 'Voir la liste des berceaux', origines: 'Voir les régions, en %' }[mode]}
+          {plus ? 'Replier' : { lieux: 'Choisir une branche', migrations: 'Choisir une branche ou un grand voyage', origines: 'Voir la liste des régions' }[mode]}
         </button>
         <div className="map-plus">
         {mode === 'origines' && origins && (
@@ -342,7 +355,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
               ))}
             </ul>
             <p className="hint">
-              Chaque parent compte pour moitié. Quand un ancêtre n'a pas de lieu connu, on suppose qu'il venait de la même région que son enfant (on se mariait surtout entre voisins) : c'est le cas pour {pct(origins.suppose)} du total. Touchez une région pour lire son histoire.
+              Chaque parent compte pour moitié. Quand un ancêtre n'a pas de lieu connu, on suppose qu'il venait de la même région que son enfant (on se mariait surtout entre voisins) : c'est le cas pour {pct(origins.suppose)} du total. Touchez une région pour lire son histoire. En pointillé sur la carte : les peuples arrivés là avant les archives, connus par l'histoire.
             </p>
             <details className="socle">
               <summary>Le socle commun, il y a 8 000 à 4 500 ans</summary>
@@ -358,7 +371,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
             </button>
           ))}
         </div>}
-        {mode === 'berceaux' && [['b:', 'Tous les ancêtres d\'un grand-parent'], ['f:', 'Seulement ceux qui portent le nom']].map(([debut, titre]) => (
+        {mode === 'lieux' && !focusPerson && [['b:', 'Le lieu principal de chaque branche'], ['f:', 'Et de ceux qui portent le nom']].map(([debut, titre]) => (
           <Fragment key={debut}>
           <h3 className="cradles-titre">{titre}</h3>
           <ul className="cradles">
@@ -381,18 +394,18 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
             <button onClick={() => setFocusPerson(null)}>Tout afficher</button>
           </div>
         )}
-        <div className="voyages">
-          <h3>Voyages remarquables : touchez-en un pour le suivre</h3>
+        {mode === 'migrations' && <div className="voyages">
+          <h3>Grands voyages : touchez-en un pour le suivre</h3>
           {voyages.map((v) => (
             <button key={v.id} className={activeVoyage === v.id ? 'on' : ''} onClick={() => { setPlus(false); setFocusPerson(null); setActiveVoyage(activeVoyage === v.id ? null : v.id); }}>
               {v.titre} <small>{v.annee}</small>
             </button>
           ))}
           {activeVoyage && voyages.find((v) => v.id === activeVoyage)?.note && <p className="hint">{voyages.find((v) => v.id === activeVoyage).note}</p>}
-        </div>
+        </div>}
         </div>
       </div>
-      <div className={'timebar' + (mode === 'origines' ? ' hidden' : '')}>
+      <div className={'timebar' + (mode === 'origines' || suivi ? ' hidden' : '')}>
         <button className="play" onClick={() => { if (year >= Y1 - 1) setYear(Y0); setPlaying(!playing); }} aria-label={playing ? 'Pause' : 'Lire la chronologie'}>
           {playing ? '❚❚' : '▶'}
         </button>
@@ -409,6 +422,9 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           <button className="close" onClick={() => setPopup(null)} aria-label="Fermer">×</button>
           <strong>{popup.name}</strong>
           {popup.text && <p>{popup.text}</p>}
+          {popup.gens && (
+            <ul>{popup.gens.map(([id, y], i) => model.P[id] && <li key={i}><span className="y">{y}</span> <button className="linkbtn" onClick={() => onOpen(id)}>{model.P[id].n}</button></li>)}</ul>
+          )}
           {atPlace.length > 0 && (
             <ul>
               {atPlace.slice(0, 40).map((e, i) => (
@@ -425,6 +441,21 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
       )}
     </div>
   );
+}
+
+// couleur d'une flèche : celle de la branche, plus soutenue, pour qu'un trait fin se voie sur le fond gris
+function vif(hex) {
+  const v = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)), haut = Math.max(...v);
+  return 'rgb(' + v.map((x) => Math.round(Math.max(0, haut - (haut - x) * 2.1) * 0.8)).join(',') + ')';
+}
+
+// la pointe des flèches : un triangle vers la droite, coloré par la carte
+function pointe() {
+  const c = document.createElement('canvas');
+  c.width = c.height = 28;
+  const x = c.getContext('2d');
+  x.beginPath(); x.moveTo(6, 4); x.lineTo(25, 14); x.lineTo(6, 24); x.closePath(); x.fill();
+  return x.getImageData(0, 0, 28, 28);
 }
 
 function pct(v) {

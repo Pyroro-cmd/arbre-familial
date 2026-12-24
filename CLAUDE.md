@@ -109,6 +109,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Pas de page d'accueil ni de « Où suis-je ? » (Roman, 23 décembre 2026) : le site s'ouvre sur la roue complète.
 - Gérard et Bernadette van Hille (Roman, 23 décembre 2026) : ne pas rappeler leur lien de parenté dans les fiches ni les récits ; une seule petite
   phrase, déjà écrite sur leurs deux cartes. Ne pas la développer. Pour eux seulement.
+- Carte (Roman, 24 décembre 2026) : trois choix seulement (Lieux, Trajets, Origines), chacun avec sa question et une phrase, visibles aussi sur téléphone ;
+  chacun doit avoir un dessin différent (ronds, flèches, pourcentages). Pas d'onglet Berceaux. Menu du téléphone : court, une ligne par page.
 - Widget du jour (Roman, 23 décembre 2026) : dans l'app Claude (iPhone, iPad), simple, une date et un fait par jour ; pas de personne peut-être
   vivante. Chacun a le sien, fait par son Claude à partir de `widget-du-jour/` (étapes dans `LISEZMOI.md`).
 - Site maison Next.js + Supabase + Vercel, plutôt que Gramps Web (décembre 2026).
@@ -179,8 +181,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## État actuel (résumé ; détail dans `docs/TECHNIQUE.md`)
 
 - Site en ligne, réservé à la famille par un code d'accès (depuis le 12 décembre 2026), non indexé.
-- Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Portraits, Lignées, Constellation), Carte (Lieux, Berceaux,
-  Trajets, Origines, voyages remarquables), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
+- Quatre onglets (23 décembre 2026) : Arbre (Roue, Branches, Portraits, Lignées, Constellation), Carte (Lieux,
+  Trajets, Origines), Métiers, Récits ; envoi de photos sur `/photos`, validation des photos et des
   souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
 - Roue (23 décembre 2026, troisième version) : image fixe, zoom (molette, deux doigts, double toucher, + et −) et déplacement ; petite
   carte avec le cadre de la vue, « Vous êtes ici », « Voir toute la roue » ; toucher ou chercher quelqu'un l'amène à l'écran et trace son
@@ -242,6 +244,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **menu du téléphone allégé et carte plus claire**. Menu : Arbre, Carte, Récits, Métiers, puis « Voir l'arbre autrement » (replié) et l'envoi de photos ; 12 lignes avant, 6 maintenant. Carte : trois choix au lieu de quatre, chacun avec sa question (« Où ont-ils vécu ? », « Comment ont-ils bougé ? », « De quelles régions venons-nous ? ») ; Trajets montre de vraies flèches colorées, à toucher pour voir qui ; les berceaux sont une liste dans Lieux, les grands voyages sont dans Trajets.
 - 2026-12-24, Nils : **registres paroissiaux belges** : van Hille retrouvés à Werken au XVIIe siècle (mariage de Corneille et Cornélie de Clerck le 27 novembre 1653, leurs sept enfants, sépultures dans l'église en 1688 et 1694) ; Jean est né le 19 août 1659 ; « Cornelius », né en 1656, était une fille, Cornélie. Huit ancêtres directs de plus (Kesteman, Vandenberghe, Becuwe, Garmyn, Lobbedey, Roy) et les fratries Muûls, Cadock, Vercamer, Garmyn. Les parents de Nathalie Vercamer étaient cousins. 58 personnes ajoutées (3 343). Trace : `scripts/archives/2026-12-24-dixmude-poperinge-registres-paroissiaux.*`.
 - 2026-12-24, Roman : **famille Dodet à Villenavotte (Yonne)** : une génération de plus, **Savinien Dodet**, laboureur, greffier en 1791 et adjoint au maire en 1813, grand-père de Jean-Baptiste Désiré ; deux sœurs ajoutées (Marie Louise 1813, Sophie 1815) ; « Marie Louise Ménard » confirmée par trois actes. 3 285 personnes. **33 lieux ajoutés à la carte** (environ 75 naissances et décès de plus). Papiers van Renynghe de Bruges notés. Pas lus : Brantôme (conditions du site de la Dordogne à accepter par Roman ou Nils), Lanrivain et Kerien (site en panne), Maurecourt. Trace : `scripts/archives/2026-12-24-dodet-villenavotte-et-lieux.*`.
 - 2026-12-24, Nils : **registres belges lus en ligne** : 15 actes lus (van Hille, van Woumen, van Renynghe, Vercamer), une soixantaine de relevés, 43 personnes ajoutées (3 282). Dates exactes pour Charles Robert van Hille père (27 mai 1799 - 28 février 1847) et fils (2 mai 1831), Virginie van Woumen (28 mai 1802 - 20 décembre 1858), Élise van Renynghe (20 février 1838 - 23 décembre 1901) ; **William est né le 17 février 1867**, pas le 27. Corrigé : Louis van Woumen et sa sœur n'étaient pas jumeaux (1775 et 1778). Les van Renynghe « de Voxvrie » remontent d'une ou deux générations, les Duflocq et Raulé jusqu'à la 9e. Mariage Dodet-Faucheron de 1839 ajouté. Trace : `scripts/archives/2026-12-24-van-hille-van-renynghe-archives-belges.*`.
@@ -251,4 +254,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : **« Dodet et Certain », suite** : ni les almanachs de 1867-1868, ni le contrat, ni l'acte de société n'ont pu être lus (ordinateur de Nils pas joignable) ; cotes des deux notaires Jozon et du tribunal de commerce du Havre trouvées, étapes prêtes dans `docs/PISTES.md`. Aucune fiche changée.
 - 2026-12-23, Nils : **« Dodet et Certain » : l'association vient après le mariage** (8 août 1867), entre cette date et 1869, sans doute dès septembre 1868 ; reste à vérifier dans les almanachs de 1867 et 1868, le contrat de mariage et l'acte de société (`docs/PISTES.md`). Aucune fiche changée.
 - 2026-12-23, Nils : **compte créé aux Archives de l'État belges** (genealogie.arch.be). Lecture des actes van Hille en attente : l'ordinateur de Nils n'est pas joignable. Ordre prévu dans `docs/PISTES.md`.
-- 2026-12-23, Nils : **génération 6 commencée** : 44 ancêtres sur 112 n'ont aucun acte ; l'index Filae donne au moins un acte pour dix couples, sept frères et sœurs absents de l'arbre, et un prénom à vérifier (Adolphe Lecomte s'appellerait Charles Louis Joseph). **Aucune fiche changée** : l'ordinateur de Nils ne répondait plus avant l'ouverture des actes. Liste et références dans `docs/PISTES.md` (« Génération 6 »).

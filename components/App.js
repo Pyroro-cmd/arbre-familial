@@ -38,7 +38,6 @@ const SOUS = [
   ['lignees', 'Lignées'],
   ['ciel', 'Constellation'],
 ];
-const SUR_CARTE = [['lieux', 'Lieux'], ['berceaux', 'Berceaux'], ['migrations', 'Trajets'], ['origines', 'Origines']];
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE]; // vues possibles dans un lien (#v=…)
@@ -86,8 +85,9 @@ export default function App() {
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [cote, setCote] = useState(null); // roue : null = Carole et Olivier, sinon « carole » ou « olivier » seulement
   const [menu, setMenu] = useState(false); // téléphone : le menu ouvert
+  const [autres, setAutres] = useState(false); // … et les autres façons de voir l'arbre dépliées
   const [cherche, setCherche] = useState(false); // téléphone : la recherche ouverte dans la barre du haut
-  const [mapMode, setMapMode] = useState('lieux'); // carte : lieux | berceaux | migrations | origines
+  const [mapMode, setMapMode] = useState('lieux'); // carte : lieux | migrations | origines
   const [direct, setDirect] = useState(true); // roue sans les frères et sœurs (au départ : parents directs seulement)
   const [stage, setStage] = useState(null); // taille de la zone de la roue
   const [photos, setPhotos] = useState(true); // ronds de profil sur la roue
@@ -382,22 +382,21 @@ export default function App() {
   const ouvrir = (v, k) => {
     setMenu(false);
     if (v === 'arbre') allerA(k);
-    else { setView(v); if (k) setMapMode(k); setSelected(null); }
+    else { setView(v); setSelected(null); }
   };
+  const ouvrirMenu = () => { setAutres(DANS_ARBRE.includes(view) && !roue); setMenu(true); }; // déplié si l'on est déjà dans une autre vue de l'arbre
   const Menu = menu && (
     <div className="menu" role="dialog" aria-label="Menu" onClick={() => setMenu(false)}>
       <nav onClick={(e) => e.stopPropagation()}>
         <h2>Carole &amp; Olivier</h2>
-        <h3>Arbre</h3>
-        <div>{SOUS.map(([k, t]) => <button key={k} className={DANS_ARBRE.includes(view) && sous === k ? 'on' : ''} onClick={() => ouvrir('arbre', k)}>{t}</button>)}</div>
-        <h3>Carte</h3>
-        <div>{SUR_CARTE.map(([k, t]) => <button key={k} className={view === 'carte' && mapMode === k ? 'on' : ''} onClick={() => ouvrir('carte', k)}>{t}</button>)}</div>
-        <h3>Et aussi</h3>
-        <div>
-          <button className={view === 'recits' ? 'on' : ''} onClick={() => ouvrir('recits')}>Récits</button>
-          <button className={view === 'metiers' ? 'on' : ''} onClick={() => ouvrir('metiers')}>Métiers</button>
-          <a href="/photos">Envoyer des photos</a>
-        </div>
+        <button className={roue ? 'on' : ''} onClick={() => ouvrir('arbre', 'cercle')}>Arbre</button>
+        <button className={view === 'carte' ? 'on' : ''} onClick={() => ouvrir('carte')}>Carte</button>
+        <button className={view === 'recits' ? 'on' : ''} onClick={() => ouvrir('recits')}>Récits</button>
+        <button className={view === 'metiers' ? 'on' : ''} onClick={() => ouvrir('metiers')}>Métiers</button>
+        <hr />
+        <button className="discret" aria-expanded={autres} onClick={() => setAutres(!autres)}>Voir l'arbre autrement<i /></button>
+        {autres && <div>{SOUS.slice(1).map(([k, t]) => <button key={k} className={DANS_ARBRE.includes(view) && sous === k ? 'on' : ''} onClick={() => ouvrir('arbre', k)}>{t}</button>)}</div>}
+        <a className="discret" href="/photos">Envoyer des photos</a>
       </nav>
     </div>
   );
@@ -410,8 +409,8 @@ export default function App() {
           <a className="send-photos" href="/photos">Envoyer des photos</a>
         </div>
         <div className="barre-tel">
-          <button className="burger" onClick={() => setMenu(true)} aria-label="Ouvrir le menu" aria-expanded={menu}><i /><i /><i /></button>
-          <strong onClick={() => setMenu(true)}>{nomVue}{view === 'carte' && <span> {SUR_CARTE.find(([k]) => k === mapMode)[1]}</span>}</strong>
+          <button className="burger" onClick={ouvrirMenu} aria-label="Ouvrir le menu" aria-expanded={menu}><i /><i /><i /></button>
+          <strong onClick={ouvrirMenu}>{nomVue}</strong>
           <button className="loupe" onClick={() => { flushSync(() => setCherche(true)); champ.current.focus(); }} aria-label="Chercher une personne"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg></button>
         </div>
         <div className={'search' + (cherche ? ' ouverte' : '')} role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
@@ -581,7 +580,7 @@ export default function App() {
         {view === 'recits' && (
           <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} onOpen={(id) => setSelected(id)}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
-            onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('lieux'); setView('carte'); }} />
+            onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}
         {view === 'ciel' && <Constellation model={model} selected={selected} onOpen={(id) => setSelected(id)} fontFamily={font} />}
       </main>
