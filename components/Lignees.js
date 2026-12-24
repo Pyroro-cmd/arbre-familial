@@ -5,6 +5,7 @@ import { years, firstYear, contextAt, relation, sous } from '@/lib/model';
 import { portraitDe } from '@/lib/photos';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
+import { EtoilePerso } from './Personnalites';
 
 function placeOf(s) {
   const i = (s || '').indexOf(',');
@@ -113,6 +114,7 @@ export default function Lignees({ model, onOpen, onRecit }) {
                     {portraitDe(p) && <Rond p={p} className="gen-ph" />}
                     <button className="gen-name" onClick={() => onOpen(id)}>{p.n}</button>
                     <InfoRecit model={model} id={id} onRecit={onRecit} />
+                    <EtoilePerso model={model} id={id} onOpen={onOpen} onRecit={onRecit} />
                     <p className="gen-meta">
                       {meta(p)}
                     </p>

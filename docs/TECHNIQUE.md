@@ -327,3 +327,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 
 - Gros lot : pousser le JSON sur GitHub, le faire lire par la base avec `net.http_get` (adresse avec le numéro du commit), vérifier son `md5` dans `net._http_response`, puis l'appliquer en une requête.
 - Images libres : fichiers dans `public/images/personnalites/`, adresse complète du site dans `images.path`. Wikimedia répond 429 si l'on va trop vite : un `User-Agent` clair et 12 secondes entre deux images.
+
+## Personnalités liées (24 décembre 2026)
+
+- `lib/personnalites.js` : une entrée par personnalité (nom, dates, qui, type de lien, sûreté, début du titre du récit, source) et `l`, la liste `[identifiant, lien vu depuis lui]`. Un identifiant absent est ignoré dans la liste.
+- `components/Personnalites.js` : `EtoilePerso` (cartes), `LignePerso` (carte du téléphone), `BlocPerso` (fiche), `ToutesPerso` (bouton de la liste) ; une seule fenêtre `<dialog>`.

@@ -23,6 +23,8 @@ import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 import Legende from './Legende';
 import { LigneRecit } from './InfoRecit';
+import { LignePerso } from './Personnalites';
+import { persoBy } from '@/lib/personnalites';
 import { portraitDe } from '@/lib/photos';
 import { BRANCHES } from '@/lib/colors';
 
@@ -337,7 +339,7 @@ export default function App() {
   // fiche ouverte sur un écran étroit : elle montre le fil elle-même, le panneau de gauche lui laisse la place
   const serre = !!fiche && !!stage && !phone && !strip && stage.w - 410 - COLONNE < 1.8 * avail;
   const colonne = roue && !phone && !strip && !serre && !couche;
-  const inset = { ...bars, left: colonne ? COLONNE : 0, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: model.noticesBy[selected] ? 238 : 172 } : {}) };
+  const inset = { ...bars, left: colonne ? COLONNE : 0, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: (model.noticesBy[selected] ? 238 : 172) + (persoBy[selected] ? 64 : 0) } : {}) };
   // chemin complet de la personne choisie (sa case exacte si on la connaît), ou de celle d'où partent les branches
   const filCle = selected ? (selCle && suivre(P, selCle).pop() === selected ? selCle : cleDe(P, selected)) : cartesBr ? cle || null : null;
   // toucher un nom du fil : le montrer sur la roue, ou partir de lui dans les branches (le chemin suivi est gardé)
@@ -599,6 +601,7 @@ export default function App() {
           <p>{relation(model, selected).text}</p>
           {years(carte) && <p>{years(carte, true)}</p>}
           <LigneRecit model={model} id={selected} onRecit={(i, id) => lireRecit(i, id, filCle)} />
+          <LignePerso model={model} id={selected} onOpen={(id) => openPerson(id)} onRecit={(i, id) => lireRecit(i, id, filCle)} />
           <div>
             {peutOuvrir && <button className="plein" onClick={() => openWheel(selected, filCle || undefined)}>Voir ses ancêtres</button>}
             <button onClick={() => setMini(false)}>Voir sa fiche</button>

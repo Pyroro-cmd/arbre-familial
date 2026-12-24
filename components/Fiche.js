@@ -7,6 +7,7 @@ import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
 import { LigneRecit } from './InfoRecit';
+import { BlocPerso } from './Personnalites';
 import Souvenirs from './Souvenirs';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
@@ -195,6 +196,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {!inWheel && <span className="tag mute">Pas sur la roue</span>}
       </div>
       <LigneRecit model={model} id={id} onRecit={onNotice} onAutres={() => document.getElementById('ses-recits')?.scrollIntoView({ behavior: 'smooth' })} />
+      <BlocPerso model={model} id={id} onOpen={onOpen} onRecit={onNotice} />
       {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>sur la roue</small></button>}
 
       {profil && profil.k !== 'document' && (

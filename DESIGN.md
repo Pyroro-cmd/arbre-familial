@@ -75,6 +75,7 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **Case de la roue** : coins arrondis, vrai vide entre voisines ; petite prise bleu nuit (père) ou terre cuite (mère) là où arrive le trait.
 - **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
   il apparaît en zoomant (des petits points partout salissaient la roue).
+- **Étoile d'une personnalité** : étoile bleu nuit sur rond jaune, à côté du « i », sur les cartes et la fiche, jamais sur la roue.
 - **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
 - **Branches** : cases pleines de la couleur du grand-parent.
 - **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.

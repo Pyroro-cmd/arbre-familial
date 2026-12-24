@@ -10,6 +10,7 @@ import { shortName, prenom } from '@/lib/names';
 import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
+import { EtoilePerso } from './Personnalites';
 
 export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRecit, onRetour }) {
   const P = model.P;
@@ -92,6 +93,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
               ? <button className="br-suite" onClick={() => aller(c)} aria-label={`Voir les ancêtres ${deQui(p.n)}`}>{phone ? <><Icone n="haut" t={16} /> suite</> : <>{n.toLocaleString('fr-FR')} ancêtre{n > 1 ? 's' : ''} <Icone n="droite" t={14} /></>}</button>
               : !phone && <span className="br-fin">fin de la branche</span>)}
             <InfoRecit model={model} id={c.id} onRecit={onRecit} />
+            <EtoilePerso model={model} id={c.id} onOpen={onSelect} onRecit={onRecit} />
             {!bout && !sait && !phone && <span className="br-fin">parents inconnus</span>}
           </div>
         );

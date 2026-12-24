@@ -285,10 +285,10 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .carte h2 { margin: 0; padding-right: 44px; font: 700 20px/1.2 var(--display);    }
 .carte > .rond { float: left; width: 84px; height: 84px; margin: 0 14px 12px 0; border-radius: 16px; }
 .carte p { margin: 2px 40px 0 0; font-size: 14px; line-height: 1.35; color: var(--mute); }
-.carte > div:not(.ligne-recit) { clear: both; margin-top: 12px; }
-.carte > div:not(.ligne-recit) { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
-.carte > div:not(.ligne-recit) button { height: 48px; border: 0; border-radius: var(--rond); background: #E9EFF1; font-size: 15px; font-weight: 600; }
-.carte > div:not(.ligne-recit) .plein { background: var(--toile); color: #fff; }
+.carte > div:not(.ligne-recit, .ligne-perso) { clear: both; margin-top: 12px; }
+.carte > div:not(.ligne-recit, .ligne-perso) { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
+.carte > div:not(.ligne-recit, .ligne-perso) button { height: 48px; border: 0; border-radius: var(--rond); background: #E9EFF1; font-size: 15px; font-weight: 600; }
+.carte > div:not(.ligne-recit, .ligne-perso) .plein { background: var(--toile); color: #fff; }
 .carte .ligne-recit { clear: both; margin: 0; }
 .carte .close { top: 8px; right: 8px; width: 44px; height: 44px; }
 
@@ -850,3 +850,39 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .visionneuse .credit { font-size: 13px; color: var(--mute); }
 .visionneuse .close { position: absolute; top: 6px; right: 10px; }
 .visionneuse .modal-card { position: relative; width: min(92vw, 900px); max-height: 94vh; overflow: auto; }
+
+/* Personnalités liées (24 décembre 2026) : étoile sur les cartes, bloc dans la fiche, fenêtre avec la liste */
+.info-i.etoile-p { background: var(--or); color: var(--nuit); }
+button.info-i.etoile-p:hover { background: #EFD694; }
+.br-carte > .info-i + .etoile-p { right: 26px; }
+.br-tel .br-carte > .info-i + .etoile-p { right: 30px; }
+.portraits li > .info-i + .etoile-p { top: 46px; }
+.gen-card .info-i.etoile-p { margin-left: 8px; vertical-align: -4px; }
+.ligne-perso { clear: both; }
+.ligne-recit + .ligne-perso { margin-top: 8px; }
+.ligne-perso > button { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 8px 16px; border: 0; border-radius: 16px; background: var(--soft); text-align: left; }
+.ligne-perso .info-i { width: 32px; height: 32px; }
+.ligne-perso small { display: block; font-size: 13px; line-height: 1.3; color: var(--mute); }
+.ligne-perso strong { display: block; font: 700 15px/1.25 var(--display); }
+.bloc-perso { margin: 14px 0; padding: 16px; border-radius: 16px; background: var(--soft); }
+.fiche .bloc-perso h3 { display: flex; align-items: center; gap: 8px; }
+.perso-liste, .perso-proches { list-style: none; margin: 0; padding: 0; }
+.perso-liste > li { padding: 12px 0; border-top: 1px solid var(--line); }
+.perso-liste > li:first-child { padding-top: 0; border-top: 0; }
+.perso-liste small { display: block; font-size: 14px; font-weight: 600; color: var(--lien); }
+.perso-liste strong { display: block; font: 700 17px/1.25 var(--display); }
+.perso-liste span { display: block; font-size: 14px; line-height: 1.4; color: var(--mute); }
+.perso-liste em { display: block; margin-top: 4px; font-size: 13px; font-style: normal; color: var(--mere); }
+.perso-liste p { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 4px 0 0; font-size: 14px; }
+.perso-liste .linkbtn, .perso-liste a { font-size: 14px; }
+.perso-proches { margin-top: 6px; }
+.perso-proches li { padding: 2px 0; font-size: 14px; line-height: 1.4; }
+.perso-toutes { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; padding: 0 18px; border: 0; border-radius: var(--rond); background: #E9EFF1; font-size: 14px; font-weight: 600; }
+.perso-toutes:hover { background: #DCE5E9; }
+.pt-outils .perso-toutes { margin-top: 0; }
+.perso-fen { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: var(--rg); color: var(--ink); background: #fff; }
+.perso-fen::backdrop { background: rgba(27, 42, 50, 0.45); }
+.perso-fen > div { position: relative; padding: 24px; }
+.perso-fen h2 { margin: 0 0 16px; padding-right: 48px; font: 700 24px/1.15 var(--display); }
+.perso-fen h3 { margin: 24px 0 12px; font: 700 17px/1.25 var(--display); }
+.perso-fen .close { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; }

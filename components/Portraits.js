@@ -7,6 +7,7 @@ import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
+import { EtoilePerso, ToutesPerso } from './Personnalites';
 
 const TITRES = {
   0: 'Carole, Olivier, leurs frères et sœurs',
@@ -39,6 +40,7 @@ function Visage({ model, id, onOpen, onRecit, vide = false }) {
         <small>{years(p, true)}</small>
       </button>
       <InfoRecit model={model} id={id} onRecit={onRecit} />
+      <EtoilePerso model={model} id={id} onOpen={onOpen} onRecit={onRecit} />
     </li>
   );
 }
@@ -87,6 +89,7 @@ export default function Portraits({ model, onOpen, onRecit }) {
             {[['', 'Tous'], ['c', 'Côté Carole'], ['o', 'Côté Olivier']].map(([k, t]) => <button key={k} className={cote === k ? 'on' : ''} onClick={() => setCote(k)}>{t}</button>)}
           </div>
           <a href="/photos">Envoyer des photos</a>
+          <ToutesPerso model={model} onOpen={onOpen} onRecit={onRecit} />
           {manque.length > 0 && <button className="linkbtn" onClick={() => fin.current && fin.current.scrollIntoView({ behavior: 'smooth' })}>{manque.length} visages proches manquent encore</button>}
         </div>
       </header>
