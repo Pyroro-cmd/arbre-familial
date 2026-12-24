@@ -2,6 +2,7 @@
 // Imprimer la roue d'une personne (ou celle de Carole et Olivier) : une page A4 ou A3 en largeur, avec un titre,
 // à imprimer, à enregistrer en PDF ou en image. La roue est dessinée par Roue.js, à la finesse de l'impression,
 // dans un cadre hors de l'écran, puis posée sur la page.
+import Icone from './Icone';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import Roue, { PERE, MERE } from './Roue';
@@ -59,7 +60,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         const titrage = getComputedStyle(document.querySelector('.brand h1') || document.body).fontFamily;
         const u = H / 1000; // les textes de la page suivent sa taille
         let y = marge * 1.6;
-        const ecrire = (texte, taille, { police = fontFamily, gras = 400, couleur = '#1C1C1A', inter = 1.3, apres = 0 } = {}) => {
+        const ecrire = (texte, taille, { police = fontFamily, gras = 400, couleur = '#1B2A32', inter = 1.3, apres = 0 } = {}) => {
           ctx.font = `${gras} ${taille * u}px ${police}`;
           ctx.fillStyle = couleur;
           ctx.textBaseline = 'top';
@@ -84,22 +85,22 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         if (root) {
           if (years(P[root])) ecrire(capital(years(P[root], true)), 19, { gras: 600, apres: 2 });
           const lien = relation(model, root).text;
-          if (lien) ecrire(lien, 17, { couleur: '#585A53', apres: 14 });
+          if (lien) ecrire(lien, 17, { couleur: '#5A6B74', apres: 14 });
           const { n, gens: g } = auDessus(model, root);
           if (n) ecrire(`${n} ancêtre${n > 1 ? 's' : ''} connu${n > 1 ? 's' : ''}, sur ${g} génération${g > 1 ? 's' : ''}.`, 17, { apres: 14 });
         } else ecrire(`${Object.keys(P).length.toLocaleString('fr-FR')} personnes connues dans la famille.`, 17, { apres: 14 });
-        ecrire("Au-dessus de chaque personne : ses deux parents. Chaque cercle remonte d'une génération.", 16, { couleur: '#585A53', apres: 16 });
-        for (const [mot, couleur] of [['bord bleu : un père', PERE], ['bord rose : une mère', MERE]]) {
+        ecrire("Au-dessus de chaque personne : ses deux parents. Chaque cercle remonte d'une génération.", 16, { couleur: '#5A6B74', apres: 16 });
+        for (const [mot, couleur] of [['trait bleu nuit : un père', PERE], ['trait terre cuite : une mère', MERE]]) {
           ctx.fillStyle = couleur;
           ctx.fillRect(marge * 1.4, y + 8 * u, 26 * u, 5 * u);
-          ctx.fillStyle = '#1C1C1A';
+          ctx.fillStyle = '#1B2A32';
           ctx.font = `400 ${16 * u}px ${fontFamily}`;
           ctx.fillText(mot, marge * 1.4 + 36 * u, y);
           y += 24 * u;
         }
         const d = new Date();
         y = H - marge * 1.6 - 18 * u;
-        ecrire(`Arbre de Carole et Olivier, ${jourEcrit(d)} ${d.getFullYear()}`, 13, { couleur: '#585A53' });
+        ecrire(`Arbre de Carole et Olivier, ${jourEcrit(d)} ${d.getFullYear()}`, 13, { couleur: '#5A6B74' });
         const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
         if (!vivant || !blob) { if (vivant) setEtat('Cet appareil ne peut pas dessiner une page aussi grande. Essayez en A4.'); return; }
         url = URL.createObjectURL(blob);
@@ -114,7 +115,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
   return (
     <div className="modal impression" role="dialog" aria-label="Imprimer la roue">
       <div className="modal-card">
-        <button className="close" onClick={onClose} aria-label="Fermer">×</button>
+        <button className="close" onClick={onClose} aria-label="Fermer"><Icone n="fermer" /></button>
         <h3>Imprimer {root ? 'cette roue' : "l'arbre"}</h3>
         <div className="impression-vue" aria-busy={!!etat}>
           {image && <img src={image} alt={`Aperçu de la page : ${titre}`} />}

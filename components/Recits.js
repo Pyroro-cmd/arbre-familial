@@ -1,4 +1,5 @@
 'use client';
+import Icone from './Icone';
 import { useMemo, useState, useEffect, useRef, Fragment } from 'react';
 import { keyYear, century, MARQUANTS, imagesDuRecit, vuesDesLieux } from '@/lib/recits';
 import { cadrage } from '@/lib/photos';
@@ -127,7 +128,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
           <CeJour model={model} onOpen={onOpen} />
           <div className="seg recits-seg">
             <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Tous les récits</button>
-            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}>★ Les plus marquants</button>
+            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}><Icone n="etoile" t={14} /> Les plus marquants</button>
           </div>
           <label className="theme-pick">
             <span>Thème</span>
@@ -148,7 +149,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
                   <button className={cur === i ? 'on' : ''} onClick={() => setCur(i)}>
                     {images[i][0] && images[i][0].id && <Rond p={P[images[i][0].id]} className="r-vig" />}
                     <span className="r-p">{x.p}</span>
-                    <span className="r-t">{star && <span className="r-star" aria-label="Récit marquant">★ </span>}{x.t}</span>
+                    <span className="r-t">{star && <span className="r-star" role="img" aria-label="Récit marquant"><Icone n="etoile" t={13} /> </span>}{x.t}</span>
                     <span className="r-th">{x.th}</span>
                   </button>
                 </li>
@@ -165,11 +166,11 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
       )}
       {n && (
         <article className="recit" key={cur}>
-          <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit">×</button>
-          {retour && <button className="r-retour" onClick={retour.aller}>‹ Revenir {retour.ou}</button>}
+          <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit"><Icone n="fermer" /></button>
+          {retour && <button className="r-retour" onClick={retour.aller}><Icone n="gauche" t={14} /> Revenir {retour.ou}</button>}
           <div className="r-nav">
-            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined}>‹ Récit précédent</button>
-            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined}>Récit suivant ›</button>
+            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined}><Icone n="gauche" t={14} /> Récit précédent</button>
+            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined}>Récit suivant <Icone n="droite" t={14} /></button>
           </div>
           <p className="r-meta">{n.p}, {n.th}</p>
           <h2>{n.t}</h2>
@@ -204,7 +205,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
             </>
           )}
           {n.s && <p className="src">Origine des données : {n.s}</p>}
-          {apres != null && <button className="r-apres" onClick={() => setCur(apres)}><small>Récit suivant</small>{N[apres].t} ›</button>}
+          {apres != null && <button className="r-apres" onClick={() => setCur(apres)}><small>Récit suivant</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
         </article>
       )}
     </div>

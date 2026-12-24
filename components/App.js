@@ -1,4 +1,5 @@
 'use client';
+import Icone from './Icone';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import { flushSync } from 'react-dom';
@@ -20,9 +21,10 @@ import { retablir } from '@/lib/transport';
 import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
+import Legende from './Legende';
 import { LigneRecit } from './InfoRecit';
 import { portraitDe } from '@/lib/photos';
-import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
+import { BRANCHES } from '@/lib/colors';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
 
@@ -40,6 +42,7 @@ const SOUS = [
   ['lignees', 'Lignées'],
   ['ciel', 'Constellation'],
 ];
+const COLONNE = 248; // largeur de la colonne à gauche de la roue, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE]; // vues possibles dans un lien (#v=…)
@@ -94,7 +97,7 @@ export default function App() {
   const [stage, setStage] = useState(null); // taille de la zone de la roue
   const [photos, setPhotos] = useState(true); // ronds de profil sur la roue
   const [mini, setMini] = useState(true); // téléphone : carte courte au toucher ; false : fiche entière ; 'rien' : la roue seule
-  const [colorMode, setColorMode] = useState('lignees');
+  const [colorMode, setColorMode] = useState('branches'); // branches (une couleur par grand-parent) | lignees (par nom de famille)
   const [q, setQ] = useState('');
   const [qOpen, setQOpen] = useState(false);
   const [qi, setQi] = useState(0);
@@ -115,7 +118,6 @@ export default function App() {
   const venuRef = useRef(null);
   venuRef.current = venu;
   const etape = useRef(false); // la prochaine adresse est une nouvelle étape : « retour » du navigateur revient en arrière
-  const sousRef = useRef(null);
   const champ = useRef(null); // le champ de recherche
 
   useEffect(() => {
@@ -125,6 +127,7 @@ export default function App() {
     try {
       setDirect(localStorage.getItem('roue-fratries') !== 'oui');
       setPhotos(localStorage.getItem('roue-photos') !== 'non');
+      if (localStorage.getItem('roue-couleurs') === 'lignees') setColorMode('lignees');
     } catch (e) { /* stockage refusé : réglages de départ */ }
     const h = readHash();
     if (h.v && CONNUES.includes(h.v)) setView(h.v);
@@ -201,9 +204,13 @@ export default function App() {
   // roue affichée
   const phone = !!stage && stage.w < 760;
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
-  const bars = phone ? { top: 58, bottom: 62 } : strip ? { top: 166, bottom: 0 } : { top: 0, bottom: 0 };
+  const couche = !!stage && !phone && stage.h < 420; // téléphone couché
+  // ordinateur : une barre au-dessus de la roue (façons de regarder à gauche, réglages à droite), sur deux lignes si elle est étroite
+  const barre = phone || !stage ? 0 : stage.w - (selected ? 410 : 0) < 960 ? 92 : 50;
+  const bars = phone ? { top: 58, bottom: 62 } : { top: barre + (strip && !couche ? 50 : 0), bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
-  const avail = stage ? Math.max(150, Math.floor((Math.min(stage.w, stage.h - bars.top - bars.bottom) / 2 - 3) / 3) * 3) : 340;
+  // le dessin ne remplit pas tout son cercle : la roue entière peut être un peu plus grande que la place libre (Roue.js la centre sur ce qui est dessiné)
+  const avail = stage ? Math.max(150, Math.floor((Math.min(phone || strip ? stage.w : stage.w - COLONNE, (stage.h - (phone ? 120 : strip && !couche ? 100 : 50)) * (phone || cote ? 1 : 1.07)) / 2 - 3) / 3) * 3) : 340;
   const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
   const opts = useMemo(() => ({ fratries: !direct, avail, rond }), [direct, avail, rond]);
   const geo = useMemo(() => (model ? model.roueDe({ ...opts, root: cote }) : null), [model, opts, cote]);
@@ -290,16 +297,20 @@ export default function App() {
     if (view !== 'roue') return;
     if (locate(id) && shape === 'cercle') pendingFocus.current = id;
   }, [model, view, shape, locate]);
-  // téléphone : la façon de regarder choisie reste visible dans la barre, qui défile
-  useEffect(() => {
-    const b = sousRef.current, on = b && b.querySelector('.on');
-    if (on && b.scrollWidth > b.clientWidth) b.scrollTo({ left: on.offsetLeft - (b.clientWidth - on.offsetWidth) / 2, behavior: 'smooth' });
-  }, [view, shape, model]);
   const fratries = (on) => {
     setDirect(!on);
     try { localStorage.setItem('roue-fratries', on ? 'oui' : 'non'); } catch (e) { /* stockage refusé */ }
   };
 
+  // Échap : fermer la fiche (sauf dans un champ ou une fenêtre ouverte, qui se ferment d'abord)
+  useEffect(() => {
+    const k = (e) => {
+      if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('.modal') || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '')) return;
+      setSelected(null); setSelCle(null); setMini(true); setMenu(false);
+    };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, []);
   const results = useMemo(() => (model && q.length > 1 ? searchPeople(model, q) : []), [model, q]);
   const choose = (id) => {
     setQ('');
@@ -323,10 +334,10 @@ export default function App() {
   const carte = phone && roue && mini === true && selected && P[selected] ? P[selected] : null;
   const fiche = selected && P[selected] && !carte && !(phone && roue && mini === 'rien');
   const peutOuvrir = selected && P[selected] && !(cartesBr && center === selected) && (P[selected].par || []).some((x) => P[x.id]);
-  const bas = !!stage && !phone && stage.h < 420; // téléphone couché : la roue à droite des commandes
   // fiche ouverte sur un écran étroit : elle montre le fil elle-même, le panneau de gauche lui laisse la place
-  const serre = !!fiche && !!stage && !phone && !strip && stage.w - 646 < 2 * avail;
-  const inset = { ...bars, left: strip || serre ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: model.noticesBy[selected] ? 238 : 172 } : {}) };
+  const serre = !!fiche && !!stage && !phone && !strip && stage.w - 410 - COLONNE < 1.8 * avail;
+  const colonne = roue && !phone && !strip && !serre && !couche;
+  const inset = { ...bars, left: colonne ? COLONNE : 0, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: model.noticesBy[selected] ? 238 : 172 } : {}) };
   // chemin complet de la personne choisie (sa case exacte si on la connaît), ou de celle d'où partent les branches
   const filCle = selected ? (selCle && suivre(P, selCle).pop() === selected ? selCle : cleDe(P, selected)) : cartesBr ? cle || null : null;
   // toucher un nom du fil : le montrer sur la roue, ou partir de lui dans les branches (le chemin suivi est gardé)
@@ -399,6 +410,13 @@ export default function App() {
       <i />Frères et sœurs
     </button>
   );
+  const choisirCouleurs = (m) => { setColorMode(m); try { localStorage.setItem('roue-couleurs', m); } catch (e) { /* stockage refusé */ } };
+  const PhotosBtn = (
+    <button className="fratries" role="switch" aria-checked={photos} onClick={() => { setPhotos(!photos); try { localStorage.setItem('roue-photos', photos ? 'non' : 'oui'); } catch (e) { /* stockage refusé */ } }}>
+      <i />Photos
+    </button>
+  );
+  const Couleurs = <Legende model={model} mode={colorMode} setMode={choisirCouleurs} cote={cote} onOpen={(id) => { setShowKey(false); if (parentsDe(P, id).some(Boolean)) openWheel(id); else openPerson(id); }} />;
   // téléphone : tout est dans un seul menu ; la barre du haut dit où l'on est
   const nomVue = [...SOUS, ...VIEWS].find(([k]) => k === (DANS_ARBRE.includes(view) ? sous : view))[1];
   const ouvrir = (v, k) => {
@@ -433,7 +451,7 @@ export default function App() {
         <div className="barre-tel">
           <button className="burger" onClick={ouvrirMenu} aria-label="Ouvrir le menu" aria-expanded={menu}><i /><i /><i /></button>
           <strong onClick={ouvrirMenu}>{nomVue}</strong>
-          <button className="loupe" onClick={() => { flushSync(() => setCherche(true)); champ.current.focus(); }} aria-label="Chercher une personne"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg></button>
+          <button className="loupe" onClick={() => { flushSync(() => setCherche(true)); champ.current.focus(); }} aria-label="Chercher une personne"><Icone n="loupe" t={22} /></button>
         </div>
         <div className={'search' + (cherche ? ' ouverte' : '')} role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
           <input
@@ -457,7 +475,7 @@ export default function App() {
                 return (
                   <li key={id} role="option" aria-selected={i === qi}>
                     <button className={i === qi ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(id)}>
-                      <i style={{ background: br ? br.c : '#C5CABD' }} />
+                      <i style={{ background: br ? br.c : '#C4CFD4' }} />
                       <span className="r-name">{p.n}</span>
                       <span className="r-sub">{[years(p, true), p.job].filter(Boolean).join(', ')}</span>
                     </button>
@@ -482,16 +500,19 @@ export default function App() {
       {Menu}
 
       <main className={'stage' + (DANS_ARBRE.includes(view) ? ' a-sous' : '')} ref={stageRef}>
-        {DANS_ARBRE.includes(view) && (
-          <nav className="sous" ref={sousRef} aria-label="Façons de regarder l'arbre">
-            {SOUS.map(([k, t]) => <button key={k} className={sous === k ? 'on' : ''} aria-current={sous === k ? 'page' : undefined} onClick={() => allerA(k)}>{t}</button>)}
-          </nav>
+        {DANS_ARBRE.includes(view) && !phone && (
+          <div className={'barre' + (barre > 60 ? ' deux' : '')}>
+            <nav className="sous" aria-label="Façons de regarder l'arbre">
+              {SOUS.map(([k, t]) => <button key={k} className={sous === k ? 'on' : ''} aria-current={sous === k ? 'page' : undefined} onClick={() => allerA(k)}>{t}</button>)}
+            </nav>
+            {view === 'roue' && <div className="barre-choix">{Cotes}{shape === 'cercle' && FratriesBtn}{shape === 'cercle' && PhotosBtn}</div>}
+          </div>
         )}
         {view === 'roue' && (
           <>
             {cartesBr && stage && cle !== undefined && (
               <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? 410 : 0}
-                place={{ top: phone ? 78 : 124, bottom: phone ? 72 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
+                place={{ top: phone ? 78 : barre + 76, bottom: phone ? 72 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
                 selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} onRecit={lireRecit} />
             )}
             {shape === 'cercle' && (
@@ -503,12 +524,12 @@ export default function App() {
                 ? <Fil model={model} id={selected || center} cle={filCle} center={cartesBr ? center : null} ligne onOpen={surFil} onHome={cartesBr ? () => allerChez(null) : () => { setSelected(null); wheelRef.current && wheelRef.current.home(); }} />
                 : lieuDit
                   ? <p className="fil fil-ligne fil-aide"><span><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong><br />{lieuDit.gens > 3 ? `${lieuDit.gens} générations avant ${lieuDit.de}` : lieuDit.lien}{lieuDit.gens > 3 && lieuDit.an ? `, vers ${lieuDit.an}` : ''}</span></p>
-                  : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>Écartez deux doigts pour zoomer,<br />touchez un <i className="info-i">i</i> pour lire une histoire.</>}</span></p>
+                  : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>{phone ? 'Écartez deux doigts pour zoomer,' : 'Zoomez avec deux doigts ou avec la molette,'}<br />touchez un <i className="info-i">i</i> pour lire une histoire.</>}</span></p>
             )}
             {shape === 'cercle' && strip && !carte && (
-              <Repere ref={repereRef} model={model} geo={geo} taille={phone ? 84 : 120} className={'repere-coin' + (lieuDit ? '' : ' repos')} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
+              <Repere ref={repereRef} model={model} geo={geo} taille={phone ? 84 : 120} cle={pre} colorMode={colorMode} className={'repere-coin' + (lieuDit ? '' : ' repos')} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
             )}
-            {shape === 'cercle' && !strip && !serre && (
+            {colonne && (
               <aside className="fil-panneau">
                 <h2>{selected ? 'Son lien' : lieuDit ? 'Vous êtes ici' : cote ? `Les ancêtres ${deQui(P[cote].n.split(' ')[0])}` : "L'arbre de Carole et Olivier"}</h2>
                 {selected
@@ -516,83 +537,42 @@ export default function App() {
                   : lieuDit
                     ? <p><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong>, {lieuDit.lien}.{lieuDit.gens > 3 ? ` ${lieuDit.gens} générations avant ${lieuDit.de}${lieuDit.an ? `, vers ${lieuDit.an}` : ''}.` : ''}</p>
                     : (
-                      <>
-                        <p>{cote ? P[cote].n.split(' ')[0] + ' est au centre' : 'Carole et Olivier sont au centre'}. Au-dessus de chaque personne : son père et sa mère.</p>
-                        <p><strong>Zoomez</strong> avec la molette, <strong>déplacez</strong> la roue avec la souris : les noms plus anciens grandissent.</p>
-                        <p>Un <i className="info-i">i</i> doré : cette personne a une histoire à lire.</p>
-                      </>
+                      <p>{cote ? P[cote].n.split(' ')[0] + ' est' : 'Carole et Olivier sont'} au centre. Chaque cercle remonte d'une génération : au-dessus de chacun, son père et sa mère.</p>
                     )}
-                {stage && stage.h > 520 && (
+                {!selected && Couleurs}
+                <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une histoire à lire</span></p>
+                {(selected || lieuDit) && stage && stage.h > (selected ? 520 : 760) && (
                   <div className="repere-bloc">
-                    <Repere ref={repereRef} model={model} geo={geo} taille={stage.h > 640 ? 150 : 112} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
+                    <Repere ref={repereRef} model={model} geo={geo} taille={stage.h > 760 ? 140 : 112} cle={pre} colorMode={colorMode} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
                   </div>
                 )}
-                <p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span></p>
                 {!selected && !lieuDit && <CeJour model={model} onOpen={(id) => openPerson(id)} court />}
               </aside>
             )}
-            <div className={'choix' + (cartesBr ? ' en-haut' : '')}>{Cotes}{shape === 'cercle' && !phone && FratriesBtn}</div>
-            {!cartesBr && <div className={'wheel-tools' + (tools ? '' : ' closed')}>
-              <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools} aria-label="Réglages">{tools ? 'Fermer les réglages' : phone ? <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2.2" /><circle cx="9" cy="17" r="2.2" /></svg> : 'Réglages'}</button>
+            {phone && <div className={'choix' + (cartesBr ? ' en-haut' : '')}>{Cotes}</div>}
+            {phone && !cartesBr && <div className={'wheel-tools' + (tools ? '' : ' closed')}>
+              <button className="tools-toggle" onClick={() => setTools(!tools)} aria-expanded={tools} aria-label="Réglages">{tools ? 'Fermer les réglages' : <Icone n="reglages" t={22} />}</button>
               {tools && (<>
-              {phone && FratriesBtn}
-              {shape === 'cercle' && <div className="tool">
-                <span>Couleurs</span>
-                <div className="seg">
-                  <button className={colorMode === 'lignees' ? 'on' : ''} onClick={() => setColorMode('lignees')} title="Une couleur par nom de famille">Par nom</button>
-                  <button className={colorMode === 'branches' ? 'on' : ''} onClick={() => setColorMode('branches')} title="Une couleur par grand-parent de Carole ou d'Olivier">Par grand-parent</button>
-                </div>
-              </div>}
-              {shape === 'cercle' && <label className="check">
-                <input type="checkbox" checked={photos} onChange={(e) => { setPhotos(e.target.checked); try { localStorage.setItem('roue-photos', e.target.checked ? 'oui' : 'non'); } catch (x) { /* stockage refusé */ } }} />
-                Photos sur la roue
-              </label>}
-              {shape === 'cercle' && phone && <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: cote }); }}>Imprimer la roue</button>}
-              {shape === 'cercle' && phone && <button className="branch-all" onClick={() => { setShowKey(!showKey); setTools(false); }}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>}
+              {FratriesBtn}{PhotosBtn}
+              <button className="branch-all" onClick={() => { setShowKey(true); setTools(false); }}>Que veulent dire les couleurs ?</button>
+              <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: cote }); }}>Imprimer la roue</button>
               </>)}
             </div>}
             <div className="zoom">
-              {phone && cartesBr && center && dessous && <button className="z-text z-retour" onClick={retour}>‹ {dessous.id ? prenom(P, dessous.id) : 'Carole et Olivier'}</button>}
+              {phone && cartesBr && center && dessous && <button className="z-text z-retour" onClick={retour}><Icone n="gauche" t={14} /> {dessous.id ? prenom(P, dessous.id) : 'Carole et Olivier'}</button>}
               {shape === 'cercle' && <>
-                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.7)} aria-label="Zoomer">+</button>
-                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.7)} aria-label="Dézoomer">−</button>
-                <button className="z-text" onClick={() => wheelRef.current && wheelRef.current.home()}>{phone ? 'Tout voir' : 'Voir toute la roue'}</button>
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.7)} aria-label="Zoomer" title="Zoomer (touche +)"><Icone n="plus" /></button>
+                <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.7)} aria-label="Dézoomer" title="Dézoomer (touche −)"><Icone n="moins" /></button>
+                <button className="z-text" title="Touche 0" onClick={() => wheelRef.current && wheelRef.current.home()}>{phone ? 'Tout voir' : 'Voir toute la roue'}</button>
                 {!phone && <button className="z-text" onClick={() => setImpression({ root: cote })}>Imprimer</button>}
               </>}
             </div>
-            {!cartesBr && <div className={'legend' + (showKey ? '' : ' closed')}>
-              <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Masquer les couleurs' : 'Que veulent dire les couleurs ?'}</button>
-              {showKey && (
-                <>
-                  {colorMode === 'branches' ? (
-                    <div className="legend-items">
-                      {BRANCH_ORDER.map((k) => (
-                        <button key={k} onClick={() => openPerson(GP_OF[k])} title={BRANCHES[k].qui}>
-                          <i style={{ background: BRANCHES[k].c }} />{BRANCHES[k].nom}
-                        </button>
-                      ))}
-                    </div>
-                  ) : (
-                    <>
-                      <p className="legend-note">Une couleur par nom de famille transmis de père en fils sur 3 générations ou plus. Le chiffre est le nombre de générations. En gris : les noms portés moins longtemps.</p>
-                      <div className="legend-items lin-list">
-                        {model.lineage.list.map((l) => (
-                          <button key={l.id} onClick={() => openPerson(l.id)} title={`Plus ancien connu : ${model.P[l.id].n}`}>
-                            <i style={{ background: l.c }} />{l.nom} <small>{l.gens}</small>
-                          </button>
-                        ))}
-                      </div>
-                    </>
-                  )}
-                  <p className="legend-key">
-                    <span><i className="k-full" />ancêtre</span>
-                    <span><i className="k-pale" />frère ou sœur</span>
-                    <span><i className="k-pere" />père</span><span><i className="k-mere" />mère</span>
-                    <span><i className="info-i">i</i>a une histoire à lire</span>
-                  </p>
-                </>
-              )}
-            </div>}
+            {!cartesBr && !colonne && !carte && (phone ? showKey : true) && (
+              <div className={'legend' + (showKey ? '' : ' closed')}>
+                {showKey ? <>{Couleurs}<p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une histoire à lire</span></p></> : null}
+                <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Fermer' : 'Les couleurs'}</button>
+              </div>
+            )}
           </>
         )}
         {view === 'carte' && (
@@ -611,7 +591,7 @@ export default function App() {
 
       {carte && (
         <div className="carte" role="dialog" aria-label={carte.n}>
-          <button className="close" onClick={() => setSelected(null)} aria-label="Fermer">×</button>
+          <button className="close" onClick={() => setSelected(null)} aria-label="Fermer"><Icone n="fermer" /></button>
           {portraitDe(carte) ? <Rond p={carte} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(selected)}>Ajouter sa photo</a>}
           <h2>{shortName(P, selected)}</h2>
           <p>{relation(model, selected).text}</p>

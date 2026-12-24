@@ -1,4 +1,5 @@
 'use client';
+import Icone from './Icone';
 import { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
@@ -42,7 +43,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
   return (
     <div className="modal visionneuse" role="dialog" aria-label="Image" onClick={onClose}>
       <figure className="modal-card" onClick={(e) => e.stopPropagation()}>
-        <button className="close" onClick={onClose} aria-label="Fermer l'image">×</button>
+        <button className="close" onClick={onClose} aria-label="Fermer l'image"><Icone n="fermer" /></button>
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
           <div><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
@@ -168,16 +169,16 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
 
   return (
     <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
-      <button className="close" onClick={onClose} aria-label="Fermer la fiche">×</button>
+      <button className="close" onClick={onClose} aria-label="Fermer la fiche"><Icone n="fermer" /></button>
       <div className="fiche-head">
         {profil ? (
-          <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8B9087' }} onClick={() => setVue(profil)}
+          <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setVue(profil)}
             title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
             <img src={profil.src} onError={() => setGoneImg((g) => [...g, profil.key])} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
             {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
           </button>
         ) : (
-          <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8B9087' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
+          <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
             Ajouter sa photo
           </button>
         )}

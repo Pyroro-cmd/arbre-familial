@@ -2,6 +2,8 @@
 // Branches : les ancêtres d'une personne en cartes, toujours lisibles. La personne de départ à gauche (en bas sur
 // téléphone), puis ses parents, ses grands-parents… Au bout de chaque ligne, un bouton dit combien d'ancêtres on
 // connaît encore et mène plus loin. Le point de départ est le même que celui de la roue.
+import Icone from './Icone';
+import { BRANCHES } from '@/lib/colors';
 import { useMemo } from 'react';
 import { years, auDessus } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
@@ -66,7 +68,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
 
   return (
     <div className={'branches' + (phone ? ' br-tel' : '')} style={decale ? { transform: `translateX(${-decale}px)` } : undefined}>
-      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}>‹ Revenir {dessous.id ? 'chez ' + prenom(P, dessous.id) : 'à Carole et Olivier'}</button>}
+      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}><Icone n="gauche" t={14} /> Revenir {dessous.id ? 'chez ' + prenom(P, dessous.id) : 'à Carole et Olivier'}</button>}
       <svg width={stage.w} height={stage.h} aria-hidden="true">
         {liens.map((c) => <path key={c.key} d={trait(c)} className={c.id ? 'tr-' + c.role : 'tr-vide'} />)}
       </svg>
@@ -78,7 +80,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
         const dates = (phone ? c.g > 0 : b.height >= (shortName(P, c.id).length > 20 ? 84 : 62)) && years(p);
         return (
           <div key={c.key} className={'br-carte' + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
-            <button className="br-nom" onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
+            <button className="br-nom" style={c.g ? { '--b': (BRANCHES[model.branchOf[c.id]] || {}).c } : undefined} onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
               <Rond p={p} />
               <span>
                 {c.role && <small>{c.role === 'pere' ? 'père' : 'mère'} {deQui(prenom(P, c.enfant))}</small>}
@@ -87,7 +89,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
               </span>
             </button>
             {bout && (sait
-              ? <button className="br-suite" onClick={() => aller(c)} aria-label={`Voir les ancêtres ${deQui(p.n)}`}>{phone ? <><b>▲</b> suite</> : <>{n.toLocaleString('fr-FR')} ancêtre{n > 1 ? 's' : ''} <b>›</b></>}</button>
+              ? <button className="br-suite" onClick={() => aller(c)} aria-label={`Voir les ancêtres ${deQui(p.n)}`}>{phone ? <><Icone n="haut" t={16} /> suite</> : <>{n.toLocaleString('fr-FR')} ancêtre{n > 1 ? 's' : ''} <Icone n="droite" t={14} /></>}</button>
               : !phone && <span className="br-fin">fin de la branche</span>)}
             <InfoRecit model={model} id={c.id} onRecit={onRecit} />
             {!bout && !sait && !phone && <span className="br-fin">parents inconnus</span>}

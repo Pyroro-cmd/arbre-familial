@@ -1,6 +1,6 @@
 'use client';
 // Le fil : le lien de parenté complet entre Carole ou Olivier et une personne, toujours affiché à côté
-// de la roue (« Carole, sa mère Bernadette, son père Noël… »). Bleu = père, rose = mère.
+// de la roue (« Carole, sa mère Bernadette, son père Noël… »). Bleu nuit = père, terre cuite = mère.
 import { useEffect, useMemo, useRef } from 'react';
 import { filDe, auDessus, years } from '@/lib/model';
 import Rond from './Rond';

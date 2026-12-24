@@ -11,7 +11,7 @@ export const metadata = {
   // Site familial : partagé par lien, jamais listé par les moteurs de recherche (décision du 10 décembre 2026).
   robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
 };
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#1E4636' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#2E4552' };
 
 export default function RootLayout({ children }) {
   return (

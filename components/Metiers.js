@@ -11,7 +11,7 @@ const fmt = (n) => n.toLocaleString('fr-FR');
 function shade(p) {
   if (!p) return 'transparent';
   const t = Math.min(1, p / 60);
-  return `color-mix(in srgb, #2F6DB5 ${Math.round(12 + t * 78)}%, white)`;
+  return `color-mix(in srgb, #4F9B8F ${Math.round(12 + t * 78)}%, white)`;
 }
 
 function Seg({ value, onChange, options, label }) {

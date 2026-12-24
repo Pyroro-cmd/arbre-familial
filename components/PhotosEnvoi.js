@@ -1,6 +1,7 @@
 'use client';
 // Envoi groupé de photos : chaque fichier est rapproché d'une fiche d'après son nom,
 // la personne peut être corrigée, puis tout part en proposition (validation ensuite).
+import Icone from './Icone';
 import { useEffect, useMemo, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import { buildIndex, findPeople, fileQuery } from '@/lib/peopleIndex';
@@ -155,7 +156,7 @@ export default function PhotosEnvoi() {
                     )}
                   </div>
                   {x.state !== 'envoyée' && x.state !== 'envoi' && (
-                    <button className="ph-x" onClick={() => setItems((cur) => cur.filter((y) => y.key !== x.key))} aria-label={`Retirer ${x.file.name}`}>×</button>
+                    <button className="ph-x" onClick={() => setItems((cur) => cur.filter((y) => y.key !== x.key))} aria-label={`Retirer ${x.file.name}`}><Icone n="fermer" /></button>
                   )}
                 </li>
               ))}
