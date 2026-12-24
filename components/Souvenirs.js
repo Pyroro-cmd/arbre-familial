@@ -122,6 +122,7 @@ function Formulaire({ id, p, onDone }) {
         for (let i = 0; i < fichiers.length; i++) {
           setEtat(fichiers.length > 1 ? `Envoi du fichier ${i + 1} sur ${fichiers.length}…` : 'Envoi…');
           await deposer(fichiers[i], fichiers[i].name);
+          setFichiers(fichiers.slice(i + 1)); // si la suite échoue, « Envoyer » ne renvoie pas ceux qui sont arrivés
         }
       }
       onDone(true);

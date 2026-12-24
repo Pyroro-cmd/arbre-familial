@@ -27,7 +27,10 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 - `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
 - Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
   `app/api/photo-url/route.js` (import depuis une adresse web).
-- `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes).
+- `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes). Réponse allégée par `lib/transport.js`
+  (`alleger` au serveur, `retablir` dans le navigateur) : Vercel refuse plus de 4,5 Mo ; 2,2 Mo le 24 décembre 2026.
+- `lib/evenements.js` : ajoute à la carte les naissances et décès des fiches absents de la table `events`, si le lieu est dans `places`.
+  Branche des personnes absentes de `wheels.json` : calculée dans `buildModel` (`lib/model.js`).
 - `lib/model.js`, `lib/peopleIndex.js`, `lib/colors.js` : modèle, recherche, couleurs.
 - `lib/names.js` : noms courts (premier prénom + nom, nom repéré grâce au nom du père ou aux
   particules) et nettoyage des étiquettes de la roue (`cleanLines` : retire « ép. … », « x … » et

@@ -9,7 +9,7 @@ import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef }
 import { wedgeColor, THREAD } from '@/lib/colors';
 import { shortName, prenom } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
-import { TAU, deQui } from '@/lib/roue';
+import { TAU, GP, deQui } from '@/lib/roue';
 import { portraitDe } from '@/lib/photos';
 import { years, relation } from '@/lib/model';
 
@@ -21,7 +21,6 @@ const FADE = 0.3; // une personne est choisie : ce qui n'est ni son fil ni ses a
 const DBL = 320; // deux touchers en moins de 320 ms : se rapprocher
 const LISIBLE = 9; // taille des noms, en pixels, à partir de laquelle on les lit sans effort
 const TRAIT = 1.9, MICRO = 4; // au-dessous de MICRO pixels, un nom est figuré par un trait ; au-dessous de TRAIT, rien
-const GP = { cpp: 'vanhille', cpm: 'leman', cmp: 'vanhille', cmm: 'lepoutre', opp: 'certain', opm: 'rabourdin', omp: 'pennehouat', omm: 'auffret' };
 const lerp = (a, b, t) => a + (b - a) * t;
 const doux = (t) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
 const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm » (l'ancêtre dont il est le frère)

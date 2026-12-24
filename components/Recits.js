@@ -70,11 +70,11 @@ function Images({ liste, P, onOpen }) {
   );
 }
 
-export default function Recits({ model, openIndex, onOpen, onMap, onVoyage }) {
+export default function Recits({ model, openIndex, demande, onOpen, onMap, onVoyage }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
   const [cur, setCur] = useState(openIndex ?? null);
-  useEffect(() => { if (openIndex != null) setCur(openIndex); }, [openIndex]);
+  useEffect(() => { if (openIndex != null) setCur(openIndex); }, [openIndex, demande]);
   const themes = useMemo(() => {
     const c = {};
     N.forEach((n) => (c[n.th] = (c[n.th] || 0) + 1));

@@ -771,3 +771,20 @@ actes pas ouverts, dates exactes et liens directs à prendre avant de toucher au
 - Rien trouvé : Cuginaud × Gueudet, Ferrand × Dagoty, Marhem × Béghin, Lepeuve, Becasseau, Dodet dans l'Yonne, Perrot × Riou, Pennehouat avant 1845, Le Neun × Le Flohic.
 - Pas encore cherché : Dodet × Ménard hors de l'Yonne, Moyne, Flot, Jollivet × Charlet, Hure × Lepeuve, Saint-Requier × Potel, Yves Le Clech, Perrot à Kerien, van Renynghe × Du Flocq,
   Faucheron × Cochon, décès des femmes de cette liste.
+
+## Contrôle du 24 décembre 2026 (Roman) : à vérifier, aucune fiche changée
+
+**Dates impossibles entre parent et enfant** (surtout des arbres en ligne sans acte ; une des deux dates, ou le lien, est faux) :
+- enfant né avant son parent : Catherine Six 1490 et Nicolas Six 1510 ; Pierre Duthoit 1550 et ses parents 1590 ; Pierre Martin Gilles d'Halluin 1515 et
+  Jacquemine Delehaye 1525 ; Michelle Dupont 1560 et ses parents 1565 ; Marie Cardette Le Berseur 1470 et Thomas Le Berseur 1485 ;
+- parent de 0 à 13 ans : Antoinette et François Fremaux (1610) ; Marie Dupret 1557 et Chrétienne Dubois 1545 ; Nicolas Pollet 1577 et ses parents 1570 ;
+  Jean Lehoucq 1490-1510 et ses parents ; Vincent Deheulle 1545 et Jacquemine Defretin 1540 ; Nicolas Six 1510 et Jean Six 1500 ; Marguerite de Courcelles 1432 et 1420 ;
+  Jean Coisne et Aaa de Hemsrode (1480) ; Adrienne Hooft 1500 et Paul Hooft 1487 ; Baudouin et Jehan du Castel de la Ruyelle (1400) ; Philipotte Lernould 1515 et Catherine Descortes 1503 ;
+- mère de plus de 52 ans ou parent déjà mort : Marguerite Desreux 1560 (parents nés vers 1460, morts en 1496 et 1535) ; Jean Desreumaux 1570 ; Pierre Bonte 1595 ;
+  Oste Bonte 1540 ; Françoise Rouze 1570 ; Thomas Le Berseur 1485 (père né vers 1405).
+
+**Doublons possibles** : Jean Six 1500 (`fv_six1500`, `fv_six1500_1`) ; Brice Delacroix 1550, même épouse Jehanne Dubois (`fv_delacroix1550`, `fv_delacroix1550_1`).
+Jean Florin 1615 (`fv_florin1615`, `fv_florin1615_1`) : parents et épouses différents, sans doute deux hommes.
+
+**Lieux absents de la table `places`** (78 naissances ou décès ne vont donc pas sur la carte) : Saint-Mayeux, Quimerch, Le Boullay-les-Deux-Églises, Néron, Allainville,
+Bléville, Gironville-et-Neuville, Combleux, Saulnot, Proven, La Chaussée-d'Ivry, et 23 autres cités une fois. Il suffit de les ajouter à `places` avec leurs coordonnées.

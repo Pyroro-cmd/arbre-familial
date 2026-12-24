@@ -31,7 +31,7 @@ function dominant(counter) {
   return best;
 }
 
-export default function MapView({ model, mode, setMode, person, voyage, year: yearProp, onOpen }) {
+export default function MapView({ model, mode, setMode, person, voyage, year: yearProp, demande, onOpen }) {
   const el = useRef(null);
   const panel = useRef(null);
   const [plus, setPlus] = useState(false); // téléphone : le reste du panneau, replié au départ pour laisser voir la carte
@@ -48,9 +48,9 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   const geo = model.raw.geo;
   const voyages = model.raw.voyages || [];
 
-  useEffect(() => { if (person) { setFocusPerson(person); setActiveVoyage(null); } }, [person]);
-  useEffect(() => { if (voyage) { setActiveVoyage(voyage); setFocusPerson(null); } }, [voyage]);
-  useEffect(() => { if (yearProp) setYear(yearProp); }, [yearProp]);
+  useEffect(() => { if (person) { setFocusPerson(person); setActiveVoyage(null); } }, [person, demande]);
+  useEffect(() => { if (voyage) { setActiveVoyage(voyage); setFocusPerson(null); } }, [voyage, demande]);
+  useEffect(() => { if (yearProp) setYear(yearProp); }, [yearProp, demande]);
 
   // événements géolocalisés
   const evs = useMemo(() => {
@@ -241,7 +241,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     const empty = { type: 'FeatureCollection', features: [] };
     if (!focusPerson) { map.getSource('life').setData(empty); return; }
     const pts = evs.filter((e) => e.ids.includes(focusPerson)).sort((a, b) => a.y - b.y);
-    if (!pts.length) return;
+    if (!pts.length) { map.getSource('life').setData(empty); return; }
     map.getSource('life').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: pts.map((e) => [e.lon, e.lat]) } });
     setYear(Y1);
     fitTo(map, pts.map((e) => [e.lon, e.lat]), 0, panel.current);
@@ -438,6 +438,7 @@ function fitTo(map, coords, delay = 0, panel = null) {
   coords.forEach(([x, y]) => { w = Math.min(w, x); e = Math.max(e, x); s = Math.min(s, y); n = Math.max(n, y); });
   const pad = window.innerWidth > 900 ? { top: 80, bottom: 120, left: 380, right: 80 } : { ...padOf(panel), left: 40, right: 40 };
   setTimeout(() => {
+    if (map._removed) return; // la carte a été quittée entre-temps
     if (w === e && s === n) map.flyTo({ center: [w, s], zoom: 9 });
     else map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: 9, duration: 1200 });
   }, delay);

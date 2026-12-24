@@ -191,7 +191,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » en une liste par ordre de date, ligne métier / mandat en haut,
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026.
-- Arbre : 3 220 personnes (23 décembre 2026), aucun lien cassé.
+- Arbre : 3 220 personnes (24 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 
@@ -227,6 +227,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
+- Contrôle du 24 décembre 2026 : une vingtaine de dates impossibles avant 1620, trois doublons possibles, 34 lieux à placer sur la carte (`docs/PISTES.md`).
 - Doutes de l'arbre : Dillies/Dupret, van Hille cousins, doublon Delebecque
   (deux hommes distincts dans la base, registres de Roubaix à voir), fusions Geneanet.
 - Second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent (mort à Conflans le 20 novembre 1851,
@@ -239,6 +240,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **recherche de bugs sur tout le site** (données, code, 15 pages sur ordinateur et téléphone). Corrigés : données du site presque trop lourdes pour Vercel (3,8 Mo pour une limite de 4,5 ; maintenant 2,2) ; bouton « retour » bloqué après les Branches ; sur téléphone, la fiche cachait le récit ou la carte demandés ; « Voir ses lieux » et un récit ne se rouvraient pas une deuxième fois ; une photo dont l'envoi échoue peut repartir ; photos HEIC refusées clairement ; retrait de plusieurs éléments à la suite ; espace en trop dans le code de validation ; 321 personnes sans branche (grises, mal colorées sur la carte) ; 225 naissances et décès absents de la carte ; 19 fiches de frères et sœurs reliées entre elles. À vérifier dans les actes : dates impossibles et doublons possibles (`docs/PISTES.md`, « Contrôle du 24 décembre »). Trace : `scripts/archives/2026-12-24-fratries-manquantes.*`.
 - 2026-12-23, Nils : **« Dodet et Certain », suite** : ni les almanachs de 1867-1868, ni le contrat, ni l'acte de société n'ont pu être lus (ordinateur de Nils pas joignable) ; cotes des deux notaires Jozon et du tribunal de commerce du Havre trouvées, étapes prêtes dans `docs/PISTES.md`. Aucune fiche changée.
 - 2026-12-23, Nils : **« Dodet et Certain » : l'association vient après le mariage** (8 août 1867), entre cette date et 1869, sans doute dès septembre 1868 ; reste à vérifier dans les almanachs de 1867 et 1868, le contrat de mariage et l'acte de société (`docs/PISTES.md`). Aucune fiche changée.
 - 2026-12-23, Nils : **compte créé aux Archives de l'État belges** (genealogie.arch.be). Lecture des actes van Hille en attente : l'ordinateur de Nils n'est pas joignable. Ordre prévu dans `docs/PISTES.md`.
@@ -248,4 +250,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : **génération 5 : huit ancêtres de plus ont leurs actes** (Besnard, Hache, Ligneau, Bulteau, Piat, Desmettre ; Lepoutre et Parent par relevés seulement). Trois doutes levés : parents de Catherine Desmettre, mort de Victorine Bulteau (1857, et non 1864), naissance d'Antoine Alexandre Rabourdin (24 septembre 1804). César Auguste Besnard s'était remarié à Paris en 1865. 26 frères et sœurs ajoutés ; 3 208 personnes. Restent sans acte Charles Robert van Hille (1799) et Virginie van Woumen, en Belgique. Trace : `scripts/archives/2026-12-23-generation-5-filae.*`.
 - 2026-12-23, Nils : **Boncors sur Filae** : le mariage de Marin et Françoise Floho n'y est pas, mais trois personnes ajoutées (Julienne, née à Pontivy en 1732 et morte à Lorient en 1807 ; Augustin Adolphe et Augustin Joseph, nés à Rostrenen en 1793 et 1796). Augustin Louis Boncors était perruquier et membre du comité de surveillance de Rostrenen en 1794 ; sa fille Marie Josèphe est morte la même année. 3 182 personnes. Trace : `scripts/archives/2026-12-23-boncors-filae.*`.
 - 2026-12-23, Nils : **mariage de Marin Boncors et Françoise Floho cherché, pas trouvé** : Pontivy (1725 à début 1727, lecture rapide, quelques mois manquants), Noyal-Pontivy (janvier 1727) et quatre arbres Geneanet. Piste : les Floho viennent de Noyal-Pontivy, la paroisse voisine. Aucune fiche changée. Suite la plus simple : l'index Filae du Morbihan, avec un compte connecté. Détail dans `docs/PISTES.md`.
-- 2026-12-23, Nils : **Boncors et Floho retrouvés à Pontivy (Morbihan)** : baptêmes de Jean François Boncors (30 novembre 1729) et de sa sœur Madeleine (24 octobre 1727) ; sa mère Françoise Floho est confirmée par deux actes de plus. Naissance de Louis Marie Pennehouat lue et mise sur sa fiche (3 novembre 1832). 3 179 personnes. Pas trouvé : le mariage de Marin Boncors et Françoise Floho, sans doute avant 1727. Méthode des Archives du Morbihan notée. Trace : `scripts/archives/2026-12-23-pontivy-pennehouat.*`.

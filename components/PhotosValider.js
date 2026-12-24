@@ -18,9 +18,11 @@ export default function PhotosValider() {
     if (error) { setList(null); setMsg(error.message.includes('Code incorrect') ? 'Code incorrect.' : 'Erreur : ' + error.message); return; }
     try { sessionStorage.setItem('code-photos', c); } catch (e) { /* rien */ }
     setMsg('');
+    setCode(c); // sans les espaces : « Valider » et « Refuser » s'en servent
     setList(data);
     const s = await supabase.rpc('souvenirs_en_attente', { code: c });
     setSouv(s.data || []);
+    if (s.error) setMsg('Erreur : ' + s.error.message);
   };
   useEffect(() => {
     try { const c = sessionStorage.getItem('code-photos'); if (c) { setCode(c); load(c); } } catch (e) { /* rien */ }

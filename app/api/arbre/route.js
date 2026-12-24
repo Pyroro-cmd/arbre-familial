@@ -1,5 +1,6 @@
 // Données de l'arbre lues dans Supabase (mises en cache 2 minutes).
 import { createClient } from '@supabase/supabase-js';
+import { alleger } from '@/lib/transport';
 
 export const revalidate = 120;
 
@@ -44,6 +45,7 @@ export async function GET() {
         imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null, arc: r.archives || [], imgs: imgs[r.id] || [],
       };
     }
+    // seulement les régions : la frise, la constellation et les familles alliées sont lues dans public/data (App.js)
     const A = Object.fromEntries(assets.map((a) => [a.key, a.value]));
     const geo = {
       places: Object.fromEntries(places.map((p) => [p.name, [p.lat, p.lon, p.country, p.extra || '']])),
@@ -51,7 +53,7 @@ export async function GET() {
       moves: moves.map((m) => ({ f: m.from_place, to: m.to_place, y0: m.year0, y: m.year, id: m.person_id, par: m.parent_id, line: m.line, k: m.kind })),
       regions: A.regions || [],
     };
-    return Response.json({ people, geo, notices: notices.map((n) => n.data), frise: A.frise, ciel: A.ciel, allies: A.allies, source: 'supabase' });
+    return Response.json({ ...alleger(people), geo, notices: notices.map((n) => n.data), source: 'supabase' });
   } catch (e) {
     return Response.json({ error: String(e.message || e) }, { status: 502 });
   }

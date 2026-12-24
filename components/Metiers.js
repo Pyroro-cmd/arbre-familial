@@ -108,7 +108,7 @@ export default function Metiers({ model, onOpen }) {
         <section className="met-sec">
           <h3>Parmi ceux qui travaillaient, quels métiers ?</h3>
           <p className="met-note">{fmt(W.length)} personnes. Une personne compte une fois, pour le premier métier cité. Touchez une barre pour voir les personnes.</p>
-          {!W.length && <p>Personne avec un métier connu pour ce choix.</p>}
+          {!W.length && <p>Aucune personne avec un métier connu pour ce choix.</p>}
           <ul className="met-bars">
             {bySect.map((s) => (
               <li key={s.k}>

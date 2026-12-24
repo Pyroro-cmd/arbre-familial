@@ -131,8 +131,13 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [photoForm, setPhotoForm] = useState(false);
   const [photoSent, setPhotoSent] = useState(false);
   const [corr, setCorr] = useState([]);
-  const [gone, setGone] = useState([]);
-  const [goneImg, setGoneImg] = useState([]);
+  // éléments retirés et images introuvables, par personne : la fiche reste ouverte quand on passe à quelqu'un d'autre
+  const [retires, setRetires] = useState({});
+  const [sansImg, setSansImg] = useState({});
+  const gone = retires[id] || [], goneImg = sansImg[id] || [];
+  const setGone = (f) => setRetires((o) => ({ ...o, [id]: f(o[id] || []) }));
+  const setGoneImg = (f) => setSansImg((o) => ({ ...o, [id]: f(o[id] || []) }));
+  const rang = (pos) => pos - gone.filter((x) => x < pos).length; // place actuelle dans la base, après les éléments déjà retirés
   const [admin, setAdmin] = useState(false); // liens « Retirer » sous chaque élément
   const [vue, setVue] = useState(null);
   useEffect(() => {
@@ -142,9 +147,11 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
     setCorr([]);
     setAdmin(false);
     setVue(null);
-    if (!supabase || !id) return;
+    if (!supabase || !id) return undefined;
+    let vivant = true; // une réponse tardive ne doit pas s'afficher sur la fiche suivante
     supabase.from('corrections').select('id,kind,message,author,created_at,status').eq('person_id', id).order('created_at', { ascending: false })
-      .then(({ data }) => setCorr(data || []));
+      .then(({ data }) => { if (vivant) setCorr(data || []); });
+    return () => { vivant = false; };
   }, [id]);
   if (!p) return null;
   const br = BRANCHES[model.branchOf[id]];
@@ -254,7 +261,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
                     {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s}</a> : a.s ? <small>{a.s}</small> : null}
                     {(a.conf != null || a.k === 'verifier') && <Confiance conf={a.k === 'verifier' ? 0 : a.conf} />}
                     {admin && (a.img || a.conf != null) && (
-                      <Retirer id={id} pos={pos} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
+                      <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />
                     )}
                   </div>
                 </li>
@@ -330,7 +337,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
       {vue && (
-        <Fenetre><Visionneuse im={vue} id={id} onClose={() => setVue(null)}
+        <Fenetre><Visionneuse im={vue.pos != null ? { ...vue, pos: rang(vue.pos) } : vue} id={id} onClose={() => setVue(null)}
           onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} /></Fenetre>
       )}
       {photoForm && <Fenetre><PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} /></Fenetre>}
@@ -421,6 +428,7 @@ function PhotoForm({ id, name, onDone }) {
     ev.preventDefault();
     if (!supabase) { setState("L'envoi n'est pas configuré sur ce site."); return; }
     if (!file) { setState('Choisissez une image.'); return; }
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) { setState('Format non accepté : choisissez un JPG, un PNG ou un WEBP.'); return; }
     if (file.size > 8 * 1024 * 1024) { setState("L'image dépasse 8 Mo. Choisissez une version plus légère."); return; }
     setState('Envoi…');
     const ext = (file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -437,7 +445,7 @@ function PhotoForm({ id, name, onDone }) {
         <h3>Une photo de {name}</h3>
         <p className="state">Une photo, un portrait peint ou un dessin. Il s'affichera sur la fiche une fois validé par Roman. Plusieurs images ? <a href={`/photos?p=${id}`}>Envoyez-les ensemble</a>.</p>
         <label>Image (JPG, PNG, WEBP, 8 Mo au plus)
-          <input type="file" accept="image/jpeg,image/png,image/webp,image/heic" onChange={(e) => setFile(e.target.files[0] || null)} />
+          <input type="file" accept="image/jpeg,image/png,image/webp" onChange={(e) => setFile(e.target.files[0] || null)} />
         </label>
         {file && <img className="preview" src={URL.createObjectURL(file)} alt="Aperçu de la photo choisie" />}
         <label>Ce qu'on y voit (date, lieu, occasion)

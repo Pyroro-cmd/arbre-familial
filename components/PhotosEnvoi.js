@@ -36,6 +36,7 @@ function PersonPicker({ index, value, onChange }) {
 
 export default function PhotosEnvoi() {
   const [P, setP] = useState(null);
+  const [panne, setPanne] = useState(false);
   const [items, setItems] = useState([]);
   const [author, setAuthor] = useState('');
   const [busy, setBusy] = useState(false);
@@ -43,7 +44,7 @@ export default function PhotosEnvoi() {
   const index = useMemo(() => (P ? buildIndex(P) : []), [P]);
 
   useEffect(() => {
-    fetch('/data/people.json').then((r) => r.json()).then(setP);
+    fetch('/data/people.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(setP).catch(() => setPanne(true));
     try { setAuthor(localStorage.getItem('photo-auteur') || ''); } catch (e) { /* stockage indisponible */ }
   }, []);
 
@@ -66,20 +67,22 @@ export default function PhotosEnvoi() {
   const addUrl = (u) => {
     const url = String(u || '').trim();
     if (!/^https?:\/\//i.test(url)) return;
-    const fname = decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || 'image');
+    let fname = url.split(/[?#]/)[0].split('/').pop() || 'image';
+    try { fname = decodeURIComponent(fname); } catch (e) { /* adresse mal écrite : on garde le nom tel quel */ }
     const guess = preset || findPeople(index, fileQuery(fname), 1)[0] || null;
     setItems((cur) => cur.concat({ key: url + Math.random(), remote: url, file: { name: fname }, url, who: guess, note: '', err: '', state: '' }));
     setLink('');
   };
   const upd = (key, patch) => setItems((cur) => cur.map((x) => (x.key === key ? { ...x, ...patch } : x)));
-  const ready = items.filter((x) => !x.err && x.who && x.state !== 'envoyée');
+  // une photo dont l'envoi a échoué (réseau) peut repartir ; un mauvais format, non
+  const ready = items.filter((x) => (!x.err || x.state === 'erreur') && x.who && x.state !== 'envoyée');
 
   const send = async () => {
     if (!supabase) return;
     setBusy(true);
     try { localStorage.setItem('photo-auteur', author); } catch (e) { /* rien */ }
     for (const x of ready) {
-      upd(x.key, { state: 'envoi' });
+      upd(x.key, { state: 'envoi', err: '' });
       if (x.remote) {
         const r = await fetch('/api/photo-url', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -108,7 +111,7 @@ export default function PhotosEnvoi() {
         est dessus. Si le fichier porte le nom de la personne (par exemple « Emile Rabourdin.jpg »), le site la reconnaît tout seul.
         Roman regarde chaque image avant qu'elle apparaisse sur la fiche.
       </p>
-      {!P && <p className="lead">Chargement des fiches…</p>}
+      {!P && <p className="lead">{panne ? 'Les fiches ne se chargent pas. Rechargez la page.' : 'Chargement des fiches…'}</p>}
       {P && (
         <>
           <label

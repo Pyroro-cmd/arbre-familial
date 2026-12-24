@@ -16,6 +16,8 @@ import CeJour from './CeJour';
 import Imprimer from './Imprimer';
 import { buildModel, searchPeople, years, pathToRoot, relation } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
+import { retablir } from '@/lib/transport';
+import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
@@ -52,12 +54,14 @@ async function loadData() {
   try {
     base = await j('/api/arbre');
     if (base.error) throw new Error(base.error);
+    const { fiches, src, ...reste } = base;
+    base = { ...reste, people: retablir({ fiches, src }) };
   } catch (e) {
     const [people, geo, notices] = await Promise.all(
       ['people', 'geo', 'notices'].map((n) => j(`/data/${n}.json`)));
     base = { people, geo, notices, source: 'fichiers' };
   }
-  return { ...base, wheels, voyages, frise, ciel, allies };
+  return { ...base, geo: completerEvenements(base.geo, base.people), wheels, voyages, frise, ciel, allies };
 }
 
 // titre d'un récit écrit comme dans une adresse (même règle dans widget-du-jour/faire.mjs)
@@ -93,7 +97,7 @@ export default function App() {
   const [qOpen, setQOpen] = useState(false);
   const [qi, setQi] = useState(0);
   const [mapReq, setMapReq] = useState({});
-  const [noticeReq, setNoticeReq] = useState(null);
+  const [noticeReq, setNoticeReq] = useState(null); // récit demandé : { i, t } (t change à chaque demande, même pour le même récit)
   const [font, setFont] = useState('sans-serif');
   const [showKey, setShowKey] = useState(false); // familles alliées masquées par défaut
   const [tools, setTools] = useState(false); // réglages repliés au départ
@@ -133,7 +137,7 @@ export default function App() {
     if (!n) return;
     recitVoulu.current = null;
     const i = (model.raw.notices || []).findIndex((x) => adresse(x.t).startsWith(n));
-    if (i >= 0) setNoticeReq(i);
+    if (i >= 0) setNoticeReq({ i, t: 0 });
   }, [model]);
   // une adresse avec une personne : son chemin, ou le départ si elle est inconnue ou sans parents connus
   useEffect(() => {
@@ -174,7 +178,10 @@ export default function App() {
       lastRoot.current = h.r || null;
       setLieu({ root: h.r || null, cle: h.r ? (e.state ? e.state.cle : undefined) : '' });
       setSelected(h.p || null);
+      setSelCle(null);
       setView(h.v && CONNUES.includes(h.v) ? h.v : 'roue');
+      // sans cela, l'adresse revenait aux branches mais l'écran restait sur la roue
+      if (!h.v) { setShape(h.f === 'arbre' ? 'arbre' : 'cercle'); if (h.f !== 'arbre') setCote(h.c === 'carole' || h.c === 'olivier' ? h.c : null); }
     };
     window.addEventListener('popstate', back);
     return () => window.removeEventListener('popstate', back);
@@ -566,15 +573,15 @@ export default function App() {
           </>
         )}
         {view === 'carte' && (
-          <MapView model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} onOpen={(id) => setSelected(id)} />
+          <MapView model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} demande={mapReq.t} onOpen={(id) => setSelected(id)} />
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
-          <Recits model={model} openIndex={noticeReq} onOpen={(id) => setSelected(id)}
-            onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setView('carte'); }}
-            onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setView('carte'); }} />
+          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} onOpen={(id) => setSelected(id)}
+            onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
+            onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('lieux'); setView('carte'); }} />
         )}
         {view === 'ciel' && <Constellation model={model} selected={selected} onOpen={(id) => setSelected(id)} fontFamily={font} />}
       </main>
@@ -600,8 +607,8 @@ export default function App() {
           onWheel={peutOuvrir || ((P[selected].par || []).some((x) => P[x.id]) && !roue && !cartesBr) ? () => openWheel(selected, filCle || undefined) : null}
           onPrint={(P[selected].par || []).some((x) => P[x.id]) ? () => setImpression({ root: selected }) : null}
           onClose={() => { setSelected(null); setMini(true); }}
-          onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setView('carte'); }}
-          onNotice={(i) => { setNoticeReq(i); setView('recits'); }} />
+          onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setMapMode('lieux'); setView('carte'); if (phone) setSelected(null); }}
+          onNotice={(i) => { setNoticeReq({ i, t: Date.now() }); setView('recits'); if (phone) setSelected(null); }} />
       )}
       {impression && <Imprimer model={model} root={impression.root} cle={impression.root ? cleDe(P, impression.root) : ''} direct={direct} photos={photos} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
     </div>
