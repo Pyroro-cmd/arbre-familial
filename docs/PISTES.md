@@ -1045,5 +1045,14 @@ baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 
   1760-1764, vue 90) ; Angélique, femme de Pierre Lizet, née à Graville, morte en septembre 1759 à 36 ans environ (1755-1759, vue 60). Jean et Marie Geneviève Mollet : Marie Geneviève (juillet 1758), Pierre Jean (3 décembre 1759), Marie Rose (15 septembre 1764).
   Pierre Certain et Marie Anne Longuemare, mariés le 18 novembre 1762 : Marie Anne (12 novembre 1763).
 - **Tabare** : François Tabare, sans doute frère de Jeanne ; sa femme, 28 ans, et sa fille Marie Anne meurent à deux jours d'écart en octobre 1684, devant Guillaume Certain (1684, vue 9).
-- **À lire ensuite** : 1673-1678 (baptême de François, le père, et de ses frères), 1685-1692, 1696-1700 ; 1704-1714 (baptême de François, mort de Guillaume, mariage Gimay-Toustain) ; 1718-1725 (mariage Vivier-Martin, trop petit pour une lecture rapide) ;
-  Ingouville, paroisse Saint-Michel, pour les Morin ; Octeville pour les Doucé et les Hérault. 1680 (naissance de Jeanne Toustain) n'est pas en ligne.
+- **Suite** : voir le paragraphe suivant.
+
+**Bléville, 1671-1678, 1685-1686, 1696-1700, 1705-1707 et 1712-1716 (24 décembre 2026, Nils)** : trace `scripts/archives/2026-12-24-certain-pillette-gimay-1671-1716.*`. Lecture rapide, plusieurs pages pâles (1673, 1674, 1686).
+- **Trouvé** : Guillaume Certain, laboureur, né vers 1645, a deux femmes : Madeleine Pillette (morte le 9 juillet 1677, 27 ans), puis Jeanne Tabare (4 octobre 1677, 22 ans). Mariage Gimay-Toustain (17 novembre 1705), qui nomme Jacques Gimay père et Jacqueline Brindel.
+- **Corrigé** : la mère de François Certain (marié en 1701) n'est plus « très probable ». Il est le fils de Madeleine s'il est né avant l'été 1677, de Jeanne s'il est né après. Aucun baptême de lui vu en 1671, 1673, 1674, 1675, 1677, 1678 ; **1672, 1676, 1679, 1680, 1681 et 1683 ne sont pas en ligne**.
+  Pistes : âge à la mort (1726 ?), acte du mariage à Ingouville, contrat de mariage, registres de Graville (François, l'oncle, y vit en 1700).
+- **Guillaume, frères et sœurs possibles** : François (marié à Jeanne Pion, prouvé) ; Madeleine, femme de Mathurin Ternon (enfants Guillaume, 30 mars 1671, vue 4, et Marie, 18 août 1675, vue 9) ; Marie, marraine en 1675. Robert Certain, qui signe de 1696 à 1702, est peut-être un fils de Guillaume ou de François. Parents de Guillaume : pas trouvés.
+- **Pillette** : Robert (marié à Marguerite Mignot le 30 mai 1673) est le frère de Madeleine ; Jean Pillette, mari de Blanche Léger, est de la famille.
+- **Gimay** : Jean, frère de Jacques, est de Rouelles en 1706 ; Jacques est dit de Manéglise en 1705 (lecture à confirmer). Des Gimay vivent aussi à Bléville en 1671 (vues 2 et 4).
+- **À lire ensuite** : Rouelles 1667-1679 (`e5fa7ebe94b8a89c02ef6f52f5d8dd96`, 93 vues) et 1680-1689 (`73c3b2c637994569fdaec5f1a4b1931f`, 86 vues) : mariage Gimay-Brindel, baptêmes de Jean (v. 1676) et de Jacques (v. 1679) ; Manéglise 1670-1688 (4 E 2789) ;
+  Bléville 1718-1725 (mariage Vivier-Martin), 1690-1692 et 1687 ; Ingouville, paroisse Saint-Michel, pour les Morin et le baptême de François vers 1703 ; Graville pour l'oncle François.

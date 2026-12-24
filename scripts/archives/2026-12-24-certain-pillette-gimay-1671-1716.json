@@ -1,0 +1,1103 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "branche Certain : registres de Bléville 1671-1678, 1685-1686, 1696-1700, 1705-1707 et 1712-1716",
+ "fiches_creees": {
+  "co_certma": {
+   "n": "Marie Anne Certain",
+   "b": "septembre 1696, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "co_gimayjp": {
+   "n": "Jacques Gimay",
+   "b": "",
+   "d": "ap. 1706",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacqueline Brindel",
+     "id": "co_brindelj"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Gimay",
+     "id": "co_gimayjn"
+    },
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1705-11-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 novembre 1705, de Jacques Gimay, 26 ans, fils de Jacques Gimay et de Jacqueline Brindel, et de Jeanne Toustain, 26 ans, fille de Jean Toustain et de Marie Engomare. Un mot ajouté entre les lignes dit le marié de la paroisse de Manéglise (lecture à confirmer). Les mariés font une croix ; un Jacques Gimay, sans doute le père, signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/11",
+     "conf": 95
+    },
+    {
+     "d": "1706-07-01",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 15, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 1er juillet 1706, de Jean Gimay, 30 ans, de la paroisse de Rouelles, fils de Jacques Gimay et de Jacqueline Brindel, et de Marie Féré, 30 ans, fille de Pierre et de Jeanne Aubry. Jacques Gimay signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/15",
+     "conf": 95
+    }
+   ]
+  },
+  "co_pillettem": {
+   "n": "Madeleine Pillette",
+   "b": "v. 1650",
+   "d": "9 juillet 1677, Bléville (Le Havre)",
+   "note": "Première femme de Guillaume Certain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    }
+   ],
+   "sib": [],
+   "unc": "Elle est peut-être la mère de François Certain, marié en 1701 : l'acte ne dit pas de laquelle des deux femmes de Guillaume il est le fils.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1671-03-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1671, vue 4, lu le 24 décembre 2026",
+     "t": "Guillaume Certain et sa femme Madeleine Pillette sont parrain et marraine de Guillaume Ternon, fils de Mathurin Ternon et de Madeleine Certain, né à Bléville le 30 mars 1671. Madeleine Certain est peut-être une sœur de Guillaume ; l'acte ne le dit pas.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1673-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain est témoin au mariage de Robert Pillette et de Marguerite Mignot, à Bléville, le 30 mai 1673. Il est dit frère par alliance du marié : Robert est donc le frère de Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1677-07-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 6, lu le 24 décembre 2026",
+     "t": "Madeleine Pillette, femme de Guillaume Certain, meurt à Bléville le 9 juillet 1677, à environ 27 ans. Présents : François Certain et Robert Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "La mère de François, marié en 1701, n'est pas sûre. Guillaume a eu deux femmes : Madeleine Pillette, morte en juillet 1677, puis Jeanne Tabare, épousée en octobre 1677. Si François avait plus de 24 ans à son mariage, il est le fils de Madeleine ; sinon, celui de Jeanne. L'acte ne donne pas son âge.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 50
+    }
+   ]
+  },
+  "co_certmi": {
+   "n": "Michelle Certain",
+   "b": "29 mars 1675, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    }
+   ]
+  },
+  "co_toustjn": {
+   "n": "Jean Toustain",
+   "b": "9 août 1673, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Toustain",
+     "id": "co_toustainje"
+    },
+    {
+     "n": "Marie Engomare",
+     "id": "co_engomare"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1673-08-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 8, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 9 août 1673, de Jean Toustain, fils de Jean Toustain et de Marie Engomare. Parrain : Guillaume Engomare ; marraine : Blanche Caron, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/8",
+     "conf": 90
+    }
+   ]
+  },
+  "co_gimaymg": {
+   "n": "Marie Marguerite Gimay",
+   "b": "novembre 1713, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    },
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Gimay",
+     "id": "co_gimaymj"
+    },
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Marie Catherine Gimay",
+     "id": "co_gimaymc"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    },
+    {
+     "n": "Jean Gimay",
+     "id": "co_gimayjf"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1713-11-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1712-1714, vue 17, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 26 novembre 1713, de Marie Marguerite Gimay, fille de Jacques Gimay et de Jeanne Toustain. Parrain : Louis Coquerel ; marraine : Marguerite Toustain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/122706be096da2d3a8f5402350bf9ab6/dao/0/17",
+     "conf": 95
+    }
+   ]
+  },
+  "co_gimaymj": {
+   "n": "Marie Jeanne Gimay",
+   "b": "août 1706, Bléville (Le Havre)",
+   "d": "décembre 1706, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    },
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Marie Catherine Gimay",
+     "id": "co_gimaymc"
+    },
+    {
+     "n": "Marie Marguerite Gimay",
+     "id": "co_gimaymg"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    },
+    {
+     "n": "Jean Gimay",
+     "id": "co_gimayjf"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1706-08-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 17, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, à la fin d'août 1706, de Marie Jeanne Gimay, fille de Jacques Gimay et de Jeanne Toustain. Parrain : Jean David Liot ; marraine : Marie Derrey.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/17",
+     "conf": 90
+    },
+    {
+     "d": "1706-12-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 21, lu le 24 décembre 2026",
+     "t": "Marie Jeanne Gimay est enterrée à Bléville le 23 décembre 1706, à quatre mois, en présence de son père Jacques.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/21",
+     "conf": 95
+    }
+   ]
+  },
+  "co_gimayjn": {
+   "n": "Jean Gimay",
+   "b": "v. 1676",
+   "d": "",
+   "note": "",
+   "sp": "Marie Féré (1er juillet 1706, Bléville)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayjp"
+    },
+    {
+     "n": "Jacqueline Brindel",
+     "id": "co_brindelj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1706-07-01",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 15, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 1er juillet 1706, de Jean Gimay, 30 ans, de la paroisse de Rouelles, fils de Jacques Gimay et de Jacqueline Brindel, et de Marie Féré, 30 ans, fille de Pierre et de Jeanne Aubry. Jacques Gimay signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/15",
+     "conf": 95
+    }
+   ]
+  },
+  "co_brindelj": {
+   "n": "Jacqueline Brindel",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayjp"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Gimay",
+     "id": "co_gimayjn"
+    },
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1705-11-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 novembre 1705, de Jacques Gimay, 26 ans, fils de Jacques Gimay et de Jacqueline Brindel, et de Jeanne Toustain, 26 ans, fille de Jean Toustain et de Marie Engomare. Un mot ajouté entre les lignes dit le marié de la paroisse de Manéglise (lecture à confirmer). Les mariés font une croix ; un Jacques Gimay, sans doute le père, signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/11",
+     "conf": 95
+    },
+    {
+     "d": "1706-07-01",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1705-1707, vue 15, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 1er juillet 1706, de Jean Gimay, 30 ans, de la paroisse de Rouelles, fils de Jacques Gimay et de Jacqueline Brindel, et de Marie Féré, 30 ans, fille de Pierre et de Jeanne Aubry. Jacques Gimay signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/97017d3e247548d07f0cedef09fc5704/dao/0/15",
+     "conf": 95
+    }
+   ]
+  },
+  "co_gimayjf": {
+   "n": "Jean Gimay",
+   "b": "novembre 1716, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    },
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Gimay",
+     "id": "co_gimaymj"
+    },
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Marie Catherine Gimay",
+     "id": "co_gimaymc"
+    },
+    {
+     "n": "Marie Marguerite Gimay",
+     "id": "co_gimaymg"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1716-11-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1715-1716, vue 16, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, vers le 15 novembre 1716, de Jean Gimay, fils de Jacques Gimay et de Jeanne Toustain. Parrain : Jean Fils-de-Lin ; marraine : Élisabeth Derrey.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/30233c1d3aa10ee0a177199b3c7d0ef6/dao/0/16",
+     "conf": 90
+    }
+   ]
+  },
+  "co_gimaymc": {
+   "n": "Marie Catherine Gimay",
+   "b": "septembre 1712, Bléville (Le Havre)",
+   "d": "juin 1713, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Gimay",
+     "id": "co_gimayj"
+    },
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Gimay",
+     "id": "co_gimaymj"
+    },
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Marie Marguerite Gimay",
+     "id": "co_gimaymg"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    },
+    {
+     "n": "Jean Gimay",
+     "id": "co_gimayjf"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1712-09-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1712-1714, vue 6, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 12 septembre 1712, de Marie Catherine Gimay, fille de Jacques Gimay et de Jeanne Toustain. Marraine : Catherine Langlois.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/122706be096da2d3a8f5402350bf9ab6/dao/0/6",
+     "conf": 90
+    },
+    {
+     "d": "1713-06-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1712-1714, vue 13, lu le 24 décembre 2026",
+     "t": "Marie Catherine Gimay est enterrée à Bléville le 7 juin 1713, à environ huit mois, en présence de son père.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/122706be096da2d3a8f5402350bf9ab6/dao/0/13",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "co_gimaymm": {
+   "sib": [
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ]
+  },
+  "co_certelis": {
+   "sib": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ]
+  },
+  "co_certpierre": {
+   "sib": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ]
+  },
+  "co_certgj": {
+   "sib": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    }
+   ]
+  },
+  "co_toustainj": {
+   "ch": [
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ],
+   "sib": [],
+   "arc": [
+    {
+     "d": "1715-08-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1715-1716, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême de Jeanne Angélique Gimay à Bléville, le 27 août 1715, fille de Jacques Gimay et de Jeanne Toutain (ou Toustain). Parrain : Charles Delaquerrie ; marraine : Jeanne Gimay.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/30233c1d3aa10ee0a177199b3c7d0ef6/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1729-10-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 44, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, vers le 12 octobre 1729, de Marie Gimay, fille de feu Jacques Gimay et de Jeanne Toustain, avec Jacques Hérouard, fils de feu Jacques et d'Hippolyte Bataille. Un Jean Gimay est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/44",
+     "conf": 90
+    },
+    {
+     "d": "1734-10-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1730-1734, vue 64, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, vers le 25 octobre 1734, de Marie Françoise Gimay, fille de feu Jacques Gimay et de Jeanne Toustain, avec Georges Doubet, fils de feu Martin et de Madeleine Levasseur. Jacques Hérouard, beau-frère de la mariée, est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6cb9f6d203f9a3429f935d7482ddbd06/dao/0/64",
+     "conf": 90
+    },
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    },
+    {
+     "d": "1761-05-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 25, lu le 24 décembre 2026",
+     "t": "La veuve de Jacques Gimay est enterrée à Bléville le 29 mai 1761. L'acte dit qu'elle est née à Bléville le 12 janvier 1680, fille de Jean Toustain et de Marie Engomare. Présents : Jacques Hérouard, son gendre, et François Jean Certain, son petit-fils, qui signe. Ici elle s'appelle Geneviève ; dans les actes de 1715 à 1736, Jeanne. C'est la même veuve.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/25",
+     "conf": 90
+    }
+   ]
+  },
+  "co_tabarej": {
+   "b": "",
+   "d": "ap. 1689",
+   "ch": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ],
+   "unc": "Elle est la femme de Guillaume Certain en 1689. Elle est très probablement la mère de François, marié en 1701, mais aucun acte lu ne le dit.",
+   "arc": [
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "gimay_ja": {
+   "sib": [
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    }
+   ]
+  },
+  "co_gimaymf": {
+   "sib": [
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ]
+  },
+  "co_certaing": {
+   "b": "",
+   "spl": [
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ],
+   "job": "",
+   "arc": [
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à environ deux mois et demi (âge à confirmer). Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 85
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certainf": {
+   "sib": [
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1726-08-14",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 8, lu le 24 décembre 2026",
+     "t": "Un François Certain est enterré à Bléville le 14 août 1726, en présence de Jean Certain et de Pierre Heuzé. L'acte ne dit ni son âge ni sa famille. C'est peut-être lui, puisqu'il est mort avant 1736, ou son oncle du même nom.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/8",
+     "conf": 60
+    },
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_gimayj": {
+   "b": "",
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Gimay",
+     "id": "co_gimaymm"
+    },
+    {
+     "n": "Marie Françoise Gimay",
+     "id": "co_gimaymf"
+    },
+    {
+     "n": "Jeanne Angélique Gimay",
+     "id": "gimay_ja"
+    }
+   ],
+   "sib": [],
+   "arc": [
+    {
+     "d": "1715-08-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1715-1716, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême de Jeanne Angélique Gimay à Bléville, le 27 août 1715, fille de Jacques Gimay et de Jeanne Toutain (ou Toustain). Parrain : Charles Delaquerrie ; marraine : Jeanne Gimay.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/30233c1d3aa10ee0a177199b3c7d0ef6/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1729-10-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 44, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, vers le 12 octobre 1729, de Marie Gimay, fille de feu Jacques Gimay et de Jeanne Toustain, avec Jacques Hérouard, fils de feu Jacques et d'Hippolyte Bataille. Un Jean Gimay est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/44",
+     "conf": 90
+    },
+    {
+     "d": "1734-10-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1730-1734, vue 64, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, vers le 25 octobre 1734, de Marie Françoise Gimay, fille de feu Jacques Gimay et de Jeanne Toustain, avec Georges Doubet, fils de feu Martin et de Madeleine Levasseur. Jacques Hérouard, beau-frère de la mariée, est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6cb9f6d203f9a3429f935d7482ddbd06/dao/0/64",
+     "conf": 90
+    },
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_engomare": {
+   "ch": [
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1761-05-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 25, lu le 24 décembre 2026",
+     "t": "La veuve de Jacques Gimay est enterrée à Bléville le 29 mai 1761. L'acte dit qu'elle est née à Bléville le 12 janvier 1680, fille de Jean Toustain et de Marie Engomare. Présents : Jacques Hérouard, son gendre, et François Jean Certain, son petit-fils, qui signe. Ici elle s'appelle Geneviève ; dans les actes de 1715 à 1736, Jeanne. C'est la même veuve.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/25",
+     "conf": 90
+    }
+   ]
+  },
+  "co_toustainje": {
+   "ch": [
+    {
+     "n": "Jeanne Toustain",
+     "id": "co_toustainj"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1761-05-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 25, lu le 24 décembre 2026",
+     "t": "La veuve de Jacques Gimay est enterrée à Bléville le 29 mai 1761. L'acte dit qu'elle est née à Bléville le 12 janvier 1680, fille de Jean Toustain et de Marie Engomare. Présents : Jacques Hérouard, son gendre, et François Jean Certain, son petit-fils, qui signe. Ici elle s'appelle Geneviève ; dans les actes de 1715 à 1736, Jeanne. C'est la même veuve.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/25",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certfo": {
+   "arc": [
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à environ deux mois et demi (âge à confirmer). Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 85
+    },
+    {
+     "d": "1689-03-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 4, lu le 24 décembre 2026",
+     "t": "François Certain perd une fille de huit mois, enterrée à Bléville le 25 mars 1689.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/4",
+     "conf": 75
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1701-12-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 12, lu le 24 décembre 2026",
+     "t": "Jeanne Pion, femme de François Certain, est enterrée à Bléville le 9 décembre 1701, à environ 56 ans. Robert Certain signe l'acte.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/12",
+     "conf": 80
+    }
+   ]
+  }
+ }
+}
