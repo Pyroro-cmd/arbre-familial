@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-24",
+ "qui": "Roman",
+ "quoi": "Métiers cachés dans les notes et les actes remis dans « métier » (36 personnes) ; doutes écrits sur 21 fiches aux dates impossibles ou presque, et sur deux doublons possibles (quatre fiches) ; phrase en double enlevée de la note d'Henri Rabourdin. Champs : job, unc, note ; « avant » = l'ancien texte.",
+ "persons": {
+  "vh_sib2": {
+   "n": "Ghislaine van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Religieuse"
+   }
+  },
+  "noel": {
+   "n": "Noël Théodore van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Agriculteur"
+   }
+  },
+  "germ_sib2": {
+   "n": "Raymond Lepoutre",
+   "job": {
+    "avant": "",
+    "apres": "Ingénieur"
+   }
+  },
+  "emi_sib0": {
+   "n": "Bernard Bouchard",
+   "job": {
+    "avant": "",
+    "apres": "Négociant en vins"
+   }
+  },
+  "ber_sib0": {
+   "n": "Joseph-Théodore Bouchard",
+   "job": {
+    "avant": "",
+    "apres": "Négociant en vins"
+   }
+  },
+  "apj": {
+   "n": "Antoine-Philibert-Joseph Bouchard",
+   "job": {
+    "avant": "",
+    "apres": "Négociant en vins"
+   }
+  },
+  "emgd_sib0": {
+   "n": "Julia Gautier-Dagoty",
+   "job": {
+    "avant": "",
+    "apres": "Peintre portraitiste"
+   }
+  },
+  "cuginaud_n": {
+   "n": "Nicolas Cuginaud",
+   "job": {
+    "avant": "",
+    "apres": "Commis négociant, négociant et marchand drapier"
+   }
+  },
+  "pe_halfbro": {
+   "n": "Philippe-Jacques-Joseph Gautier-Dagoty",
+   "job": {
+    "avant": "",
+    "apres": "Secrétaire général de l'administration du Nord"
+   }
+  },
+  "edo_sib4": {
+   "n": "Jean-Fabien Gautier-Dagoty",
+   "job": {
+    "avant": "",
+    "apres": "Graveur"
+   }
+  },
+  "edo_sib5": {
+   "n": "Louis-Charles Gautier-Dagoty",
+   "job": {
+    "avant": "",
+    "apres": "Graveur"
+   }
+  },
+  "michel1691": {
+   "n": "Michel Bouchard",
+   "job": {
+    "avant": "",
+    "apres": "Marchand drapier"
+   }
+  },
+  "josse": {
+   "n": "Josse Lepoutre",
+   "job": {
+    "avant": "",
+    "apres": "Fermier"
+   }
+  },
+  "jacques_d1650": {
+   "n": "Jacques Dagoty",
+   "job": {
+    "avant": "",
+    "apres": "Capitaine de navire"
+   }
+  },
+  "ren_sib0": {
+   "n": "Julius van Renynghe",
+   "job": {
+    "avant": "",
+    "apres": "Prêtre"
+   }
+  },
+  "pce": {
+   "n": "Pierre Clément Emmanuel van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Homme de loi, juge de paix, négociant"
+   }
+  },
+  "willem2": {
+   "n": "Willem (Guillaume) van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Avocat, procureur"
+   }
+  },
+  "pen_p": {
+   "n": "Paul Léon Louis Marie Pennehouat",
+   "job": {
+    "avant": "",
+    "apres": "Mécanicien d'aviation, constructeur mécanicien"
+   }
+  },
+  "pen_sib1": {
+   "n": "Madeleine Marie Angèle Pennehouat",
+   "job": {
+    "avant": "",
+    "apres": "Chef d'un service social scolaire"
+   }
+  },
+  "pen_sib2": {
+   "n": "Geneviève Marie Pennehouat",
+   "job": {
+    "avant": "",
+    "apres": "Religieuse"
+   }
+  },
+  "dodet_j": {
+   "n": "Jean-Baptiste Désiré Dodet",
+   "job": {
+    "avant": "",
+    "apres": "Propriétaire"
+   }
+  },
+  "rb_th_sib1": {
+   "n": "Maurice Michel Rabourdin",
+   "job": {
+    "avant": "",
+    "apres": "Directeur d'une entreprise de textile"
+   }
+  },
+  "rb_he_sib0": {
+   "n": "Jules Rabourdin",
+   "job": {
+    "avant": "",
+    "apres": "Confiseur-chocolatier, voyageur de commerce"
+   }
+  },
+  "rb_jacques1627": {
+   "n": "Jacques Rabourdin",
+   "job": {
+    "avant": "",
+    "apres": "Laboureur"
+   }
+  },
+  "rb_lucas1490": {
+   "n": "Lucas Rabourdin",
+   "job": {
+    "avant": "",
+    "apres": "Laboureur"
+   }
+  },
+  "wibb_sib0": {
+   "n": "Henri Hippolyte Désiré Joseph Wibaux",
+   "job": {
+    "avant": "",
+    "apres": "Fabricant de tissus"
+   }
+  },
+  "jollivet_desire61": {
+   "n": "Désiré Jollivet",
+   "job": {
+    "avant": "",
+    "apres": "Cuirassier"
+   }
+  },
+  "corn1485": {
+   "n": "Corneille van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Marguillier"
+   }
+  },
+  "vh_ljo": {
+   "n": "Louis Joseph van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Propriétaire"
+   }
+  },
+  "wil_sib2": {
+   "n": "Jules van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Propriétaire"
+   }
+  },
+  "pce_sib0": {
+   "n": "Pauline van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Propriétaire"
+   }
+  },
+  "fv_hache1760": {
+   "n": "Mathurin Hache",
+   "job": {
+    "avant": "",
+    "apres": "Laboureur"
+   }
+  },
+  "dsm_pa95": {
+   "n": "Pierre Antoine Desmettre",
+   "job": {
+    "avant": "",
+    "apres": "Laboureur, journalier"
+   }
+  },
+  "le_d2": {
+   "n": "Lambert Joseph Delreux",
+   "job": {
+    "avant": "",
+    "apres": "Cabaretier"
+   }
+  },
+  "vh_caroline": {
+   "n": "Caroline van Hille",
+   "job": {
+    "avant": "",
+    "apres": "Négociante"
+   }
+  },
+  "ren_nf": {
+   "n": "Nicolas François van Renynghe de Voxvrie",
+   "job": {
+    "avant": "",
+    "apres": "Rentier"
+   }
+  },
+  "fv_fremaux1610": {
+   "n": "Antoinette Fremaux",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, son père, François Fremaux, serait né la même année. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_desreumaux1570": {
+   "n": "Jean le Riche Desreumaux",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, sa mère, Péronne Terrin, aurait eu 65 ans à sa naissance. C'est très peu probable : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_dupret1557": {
+   "n": "Marie Dupret",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, sa mère, Chrétienne Dubois, n'aurait eu que 12 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_pollet1577": {
+   "n": "Nicolas Pollet",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, son père, Pierre Pollet, n'aurait eu que 7 ans à sa naissance et sa mère, Anne Platel, n'aurait eu que 7 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_lehoucq1490": {
+   "n": "Jean Lehoucq",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, son père, François Lehoucq, n'aurait eu que 10 ans à sa naissance et sa mère, Antoinette Hennart, serait née la même année. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_six1490": {
+   "n": "Catherine Six",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, son père, Nicolas Six, serait né 20 ans après elle. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_duthoit1550": {
+   "n": "Pierre Duthoit",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, son père, Simon Duthoit, serait né 40 ans après lui et sa mère, Michelle Delesalle, serait née 40 ans après lui. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_deheulle1545": {
+   "n": "Vincent Deheulle",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Jacquemine Jeanne Defretin, n'aurait eu que 5 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_six1510_1": {
+   "n": "Nicolas Six",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1510, mais un enfant est né vers 1490.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1510, mais un enfant est né vers 1490. D'après l'arbre en ligne, son père, Jean Six, n'aurait eu que 10 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_bonte1595": {
+   "n": "Pierre Bonte",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, sa mère, Marie Fremault, aurait eu 55 ans à sa naissance. C'est très peu probable : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_dhalluin1515": {
+   "n": "Pierre Martin Gilles d'Halluin",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Jacquemine Delehaye, serait née 10 ans après lui. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_bonte1540": {
+   "n": "Oste Bonte",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Catherine Selosse, aurait eu 55 ans à sa naissance. C'est très peu probable : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_desreux1560": {
+   "n": "Marguerite Desreux",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, son père, Pierre Desreux, serait mort avant sa naissance, en 1535 et sa mère, Isabeau Glorieux, serait morte avant sa naissance, en 1496. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_decourcell1432": {
+   "n": "Marguerite dite Maigne de Courcelles",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Marguerite de Courcelles, n'aurait eu que 12 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_coisne1480": {
+   "n": "Jean Coisne",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Aaa de Hemsrode, serait née la même année. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_dupont1560": {
+   "n": "Michelle Dupont",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, son père, Jacques Dupont, serait né 5 ans après elle et sa mère, Péronne Ghesquiere, serait née 5 ans après elle. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_leberseur1470": {
+   "n": "Marie Cardette Le Berseur",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, son père, Thomas Le Berseur (Beuscart), serait né 15 ans après elle. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_rouze1570": {
+   "n": "Françoise Rouze",
+   "unc": {
+    "avant": "",
+    "apres": "D'après l'arbre en ligne, sa mère, Philipotte Lernould, aurait eu 55 ans à sa naissance. C'est très peu probable : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_leberseurb1485": {
+   "n": "Thomas Le Berseur (Beuscart)",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1485, mais un enfant est né vers 1470.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1485, mais un enfant est né vers 1470. D'après l'arbre en ligne, son père, Robert Le Berseur, aurait eu 80 ans à sa naissance. C'est très peu probable : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_hooft1500": {
+   "n": "Adrienne Hooft",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, son père, Paul Hooft, n'aurait eu que 13 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_lernould1515": {
+   "n": "Philipotte Lernould",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. D'après l'arbre en ligne, sa mère, Catherine Thérèse Descortes, n'aurait eu que 12 ans à sa naissance. C'est impossible : une des dates, ou le lien entre eux, est sans doute fausse. À vérifier dans un acte."
+   }
+  },
+  "fv_delacroix1550": {
+   "n": "Brice Delacroix",
+   "unc": {
+    "avant": "",
+    "apres": "Peut-être un doublon : l'arbre contient une deuxième fiche « Brice Delacroix », né en 1550 aussi. Les deux viennent du même arbre et leurs femmes portent le même nom."
+   }
+  },
+  "fv_delacroix1550_1": {
+   "n": "Brice Delacroix",
+   "unc": {
+    "avant": "",
+    "apres": "Peut-être un doublon : l'arbre contient une deuxième fiche « Brice Delacroix », né en 1550 aussi. Les deux viennent du même arbre et leurs femmes portent le même nom."
+   }
+  },
+  "fv_six1500": {
+   "n": "Jean Six",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Peut-être un doublon : l'arbre contient une deuxième fiche « Jean Six », né vers 1500 aussi."
+   }
+  },
+  "fv_six1500_1": {
+   "n": "Jean Six",
+   "unc": {
+    "avant": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1500, mais un enfant est né vers 1510.",
+    "apres": "Génération ancienne reprise d'un arbre en ligne, non vérifiée sur actes. Dates incohérentes dans l'arbre source : né(e) vers 1500, mais un enfant est né vers 1510. Peut-être un doublon : l'arbre contient une deuxième fiche « Jean Six », né vers 1500 aussi."
+   }
+  },
+  "benard_e": {
+   "n": "Eugénie Marie Hortense Besnard",
+   "unc": {
+    "avant": "Écrit aussi Besnard.",
+    "apres": "Écrit aussi Bénard."
+   }
+  },
+  "rb_henri": {
+   "n": "Henri Michel Adrien Rabourdin",
+   "note": {
+    "avant": "Formé dans une maison de commission en Allemagne (1882-1883), service militaire aux chasseurs à pied puis en Algérie (1883-1887), voyageur de commerce à Nevers ; reprend début 1891 la distillerie et le commerce de vins de Victor Dubois à Dreux, place du Palais. Inventeur de la liqueur « La Druidique » (médaille d'argent à Orléans). Reprend début 1891 la maison de vins et spiritueux de Victor Dubois, maire de Dreux, place du Palais (aujourd'hui 4 place Anatole-France) ; invente la liqueur « La Druidique », médaille d'argent à Orléans. Marié le 28 mai 1892 à sa voisine Eugénie Besnard. Inhumé à Dreux (service à l'église Saint-Pierre le 20 juillet 1913).",
+    "apres": "Formé dans une maison de commission en Allemagne (1882-1883), service militaire aux chasseurs à pied puis en Algérie (1883-1887), voyageur de commerce à Nevers ; reprend début 1891 la distillerie et le commerce de vins de Victor Dubois à Dreux, place du Palais (aujourd'hui 4 place Anatole-France) ; Victor Dubois est aussi le maire de la ville. Inventeur de la liqueur « La Druidique » (médaille d'argent à Orléans). Marié le 28 mai 1892 à sa voisine Eugénie Besnard. Inhumé à Dreux (service à l'église Saint-Pierre le 20 juillet 1913)."
+   }
+  }
+ }
+}
