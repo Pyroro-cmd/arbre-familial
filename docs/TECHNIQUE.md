@@ -384,7 +384,14 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - **À régler avant le pays de l'hébergeur** : `public/data/` est lisible par tous dans le dépôt public, sans le code d'accès ; les tables
   Supabase se lisent avec la clé publique. Retirer le fichier ne suffit pas (l'historique le garde) : c'est le dépôt qu'il faut fermer.
 
-## Aperçu des archives sur les fiches (idée de Nils, 24 décembre 2026 ; pas commencé)
+## Aperçu des archives sur les fiches (essai demandé par Nils, 24 décembre 2026)
+
+- **Fait** : l'affichage (`useApercus` et `Fait` dans `Fiche.js`), testé avec une image de remplacement seulement. **Reste à faire, avec un navigateur** : les cadrages des actes de
+  Guillaume Certain (`co_certaing`), puis un vrai essai sur téléphone. Tant que `images` est vide, rien ne change sur le site.
+- Données : `public/data/apercus.json` = `{ essai: [personnes où l'aperçu se montre], images: { "<u>#<d>": { b: "<adresse IIIF de la vue, sans / final>", z: "x,y,l,h" } } }`.
+  `u` et `d` sont ceux de l'élément d'archives ; `b` vient du manifeste (`/ark:/50278/<id>/manifest`, vue n) ; `z` cadre l'acte, en points de l'image d'origine. Zone conseillée : large et peu haute (3 pour 1).
+- Vignette demandée en 640 points, grande image en 1 600, seulement au toucher ; image introuvable : l'élément s'affiche sans aperçu. Rien n'est copié chez nous.
+- Conditions : la Seine-Maritime applique la licence ouverte Etalab 2.0 hors usage commercial massif (d'après Geneawiki et le portail EHRI, page officielle à relire) : garder la source et la date de lecture sous l'image.
 
 - Environ 2 000 éléments d'archives ; 486 pointent vers une vue précise, soit 158 images différentes (Nord 332, Seine-Maritime 71, Bordeaux 23, Yonne 16…).
 - Essai fait depuis le site : la Seine-Maritime laisse afficher directement une zone cadrée sur l'acte (0,7 seconde, sans rien stocker chez nous).

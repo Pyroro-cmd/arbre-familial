@@ -51,9 +51,26 @@ function useSynthese(id) {
   return tout === undefined ? undefined : (tout && tout[id]) || null;
 }
 
+// Aperçu des actes (essai, Nils, 24 décembre 2026) : l'image vient du site des archives, rien n'est copié chez nous. docs/TECHNIQUE.md, « Aperçu des archives ».
+let lesApercus = null;
+function useApercus(id) {
+  const [tout, setTout] = useState(null);
+  useEffect(() => {
+    let vivant = true;
+    if (!lesApercus) lesApercus = fetch('/data/apercus.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    lesApercus.then((d) => { if (vivant) setTout(d); }).catch(() => { lesApercus = null; });
+    return () => { vivant = false; };
+  }, [id]);
+  return (a) => {
+    const x = tout && tout.essai.includes(id) && a.u && tout.images[a.u + '#' + a.d];
+    return x ? (l) => `${x.b}/${x.z || 'full'}/${l},/0/default.jpg` : null; // l = largeur demandée, en points
+  };
+}
+
 // Un élément d'« Archives et faits » : l'histoire d'abord, sa preuve dessous, en petit. Un texte long est coupé à quatre lignes.
 const LONG = 260, DEBUT = 8;
-function Fait({ a, pos, an, montre, children }) {
+function Fait({ a, pos, an, montre, apercu, onApercu, children }) {
+  const [casse, setCasse] = useState(false); // image introuvable : l'élément reste comme sans aperçu
   const long = a.t.length > LONG, img = docUrl(a.img);
   const [tout, setTout] = useState(!!montre);
   useEffect(() => { if (montre) setTout(true); }, [montre]);
@@ -63,6 +80,11 @@ function Fait({ a, pos, an, montre, children }) {
       <div>
         {img && <a className="arc-img" href={img} target="_blank" rel="noreferrer"><img src={img} alt={a.t} loading="lazy" /></a>}
         <p className={long && !tout ? 'arc-court' : undefined}>{a.t}</p>
+        {apercu && !casse && (
+          <button className="arc-apercu" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
+            <img src={apercu(640)} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setCasse(true)} />
+          </button>
+        )}
         {long && <button className="linkbtn arc-suite" aria-expanded={tout} onClick={() => setTout(!tout)}>{tout ? 'Réduire' : 'Lire la suite'}</button>}
         {(a.s || a.conf != null || a.k === 'verifier') && (
           <p className={'arc-source' + (tout ? '' : ' arc-ligne')}>
@@ -183,6 +205,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [vue, setVue] = useState(null);
   const [famille, setFamille] = useState(false); // « Sa famille » est repliée à l'ouverture de chaque fiche (Nils, 24 décembre 2026)
   const synthese = useSynthese(id);
+  const apercuDe = useApercus(id);
   useEffect(() => {
     setFamille(false);
     setForm(false);
@@ -328,7 +351,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
             {(plie ? archives.slice(0, DEBUT) : archives).map(({ a, pos, d }, i, l) => {
               const an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
               return (
-                <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0}>
+                <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} onApercu={setVue}>
                   {admin && (a.img || a.conf != null) && <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />}
                 </Fait>
               );
