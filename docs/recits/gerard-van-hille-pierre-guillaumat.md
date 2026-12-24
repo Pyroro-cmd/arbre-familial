@@ -19,7 +19,8 @@ Dossier préparé le 18 décembre 2026 (Roman, avec Claude) pour écrire un réc
   monde » (vers 1 min). Le nom du commandant n'est ni dit ni écrit dans le film :
   l'identification de Gérard vient de la famille (Roman, 20 décembre 2026 ; « Palo » est son
   surnom, d'où le titre de la vidéo).
-- Date du film : non donnée. Le navire y est « le plus gros pétrolier du monde », donc avant
+- **Date du film, trouvée le 24 décembre 2026 : diffusé sur Antenne 2 le dimanche 24 janvier 1982 à 22 h** (INA, notice
+  CPB82051330, 51 min 07, réalisateur Jean-François Vergnies). Avant cette réponse : non donnée. Le navire y est « le plus gros pétrolier du monde », donc avant
   l'allongement du « Seawise Giant » (achevé en 1981) : vers 1978-1981. Gérard a alors 50 ans
   environ.
 

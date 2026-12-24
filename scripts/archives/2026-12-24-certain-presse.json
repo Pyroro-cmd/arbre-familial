@@ -1,0 +1,1557 @@
+{
+ "date": "2026-12-24",
+ "qui": "Roman",
+ "quoi": "Côté Certain dans la presse ancienne (extraits Geneanet) : noces d'or des Jollivet (1905), coup de revolver de la gare d'Orsay (1913), parts exactes de Latombe et Certain (1913-1935), Gabriel Certain avant 1947, Émile Rabourdin et le président Carnot ; documentaire de Gérard van Hille daté par l'INA (24 janvier 1982).",
+ "persons": {
+  "gerard": {
+   "n": "Gérard Émile van Hille",
+   "b": "19 septembre 1928, Tourcoing",
+   "d": "9 janvier 2001, La Baule-Escoublac",
+   "note": "Gérard et Bernadette sont tous deux nés van Hille.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "bernadette",
+     "n": "Bernadette van Hille"
+    }
+   ],
+   "par": [
+    {
+     "id": "andre",
+     "n": "André Paul van Hille"
+    },
+    {
+     "id": "leman_jeanne",
+     "n": "Jeanne Gabrielle Stéphanie Marie Leman"
+    }
+   ],
+   "ch": [
+    {
+     "id": "eric",
+     "n": "Éric van Hille"
+    },
+    {
+     "id": "carole",
+     "n": "Carole van Hille"
+    },
+    {
+     "id": "hubert_dt",
+     "n": "Hubert van Hille"
+    },
+    {
+     "id": "pascal",
+     "n": "Pascal van Hille"
+    },
+    {
+     "id": "stephane",
+     "n": "Stéphane van Hille"
+    },
+    {
+     "id": "emmanuel",
+     "n": "Emmanuel van Hille"
+    }
+   ],
+   "sib": [
+    {
+     "id": "ger_sib0",
+     "n": "Hubert van Hille"
+    },
+    {
+     "id": "ger_sib1",
+     "n": "Bernard Marie Pierre van Hille"
+    },
+    {
+     "id": "ger_sib2",
+     "n": "Dominique van Hille"
+    },
+    {
+     "id": "ger_sib3",
+     "n": "Gonzague Paul Marie Joseph van Hille"
+    },
+    {
+     "id": "ger_sib4",
+     "n": "Roselyne van Hille"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, arbre de patber33",
+     "https://gw.geneanet.org/patber33?lang=en&m=N&v=van+hille"
+    ],
+    [
+     "Geneanet, patber33, Jeanne Leman",
+     "https://gw.geneanet.org/patber33?lang=en&n=leman&p=jeanne+gabrielle+stephanie+marie"
+    ]
+   ],
+   "line": "vh",
+   "gen": 1,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "capitaine au long cours, commandant du pétrolier « Pierre Guillaumat »",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1928-09-19",
+     "k": "fait",
+     "s": "Fichier des personnes décédées (Insee)",
+     "t": "Né à Tourcoing le 19 septembre 1928 ; mort à La Baule-Escoublac (Loire-Atlantique) le 9 janvier 2001.",
+     "u": "https://deces.matchid.io/search?q=G%C3%A9rard+%C3%89mile+Van+Hille",
+     "conf": 90
+    },
+    {
+     "d": "1978",
+     "k": "document",
+     "s": "Documentaire « Profession : commandant de pétrolier géant », diffusé le 24 janvier 1982, copie dans la famille (Roman) ; identification par la famille",
+     "t": "Commandant du pétrolier géant « Pierre Guillaumat » (Compagnie nationale de navigation, couleurs d'Elf), alors le plus gros pétrolier du monde. Un documentaire diffusé en 1982, « Profession : commandant de pétrolier géant », l'interviewe à bord en chemise d'officier : il décrit la route d'Antifer au golfe Persique par le cap de Bonne-Espérance et la vie à bord (12 officiers et 26 hommes d'équipage, surtout des Bretons de Paimpol et Plougrescant). Le film ne dit pas son nom : il est reconnu par la famille, qui le surnommait « Palo ». En décembre 2026, le service des archives du journal Le Marin confirme que son nom apparaît sur plusieurs pages, dans la rubrique « mouvements des longs courriers », qui suit les embarquements des marins ; les dates restent à demander.",
+     "u": "https://fr.wikipedia.org/wiki/Pierre_Guillaumat_(navire)",
+     "conf": 85
+    },
+    {
+     "d": "1982-01-24",
+     "k": "document",
+     "s": "Institut national de l'audiovisuel, notice CPB82051330",
+     "t": "Le dimanche 24 janvier 1982, à 22 heures, Antenne 2 diffuse « Profession : commandant de pétrolier géant », un film de 51 minutes de Jean-François Vergnies, dans la collection « Les métiers dangereux et spectaculaires ». La copie de la famille n'en garde que 9 min 35. La fiche de l'INA ne donne pas les noms des marins interviewés.",
+     "u": "https://catalogue.ina.fr/doc/TV-RADIO/DA_CPB82051330/profession-commandant-de-petrolier-geant",
+     "conf": 95
+    }
+   ]
+  },
+  "gabriel_c": {
+   "n": "Gabriel Joseph Certain",
+   "b": "19 juillet 1898, Paris",
+   "d": "30 décembre 1987, Versailles",
+   "note": "Élève de Saint-Jean-de-Béthune (Versailles) de 1914 à 1917, mobilisé d'août 1917 à 1920 (au front du 3 mai au 11 novembre 1918). Dirige l'entreprise familiale de textile à Paris. Démocrate-chrétien, élu au conseil municipal de Versailles en 1947, maire-adjoint (logement, anciens combattants) et président de l'office communal d'HLM jusqu'en 1959, réélu en 1965 et 1971, doyen du conseil. Il rencontre Thérèse Rabourdin par sa sœur Marie, amie de Thérèse au cours Charlot.",
+   "sp": "Thérèse Rabourdin (16 juin 1921)",
+   "spl": [
+    {
+     "id": "rb_therese",
+     "n": "Thérèse Juliette Rabourdin"
+    }
+   ],
+   "par": [
+    {
+     "id": "certain_jh",
+     "n": "Joseph (Henri) Certain"
+    },
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "francois_c",
+     "n": "François Certain"
+    },
+    {
+     "id": "certain_jeanmarie",
+     "n": "Jean-Marie Certain"
+    },
+    {
+     "id": "certain_etienne",
+     "n": "Étienne Certain"
+    },
+    {
+     "id": "certain_bernard",
+     "n": "Bernard Certain"
+    },
+    {
+     "id": "certain_genevieve",
+     "n": "Geneviève Certain"
+    }
+   ],
+   "sib": [
+    {
+     "id": "certain_marcel",
+     "n": "Marcel Certain"
+    },
+    {
+     "id": "certain_marie97",
+     "n": "Marie Jeanne Certain"
+    },
+    {
+     "id": "certain_bernadette",
+     "n": "Bernadette Certain"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, Pierfit, Gabriel Certain fils de Joseph Henri et Émilie Jollivet",
+     "https://gw.geneanet.org/pierfit?lang=cs&m=P&v=gabriel"
+    ],
+    [
+     "Geneanet, arbre lecorbusier, branches Rabourdin",
+     "https://gw.geneanet.org/lecorbusier?lang=fr&m=N&v=rabourdin"
+    ],
+    [
+     "Geneanet, arbre de D. Hurson, branches Rabourdin",
+     "https://gw.geneanet.org/dalau?lang=fr&m=N&v=RABOURDIN"
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 76-79",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo Rabourdin, « Quelques notes sur les Rabourdin d'Orléans », p. 2",
+     ""
+    ]
+   ],
+   "line": "ce",
+   "gen": 2,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en tissus, conseiller municipal et maire-adjoint de Versailles",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1898-07-19",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1898, acte n° 541 (image consultée sur Filae)",
+     "t": "Né le 19 juillet 1898 à 7 heures du matin chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 541 du 21 juillet. Mentions en marge : mariage à Dreux (Eure-et-Loir) le 15 juin 1921 avec Thérèse Juliette Rabourdin (l'arbre donnait le 16 juin, peut-être le mariage religieux) ; décès à Versailles le 30 décembre 1987.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1935-03-04",
+     "k": "fait",
+     "s": "Le Droit, 4 mars 1935 ; extrait lu sur Geneanet",
+     "t": "La société a quatre gérants : Jean Latombe, Joseph Certain, son fils Gabriel Certain et Jacques Naudin.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 92
+    },
+    {
+     "d": "1930-10-28",
+     "k": "fait",
+     "s": "Le Droit, 21 août 1928 et 28 octobre 1930 ; extraits lus sur Geneanet",
+     "t": "En 1928 et en 1930, il est négociant en draperies et habite rue du Maréchal-Joffre à Versailles.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=CERTAIN&prenom=Gabriel&size=100&q=Versailles",
+     "conf": 92
+    },
+    {
+     "d": "1930-02-23",
+     "k": "fait",
+     "s": "Le Petit Démocrate, 23 février 1930, 11 août 1931, 27 mai et 1er juillet 1934, 1er juin et 22 décembre 1935, 17 janvier 1937 ; extraits lus sur Geneanet",
+     "t": "De 1930 à 1937, « Gabriel Certain, Versailles » figure dans des listes de noms publiées par Le Petit Démocrate, un journal démocrate-chrétien, sans doute celles des lecteurs qui le soutiennent. Son engagement commence donc bien avant son élection de 1947.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=CERTAIN&prenom=Gabriel&size=100&q=Versailles",
+     "conf": 85
+    }
+   ]
+  },
+  "certain_jh": {
+   "n": "Joseph (Henri) Certain",
+   "b": "15 juillet 1871, Le Havre",
+   "d": "23 octobre 1956, Paris 7e",
+   "note": "Sa mère et sa femme descendaient toutes deux de Pierre Louis Martin Cochon et Cécile Geneviève Flot : sa femme était une cousine issue de germain de sa mère. Orphelin de mère à 11 ans, il quitte le lycée du Havre et vient en 1885 à Paris avec sa sœur Marie, chez leur grand-tante Marie Caroline Charlet (Passy). Entré à 15 ans (6 août 1886) chez Auguste Besnier, drapier, son tuteur, il devient en 1913 l'associé de Jean-Gabriel Latombe (Latombe Fils & Certain, 52 rue Étienne-Marcel), avec 40 % des parts, puis la moitié à partir de 1923. Son parrain était Onésime Durecu, président de la Société des sauveteurs du Havre. Maréchal des logis au 22e régiment d'artillerie (1914-1918). Remarié en 1932 à Jeanne Martineau, fille du général Martineau ; père de Bernadette (1934). Très engagé dans les œuvres (Adoration nocturne, hospitalité de Lourdes). Inhumé dans le caveau familial de Conflans-Sainte-Honorine.",
+   "sp": "Marie Geneviève Émilie Jollivet (15 juin 1895, Paris 1er), puis Jeanne Martineau (14 septembre 1932, Paris)",
+   "spl": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    }
+   ],
+   "par": [
+    {
+     "id": "certain_js",
+     "n": "Joseph Désiré Certain"
+    },
+    {
+     "id": "dodet_a",
+     "n": "Angélique Dodet"
+    }
+   ],
+   "ch": [
+    {
+     "id": "gabriel_c",
+     "n": "Gabriel Joseph Certain"
+    },
+    {
+     "id": "certain_marcel",
+     "n": "Marcel Certain"
+    },
+    {
+     "id": "certain_marie97",
+     "n": "Marie Jeanne Certain"
+    },
+    {
+     "id": "certain_bernadette",
+     "n": "Bernadette Certain"
+    }
+   ],
+   "sib": [
+    {
+     "id": "certain_angele",
+     "n": "Angèle Désirée Certain"
+    },
+    {
+     "id": "certain_ms",
+     "n": "Marie Joséphine Angélique Certain"
+    }
+   ],
+   "unc": "Identification confirmée par les albums d'Étienne Certain (dates au jour près, mariage avec Geneviève Jollivet).",
+   "src": [
+    [
+     "Geneanet, Pierfit, Gabriel Certain fils de Joseph Henri et Émilie Jollivet",
+     "https://gw.geneanet.org/pierfit?lang=cs&m=P&v=gabriel"
+    ],
+    [
+     "Geneanet, Pierfit, Émilie Jollivet x Joseph Henri Certain",
+     "https://gw.geneanet.org/pierfit?lang=fr&m=P&v=emilie"
+    ],
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Album « La maison Latombe & Certain, Drapiers » (archives d'Étienne Certain), p. 4-10",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 22-32",
+     ""
+    ]
+   ],
+   "line": "ce",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "Il épouse une cousine de sa mère : sa mère (Angélique Dodet) et sa femme (Marie Geneviève Jollivet) descendent toutes deux de Pierre Louis Martin Cochon et de Cécile Geneviève Flot. Olivier descend donc deux fois de ce couple de Conflans-Sainte-Honorine.",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en tissus (Latombe Fils & Certain, Paris)",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1871-07-17",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), naissances du Havre 1871, acte n° 1433",
+     "t": "Acte de naissance du Havre daté du 17 juillet 1871 dans l'index (déclaration ; l'acte de mariage et l'acte de décès le disent né le 15 juillet 1871), fils de Joseph Désiré Certain et d'Angélique Désirée Dodet.",
+     "u": "https://www.filae.com/viewer?filaeDocId=912AE6BC-D94B-4412-A8AD-84EE050AF1DA&idActe=F5C0E9FB-4ADE-426C-AA34-D6B2B7B24847&baseType=4&withImage=true",
+     "conf": 90
+    },
+    {
+     "d": "1895-06-15",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, mariages 1895, registre V4E 8036, acte n° 278 (image 3 sur 26), lu le 19 décembre 2026",
+     "t": "Mariage à la mairie du 1er arrondissement le 15 juin 1895 à 11 heures avec Marie Geneviève Émilie Jollivet, née à Paris le 7 avril 1870, fille de Marcellin Désiré Jollivet et de Louise Éléonore Lepeuve. Il est employé de commerce, né au Havre le 15 juillet 1871, « fils majeur de Joseph Désiré Certain et de Angélique Désirée Dodet, époux décédés ». Contrat de mariage chez un notaire de Conflans-Sainte-Honorine (nom non lu).",
+     "u": "https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-a-partir-de-1860/consulter-les-actes-detat-civil",
+     "conf": 95
+    },
+    {
+     "d": "1956-10-23",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), décès de Paris 7e, 1956",
+     "t": "Mort à Paris 7e le 23 octobre 1956, négociant, né au Havre le 15 juillet 1871, fils de Joseph Désiré Certain et d'Angélique Désirée Dodet, époux en premières noces de Marie Geneviève Émilie Jollivet et en secondes noces de Jeanne Odette Martineau.",
+     "u": "https://www.filae.com/viewer?filaeDocId=3E6E3BF3-AC5D-4E74-8212-AC1AD7DB8ADB&idActe=CB6CDAEA-E81A-4501-B89C-2A7B67D76158&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1901-06-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, décès 1901, acte n° 548 (image consultée sur Filae)",
+     "t": "Un garçon mort-né le 10 juin 1901 à 11 heures du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 548 du 11 juin, déclaré par le père et par Camille Dugardin (lecture probable), 27 ans, vicaire de Conflans-Sainte-Honorine.",
+     "u": "https://www.filae.com/viewer?filaeDocId=AA73E4BB-2865-4F49-B1D8-71C6BFD43F89&idActe=FEC46E28-60FE-4FFF-AF10-21B76D22EAEF&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1980-12-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 7e arrondissement, décès 1980 (index Filae)",
+     "t": "Sa seconde femme, Jeanne Odette Martineau, est née à Lille le 8 mai 1894, fille de Hector Armand Roger Martineau et de Jeanne Suzanne Champeaux ; elle meurt à Paris 7e le 10 décembre 1980.",
+     "u": "https://www.filae.com/viewer?filaeDocId=9F8F2C3C-7AB1-4EAD-BAA0-5934CED87DB0&idActe=C53626BB-A3C9-4C24-BD3B-04AB85A9350F&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1896",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896, 1897, 1898 et décès 1901 (images consultées sur Filae)",
+     "t": "De 1896 à 1901 au moins, le couple habite 18 rue Montmartre (Paris 1er) ; Joseph Henri y est déclaré employé de commerce.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1881-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1881, canton sud, quartier de l'Arsenal, 6 M 301, vue 203 (ménage 673), lu le 23 décembre 2026",
+     "t": "Au recensement de décembre 1881, le foyer habite 40 rue d'Albanie, au Havre : Joseph Désiré Certain, 48 ans, et Angélique Désirée Dodet, 34 ans, tous deux marchands de fruits ; leurs enfants Joseph Henri (11 ans) et Marie Joséphine (âge peu lisible, 5 ou 6 ans) ; et la mère de Joseph Désiré, Honorine Saint-Requier, veuve Certain, marchande de marée. Les âges sont ceux du registre, parfois plus élevés d'un an ou deux que les âges réels.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/b1b341fe115ad2dfd213c753fef1b697/dao/0/203",
+     "conf": 95
+    },
+    {
+     "d": "1876",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1876, canton sud, quartier Notre-Dame, rue Saint-Jacques, 6 M 253, vue 280 (ménage 55), lu le 23 décembre 2026",
+     "t": "Au recensement de 1876, le foyer habite rue Saint-Jacques, au Havre : Joseph Désiré Certain, 43 ans, employé des postes, né à Sainte-Adresse ; Angélique Désirée Dodet, 29 ans, marchande de fruits, née à Paris ; leur fils Joseph Henri, 5 ans ; et une domestique, Marie Louise Lecoq, 20 ans. Il travaille donc déjà à la poste, et c'est elle qui tient le commerce de fruits.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a1d380d9495959138221b57e32e21e9b/dao/0/280",
+     "conf": 95
+    },
+    {
+     "d": "1913-05-22",
+     "k": "fait",
+     "s": "Le Courrier, 6 février 1913 ; Archives commerciales de la France, 21 mai 1913 ; Le Droit, 22 mai 1913 ; extraits lus sur Geneanet",
+     "t": "Il devient l'associé de Jean-Gabriel Latombe dans la société « Latombe Fils et Certain », quand Latombe père se retire. Le capital est de 300 000 francs : Latombe fils en a 60 centièmes, lui 40.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 93
+    },
+    {
+     "d": "1923-02-22",
+     "k": "fait",
+     "s": "Le Droit, 22 février 1923 ; Archives commerciales de la France, 3 mars 1923 ; extraits lus sur Geneanet",
+     "t": "Latombe lui cède un sixième de ses droits : les deux associés ont maintenant chacun la moitié de la société, qui s'appelle « Latombe et Certain ».",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1926-10-19",
+     "k": "fait",
+     "s": "La Journée industrielle, 19 octobre 1926 ; Le Droit, 9 octobre 1926 ; extraits lus sur Geneanet",
+     "t": "La maison Latombe et Certain devient une société à responsabilité limitée. Ses deux gérants sont Jean-Gabriel Latombe et lui.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1935-03-04",
+     "k": "fait",
+     "s": "Le Droit, 4 mars 1935 ; extrait lu sur Geneanet",
+     "t": "La société a quatre gérants : Jean Latombe, Joseph Certain, son fils Gabriel Certain et Jacques Naudin.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 92
+    }
+   ]
+  },
+  "jollivet_e": {
+   "n": "Marie Geneviève Émilie Jollivet",
+   "b": "16 avril 1870, Paris",
+   "d": "6 avril 1911, Cormeilles-en-Parisis",
+   "note": "Prénom d'usage : Geneviève. Morte de la tuberculose.",
+   "sp": "Joseph Henri Certain (15 juin 1895, Paris 1er)",
+   "spl": [
+    {
+     "id": "certain_jh",
+     "n": "Joseph (Henri) Certain"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    },
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "ch": [
+    {
+     "id": "gabriel_c",
+     "n": "Gabriel Joseph Certain"
+    },
+    {
+     "id": "certain_marcel",
+     "n": "Marcel Certain"
+    },
+    {
+     "id": "certain_marie97",
+     "n": "Marie Jeanne Certain"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "unc": "Son acte de mariage et les albums disent « 7 avril » 1870 ; l'acte de naissance donne le 16.",
+   "src": [
+    [
+     "Geneanet, Pierfit, Émilie Jollivet x Joseph Henri Certain",
+     "https://gw.geneanet.org/pierfit?lang=fr&m=P&v=emilie"
+    ],
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Album « La maison Latombe & Certain, Drapiers » (archives d'Étienne Certain), p. 4-10",
+     ""
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "af49",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    },
+    {
+     "d": "1911-04-14",
+     "k": "document",
+     "s": "La Croix, 14 avril 1911 ; extrait lu sur Geneanet",
+     "t": "Avis de décès : « Mme Certain, née Geneviève Jollivet », à Cormeilles-en-Parisis (Seine-et-Oise).",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=Certain+Cormeilles",
+     "conf": 92
+    }
+   ]
+  },
+  "jollivet_d": {
+   "n": "Marcelin Désiré Jollivet",
+   "b": "12 février 1832, Conflans-Sainte-Honorine",
+   "d": "24 août 1916, Contrisson",
+   "note": "Marié à l'église Saint-Vincent-de-Paul de Paris. Retiré au 26 quai de la République à Conflans, où la famille se réunissait l'été ; il s'y fit construire un caveau. Ses parents lui payèrent un remplaçant pour le service militaire (1854). Marié le 12 janvier 1855 à l'église Saint-Vincent-de-Paul de Paris.",
+   "sp": "Éléonore Lepeuve (12 janvier 1855, Paris)",
+   "spl": [
+    {
+     "id": "lepeuvre_e",
+     "n": "Éléonore Lepeuvre"
+    }
+   ],
+   "par": [
+    {
+     "id": "jollivet_lm",
+     "n": "Louis Marcellin Jollivet"
+    },
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [
+    {
+     "id": "jollivet_mlm",
+     "n": "Marie Louise Marceline Jollivet"
+    },
+    {
+     "id": "jollivet_lfa",
+     "n": "Louis Félix Armand Jollivet"
+    }
+   ],
+   "unc": "Lieu de décès : Contrisson selon l'arbre en ligne, « Paris ? » selon le relevé de 1996. Le texte d'Étienne Certain reproduit dans le dossier Ceribelli dit 1918, mais sa femme est déjà veuve dans La Croix du 20 avril 1917 : 1916 est la bonne année.",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4-8",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "af49",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Épicier fruitier à Paris, rentier",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1832-02-13",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, naissances 1832, acte n° 7 (4E 685, vue 285)",
+     "t": "Acte de naissance du 13 février 1832 à 13 h : né la veille à 23 h chez sa grand-mère, veuve de Pierre Louis Jollivet, à la Fin d'Oise ; fils de Louis Marcelin Jollivet, 27 ans, compagnon d'arches au pont de Pontoise, et de Marie Opportune Cochon, 30 ans. Témoins : Louis Vincent Jollivet, 40 ans, aubergiste, cousin, et un Charlet, 43 ans, oncle. Le père signe (relu le 20 décembre 2026).",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1862",
+     "k": "fait",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès de ses parents (1862, acte 15 ; 1868, acte 26)",
+     "t": "En 1862 et en 1868, il est marchand fruitier à Paris, rue Fontaine-Molière n° 41 ; il déclare la mort de son père puis de sa mère avec son frère Louis Félix Amand.",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+     "conf": 90
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    },
+    {
+     "d": "1905-01-14",
+     "k": "fait",
+     "s": "Le Petit Parisien, 14 janvier 1905, n° 10305 ; extrait lu sur Geneanet",
+     "t": "Noces d'or : le journal annonce que « M. et Mme Jollivet », à Conflans-Sainte-Honorine, au 26 d'un quai dont le nom est mal imprimé, viennent de fêter leurs cinquante ans de mariage. Ils s'étaient mariés à Paris le 12 janvier 1855.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=noces+d%27or",
+     "conf": 92
+    },
+    {
+     "d": "1917-04-20",
+     "k": "verifier",
+     "s": "La Croix, 20 avril 1917 ; extrait lu sur Geneanet",
+     "t": "Sa femme est appelée « veuve Marcelin Jollivet » dans un avis de décès : il est donc mort avant avril 1917. La date de 1918, donnée par un texte de famille, est une erreur.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=Conflans-Sainte-Honorine+Marcelin",
+     "conf": 92
+    }
+   ]
+  },
+  "lepeuvre_e": {
+   "n": "Éléonore Lepeuvre",
+   "b": "18 février 1832, Conflans-Sainte-Honorine",
+   "d": "6 avril 1917, Conflans-Sainte-Honorine",
+   "note": "Son père était marchand fruitier, 16 rue Geoffroy-Marie à Paris.",
+   "sp": "",
+   "spl": [
+    {
+     "id": "jollivet_d",
+     "n": "Marcelin Désiré Jollivet"
+    }
+   ],
+   "par": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    },
+    {
+     "id": "fv_becasseau1807",
+     "n": "Marie Eléonore Becasseau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jollivet_e",
+     "n": "Marie Geneviève Émilie Jollivet"
+    },
+    {
+     "id": "jollivet_desire61",
+     "n": "Désiré Jollivet"
+    }
+   ],
+   "sib": [],
+   "unc": "Dite née en 1830 ou vers 1831 dans les albums. Le mois du décès est confirmé par La Croix du 20 avril 1917 ; le jour reste à lire dans l'acte (les registres de Conflans de 1917 ne sont pas en ligne).",
+   "src": [
+    [
+     "Document familial de Michelle Certain, « Descendance Cochon, branches Certain et Jollivet » (12 déc. 2012), capture du 7 déc. 2026",
+     ""
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Gabriel Joseph Certain (Certain, Poret, Saint-Requier, Dodet, Cochon, Flot, Jollivet, Lepeuve)",
+     "https://gw.geneanet.org/081261?lang=fr&n=certain&p=gabriel+joseph&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo tome I : « Quartiers de Gabriel Joseph Certain » (relevé du 16/10/1996), p. 16-17",
+     ""
+    ],
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 4",
+     ""
+    ],
+    [
+     "Olivier Certain, dossier « César Ceribelli » (2003-2012)",
+     ""
+    ],
+    [
+     "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9",
+     "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg"
+    ],
+    [
+     "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31)",
+     "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg"
+    ]
+   ],
+   "line": "all",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "Sans profession",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Louise Éléonore Lepeuve le 18 février 1832 à Conflans-Sainte-Honorine, déclarée le lendemain ; fille de Louis Antoine Lepeuve, cultivateur, 22 ans, et de Marie Éléonore Becasseau, 25 ans. Son futur mari, Marcelin Désiré Jollivet, est né dans la même commune six jours plus tôt.",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, 1827-1833, 4E 685, naissances de 1832, acte n° 9 ; lu le 23 décembre 2026",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg",
+     "conf": 90,
+     "d": "1832-02-18"
+    },
+    {
+     "k": "document",
+     "t": "Naissance de Marie Geneviève Émilie Jollivet le 16 avril 1870 à 7 h du matin, chez ses parents, 41 rue Molière à Paris ; fille de Marcellin Désiré Jollivet, rentier, 38 ans, et de Louise Éléonore Lepeuve, 38 ans. L'acte est fait le jour même à 1 h de l'après-midi. Témoins : Alfred Bachelin, épicier dans la même maison, et un cultivateur de Seine-et-Oise.",
+     "s": "Archives de Paris, 1er arrondissement, naissances 1870, V4E 93, acte n° 574 (image 15 sur 31) ; lu le 23 décembre 2026",
+     "u": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg",
+     "conf": 95,
+     "d": "1870-04-16"
+    },
+    {
+     "d": "1905-01-14",
+     "k": "fait",
+     "s": "Le Petit Parisien, 14 janvier 1905, n° 10305 ; extrait lu sur Geneanet",
+     "t": "Noces d'or : le journal annonce que « M. et Mme Jollivet », à Conflans-Sainte-Honorine, au 26 d'un quai dont le nom est mal imprimé, viennent de fêter leurs cinquante ans de mariage. Ils s'étaient mariés à Paris le 12 janvier 1855.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=noces+d%27or",
+     "conf": 92
+    },
+    {
+     "d": "1917-04-20",
+     "k": "document",
+     "s": "La Croix, 20 avril 1917 ; extrait lu sur Geneanet",
+     "t": "Avis de décès : « Mme Vve Marcelin Jollivet, 85 ans, à Conflans-Sainte-Honorine ».",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=Conflans-Sainte-Honorine+Marcelin",
+     "conf": 92
+    }
+   ]
+  },
+  "rb_henri": {
+   "n": "Henri Michel Adrien Rabourdin",
+   "b": "30 novembre 1862, Orléans",
+   "d": "17 juillet 1913, Paris",
+   "note": "Formé dans une maison de commission en Allemagne (1882-1883), service militaire aux chasseurs à pied puis en Algérie (1883-1887), voyageur de commerce à Nevers ; reprend début 1891 la distillerie et le commerce de vins de Victor Dubois à Dreux, place du Palais. Inventeur de la liqueur « La Druidique » (médaille d'argent à Orléans). Reprend début 1891 la maison de vins et spiritueux de Victor Dubois, maire de Dreux, place du Palais (aujourd'hui 4 place Anatole-France) ; invente la liqueur « La Druidique », médaille d'argent à Orléans. Marié le 28 mai 1892 à sa voisine Eugénie Besnard. Inhumé à Dreux (service à l'église Saint-Pierre le 20 juillet 1913).",
+   "sp": "Eugénie Besnard (28 mai 1892, Dreux)",
+   "spl": [
+    {
+     "id": "benard_e",
+     "n": "Eugénie Marie Hortense Besnard"
+    }
+   ],
+   "par": [
+    {
+     "id": "rb_emile",
+     "n": "Antoine Émile Rabourdin"
+    },
+    {
+     "id": "grivot_a",
+     "n": "Victoire Pauline Aline Grivot"
+    }
+   ],
+   "ch": [
+    {
+     "id": "rb_th_sib0",
+     "n": "Pierre Eugène Émile Rabourdin"
+    },
+    {
+     "id": "rb_th_sib1",
+     "n": "Maurice Michel Rabourdin"
+    },
+    {
+     "id": "rb_therese",
+     "n": "Thérèse Juliette Rabourdin"
+    }
+   ],
+   "sib": [
+    {
+     "id": "rb_he_sib0",
+     "n": "Jules Rabourdin"
+    },
+    {
+     "id": "rb_he_sib2",
+     "n": "Marie Rabourdin"
+    },
+    {
+     "id": "rb_he_sib1",
+     "n": "Émile Auguste Rabourdin"
+    }
+   ],
+   "unc": "Mort dans une clinique psychiatrique de Paris selon les albums de famille (un arbre en ligne : Dreux), cause inconnue ; inhumé à Dreux. Né le 15 ou le 19 novembre selon d'autres sources ; l'acte de mariage donne le 30.",
+   "src": [
+    [
+     "Geneanet, C. Sevestre, branches Rabourdin",
+     "https://gw.geneanet.org/christiansevest?lang=fr&m=N&v=RABOURDIN"
+    ],
+    [
+     "Geneanet, arbre lecorbusier, branches Rabourdin",
+     "https://gw.geneanet.org/lecorbusier?lang=fr&m=N&v=rabourdin"
+    ],
+    [
+     "Geneanet, arbre de D. Hurson, branches Rabourdin",
+     "https://gw.geneanet.org/dalau?lang=fr&m=N&v=RABOURDIN"
+    ],
+    [
+     "Geneanet, arbre de P. Dumont, branches Rabourdin",
+     "https://gw.geneanet.org/pierredumont?lang=fr&v=RABOURDIN&m=N"
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Étienne Certain, Album photo Rabourdin, « Quelques notes sur les Rabourdin d'Orléans », p. 8, 43-46",
+     ""
+    ],
+    [
+     "Dossier familial « La distillerie Rabourdin » de Dreux (archives de C. Rabourdin, É. et J.-M. Certain)",
+     ""
+    ],
+    [
+     "Fiches généalogiques de Claude Rabourdin (FM 9 et FM 10), reproduites dans les dossiers Émile Rabourdin et Distillerie",
+     ""
+    ],
+    [
+     "Archives d'Eure-et-Loir, Dreux, 1890-1892, 3 E 134/055, mariages de 1892, acte n° 31 (vue 470)",
+     "https://archives28.fr/ark:66007/s005303205fd25fe/53032f5fce874"
+    ]
+   ],
+   "line": "rab",
+   "gen": 3,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Pharmacien, distillateur, négociant en vins, propriétaire",
+   "anc": "o",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Henri Michel Adrien Rabourdin, négociant en vins, 4 place du Palais à Dreux, né à Orléans le 30 novembre 1862, et d'Eugénie Marie Hortense Besnard, 20 ans, le samedi 28 mai 1892 à 11 h à Dreux ; le contrat est du 25 mai, chez Me Dupont. Le père du marié est maire d'Orléans, 6 quai du Châtelet. Témoins : le grand-père du marié, Antoine Alexandre Rabourdin, propriétaire à Saint-Jean-de-Braye, et son frère Jules Alfred, 35 ans, négociant, 7 rue Bannier à Orléans ; deux oncles de la mariée, Mathurin Auguste Besnard, 65 ans, propriétaire, 92 rue Saint-Martin à Dreux, et Joseph Éléonore Besnard, 63 ans, cultivateur à Pierres.",
+     "s": "Archives d'Eure-et-Loir, Dreux, 1890-1892, 3 E 134/055, mariages de 1892, acte n° 31 (vue 470) ; lu le 23 décembre 2026",
+     "u": "https://archives28.fr/ark:66007/s005303205fd25fe/53032f5fce874",
+     "conf": 95,
+     "d": "1892-05-28"
+    },
+    {
+     "d": "1895-08-22",
+     "k": "fait",
+     "s": "Le Petit Courrier (Maine-et-Loire), 22 août 1895 ; extrait lu sur Geneanet",
+     "t": "« Rabourdin Henri, Dreux » reçoit un diplôme de médaille de vermeil à Angers, sans doute à une exposition, pour ses produits.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RABOURDIN&size=100&q=vermeil",
+     "conf": 85
+    }
+   ]
+  },
+  "rb_emile": {
+   "n": "Antoine Émile Rabourdin",
+   "b": "19 février 1831, Orléans",
+   "d": "2 février 1905, Orléans",
+   "note": "Décoré de la Légion d'honneur (dossier dans la base Léonore). Premier adjoint de Gaston Colas des Francs, puis maire : ouverture du tramway Orléans-Ouzouer-le-Marché, musée Jeanne-d'Arc dans la maison d'Agnès Sorel (1894). Son frère Alfred Rabourdin-Moricet était aussi conseiller municipal. A travaillé à la généalogie familiale. Conseiller municipal (1878-1881), adjoint au maire (1881-1884 et 1888-1890), maire (1890-1896) ; élu comme « opportuniste ». Magasin de tissus « Au coin Maugas », 32-34 rue Royale à Orléans ; a habité les quais de Loire puis 2 rue du Cloître-Saint-Aignan. Éloge au conseil municipal le 27 février 1905.",
+   "sp": "Aline Grivot (1855)",
+   "spl": [
+    {
+     "id": "grivot_a",
+     "n": "Victoire Pauline Aline Grivot"
+    }
+   ],
+   "par": [
+    {
+     "id": "rb_alexandre",
+     "n": "Antoine Alexandre Rabourdin"
+    },
+    {
+     "id": "ligneau_s",
+     "n": "Marie Anne Scholastique Ligneau"
+    }
+   ],
+   "ch": [
+    {
+     "id": "rb_he_sib0",
+     "n": "Jules Rabourdin"
+    },
+    {
+     "id": "rb_he_sib2",
+     "n": "Marie Rabourdin"
+    },
+    {
+     "id": "rb_henri",
+     "n": "Henri Michel Adrien Rabourdin"
+    },
+    {
+     "id": "rb_he_sib1",
+     "n": "Émile Auguste Rabourdin"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Alfred Rabourdin",
+     "id": "rb_em_sib2"
+    },
+    {
+     "n": "Amélie Rabourdin",
+     "id": "rb_em_sib3"
+    },
+    {
+     "n": "Fanny Marie Léontine Rabourdin",
+     "id": "rb_fan34"
+    },
+    {
+     "n": "Félicie Aimée Julie Rabourdin",
+     "id": "rb_em_sib0"
+    },
+    {
+     "n": "Laure Justine Rabourdin",
+     "id": "rb_em_sib1"
+    },
+    {
+     "n": "Ernest Albert Charles Rabourdin",
+     "id": "rb_ern40"
+    },
+    {
+     "n": "Arthur Charles Jules Rabourdin",
+     "id": "rb_art43"
+    },
+    {
+     "n": "Claire Rabourdin",
+     "id": "rb_em_sib4"
+    }
+   ],
+   "unc": "Mandat de maire : 1890-1896 selon le dossier « Émile Rabourdin-Grivot » et l'album d'Étienne Certain (élu par 20 voix sur 34 après la mort de Gaston Colas des Francs en mars 1890) ; 1888-1894 selon le fascicule de 1979 et la fiche de Claude Rabourdin.",
+   "src": [
+    [
+     "Geneanet, C. Sevestre, Antoine Alexandre Rabourdin",
+     "https://gw.geneanet.org/christiansevest?lang=fr&n=rabourdin&oc=0&p=antoine+alexandre"
+    ],
+    [
+     "Geneanet, arbre lecorbusier, index Rabourdin",
+     "https://gw.geneanet.org/lecorbusier?lang=fr&m=N&o=i&t=N&v=RABOURDIN"
+    ],
+    [
+     "Geneanet bibliothèque, La Croix, 3 mai 1934 et maire d'Orléans",
+     "https://www.geneanet.org/fonds/bibliotheque/?go=1&lang=fr&nom=rabourdin&page=4&size=40"
+    ],
+    [
+     "Geneanet, arbre 081261 (Jean Rabourdin), ascendance de Thérèse Juliette Rabourdin (Ligneau, Grivot, Besnard, Hache, Aulet)",
+     "https://gw.geneanet.org/081261?lang=fr&n=rabourdin&p=therese+juliette&m=A&t=L&v=14"
+    ],
+    [
+     "Base Léonore : dossier d'Antoine Émile Rabourdin (né le 19 février 1831 à Orléans)",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/311691"
+    ],
+    [
+     "Étienne Certain, Album photo Rabourdin, « Quelques notes sur les Rabourdin d'Orléans », p. 2, 8, 16",
+     ""
+    ],
+    [
+     "« Les Rabourdin », 1er fascicule : considérations générales et vue d'ensemble (1979), p. 62",
+     ""
+    ],
+    [
+     "Dossier familial « Émile Rabourdin-Grivot » (É. Certain, C. et P. Rabourdin ; archives municipales d'Orléans)",
+     ""
+    ],
+    [
+     "Fiches généalogiques de Claude Rabourdin (FM 9 et FM 10), reproduites dans les dossiers Émile Rabourdin et Distillerie",
+     ""
+    ],
+    [
+     "Geneanet, arbre de Pierre Dumont (pierredumont), fiche de Victoire Pauline Aline Grivot, d'après les relevés de Généalogie 45",
+     "https://gw.geneanet.org/pierredumont?lang=fr&n=grivot&p=victoire+pauline+aline"
+    ],
+    [
+     "Archives du Loiret, Chécy, mariages 1853-1862, EC 3734, 1855 (vues 37 et 38)",
+     "https://www.archives-loiret.fr/ark:20522/s005a8edc993276f/5a8edc9937cb2"
+    ],
+    [
+     "Archives d'Eure-et-Loir, Dreux, 1890-1892, 3 E 134/055, mariages de 1892, acte n° 31 (vue 470)",
+     "https://archives28.fr/ark:66007/s005303205fd25fe/53032f5fce874"
+    ],
+    [
+     "État civil de Saint-Jean-de-Braye (Loiret), décès 1893, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=A99ABE37-450B-4477-B150-AC07A0DAE58B&idActe=3BD30ED0-962E-4E1E-9258-1A5965C0269C&baseType=4&withImage=true"
+    ]
+   ],
+   "line": "rab",
+   "gen": 4,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [
+    [
+     "Légion d'honneur : dossier Léonore n° 311691",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/notice/311691"
+    ]
+   ],
+   "job": "Négociant en tissus, maire d'Orléans, administrateur des hospices et de la Caisse d'épargne, conservateur des estampes du musée",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1855-06-12",
+     "k": "document",
+     "s": "Geneanet, arbre de Pierre Dumont (pierredumont), fiche de Victoire Pauline Aline Grivot, d'après les relevés de Généalogie 45 ; lu le 23 décembre 2026",
+     "t": "Mariage d'Antoine Émile Rabourdin et de Victoire Pauline Aline Grivot à Chécy, le 12 juin 1855. Elle est fille de Louis Auguste Grivot et de Pauline Dufour ; elle meurt à Orléans le 10 février 1899.",
+     "u": "https://gw.geneanet.org/pierredumont?lang=fr&n=grivot&p=victoire+pauline+aline",
+     "conf": 75
+    },
+    {
+     "d": "1855-06-12",
+     "k": "document",
+     "s": "Archives du Loiret, Chécy, mariages 1853-1862, EC 3734, 1855 (vues 37 et 38) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Antoine Émile Rabourdin, 24 ans, marchand de nouveautés, 52 rue Royale à Orléans, et de Victoire Pauline Aline Grivot, 21 ans, le 12 juin 1855 à 4 h du soir à Chécy ; contrat reçu le même jour par Mes Desbois et Davoust, notaires à Orléans. Le père de la mariée, Auguste Grivot, est propriétaire Grande Rue du bourg. Parmi les témoins : le grand-père de la mariée, Jean Adrien Grivot, 79 ans, et son frère Auguste Adrien Grivot, 31 ans, pharmacien, 50 rue Royale à Orléans. Le maire qui les marie s'appelle Dufour-Rouard : très probablement Claude Aimable, l'oncle de la mariée.",
+     "u": "https://www.archives-loiret.fr/ark:20522/s005a8edc993276f/5a8edc9937cb2",
+     "conf": 95
+    },
+    {
+     "d": "1892-05-28",
+     "k": "document",
+     "s": "Archives d'Eure-et-Loir, Dreux, 1890-1892, 3 E 134/055, mariages de 1892, acte n° 31 (vue 470) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Henri Michel Adrien Rabourdin, négociant en vins, 4 place du Palais à Dreux, né à Orléans le 30 novembre 1862, et d'Eugénie Marie Hortense Besnard, 20 ans, le samedi 28 mai 1892 à 11 h à Dreux ; le contrat est du 25 mai, chez Me Dupont. Le père du marié est maire d'Orléans, 6 quai du Châtelet. Témoins : le grand-père du marié, Antoine Alexandre Rabourdin, propriétaire à Saint-Jean-de-Braye, et son frère Jules Alfred, 35 ans, négociant, 7 rue Bannier à Orléans ; deux oncles de la mariée, Mathurin Auguste Besnard, 65 ans, propriétaire, 92 rue Saint-Martin à Dreux, et Joseph Éléonore Besnard, 63 ans, cultivateur à Pierres.",
+     "u": "https://archives28.fr/ark:66007/s005303205fd25fe/53032f5fce874",
+     "conf": 95
+    },
+    {
+     "d": "1893-05-20",
+     "k": "document",
+     "s": "État civil de Saint-Jean-de-Braye (Loiret), décès 1893, sur Filae ; lu le 23 décembre 2026",
+     "t": "Décès de Marie Anne Scholastique Ligneau à Saint-Jean-de-Braye, rue des Châtaigniers, le 20 mai 1893 à cinq heures du soir, à 84 ans. Ses fils Émile, maire d'Orléans, et Alfred, négociant, déclarent sa mort.",
+     "u": "https://www.filae.com/viewer?filaeDocId=A99ABE37-450B-4477-B150-AC07A0DAE58B&idActe=3BD30ED0-962E-4E1E-9258-1A5965C0269C&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1891-05",
+     "k": "fait",
+     "s": "Mémorial de la Loire, 8 mai 1891 ; La Nation, 9 mai 1891 ; L'Union libérale, 17 septembre 1892 ; extraits lus sur Geneanet",
+     "t": "En mai 1891, maire d'Orléans, il accueille à la gare le président de la République, Sadi Carnot, et lui souhaite la bienvenue. Il le lui rappelle en septembre 1892, lors d'un autre voyage du président.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RABOURDIN&size=100&q=Carnot+bienvenue",
+     "conf": 92
+    },
+    {
+     "d": "1894-05-14",
+     "k": "titre",
+     "s": "Journal officiel, 14 au 16 mai 1894 ; Journal des débats, 14 mai 1894 ; extraits lus sur Geneanet",
+     "t": "Il reçoit la Légion d'honneur pendant les fêtes de Jeanne d'Arc.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RABOURDIN&size=100&q=L%C3%A9gion+d%27honneur+maire+Orl%C3%A9ans",
+     "conf": 95
+    },
+    {
+     "d": "1907",
+     "k": "oeuvre",
+     "s": "Catalogues du Salon de 1907 ; Wikimedia Commons",
+     "t": "Deux ans après sa mort, son buste en bronze est montré au Salon de Paris sous le titre « Portrait de M. Rabourdin, ancien maire d'Orléans ». Il est du sculpteur A. Didier, qui vit à Orléans.",
+     "u": "https://commons.wikimedia.org/wiki/File:Rabourdin_Grivot,_Emile.JPG",
+     "conf": 92
+    },
+    {
+     "d": "1896",
+     "k": "oeuvre",
+     "s": "Base Palissy, notice IM45003155 (ministère de la Culture)",
+     "t": "Administrateur des hospices, il leur donne une aquarelle de l'ancien Hôtel-Dieu d'Orléans, peinte par Charles Pensée vers 1842. Une plaque porte encore « Don de M. Rabourdin-Grivot ancien maire d'Orléans administrateur des hospices ». La date du don n'est pas connue : après 1896, puisqu'il n'est plus maire.",
+     "u": "https://pop.culture.gouv.fr/notice/palissy/IM45003155",
+     "conf": 92
+    }
+   ]
+  },
+  "rb_em_sib2": {
+   "n": "Alfred Rabourdin",
+   "b": "1832, Orléans",
+   "d": "1er septembre 1915, Orléans",
+   "note": "Dit Rabourdin-Moricet ; conseiller municipal et adjoint au maire d'Orléans. Deux filles, Antoinette et Marguerite (1863-1897, épouse en 1887 de Paul Boulay). Maison 2 quai du Fort-Alleaume, au bord de la Loire.",
+   "sp": "Adrienne Moricet (1857 ; 1837-1913)",
+   "spl": [],
+   "par": [
+    {
+     "id": "rb_alexandre",
+     "n": "Antoine Alexandre Rabourdin"
+    },
+    {
+     "id": "ligneau_s",
+     "n": "Marie Anne Scholastique Ligneau"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Antoine Émile Rabourdin",
+     "id": "rb_emile"
+    },
+    {
+     "n": "Amélie Rabourdin",
+     "id": "rb_em_sib3"
+    },
+    {
+     "n": "Fanny Marie Léontine Rabourdin",
+     "id": "rb_fan34"
+    },
+    {
+     "n": "Félicie Aimée Julie Rabourdin",
+     "id": "rb_em_sib0"
+    },
+    {
+     "n": "Laure Justine Rabourdin",
+     "id": "rb_em_sib1"
+    },
+    {
+     "n": "Ernest Albert Charles Rabourdin",
+     "id": "rb_ern40"
+    },
+    {
+     "n": "Arthur Charles Jules Rabourdin",
+     "id": "rb_art43"
+    },
+    {
+     "n": "Claire Rabourdin",
+     "id": "rb_em_sib4"
+    }
+   ],
+   "unc": "Dit marchand de vins et né en 1831 dans une légende du dossier « Émile Rabourdin-Grivot ».",
+   "src": [
+    [
+     "Geneanet, C. Sevestre, Antoine Alexandre Rabourdin",
+     "https://gw.geneanet.org/christiansevest?lang=fr&n=rabourdin&oc=0&p=antoine+alexandre"
+    ],
+    [
+     "Fiches généalogiques de Claude Rabourdin (FM 9 et FM 10), reproduites dans les dossiers Émile Rabourdin et Distillerie",
+     ""
+    ],
+    [
+     "État civil de Saint-Jean-de-Braye (Loiret), décès 1893, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=A99ABE37-450B-4477-B150-AC07A0DAE58B&idActe=3BD30ED0-962E-4E1E-9258-1A5965C0269C&baseType=4&withImage=true"
+    ]
+   ],
+   "line": "rab",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Négociant en nouveautés",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1893-05-20",
+     "k": "document",
+     "s": "État civil de Saint-Jean-de-Braye (Loiret), décès 1893, sur Filae ; lu le 23 décembre 2026",
+     "t": "Décès de Marie Anne Scholastique Ligneau à Saint-Jean-de-Braye, rue des Châtaigniers, le 20 mai 1893 à cinq heures du soir, à 84 ans. Ses fils Émile, maire d'Orléans, et Alfred, négociant, déclarent sa mort.",
+     "u": "https://www.filae.com/viewer?filaeDocId=A99ABE37-450B-4477-B150-AC07A0DAE58B&idActe=3BD30ED0-962E-4E1E-9258-1A5965C0269C&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1910-06-26",
+     "k": "fait",
+     "s": "Gil Blas, 26 juin 1910 ; extrait lu sur Geneanet",
+     "t": "Sa petite-fille Jeanne, fille de Paul Boulay et de Marguerite Rabourdin, épouse André Lépingle, avocat à Paris, à Orléans en juin 1910.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=L%C3%89PINGLE&size=100&q=Orl%C3%A9ans",
+     "conf": 85
+    },
+    {
+     "d": "1913-09-17",
+     "k": "fait",
+     "s": "L'Écho de Paris, 19 septembre 1913 ; Le Matin, Le Figaro et Le Temps des 18 et 19 septembre ; extraits lus sur Geneanet",
+     "t": "Le 17 septembre 1913 au soir, sur un quai de la gare d'Orsay à Paris, le mari de sa petite-fille Jeanne, l'avocat André Lépingle, tire un coup de revolver sur Charles Rodde, étudiant aux Beaux-Arts, pour qui elle l'a quitté. Rodde est blessé, il ne meurt pas. Le journal présente Jeanne comme « la petite-fille de M. Rabourdin-Moricet », conseiller municipal et ancien adjoint d'Orléans.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RODDE&size=100&q=L%C3%A9pingle",
+     "conf": 92
+    }
+   ]
+  },
+  "certain_honorine": {
+   "n": "Honorine Flore Certain",
+   "b": "12 février 1825, Sainte-Adresse",
+   "d": "13 octobre 1897, Le Havre",
+   "note": "A fait souche au Havre ; la famille parisienne avait pris ses distances.",
+   "sp": "Jacques Fornairon, marin, né à Florensac (5 août 1844, Le Havre)",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_certain1799",
+     "n": "Joseph Certain"
+    },
+    {
+     "id": "fv_saintrequi1805",
+     "n": "Marie Honorine Saint-Requier"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "certain_euphrosine",
+     "n": "Euphrosine Alexandrine Certain"
+    },
+    {
+     "id": "certain_anais",
+     "n": "Anaïs Clara Certain"
+    },
+    {
+     "id": "certain_js",
+     "n": "Joseph Désiré Certain"
+    },
+    {
+     "id": "certain_louisalphonse",
+     "n": "Louis Alphonse Certain"
+    },
+    {
+     "id": "certain_florence",
+     "n": "Florence Zélie Certain"
+    },
+    {
+     "id": "certain_louise",
+     "n": "Louise Euphrosine Certain"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Étienne Certain, Album photo tome I (notes et faire-part), p. 27",
+     ""
+    ]
+   ],
+   "line": "ce",
+   "gen": 4,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1868",
+     "k": "fait",
+     "s": "Archives de Seine-Maritime, état civil du Havre, naissances 1868, acte n° 1808",
+     "t": "Son mari s'appelle Jacques Fournairon (orthographe de l'acte de 1868 ; Fornairon ailleurs), marin au Havre, 52 ans en 1868 : il est témoin de la naissance de sa nièce Angèle Désirée Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/397e901f74979ea7809762990c20eae3/dao/0/126",
+     "conf": 90
+    },
+    {
+     "d": "1844-08-05",
+     "k": "document",
+     "s": "Archives de Seine-Maritime, état civil du Havre, mariages 1844, acte n° 177",
+     "t": "Mariage au Havre le lundi 5 août 1844 avec Jacques Fornairon, marin, né à Florensac (Hérault) le 8 juillet 1816, fils de Jacques Étienne Fornairon, absent sans nouvelles depuis environ quinze ans, et de feu Marie Hier (lecture probable), morte à Florensac le 12 septembre 1828. Elle est née à Sainte-Adresse le 12 février 1825 et vit chez ses parents, 21 rue Royale ; son père est alors ramoneur. Témoins : ses oncles paternels Jean Certain, entrepreneur, 47 ans, et Nicolas Certain, marchand de vin, 40 ans ; son oncle maternel Jean-Baptiste Alexandre Saint-Requier, marchand de vin ; Élie Dubost, ami de l'époux.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/b2a090b7968bcf20acc7cc4ae8107248/dao/0/179",
+     "conf": 95
+    },
+    {
+     "d": "1825-02-12",
+     "k": "document",
+     "s": "Archives de Seine-Maritime, état civil de Sainte-Adresse, naissances 1825, acte n° 6",
+     "t": "Acte de naissance : née à Sainte-Adresse le 12 février 1825 à 2 h du matin, déclarée le 13 par son père Joseph Certain, maçon (l'acte lui donne 22 ans, il en a 25). Témoins : son grand-père Jean-Baptiste François Certain, 50 ans, menuisier à Bléville, et Jacques Hauchecorne, 66 ans, instituteur. Le père et le grand-père signent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/73529ce707a4f1eb496ace3b75baf41b/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1888",
+     "k": "fait",
+     "s": "Archives de Seine-Maritime, état civil du Havre, décès 1888, acte n° 1916",
+     "t": "Un fils : Arthur Charles Fornairon, musicien, 40 ans en 1888 (né vers 1848), qui déclare le décès de son oncle Joseph Désiré Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8947a0f169446b1244ccd0b6927829b1/dao/0/489",
+     "conf": 85
+    },
+    {
+     "d": "1897-10-13",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime (abonnement), décès du Havre 1897, acte n° 2767 (d'après la référence Filae)",
+     "t": "Morte au Havre le 13 octobre 1897, à 72 ans, fille de Joseph Certain et de Marie Honorine Saint-Requier ; l'index écrit le nom du mari « Bernairon » (pour Fornairon). Son mari Jacques Fornairon est mort au Havre en 1889 (index Filae, date exacte non relevée).",
+     "u": "https://www.filae.com/viewer?filaeDocId=6C13A647-4A62-4ADA-B47A-BBC14D70FC6E&idActe=5E745329-E56D-484E-9A01-4C1B44A7DD17&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1848",
+     "k": "fait",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime (abonnement), Le Havre, 1848-1932 ; lien : liste de ses enfants sur Filae",
+     "t": "Enfants Fornairon relevés dans l'index Filae (Le Havre) : Jacques (né en 1848), Arthur Charles (né en 1849 ou 1850, mort à Paris 18e en 1899), Marie Zélie (née en 1853, mariée en 1877, morte en 1886), Joseph Gustave (né en 1857), Héloïse Blanche (née en 1863, morte en 1898), Georges Arthur (né en 1864, mort en 1868), Gabrielle Marie Joséphine (née en 1866, mariée en 1889, morte en 1932). Liste non vérifiée acte par acte.",
+     "u": "https://www.filae.com/search?ln=Fornairon&fn=&sy=1848&ey=1935&pn=&pln=&pfn=&mln=Certain&mfn=&fln=&ffn=&nf=0&ps=50&pi=0&hmtr=false&gmsr=false&idf=true",
+     "conf": 70
+    },
+    {
+     "d": "1886",
+     "k": "fait",
+     "s": "La Gaieté, journal programme, Le Havre, 1886 ; extrait lu sur Geneanet",
+     "t": "En 1886, un journal de spectacles du Havre parle d'un orchestre et de « son chef, M. Fornairon ». C'est très probablement son fils Arthur Charles, musicien au Havre, le seul musicien de ce nom que l'on connaisse dans la ville.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=FORNAIRON&size=100&q=orchestre",
+     "conf": 75
+    }
+   ]
+  }
+ },
+ "notices": [
+  {
+   "ord": 31,
+   "data": {
+    "t": "Émile Rabourdin, maire d'Orléans",
+    "p": "1878-1905",
+    "a": 1831,
+    "b": 1905,
+    "th": "Pouvoirs urbains",
+    "x": [
+     "Négociant en tissus (son magasin « Au coin Maugas » est rue Royale), Émile Rabourdin entre au conseil municipal d'Orléans en 1878. Adjoint de 1881 à 1884 puis de 1888 à 1890, il est élu maire par 20 voix sur 34 après la mort de Gaston Colas des Francs, en mars 1890, et le reste jusqu'en 1896.",
+     "Il se présente comme « opportuniste », ce courant républicain modéré de Gambetta et de Jules Ferry. Sous son mandat : le tramway vers Ouzouer-le-Marché (1895), l'asile de nuit, la passerelle du pont de Vierzon, la rue de la République, le nouveau cimetière et, en 1894, le musée Jeanne-d'Arc dans la maison dite d'Agnès Sorel.",
+     "En mai 1891, il accueille à la gare le président de la République, Sadi Carnot. Trois ans plus tard, pendant les fêtes de Jeanne d'Arc de mai 1894, il reçoit la Légion d'honneur.",
+     "À sa mort, en février 1905, le maire salue un administrateur méticuleux des Hospices, qui visitait les fermes par tous les temps, et un amateur d'art qui classait et réparait lui-même les estampes du musée, dans le cabinet de la tour.",
+     "Il a laissé des traces dans la ville. Les hospices ont gardé une aquarelle de l'ancien Hôtel-Dieu, avec une plaque « Don de M. Rabourdin-Grivot ». Et en 1907, le sculpteur A. Didier montre son buste en bronze au Salon de Paris : c'est le portrait que l'on voit sur sa fiche."
+    ],
+    "f": {
+     "k": "nums",
+     "r": [
+      [
+       "1878",
+       "conseiller municipal"
+      ],
+      [
+       "1890",
+       "élu maire (20 voix sur 34)"
+      ],
+      [
+       "1896",
+       "fin du mandat"
+      ]
+     ]
+    },
+    "ids": [
+     "rb_emile",
+     "grivot_a",
+     "rb_em_sib2"
+    ],
+    "m": {
+     "y": 1890,
+     "pid": "rb_emile"
+    },
+    "fi": 80,
+    "hy": "Les dates du mandat diffèrent : 1890-1896 dans le dossier « Émile Rabourdin-Grivot » et l'album d'Étienne Certain, 1888-1894 dans le fascicule de 1979 et sur la fiche de Claude Rabourdin.",
+    "s": "Dossier « Émile Rabourdin-Grivot » (procès-verbal du conseil municipal du 27 février 1905, archives municipales d'Orléans) ; album Rabourdin d'Étienne Certain ; Mémorial de la Loire, 8 mai 1891 ; Journal officiel, mai 1894 ; base Palissy ; catalogue du Salon de 1907.",
+    "L": [
+     [
+      "Le buste du Salon de 1907 (Wikimedia Commons)",
+      "https://commons.wikimedia.org/wiki/File:Rabourdin_Grivot,_Emile.JPG"
+     ],
+     [
+      "L'aquarelle donnée aux hospices (base Palissy)",
+      "https://pop.culture.gouv.fr/notice/palissy/IM45003155"
+     ],
+     [
+      "La visite du président Carnot (extraits, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RABOURDIN&size=100&q=Carnot+bienvenue"
+     ]
+    ]
+   }
+  },
+  {
+   "ord": 38,
+   "data": {
+    "t": "Latombe Fils & Certain, rue Étienne-Marcel",
+    "p": "1886-1956",
+    "a": 1886,
+    "b": 1956,
+    "th": "Industrie",
+    "x": [
+     "Entré à 15 ans chez un drapier parisien, Joseph Henri Certain devient associé à 41 ans. En 1913, Latombe père se retire, et la maison devient « Latombe Fils & Certain », au 52 rue Étienne-Marcel, près du Sentier, le quartier du commerce des tissus. Le capital est de 300 000 francs : 60 % pour Jean-Gabriel Latombe, 40 % pour Joseph.",
+     "En février 1923, Latombe lui cède une partie de ses droits : chacun a maintenant la moitié. La maison s'appelle simplement « Latombe et Certain ». Elle devient une société à responsabilité limitée en 1926. En 1935, elle a quatre gérants, dont Joseph et son fils Gabriel.",
+     "L'entreprise reste familiale pendant trois générations : Gabriel puis Maurice Rabourdin la dirigent, Étienne y est formé par son grand-père. C'est un exemple du négoce parisien de demi-gros, entre les filatures du Nord et les tailleurs de la capitale."
+    ],
+    "ids": [
+     "certain_jh",
+     "gabriel_c",
+     "certain_etienne"
+    ],
+    "fi": 90,
+    "s": "Album « Latombe & Certain, Drapiers » ; Le Droit, 22 mai 1913, 22 février 1923 et 4 mars 1935 ; La Journée industrielle, 19 octobre 1926.",
+    "hy": "L'album de famille parle d'un partage à parts égales dès 1913. Les annonces légales montrent que ce n'est vrai qu'à partir de 1923.",
+    "L": [
+     [
+      "Les annonces légales de la maison (extraits, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain"
+     ]
+    ]
+   }
+  },
+  {
+   "ord": 45,
+   "data": {
+    "t": "Un démocrate-chrétien à Versailles",
+    "p": "1947-1977",
+    "a": 1898,
+    "b": 1987,
+    "th": "Pouvoirs urbains",
+    "x": [
+     "Gabriel Certain (1898-1987), combattant de 1918, élu au conseil municipal de Versailles en 1947, est maire-adjoint chargé du logement et des anciens combattants, et préside l'office communal d'HLM jusqu'en 1959. Réélu en 1965 et 1971, il finit doyen du conseil.",
+     "Son engagement est plus ancien. De 1930 à 1937, « Gabriel Certain, Versailles » apparaît dans des listes publiées par Le Petit Démocrate, un journal démocrate-chrétien. Il est alors négociant en draperies et habite rue du Maréchal-Joffre.",
+     "Après la guerre, la démocratie chrétienne devient une grande force politique, et le logement social est la question la plus urgente des villes. Gabriel retrouve, sous une forme nouvelle, la vocation de notable municipal qu'on observe dans presque toutes les lignées de l'arbre."
+    ],
+    "ids": [
+     "gabriel_c"
+    ],
+    "m": {
+     "y": 1947,
+     "pid": "gabriel_c"
+    },
+    "fi": 85,
+    "s": "Album photo tome I d'Étienne Certain ; Le Petit Démocrate, 1930-1937 ; Le Droit, 1928 et 1930.",
+    "hy": "On ne voit que des extraits du journal : ces listes sont sans doute celles des lecteurs qui le soutiennent.",
+    "L": [
+     [
+      "Gabriel Certain dans la presse (extraits, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=CERTAIN&prenom=Gabriel&size=100&q=Versailles"
+     ]
+    ]
+   }
+  },
+  {
+   "ord": 100,
+   "data": {
+    "a": 1977,
+    "b": 1983,
+    "p": "1977-1983",
+    "t": "Palo, commandant du plus gros pétrolier du monde",
+    "th": "Mer",
+    "fi": 85,
+    "s": "Documentaire « Profession : commandant de pétrolier géant », Antenne 2, 24 janvier 1982 (INA, notice CPB82051330) ; fichier des décès de l'Insee ; Wikipédia et Auke Visser pour l'histoire du navire.",
+    "hy": "Le film ne donne pas le nom du commandant : Gérard est reconnu par la famille. La fiche de l'INA donne la date de diffusion, pas celle du tournage. Le journal Le Marin confirme que son nom est dans ses listes d'embarquement ; les dates restent à demander. Daniel Rigolet a aussi commandé le navire en 1978 : les commandants se relayaient tous les un ou deux mois.",
+    "x": [
+     "Gérard Émile van Hille naît à Tourcoing le 19 septembre 1928, fils d'André Paul van Hille et de Jeanne Leman. Son grand-père William était le dernier de la lignée né à Dixmude, en Flandre. Gérard, que la famille surnomme « Palo », choisit la mer.",
+     "À la fin des années 1970, il commande le « Pierre Guillaumat », sorti en 1977 des Chantiers de l'Atlantique à Saint-Nazaire : 414 mètres de long, 63 de large, plus de 550 000 tonnes de pétrole. C'est alors le plus gros pétrolier du monde. Un documentaire, « Profession : commandant de pétrolier géant », le montre à bord, en chemise d'officier. Antenne 2 le diffuse le dimanche 24 janvier 1982, à 22 heures, dans une série sur les métiers dangereux et spectaculaires.",
+     "Il a sous ses ordres 12 officiers et 26 hommes d'équipage, des Bretons pour la plupart, venus des Côtes-du-Nord, entre Paimpol et Plougrescant. Le navire fait toujours le même trajet : d'Antifer, près du Havre, au golfe Persique, par le cap de Bonne-Espérance. Gérard raconte la route : les Casquets au nord de Cherbourg, les Canaries, Dakar aperçu aux jumelles, le Cap, les Comores, puis le détroit d'Ormuz. Le reste du temps, on passe au large de tout et on ne voit presque rien.",
+     "Au journaliste qui lui demande s'il vit à bord d'une curiosité, il répond qu'il ne faut pas mélanger la réalité et la fiction : « on est sur un outil de travail ». Et quand on lui demande si l'on s'habitue à ne jamais voir la terre : « Ah non, on ne s'y fait pas. » Lui aime les longs voyages, mais il aurait préféré des eaux où l'on voit un peu le paysage.",
+     "Le « Pierre Guillaumat » n'a navigué que six ans. Trop grand pour un marché du pétrole en crise, il est désarmé en 1983 puis démoli en Corée du Sud. Gérard termine sa vie au bord de l'Atlantique, à La Baule, où il meurt le 9 janvier 2001."
+    ],
+    "L": [
+     [
+      "Le documentaire (fiche de l'INA)",
+      "https://catalogue.ina.fr/doc/TV-RADIO/DA_CPB82051330/profession-commandant-de-petrolier-geant"
+     ],
+     [
+      "Le « Pierre Guillaumat » (Wikipédia)",
+      "https://fr.wikipedia.org/wiki/Pierre_Guillaumat_(navire)"
+     ],
+     [
+      "Photos du navire (Auke Visser, International Super Tankers)",
+      "https://www.aukevisser.nl/supertankers/id38.htm"
+     ]
+    ],
+    "ids": [
+     "gerard"
+    ]
+   }
+  },
+  {
+   "ord": 107,
+   "data": {
+    "t": "Les noces d'or du quai",
+    "p": "1832-1917",
+    "a": 1832,
+    "b": 1917,
+    "th": "Société",
+    "ids": [
+     "jollivet_d",
+     "lepeuvre_e",
+     "jollivet_e"
+    ],
+    "x": [
+     "Février 1832, à Conflans-Sainte-Honorine. Marcelin Jollivet naît le 12. Six jours plus tard, dans la même commune, naît Éléonore Lepeuve. Ils ont tous les deux 22 ans quand ils se marient à Paris, le 12 janvier 1855, à l'église Saint-Vincent-de-Paul.",
+     "Ils tiennent un commerce de fruits à Paris, rue Fontaine-Molière, puis reviennent vivre à Conflans, au bord de la Seine, au numéro 26 du quai.",
+     "Le 14 janvier 1905, Le Petit Parisien, l'un des journaux les plus lus de France, leur consacre quelques mots : M. et Mme Jollivet « viennent d'avoir la joie de célébrer leurs noces d'or ». Cinquante ans de mariage, deux jours plus tôt.",
+     "La suite est plus triste. Leur fille Geneviève, la femme de Joseph Certain, meurt de la tuberculose en avril 1911, à 40 ans. Marcelin s'éteint en août 1916, Éléonore en avril 1917. Ils ont vécu tous les deux jusqu'à 84 et 85 ans, et passé plus de soixante et un ans ensemble."
+    ],
+    "fi": 92,
+    "hy": "Le journal ne donne pas les prénoms et le nom du quai est mal imprimé, mais tout le reste concorde : le nom, la commune, le numéro et la date. Le lieu de la mort de Marcelin n'est pas sûr.",
+    "s": "Le Petit Parisien, 14 janvier 1905 ; La Croix, 14 avril 1911 et 20 avril 1917 ; état civil de Conflans-Sainte-Honorine et de Paris ; albums d'Étienne Certain.",
+    "L": [
+     [
+      "Les noces d'or, Le Petit Parisien (extrait, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=noces+d%27or"
+     ],
+     [
+      "L'avis de décès d'Éléonore, La Croix (extrait, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=JOLLIVET&size=100&q=Conflans-Sainte-Honorine+Marcelin"
+     ]
+    ]
+   }
+  },
+  {
+   "ord": 108,
+   "data": {
+    "t": "Un coup de revolver à la gare d'Orsay",
+    "p": "1913",
+    "a": 1913,
+    "b": 1913,
+    "th": "Société",
+    "ids": [
+     "rb_em_sib2"
+    ],
+    "x": [
+     "Mercredi 17 septembre 1913, au soir. À Paris, la gare d'Orsay, aujourd'hui un musée, reçoit les trains d'Orléans. Une détonation éclate sur un quai. André Lépingle, avocat, 33 ou 34 ans, vient de tirer sur Charles Rodde, élève de l'École des beaux-arts.",
+     "La femme de l'avocat, Jeanne, est d'Orléans. Les journaux donnent sa famille : c'est la petite-fille de M. Rabourdin-Moricet, conseiller municipal et ancien adjoint au maire. Alfred Rabourdin, dit Rabourdin-Moricet, est le frère d'Émile, le maire d'Orléans. Jeanne avait perdu sa mère, Marguerite, en 1897.",
+     "Mariée en juin 1910, Jeanne a quitté son mari en juillet 1913 pour Charles Rodde, un ami d'enfance qu'elle veut épouser. Le mari l'a ramenée à Paris, elle est repartie. Il a même porté plainte pour vol.",
+     "Charles Rodde est blessé d'une balle, il ne meurt pas. Un juge les entend tous les trois et les met face à face, le 23 septembre. L'avocat reconnaît que sa plainte n'était pas fondée.",
+     "Plus de vingt journaux en parlent. Six semaines plus tard, l'histoire est racontée jusqu'en Australie et en Nouvelle-Zélande. Alfred Rabourdin a alors 81 ans. Il meurt à Orléans deux ans après."
+    ],
+    "fi": 88,
+    "hy": "Seuls des extraits des journaux ont été lus, et leurs versions varient un peu. La fin de l'affaire n'est pas connue : on ne sait pas si l'avocat a été jugé. Le nom du père de Jeanne est écrit Boulay ou Bouloy.",
+    "s": "L'Écho de Paris, Le Matin et Le Figaro, 18 au 21 septembre 1913 ; Le Gaulois, 21 septembre 1913 ; Le Petit Journal et L'Écho de Paris, 24 septembre 1913 ; Gil Blas, 26 juin 1910 et 21 septembre 1913 ; The Advertiser (Adélaïde), 29 octobre 1913 ; New Zealand Herald, 1er novembre 1913.",
+    "L": [
+     [
+      "Le Gaulois, 21 septembre 1913 (Gallica)",
+      "https://gallica.bnf.fr/ark:/12148/bpt6k535922b.texte.langFR"
+     ],
+     [
+      "Les journaux de septembre 1913 (extraits, Geneanet)",
+      "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=RODDE&size=100&q=L%C3%A9pingle"
+     ]
+    ]
+   }
+  }
+ ]
+}
