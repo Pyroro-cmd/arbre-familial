@@ -94,7 +94,7 @@ update admin_config set hash = extensions.crypt(lower('<nouveau code>'), extensi
 Limite : c'est une porte d'entrée, pas un coffre. Les tables Supabase restent lisibles avec la
 clé publique, et les images du compartiment `documents` avec leur adresse exacte.
 
-Photo de profil et galerie : la fiche montre en rond la meilleure image de la personne (photo
+Photo de profil et galerie : la fiche montre la meilleure image de la personne (photo
 de famille, sinon portrait ou document ; jamais l'image d'un lieu ou d'un métier : sans photo, ses
 initiales) et toutes ses images en vignettes (une image de lieu porte le nom de la ville ou du village) ; un clic
 ouvre la grande image avec sa source et sa licence. Le même portrait apparaît en rond sur la roue,

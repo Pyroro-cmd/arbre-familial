@@ -804,11 +804,11 @@ Jean Florin 1615 (`fv_florin1615`, `fv_florin1615_1`) : parents et épouses diff
 - **à lire** : baptêmes avant 1789 (femme de Savinien) ; naissances, mariages et décès 1793-an VII `vta5362483bbcb93` ; décès an VIII-1825 `vta535c11dbaa0aa` (Sophie, Savinien) ;
   tables de mariages de l'arrondissement 1803-1812 `vta53bb67403e284` ; tables décennales `vta53529dc588e70` ;
 - autres Dodet du village, lien non prouvé : Étienne, vigneron, et Marguerite Pital (morte en mars 1790), leurs fils Genou, Jean et Jean Denis ; Nicolas et Geneviève Férien ;
-- **méthode** : le site bloque après trop de pages (écran noir ou erreur 429) : attendre une minute, puis avancer avec les flèches de la visionneuse.
+- **méthode** : le site bloque après trop de pages (écran noir ou erreur 429) : attendre une minute, puis avancer avec les flèches de la visionneuse. Reprendre à la vue 205 (1788) du registre paroissial, en remontant (écran noir le 24 décembre à 10 h).
 
 **Brantôme (Cuginaud, Gueudet)** : décès de 1851 = 5 E 63/22 (24 images) aux Archives de la Dordogne. La visionneuse demande d'accepter des conditions de réutilisation :
 Claude ne les accepte pas à la place de la famille ; Roman ou Nils doit donner son accord.
-**Lanrivain, Kerien (Pennehouat, Le Péron, Perrot, Riou)** : Généarmor n'a pas répondu (trois essais) ; à refaire.
+**Lanrivain, Kerien (Pennehouat, Le Péron, Perrot, Riou)** : Généarmor n'a pas répondu (quatre essais, 24 décembre) ; à refaire.
 **Maurecourt (Becasseau, Lainé)** : Archives des Yvelines, à lire dans le Chrome de Roman (clic sur « Continue »).
 
 **Van Renynghe, papiers de Bruges** (fonds BE-A0513.362, inventaire en ligne, papiers à lire sur place) : n° 116 à 118 (Louis Benoît), 155 à 161 (Charles-Louis), 261 à 298 (famille du Flocq).
