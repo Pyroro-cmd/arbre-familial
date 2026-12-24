@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Marie Anne Catherine Dervaux : baptême, décès, vrais parents",
+ "fiches_creees": {},
+ "avant": {
+  "fv_dervaux1733": {
+   "b": "1733, Tourcoing",
+   "d": "1759, Tourcoing",
+   "unc": "Parents à vérifier : son acte de mariage de 1755 nomme sa mère Marie Françoise Delecourt et la dit morte. Or une autre famille existe à Tourcoing : Jean François Dervaux et Marie Françoise Delecourt, mariés le 8 février 1729.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1755-05-13",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 383",
+     "t": "Mariage d'Adrien Joseph Six, laboureur, 24 ans, et de Marie Catherine Dervaux, 22 ans, à Tourcoing, le 13 mai 1755. Il est fils d'Adrien et d'Aldegonde Delmotte ; elle est dite fille de feu Jean et de feue Marie Françoise Delecourt.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/76cb7263-f18e-4e86-8db0-abd83ca1bc8a",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_six1730": {
+   "arc": [
+    {
+     "d": "1755-05-13",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 383",
+     "t": "Mariage d'Adrien Joseph Six, laboureur, 24 ans, et de Marie Catherine Dervaux, 22 ans, à Tourcoing, le 13 mai 1755. Il est fils d'Adrien et d'Aldegonde Delmotte ; elle est dite fille de feu Jean et de feue Marie Françoise Delecourt.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/76cb7263-f18e-4e86-8db0-abd83ca1bc8a",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}

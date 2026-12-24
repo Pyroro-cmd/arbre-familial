@@ -672,13 +672,16 @@ au début du registre, ou au début de la bobine suivante.
 - Leers : 1700-1739 `dfpz1s92wq4j`, 1740-1751 `pfxmgzbc56v3`, 1751-1802 `nzqgkp5w2864`, avec une table alphabétique 1740-1792 à la fin (baptêmes vue 600,
   mariages vue 631, décès vue 648).
 
-**Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 53 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
+**Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 54 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
 Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
 
 **Doutes ouverts** :
-- Marie Catherine Joseph Dervaux (`fv_dervaux1733`) : l'acte de 1755 dit sa mère morte et la nomme Marie Françoise Delecourt. L'arbre la dit fille de Jean Antoine
-  Dervaux et de Marie Joseph Delecourt (mariés le 10 mai 1729), morte en 1789. Autre couple : Jean François Dervaux et Marie Françoise Delecourt (8 février 1729).
-  À trancher par le baptême de 1733 ; si l'autre couple est le bon, la lignée paternelle Dervaux change.
+- **Dervaux, erreur prouvée, correction en attente de l'accord de Nils** : l'épouse d'Adrien Joseph Six (`fv_dervaux1733`) est fille de Jean François Dervaux et de
+  Marie Françoise Delecourt (mariés à Tourcoing le 8 février 1729), d'après son baptême (8 mai 1733, n° 143), son mariage (1755) et son décès (19 novembre 1769).
+  L'arbre la donne à Jean Antoine Dervaux et Marie Joseph Delecourt, parents d'une autre Marie Catherine Joseph baptisée la veille (n° 142). À faire : changer ses parents ;
+  sept Dervaux et alliés quittent alors la lignée directe (`fv_dervaux1701`, `1662`, `1631`, `1597`, `fv_lemerre0`, `fv_ledru0`, `fv_delemotte0_1`), sans être effacés.
+  Mère de Jean François : une Honoré (table), peut-être Marie Honoré, mariée le 2 mai 1689 avec Guillaume Dervaux. La mère de Marie Françoise Delecourt est une « de Phalempin »,
+  comme celle de Marie Joseph : sans doute deux sœurs, donc les ancêtres Delecourt et de Phalempin resteraient les mêmes. À prouver.
 - Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : mère Desbonnets ou Desrumaux.
 - Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne
   Joseph Desplechin), Marie Thérèse (23 ans, mariée le 21 juin 1746 avec Pierre Joseph Rose), Anne Marie (28 ans, mariée le 12 juillet 1746). Mariage non trouvé entre 1709 et 1717.
