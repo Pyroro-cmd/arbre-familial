@@ -680,7 +680,10 @@ Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
   Marie Françoise Delecourt (`to_delecourtmf`), mariés le 8 février 1729 ; preuves : baptême (8 mai 1733, n° 143), mariage (1755), décès (19 novembre 1769). L'ancienne filiation la confondait
   avec sa cousine baptisée la veille (n° 142). Jean Antoine Dervaux, Marie Joseph Delecourt (sœur de Marie Françoise) et les ascendants de Jean Antoine jusqu'à Guillaume (1597) gardent leur fiche,
   mais ne sont plus ancêtres directs. Pour revenir en arrière : `scripts/archives/2026-12-24-dervaux-correction-parents.json`, partie « avant ».
-  Suite : naissances de Guillaume Dervaux et de Marie Honoré, mariés le 2 mai 1689 (table des baptêmes 1595-1709, `h3dz4f12ltg5`) ; autres enfants Dervaux-Delecourt dans la table des baptêmes
+  Suite : naissances de Guillaume Dervaux et de Marie Honoré, mariés le 2 mai 1689 (table des baptêmes 1595-1709, `h3dz4f12ltg5` ; baptêmes 1664-1694, `z94mrc35wgfn`). Pas encore lu : navigateur non
+  joignable le 24 décembre à 14 h 40. Piste web : Guillaume né le 21 ou le 29 septembre 1663, fils de Jean Dervaux (1630-1682) et de Catherine Lemettre (1627-1679) ; Ancestry le marie avec Marie
+  Françoise Honoré (1663-1743), l'arbre Geneanet « cortyl » avec Marie Claire Lerouge (1er février 1695). La table des mariages a aussi un Guillaume Dervaux marié en 1690 avec Marie Monté : au moins deux
+  hommes du même nom. À trancher par les actes (parents, veuvage de 1695, décès de Marie Honoré, dite morte en 1743) ; autres enfants Dervaux-Delecourt dans la table des baptêmes
   (`3phxm28vwck9`, vues 176 et 177) : la table ne dit que « Jean » et « Delecourt », donc lire chaque acte pour savoir de quel couple il s'agit.
 - Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : réglé, mère Desbonnets (baptême du 26 février 1727).
 - Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne

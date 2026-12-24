@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Guillaume Dervaux : naissance de 1663 à vérifier",
+ "fiches_creees": {},
+ "avant": {
+  "to_dervauxg": {
+   "unc": "",
+   "arc": [
+    {
+     "d": "1689-05-02",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1688-1696, vue 9",
+     "t": "Mariage de Guillaume Dervaux et de Marie Honoré à Tourcoing, le 2 mai 1689. L'acte ne nomme pas leurs parents.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svc964bnkf02/e77de4ba-951d-478a-a372-f9e68dccd317",
+     "conf": 95
+    },
+    {
+     "d": "1729-02-08",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1691-1736, vue 408",
+     "t": "Mariage de Jean François Dervaux et de Marie Françoise Delecourt à Tourcoing, le 8 février 1729. Il est fils de Guillaume Dervaux et de Marie Honoré ; elle est fille d'Antoine Delecourt et de Marie Jeanne Phalempin. Ce sont les parents de Marie Anne Catherine Dervaux, épouse d'Adrien Joseph Six.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/zhpstnr8wb1f/1fd250e0-4203-47cd-8076-3bc59b60608b",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}

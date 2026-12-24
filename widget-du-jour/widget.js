@@ -74,6 +74,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0213N1828M0|Joseph Besnard|Allainville|opmmp|besn_je
 0213D1742M1|Jean Baptiste Dujardin|Mouscron|cpmmppmpp|fv_dujardin1696
 0215D1847F1|Marie Catherine Dazin|Roubaix|cmmppmm|dazin_mc
+0215D1735F1|Jeanne Mullier|Néchin|cppmmmpmm|fv_mullier1680
 0216N1787M1|Désiré Wibaux|Roubaix|cmmpmpp|wibaux_dh
 0216M1700M1|Nicolas Rabourdin||opmppppppp|rb_nic1677
 0216N1879F0|Camille Boncors|Rostrenen|ommm|bon_sib6
@@ -81,6 +82,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0217N1867M1|William Jules van Hille|Dixmude|cppp|william
 0217M1784M1|Pierre Cochon|Conflans-Sainte-Honorine|oppmpmp|cochon_plm
 0217N1737M1|Pierre Philippe van Hille|Dixmude|cppppppp|pp
+0217D1781F1|Angélique Decraene|Leers|cpmmmmpm|fv_decraene1747
 0217D1759M1|François Jacquot|Pont-de-Roide|ompmpmpp|jacquot_fr
 0218N1832F1|Éléonore Lepeuvre|Conflans-Sainte-Honorine|oppmm|lepeuvre_e
 0218D1910F1|Rose-Marie Piat|Saint-Josse-ten-Noode|cppm|piat_rm
@@ -97,6 +99,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0225N1809M1|Charles Lecomte|Bousbecque|cpmpmp|lecomte_c
 0225N1794F1|Catherine Desmettre|Tourcoing|cppmpm|desmettre_cj
 0225D1883F1|Angélique Dodet|Saint-Étienne-du-Rouvray|opppm|dodet_a
+0226N1727F1|Marie Christine Dumortier|Tourcoing|cpmppmpm|fv_dumortier1727
 0226N1718M1|Pierre Jacques François Cadock|Eggewaartskapelle|cppppmmmp|cadock_pjf
 0227N1768F1|Marie Madeleine Du Flocq||cpppmpm|duflocq_mm
 0227N1870F0|Jenny Boncors|Rostrenen|ommm|bon_sib2
@@ -114,6 +117,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0307N1840M0|Achille van Renynghe|Poperinge|cpppm|ren_sib1
 0308N1833M1|Auguste Marie Boncors|Rostrenen|ommmp|boncors_aug
 0309N1748F1|Marie-Caroline Cadock|Poperinge|cppppmmm|cadock_mc
+0310N1776M1|Julien Delreux|Leers|cpmmmmp|fv_delreux1776
 0310N1843F0|Marie Jacquette Perrot|Lanrivain|omppm|per_mj43
 0310D1843F0|Euphrosine Certain|Le Havre|opppp|certain_euphrosine
 0312N1827F0|Euphrosine Certain|Sainte-Adresse|opppp|certain_euphrosine
@@ -125,6 +129,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0319N1879M1|Joseph Lepoutre|Roubaix|cmmp|joseph_l
 0320N1805M1|Louis Marcellin Jollivet|Conflans-Sainte-Honorine|oppmpp|jollivet_lm
 0320D1900F0|Marie Caroline Dodet|Verzy|opppm|dodet_mc
+0321D1766M1|Pierre Delreux|Leers|cpmmmmppp|fv_delreux1710
 0323N1896M0|Marcel Certain|Paris|opp|certain_marcel
 0324D1939M0|Jules Rabourdin|Orléans|opmp|rb_he_sib0
 0324D1939M0|Désiré Jollivet||oppm|jollivet_desire61
@@ -165,6 +170,8 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0420M1830M1|Antoine Alexandre Rabourdin|Orléans|opmppp|rb_alexandre
 0420D1853M0|Adolphe Boncors|Rostrenen|ommmp|bon_ad53
 0422M1865M1|César Besnard|Paris|opmmpp|fv_besnard1803
+0422D1730M1|Jacques Mullier|Néchin|cppmmmpmmp|fv_mullier1648
+0423N1742M1|Charles Delreux|Leers|cpmmmmpp|fv_delreux1742
 0424N1895F1|Marie Anne Auffret|Rostrenen|omm|pen_m
 0429M1799M1|Pierre Louis Jollivet|Conflans-Sainte-Honorine|oppmppp|fv_jollivet1779
 0430N1894M0|Théophile Pennehouat|Lanrivain|omp|pen_p_sib1
@@ -180,10 +187,12 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0504N1861M0|Désiré Jollivet|Conflans-Sainte-Honorine|oppm|jollivet_desire61
 0505D1824M1|Pierre Louis Jollivet|Andrésy|oppmppp|fv_jollivet1779
 0507D1863M1|Pierre Jean Saladin|Rostrenen|ommmmp|fv_saladin0
+0508N1733F1|Marie Catherine Dervaux||cpmmmmmpm|fv_dervaux1733
 0509N1854F1|Jeanne Wibaux|Roubaix|cmmpm|wibaux_j
 0510N1815F1|Marie Françoise Hervault|Rostrenen|ommmmm|fv_hervault0
 0510N1765M1|Étienne Alexis Vimont|Néron|opmmmpp|vimont_ea1765
 0510N1929F0|Geneviève Pennehouat|Saint-Nicolas-du-Pélem|om|pen_sib2
+0511D1777F1|Jossine Buisse|Leers|cpmmmmppm|fv_buisse1710
 0512N1865M0|Jules Boncors|Rostrenen|ommm|bon_sib0
 0514N1802F1|Marie Opportune Cochon|Conflans-Sainte-Honorine|oppmpm|cochon_mo
 0515M1811M1|Désiré Wibaux|Roubaix|cmmpmpp|wibaux_dh
@@ -270,6 +279,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0722N1773F1|Caroline van Hille|Dixmude|cppppmm|vh_caroline
 0723N1842F0|Sidonie van Renynghe|Poperinge|cpppm|ren_sib2
 0724D1894F0|Françoise Boncors|Rostrenen|ommm|bon_sib1
+0725N1747F1|Angélique Decraene|Leers|cpmmmmpm|fv_decraene1747
 0727M1767M1|Jean-Baptiste Certain|Le Havre-Bléville|oppppppp|fv_certain1744
 0727N1691M1|Michel Bouchard|Le Monêtier-les-Bains|cmmmppppp|michel1691
 0727N1823M0|Adrien Grivot|Chécy|opmpm|grivot_aa
@@ -308,6 +318,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 0831D1788F1|Julienne Hervo|Mûr-de-Bretagne|ompmmpm|hervo_j
 0901N1779M1|Pierre Louis Jollivet|Conflans-Sainte-Honorine|oppmppp|fv_jollivet1779
 0901D1915M0|Alfred Rabourdin|Orléans|opmpp|rb_em_sib2
+0902D1730M1|Pierre Bracaval|Néchin|cppmmmpmp|fv_bracaval1673
 0904N1868F0|Angèle Certain|Le Havre|oppp|certain_angele
 0905N1759M1|Louis Joseph Trentesaux||cpmmppp|fv_trentesaux1759
 0906N1790F1|Félicité Florin|Roubaix|cmmpmpm|florin_fh
@@ -374,6 +385,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 1023N1817F1|Victoire Faucheron|Paris|opppmm|faucheron_vp
 1023N1845F0|Claire Rabourdin|Orléans|opmpp|rb_em_sib4
 1025D1918M0|Marcel Certain|Caen|opp|certain_marcel
+1026D1903M1|Augustin Piat|Roubaix|cppmp|piat_au
 1027N1847F1|Angélique Dodet|Paris|opppm|dodet_a
 1027N1826M0|Mathurin Besnard|Allainville|opmmp|besn_ma
 1028N1877F0|Louise Boncors|Rostrenen|ommm|bon_sib5
@@ -405,6 +417,7 @@ const DATES = `0101N1756F1|Jeanne Moyne|Géanges|cmmmpmm|moyne_l
 1119D1689F1|Jeanne Devoldre|Dottignies|cpmpmppppmm|fv_devoldre0
 1121N1871F1|Eugénie Besnard|Dreux|opmm|benard_e
 1121M1825M1|César Besnard|Goussainville|opmmpp|fv_besnard1803
+1122N1721F1|Marie Jeanne Catoire||cpmmpppm|fv_catoire1721
 1122D1815F1|Marie Fouqueau|Chécy|opmpmmm|fouqueau_m
 1123N1835F0|Félicie Rabourdin|Orléans|opmpp|rb_em_sib0
 1123D1804M1|Augustin Louis Boncors|Rostrenen|ommmppp|boncors_al
