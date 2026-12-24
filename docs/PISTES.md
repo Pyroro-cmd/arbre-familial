@@ -1010,9 +1010,7 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
 - **Lus** : mariages Certain-Gimay (Bléville, 6 février 1736), Certain-Vivier (Bléville, 27 juillet 1767), Poret-Leleu (Vattetot, 4 février 1725), Poret-Letellier (Vattetot,
   10 janvier 1752), Letellier-Friboulet (Criquebeuf, février **1731**, et non 1730) ; baptêmes de Jacques Poret (26 septembre 1725) et de Marie Anne Poret (16 janvier 1752).
 - **Doutes levés** : le mari de Catherine Leleu est Pierre Poret ; Marie « Legembre » est bien écrit ainsi ; la mère de Suzanne Friboulet est Geneviève Chicot.
-- **Reste** : baptême de François Certain (registres de Bléville de 1686, 1690, 1691, 1692, 1696, 1697 ; 1687 presque illisible), sa sépulture (après le milieu de 1752 ?), mariage de François
-  Certain et de Marie Morin, baptême de Jeanne Angélique Gimay (1705-1707, 1712-1714), mariage de Jean Vivier et de Marguerite Martin,
-  mariages de 1678 (Froberville) et de 1700 (Les Loges).
+- **Reste** : baptême de François Certain (v. 1703), mariage de Jean Vivier et de Marguerite Martin (avant 1726), mariages de 1678 (Froberville) et de 1700 (Les Loges).
 - **À rattacher** : François et Guillaume Certain, frères, à Bléville en 1689 ; Jean Certain, mort à Bléville le 20 janvier 1751 à 45 ans, avec deux fils, Jean et Jean-Baptiste
   (4 E 2740, vue 19) ; Charles Certain, témoin en 1736 ; André Certain, cousin germain, tuteur en 1767.
 - **Méthode AD76** : `/archive/resultats/etatcivil/n:113?RECH_S=<commune>&RECH_unitdate_debut=…&RECH_unitdate_fin=…&type=etatcivil` (20 résultats au plus), puis `/ark:/50278/<id>/manifest` ;
@@ -1027,13 +1025,25 @@ vue 11). Preuves : même façon de signer, Pierre Decultot témoin en 1708 et 17
 À lire : naissance de 1656 (`3 E 334`), parents de Geneviève Heuzé (mère Catherine …), baptême de Catherine Leleu (v. 1695 ; année 1695 presque entièrement perdue), sens du mot « perquilleux ».
 
 **Autres Certain de Bléville (4 E 2740, 1750-1754)** : Pierre Certain, mort subitement en mai 1754 à 70 ans (vue 62 ; gendre Philippe Quemin, neveu François Hérault) ; Jacques Certain, 4 ans, enterré le 7 mars 1754
-(vue 59 ; frères Jean et Pierre). Pierre, né vers 1684, pourrait être un frère ou un cousin de François (v. 1688). La sépulture de François n'a pas été vue de 1750 à 1754, mais la lecture était rapide.
+(vue 59 ; frères Jean et Pierre). Pierre est l'oncle de François (acte de 1751, vue 28).
 
 **Bléville, 1737-1749 lu page par page (24 décembre 2026, Nils)** : baptême de Jeanne Angélique Gimay (27 août 1715) et sa sépulture (fin avril 1767, 52 ans), deux Marie Jeanne Certain (1737 et 1738),
 baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 1738), mariage de Marie Vivier (14 avril 1744). Pas de sépulture de François Certain ; quelques pages tachées (1740, 1749).
 - **Méthode rapide** : les noms sont en marge ; n'afficher que les 950 premiers points de chaque page, huit demi-pages par capture.
 - **Autres Certain** : Pierre (v. 1684-1754), époux de Marie Madeleine Doucé, parrain de la première Marie Jeanne ; ses enfants Jean-Baptiste (novembre 1737), Pierre André (février 1740), une fille
   mariée à Philippe Quemin en novembre 1747 (4 E 2740, 1745-1749, vues 56-57), Marie Anne, morte en juillet 1741 à 20 ans. Jean, mort en juin 1738 à 58 ans (4 E 2739, vue 60), avec un fils Jean. Jean et Geneviève Mollet :
-  Marie Anne, baptisée le 24 janvier 1767 (vue 33). Pierre et Charles, parrains des filles de François, sont sans doute ses frères : à prouver par leurs mariages.
+  Marie Anne, baptisée le 24 janvier 1767 (vue 33). Pierre est son oncle (acte de 1751) ; Charles, parrain en 1738, reste à rattacher.
 - **Gimay** : Jacques Hérouard, beau-frère de Jeanne Angélique (témoin en 1736 et 1767) ; un Guillaume Hérouard naît en novembre 1741 de Jacques et de Marie Gimay (vue 17, à relire). Marie Fery, veuve Gimay, morte en juin 1741 (vue 9).
-- **À lire ensuite** : Bléville 1755-1766 (sépulture de François, mariage Le Bret-Certain), 1715-1734 (mariage de Jacques Gimay, frères et sœurs, mariages de Pierre et Charles Certain), 1690-1714 (baptême de François, mariage Certain-Morin).
+- **Suite** : voir le paragraphe suivant.
+
+**Bléville, 1701-1703, 1726-1734 et 1750-1764 (24 décembre 2026, Nils)** : trace `scripts/archives/2026-12-24-certain-1701-tabare-toustain.*`.
+- **Trouvé** : sépulture de François Certain (8 novembre 1751, 48 ans, donc né vers 1703 et non en 1688 ; son oncle Pierre est présent) ; mariage de ses parents (17 octobre 1701, vue 10), qui nomme
+  Guillaume, père du marié, et François, son oncle ; Jeanne Tabare, femme de Guillaume en 1689 ; Geneviève (ou Jeanne) Toustain, née le 12 janvier 1680, et ses parents Jean Toustain et Marie Engomare.
+- **Pas prouvé** : Jeanne Tabare, mère de François (marié en 1701, donc né avant le premier acte lu où elle paraît) ; François Certain enterré le 14 août 1726 (le père ou l'oncle) ; Jean Vivier et Geneviève Poisson, grands-parents de Marguerite Catherine.
+- **Certain à rattacher** : Jean (v. 1680-1738), veuf d'Étiennette Baril, remarié à Marie Heuzé le 19 mai 1733 (1730-1734, vue 43), père d'Étienne (mort à dix mois environ en juillet 1734, vue 60) ; Charles ; Robert, qui signe en 1701 et 1702 ;
+  Marie, morte à 22 ans en décembre 1729 devant Pierre Certain (1726-1729, vue 46) ; Marie, femme d'Étienne Hérault, d'Octeville, sans doute sœur de Pierre (neveu François Hérault en 1754 ; mariage de Pierre Hérault le 19 novembre 1764,
+  1760-1764, vue 90) ; Angélique, femme de Pierre Lizet, née à Graville, morte en septembre 1759 à 36 ans environ (1755-1759, vue 60). Jean et Marie Geneviève Mollet : Marie Geneviève (juillet 1758), Pierre Jean (3 décembre 1759), Marie Rose (15 septembre 1764).
+  Pierre Certain et Marie Anne Longuemare, mariés le 18 novembre 1762 : Marie Anne (12 novembre 1763).
+- **Tabare** : François Tabare, sans doute frère de Jeanne ; sa femme, 28 ans, et sa fille Marie Anne meurent à deux jours d'écart en octobre 1684, devant Guillaume Certain (1684, vue 9).
+- **À lire ensuite** : 1673-1678 (baptême de François, le père, et de ses frères), 1685-1692, 1696-1700 ; 1704-1714 (baptême de François, mort de Guillaume, mariage Gimay-Toustain) ; 1718-1725 (mariage Vivier-Martin, trop petit pour une lecture rapide) ;
+  Ingouville, paroisse Saint-Michel, pour les Morin ; Octeville pour les Doucé et les Hérault. 1680 (naissance de Jeanne Toustain) n'est pas en ligne.
