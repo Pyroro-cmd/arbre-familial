@@ -326,6 +326,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Appliquer un gros lot et ranger des images libres (24 décembre 2026)
 
 - Gros lot : pousser le JSON sur GitHub, le faire lire par la base avec `net.http_get` (adresse avec le numéro du commit), vérifier son `md5` dans `net._http_response`, puis l'appliquer en une requête.
+  Récits : donner aussi `id` (= `ord` + 1) dans l'insertion, car le compteur `notices_id_seq` est en retard sur la table (24 décembre 2026).
 - Images libres : fichiers dans `public/images/personnalites/`, adresse complète du site dans `images.path`. Wikimedia répond 429 si l'on va trop vite : un `User-Agent` clair et 12 secondes entre deux images.
 
 ## Personnalités liées (24 décembre 2026)
