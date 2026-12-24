@@ -34,7 +34,8 @@ Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à 
   ou en image (bouton à côté de la roue, dans « Réglages » sur téléphone, et sur chaque fiche).
 - **« i » doré** : un récit parle de cette personne ; un clic l'ouvre, un bouton ramène à elle.
 - **Étoile jaune** (cartes et fiches, pas la roue) : une personnalité connue est liée à cette personne, par la famille, un mariage ou
-  une rencontre ; « Voir toutes les personnalités » donne la liste.
+  une rencontre ; « Voir toutes les personnalités » donne la liste, avec une image quand elle existe (portrait,
+  buste, armoiries, œuvre) : la toucher l'agrandit.
 - **Souvenirs** : sur chaque fiche, écrire un souvenir, enregistrer sa voix ou importer un document (photo d'un papier, PDF,
   Word). Visible après validation sur `/photos/valider`.
 - **Widget du jour** (iPhone, iPad, dans l'app Claude) : une date de la famille et un fait insolite chaque jour. Il se crée avec

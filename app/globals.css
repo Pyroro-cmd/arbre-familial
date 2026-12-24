@@ -544,10 +544,14 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .r-images figure { margin: 0; flex: 1 1 100%; }
 .r-images img { display: block; width: 100%; max-height: 380px; object-fit: cover; border-radius: var(--rg); background: var(--soft); }
 .r-images figcaption { margin-top: 6px; font-size: 14px; font-weight: 600; }
+.r-images figcaption span { display: block; font-size: 13px; font-weight: 400; line-height: 1.35; }
 .r-images figcaption small { display: block; font-size: 11px; font-weight: 400; color: var(--mute); overflow-wrap: anywhere; }
 .r-images button { display: block; width: 100%; padding: 0; border: 0; border-radius: var(--rg); background: none; }
 .r-visages figure { flex: 0 0 auto; width: 190px; }
-.r-visages button { position: relative; width: 190px; height: 210px; overflow: hidden; border-radius: var(--rg); }
+.r-visages button, .r-visages .cadre { position: relative; display: block; width: 190px; height: 210px; overflow: hidden; border-radius: var(--rg); background: var(--soft); }
+.r-visages .cadre .entiere { object-fit: contain; }
+.r-quatre figure, .r-quatre button, .r-quatre .cadre { width: 150px; }
+.r-quatre button, .r-quatre .cadre { height: 170px; }
 .r-visages img { width: 100%; height: 100%; max-height: none; border-radius: 0; }
 
 /* « Ce jour-là » */
@@ -736,8 +740,8 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
   .recit { position: absolute; inset: 0; background: var(--bg); padding-top: 18px; }
   .r-nav { margin: 0 0 16px; }
   .r-nav button, .r-hasard { min-height: 44px; }
-  .r-visages figure, .r-visages button { width: 140px; }
-  .r-visages button { height: 160px; }
+  .r-visages figure, .r-visages button, .r-visages .cadre { width: 140px; }
+  .r-visages button, .r-visages .cadre { height: 160px; }
   .portraits, .has-fiche .portraits { inset: 0; padding: 14px 12px 60px; }
   .portraits ul { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 18px 10px; }
   .portraits strong { font-size: 14px; }
@@ -876,6 +880,24 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .perso-liste p { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 4px 0 0; font-size: 14px; }
 .perso-liste .linkbtn, .perso-liste a { font-size: 14px; }
 .perso-proches { margin-top: 6px; }
+.perso-liste > .avec-img { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 0 16px; }
+.perso-imgs { display: grid; gap: 8px; align-content: start; }
+.perso-imgs button { position: relative; width: 96px; height: 116px; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #E9EFF1; cursor: zoom-in; }
+.perso-imgs button + button { height: 72px; }
+.perso-imgs img { display: block; }
+.perso-imgs .entiere img { width: 100%; height: 100%; object-fit: contain; }
+.perso-liste > .grand { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.grand .perso-imgs button, .grand .perso-imgs button + button { width: 100%; height: auto; border-radius: var(--rg); cursor: zoom-out; }
+.grand .perso-imgs img { width: 100%; height: auto; max-height: 62vh; object-fit: contain; }
+@media (max-width: 760px) {
+  .perso-liste > .avec-img:not(.grand) { display: flow-root; }
+  .perso-liste > .avec-img:not(.grand, .deux) .perso-imgs { float: left; margin: 0 16px 10px 0; }
+  .avec-img .perso-proches { clear: left; }
+  .deux:not(.grand) .perso-imgs { display: flex; margin-bottom: 10px; }
+  .deux:not(.grand) .perso-imgs button + button { width: 150px; height: 116px; }
+}
+.perso-legende { margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--mute); }
+.perso-liste .perso-legende a { font-size: 11px; color: inherit; }
 .perso-proches li { padding: 2px 0; font-size: 14px; line-height: 1.4; }
 .perso-toutes { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; padding: 0 18px; border: 0; border-radius: var(--rond); background: #E9EFF1; font-size: 14px; font-weight: 600; }
 .perso-toutes:hover { background: #DCE5E9; }

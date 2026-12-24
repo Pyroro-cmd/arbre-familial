@@ -2,7 +2,7 @@
 import Icone from './Icone';
 import { useMemo, useState, useEffect, useRef, Fragment } from 'react';
 import { keyYear, century, MARQUANTS, imagesDuRecit, vuesDesLieux } from '@/lib/recits';
-import { cadrage } from '@/lib/photos';
+import { borner, cadrage } from '@/lib/photos';
 import Rond from './Rond';
 import CeJour from './CeJour';
 
@@ -52,17 +52,18 @@ function Images({ liste, P, onOpen }) {
   const l = liste.filter((x) => !ko.includes(x.im.src));
   if (!l.length) return null;
   const visage = l[0].im.k === 'photo' || l[0].im.k === 'portrait';
+  const img = (x) => {
+    const v = visage && x.im.v ? { ...x.im.v, r: Math.min(0.5, x.im.v.r * 1.35) } : null;
+    return <img src={x.im.src} alt={x.legende} className={x.im.entiere ? 'entiere' : undefined} onLoad={borner(v)} onError={() => setKo((k) => [...k, x.im.src])} style={v ? cadrage(v) : undefined} />;
+  };
   return (
-    <div className={'r-images' + (visage ? ' r-visages' : '')}>
+    <div className={'r-images' + (visage ? ' r-visages' : '') + (l.length > 3 ? ' r-quatre' : '')}>
       {l.map((x) => (
         <figure key={x.im.src}>
-          {x.id ? (
-            <button onClick={() => onOpen(x.id)} title={`Ouvrir la fiche de ${P[x.id].n}`}>
-              <img src={x.im.src} alt={x.legende} onError={() => setKo((k) => [...k, x.im.src])} style={visage && x.im.v ? cadrage({ ...x.im.v, r: Math.min(0.5, x.im.v.r * 1.35) }) : undefined} />
-            </button>
-          ) : <img src={x.im.src} alt={x.legende} onError={() => setKo((k) => [...k, x.im.src])} />}
+          {x.id ? <button onClick={() => onOpen(x.id)} title={`Ouvrir la fiche de ${P[x.id].n}`}>{img(x)}</button> : visage ? <span className="cadre">{img(x)}</span> : img(x)}
           <figcaption>
             {x.legende}
+            {x.note && <span>{x.note}</span>}
             {(x.im.s || x.im.l) && <small>{x.im.u ? <a href={x.im.u} target="_blank" rel="noreferrer">{x.im.s || 'Source'}</a> : x.im.s}{x.im.l ? ` (${x.im.l})` : ''}</small>}
           </figcaption>
         </figure>

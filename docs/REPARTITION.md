@@ -87,7 +87,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N6 | Lire les actes des générations 3 et 4 : 12 et 20 ancêtres sans « Archives et faits » | naissance, mariage, décès avec lien direct | fait (23 décembre) : 21 sur 21 ont leurs « Archives et faits », tous par des actes lus ; compléments en Belgique dans `docs/PISTES.md` |
 | N8 | Poser le widget du jour sur son téléphone : demander à son Claude de suivre `widget-du-jour/LISEZMOI.md` | widget posé, grand carré | fait (23 décembre) : widget créé, à poser sur le téléphone |
 | N9 | Appliquer le lot du Hainaut ; liens avec des personnalités connues (Rousseau et autres), portraits et histoires | lot en ligne, liens vérifiés ou écartés, récits et portraits ajoutés | fait (24 décembre) ; suites dans `docs/PISTES.md` |
-| N10 | Images des personnalités liées (liste `lib/personnalites.js`) et des personnes marquantes de l'arbre sans portrait | images libres trouvées, vérifiées, créditées ; ce qui est introuvable noté | en cours (Roman, 24 décembre) |
+| N10 | Images des personnalités liées (liste `lib/personnalites.js`) et des personnes marquantes de l'arbre sans portrait | images libres trouvées, vérifiées, créditées ; ce qui est introuvable noté | fait (24 décembre) ; ce qui manque est dans `docs/PISTES.md` |
 
 ## Demandes à l'autre
 

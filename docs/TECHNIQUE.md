@@ -333,3 +333,6 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 
 - `lib/personnalites.js` : une entrée par personnalité (nom, dates, qui, type de lien, sûreté, début du titre du récit, source) et `l`, la liste `[identifiant, lien vu depuis lui]`. Un identifiant absent est ignoré dans la liste.
 - `components/Personnalites.js` : `EtoilePerso` (cartes), `LignePerso` (carte du téléphone), `BlocPerso` (fiche), `ToutesPerso` (bouton de la liste) ; une seule fenêtre `<dialog>`.
+- Images : champ `img`, une liste `{ f, t, c, u, v }` = fichier dans `public/images/personnalites/`, légende, crédit (auteur et licence), page d'origine, cadrage `{ x, y, r }` (centre du visage en part de la largeur et de la hauteur, rayon en part de la largeur) ; sans `v`, l'image est montrée entière (armoiries, tombe, objet). La première sert de vignette ; toucher l'ouvre sur place. Les récits dont le titre commence par `n` les montrent aussi (`imagesDuRecit`, quatre images au plus).
+- `borner(v)` (`lib/photos.js`), à mettre dans `onLoad` : ramène un cadrage qui dépasserait du bord de l'image.
+- Wikimedia : essais serrés = attente de 10 minutes (`retry-after: 600`). Demander les largeurs standard (960), une image à la fois, 50 secondes après un refus.
