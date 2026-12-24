@@ -2,6 +2,8 @@
 // La recherche du bandeau : personnes, récits et textes des fiches, en trois groupes (moteur : lib/recherche.js).
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import Icone from './Icone';
+import Rond from './Rond';
+import { portraitDe } from '@/lib/photos';
 import { years } from '@/lib/model';
 import { chercher } from '@/lib/recherche';
 import { shortName } from '@/lib/names';
@@ -48,10 +50,10 @@ export default function Recherche({ model, phone, ouverte, setOuverte, champ, on
     <div className={'search' + (ouverte ? ' ouverte' : '')} role="combobox" aria-expanded={vue && plat.length > 0} aria-haspopup="listbox">
       <Icone n="loupe" />
       <input
-        ref={champ} type="search" value={q} placeholder={phone ? 'Nom, lieu, métier ou mot' : 'Chercher un nom, un lieu, un métier, un mot'}
+        ref={champ} type="search" value={q} placeholder={phone ? 'Un nom, un lieu, un mot' : 'Chercher un nom, un lieu, un métier, un mot'}
         aria-label={`Chercher parmi ${nPersonnes.toLocaleString('fr-FR')} personnes, les récits et les archives`}
         onChange={(e) => { setQ(e.target.value); setVue(true); setIci(0); setTout([]); }}
-        onFocus={(e) => { setVue(true); setIci(0); if (q) e.target.select(); }}
+        onFocus={(e) => { setVue(true); setIci(0); if (phone) setOuverte(true); if (q) e.target.select(); }}
         onBlur={() => setTimeout(() => { setVue(false); setOuverte(false); }, 150)}
         onKeyDown={(e) => {
           if (e.key === 'ArrowDown') { e.preventDefault(); setIci(Math.min(ici + 1, plat.length - 1)); }
@@ -73,7 +75,7 @@ export default function Recherche({ model, phone, ouverte, setOuverte, champ, on
                   return (
                     <li key={g.k + i} role="option" aria-selected={i === ici}>
                       <button className={i === ici ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choisir({ k: g.k, x })}>
-                        {g.k === 'recits' ? <span className="info-i" aria-hidden="true">i</span> : <i style={{ background: br ? br.c : '#C4CFD4' }} />}
+                        {g.k === 'recits' ? <span className="info-i" aria-hidden="true">i</span> : portraitDe(P[id]) ? <Rond p={P[id]} t={96} /> : <i style={{ background: br ? br.c : '#C4CFD4' }} />}
                         <span className="r-name">{g.k === 'recits' ? x.t : g.k === 'personnes' ? P[x].n : shortName(P, x.id)}</span>
                         {g.k === 'personnes'
                           ? <span className="r-sub">{[years(P[x], true), P[x].job].filter(Boolean).join(', ')}</span>

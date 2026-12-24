@@ -5,9 +5,11 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 
 ## Ce que contient le site
 Quatre onglets : **Arbre** (Roue, Branches, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
-Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à droite).
+Sur téléphone : les quatre pages en bas de l'écran, avec « Plus » ; la recherche toujours ouverte en haut ; les photos sur la roue dès l'ouverture.
+Toucher quelqu'un montre sa petite fiche, avec ses parents, son conjoint et ses enfants : un toucher sur l'un d'eux y mène. On pousse la petite
+fiche vers le haut pour tout lire, vers le bas pour la fermer ; on balaie un récit sur le côté pour lire le suivant.
 
-**Questions à poser en famille** (menu du téléphone, page Récits ou Portraits, ou directement `#v=questions`) : une trentaine de
+**Questions à poser en famille** (« Plus » sur téléphone, page Récits ou Portraits, ou directement `#v=questions`) : une trentaine de
 questions auxquelles aucune archive ne répond, avec ce que l'on sait déjà. « Raconter » ouvre le formulaire de souvenir de la
 personne (écrire, parler, photographier un papier) ; « Imprimer la feuille » donne une version papier avec des lignes pour écrire.
 

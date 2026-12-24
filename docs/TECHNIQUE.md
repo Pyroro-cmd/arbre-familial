@@ -268,8 +268,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   trop petite ; `recitSous` = le toucher). Liste : `model.noticesBy[id]`, le récit qui cite le moins de monde d'abord. Pour l'ajouter à quelqu'un : mettre son identifiant
   dans `ids` du récit. Champ `sujet` (liste d'identifiants) : pour ces personnes, ce récit passe devant tous les autres. `lireRecit` (`App.js`) ajoute une étape à l'historique : le retour ramène à la personne.
 - `lib/names.js` : `prenom` et `shortName` (prénom double, homonymes distingués, calculés une fois pour tout l'arbre).
-- Téléphone (760 px et moins) : `.barre-tel` (menu, titre, loupe) remplace les onglets, `.menu` les contient tous ; le mode de la carte
-  (`mapMode`) est dans `App.js` ; le panneau de la carte montre les trois choix et leur phrase, le reste est replié (`.map-panel.court`).
+- Téléphone (760 px et moins) : voir « Téléphone : onglets, petite fiche et photos » à la fin de ce fichier. Le mode de la carte (`mapMode`) est dans `App.js` ;
+  le panneau de la carte montre les trois choix et leur phrase, le reste est replié (`.map-panel.court`).
 - `lib/texteRoue.js` : taille du texte, coupe des noms, place d'un texte et d'une photo dans une case.
 - `components/Repere.js` : toute la roue en petit, avec le cadre de la vue (`vue(v)`) ; y toucher ou y glisser déplace la roue (`aLEndroit`).
   `components/Branches.js` : les mêmes ancêtres en
@@ -332,7 +332,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Personnalités liées (24 décembre 2026)
 
 - `lib/personnalites.js` : une entrée par personnalité (nom, dates, qui, type de lien, sûreté, début du titre du récit, source) et `l`, la liste `[identifiant, lien vu depuis lui]`. Un identifiant absent est ignoré dans la liste.
-- `components/Personnalites.js` : `EtoilePerso` (cartes), `LignePerso` (carte du téléphone), `BlocPerso` (fiche), `ToutesPerso` (bouton de la liste) ; une seule fenêtre `<dialog>`.
+- `components/Personnalites.js` : `EtoilePerso` (cartes ; `long` = bouton avec le nom, petite fiche du téléphone), `BlocPerso` (fiche), `ToutesPerso` (bouton de la liste) ; une seule fenêtre `<dialog>`.
 - Images : champ `img`, une liste `{ f, t, c, u, v }` = fichier dans `public/images/personnalites/`, légende, crédit (auteur et licence), page d'origine, cadrage `{ x, y, r }` (centre du visage en part de la largeur et de la hauteur, rayon en part de la largeur) ; sans `v`, l'image est montrée entière (armoiries, tombe, objet). La première sert de vignette ; toucher l'ouvre sur place. Les récits dont le titre commence par `n` les montrent aussi (`imagesDuRecit`, quatre images au plus).
 - `borner(v)` (`lib/photos.js`), à mettre dans `onLoad` : ramène un cadrage qui dépasserait du bord de l'image.
 - Wikimedia : essais serrés = attente de 10 minutes (`retry-after: 600`). Demander les largeurs standard (960), une image à la fois, 50 secondes après un refus.
@@ -404,9 +404,24 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Branches : `Branches.js` calcule ce qui tient dans une carte (nom entier d'abord, puis dates, puis « père de… »).
 - Carte : `padOf` et `cadre` partent de la place vraiment libre ; l'onglet « Carte » montre toujours toute la famille (`setMapReq({ t })`).
 
+## Téléphone : onglets, petite fiche et photos (24 décembre 2026, Roman)
+
+- `App.js` : `Onglets` (barre du bas), `Menu` (« Plus »), `.sous-tel` (façons de regarder l'arbre, une ligne qui défile). Toucher l'onglet déjà ouvert ramène à son début.
+- `components/PetiteFiche.js` : la personne touchée et ses proches **présents sur la roue** (`surRoue`), avec leur chemin exact ; sa hauteur est donnée à la roue (`hCarte`).
+  Aller d'un proche à l'autre est une étape du bouton « retour » ; la croix retire toutes les étapes.
+- `lib/glisser.js` : `useGlisser` (pousser et tirer un panneau) et `useBalayer` (récit suivant ; les 28 px du bord sont laissés au téléphone). `touch-action: pan-y`
+  est obligatoire sur ces panneaux : sinon Android prend le geste pour « retour ».
+- `lib/retour.js` : `useCouche(ouverte, fermer, true)` = une couche qui est une page (récit ouvert depuis la liste) : si l'on part ailleurs, « retour » y revient.
+- Petites photos : `app/api/visage` (avec `sharp`) coupe le visage et renvoie un carré de 96, 192 ou 384 px, gardé longtemps en mémoire. Images acceptées : notre
+  espace Supabase, `/images/` et Wikimedia Commons, rien d'autre. Adresse : `vignette(photo, t)` (`lib/photos.js`). Si elle échoue, `Rond` et la roue prennent l'image entière.
+- Roue : `S.medailles` (`Roue.js`) = les vraies photos dessinées dès l'ouverture, au moins 24 px de large, sans se chevaucher ni couvrir un nom lisible ; elles se touchent.
+  Un lien ouvert sur une personne attend que la roue connaisse sa taille (`quandPret`).
+- Vitesse : la roue n'est calculée qu'une fois la taille de l'écran connue (elle l'était deux fois) ; `/api/arbre` est demandé avant le code du site (`preload`, `app/page.js`).
+- `components/Astuce.js` : une phrase d'aide, aux trois premières visites, qui s'efface au premier toucher.
+
 ### Tests à refaire après un changement d'écran ou de navigation
 
 Dans `scripts/tests/` (Python, Playwright, moteurs WebKit = Safari et Chromium ; envois simulés, rien n'est écrit dans la base) :
-`parcours.py` (194 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
-`hasard.py` (touchers au hasard), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
+`parcours.py` (216 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
+`hasard.py` (touchers au hasard), `glisse.py` (pousser, tirer, balayer), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
 

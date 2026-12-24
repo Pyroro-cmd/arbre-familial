@@ -84,32 +84,18 @@ function Fenetre({ model, id, onOpen, onRecit, onClose }) {
 }
 
 // L'étoile posée sur une carte.
-export function EtoilePerso({ model, id, onOpen, onRecit }) {
+export function EtoilePerso({ model, id, onOpen, onRecit, long = false }) {
   const [vue, setVue] = useState(false);
   const l = persoBy[id];
   if (!l) return null;
   const t = `Personnalités liées : ${l.map((x) => x.p.nom).join(', ')}`;
   return (
     <>
-      <button className="info-i etoile-p" onClick={(e) => { e.stopPropagation(); setVue(true); }} title={t} aria-label={t}><Icone n="etoile" t={15} /></button>
+      {long
+        ? <button className="carte-recit" onClick={() => setVue(true)} aria-label={t}><span className="info-i etoile-p" aria-hidden="true"><Icone n="etoile" t={14} /></span><span>{l[0].p.nom}{l.length > 1 ? ` et ${l.length - 1} autre${l.length > 2 ? 's' : ''}` : ''}</span></button>
+        : <button className="info-i etoile-p" onClick={(e) => { e.stopPropagation(); setVue(true); }} title={t} aria-label={t}><Icone n="etoile" t={15} /></button>}
       {vue && <Fenetre model={model} id={id} onOpen={onOpen} onRecit={onRecit} onClose={() => setVue(false)} />}
     </>
-  );
-}
-
-// La même chose en toutes lettres : petite carte du téléphone.
-export function LignePerso({ model, id, onOpen, onRecit }) {
-  const [vue, setVue] = useState(false);
-  const l = persoBy[id];
-  if (!l) return null;
-  return (
-    <div className="ligne-perso">
-      <button onClick={() => setVue(true)}>
-        <span className="info-i etoile-p" aria-hidden="true"><Icone n="etoile" t={16} /></span>
-        <span><small>{l[0].lien}</small><strong>{l[0].p.nom}{l.length > 1 ? ` et ${l.length - 1} autre${l.length > 2 ? 's' : ''}` : ''}</strong></span>
-      </button>
-      {vue && <Fenetre model={model} id={id} onOpen={onOpen} onRecit={onRecit} onClose={() => setVue(false)} />}
-    </div>
   );
 }
 

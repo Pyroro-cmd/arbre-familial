@@ -6,6 +6,7 @@ import { borner, cadrage } from '@/lib/photos';
 import Rond from './Rond';
 import CeJour from './CeJour';
 import { useCouche } from '@/lib/retour';
+import { useBalayer } from '@/lib/glisser';
 
 // La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
 const fiabilite = (f) => (f >= 85 ? 'bien documenté' : f >= 65 ? 'en grande partie documenté' : f >= 45 ? 'en partie supposé' : 'surtout une hypothèse');
@@ -73,14 +74,17 @@ function Images({ liste, P, onOpen }) {
   );
 }
 
-export default function Recits({ model, openIndex, demande, retour, onOuvert, onOpen, onMap, onVoyage, onQuestions }) {
+export default function Recits({ model, openIndex, demande, debut, retour, onOuvert, onOpen, onMap, onVoyage, onQuestions }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
   const [cur, setCur] = useState(openIndex ?? null);
   const [deListe, setDeListe] = useState(false); // téléphone : ouvert depuis la liste, « retour » y ramène
   useEffect(() => { if (openIndex != null) { setCur(openIndex); setDeListe(false); } }, [openIndex, demande]);
+  // téléphone : l'onglet Récits touché encore une fois, ou un retour : la liste
+  const vuDebut = useRef(debut);
+  useEffect(() => { if (vuDebut.current !== debut) { vuDebut.current = debut; if (window.innerWidth <= 760) setCur(null); } }, [debut]);
   useEffect(() => { onOuvert(cur); }, [cur]); // eslint-disable-line
-  useCouche(deListe && cur != null, () => setCur(null));
+  useCouche(deListe && cur != null, () => setCur(null), true);
   const choisir = (i) => { if (cur == null) setDeListe(window.innerWidth <= 760); setCur(i); };
   const themes = useMemo(() => {
     const c = {};
@@ -123,7 +127,11 @@ export default function Recits({ model, openIndex, demande, retour, onOuvert, on
   // récit précédent et suivant : dans l'ordre de la liste affichée
   const pos = pool.indexOf(cur);
   const avant = pos > 0 ? pool[pos - 1] : null;
+  const sens = useRef(1); // vers quel côté le nouveau récit arrive
   const apres = pos >= 0 && pos < pool.length - 1 ? pool[pos + 1] : pos < 0 && pool.length ? pool[0] : null;
+
+  const vers = (i, s) => { if (i == null) return; sens.current = s; setCur(i); };
+  const page = useBalayer({ gauche: () => vers(apres, 1), droite: () => vers(avant, -1) }); // téléphone : balayer pour lire le suivant
 
   return (
     <div className="recits">
@@ -143,7 +151,7 @@ export default function Recits({ model, openIndex, demande, retour, onOuvert, on
               {themes.map(([t, k]) => <option key={t} value={t}>{t} ({k})</option>)}
             </select>
           </label>
-          <button className="r-hasard" onClick={() => choisir(auHasard(cur))}>Lire un récit au hasard</button>
+          <button className="r-hasard" onClick={() => choisir(auHasard(cur))}><span className="r-long">Lire un récit au hasard</span><span className="r-court">Au hasard</span></button>
           <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
         </header>
         {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
@@ -172,12 +180,12 @@ export default function Recits({ model, openIndex, demande, retour, onOuvert, on
         </div>
       )}
       {n && (
-        <article className="recit" key={cur}>
+        <article className={'recit' + (sens.current < 0 ? ' de-gauche' : '')} key={cur} ref={page}>
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit"><Icone n="fermer" /></button>
           {retour && <button className="r-retour" onClick={retour.aller}><Icone n="gauche" t={14} /> Revenir {retour.ou}</button>}
           <div className="r-nav">
-            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined} aria-label="Récit précédent"><Icone n="gauche" t={14} /> Précédent</button>
-            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined} aria-label="Récit suivant">Suivant <Icone n="droite" t={14} /></button>
+            <button disabled={avant == null} onClick={() => vers(avant, -1)} title={avant != null ? N[avant].t : undefined} aria-label="Récit précédent"><Icone n="gauche" t={14} /> Précédent</button>
+            <button disabled={apres == null} onClick={() => vers(apres, 1)} title={apres != null ? N[apres].t : undefined} aria-label="Récit suivant">Suivant <Icone n="droite" t={14} /></button>
           </div>
           <p className="r-meta">{n.p}, {n.th}</p>
           <h2>{n.t}</h2>
@@ -212,7 +220,7 @@ export default function Recits({ model, openIndex, demande, retour, onOuvert, on
             </>
           )}
           {n.s && <p className="src">Origine des données : {n.s}</p>}
-          {apres != null && <button className="r-apres" onClick={() => setCur(apres)}><small>Récit suivant</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
+          {apres != null && <button className="r-apres" onClick={() => vers(apres, 1)}><small>Récit suivant</small>{N[apres].t} <Icone n="droite" t={16} /></button>}
         </article>
       )}
     </div>

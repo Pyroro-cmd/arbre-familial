@@ -1,0 +1,22 @@
+{
+ "auteur": "Roman",
+ "date": "2026-12-24",
+ "quoi": "Portrait de Gérard Émile van Hille, tiré du film de 1982. Remplace l'image envoyée par erreur (casque et masque), refusée avec l'accord de Roman ; l'essai « Émile Rabourdin » (logo) est refusé aussi.",
+ "comment": "Image tirée de la vidéo du film partagée par la famille (lien privé : ne pas l'écrire ici, le dépôt est public). Personne reconnue par Roman le 20 décembre 2026.",
+ "table images (id 1286)": {
+  "person_id": "gerard",
+  "kind": "portrait",
+  "path": "propositions/gerard/portrait-film-1982.jpg",
+  "source": "Film « Profession : commandant de pétrolier géant », de Jean-François Vergnies, Antenne 2, 24 janvier 1982",
+  "conf": 90,
+  "visage": {
+   "x": 0.5,
+   "y": 0.45,
+   "r": 0.36
+  }
+ },
+ "table photo_proposals": {
+  "gerard": "refusée",
+  "rb_emile": "refusée"
+ }
+}

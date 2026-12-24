@@ -10,6 +10,11 @@ const D = {
   pause: <path d="M8.5 5.5v13M15.5 5.5v13" />,
   etoile: <path d="M12 3.6l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.8l5.9-.8z" fill="currentColor" />,
   reglages: <><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2.2" /><circle cx="9" cy="17" r="2.2" /></>,
+  arbre: <><circle cx="12" cy="12" r="8.7" /><circle cx="12" cy="12" r="3.1" /><path d="M12 3.3v5.6M12 15.1v5.6M3.3 12h5.6M15.1 12h5.6" /></>,
+  carte: <path d="M9 4.2L3.6 6.4v13.4L9 17.6l6 2.2 5.4-2.2V4.2L15 6.4 9 4.2zM9 4.2v13.4M15 6.4v13.4" />,
+  recits: <path d="M12 6.4C10 4.9 7 4.4 3.5 4.9v13.2c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V4.9C17 4.4 14 4.9 12 6.4zM12 6.4v13.2" />,
+  metiers: <><rect x="3.5" y="7.8" width="17" height="11.7" rx="2" /><path d="M9 7.8V5h6v2.8M3.5 13h17" /></>,
+  points: <g fill="currentColor" stroke="none"><circle cx="5.5" cy="12" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="18.5" cy="12" r="2" /></g>,
   loupe: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L21 21" /></>,
 };
 export default function Icone({ n, t = 18 }) {

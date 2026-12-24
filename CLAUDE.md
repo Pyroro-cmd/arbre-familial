@@ -105,7 +105,9 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Noms (Roman, 23 décembre 2026 ; complète le choix de Nils du 15 décembre) : prénom double en entier (« Marie Honorine »), pas de
   prénoms du milieu (« Monique Pennehouat »), sauf pour distinguer deux personnes du même nom nées à moins d'un siècle d'écart
   (« Joseph Désiré Certain », « Joseph Henri Certain »). Règle dans `lib/names.js`.
-- Pas de dessin ancien (Roman, 23 décembre 2026 : retiré, pas pertinent). Téléphone : une seule barre et un menu, panneaux repliés.
+- Pas de dessin ancien (Roman, 23 décembre 2026 : retiré, pas pertinent).
+- **Téléphone** (Roman, 24 décembre 2026 : « on faisait beaucoup d'actions » ; remplace la barre unique avec un menu) : les pages en bas de l'écran, un toucher chacune ; recherche toujours
+  ouverte en haut ; **photos visibles sans rien toucher**, sur la roue dès l'ouverture ; petite fiche avec les proches en photo ; gestes (pousser, tirer, balayer). Règles : `DESIGN.md`.
 - Roue : pas de conjoint dans les cases ; légende « Familles alliées » repliée au départ (choix de Nils, 15 décembre 2026).
 - Branches (Roman, 23 décembre 2026 ; remplace la vue d'ensemble de Nils du 15 décembre, jugée incompréhensible) : des cartes lisibles,
   même point de départ que la roue, bouton « … ancêtres » au bout de chaque ligne. Carte du monde cadrée sur l'Europe dans tous ses onglets ; Récits : un récit au hasard
@@ -196,7 +198,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   souvenirs sur `/photos/valider`. Impression d'une roue en A4 ou A3 ; souvenirs (texte, voix, document) sur chaque fiche.
 - Roue (23 décembre 2026, troisième version) : image fixe, zoom (molette, deux doigts, double toucher, + et −) et déplacement ; petite
   carte avec le cadre de la vue, « Vous êtes ici », « Voir toute la roue » ; toucher ou chercher quelqu'un l'amène à l'écran et trace son
-  fil ; « Les deux / Carole / Olivier » ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : carte courte au toucher, menu unique.
+  fil ; « Les deux / Carole / Olivier » ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : pages en bas, petite fiche au toucher, photos dès l'ouverture.
   Depuis le 24 décembre : barre de choix en haut, panneau à gauche avec le lien et le sens des couleurs, clavier, cases arrondies.
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
@@ -220,8 +222,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
-  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 63 personnes avec
-  portrait (23 décembre 2026) ; à trouver surtout dans la famille : parents, grands-parents et arrière-grands-parents (envoi sur `/photos`).
+  depuis le 18 décembre 2026 (781 sur 2 919 passées au 20 décembre, sans erreur ; environ 7 nuits restantes) ; 64 personnes avec
+  portrait (24 décembre 2026) ; à trouver surtout dans la famille : parents, grands-parents et arrière-grands-parents (envoi sur `/photos`).
 - Famille de Dixmude : Westhoek verbeeldt fouillé pour « van Hille », « van Woumen », « Cadock »,
   « Renynghe » et journaux historiques (18 décembre 2026, Chrome de Roman) ; reste à rattacher des maisons
   Cadock et van Renynghe. Détail et méthode dans `docs/PISTES.md`.
@@ -230,7 +232,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Bilan du 20 décembre 2026 (`docs/PLAN-ARCHIVES.md`, partie 7) : 2 657 ancêtres sans acte lu, 47 bouts de lignée
   proches (générations 4-7) ; ordre : prolonger ces lignées (Auffret-Cévaër fait le 20 décembre ; Vimont et génération 5 faits le 23), sourcer les générations 2-5,
   dates manquantes, fin de l'étape C, dispenses.
-- **Photos en attente (24 décembre 2026)** : 2, **pas validées exprès**, aucune ne montre la bonne personne. « Émile Rabourdin » est un essai (logo Git) ; « Gérard » est une mauvaise image du film (casque et masque). La bonne, `gerard-portrait-documentaire.jpg`, est chez Roman : attendre qu'il l'envoie.
+- Photos en attente : aucune. Les deux mauvaises sont refusées (accord de Roman, 24 décembre 2026) ; le portrait de Gérard tiré du film de 1982 est sur sa fiche.
 - Album de famille Certain (16 photos, téléphone de Nils) : à envoyer sur `/photos` ; légendes à
   vérifier (photo 2 très probablement mal légendée). Accord de Roman le 24 décembre 2026 ; les fichiers sont chez Nils, à lui de les envoyer.
 
@@ -244,7 +246,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   Jean-Baptiste Alexandre Saint-Requier ; Louis Certain, fermier à Étainhus, et sa veuve
   Suzanne-Angélique Acher (mémoire de 1789-1790) : parenté à chercher.
 - Gérard Émile van Hille (« Palo »), commandant du « Pierre Guillaumat » : film retrouvé à l'INA (Antenne 2, 24 janvier 1982) ; Le Marin confirme que son nom est dans ses
-  listes d'embarquement, dates à obtenir (abonnement Expert ou BnF) ; portrait tiré du film : mauvaise image envoyée, voir « Photos en attente ». Brouillons Gmail à envoyer par Roman.
+  listes d'embarquement, dates à obtenir (abonnement Expert ou BnF) ; son portrait, tiré du film, est sur sa fiche. Brouillons Gmail à envoyer par Roman.
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
@@ -266,6 +268,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **téléphone refait pour toucher moins** : les pages en bas de l'écran (Arbre, Carte, Métiers, Récits, Plus), la recherche toujours ouverte, les photos sur la roue dès l'ouverture (petites images coupées sur le visage, `app/api/visage`), une petite fiche avec les parents, le conjoint et les enfants en photo (un toucher y mène), pousser et tirer la fiche, balayer les récits. Lien ouvert sur une personne, retour vers un récit et second toucher parasite corrigés. Les deux mauvaises photos en attente refusées (accord de Roman) ; portrait de Gérard retrouvé dans le film de 1982, sur sa fiche. 216 contrôles sur 216 dans chaque moteur. Règles dans `DESIGN.md`, « sur téléphone ».
 - 2026-12-24, Nils : **tables alphabétiques du Havre trouvées** (Notre-Dame et Saint-François, 1578-1772, avec les parents) : aucun Certain de 1637 à 1667, la famille ne vient donc sans doute pas du Havre. Montivilliers, Saint-Sauveur 1646-1667 parcouru : ni Gimay, ni Brindel, ils y arrivent sans doute après 1667. Rien changé dans la base. Suite : les mêmes tables après 1668 (Gimay, Marie Morin), dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Gimay et Brindel dans la même paroisse** (Montivilliers, Saint-Sauveur) : Catherine Gimay y fait baptiser une fille en décembre 1669, Robert Brindel en novembre 1670. Liens de parenté pas prouvés, notés comme tels sur les fiches de Jacques Gimay père et de Jacqueline Brindel. Suite : même paroisse, 1647-1667. Trace : `scripts/archives/2026-12-24-gimay-brindel-montivilliers-1669-1670.*`.
 - 2026-12-24, Nils : **des Gimay à Montivilliers en 1672** : Catherine (femme de Jacques Laisné) et Marie, peut-être deux sœurs de Jacques Gimay père (noté sur sa fiche, lien pas prouvé). Bléville 1630-1640, Fontaine-la-Mallet 1638-1650 et Montivilliers 1668-1674 parcourus : ni Certain, ni mariage Gimay-Brindel. Tables alphabétiques trouvées pour Ingouville (1649-1700). Suite : Saint-Sauveur 1668-1670. Trace : `scripts/archives/2026-12-24-gimay-montivilliers-1672.*`.
@@ -275,4 +278,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Nils : mariage de François Certain et de Marie Lefebvre cherché à Bléville (1639-1652) et à Sanvic (1637-1639, 1643-1649) : pas trouvé. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **les Certain viennent de Sanvic** : François Certain y est témoin d'un mariage le 7 novembre 1644, avec Guillaume Léger, futur parrain de son fils. Le baptême de Guillaume reste introuvable à Bléville et à Sanvic. Madeleine Pillette est baptisée le 6 mars 1650 : ses parents, Jean Pillette et Marie Preudhomme, sont ajoutés (3 475 personnes). Question en attente pour Nils : enlever ou garder le lien entre François (marié en 1701) et Jeanne Tabare. Trace : `scripts/archives/2026-12-24-certain-sanvic-pillette.*`.
 - 2026-12-24, Nils : **branche Certain, les parents de Guillaume** : à Bléville, François Certain et Marie Lefebvre font baptiser François (1650), Marie (1653) et Jean (1655). François et Marie sont les frère et sœur connus de Guillaume ; son baptême à lui, vers 1645, reste à trouver, peut-être à Sanvic. Deux fiches ajoutées (3 473 personnes). Trace : `scripts/archives/2026-12-24-certain-lefebvre-1650-1655.*`.
-- 2026-12-24, Nils : **branche Certain, une génération de plus, très probable** : le mariage de Marie Certain à Ingouville (28 août 1681) la dit fille de feu François Certain, devant Guillaume et François : François serait donc le père de Guillaume (doute écrit sur la fiche). Les Gimay vivaient bien à Manéglise : trois baptêmes (1684, 1686, 1690). Quatre fiches ajoutées (3 471 personnes). Trace : `scripts/archives/2026-12-24-certain-1681-gimay-maneglise.*`.

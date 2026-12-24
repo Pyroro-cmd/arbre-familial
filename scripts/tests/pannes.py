@@ -20,6 +20,6 @@ async def main():
         c=await b.new_context(viewport={'width':390,'height':664},is_mobile=True,has_touch=True); pg=await c.new_page(); err=[]; pg.on('console',lambda m:err.append(m.text[:120]) if m.type=='error' else None)
         await pg.goto(L); await pg.wait_for_timeout(1500)
         for _ in range(6):
-            for k in ('Carte','Métiers'): await pg.locator('.burger').tap(); await pg.locator(f'.menu nav > button:text-is("{k}")').tap(); await pg.wait_for_timeout(120)
+            for k in ('Carte','Métiers'): await pg.locator(f'.onglets button:has-text("{k}")').tap(); await pg.wait_for_timeout(120)
         await pg.wait_for_timeout(1500); print('carte quittée vite',err); await b.close()
 asyncio.run(main())

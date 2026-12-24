@@ -9,3 +9,4 @@ simulés : rien n'est écrit dans la base.
 3. `mkdir -p /tmp/vues`, et pour `audit.py` : `npm i axe-core`, puis copier `node_modules/axe-core/axe.min.js` dans `/tmp/`.
 4. `python3 parcours.py webkit` (ou `chromium` ; un nom de parcours en plus pour n'en lancer qu'un), `python3 audit.py webkit se,iphone13`,
    `python3 hasard.py webkit 1 120` (graine, secondes), `python3 pannes.py`.
+5. `python3 glisse.py` : les gestes du doigt (pousser, tirer, balayer), dans Chrome seulement.

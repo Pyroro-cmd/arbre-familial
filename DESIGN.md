@@ -68,7 +68,15 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **Le panneau de gauche aide à comprendre** : où l'on est, le lien de parenté, le sens des couleurs.
 - **La roue occupe toute la page**, les panneaux sont posés dessus. Zoom, « Voir toute la roue » et impression en bas à droite.
 - Clavier : `+`, `-`, flèches, `0` pour toute la roue, `Échap` pour fermer une fiche.
-- Téléphone : une seule barre, les choix en bas, à portée de pouce, les couleurs dans les réglages.
+
+## Place des choses, sur téléphone (Roman, 24 décembre 2026 : « trop d'actions »)
+
+- **Une page = un toucher.** Les quatre pages et « Plus » sont en bas, à portée de pouce ; l'onglet ouvert a son icône sur fond jaune. Jamais de menu à ouvrir pour changer de page.
+- **La recherche est toujours ouverte**, en haut. Les façons de regarder l'arbre sont sur une ligne juste dessous.
+- **Les photos se voient sans rien toucher** : ronds sur la roue dès l'ouverture, dans la recherche, sur la petite fiche et ses proches.
+- **La petite fiche** monte du bas : photo, nom, lien, puis « Sa fiche » en bleu nuit, le récit et l'étoile, puis ses proches en ronds (bord bleu nuit : père ; terre cuite : mère).
+- **Les gestes en plus, jamais seuls** : pousser, tirer et balayer ont toujours un bouton qui fait la même chose.
+- Les panneaux arrivent en 0,2 à 0,3 seconde, sans rebond ; rien ne bouge si le téléphone demande moins d'animations.
 
 ## Pièces
 

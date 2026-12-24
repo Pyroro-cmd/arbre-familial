@@ -9,6 +9,7 @@ import { LigneRecit } from './InfoRecit';
 import { BlocPerso } from './Personnalites';
 import Souvenirs from './Souvenirs';
 import Modale from './Modale';
+import { useGlisser } from '@/lib/glisser';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
 // « Archives et faits » : une seule liste, du plus ancien au plus récent (demande de Nils, 23 décembre 2026). `d` est la date
@@ -117,7 +118,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null, raconte = null }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null, raconte = null, tel = false, onBas }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -148,7 +149,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
     return () => { vivant = false; };
   }, [id]);
   // ouverte depuis la recherche : on va droit au passage trouvé, montré en jaune un instant
-  const boite = useRef(null);
+  const boite = useGlisser({ versBas: onBas, actif: tel }); // téléphone : tirer le haut de la fiche vers le bas la referme
   useEffect(() => {
     if (!cible || cible.pos == null) return undefined;
     let el = null;
@@ -175,6 +176,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
 
   return (
     <aside className="fiche" ref={boite} aria-label={`Fiche de ${p.n}`}>
+      {tel && <button className="poignee" onClick={onBas} aria-label="Réduire la fiche"><i /></button>}
       <button className="close" onClick={onClose} aria-label="Fermer la fiche"><Icone n="fermer" /></button>
       <div className="fiche-head" style={br ? { '--b': br.c } : undefined}>
         {profil ? (

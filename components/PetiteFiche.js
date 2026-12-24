@@ -1,0 +1,69 @@
+'use client';
+// Téléphone : la personne touchée sur la roue, en bas de l'écran. Un toucher sur son père, sa mère ou son enfant y mène tout de suite ;
+// pousser vers le haut (ou toucher le haut) ouvre sa fiche entière, tirer vers le bas ferme.
+import { useEffect, useMemo, useState } from 'react';
+import Icone from './Icone';
+import Rond from './Rond';
+import { EtoilePerso } from './Personnalites';
+import { useGlisser } from '@/lib/glisser';
+import { relation, years } from '@/lib/model';
+import { parentsDe } from '@/lib/roue';
+import { shortName, prenom } from '@/lib/names';
+import { portraitDe } from '@/lib/photos';
+
+const Silhouette = () => <span className="rond pt-sil" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="7" /><ellipse cx="20" cy="38" rx="13" ry="12" /></svg></span>;
+
+export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche, onAncetres, onRecit, onPersonne, onHauteur }) {
+  const P = model.P, p = P[id];
+  const ref = useGlisser({ versHaut: onFiche, versBas: onFermer });
+  const [recit] = model.noticesBy[id] || [];
+  // ses proches qui sont sur la roue : parents, conjoint, enfants ; c = leur chemin, quand on le connaît
+  const proches = useMemo(() => {
+    const l = [], vus = new Set([id]), F = (x) => P[x].sx === 'F';
+    const mettre = (x, mot, c) => { if (x && P[x] && !vus.has(x) && surRoue(x)) { vus.add(x); l.push({ id: x, mot, c }); } };
+    parentsDe(P, id).forEach((x, i) => mettre(x, i ? 'sa mère' : 'son père', cle ? cle + 'pm'[i] : undefined));
+    (p.spl || []).forEach((x) => mettre(x.id, P[x.id] && F(x.id) ? 'sa femme' : 'son mari', cle && cle.length > 1 ? cle.slice(0, -1) + (cle.endsWith('p') ? 'm' : 'p') : undefined));
+    (p.ch || []).forEach((x) => mettre(x.id, P[x.id] && F(x.id) ? 'sa fille' : 'son fils', cle && cle.length > 1 ? cle.slice(0, -1) : undefined));
+    return l;
+  }, [P, id, cle, surRoue]); // eslint-disable-line
+  // la roue garde libre la place que prend cette fiche
+  useEffect(() => {
+    const ro = new ResizeObserver(() => ref.current && onHauteur(ref.current.offsetHeight));
+    ro.observe(ref.current);
+    return () => ro.disconnect();
+  }, []); // eslint-disable-line
+  const [sens, setSens] = useState(0);
+  useEffect(() => { setSens((n) => n + 1); }, [id]);
+  return (
+    <div className="carte" role="dialog" aria-label={p.n} ref={ref}>
+      <button className="poignee" onClick={onFiche} aria-label="Ouvrir sa fiche entière"><i /></button>
+      <button className="close" onClick={onFermer} aria-label="Fermer"><Icone n="fermer" /></button>
+      <div className="carte-vient" key={sens}>
+        <div className="carte-tete">
+          {portraitDe(p) ? <Rond p={p} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(id)}>Ajouter sa photo</a>}
+          <button onClick={onFiche}>
+            <h2>{shortName(P, id)}</h2>
+            <span>{relation(model, id).text}</span>
+            {years(p) && <span>{years(p, true)}</span>}
+          </button>
+        </div>
+        <div className="carte-actions">
+          <button className="plein" onClick={onFiche}>Sa fiche</button>
+          {recit != null && <button className="carte-recit" onClick={() => onRecit(recit, id)} aria-label={'Lire le récit : ' + model.raw.notices[recit].t}><i className="info-i" aria-hidden="true">i</i><span>{model.raw.notices[recit].t}</span></button>}
+          <EtoilePerso model={model} id={id} onOpen={(x) => onPersonne(x)} onRecit={onRecit} long />
+          {onAncetres && <button onClick={onAncetres}>Ses ancêtres</button>}
+        </div>
+        {proches.length > 0 && (
+          <div className="carte-proches" role="group" aria-label="Sa famille proche">
+            {proches.map((x) => (
+              <button key={x.id} onClick={() => onPersonne(x.id, x.c)} className={x.mot === 'son père' ? 'est-pere' : x.mot === 'sa mère' ? 'est-mere' : undefined}>
+                {portraitDe(P[x.id]) ? <Rond p={P[x.id]} /> : <Silhouette />}
+                <small>{x.mot}</small><strong>{prenom(P, x.id)}</strong>
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

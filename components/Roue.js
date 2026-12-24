@@ -10,7 +10,7 @@ import { wedgeColor, OR, NUIT } from '@/lib/colors';
 import { shortName, prenom } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
 import { TAU, GP, deQui } from '@/lib/roue';
-import { portraitDe } from '@/lib/photos';
+import { portraitDe, vignette } from '@/lib/photos';
 import { years, relation } from '@/lib/model';
 
 // Parenté : bleu nuit = père, terre cuite = mère, partout (bord des cases, traits, mots, fil).
@@ -180,11 +180,18 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       // pour imprimer, l'image doit pouvoir être relue ; l'adresse change pour ne pas reprendre la copie du navigateur
       if (finesse) im.crossOrigin = 'anonymous';
       im.onload = () => { st.current.dirty = true; };
-      im.onerror = () => { im.ko = true; };
+      im.onerror = () => { im.ko = true; st.current.dirty = true; };
       im.src = finesse ? url + (url.includes('?') ? '&' : '?') + 'impression' : url;
       imgs.current.set(url, im);
     }
     return im.complete && im.naturalWidth ? im : null;
+  };
+
+  // le portrait en petit (déjà cadré) ; à défaut, et pour imprimer, l'image entière et la place du visage
+  const visage = (photo) => {
+    if (!photo) return {};
+    if (!finesse) { const u = vignette(photo, 96), im = image(u); if (im) return { im }; if (!imgs.current.get(u).ko) return {}; }
+    return { im: image(photo.src), v: photo.v };
   };
 
   const selIt = useMemo(() => {
@@ -215,11 +222,10 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     ctx.arc(0, 0, rad, 0, TAU);
     ctx.fillStyle = 'rgba(255,255,255,0.62)';
     ctx.fill();
-    const im = photo && image(photo.src);
+    const { im, v } = visage(photo);
     ctx.save();
     ctx.clip();
     if (im) {
-      const v = photo.v;
       const k = v ? rad / (v.r * im.naturalWidth) : Math.max((2 * rad) / im.naturalWidth, (2 * rad) / im.naturalHeight);
       const iw = im.naturalWidth * k, ih = im.naturalHeight * k;
       ctx.drawImage(im, v ? -v.x * iw : -iw / 2, v ? -v.y * ih : -rad - (ih - 2 * rad) * 0.2, iw, ih);
@@ -464,6 +470,27 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       S.infos.push({ x: x + ox, y: y + oy, b, it });
     }
     ctx.globalAlpha = 1;
+    // Médaillons (Roman, 24 décembre 2026) : une vraie photo se voit dès l'ouverture, même quand la case est minuscule. Du plus proche au plus
+    // lointain ; jamais l'un sur l'autre, ni sur un nom que l'on peut lire. En zoomant, ils rejoignent peu à peu leur place dans la case.
+    S.medailles = [];
+    if (photos && !finesse) {
+      const rmin = W < 760 ? 12 : 13, noms = vus.filter((it) => it.ecrit && it.gr && taille(it, s) >= 7);
+      const libre_ = (x, y, r) => !S.medailles.some((m) => Math.hypot(m.x - x, m.y - y) < m.r + r - 3)
+        && !noms.some((n) => { const dx = x - n.ecrit.x, dy = y - n.ecrit.y, co = Math.cos(n.ecrit.rot), si = Math.sin(n.ecrit.rot); return Math.hypot(Math.max(0, Math.abs(dx * co + dy * si) - n.ecrit.w), Math.max(0, Math.abs(dy * co - dx * si) - n.ecrit.h)) < r - 2; })
+        && !S.infos.some((i) => Math.hypot(i.x - ox - x, i.y - oy - y) < i.b + r - 3);
+      for (const it of vus.filter((x) => x.photo && x.g).sort((a, b) => a.g - b.g)) {
+        const f = taille(it, s);
+        if (f >= 8.5 || (it.rond && it.rond.r >= rmin)) continue; // la photo de la case suffit
+        const co = Math.cos(it.mid), si = Math.sin(it.mid), rc = it.rm * s, pas = [0, 7, -7, 13, 19, 26];
+        const d = pas.find((q) => rc + q > geo.c0 * s + rmin && libre_(co * (rc + q), si * (rc + q), rmin));
+        if (d === undefined || !visage(it.photo).im) continue;
+        const x = co * (rc + d), y = si * (rc + d);
+        ctx.globalAlpha = garde(it) ? 1 : FADE + 0.1;
+        disque(ctx, x, y, rmin, it.photo, it.ink);
+        S.medailles.push({ x, y, r: rmin, it });
+      }
+      ctx.globalAlpha = 1;
+    }
     // le fil : du centre jusqu'à la personne choisie ou survolée, en traits épais
     const fil = sel || (hover && hover.it);
     if (fil && fil.g) {
@@ -610,7 +637,9 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       S.dpr = finesse || Math.min(2, window.devicePixelRatio || 1); // finesse : points par pixel, pour l'impression
       c.width = Math.round(r.width * S.dpr); c.height = Math.round(r.height * S.dpr);
       c.style.width = r.width + 'px'; c.style.height = r.height + 'px';
-      fn.current.mettre(S.chezSoi ? fn.current.depart() : S);
+      fn.current.mettre(S.chezSoi ? fn.current.depart() : S.anim ? S.anim.a : S);
+      S.pret = true;
+      if (S.attente) { const f = S.attente; S.attente = null; f(); }
     });
     ro.observe(el);
     return () => ro.disconnect();
@@ -620,13 +649,16 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   // le « i » sous le doigt ou sous la souris (un peu plus large que son dessin)
   const recitSous = (x, y, doigt) => {
     let best = null, bd = Infinity;
-    for (const i of st.current.infos || []) { const d = Math.hypot(i.x - x, i.y - y); if (d < i.b + (doigt ? 8 : 3) && d < bd) { bd = d; best = i.it; } }
+    for (const i of st.current.infos || []) { const d = Math.hypot(i.x - x, i.y - y); if (d < i.b + (doigt ? 5 : 3) && d < bd) { bd = d; best = i.it; } }
     return best;
   };
   const toucher = (x, y) => {
     const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
     let a = Math.atan2(dy, dx);
     if (a < Math.PI / 2) a += TAU;
+    // d'abord un visage : il dépasse de sa case
+    const md = (S.medailles || []).find((m) => Math.hypot(m.x - dx, m.y - dy) < m.r + 3);
+    if (md) return md.it;
     // une case très fine se touche à quelques pixels près
     const jeu = Math.min(3, 0.5 * S.s) / S.s / Math.max(1, r);
     let best = null, bd = Infinity;
@@ -634,6 +666,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     return best;
   };
 
+  // demandé avant que la roue connaisse sa taille (lien ouvert sur une personne) : fait dès qu'elle la connaît
+  const quandPret = (f) => { if (st.current.pret) f(); else st.current.attente = f; };
   useImperativeHandle(ref, () => ({
     zoom: (f) => aller(vers(st.current.w / 2 + (libre().left - libre().right) / 2, st.current.h / 2, f), 380),
     home: () => aller(depart()),
@@ -642,11 +676,11 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     focus: (id, key) => {
       const k = key != null && H.parCle.get(key), it = (k && k.id === id && k) || H.items.find((x) => x.id === id && x.kind !== 2) || H.items.find((x) => x.id === id);
       if (!it) return false;
-      montrer(it, { pres: 1.12 });
+      quandPret(() => fn.current.montrer(it, { pres: 1.12 }));
       st.current.pulse = { id, t: performance.now() + 700 };
       return true;
     },
-    cadrer: (id, key) => { const it = (key != null && H.parCle.get(key)) || H.items.find((x) => x.id === id && !x.kind) || H.items.find((x) => x.id === id); if (it) cadrer(it); return !!it; },
+    cadrer: (id, key) => { const it = (key != null && H.parCle.get(key)) || H.items.find((x) => x.id === id && !x.kind) || H.items.find((x) => x.id === id); if (it) quandPret(() => fn.current.cadrer(it)); return !!it; },
     // aller à un endroit de la petite carte : u, v = place en rayons de la roue
     aLEndroit: (u, v) => { const S = st.current, I = libre(), s = Math.max(S.s, 3); aller({ s, x: (I.left - I.right) / 2 - u * geo.R * s, y: (I.top - I.bottom) / 2 - v * geo.R * s }, 450); },
     // dessin fini, photos comprises, pour l'impression
@@ -661,7 +695,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
 
   // case touchée : si on ne peut pas encore lire son nom, on s'en approche
   const approcher = (it) => { if (it && it.gr && taille(it, st.current.s) < LISIBLE) montrer(it, { pres: 1.12 }); };
-  fn.current = { draw, recitSous, onRecit, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
+  fn.current = { montrer, cadrer, draw, recitSous, onRecit, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
   useEffect(() => {
     const c = canvasRef.current, F = () => fn.current, S = st.current;
     const doigts = new Map();
@@ -740,7 +774,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       f();
     };
     c.addEventListener('keydown', touche);
-    // sans cela, le téléphone envoie un second toucher à ce qui vient d'apparaître sous le doigt (la fiche)
+    // sans cela, le téléphone envoie un second toucher à ce qui vient d'apparaître sous le doigt (la fiche, une photo du récit) ;
+    // jamais retiré : un récit ouvert enlève la roue avant même que le doigt soit levé
     const fin = (e) => { if (e.cancelable) e.preventDefault(); };
     c.addEventListener('touchend', fin, { passive: false });
     c.addEventListener('pointerdown', down);
@@ -750,7 +785,6 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     c.addEventListener('pointerleave', leave);
     c.addEventListener('wheel', wheel, { passive: false });
     return () => {
-      c.removeEventListener('touchend', fin);
       c.removeEventListener('pointerdown', down);
       c.removeEventListener('pointermove', move);
       c.removeEventListener('pointerup', up);

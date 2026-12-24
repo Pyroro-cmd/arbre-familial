@@ -56,6 +56,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D22 | Recherche dans tout le site : personnes, récits, archives et faits, notes (un mot comme « incendie » ou « notaire » doit donner des réponses) | « incendie » : 0 réponse avant, 5 maintenant ; « notaire » : 3 avant, 16 maintenant | fait (24 décembre) |
 | D23 | Page « Questions à poser en famille » : ce qui manque sur les proches, à lire sur le téléphone ou à imprimer pour Noël | 32 questions, version papier avec des lignes pour écrire | fait (24 décembre) ; sert aussi à N2 |
 | D24 | Revue complète du site : bouton retour, tablette, petit téléphone, téléphone couché, fenêtres, pannes | `lib/retour.js`, `Modale.js`, tests dans `scripts/tests/` | fait (Roman, 24 décembre) |
+| D25 | Téléphone plus direct : pages en bas, petite fiche avec les proches, photos dès l'ouverture, gestes | un toucher au lieu de deux ou trois ; 216 contrôles dans chaque moteur | fait (Roman, 24 décembre) ; à relire sur le site |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;
