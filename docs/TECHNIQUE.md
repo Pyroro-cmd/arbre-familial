@@ -140,7 +140,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   Josse Benjamin Lepoutre (12 étapes, points au cœur de chaque théâtre d'opérations).
 - Carte, modes Lieux, Trajets (`migrations`) et Origines, décrits dans `CARTES` (`MapView.js`). Depuis le 24 décembre 2026, plus de mode Berceaux : la liste est
   dans le panneau de Lieux, les grands voyages dans celui de Trajets. Trajets : une flèche par couple de lieux et par branche, épaisseur = nombre de personnes ; couche
-  `moves-doigt` transparente et large pour toucher un trait. Un berceau
+  `moves-doigt` transparente et large pour toucher un trait. Texte d'une flèche touchée : `lib/trajets.js` (titre « Une famille / Une vie / Plusieurs trajets, de … à … »,
+  distance, puis une phrase qui dit toujours qui est né où ; `gen` = d'un parent à son enfant, `vie` = deux étapes d'une vie). Un berceau
   est le lieu où une branche (tout un grand-parent) compte le plus de naissances, pas le plus
   ancien lieu du nom : pour la branche Certain c'est Conflans-Sainte-Honorine (93 naissances),
   Le Havre (5) n'a donc pas de cercle en mode Berceaux mais un point en mode Lieux.

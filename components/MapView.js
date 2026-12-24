@@ -4,6 +4,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD, deep } from '@/lib/colors';
 import { contextAt, epoque, capital } from '@/lib/model';
 import { shortName } from '@/lib/names';
+import { direTrajet, distance } from '@/lib/trajets';
 import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
@@ -179,7 +180,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
         map.on('click', 'moves-doigt', (ev) => {
           if (map.queryRenderedFeatures(ev.point, { layers: ['places', 'stops'] }).length) return; // un lieu passe avant un trait
           const p = ev.features[0].properties;
-          setPopup({ name: `De ${p.f} à ${p.to}`, gens: JSON.parse(p.gens), x: ev.point.x, y: ev.point.y });
+          setPopup({ f: p.f, to: p.to, gens: JSON.parse(p.gens), x: ev.point.x, y: ev.point.y });
         });
         map.on('click', 'orig', (ev) => { const f = ev.features && ev.features[0]; if (f) setRegion(f.properties.k); });
         ['places', 'stops', 'moves-doigt', 'orig'].forEach((l) => {
@@ -223,7 +224,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     if (mode === 'migrations' && !activeVoyage && !focusPerson) for (const m of geo.moves) {
       const br = model.branchOf[m.id];
       if (m.y > year || m.f === m.to || !geo.places[m.f] || !geo.places[m.to] || (BRANCH_ORDER.includes(br) && !branches.has(br))) continue;
-      (groupes[[m.f, m.to, br].join('|')] ||= { f: m.f, to: m.to, br, gens: [] }).gens.push([m.id, m.y]);
+      (groupes[[m.f, m.to, br].join('|')] ||= { f: m.f, to: m.to, br, gens: [] }).gens.push({ id: m.id, y: m.y, y0: m.y0, k: m.k, par: m.par });
     }
     const point = (n) => [geo.places[n][1], geo.places[n][0]];
     const mv = Object.values(groupes).map((g) => ({ type: 'Feature', geometry: { type: 'LineString', coordinates: [point(g.f), point(g.to)] },
@@ -334,6 +335,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   const yr = Math.round(year);
   const ctx = contextAt(model.raw.frise, yr);
   const toggleBranch = (k) => setBranches((s) => { const n = new Set(s); n.has(k) ? n.delete(k) : n.add(k); return n.size ? n : new Set(BRANCH_ORDER); });
+  const trajet = popup && popup.gens && direTrajet(model.P, popup.f, popup.to, popup.gens);
   const atPlace = popup && popup.name && !popup.text && !popup.gens ? evs.filter((e) => e.pl === popup.name && e.y <= year && (!focusPerson || e.ids.includes(focusPerson))).sort((a, b) => a.y - b.y) : [];
 
   return (
@@ -439,11 +441,12 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
       {popup && (
         <div className="map-pop" style={{ left: Math.min(popup.x + 12, (el.current?.clientWidth || 800) - 320), top: Math.max(8, popup.y - 10) }}>
           <button className="close" onClick={() => setPopup(null)} aria-label="Fermer"><Icone n="fermer" /></button>
-          <strong>{popup.name}</strong>
+          <strong>{trajet ? trajet.titre : popup.name}</strong>
           {popup.text && <p>{popup.text}</p>}
-          {popup.gens && (
-            <ul>{popup.gens.map(([id, y], i) => model.P[id] && <li key={i}><span className="y">{y}</span> <button className="linkbtn" onClick={() => onOpen(id)}>{model.P[id].n}</button></li>)}</ul>
-          )}
+          {trajet && (<>
+            <small>Environ {distance(geo.places[popup.f], geo.places[popup.to])} km à vol d'oiseau</small>
+            <ul>{trajet.lignes.map((l, i) => <li key={i}>{l.map((m, j) => (m.id ? <button key={j} className="linkbtn" onClick={() => onOpen(m.id)}>{m.n}</button> : m))}</li>)}</ul>
+          </>)}
           {atPlace.length > 0 && (
             <ul>
               {atPlace.slice(0, 40).map((e, i) => (

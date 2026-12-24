@@ -485,7 +485,7 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .time-top strong { color: var(--ink); font-size: 15px; }
 .time-main input { width: 100%; accent-color: var(--eau); }
 .map-pop { position: absolute; z-index: 8; width: 310px; max-height: 360px; overflow: auto; background: #fff; border-radius: var(--rg); box-shadow: var(--pose); padding: 16px 18px; font-size: 14px; }
-.map-pop strong { font: 700 20px var(--display); }
+.map-pop strong { display: block; padding-right: 36px; font: 700 20px/1.25 var(--display); }
 .map-pop ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
 .map-pop .y { font-weight: 700; margin-right: 4px; }
 .map-pop small { display: block; color: var(--mute); }
