@@ -947,3 +947,26 @@ aquarelle donnée aux hospices ; Henri Rabourdin, médaille de vermeil à Angers
 - M. Lepeuve, boucher à Conflans, se marie à Paris en octobre 1879 (La Patrie) ; M. Cochon, fruitier rue d'Antin, épouse Mlle Paulmier, de Conflans, en avril 1854
   (Journal des débats) : proches possibles des Jollivet, eux aussi fruitiers à Paris.
 - Grange de Victor Jollivet à Conflans (Le Journal, 13 août 1904) ; Désiré Certain, 66 ans, né à Cormeilles-en-Parisis, vagabond à Caen en février 1895 : aucun lien connu.
+
+## Branche Certain : ce que le web a donné et ce qui reste à lire (24 décembre 2026, Nils)
+
+Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de cette partie n'a été lu sur un acte.
+- **Ajouté à l'arbre, à contrôler** : ascendance de Geneviève Letellier (épouse de Jacques Poret) d'après deux relevés du forum GGHSM :
+  [Friboulet x Chicot](https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges) et
+  [Chicot x Geffray](https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville). Actes à lire : mariages du 10 janvier 1678 (Froberville),
+  18 janvier 1700 (Les Loges), 3 février 1730 (Criquebeuf-en-Caux), 10 janvier 1752 (Vattetot-sur-Mer).
+- **Doute Friboulet** : l'arbre Geneanet « papoo » donne une Suzanne Friboulet née en 1707, fille de Jean Friboulet (v. 1661-1741) et de Marie Vautier.
+  Le mariage de 1730 doit nommer la mère.
+- **Doute Letellier** : Marie « Legembre » dans l'arbre, « Legendre » dans le relevé. Autre point : Marie Anne Geneviève serait née en 1731, et son frère Pierre
+  le 14 novembre 1731 ; elle est donc née au début de 1731, ou bien l'un des deux est mal daté.
+- **Doute Poret** : le mari de Catherine Leleu serait Pierre et non Jacques. Mariage du 4 février 1725 cité dans la
+  [liste d'actes de Vattetot](https://gghsm.forumpro.fr/t761-vattetot-sur-mer). Si c'est bien lui, la lignée monte de trois générations :
+  Pierre Poret (1690-1750) < [Pierre Poret (1656-1708) et Geneviève Heuzé, mariés le 6 mai 1679](https://gw.geneanet.org/lfcmu?lang=fr&n=poret&p=pierre)
+  < Jean Poret (v. 1603-1698) et Jeanne Violette < Richard Poret. Non ajouté : lire d'abord le mariage de 1752, qui doit nommer le père de Jacques.
+- **Saint-Requier** : une fille de Romain Jean Saint-Requier et de Marie Marguerite Catherine Rousselet, née le 23 octobre 1698, mariée le 26 octobre 1717, morte
+  le 20 juillet 1786 (prénom à trouver) ; Pierre Saint-Requier (23 mars 1732 - 12 janvier 1791), marié le 10 novembre 1761 à Marie Thérèse Carel, serait frère de Louis Nicolas.
+- **Veuve Certain** : la Convention rejette le 19 floréal an II (8 mai 1794) la
+  [pétition d'une « veuve Certain »](https://archives-parlementaires.persee.fr/prt/edd17879-bca6-4f1c-b377-080bef588361) (Archives parlementaires, t. XC, p. 155).
+  Page non lue (site fermé à la lecture automatique) : on ne sait pas si c'est la veuve d'Étainhus.
+- **Rien trouvé en ligne** sur les parents de François Certain (v. 1688 - v. 1751) et de Jeanne Angélique Gimay. À lire aux Archives de la Seine-Maritime :
+  leur mariage à Bléville en 1736, puis le mariage Certain-Vivier de 1767. Un Charles Gimay est mort à Octeville en 1692 ([liste](https://gghsm.forumpro.fr/t36-octeville)) : paroisse voisine à essayer.

@@ -1,0 +1,1398 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Branche Certain : ascendance Letellier, Friboulet, Chicot et Geffray, relevés en ligne à contrôler sur les actes",
+ "fiches_creees": {
+  "co_len": {
+   "n": "Nicolas Robert Letellier",
+   "b": "1737",
+   "d": "",
+   "note": "",
+   "sp": "Marguerite Simenel (6 octobre 1760, Criquebeuf-en-Caux)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Robert Letellier",
+     "id": "fv_letellier0_1"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Letellier",
+     "id": "fv_letellier0"
+    },
+    {
+     "n": "Pierre Letellier",
+     "id": "co_lep"
+    },
+    {
+     "n": "Étienne Letellier",
+     "id": "co_lee"
+    },
+    {
+     "n": "Jean Baptiste Letellier",
+     "id": "co_lej"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1760",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_lej": {
+   "n": "Jean Baptiste Letellier",
+   "b": "14 août 1742, Criquebeuf-en-Caux",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Robert Letellier",
+     "id": "fv_letellier0_1"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Letellier",
+     "id": "fv_letellier0"
+    },
+    {
+     "n": "Pierre Letellier",
+     "id": "co_lep"
+    },
+    {
+     "n": "Étienne Letellier",
+     "id": "co_lee"
+    },
+    {
+     "n": "Nicolas Robert Letellier",
+     "id": "co_len"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1742",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frn1": {
+   "n": "Nicolas Friboulet",
+   "b": "13 février 1711, Vattetot-sur-Mer",
+   "d": "19 avril 1761, Criquebeuf-en-Caux",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1711",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_geffrayn": {
+   "n": "Nicolas Geffray",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacqueline Houel",
+     "id": "co_houel"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Geffray",
+     "id": "co_geffrayj"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1678-01-10",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Chicot x Geffray », relevé d'actes",
+     "t": "Nommé dans le relevé du mariage de Nicolas Chicot et de Jeanne Geffray, à Froberville, le 10 janvier 1678, comme parent d'un des époux. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville",
+     "conf": 60
+    }
+   ]
+  },
+  "co_chicotg": {
+   "n": "Geneviève Chicot",
+   "b": "19 décembre 1678, Froberville",
+   "d": "2 décembre 1746, Vattetot-sur-Mer",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    }
+   ],
+   "par": [
+    {
+     "n": "Nicolas Chicot",
+     "id": "co_chicotn"
+    },
+    {
+     "n": "Jeanne Geffray",
+     "id": "co_geffrayj"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1700-01-18",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Mariage de Jean Friboulet, berger, et de Geneviève Chicot aux Loges, le 18 janvier 1700. Dix enfants sont connus. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_houel": {
+   "n": "Jacqueline Houel",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Nicolas Geffray",
+     "id": "co_geffrayn"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Geffray",
+     "id": "co_geffrayj"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1678-01-10",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Chicot x Geffray », relevé d'actes",
+     "t": "Nommé dans le relevé du mariage de Nicolas Chicot et de Jeanne Geffray, à Froberville, le 10 janvier 1678, comme parent d'un des époux. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville",
+     "conf": 60
+    }
+   ]
+  },
+  "co_fribj": {
+   "n": "Jean Friboulet",
+   "b": "v. 1667, Les Loges",
+   "d": "31 mars 1741, Les Loges",
+   "note": "Berger ; il ne sait pas écrire.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "sib": [],
+   "unc": "Année et lieu à vérifier : un autre arbre en ligne le dit né vers 1661 et mort à Vattetot-sur-Mer, et lui donne une première épouse, Marie Vautier.",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Berger",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1700-01-18",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Mariage de Jean Friboulet, berger, et de Geneviève Chicot aux Loges, le 18 janvier 1700. Dix enfants sont connus. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frp1": {
+   "n": "Pierre Friboulet",
+   "b": "22 février 1709, Bénouville",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1709",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_geffrayj": {
+   "n": "Jeanne Geffray",
+   "b": "7 janvier 1652, Vattetot-sur-Mer",
+   "d": "5 juillet 1720, Criquebeuf-en-Caux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Nicolas Chicot",
+     "id": "co_chicotn"
+    }
+   ],
+   "par": [
+    {
+     "n": "Nicolas Geffray",
+     "id": "co_geffrayn"
+    },
+    {
+     "n": "Jacqueline Houel",
+     "id": "co_houel"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1678-01-10",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Chicot x Geffray », relevé d'actes",
+     "t": "Mariage de Nicolas Chicot et de Jeanne Geffray à Froberville, le 10 janvier 1678. Il est fils de Nicolas Chicot ; elle est fille de Nicolas Geffray et de Jacqueline Houel. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville",
+     "conf": 65
+    }
+   ]
+  },
+  "co_lee": {
+   "n": "Étienne Letellier",
+   "b": "20 octobre 1733, Criquebeuf-en-Caux",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Robert Letellier",
+     "id": "fv_letellier0_1"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Letellier",
+     "id": "fv_letellier0"
+    },
+    {
+     "n": "Pierre Letellier",
+     "id": "co_lep"
+    },
+    {
+     "n": "Nicolas Robert Letellier",
+     "id": "co_len"
+    },
+    {
+     "n": "Jean Baptiste Letellier",
+     "id": "co_lej"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1733",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_lep": {
+   "n": "Pierre Letellier",
+   "b": "14 novembre 1731, Criquebeuf-en-Caux",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Robert Letellier",
+     "id": "fv_letellier0_1"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Letellier",
+     "id": "fv_letellier0"
+    },
+    {
+     "n": "Étienne Letellier",
+     "id": "co_lee"
+    },
+    {
+     "n": "Nicolas Robert Letellier",
+     "id": "co_len"
+    },
+    {
+     "n": "Jean Baptiste Letellier",
+     "id": "co_lej"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1731",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frj": {
+   "n": "Jean Friboulet",
+   "b": "23 mars 1704, Bénouville",
+   "d": "18 avril 1763, Les Loges",
+   "note": "",
+   "sp": "Marguerite Barray (27 novembre 1724, Vattetot-sur-Mer)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1704",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_chicotp": {
+   "n": "Nicolas Chicot",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [],
+   "ch": [
+    {
+     "n": "Nicolas Chicot",
+     "id": "co_chicotn"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1678-01-10",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Chicot x Geffray », relevé d'actes",
+     "t": "Nommé dans le relevé du mariage de Nicolas Chicot et de Jeanne Geffray, à Froberville, le 10 janvier 1678, comme parent d'un des époux. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville",
+     "conf": 60
+    }
+   ]
+  },
+  "co_frma": {
+   "n": "Marie Anne Friboulet",
+   "b": "17 avril 1721, Vattetot-sur-Mer",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1721",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_chicotn": {
+   "n": "Nicolas Chicot",
+   "b": "v. 1628, Froberville",
+   "d": "av. 1702",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Geffray",
+     "id": "co_geffrayj"
+    }
+   ],
+   "par": [
+    {
+     "n": "Nicolas Chicot",
+     "id": "co_chicotp"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "sib": [],
+   "unc": "Âge à vérifier : il se serait marié à 50 ans environ, en 1678.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1678-01-10",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Chicot x Geffray », relevé d'actes",
+     "t": "Mariage de Nicolas Chicot et de Jeanne Geffray à Froberville, le 10 janvier 1678. Il est fils de Nicolas Chicot ; elle est fille de Nicolas Geffray et de Jacqueline Houel. Relevé en ligne ; acte à lire.",
+     "u": "https://gghsm.forumpro.fr/t104-chicot-x-geffray-m1678-froberville",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frgu": {
+   "n": "Guillaume Friboulet",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "Marie Buzot (22 janvier 1724, Criquebeuf-en-Caux)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1724",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frg": {
+   "n": "Geneviève Friboulet",
+   "b": "13 décembre 1700, Bénouville",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1700",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frp2": {
+   "n": "Pierre Friboulet",
+   "b": "17 mars 1718, Vattetot-sur-Mer",
+   "d": "23 juillet 1777, Criquebeuf-en-Caux",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1718",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frja": {
+   "n": "Jacques Friboulet",
+   "b": "8 mars 1714, Vattetot-sur-Mer",
+   "d": "31 mars 1781, Vattetot-sur-Mer",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn2"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1714",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  },
+  "co_frn2": {
+   "n": "Nicolas Friboulet",
+   "b": "15 juin 1716, Vattetot-sur-Mer",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Friboulet",
+     "id": "co_fribj"
+    },
+    {
+     "n": "Geneviève Chicot",
+     "id": "co_chicotg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Geneviève Friboulet",
+     "id": "co_frg"
+    },
+    {
+     "n": "Jean Friboulet",
+     "id": "co_frj"
+    },
+    {
+     "n": "Guillaume Friboulet",
+     "id": "co_frgu"
+    },
+    {
+     "n": "Suzanne Friboulet",
+     "id": "fv_friboulet0"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp1"
+    },
+    {
+     "n": "Nicolas Friboulet",
+     "id": "co_frn1"
+    },
+    {
+     "n": "Jacques Friboulet",
+     "id": "co_frja"
+    },
+    {
+     "n": "Pierre Friboulet",
+     "id": "co_frp2"
+    },
+    {
+     "n": "Marie Anne Friboulet",
+     "id": "co_frma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1716",
+     "k": "fait",
+     "s": "GGHSM (Groupement généalogique du Havre et de Seine-Maritime), forum, « Friboulet x Chicot », relevé d'actes",
+     "t": "Cité dans un relevé d'actes en ligne sur la famille Friboulet (naissance, mariage ou décès repris sur cette fiche). Actes à lire.",
+     "u": "https://gghsm.forumpro.fr/t598-friboulet-x-chicot-m1700-les-loges",
+     "conf": 65
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_leleu0_2": {
+   "arc": null
+  },
+  "fv_legembre0": {
+   "unc": ""
+  },
+  "fv_cretaigne0": {
+   "b": "",
+   "d": "",
+   "arc": null
+  },
+  "fv_poret0": {
+   "unc": "",
+   "arc": null
+  },
+  "fv_hervieu1706": {
+   "arc": null
+  },
+  "fv_letellier0_1": {
+   "b": "",
+   "ch": [
+    {
+     "id": "fv_letellier0",
+     "n": "Geneviève Letellier"
+    }
+   ],
+   "arc": null
+  },
+  "fv_poret1725": {
+   "arc": null
+  },
+  "fv_friboulet0": {
+   "b": "",
+   "d": "",
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_letellier0",
+     "n": "Geneviève Letellier"
+    }
+   ],
+   "sib": [],
+   "arc": null
+  },
+  "fv_letellier0": {
+   "b": "",
+   "d": "",
+   "note": "",
+   "sib": [],
+   "arc": null
+  }
+ }
+}
