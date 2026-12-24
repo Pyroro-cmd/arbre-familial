@@ -1,0 +1,2 @@
+# Journal : en cas de modification en même temps, Git garde les lignes des deux (24 décembre 2026)
+docs/JOURNAL.md merge=union
