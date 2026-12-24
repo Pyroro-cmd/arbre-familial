@@ -32,7 +32,7 @@ async def roue_centre(s,dx,dy):
 @parcours(True)
 async def tel_personne(s):
     await s.go('/')
-    x,y=await roue_centre(s,-55,45); await s.pg.touchscreen.tap(x,y); await s.w(1300)
+    x,y=await roue_centre(s,-32,36); await s.pg.touchscreen.tap(x,y); await s.w(1300)
     s.ok('toucher une case ouvre la petite carte',await s.vis('.carte'),await s.tx('.carte h2'))
     await s.t('.carte-actions .plein'); s.ok('« Voir sa fiche » ouvre la fiche',await s.vis('.fiche'))
     await s.back(); s.ok('retour du téléphone : ferme la fiche, reste sur le site',(await s.n('.app'))>0 and not await s.vis('.fiche'),s.pg.url)
@@ -43,7 +43,7 @@ async def tel_personne(s):
 async def tel_retour(s):
     # suite de retours : fiche > petite carte > roue, puis fermer avec la croix ne laisse pas d'étape morte
     await s.go('/'); L0=await s.pg.evaluate('history.length')
-    x,y=await roue_centre(s,-55,45); await s.pg.touchscreen.tap(x,y); await s.w(1300); a=await s.tx('.carte h2')
+    x,y=await roue_centre(s,-32,36); await s.pg.touchscreen.tap(x,y); await s.w(1300); a=await s.tx('.carte h2')
     await s.t('.carte-actions .plein'); await s.back(); s.ok('retour 1 : petite carte',await s.vis('.carte') and not await s.vis('.fiche'),await s.tx('.carte h2'))
     await s.back(); s.ok('retour 2 : la roue seule',await s.n('.app')>0 and not await s.vis('.carte'),s.pg.url)
     await s.pg.touchscreen.tap(x,y); await s.w(1300); await s.t('.carte-actions .plein'); await ouvrir_famille(s); await s.pg.locator('.fiche .chip:not([disabled])').first.tap(); await s.w(900); b=await s.tx('.fiche h2'); await s.back(); s.ok('retour dans la fiche : la personne d\'avant',await s.vis('.fiche') and await s.tx('.fiche h2')!=b,(b,await s.tx('.fiche h2')))
@@ -87,7 +87,7 @@ async def tel_proches(s):
     await s.go('/',2600); await s.pg.evaluate("location.hash='p=wibaux_j'"); await s.w(1500); a=await s.tx('.carte h2'); n=await s.n('.carte-proches button'); s.ok('petite fiche : ses proches',n>=4,n); s.ok('ses photos',await s.n('.carte-proches img')>=3,await s.n('.carte-proches img'))
     await s.t('.carte-proches .est-pere',1300); b=await s.tx('.carte h2'); s.ok('un toucher : son père','Bonami' in (b or ''),b); await s.photo('pere'); await s.t('.carte-proches .est-pere',1300); s.ok('encore un : le père de celui-ci','Désiré' in (await s.tx('.carte h2') or ''),await s.tx('.carte h2'))
     await s.t('.carte-tete > button',800); s.ok('toucher le nom ouvre la fiche',await s.vis('.fiche')); await s.back(); s.ok('retour : petite fiche',await s.vis('.carte') and not await s.vis('.fiche')); await s.back(); s.ok('retour : la personne d\'avant','Bonami' in (await s.tx('.carte h2') or ''),await s.tx('.carte h2')); await s.back(); s.ok('retour : la première',await s.tx('.carte h2')==a,await s.tx('.carte h2')); await s.back(); s.ok('retour : la roue',await s.vis('canvas.wheel') and not await s.vis('.carte'),s.pg.url)
-    x,y=await roue_centre(s,-55,45); await s.pg.touchscreen.tap(x,y); await s.w(1300); await s.t('.carte-proches button >> nth=0',1300); await s.t('.carte-proches button >> nth=0',1300); await s.t('.carte > .close',900); s.ok('la croix ferme tout d\'un coup',await s.h()=='' and not await s.vis('.carte'),await s.h())
+    x,y=await roue_centre(s,-32,36); await s.pg.touchscreen.tap(x,y); await s.w(1300); await s.t('.carte-proches button >> nth=0',1300); await s.t('.carte-proches button >> nth=0',1300); await s.t('.carte > .close',900); s.ok('la croix ferme tout d\'un coup',await s.h()=='' and not await s.vis('.carte'),await s.h())
 @parcours(None)
 async def fiche_ordre(s):
     await s.go('/#p=wibaux_j',3000)

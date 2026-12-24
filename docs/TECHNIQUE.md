@@ -244,7 +244,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Géométrie : `lib/roue.js` (`construireRoue`), en pixels au zoom 1 (rayon `R` = place libre). Cercles 1 à 3 (`droit`) : parts
   égales. Au-delà, `placer` : des cases de même largeur sur un même cercle (`w[g]`, d'après le cercle le plus chargé), jamais l'une sur
   l'autre, et chaque couple tiré le plus près possible au-dessus de son enfant (moindres carrés, cercle après cercle). Si deux familles
-  voisines se croisent quand même, leurs traits passent à des hauteurs différentes (`etage`). `poids` : l'épaisseur diminue peu à peu ;
+  voisines se croisent quand même, leurs traits passent à des hauteurs différentes (`etage`). `poids` : l'épaisseur est presque la même
+  jusqu'à la sixième génération, puis diminue (à l'écran) ; `sienne` : jusqu'au huitième cercle, chaque case a au moins 60 à 86 % de sa part du tour ; `pousser` compte les vrais cercles ;
   à l'écran, les cercles du centre ne prennent qu'un peu plus de la moitié du rayon (`PLACE`, `serre`). `lire` = cercles écrits dès
   l'ouverture (`lireMax` : 3 à l'écran, 6 pour l'impression, qui garde des noms à taille normale). Une case :
   `{ id, key, g, kind, role, enfant, etage, a0, a1, mid, r0, r1 }` ; `kind` : 0 ancêtre, 1 frère ou sœur, 2 déjà dessiné ailleurs, 3 parent

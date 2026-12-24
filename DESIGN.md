@@ -84,6 +84,8 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
   il apparaît en zoomant (des petits points partout salissaient la roue).
 - **Étoile d'une personnalité** : étoile bleu nuit sur rond jaune, à côté du « i », sur les cartes et la fiche, jamais sur la roue.
+- **Taille des cases de la roue** (Roman, 24 décembre 2026 : « la différence de taille est trop grande ») : d'un cercle au suivant, une case n'est jamais plus de deux fois plus petite, et environ
+  une fois et demie à partir de la quatrième génération. Le centre laisse sa place : ses noms sont petits à l'ouverture (9 px sur téléphone) et grandissent dès qu'on zoome.
 - **Photo sur la roue** (Roman, 24 décembre 2026 : « trop grosses ») : elle tient dans sa case, à sa place, et rapetisse avec elle d'une génération à l'autre (10 px au moins) ;
   jamais posée par-dessus les voisines, un nom ou un « i ». Très petite, elle prend un ton sépia clair, le même pour toutes ; elle retrouve ses couleurs en grandissant.
 - **Case ou carte choisie** : jamais de contour noir (Roman, 24 décembre 2026 : « trop dur »). Elle est soulevée par une ombre douce, avec un trait fin (1,5 px) de sa propre
