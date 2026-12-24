@@ -197,7 +197,8 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 - Tables alphabétiques très pratiques : elles donnent l'année et la page, et la page est le numéro de l'image. Le verso d'une page est à gauche de l'image suivante. Registres : Mouscron baptêmes 209637, mariages 209638, sépultures 209639 ; Dottignies 209303, 209304, 209305 ; Luingne 209495 ; Néchin film `527_0283_000_00127_000` (A baptêmes, B mariages, C sépultures ; volume 1 : image = 270 moins la page).
 - Leers-Nord : cahiers annuels, sans images pour 1767, 1769 et 1770-1780 (donc pas le baptême de Julien Joseph Delreux, 1776).
 - Dixmude : registres paroissiaux perdus, sauf 1650-1664, 1779 et la garnison (1671-1759).
-- Reste à lire : sépulture de Pierre Toussaint Dujardin (1770), baptême de Jean Baptiste Trentesaux (page 225 à Néchin), sépultures de Néchin (Bracaval 1698, 1809 ; Trentesaux 1785 ; actes de Pierre Bracaval 1730 et Jeanne Mullier 1735), Moulin et Bonte à Luingne et Estaimpuis, Delreux et Decraene à Leers.
+- Sépultures de Néchin de 1716 à 1768 environ (volume 4) : film `527_0236_000_01070_000`, page = image, à partir de `0_0001`. Lues : Pierre Bracaval et Jacques Mullier (1730), Jeanne Mullier (1735).
+- Reste à lire : sépulture de Pierre Toussaint Dujardin à Mouscron (1770, film `527_0236_000_03059_000`, images `D_1444_r`, `D_1445_r` et moitié gauche de `D_1449_r` ; les autres sont vues) ; baptême de Jean Baptiste Dhaze (1737, page 337) ; sépultures de Néchin (Bracaval 1698, 1809 ; Trentesaux 1785, table C_0067) ; Moulin et Bonte à Luingne et Estaimpuis ; Delreux et Decraene à Leers.
 
 ## Léonore (Légion d'honneur), étape C.1 du plan
 

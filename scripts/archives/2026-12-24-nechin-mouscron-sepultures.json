@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Sépultures de Néchin et de Mouscron (Bracaval, Mullier, Ducoulombier)",
+ "fiches_creees": {
+  "hn_h1": {
+   "n": "Jean Baptiste Dhaze",
+   "b": "1737, Mouscron",
+   "d": "",
+   "note": "Cité à la mort de sa mère en 1770.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Dhaze",
+     "id": "fv_dhaze1699"
+    },
+    {
+     "n": "Marguerite Jeanne Ducoulombier",
+     "id": "fv_ducoulombi1696"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1737",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, table alphabétique des baptêmes (acte à lire, page 337)",
+     "t": "Baptême d'un Jean Baptiste Dhaze à Mouscron en 1737, d'après la table des registres ; c'est sans doute lui.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03072_000/0_0082_r",
+     "conf": 75
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_bracaval1673": {
+   "d": "1730, Néchin",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1673-07-11",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0085",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1673",
+     "t": "Baptême de Pierre Bracaval à Néchin, le 11 juillet 1673. Fils de Pierre Bracaval et de Marie Desbonnets.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1725-05-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+     "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1730",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+     "t": "Pierre Bracaval est enterré à Néchin en 1730, d'après la table des registres (le 3, mois à vérifier).",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_dhaze1699": {
+   "ch": [
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dhaze1745": {
+   "sib": [],
+   "arc": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_ducoulombi1662": {
+   "arc": null
+  },
+  "fv_ducoulombi1696": {
+   "d": "",
+   "ch": [
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_lepers1667": {
+   "arc": null
+  },
+  "fv_mullier1648": {
+   "d": "1730, Néchin",
+   "arc": null
+  },
+  "fv_mullier1680": {
+   "d": "février 1735, Néchin",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1725-05-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+     "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1735-02-16",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+     "t": "Jeanne Mullier, veuve de Pierre Bracaval, est enterrée à Néchin le 16 février 1735, d'après la table des registres.",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_pluquet1698": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1736-10-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+     "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_trentesaux1700": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1700-07-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0167",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1700",
+     "t": "Baptême d'Antoine Trentesaux à Néchin, le 12 juillet 1700. Fils d'Arnould Trentesaux et de Michelle Leclercq. La marraine est Marie Jeanne Leclercq, de Wattrelos.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1736-10-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+     "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_t4": {
+   "b": "12 février 1732 (baptême), Néchin",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1732-02-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/A_0127_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des baptêmes (acte à lire, page 225)",
+     "t": "Baptême de Jean Baptiste Trentesaux à Néchin, le 12 février 1732, d'après la table du registre.",
+     "conf": 80
+    }
+   ]
+  }
+ }
+}
