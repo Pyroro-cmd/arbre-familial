@@ -1,0 +1,5 @@
+-- 24 décembre 2026, Nils : Branche Certain : lien François Certain - Jeanne Tabare retiré (accord de Nils) (même résultat que le SQL appliqué)
+begin;
+update persons set parents=$j$[{"n":"Guillaume Certain","id":"co_certaing"}]$j$::jsonb,uncertain=$t$Sa mère n'est pas connue : son père a eu deux femmes, Madeleine Pillette (morte en juillet 1677), puis Jeanne Tabare (épousée en octobre 1677). L'acte de mariage de 1701 ne donne ni son âge ni le nom de sa mère.$t$ where id='co_certainf';
+update persons set note=$t$Seconde femme de Guillaume Certain.$t$,children=$j$[{"n":"Pierre Certain","id":"co_certpierre"},{"n":"Élisabeth Certain","id":"co_certelis"},{"n":"Guillaume Certain","id":"co_certgj"},{"n":"Anne Certain","id":"co_certan"},{"n":"Marie Anne Certain","id":"co_certma"}]$j$::jsonb,uncertain=$t$Elle est peut-être la mère de François Certain, marié en 1701 : l'acte ne dit pas de laquelle des deux femmes de Guillaume il est le fils.$t$,direct=false,anc=$t$$t$,imp=false where id='co_tabarej';
+commit;

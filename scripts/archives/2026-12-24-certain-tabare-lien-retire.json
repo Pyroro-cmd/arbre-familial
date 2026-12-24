@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Branche Certain : lien François Certain - Jeanne Tabare retiré (accord de Nils)",
+ "fiches_creees": {},
+ "avant": {
+  "co_certainf": {
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "unc": ""
+  },
+  "co_tabarej": {
+   "note": "",
+   "ch": [
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "Seconde femme de Guillaume Certain. Elle est peut-être la mère de François, marié en 1701, mais il peut aussi être le fils de la première femme, Madeleine Pillette.",
+   "direct": true,
+   "anc": "o",
+   "imp": true
+  }
+ }
+}
