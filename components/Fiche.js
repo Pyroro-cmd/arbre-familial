@@ -5,6 +5,7 @@ import { years, relation, contextAt, firstYear, epoque, enClair, capital } from 
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
 import Fil from './Fil';
+import { LigneRecit } from './InfoRecit';
 import Souvenirs from './Souvenirs';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
@@ -192,6 +193,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {br && br !== BRANCHES.c && br !== BRANCHES.o && <span className="tag" style={{ '--b': br.c }}>Côté {br.qui.replace(/,.*/, '')}</span>}
         {!inWheel && <span className="tag mute">Pas sur la roue</span>}
       </div>
+      <LigneRecit model={model} id={id} onRecit={onNotice} onAutres={() => document.getElementById('ses-recits')?.scrollIntoView({ behavior: 'smooth' })} />
       {onWheel && <button className="voir-roue" onClick={onWheel}>Voir ses ancêtres <small>sur la roue</small></button>}
 
       {profil && profil.k !== 'document' && (
@@ -297,8 +299,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
 
       <Souvenirs id={id} p={p} />
 
-      {notices.length > 0 && (
-        <section>
+      {notices.length > 1 && (
+        <section id="ses-recits">
           <h3>Récits où l'on parle {p.sx === 'F' ? "d'elle" : 'de lui'}</h3>
           <ul className="links">
             {notices.map(([i, n]) => (

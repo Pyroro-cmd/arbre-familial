@@ -4,6 +4,7 @@ import { FAMILLES, FAMILY_ORDER, ALLIED } from '@/lib/colors';
 import { years, firstYear, contextAt, relation, sous } from '@/lib/model';
 import { portraitDe } from '@/lib/photos';
 import Rond from './Rond';
+import InfoRecit from './InfoRecit';
 
 function placeOf(s) {
   const i = (s || '').indexOf(',');
@@ -51,7 +52,7 @@ function lineage(P, line) {
   return { chain: chain.reverse(), link };
 }
 
-export default function Lignees({ model, onOpen }) {
+export default function Lignees({ model, onOpen, onRecit }) {
   const P = model.P;
   const allies = model.raw.allies || [];
   const [fam, setFam] = useState('vh');
@@ -111,6 +112,7 @@ export default function Lignees({ model, onOpen }) {
                   <div className={'gen-card' + (portraitDe(p) ? ' avec-ph' : '')}>
                     {portraitDe(p) && <Rond p={p} className="gen-ph" />}
                     <button className="gen-name" onClick={() => onOpen(id)}>{p.n}</button>
+                    <InfoRecit model={model} id={id} onRecit={onRecit} />
                     <p className="gen-meta">
                       {meta(p)}
                     </p>

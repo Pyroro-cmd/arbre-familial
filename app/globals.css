@@ -13,6 +13,7 @@
   --toile-2: #2C5B48;
   --thread: #C8102E;
   --star: #E8B93C;
+  --or: #B07C08;
   --display: var(--font-display), Georgia, serif;
   --ui: var(--font-ui), system-ui, sans-serif;
   --r: 2px;
@@ -78,6 +79,8 @@ a { color: #1E5B45; }
 .tip strong { font-size: 14px; }
 .tip-y { color: var(--mute); }
 .tip-r { color: var(--thread); font-weight: 600; }
+.tip-i { display: flex; gap: 8px; align-items: flex-start; margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--line); line-height: 1.3; }
+.tip-i.on { font-weight: 600; }
 .tip-a { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--line); }
 
 .sous { position: absolute; left: 16px; top: 12px; z-index: 14; display: flex; gap: 20px; padding: 0 6px; background: var(--paper); }
@@ -161,6 +164,20 @@ a { color: #1E5B45; }
 .repere-coin.repos { display: none; }
 .fil-panneau > p strong { color: var(--ink); }
 
+/* le « i » doré : un récit parle de cette personne */
+.info-i { position: relative; display: inline-grid; flex: none; place-items: center; width: 22px; height: 22px; padding: 0; border: 0; border-radius: 50%; background: var(--or); color: #fff; font: 700 15px/1 var(--display); text-decoration: none; vertical-align: -5px; }
+button.info-i { width: 26px; height: 26px; box-shadow: 0 0 0 2px #fff; }
+button.info-i::after { content: ''; position: absolute; inset: -8px; } /* zone plus large pour le doigt */
+button.info-i:hover { background: #7E5800; }
+p .info-i, .legend-key .info-i, .tip .info-i { width: 17px; height: 17px; font-size: 13px; vertical-align: -3px; }
+.ligne-recit { margin: 14px 0; }
+.ligne-recit > button:first-child { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 50px; padding: 8px 0; border: solid var(--or); border-width: 1px 0; background: none; text-align: left; }
+.ligne-recit > button:first-child:hover strong { text-decoration: underline; }
+.ligne-recit .info-i { width: 28px; height: 28px; font-size: 17px; }
+.ligne-recit small { display: block; font-size: 13px; color: #7E5800; }
+.ligne-recit strong { display: block; font: 500 17px/1.25 var(--display); }
+.ligne-recit .linkbtn { margin-top: 6px; min-height: 28px; font-size: 14px; }
+
 /* ---------- branches : des cartes ---------- */
 .branches { position: absolute; inset: 0; transition: transform 0.35s; }
 .br-retour { position: absolute; z-index: 2; }
@@ -223,10 +240,11 @@ a { color: #1E5B45; }
 .carte h2 { margin: 0; padding-right: 44px; font: 500 20px/1.2 var(--display);    }
 .carte > .rond { float: left; width: 84px; height: 84px; margin: 0 14px 12px 0; }
 .carte p { margin: 2px 40px 0 0; font-size: 14px; line-height: 1.35; color: var(--mute); }
-.carte > div { clear: both; margin-top: 12px; }
-.carte > div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
-.carte > div button { height: 46px; border: 1px solid var(--ink); background: #fff; font-size: 15px; font-weight: 600; }
-.carte > div .plein { background: var(--toile); color: #fff; }
+.carte > div:not(.ligne-recit) { clear: both; margin-top: 12px; }
+.carte > div:not(.ligne-recit) { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
+.carte > div:not(.ligne-recit) button { height: 46px; border: 1px solid var(--ink); background: #fff; font-size: 15px; font-weight: 600; }
+.carte > div:not(.ligne-recit) .plein { background: var(--toile); color: #fff; }
+.carte .ligne-recit { clear: both; margin: 0; }
 .carte .close { top: 8px; right: 8px; width: 44px; height: 44px; }
 
 .legend { position: absolute; left: 16px; bottom: 16px; z-index: 10; background: var(--paper); border: 1px solid var(--ink); padding: 10px 14px; max-width: min(640px, calc(100vw - 32px)); }
@@ -247,7 +265,6 @@ a { color: #1E5B45; }
 .k-full { background: #86AACB; }
 .k-pale { background: #C9DAE8; }
 .k-ref { border: 1.5px dashed #585A53; background: #fff; }
-.k-star { width: 10px !important; height: 10px !important; border-radius: 50% !important; background: var(--star); border: 1.5px solid var(--ink); }
 .k-more { height: 3px !important; background: #585A53; }
 .k-pere, .k-mere { height: 4px !important; background: #2F6DB5; }
 .k-mere { background: #C2417C; }
@@ -480,6 +497,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .recit { overflow-y: auto; padding: 32px clamp(18px, 5vw, 72px) 80px; position: relative; }
 .recit > * { max-width: 68ch; }
 .recit p { font-size: 17px; line-height: 1.65; }
+.r-retour { display: block; min-height: 40px; margin: -8px 0 12px; padding: 0; border: 0; background: none; font-size: 15px; font-weight: 600; color: #1E5B45; text-decoration: underline; text-underline-offset: 3px; }
 .r-nav { display: flex; gap: 8px; margin: -8px 0 18px; padding-right: 48px; }
 .r-nav button, .r-hasard { border: 1px solid var(--ink); background: #fff; padding: 7px 12px; font-size: 14px; font-weight: 600; color: var(--ink); }
 .r-nav button:hover:not(:disabled), .r-hasard:hover { background: var(--soft); border-color: var(--ink); }
@@ -526,12 +544,16 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .pt-aide { margin: 0 0 12px; color: var(--mute); }
 .portraits h3 { margin: 34px 0 14px; padding-top: 10px; font: 500 20px/1.2 var(--display); border-top: 1px solid var(--ink); }
 .portraits ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 24px 16px; }
-.portraits li button { display: grid; align-content: start; gap: 1px; width: 100%; height: 100%; padding: 0; border: 0; background: none; text-align: left; }
-.portraits li button:hover { text-decoration: underline; }
+.portraits li button:not(.info-i) { display: grid; align-content: start; gap: 1px; width: 100%; height: 100%; padding: 0; border: 0; background: none; text-align: left; }
+.portraits li button:not(.info-i):hover { text-decoration: underline; }
 .portraits .rond { width: 100%; aspect-ratio: 1; margin-bottom: 7px; }
 .portraits strong { font-size: 15px; line-height: 1.25; }
 .portraits li span:not(.rond) { font-size: 13px; line-height: 1.3; color: var(--mute); }
 .portraits li small { font-size: 13px; color: var(--mute); }
+.portraits li { position: relative; }
+.portraits li > .info-i { position: absolute; top: 8px; right: 8px; display: inline-grid; width: 26px; height: 26px; background: var(--or); text-align: center; }
+.gen-name + .info-i { margin-left: 10px; vertical-align: -4px; }
+.br-carte > .info-i { position: absolute; top: -9px; right: -9px; z-index: 1; }
 .portraits .pt-vide { opacity: 1; }
 .pt-sil { background: var(--soft); }
 .pt-sil svg { width: 100%; height: 100%; fill: #A7ACA0; }

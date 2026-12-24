@@ -30,6 +30,7 @@ Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à 
   « Lire un récit au hasard » est à part. En haut, **« Ce jour-là »** : naissances et décès à la date du jour.
 - **Imprimer** : la roue de Carole et Olivier ou celle d'une personne, sur une page A4 ou A3, à imprimer, à enregistrer en PDF
   ou en image (bouton à côté de la roue, dans « Réglages » sur téléphone, et sur chaque fiche).
+- **« i » doré** : un récit parle de cette personne ; un clic l'ouvre, un bouton ramène à elle.
 - **Souvenirs** : sur chaque fiche, écrire un souvenir, enregistrer sa voix ou importer un document (photo d'un papier, PDF,
   Word). Visible après validation sur `/photos/valider`.
 - **Widget du jour** (iPhone, iPad, dans l'app Claude) : une date de la famille et un fait insolite chaque jour. Il se crée avec

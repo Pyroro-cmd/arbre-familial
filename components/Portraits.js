@@ -6,6 +6,7 @@ import { pathToRoot, relation, years, firstYear } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
 import Rond from './Rond';
+import InfoRecit from './InfoRecit';
 
 const TITRES = {
   0: 'Carole, Olivier, leurs frères et sœurs',
@@ -27,7 +28,7 @@ function niveau(model, id) {
   return { g, cote: path[path.length - 1] === 'carole' ? 'c' : 'o', direct: relation(model, id).anc };
 }
 
-function Visage({ model, id, onOpen, vide = false }) {
+function Visage({ model, id, onOpen, onRecit, vide = false }) {
   const p = model.P[id];
   return (
     <li>
@@ -37,11 +38,12 @@ function Visage({ model, id, onOpen, vide = false }) {
         <span>{relation(model, id).text.replace(/, \d+ générations avant .*/, '')}</span>
         <small>{years(p, true)}</small>
       </button>
+      <InfoRecit model={model} id={id} onRecit={onRecit} />
     </li>
   );
 }
 
-export default function Portraits({ model, onOpen }) {
+export default function Portraits({ model, onOpen, onRecit }) {
   const P = model.P;
   const [cote, setCote] = useState('');
   const fin = useRef(null);
@@ -94,7 +96,7 @@ export default function Portraits({ model, onOpen }) {
         return (
           <section key={gr.g}>
             <h3>{titre(gr)}</h3>
-            <ul>{l.map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} />)}</ul>
+            <ul>{l.map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} onRecit={onRecit} />)}</ul>
           </section>
         );
       })}
@@ -102,7 +104,7 @@ export default function Portraits({ model, onOpen }) {
         <section ref={fin}>
           <h3>Il nous manque encore</h3>
           <p className="pt-aide">Les ancêtres les plus proches sans photo. Vous en avez une, même petite ou abîmée ? <a href="/photos">Envoyez-la ici</a>.</p>
-          <ul>{manque.filter((x) => !cote || x.cote === cote).map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} vide />)}</ul>
+          <ul>{manque.filter((x) => !cote || x.cote === cote).map(({ id }) => <Visage key={id} model={model} id={id} onOpen={onOpen} onRecit={onRecit} vide />)}</ul>
         </section>
       )}
     </div>

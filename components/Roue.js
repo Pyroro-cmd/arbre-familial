@@ -6,7 +6,7 @@
 // Les noms sont dessinés dans leur case dès qu'ils font quelques pixels et grandissent avec le zoom jusqu'à leur
 // taille normale ; après, la case se complète (« mère de Gérard », dates, photo).
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
-import { wedgeColor, THREAD } from '@/lib/colors';
+import { wedgeColor, THREAD, OR } from '@/lib/colors';
 import { shortName, prenom } from '@/lib/names';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
 import { TAU, GP, deQui } from '@/lib/roue';
@@ -25,9 +25,11 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const doux = (t) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
 const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm » (l'ancêtre dont il est le frère)
 
-const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, fontFamily, inset, finesse = 0 }, ref) {
+const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, onRecit, fontFamily, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
+  const titre = useRef('serif'); // police des titres, pour le « i » des récits
+  useEffect(() => { titre.current = getComputedStyle(document.documentElement).getPropertyValue('--font-display') || 'serif'; st.current.dirty = true; }, []);
   const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true, bouge: 0 });
   const [hover, setHover] = useState(null);
   const P = model.P;
@@ -287,6 +289,28 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     if (it.parents[0] && it.parents[1]) { ctx.beginPath(); ctx.moveTo(...pt(a, r0)); ctx.lineTo(...pt(a, m)); ctx.strokeStyle = NOIR; ctx.lineWidth = gros; ctx.stroke(); }
   };
 
+  // place du « i » (rayon b) : le premier coin de la case où il ne cache ni le nom ni la photo, au besoin à cheval sur le bord,
+  // au besoin un peu plus petit ; sinon l'endroit où il en cache le moins
+  const coin = (it, s, b0) => {
+    const e = it.ecrit, o = it.rond;
+    let mieux = null;
+    for (const q of [1, 0.8, 0.65]) {
+      const b = b0 * q, R1 = it.r1 * s, R0 = it.r0 * s;
+      for (const [r, cote] of [[R1 - b * 1.25, 1], [R1 - b * 1.25, 0], [R1, 1], [R1, 0], [R0 + b * 1.6, 1], [R0 + b * 1.6, 0]]) {
+        const a = cote ? it.a1 - (b * 1.25) / r : it.a0 + (b * 1.25) / r, x = Math.cos(a) * r, y = Math.sin(a) * r;
+        let libre = Infinity;
+        if (e) {
+          const u = (x - e.x) * Math.cos(e.rot) + (y - e.y) * Math.sin(e.rot), v = (y - e.y) * Math.cos(e.rot) - (x - e.x) * Math.sin(e.rot);
+          libre = Math.hypot(Math.max(0, Math.abs(u) - e.w), Math.max(0, Math.abs(v) - e.h)) - b;
+        }
+        if (o) libre = Math.min(libre, Math.hypot(x - o.x, y - o.y) - o.r - b);
+        if (libre >= 0.5) return { x, y, b };
+        if (!mieux || libre > mieux.libre) mieux = { x, y, b, libre };
+      }
+    }
+    return mieux;
+  };
+
   const draw = () => {
     const c = canvasRef.current;
     if (!c) return;
@@ -373,6 +397,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     };
     // textes
     for (const it of vus) {
+      it.ecrit = it.rond = null;
       if (!it.gr) continue;
       const t = texte(it, s);
       if (!t) continue;
@@ -382,13 +407,15 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       ctx.globalAlpha = al;
       if (l.d && f >= MICRO) {
         const rd = l.rd * z + dep.r, o = l.mode === 'cote' ? (-(l.v.bw + 4) / 2) * k : 0;
-        disque(ctx, Math.cos(m) * rd + Math.cos(rot) * o, Math.sin(m) * rd + Math.sin(rot) * o, (l.d / 2) * k, it.photo, it.ink);
+        it.rond = { x: Math.cos(m) * rd + Math.cos(rot) * o, y: Math.sin(m) * rd + Math.sin(rot) * o, r: (l.d / 2) * k };
+        disque(ctx, it.rond.x, it.rond.y, it.rond.r, it.photo, it.ink);
       }
       ctx.save();
       ctx.translate(Math.cos(m) * rc, Math.sin(m) * rc);
       ctx.rotate(rot);
       if (k < 1) ctx.scale(k, k);
       const dx = l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0;
+      it.ecrit = { x: Math.cos(m) * rc + Math.cos(rot) * dx * k, y: Math.sin(m) * rc + Math.sin(rot) * dx * k, rot, w: (l.v.bw * k) / 2, h: (l.v.bh * k) / 2 };
       if (f >= MICRO) ecrire(ctx, l.v.ls, dx, 0, it.ink);
       else {
         // trop petit pour être lu : un trait à la place du nom, qui annonce qu'il est là
@@ -398,6 +425,29 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
         l.v.ls.forEach(([x, b], i) => { const lg = widthOf(x, !!b) * (b ? NAME : SUB); ctx.fillRect(dx - lg / 2, (i - n / 2) * LH_NAME + 4, lg, 6); });
       }
       ctx.restore();
+    }
+    // le « i » doré des personnes qui ont un récit : dans le coin de la case ; un simple point quand elle est trop petite
+    S.infos = [];
+    if (onRecit) for (const it of vus) {
+      if (!it.id || !it.g || it.kind > 1 || !model.noticesBy[it.id]) continue;
+      const b0 = Math.min(10, (it.r1 - it.r0) * s * 0.2, (it.a1 - it.a0) * it.r1 * s * 0.16);
+      if (b0 < 1.4) continue;
+      const { x, y, b } = coin(it, s, b0), lettre = b >= 5;
+      ctx.globalAlpha = garde(it) ? 1 : FADE;
+      ctx.beginPath();
+      ctx.arc(x, y, b, 0, TAU);
+      ctx.fillStyle = OR;
+      ctx.fill();
+      ctx.strokeStyle = '#FFFFFF';
+      ctx.lineWidth = lettre ? 1.6 : Math.min(1, b * 0.35);
+      ctx.stroke();
+      if (!lettre) continue;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = `700 ${b * 1.5}px ${titre.current}`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('i', x, y + b * 0.54);
+      S.infos.push({ x: x + ox, y: y + oy, b, it });
     }
     ctx.globalAlpha = 1;
     // le fil : du centre jusqu'à la personne choisie ou survolée, en traits épais
@@ -553,6 +603,12 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   }, []); // eslint-disable-line
 
   // ---- gestes ----
+  // le « i » sous le doigt ou sous la souris (un peu plus large que son dessin)
+  const recitSous = (x, y, doigt) => {
+    let best = null, bd = Infinity;
+    for (const i of st.current.infos || []) { const d = Math.hypot(i.x - x, i.y - y); if (d < i.b + (doigt ? 8 : 3) && d < bd) { bd = d; best = i.it; } }
+    return best;
+  };
   const toucher = (x, y) => {
     const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
     let a = Math.atan2(dy, dx);
@@ -591,7 +647,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
 
   // case touchée : si on ne peut pas encore lire son nom, on s'en approche
   const approcher = (it) => { if (it && it.gr && taille(it, st.current.s) < LISIBLE) montrer(it, { pres: 1.12 }); };
-  fn.current = { draw, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
+  fn.current = { draw, recitSous, onRecit, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
   useEffect(() => {
     const c = canvasRef.current, F = () => fn.current, S = st.current;
     const doigts = new Map();
@@ -610,8 +666,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const move = (e) => {
       const p = pos(e);
       if (!doigts.size) {
-        const it = F().toucher(p[0], p[1]);
-        setHover((h) => (it ? (h && h.it === it && Math.hypot(h.x - p[0], h.y - p[1]) < 3 ? h : { it, x: p[0], y: p[1] }) : h ? null : h));
+        const info = F().recitSous(p[0], p[1]), it = info || F().toucher(p[0], p[1]);
+        setHover((h) => (it ? (h && h.it === it && h.info === !!info && Math.hypot(h.x - p[0], h.y - p[1]) < 3 ? h : { it, info: !!info, x: p[0], y: p[1] }) : h ? null : h));
         c.style.cursor = it ? 'pointer' : 'grab';
         return;
       }
@@ -646,6 +702,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
         tap = null;
         return;
       }
+      const info = F().recitSous(p[0], p[1], e.pointerType !== 'mouse');
+      if (info) { tap = null; F().onRecit(info.id, info.key); return; }
       const it = F().toucher(p[0], p[1]);
       tap = { t: now, x: p[0], y: p[1] };
       F().onSelect(it ? it.id : null, it ? it.key : null);
@@ -693,6 +751,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
           {years(hp) && <span className="tip-y">{years(hp, true)}</span>}
           {info.de && <span className="tip-r">{info.de}</span>}
           {info.lien && <span className="tip-y">{info.lien}</span>}
+          {onRecit && model.noticesBy[hover.it.id] && <span className={'tip-i' + (hover.info ? ' on' : '')}><i className="info-i">i</i><span>{hover.info ? 'Lire' : 'Un récit'} : {model.raw.notices[model.noticesBy[hover.it.id][0]].t}</span></span>}
           {hover.it.kind === 2 && <span className="tip-a">Déjà dessiné ailleurs dans la roue, avec ses ancêtres.</span>}
         </div>
       )}

@@ -7,8 +7,9 @@ import { years, auDessus } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
 import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
+import InfoRecit from './InfoRecit';
 
-export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRetour }) {
+export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRecit, onRetour }) {
   const P = model.P;
   const base = root ? [{ id: root, key: '' }] : [{ id: 'carole', key: 'c' }, { id: 'olivier', key: 'o' }];
   const W = stage.w - place.left - place.right, Ht = stage.h - place.top - place.bottom, SUITE = phone ? 0 : 128; // place du bouton « ses ancêtres », au bout des lignes
@@ -88,6 +89,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
             {bout && (sait
               ? <button className="br-suite" onClick={() => aller(c)} aria-label={`Voir les ancêtres ${deQui(p.n)}`}>{phone ? <><b>▲</b> suite</> : <>{n.toLocaleString('fr-FR')} ancêtre{n > 1 ? 's' : ''} <b>›</b></>}</button>
               : !phone && <span className="br-fin">fin de la branche</span>)}
+            <InfoRecit model={model} id={c.id} onRecit={onRecit} />
             {!bout && !sait && !phone && <span className="br-fin">parents inconnus</span>}
           </div>
         );

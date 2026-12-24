@@ -49,7 +49,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D15 | Widget du jour pour iPhone et iPad : une date de la famille et un fait insolite par jour (`widget-du-jour/`) | 304 dates, 77 faits ; toutes les tailles contrôlées | fait chez Roman (23 décembre) |
 | D16 | 34 lieux absents de la carte ; 12 ancêtres de la génération 6 laissés sans acte par Nils (Brantôme, Lanrivain, Kerien, Villenavotte, Maurecourt) | lieux ajoutés à `places` ; un acte ou un essai noté pour chacun | fait en partie (24 décembre 2026) : 33 lieux et Villenavotte faits ; Brantôme, Lanrivain, Kerien et Maurecourt pas lus, raisons dans `docs/PISTES.md` |
 | D17 | Nouveau style du site (couleurs, polices, boîtes) et photos sur la roue ; menu du téléphone et carte plus simples | 30 pages testées, sans erreur ni débordement | fait (24 décembre) ; à relire par Roman et Nils |
-| D18 | « i » doré sur les personnes qui ont un récit : on touche, on lit | roue, petite carte, fiche, branches, portraits, lignées | en cours (Roman, 24 décembre) |
+| D18 | « i » doré sur les personnes qui ont un récit : on touche, on lit | roue, petite carte, fiche, branches, portraits, lignées | fait (24 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;

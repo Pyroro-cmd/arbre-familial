@@ -70,7 +70,7 @@ function Images({ liste, P, onOpen }) {
   );
 }
 
-export default function Recits({ model, openIndex, demande, onOpen, onMap, onVoyage }) {
+export default function Recits({ model, openIndex, demande, retour, onOpen, onMap, onVoyage }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
   const [cur, setCur] = useState(openIndex ?? null);
@@ -166,6 +166,7 @@ export default function Recits({ model, openIndex, demande, onOpen, onMap, onVoy
       {n && (
         <article className="recit" key={cur}>
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit">×</button>
+          {retour && <button className="r-retour" onClick={retour.aller}>‹ Revenir {retour.ou}</button>}
           <div className="r-nav">
             <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined}>‹ Récit précédent</button>
             <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined}>Récit suivant ›</button>

@@ -20,6 +20,7 @@ import { retablir } from '@/lib/transport';
 import { completerEvenements } from '@/lib/evenements';
 import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
+import { LigneRecit } from './InfoRecit';
 import { portraitDe } from '@/lib/photos';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, ALLIED, OTHER } from '@/lib/colors';
 
@@ -110,6 +111,10 @@ export default function App() {
   const pendingCadre = useRef(null); // … et à cadrer avec tous ses ancêtres
   const lastRoot = useRef(null);
   const recitVoulu = useRef(null); // récit demandé par l'adresse
+  const [venu, setVenu] = useState(null); // récit ouvert depuis une personne : { id, key, ou } pour y revenir
+  const venuRef = useRef(null);
+  venuRef.current = venu;
+  const etape = useRef(false); // la prochaine adresse est une nouvelle étape : « retour » du navigateur revient en arrière
   const sousRef = useRef(null);
   const champ = useRef(null); // le champ de recherche
 
@@ -169,17 +174,22 @@ export default function App() {
     const s = h.toString();
     const url = s ? '#' + s : window.location.pathname;
     // avancer dans les branches ajoute une étape : le bouton « retour » du navigateur revient en arrière
-    if (deBranches !== lastRoot.current) window.history.pushState({ cle }, '', url);
+    if (deBranches !== lastRoot.current || etape.current) window.history.pushState({ cle }, '', url);
     else window.history.replaceState({ cle }, '', url);
     lastRoot.current = deBranches;
+    etape.current = false;
   }, [view, selected, shape, root, cle, cote]);
   useEffect(() => {
     const back = (e) => {
       const h = readHash();
       lastRoot.current = h.r || null;
       setLieu({ root: h.r || null, cle: h.r ? (e.state ? e.state.cle : undefined) : '' });
-      setSelected(h.p || null);
-      setSelCle(null);
+      // retour d'un récit : on retrouve la personne d'où l'on venait
+      const v = venuRef.current && h.v !== 'recits' ? venuRef.current : null;
+      setVenu(null);
+      setSelected(v ? v.id : h.p || null);
+      setSelCle(v ? v.cle : null);
+      if (v) { setMini(true); pendingFocus.current = v.id; }
       setView(h.v && CONNUES.includes(h.v) ? h.v : 'roue');
       // sans cela, l'adresse revenait aux branches mais l'écran restait sur la roue
       if (!h.v) { setShape(h.f === 'arbre' ? 'arbre' : 'cercle'); if (h.f !== 'arbre') setCote(h.c === 'carole' || h.c === 'olivier' ? h.c : null); }
@@ -316,7 +326,7 @@ export default function App() {
   const bas = !!stage && !phone && stage.h < 420; // téléphone couché : la roue à droite des commandes
   // fiche ouverte sur un écran étroit : elle montre le fil elle-même, le panneau de gauche lui laisse la place
   const serre = !!fiche && !!stage && !phone && !strip && stage.w - 646 < 2 * avail;
-  const inset = { ...bars, left: strip || serre ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: 172 } : {}) };
+  const inset = { ...bars, left: strip || serre ? 0 : bas ? Math.max(236, Math.min(530, stage.w - 2 * avail - 10)) : 236, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: model.noticesBy[selected] ? 238 : 172 } : {}) };
   // chemin complet de la personne choisie (sa case exacte si on la connaît), ou de celle d'où partent les branches
   const filCle = selected ? (selCle && suivre(P, selCle).pop() === selected ? selCle : cleDe(P, selected)) : cartesBr ? cle || null : null;
   // toucher un nom du fil : le montrer sur la roue, ou partir de lui dans les branches (le chemin suivi est gardé)
@@ -334,6 +344,17 @@ export default function App() {
   };
   // cases d'une même personne, quand elle est l'ancêtre de plusieurs branches
   const places = roue && selected ? geo.cases.filter((c) => c.id === selected && c.kind !== 1).map((c) => pre + c.key) : [];
+  // ouvrir un récit depuis une personne ; le bouton « retour » ramène à elle
+  const lireRecit = (i, id, k = null) => {
+    if (view !== 'recits') {
+      etape.current = true;
+      setVenu({ id, cle: k, ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers' }[view === 'roue' ? shape : view] });
+    }
+    setNoticeReq({ i, t: Date.now() });
+    setView('recits');
+    setSelected(null);
+    setSelCle(null);
+  };
   const retour = () => { if (dessous) allerChez(dessous.id, dessous.cle); };
   // la roue a bougé : le cadre de la petite carte suit, et le texte « Vous êtes ici » quand on change d'endroit
   const surVue = (v) => {
@@ -471,10 +492,10 @@ export default function App() {
             {cartesBr && stage && cle !== undefined && (
               <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? 410 : 0}
                 place={{ top: phone ? 78 : 124, bottom: phone ? 72 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
-                selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} />
+                selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} onRecit={lireRecit} />
             )}
             {shape === 'cercle' && (
-              <Roue ref={wheelRef} model={model} geo={geo} cle={pre} colorMode={colorMode} photos={photos} selected={selected ? { id: selected, key: selCle && selCle.startsWith(pre) ? selCle.slice(pre.length) : null } : null}
+              <Roue ref={wheelRef} onRecit={(id, key) => lireRecit(model.noticesBy[id][0], id, key && !key.includes('/') ? pre + key : null)} model={model} geo={geo} cle={pre} colorMode={colorMode} photos={photos} selected={selected ? { id: selected, key: selCle && selCle.startsWith(pre) ? selCle.slice(pre.length) : null } : null}
                 onSelect={toucher} onVue={surVue} fontFamily={font} inset={inset} />
             )}
             {((shape === 'cercle' && strip) || cartesBr) && (
@@ -482,7 +503,7 @@ export default function App() {
                 ? <Fil model={model} id={selected || center} cle={filCle} center={cartesBr ? center : null} ligne onOpen={surFil} onHome={cartesBr ? () => allerChez(null) : () => { setSelected(null); wheelRef.current && wheelRef.current.home(); }} />
                 : lieuDit
                   ? <p className="fil fil-ligne fil-aide"><span><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong><br />{lieuDit.gens > 3 ? `${lieuDit.gens} générations avant ${lieuDit.de}` : lieuDit.lien}{lieuDit.gens > 3 && lieuDit.an ? `, vers ${lieuDit.an}` : ''}</span></p>
-                  : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>Écartez deux doigts pour zoomer,<br />faites glisser pour vous déplacer.</>}</span></p>
+                  : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>Écartez deux doigts pour zoomer,<br />touchez un <i className="info-i">i</i> pour lire une histoire.</>}</span></p>
             )}
             {shape === 'cercle' && strip && !carte && (
               <Repere ref={repereRef} model={model} geo={geo} taille={phone ? 84 : 120} className={'repere-coin' + (lieuDit ? '' : ' repos')} onAller={(u, v) => wheelRef.current && wheelRef.current.aLEndroit(u, v)} />
@@ -498,6 +519,7 @@ export default function App() {
                       <>
                         <p>{cote ? P[cote].n.split(' ')[0] + ' est au centre' : 'Carole et Olivier sont au centre'}. Au-dessus de chaque personne : son père et sa mère.</p>
                         <p><strong>Zoomez</strong> avec la molette, <strong>déplacez</strong> la roue avec la souris : les noms plus anciens grandissent.</p>
+                        <p>Un <i className="info-i">i</i> doré : cette personne a une histoire à lire.</p>
                       </>
                     )}
                 {stage && stage.h > 520 && (
@@ -566,6 +588,7 @@ export default function App() {
                     <span><i className="k-full" />ancêtre</span>
                     <span><i className="k-pale" />frère ou sœur</span>
                     <span><i className="k-pere" />père</span><span><i className="k-mere" />mère</span>
+                    <span><i className="info-i">i</i>a une histoire à lire</span>
                   </p>
                 </>
               )}
@@ -575,11 +598,11 @@ export default function App() {
         {view === 'carte' && (
           <MapView model={model} mode={mapMode} setMode={setMapMode} person={mapReq.person} voyage={mapReq.voyage} year={mapReq.year} demande={mapReq.t} onOpen={(id) => setSelected(id)} />
         )}
-        {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} />}
-        {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} />}
+        {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
+        {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
-          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} onOpen={(id) => setSelected(id)}
+          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} retour={venu && { ou: venu.ou, aller: () => window.history.back() }} onOpen={(id) => setSelected(id)}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
             onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}
@@ -593,6 +616,7 @@ export default function App() {
           <h2>{shortName(P, selected)}</h2>
           <p>{relation(model, selected).text}</p>
           {years(carte) && <p>{years(carte, true)}</p>}
+          <LigneRecit model={model} id={selected} onRecit={(i, id) => lireRecit(i, id, filCle)} />
           <div>
             {peutOuvrir && <button className="plein" onClick={() => openWheel(selected, filCle || undefined)}>Voir ses ancêtres</button>}
             <button onClick={() => setMini(false)}>Voir sa fiche</button>
@@ -608,7 +632,7 @@ export default function App() {
           onPrint={(P[selected].par || []).some((x) => P[x.id]) ? () => setImpression({ root: selected }) : null}
           onClose={() => { setSelected(null); setMini(true); }}
           onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setMapMode('lieux'); setView('carte'); if (phone) setSelected(null); }}
-          onNotice={(i) => { setNoticeReq({ i, t: Date.now() }); setView('recits'); if (phone) setSelected(null); }} />
+          onNotice={(i) => lireRecit(i, selected, filCle)} />
       )}
       {impression && <Imprimer model={model} root={impression.root} cle={impression.root ? cleDe(P, impression.root) : ''} direct={direct} photos={photos} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
     </div>
