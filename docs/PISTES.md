@@ -175,6 +175,14 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   élevée (environ 80 %) : beaucoup d'ancêtres anciens n'ont pas de lieu dans la base ; ajouter
   des lieux de naissance la ferait baisser.
 
+## Archives de l'État en Belgique (AGATHA) : méthode et résultats (24 décembre 2026)
+
+- **Accès** : compte gratuit de Nils, navigateur intégré. Recherche par noms : https://agatha.arch.be/fr/search/analyses/ (jokers `*`, deux personnes à la fois ; penser aux variantes : Vanrenynghe, Vanreninghe). Lien direct d'un relevé : `https://agatha.arch.be/fr/data/acts/<ID>`.
+- **Registres numérisés** : https://agatha.arch.be/fr/search/genealogie/ ; `…/genealogie/<n>` ouvre le registre. Lien direct d'une image : `https://agatha.arch.be/fr/data/images/513/<film>/0_<image sur 4 chiffres>`. La remarque « SCAN n GSU » d'un relevé = numéro d'image dans le film de l'année.
+- **Numéros de registres** : Dixmude 46945 (1796) à 47003 (1870), puis 52094, 52095, 52096, 52294, 52295, 41805 (1900) et suivants ; Beerst 46561 (1798) à 46609 (1870) ; Poperinge, naissances 44850 à 45044 (mariages = numéro + 1, décès = numéro + 2).
+- **Fait** : van Hille, van Woumen, van Renynghe, Duflocq, Raulé, Vercamer. Les van Renynghe remontent à Nicolas François « de Voxvrie » (génération 8), les Duflocq et les Raulé à la génération 9. Louis Joseph Antoine van Woumen est né le 16 août 1775 : pas de jumeaux. William est né le 17 février 1867.
+- **Reste** : registres à lire pour tout ce qui est noté « relevé » ; décès de Charles Robert van Hille en 1893 ; Pauline van Hille morte en 1842 ou 1847 ; baptêmes de Caroline van Hille (juin ou juillet 1773) et de Louis van Renynghe (1771) ; mariage van Renynghe-Vandewalle vers 1770 (peut-être à Oxelaëre, Nord) ; noms Vanderiser et Vandersosse ; enfants morts jeunes de Charles Robert et Virginie (1825, 1827) et Jules (1828-1856).
+
 ## Léonore (Légion d'honneur), étape C.1 du plan
 
 - 18 décembre 2026 (Roman) : les dossiers déjà connus ont un lien direct (Josse Benjamin Lepoutre
