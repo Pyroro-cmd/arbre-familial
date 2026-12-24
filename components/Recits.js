@@ -60,7 +60,7 @@ function Images({ liste, P, onOpen }) {
     <div className={'r-images' + (visage ? ' r-visages' : '') + (l.length > 3 ? ' r-quatre' : '')}>
       {l.map((x) => (
         <figure key={x.im.src}>
-          {x.id ? <button onClick={() => onOpen(x.id)} title={`Ouvrir la fiche de ${P[x.id].n}`}>{img(x)}</button> : visage ? <span className="cadre">{img(x)}</span> : img(x)}
+          {x.id ? <button onClick={() => onOpen(x.id)} title={`Ouvrir la fiche de ${P[x.id].n}`}>{img(x)}</button> : x.im.entiere ? <a className="cadre" href={x.im.src} target="_blank" rel="noreferrer" title="Voir en grand">{img(x)}</a> : visage ? <span className="cadre">{img(x)}</span> : img(x)}
           <figcaption>
             {x.legende}
             {x.note && <span>{x.note}</span>}

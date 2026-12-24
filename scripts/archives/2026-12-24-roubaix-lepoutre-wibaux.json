@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-24",
+ "qui": "Roman",
+ "quoi": "Familles Lepoutre et Wibaux de Roubaix : mort de François Lepoutre dans l'omnibus (1873), livre de caisse de la fabrique Lepoutre-Wibaux (1885-1904), nécrologies d'Achille (1904, avec portrait) et de Willebaud Wibaux (1897), décès de Jeanne Wibaux, d'Adèle Agache, de Jean Trentesaux et de Marie Destombes dans le Journal de Roubaix ; Geneviève Pennehouat (Ouest-France, 2020). Trois récits, six images.",
+ "ajouts": {
+  "fba": [
+   {
+    "k": "fait",
+    "d": "1873-07-01",
+    "conf": 95,
+    "t": "Mort subite. Il revient en ville par l'omnibus qui relie Roubaix et Tourcoing quand il vomit du sang. Il meurt au moment où on le descend devant sa maison, rue de la Fosse-aux-Chênes : une artère a cédé (rupture d'anévrisme). Le journal le dit industriel et marguillier de la paroisse Notre-Dame, l'un de ceux qui gèrent les biens de l'église.",
+    "s": "Journal de Roubaix, 3 juillet 1873, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1873/PRA_JRX_18730703_002.pdf"
+   }
+  ],
+  "pf1851": [
+   {
+    "k": "document",
+    "d": "1885-06-17",
+    "conf": 92,
+    "t": "Le 17 juin 1885 s'ouvre le livre de caisse de « Lepoutre-Wibaux », leur petite fabrique de fil à coudre, 50 rue du Général-Chanzy à Roubaix. Il est tenu au jour le jour jusqu'au 31 décembre 1904. On y lit la paie du samedi (151 francs au début, plus de 300 à la fin), le gaz, les clients, et l'argent « pris par Mme Lepoutre pour ménage ». La cheminée de la fabrique a été démolie en 2019.",
+    "s": "Médiathèque de Roubaix, Ms 345 (livre numérisé), et photos de la cheminée, lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+   }
+  ],
+  "wibaux_j": [
+   {
+    "k": "document",
+    "d": "1885-06-17",
+    "conf": 92,
+    "t": "Le 17 juin 1885 s'ouvre le livre de caisse de « Lepoutre-Wibaux », leur petite fabrique de fil à coudre, 50 rue du Général-Chanzy à Roubaix. Il est tenu au jour le jour jusqu'au 31 décembre 1904. On y lit la paie du samedi (151 francs au début, plus de 300 à la fin), le gaz, les clients, et l'argent « pris par Mme Lepoutre pour ménage ». La cheminée de la fabrique a été démolie en 2019.",
+    "s": "Médiathèque de Roubaix, Ms 345 (livre numérisé), et photos de la cheminée, lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+   },
+   {
+    "k": "document",
+    "d": "1899-04-29",
+    "conf": 92,
+    "t": "Son mari meurt le 26 avril 1899. Trois jours plus tard, un samedi, la paie de la fabrique est versée comme d'habitude, et le livre de caisse continue sans un mois d'arrêt. La force qui fait tourner les machines est louée à l'usine Wibaux-Florin, fondée par son grand-père.",
+    "s": "Médiathèque de Roubaix, Ms 345, pages 286 à 288, lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+   },
+   {
+    "k": "fait",
+    "d": "1930-10-17",
+    "conf": 90,
+    "t": "Elle meurt chez l'un de ses fils, curé de la paroisse de Lomme-Mont-à-Camp, à côté de Lille. Obsèques le mardi 21 octobre 1930 à 10 heures, dans l'église du Sacré-Cœur de Lomme. Le journal ne donne pas le prénom du curé : sans doute Édouard ou Maurice.",
+    "s": "Journal de Roubaix, 19 octobre 1930, page 5 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1930/PRA_JRX_19301019_005.pdf"
+   }
+  ],
+  "agache_ac": [
+   {
+    "k": "document",
+    "d": "1887-01-22",
+    "conf": 95,
+    "t": "Sa mort est déclarée à Roubaix le 22 janvier 1887 : 46 ans et 11 mois, propriétaire, 31 rue du Pays.",
+    "s": "Journal de Roubaix, 24 janvier 1887, page 3 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1887/PRA_JRX_18870124_003.pdf"
+   }
+  ],
+  "trentesaux_jb": [
+   {
+    "k": "document",
+    "d": "1901-07-22",
+    "conf": 90,
+    "t": "Sa mort est annoncée à Tourcoing : Jean Trentesaux, 63 ans, 112 rue de Lille.",
+    "s": "Journal de Roubaix, 25 juillet 1901, page 4 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1901/PRA_JRX_19010725_004.pdf"
+   }
+  ],
+  "destombes_ml": [
+   {
+    "k": "document",
+    "d": "1913-10-09",
+    "conf": 90,
+    "t": "Sa mort est annoncée à Tourcoing : Marie Destombes, 72 ans, sans profession, 112 rue de Lille. C'est la maison où son mari est mort douze ans plus tôt.",
+    "s": "Journal de Roubaix, 10 octobre 1913, page 5 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1913/PRA_JRX_19131010_005.pdf"
+   }
+  ],
+  "wibb_will": [
+   {
+    "k": "fait",
+    "d": "1844",
+    "conf": 90,
+    "t": "Après des études au collège Saint-Bertin, il passe le baccalauréat en même temps que Gustave Nadaud, le futur chansonnier : d'après le journal, ce seraient les deux premiers bacheliers de Roubaix. Il débute chez son père, puis fonde sa propre maison en 1844.",
+    "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+   },
+   {
+    "k": "fait",
+    "d": "1864",
+    "conf": 90,
+    "t": "De 1864 à 1870, il organise à Roubaix le recrutement des zouaves pontificaux, les volontaires qui défendent le pape à Rome. Trois de ses enfants entrent en religion.",
+    "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+   },
+   {
+    "k": "fait",
+    "d": "1897-06-13",
+    "conf": 95,
+    "t": "Il meurt un dimanche matin, à 78 ans. Quelques jours plus tôt, il se croyait guéri et assistait à une fête pour un employé médaillé : il porte un toast et embrasse son ancien ouvrier, toute la salle applaudit. Le soir même, il retombe malade.",
+    "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+   }
+  ],
+  "wibb_sib1": [
+   {
+    "k": "fait",
+    "d": "1834",
+    "conf": 90,
+    "t": "Il entre à 17 ans dans l'usine de son père, Wibaux-Florin, fondée en 1810. Il y travaille soixante-dix ans.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+   },
+   {
+    "k": "fait",
+    "d": "1846",
+    "conf": 88,
+    "t": "Il crée pour ses ouvriers une société de secours mutuels : chacun verse un peu, et la caisse aide les malades. D'après le journal, c'est la première de Roubaix. Plus tard, il ajoute des retraites et une caisse de prêts.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+   },
+   {
+    "k": "fonction",
+    "d": "1855",
+    "conf": 90,
+    "t": "Conseiller municipal de Roubaix de 1855 à 1870 ; plus tard, président du Cercle du commerce et vice-président d'honneur de la Caisse d'épargne.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+   },
+   {
+    "k": "fait",
+    "d": "1904-12-10",
+    "conf": 92,
+    "t": "À sa mort, ses usines de Roubaix et de Lille font travailler 1 200 personnes : filature de coton, teinturerie, tissages. Le Journal de Roubaix l'appelle le doyen de l'industrie de la ville et publie son portrait dessiné.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 (Bn-R), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+   }
+  ],
+  "wibaux_dh": [
+   {
+    "k": "document",
+    "d": "1906-11-08",
+    "conf": 95,
+    "t": "Papier à lettres de sa maison, qui garde son nom longtemps après lui : « D. Wibaux-Florin, maison fondée en 1810 ». On y voit l'usine, et la liste des prix : médailles depuis 1827, grands prix à Paris en 1900, à Hanoï en 1902 et à Saint-Louis, en Amérique, en 1904.",
+    "s": "Médiathèque de Roubaix, Let 0564 (lettre du 8 novembre 1906), lu le 24 décembre 2026",
+    "u": "https://www.bn-r.fr/ark:/20179/BNR52630"
+   }
+  ],
+  "pen_sib2": [
+   {
+    "k": "fait",
+    "d": "1950-09-08",
+    "conf": 92,
+    "t": "Elle entre chez les Augustines de Gouarec le 8 septembre 1950 et devient sœur Saint-Jean-Berchmans. Infirmière à domicile, puis chargée des archives de sa communauté, elle écrit « L'Historique de Gouarec ». Avec les registres des paroisses et des mairies, elle a aussi reconstitué l'arbre de la famille de son père, les Pennehouat.",
+    "s": "Ouest-France, 12 mai 2020, lu le 24 décembre 2026",
+    "u": "https://www.ouest-france.fr/elections/municipales/gouarec-soeur-genevieve-avait-ecrit-l-historique-de-gouarec-6832391"
+   }
+  ]
+ },
+ "champs": {
+  "wibb_sib1": {
+   "job": {
+    "avant": "",
+    "apres": "Filateur et fabricant de tissus, conseiller municipal de Roubaix"
+   }
+  },
+  "pen_sib2": {
+   "job": {
+    "avant": "Religieuse",
+    "apres": "Infirmière, religieuse"
+   }
+  },
+  "trentesaux_jb": {
+   "unc": {
+    "avant": "Décès d'après un arbre en ligne, acte à lire.",
+    "apres": "Décès confirmé par le Journal de Roubaix ; acte à lire."
+   }
+  },
+  "destombes_ml": {
+   "unc": {
+    "avant": "Décès d'après un arbre en ligne, acte à lire.",
+    "apres": "Décès confirmé par le Journal de Roubaix ; acte à lire."
+   }
+  }
+ },
+ "images": [
+  {
+   "person_id": "wibb_sib1",
+   "path": "/images/roubaix/achille-wibaux-1904.jpg",
+   "kind": "portrait",
+   "legende": "Achille Wibaux, portrait dessiné publié à sa mort",
+   "source": "Journal de Roubaix, 10 décembre 1904",
+   "licence": "Domaine public ; Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf",
+   "conf": 88,
+   "details": {
+    "visage": {
+     "x": 0.48,
+     "y": 0.27,
+     "r": 0.3
+    },
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "wibaux_j",
+   "path": "/images/roubaix/livre-de-caisse-lepoutre-wibaux-1885.jpg",
+   "kind": "document",
+   "legende": "Première page du livre de caisse de la fabrique Lepoutre-Wibaux, juin et juillet 1885",
+   "source": "Médiathèque de Roubaix, Ms 345",
+   "licence": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/ark:/20179/BNR129052",
+   "conf": 92,
+   "details": {
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "pf1851",
+   "path": "/images/roubaix/livre-de-caisse-lepoutre-wibaux-1885.jpg",
+   "kind": "document",
+   "legende": "Première page du livre de caisse de la fabrique Lepoutre-Wibaux, juin et juillet 1885",
+   "source": "Médiathèque de Roubaix, Ms 345",
+   "licence": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/ark:/20179/BNR129052",
+   "conf": 92,
+   "details": {
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "fba",
+   "path": "/images/roubaix/mort-de-francois-lepoutre-1873.jpg",
+   "kind": "document",
+   "legende": "Le Journal de Roubaix annonce sa mort dans l'omnibus, le 3 juillet 1873",
+   "source": "Journal de Roubaix, 3 juillet 1873",
+   "licence": "Domaine public ; Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1873/PRA_JRX_18730703_002.pdf",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "wibaux_dh",
+   "path": "/images/roubaix/papier-a-lettres-wibaux-florin-1906.jpg",
+   "kind": "document",
+   "legende": "Papier à lettres de l'usine Wibaux-Florin, 1906",
+   "source": "Médiathèque de Roubaix, Let 0564",
+   "licence": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/ark:/20179/BNR52630",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "wibb_sib1",
+   "path": "/images/roubaix/papier-a-lettres-wibaux-florin-1906.jpg",
+   "kind": "document",
+   "legende": "Papier à lettres de l'usine Wibaux-Florin, 1906",
+   "source": "Médiathèque de Roubaix, Let 0564",
+   "licence": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+   "url": "https://www.bn-r.fr/ark:/20179/BNR52630",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, 24 décembre 2026"
+   }
+  }
+ ],
+ "recits": [
+  {
+   "ord": 109,
+   "data": {
+    "t": "Mort dans l'omnibus de Tourcoing",
+    "p": "1873",
+    "a": 1873,
+    "b": 1873,
+    "th": "Société",
+    "ids": [
+     "fba",
+     "parent_jp"
+    ],
+    "x": [
+     "Mardi 1er juillet 1873. François Lepoutre, 61 ans, rentre à Roubaix par l'omnibus, la grande voiture à chevaux qui fait la liaison avec Tourcoing.",
+     "C'est un homme connu. Il dirige une filature de coton. Il est aussi marguillier de Notre-Dame, l'un de ceux qui gèrent les biens de l'église.",
+     "Tout à coup, il vomit du sang. La voiture s'arrête devant chez lui, rue de la Fosse-aux-Chênes. Au moment où on le descend, il meurt. Le Journal de Roubaix parle d'une rupture d'anévrisme : une artère a cédé.",
+     "L'article tient en quelques lignes, entre un inconnu retrouvé sans connaissance près d'une église et le programme de la fanfare. Il finit ainsi : toute la ville l'estimait, et sa mort cause des « regrets universels ».",
+     "Son fils Pierre-François a 22 ans. Sept mois plus tard, il épouse Jeanne Wibaux. C'est d'eux que descend Carole."
+    ],
+    "fi": 93,
+    "hy": "Le journal ne donne que l'initiale de son prénom, mais le nom de sa femme (Parent), la rue, le métier et la date concordent.",
+    "s": "Journal de Roubaix, 3 juillet 1873, page 2 ; état civil de Roubaix.",
+    "L": [
+     [
+      "L'article du Journal de Roubaix (Bn-R)",
+      "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1873/PRA_JRX_18730703_002.pdf"
+     ]
+    ],
+    "img": [
+     {
+      "f": "/images/roubaix/mort-de-francois-lepoutre-1873.jpg",
+      "t": "Le Journal de Roubaix, 3 juillet 1873",
+      "c": "Domaine public ; Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+      "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1873/PRA_JRX_18730703_002.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "ord": 110,
+   "data": {
+    "t": "Le livre de caisse de Mme Lepoutre",
+    "p": "1885-1904",
+    "a": 1885,
+    "b": 1904,
+    "th": "Industrie",
+    "ids": [
+     "wibaux_j",
+     "pf1851"
+    ],
+    "x": [
+     "Roubaix, 17 juin 1885. Quelqu'un ouvre un grand registre neuf. Dans un coin, il écrit A.M.D.G., « pour la plus grande gloire de Dieu ». Puis la première ligne : 790 francs versés en caisse.",
+     "C'est la caisse de Lepoutre-Wibaux, une petite fabrique de fil à coudre, 50 rue du Général-Chanzy. Les patrons ont 34 et 31 ans : Pierre-François Lepoutre et sa femme, Jeanne Wibaux. Ils ont eu cinq enfants, nés entre 1875 et 1882.",
+     "Le livre dit tout. La paie, chaque samedi. Le gaz. L'huile des machines. Les balayures de coton, que l'on revend. Et une ligne qui revient souvent : « Pris par Mme Lepoutre pour ménage ». 300 francs le 8 juillet, 150 francs dix jours plus tard. La caisse de la fabrique est aussi celle de la maison.",
+     "Le 26 avril 1899, Pierre-François meurt en Belgique, à 48 ans. Trois jours plus tard, c'est samedi : la paie est versée, comme d'habitude. Jeanne continue.",
+     "Lundi 5 décembre 1904, deux clients paient : 39,50 francs et 272,70 francs. Juste en dessous, deux mots : « Argent perdu ». 312,20 francs, exactement la somme des deux. C'est une semaine de paie.",
+     "Le livre s'arrête le 31 décembre 1904, avec 81,95 francs en caisse. Jeanne vit encore vingt-cinq ans et meurt en octobre 1930 chez l'un de ses fils, curé à côté de Lille. La cheminée de la fabrique, elle, a tenu jusqu'en 2019."
+    ],
+    "fi": 91,
+    "hy": "Le livre ne dit pas qui tient la plume. Un journal parle d'un jugement du 23 avril 1885 contre Pierre-François, « manufacturier », deux mois avant l'ouverture du livre : on ne sait pas encore s'il s'agit d'une faillite.",
+    "s": "Registre comptable Lepoutre-Wibaux, 1885-1904 (médiathèque de Roubaix, Ms 345) ; Journal de Roubaix, 19 octobre 1930 ; photos de la cheminée (collection Daniel Labbé, Bn-R).",
+    "L": [
+     [
+      "Feuilleter le livre de caisse (médiathèque de Roubaix)",
+      "https://www.bn-r.fr/ark:/20179/BNR129052"
+     ],
+     [
+      "La cheminée de la fabrique, avant 2019 (Bn-R)",
+      "https://www.bn-r.fr/ark:/20179/BNR123472"
+     ],
+     [
+      "L'avis de décès de Jeanne, Journal de Roubaix, 1930",
+      "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1930/PRA_JRX_19301019_005.pdf"
+     ]
+    ],
+    "img": [
+     {
+      "f": "/images/roubaix/livre-de-caisse-lepoutre-wibaux-1885.jpg",
+      "t": "Les premières pages, juin et juillet 1885",
+      "c": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr, Ms 345",
+      "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+     },
+     {
+      "f": "/images/roubaix/livre-de-caisse-argent-perdu-1904.jpg",
+      "t": "« Argent perdu » : 5 décembre 1904",
+      "c": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr, Ms 345",
+      "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+     }
+    ]
+   }
+  },
+  {
+   "ord": 111,
+   "data": {
+    "t": "Soixante-dix ans à l'usine",
+    "p": "1834-1904",
+    "a": 1834,
+    "b": 1904,
+    "th": "Industrie",
+    "ids": [
+     "wibb_sib1",
+     "wibaux_dh"
+    ],
+    "x": [
+     "Roubaix, 1834. Achille Wibaux a 17 ans. Il entre dans l'usine de son père, Wibaux-Florin, qui travaille le coton depuis 1810. Il n'en sortira plus.",
+     "En 1846, la maison fait construire des métiers à filer d'après des modèles anglais. La même année, Achille crée pour ses ouvriers une société de secours mutuels : chacun verse un peu, et la caisse aide les malades. D'après le Journal de Roubaix, c'est la première de la ville.",
+     "En 1848, la crise frappe Roubaix. Achille racontera souvent cette époque : il lutte pour sauver la maison, et pour faire accepter les métiers à tisser mécaniques. En 1849, l'usine n'en a que quinze, à côté de plus de quatre cents métiers à la main.",
+     "À la fin de sa vie, ses usines de Roubaix et de Lille font travailler 1 200 personnes. Son fils Pierre, lui, a choisi les grandes plaines du Montana. En 1903, le père et le fils reçoivent tous les deux la Légion d'honneur.",
+     "Achille meurt le jeudi 8 décembre 1904, à 87 ans. Le journal publie son portrait : de gros favoris blancs et un nœud papillon."
+    ],
+    "fi": 86,
+    "hy": "Presque tout vient d'un article écrit au lendemain de sa mort, donc très élogieux.",
+    "s": "Journal de Roubaix, 10 décembre 1904, page 2 ; lettre de la maison Wibaux-Florin, 8 novembre 1906 (médiathèque de Roubaix).",
+    "L": [
+     [
+      "L'article du Journal de Roubaix (Bn-R)",
+      "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+     ],
+     [
+      "Le papier à lettres de l'usine, 1906 (Bn-R)",
+      "https://www.bn-r.fr/ark:/20179/BNR52630"
+     ]
+    ],
+    "img": [
+     {
+      "f": "/images/roubaix/achille-wibaux-1904.jpg",
+      "t": "Achille Wibaux, dessiné dans le journal en 1904",
+      "c": "Domaine public ; Médiathèque de Roubaix, en ligne sur www.bn-r.fr",
+      "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1904/PRA_JRX_19041210_002.pdf"
+     },
+     {
+      "f": "/images/roubaix/papier-a-lettres-wibaux-florin-1906.jpg",
+      "t": "L'usine sur son papier à lettres, 1906",
+      "c": "Médiathèque de Roubaix, en ligne sur www.bn-r.fr, Let 0564",
+      "u": "https://www.bn-r.fr/ark:/20179/BNR52630"
+     }
+    ]
+   }
+  }
+ ]
+}

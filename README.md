@@ -35,7 +35,7 @@ passage ouvre la fiche au bon endroit.
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
 - **Constellation** : les 165 personnes les plus proches en 3D.
 - **Métiers** : parmi ceux qui travaillaient, la part de chaque secteur (terre, textile, commerce…), son évolution d'un siècle à l'autre, branche par branche, la place des femmes, la transmission de père en fils et les charges (échevin, bailli…). Filtres : côté Carole ou Olivier, hommes ou femmes, ancêtres directs. Classement dans `lib/metiers.js`.
-- **Récits** : les notices d'historien, avec leur fiabilité et une image (portraits des personnages, document ou lieu) ; sur
+- **Récits** : les notices d'historien, avec leur fiabilité et des images (portraits des personnages, document ancien ou lieu ; toucher un document l'ouvre en grand) ; sur
   grand écran, un premier récit tiré au hasard est ouvert ; « Récit précédent » et « Récit suivant » suivent l'ordre du temps,
   « Lire un récit au hasard » est à part. En haut, **« Ce jour-là »** : naissances et décès à la date du jour.
 - **Imprimer** : la roue de Carole et Olivier ou celle d'une personne, sur une page A4 ou A3, à imprimer, à enregistrer en PDF

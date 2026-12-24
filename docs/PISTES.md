@@ -883,6 +883,27 @@ L'inventaire nomme la seconde femme de Louis Benoît Marie Thérèse de Kytspott
 - **Madame Élisabeth** : la nourrice, Marie Madeleine Bonnet, femme de Charles Rabourdin de Blancheface ; rattachement par un arbre en ligne, acte à lire.
 - **Images des personnalités (24 décembre 2026)** : trouvées sur Wikimedia Commons, sauf : Marguerite Ceribelli (rien de libre ; ses statues de Conflans sont sur la base POP, droits réservés), Pierre Wibaux (photo de presse de sa statue mise en ligne par un tiers, licence douteuse, pas prise ; à la place sa page du registre des éleveurs de 1894 et sa maison ; une photo de la statue de Wibaux, Montana, serait mieux), le père Théodore Wibaux (l'édition anglaise de sa vie, 1887, sur archive.org, n'a pas de portrait en tête ; voir l'édition française illustrée de Desclée, 1891), l'évêque Trower (portraits : seulement des photographies ; image prise : sa tombe ; il peignait, une aquarelle de l'Alhambra de 1865 est à la Tate). Émile Rabourdin peint par Narcisse Rabier (1891, musée d'Orléans) et « Madame Dagoty et ses deux filles » (musée des Arts décoratifs de Bordeaux) : photos à demander aux musées.
 
+## Roubaix : Lepoutre et Wibaux, presse et archives (24 décembre 2026, Roman)
+
+Fait : mort de François Lepoutre (1873), livre de caisse Lepoutre-Wibaux (1885-1904), nécrologies d'Achille et de Willebaud Wibaux, quatre
+décès confirmés par le journal. Trace : `scripts/archives/2026-12-24-roubaix-lepoutre-wibaux.*`.
+
+**Méthode (Bn-R, médiathèque de Roubaix, sans compte).** Une page du Journal de Roubaix :
+`https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/AAAA/PRA_JRX_AAAAMMJJ_00N.pdf` (N = page). Le fichier contient le texte (`pdftotext`), parfois avec les
+lettres espacées. Attendre au moins 3 secondes entre deux demandes, sinon les réponses sont vides. Chercher à partir d'une date connue : l'avis paraît 1 à 3 jours
+après le décès, la colonne « état civil » 2 à 3 jours après. Les images se réutilisent sans but commercial avec la mention « Médiathèque de Roubaix, en ligne sur www.bn-r.fr » ;
+les photos récentes de la collection Daniel Labbé (cheminée Lepoutre-Wibaux) : lien seulement, pas de copie.
+
+À suivre :
+- **Jugement du 23 avril 1885 contre Pierre-François Lepoutre** (`pf1851`), « manufacturier » : faillite ou autre ? Le livre de caisse s'ouvre deux mois plus tard. Journal du
+  23 avril au 8 mai 1885 fouillé : rien trouvé. À chercher : tribunal de commerce de Roubaix (Archives du Nord).
+- **Le fils curé de Lomme-Mont-à-Camp en 1930** : Édouard (1881-1937) ou Maurice (1882-1940) Lepoutre ? La Semaine religieuse de Lille le dirait.
+- **Bonami Wibaux**, père de Jeanne : date exacte de sa mort (1898) et article du journal.
+- **Henri Joseph Lepers-Agache**, Mouvaux, janvier 1887 : lien avec Adèle Agache (`agache_ac`) à chercher.
+- **Arbre des Pennehouat fait par sœur Geneviève** (`pen_sib2`, morte en 2020) : qui l'a gardé ? Question ajoutée à la page « Questions à poser en famille ».
+  Demander aussi à la communauté de Gouarec : elle en tenait les archives.
+- Gallica reste bloqué dans le navigateur intégré (page de contrôle) : l'accident de M. Pennehouat en 1938 n'est toujours pas lu.
+
 ## Faits divers (24 décembre 2026, Roman)
 
 **Méthode.**

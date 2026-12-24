@@ -337,6 +337,11 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `borner(v)` (`lib/photos.js`), à mettre dans `onLoad` : ramène un cadrage qui dépasserait du bord de l'image.
 - Wikimedia : essais serrés = attente de 10 minutes (`retry-after: 600`). Demander les largeurs standard (960), une image à la fois, 50 secondes après un refus.
 
+
+- Images d'un récit : champ `img` facultatif dans le récit, une liste `{ f, t, c, u }` = fichier (`/images/…`, dossier `public`), légende, crédit, page d'origine.
+  Elles passent après les portraits des personnes du récit (quatre images au plus), entières, et s'ouvrent en grand au toucher (`imagesDuRecit`, `lib/recits.js`).
+- `images.path` accepte aussi un fichier du site (`/images/roubaix/…`), en plus du compartiment `documents` et des adresses web (`docUrl`, `lib/photos.js`).
+
 ## Recherche dans tout le site (24 décembre 2026, Roman)
 
 - `lib/recherche.js` (`chercher`) : personnes (`searchPeople`, `lib/model.js`), récits, et textes des fiches (`arc`, `an`, `note`, `dec`), préparés
