@@ -1011,7 +1011,7 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
   10 janvier 1752), Letellier-Friboulet (Criquebeuf, février **1731**, et non 1730) ; baptêmes de Jacques Poret (26 septembre 1725) et de Marie Anne Poret (16 janvier 1752).
 - **Doutes levés** : le mari de Catherine Leleu est Pierre Poret ; Marie « Legembre » est bien écrit ainsi ; la mère de Suzanne Friboulet est Geneviève Chicot.
 - **Reste** : baptême de François Certain (registres de Bléville de 1686, 1690, 1691, 1692, 1696, 1697 ; 1687 presque illisible), sa sépulture (après le milieu de 1752 ?), mariage de François
-  Certain et de Marie Morin, baptême de Jeanne Angélique Gimay (1705-1707, 1712-1714), mariage de Jean Vivier et de Marguerite Martin, parents de Pierre Poret (Pierre et Geneviève Heuzé ?),
+  Certain et de Marie Morin, baptême de Jeanne Angélique Gimay (1705-1707, 1712-1714), mariage de Jean Vivier et de Marguerite Martin,
   mariages de 1678 (Froberville) et de 1700 (Les Loges).
 - **À rattacher** : François et Guillaume Certain, frères, à Bléville en 1689 ; Jean Certain, mort à Bléville le 20 janvier 1751 à 45 ans, avec deux fils, Jean et Jean-Baptiste
   (4 E 2740, vue 19) ; Charles Certain, témoin en 1736 ; André Certain, cousin germain, tuteur en 1767.
@@ -1019,4 +1019,12 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
   image : `<adresse>/<x,y,l,h>/<largeur>,/0/default.jpg` (largeur jamais plus grande que la zone demandée).
 
 **Tourcoing, table des sépultures 1656-1716** (`0dtgv3p4zsj9`, vues 35-36 et 80) : Guillaume Dervaux en 1706, 1709 et 1711 ; Jean Dervaux en 1671 et 1709 ; Marie Honoré en 1715.
-La table ne donne ni le jour ni le conjoint : actes à lire dans le registre 1694-1715 (`zk3lwv9g2qnd`).
+Le registre 1694-1715 (`zk3lwv9g2qnd`) n'a que des listes de noms (1711 : vues 490-491, un Guillaume Dervaux en avril ; 1715 : vues 617-618, Marie Honoré le 24 septembre),
+sans conjoint ni âge : **elles ne permettent pas de dire lequel des trois Guillaume est le nôtre**. Autre voie : parrains des enfants, actes notariés (partages, contrats de mariage).
+
+**Poret de Vattetot (24 décembre 2026, suite)** : Pierre (v. 1690-1750) rattaché à Pierre (1656-1708) et Geneviève Heuzé, puis à Jean Poret et Jeanne Violette (mariage du 6 mai 1679, `2e63e669703099d382852a24f6c3ad8e`,
+vue 11). Preuves : même façon de signer, Pierre Decultot témoin en 1708 et 1725, deux arbres en ligne d'accord sur le lien. Baptême de Pierre pas trouvé (registre de 1690 incomplet ; un arbre le dit né en 1702).
+À lire : naissance de 1656 (`3 E 334`), parents de Geneviève Heuzé (mère Catherine …), baptême de Catherine Leleu (v. 1695 ; année 1695 presque entièrement perdue), sens du mot « perquilleux ».
+
+**Autres Certain de Bléville (4 E 2740, 1750-1754)** : Pierre Certain, mort subitement en mai 1754 à 70 ans (vue 62 ; gendre Philippe Quemin, neveu François Hérault) ; Jacques Certain, 4 ans, enterré le 7 mars 1754
+(vue 59 ; frères Jean et Pierre). Pierre, né vers 1684, pourrait être un frère ou un cousin de François (v. 1688). La sépulture de François n'a pas été vue de 1750 à 1754, mais la lecture était rapide.

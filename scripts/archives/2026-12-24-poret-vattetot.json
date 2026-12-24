@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Branche Certain : ascendance Poret, actes lus à Vattetot-sur-Mer",
+ "fiches_creees": {
+  "co_heuzeg": {
+   "n": "Geneviève Heuzé",
+   "b": "v. 1655",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Pierre Poret",
+     "id": "co_poretp"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Poret",
+     "id": "fv_poret0"
+    },
+    {
+     "n": "Catherine Poret",
+     "id": "co_poretca"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1679-05-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1678-1680, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Vattetot-sur-Mer, le 6 mai 1679, de Pierre Poret, fils cadet de Jean Poret et de Jeanne Violette, et de Geneviève Heuzé, dont la mère se prénomme Catherine (nom difficile à lire). Jeanne Violette et Jean-Baptiste Heuzé sont présents. Pierre signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2e63e669703099d382852a24f6c3ad8e/dao/0/11",
+     "conf": 90
+    }
+   ]
+  },
+  "co_poretca": {
+   "n": "Catherine Poret",
+   "b": "1680",
+   "d": "24 janvier 1758, Vattetot-sur-Mer",
+   "note": "",
+   "sp": "Pierre Decultot (1703)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Poret",
+     "id": "co_poretp"
+    },
+    {
+     "n": "Geneviève Heuzé",
+     "id": "co_heuzeg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Poret",
+     "id": "fv_poret0"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1703",
+     "k": "fait",
+     "s": "Geneanet, arbre de Lionel Robert (francoise39)",
+     "t": "Mariage de Catherine Poret (1680-1758) et de Pierre Decultot (1674-1733) en 1703, d'après des arbres en ligne. Acte à lire.",
+     "u": "https://gw.geneanet.org/francoise39?lang=en&m=N&v=poret",
+     "conf": 60
+    }
+   ]
+  },
+  "co_poretj": {
+   "n": "Jean Poret",
+   "b": "v. 1603",
+   "d": "v. 1698",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Violette",
+     "id": "co_violettej"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Poret",
+     "id": "co_poretp"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates reprises d'un arbre en ligne, à vérifier.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1679-05-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1678-1680, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Vattetot-sur-Mer, le 6 mai 1679, de Pierre Poret, fils cadet de Jean Poret et de Jeanne Violette, et de Geneviève Heuzé, dont la mère se prénomme Catherine (nom difficile à lire). Jeanne Violette et Jean-Baptiste Heuzé sont présents. Pierre signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2e63e669703099d382852a24f6c3ad8e/dao/0/11",
+     "conf": 90
+    }
+   ]
+  },
+  "co_poretp": {
+   "n": "Pierre Poret",
+   "b": "25 septembre 1656, Vattetot-sur-Mer",
+   "d": "février 1708, Vattetot-sur-Mer",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Geneviève Heuzé",
+     "id": "co_heuzeg"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jean Poret",
+     "id": "co_poretj"
+    },
+    {
+     "n": "Jeanne Violette",
+     "id": "co_violettej"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Pierre Poret",
+     "id": "fv_poret0"
+    },
+    {
+     "n": "Catherine Poret",
+     "id": "co_poretca"
+    }
+   ],
+   "sib": [],
+   "unc": "Date de naissance reprise d'un arbre en ligne ; l'acte de sépulture lui donne 50 ans, ce qui concorde.",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1679-05-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1678-1680, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Vattetot-sur-Mer, le 6 mai 1679, de Pierre Poret, fils cadet de Jean Poret et de Jeanne Violette, et de Geneviève Heuzé, dont la mère se prénomme Catherine (nom difficile à lire). Jeanne Violette et Jean-Baptiste Heuzé sont présents. Pierre signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2e63e669703099d382852a24f6c3ad8e/dao/0/11",
+     "conf": 90
+    },
+    {
+     "d": "1708-02-13",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1708-1710, vue 1, lu le 24 décembre 2026",
+     "t": "Pierre Poret est enterré à Vattetot-sur-Mer le 13 février 1708, à 50 ans. Un autre Pierre Poret, sans doute son fils, et Pierre Decultot, son gendre d'après des arbres en ligne, signent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/f4738e8f9ae8147b9b127cccdac188bd/dao/0/1",
+     "conf": 85
+    }
+   ]
+  },
+  "co_violettej": {
+   "n": "Jeanne Violette",
+   "b": "v. 1620",
+   "d": "ap. 1679",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean Poret",
+     "id": "co_poretj"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Poret",
+     "id": "co_poretp"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1679-05-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1678-1680, vue 11, lu le 24 décembre 2026",
+     "t": "Mariage à Vattetot-sur-Mer, le 6 mai 1679, de Pierre Poret, fils cadet de Jean Poret et de Jeanne Violette, et de Geneviève Heuzé, dont la mère se prénomme Catherine (nom difficile à lire). Jeanne Violette et Jean-Baptiste Heuzé sont présents. Pierre signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2e63e669703099d382852a24f6c3ad8e/dao/0/11",
+     "conf": 90
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_poret0": {
+   "b": "",
+   "d": "av. 1752",
+   "par": [],
+   "sib": [],
+   "unc": "Appelé Jacques dans l'arbre en ligne d'origine ; les actes de 1725 et de 1752 disent Pierre. Ses parents seraient Pierre Poret et Geneviève Heuzé (arbre en ligne, à prouver).",
+   "arc": [
+    {
+     "d": "1725-02-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1716-1730, vue 45, lu le 24 décembre 2026",
+     "t": "Mariage de Pierre Poret et de Catherine Leleu à Vattetot-sur-Mer, le 4 février 1725. Pierre signe. L'acte ne nomme pas leurs parents.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a5fb406a1269a6e5a0de8ab31bd0616e/dao/0/45",
+     "conf": 90
+    },
+    {
+     "d": "1725-09-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3032, Vattetot-sur-Mer, registre paroissial 1716-1730, vue 47, lu le 24 décembre 2026",
+     "t": "Baptême de Jacques Poret à Vattetot-sur-Mer, le 26 septembre 1725. Il est né la veille, fils de Pierre Poret et de Catherine Leleu.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a5fb406a1269a6e5a0de8ab31bd0616e/dao/0/47",
+     "conf": 95
+    },
+    {
+     "d": "1752-01-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 3034, Vattetot-sur-Mer, registre paroissial 1751-1760, vue 14, lu le 24 décembre 2026",
+     "t": "Mariage à Vattetot-sur-Mer, le 10 janvier 1752, de Jacques Poret, journalier, environ 25 ans, fils de feu Pierre Poret et de Catherine Leleu, et de Geneviève Letellier, environ 20 ans, fille de Robert Letellier, matelot à Froberville, et de feue Suzanne Friboulet. Les époux ne savent pas écrire.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ef2ed672aab9d76e2b1bee2e7e9ab828/dao/0/14",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
