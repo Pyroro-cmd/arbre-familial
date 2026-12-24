@@ -1,0 +1,325 @@
+{
+ "auteur": "Roman",
+ "personnes": [
+  {
+   "id": "jacques_fabien",
+   "archives": [
+    {
+     "d": "1711",
+     "k": "verifier",
+     "s": "Wikipédia (anglais)",
+     "t": "Naissance 1711 selon l'arbre et Wikipédia, 1716 selon le Met. Décès le 30 décembre 1785 selon l'arbre, le 25 janvier 1786 selon Wikipédia.",
+     "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"
+    },
+    {
+     "d": "1746",
+     "k": "oeuvre",
+     "s": "Wellcome Collection",
+     "t": "« Myologie complète en couleur et grandeur naturelle » (1746), avec l'anatomiste Duverney : 20 planches en couleurs. Un exemplaire est exposé au Met (galerie 099), un autre est numérisé et libre de droits à la Wellcome Collection.",
+     "u": "https://wellcomecollection.org/works/xzk952y4"
+    },
+    {
+     "d": "1748",
+     "k": "oeuvre",
+     "s": "Wikipédia (anglais)",
+     "t": "« Anatomie de la tête » (1748) et « Anatomie générale des viscères » ; avec ses fils, deux recueils de portraits d'hommes et de femmes célèbres (1770 et 1772).",
+     "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"
+    },
+    {
+     "k": "oeuvre",
+     "d": "1770",
+     "t": "Il dessine et grave le portrait du compositeur Jean-Philippe Rameau, vers 1770.",
+     "s": "Bibliothèque nationale de France, sur Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:J._Ph._Rameau_-_estampe_-_G._Dagoty_del_et_Sculp._-_btv1b8423876f.jpg",
+     "conf": 90
+    },
+    {
+     "k": "oeuvre",
+     "d": "1772-06",
+     "t": "Il grave en couleurs le portrait de Voltaire, d'après Maurice Quentin de La Tour, en juin 1772. Voltaire est encore vivant : la « Galerie universelle » ne montre que des célébrités de l'époque.",
+     "s": "Bibliothèque nationale de France, estampe de la « Galerie universelle »",
+     "u": "https://gallica.bnf.fr/ark:/12148/btv1b10025387k",
+     "conf": 95
+    },
+    {
+     "d": "",
+     "k": "fonction",
+     "s": "Metropolitan Museum of Art",
+     "t": "Graveur privilégié du roi : il obtient une licence royale pour sa gravure en couleurs à quatre plaques (manière noire), dérivée du procédé à trois couleurs de son maître Jacob Christoph Le Blon, auquel il ajoute une plaque noire.",
+     "u": "https://www.metmuseum.org/art/collection/search/349069"
+    },
+    {
+     "d": "",
+     "k": "fait",
+     "s": "Metropolitan Museum of Art",
+     "t": "Il fonde le premier journal scientifique illustré français.",
+     "u": "https://www.metmuseum.org/toah/works-of-art/28.52.2"
+    },
+    {
+     "d": "",
+     "k": "oeuvre",
+     "s": "Catalogue de la BnF",
+     "t": "Plusieurs planches de la Myologie sont décrites au département des Estampes de la BnF.",
+     "u": "https://catalogue.bnf.fr/ark:/12148/cb44559716d"
+    },
+    {
+     "d": "",
+     "k": "fonction",
+     "s": "Wikipédia (anglais)",
+     "t": "Membre de l'Académie des sciences, arts et belles-lettres de Dijon.",
+     "u": "https://en.wikipedia.org/wiki/Jacques_Gautier_d%27Agoty"
+    }
+   ]
+  },
+  {
+   "id": "edo_sib1",
+   "archives": [
+    {
+     "k": "oeuvre",
+     "d": "1770",
+     "t": "Il grave le portrait de l'écrivaine Françoise de Graffigny, en 1770.",
+     "s": "Musée Carnavalet, sur Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Mme._de_Grafigny_1694_-_1758,_G.12578_(2_of_2).jpg",
+     "conf": 90
+    },
+    {
+     "k": "oeuvre",
+     "d": "1772",
+     "t": "Pour la « Galerie universelle » de 1772, il peint d'après nature le roi Louis XV et le chancelier Maupeou.",
+     "s": "Institut national d'histoire de l'art",
+     "u": "https://www.inha.fr/actualites/dhenri-iv-a-louis-xvi-trois-estampes-rarissimes-du-chevalier-dagoty-2/",
+     "conf": 90
+    },
+    {
+     "d": "1775",
+     "k": "oeuvre",
+     "s": "Wikipédia (anglais)",
+     "t": "Portrait en pied de Marie-Antoinette, 1775, huile sur toile de 160 × 128 cm, conservé au château de Versailles. La reine l'avait commandé pour sa mère, l'impératrice Marie-Thérèse.",
+     "u": "https://en.wikipedia.org/wiki/Portrait_of_Marie_Antoinette_(Gautier-Dagoty)"
+    },
+    {
+     "d": "1777",
+     "k": "oeuvre",
+     "s": "Google Arts & Culture",
+     "t": "Estampe en couleurs de Jean-François Janinet d'après son portrait de la reine (1777), au British Museum.",
+     "u": "https://artsandculture.google.com/asset/AQGXZnZVI83JuQ"
+    },
+    {
+     "d": "",
+     "k": "titre",
+     "s": "Wikipédia (anglais)",
+     "t": "Chevalier de l'ordre de Saint-Jean-de-Latran, d'où son surnom de « Chevalier Dagoty ».",
+     "u": "https://en.wikipedia.org/wiki/Jean-Baptiste_Andr%C3%A9_Gautier-Dagoty"
+    },
+    {
+     "d": "",
+     "k": "oeuvre",
+     "s": "Google Arts & Culture",
+     "t": "Gouache montrant la reine dans sa chambre, entourée de chanteurs, au château de Versailles.",
+     "u": "https://artsandculture.google.com/asset/cAF3-5s0Re6PTg"
+    }
+   ]
+  }
+ ],
+ "notices": [
+  {
+   "ord": 79,
+   "data": {
+    "t": "Un ancêtre commun avec Charles de Gaulle ?",
+    "p": "1524-1585",
+    "a": 1480,
+    "b": 1890,
+    "th": "Généalogie",
+    "x": [
+     "Dans les relevés de J.-H. Favre, Michel Coisne (1524-1585), échevin de Deûlémont, porte une mention inattendue : « ancêtre de Charles de Gaulle ». Carole descend de lui par deux chemins, à quatorze générations.",
+     "Le général est né à Lille en 1890 : sa mère, Jeanne Maillot, était d'une famille du Nord. Le service Geneastar de Geneanet, qui compare les arbres à ceux des personnalités, indique Michel Coisne comme ancêtre commun avec Charles de Gaulle pour plusieurs utilisateurs. Le généalogiste Jean-Louis Beaucarnot cite aussi les Masurel et les D'Halluin parmi les branches nordistes de la famille de Gaulle : deux noms également présents dans l'arbre de Carole.",
+     "Rien d'exceptionnel en soi : à quinze générations, les familles de la châtellenie de Lille partagent presque toutes des ancêtres. Mais le cousinage, s'il est exact, est réel."
+    ],
+    "ids": [
+     "fv_coisne1524",
+     "fv_coisne1550",
+     "fv_masurel1595",
+     "fv_dhalluin1540"
+    ],
+    "m": {
+     "y": 1560
+    },
+    "L": [
+     [
+      "Exemple d'arbre Geneanet indiquant Michel Coisne comme ancêtre commun avec Charles de Gaulle",
+      "https://gw.geneanet.org/mumudu62"
+     ],
+     [
+      "J.-L. Beaucarnot, La généalogie bien connue de Philippe de Gaulle (RFG, 2024)",
+      "https://www.rfgenealogie.com/node/64865"
+     ],
+     [
+      "Charles de Gaulle et le couple Coisne-Rouzé (Geneastar)",
+      "https://www.geneastar.org/celebrite/degaulle/charles-de-gaulle"
+     ]
+    ],
+    "fi": 30,
+    "hy": "Les épouses ne correspondent pas : l'arbre donne à Michel Coisne Marie Lewille pour femme, Geneastar lui donne Marie Françoise Rouzé. Il peut s'agir de deux mariages ou de deux hommes du même nom. Le lien repose sur des arbres en ligne pour le XVIe siècle. Que les Masurel et D'Halluin de la famille de Gaulle soient les mêmes que ceux de l'arbre n'est pas vérifié.",
+    "s": "Arbre (Favre) ; Geneastar ; RFG."
+   }
+  },
+  {
+   "ord": 101,
+   "data": {
+    "t": "Jean-Jacques Rousseau est-il un cousin ?",
+    "p": "1549-1778",
+    "a": 1549,
+    "b": 1778,
+    "th": "Généalogie",
+    "ids": [
+     "rousseau_ma",
+     "fv_rousseau0",
+     "jacques_fabien"
+    ],
+    "x": [
+     "L'arbre d'Olivier compte bien des Rousseau. Marie Anne Rousseau, morte en 1710, est son ancêtre à neuf générations. Elle avait épousé Robert Thirouin en 1700, d'après plusieurs arbres en ligne. Son père s'appelait Denis Rousseau : on ne sait rien de plus sur lui.",
+     "Le philosophe, lui, naît à Genève en 1712. Sa famille venait pourtant de France : son ancêtre Didier Rousseau, un libraire né à Paris, s'était réfugié à Genève vers 1549, sans doute à cause de sa foi protestante. On dit parfois que cette famille venait de Montlhéry, au sud de Paris.",
+     "Aucun document ne relie les deux familles. Pour qu'elles soient parentes, il faudrait un ancêtre commun d'avant 1549, bien plus ancien que Denis. Et le nom ne prouve rien : Rousseau veut dire « petit roux », et beaucoup de familles le portent sans avoir de lien entre elles.",
+     "Du côté de Carole, un ancêtre a vécu dans le même monde que lui : le graveur Jacques-Fabien Gautier-Dagoty. Il a été élu à l'Académie de Dijon, celle qui avait rendu Rousseau célèbre en lui donnant son prix en 1750. En 1772, il grave en couleurs Voltaire, le grand adversaire de Rousseau. La série montre aussi d'Alembert, Louis XV et Frédéric II de Prusse. Rousseau n'est pas parmi les huit portraits publiés."
+    ],
+    "fi": 80,
+    "hy": "Les parents de Denis Rousseau sont inconnus : l'acte de mariage de sa fille, en 1700, est à trouver. La date d'élection de Jacques-Fabien à l'Académie de Dijon n'est pas connue. Attention à un homonyme : le Gautier qui a critiqué Rousseau en 1751 était Joseph Gautier, professeur à Nancy, pas le graveur.",
+    "s": "Revue française de généalogie ; arbres en ligne (Geneanet) ; BnF ; vente Aristophil.",
+    "L": [
+     [
+      "Les origines françaises de Rousseau (Revue française de généalogie)",
+      "https://www.rfgenealogie.com/node/3558"
+     ],
+     [
+      "Les Rousseau dans l'arbre « pierfit » (Geneanet)",
+      "https://gw.geneanet.org/pierfit?lang=fr&m=N&v=rousseau"
+     ],
+     [
+      "Voltaire gravé par Gautier-Dagoty (Gallica)",
+      "https://gallica.bnf.fr/ark:/12148/btv1b10025387k"
+     ],
+     [
+      "Les huit portraits de la « Galerie universelle »",
+      "http://www.collections-aristophil.com/lot/93759/9458371?npp=150"
+     ],
+     [
+      "L'Académie de Dijon et Rousseau (Wikipédia, en anglais)",
+      "https://en.wikipedia.org/wiki/Acad%C3%A9mie_des_Sciences,_Arts_et_Belles-Lettres_de_Dijon"
+     ]
+    ]
+   }
+  },
+  {
+   "ord": 102,
+   "data": {
+    "t": "Deux cardinaux et un patron de presse parmi les cousins",
+    "p": "1535-1973",
+    "a": 1535,
+    "b": 1973,
+    "th": "Généalogie",
+    "ids": [
+     "fv_delebecque1555",
+     "fv_delespaul1556",
+     "fv_castel1570_1",
+     "fv_lezy1570",
+     "fv_castel1602"
+    ],
+    "x": [
+     "À Roubaix, vers 1580, Philippe Delebecque est échevin, c'est-à-dire l'un des hommes qui dirigent la ville. Avec sa femme Marguerite Marie Delespaul, il est l'ancêtre de Carole à douze générations. Il a eu beaucoup d'autres descendants, dont certains sont devenus célèbres.",
+     "D'après les arbres publiés sur Geneanet, ce couple est aussi l'ancêtre du cardinal Achille Liénart, évêque de Lille de 1928 à 1968, et de Jean Prouvost, l'industriel de Roubaix qui a lancé Paris Match.",
+     "Un autre couple de Roubaix, Jean Castel et Marguerite Lézy, est donné comme ancêtre de Marcel Lefebvre, l'archevêque né à Tourcoing en 1905 et connu pour son opposition aux réformes du concile Vatican II. Leur fille Antoinette Jeanne et son mari Michel Courouble seraient les ancêtres d'un second cardinal : Joseph Lefebvre, né à Tourcoing en 1892 et mort à Bourges en 1973.",
+     "Ces cousinages sont lointains, environ douze générations. Ils n'ont rien de rare : Roubaix et Tourcoing étaient alors de petites villes, où les mêmes familles se mariaient entre elles. Beaucoup de gens du Nord ont donc ces cousins-là."
+    ],
+    "fi": 50,
+    "hy": "Les couples portent les mêmes noms dans l'arbre et sur Geneanet, mais ces liens viennent d'arbres en ligne, sans acte lu. Les lignées des personnalités restent à suivre une par une.",
+    "s": "Cousinages célèbres de Geneanet et Geneastar, comparés à l'arbre.",
+    "L": [
+     [
+      "Delebecque-Delespaul : Achille Liénart et Jean Prouvost (Geneanet)",
+      "https://gw.geneanet.org/mariegoeminne"
+     ],
+     [
+      "Castel-Courouble : Joseph Lefebvre (Geneanet)",
+      "https://gw.geneanet.org/monestierfr/cousinstar"
+     ],
+     [
+      "Castel-Lézy : Marcel Lefebvre (Geneastar)",
+      "https://en.geneastar.org/cousins/lefebvrem?page=2"
+     ]
+    ]
+   }
+  }
+ ],
+ "images": [
+  {
+   "person_id": "edouard",
+   "path": "https://arbre-familial-indol.vercel.app/images/personnalites/edouard-met.jpg",
+   "kind": "portrait",
+   "legende": "Édouard Gautier-Dagoty, gravé en couleurs par Carlo Lasinio",
+   "source": "Metropolitan Museum of Art, sur Wikimedia Commons",
+   "licence": "CC0, Carlo Lasinio",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edouard_Gautier-Dagoty_MET_DT9751.jpg",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, Wikimedia Commons, 24 décembre 2026",
+    "visage": {
+     "x": 0.51,
+     "y": 0.37,
+     "r": 0.2
+    }
+   }
+  },
+  {
+   "person_id": "jacques_fabien",
+   "path": "https://arbre-familial-indol.vercel.app/images/personnalites/voltaire.jpg",
+   "kind": "document",
+   "legende": "Voltaire, gravé en couleurs par Jacques-Fabien Gautier-Dagoty en 1772",
+   "source": "Bibliothèque nationale de France, sur Wikimedia Commons",
+   "licence": "Domaine public",
+   "url": "https://commons.wikimedia.org/wiki/File:Arouet_de_Voltaire._-_Galerie_universelle_-_(estampe)_(%C3%89tat_avec,_sous_les_mots_%22Peint_par_de_La_Tour%22,_la_mention_-_%22avec_Priv._du_Roi%22)_-_._-_Peint_par_de_La_Tour._Grav%C3%A9_par_Gautier_Dagoty_P%C3%A8re_-_Juin_1772..._-_btv1b10025387k.jpg",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, Wikimedia Commons, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "jacques_fabien",
+   "path": "https://arbre-familial-indol.vercel.app/images/personnalites/rameau.jpg",
+   "kind": "document",
+   "legende": "Le compositeur Rameau, dessiné et gravé par Jacques-Fabien Gautier-Dagoty",
+   "source": "Bibliothèque nationale de France, sur Wikimedia Commons",
+   "licence": "Domaine public",
+   "url": "https://commons.wikimedia.org/wiki/File:J._Ph._Rameau_-_estampe_-_G._Dagoty_del_et_Sculp._-_btv1b8423876f.jpg",
+   "conf": 90,
+   "details": {
+    "trouve_par": "Claude, Wikimedia Commons, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "edo_sib1",
+   "path": "https://arbre-familial-indol.vercel.app/images/personnalites/dubarry.jpg",
+   "kind": "document",
+   "legende": "Madame du Barry, gravée par Jean-Baptiste-André Gautier-Dagoty d'après Drouais",
+   "source": "National Gallery of Art, sur Wikimedia Commons",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste-Andr%C3%A9_Gautier_Dagoty_after_Fran%C3%A7ois-Hubert_Drouais,_Madame_du_Barry,_NGA_2904.jpg",
+   "conf": 95,
+   "details": {
+    "trouve_par": "Claude, Wikimedia Commons, 24 décembre 2026"
+   }
+  },
+  {
+   "person_id": "edo_sib1",
+   "path": "https://arbre-familial-indol.vercel.app/images/personnalites/graffigny.jpg",
+   "kind": "document",
+   "legende": "L'écrivaine Françoise de Graffigny, gravée par Jean-Baptiste-André Gautier-Dagoty en 1770",
+   "source": "Musée Carnavalet, sur Wikimedia Commons",
+   "licence": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mme._de_Grafigny_1694_-_1758,_G.12578_(2_of_2).jpg",
+   "conf": 90,
+   "details": {
+    "trouve_par": "Claude, Wikimedia Commons, 24 décembre 2026"
+   }
+  }
+ ]
+}
