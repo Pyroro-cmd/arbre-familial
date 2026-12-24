@@ -1,44 +1,89 @@
+---
+nom: Arbre de Carole et Olivier
+couleurs:
+  bleu-nuit: "#2E4552"
+  vert-eau: "#4F9B8F"
+  jaune: "#E3C577"
+  orange: "#E8A66C"
+  terre-cuite: "#D87659"
+  encre: "#1B2A32"
+  texte-secondaire: "#566872"
+  lien: "#2A756B"
+  mere: "#C0512F"
+  fond: "#FFFFFF"
+  fond-doux: "#F2F6F7"
+  bouton-doux: "#E9EFF1"
+police: Figtree (400, 600, 700, 800)
+tailles: [11, 13, 14, 15, 17, 20, 24, 30]
+rayons: { image-et-champ: 10-18, panneau-et-bloc: 20, bouton: 999 }
+ombre: une seule, --pose
+---
+
 # DESIGN.md : l'apparence du site
 
-À lire avant de changer une couleur, une taille ou la place d'un bouton. Fait le 24 décembre 2026 avec la palette de Roman et les
-règles du skill « Impeccable » (https://github.com/pbakaus/impeccable, licence Apache 2.0).
+À lire avant de changer une couleur, une taille ou la place d'un bouton. Version du 24 décembre 2026, deuxième du jour : la première
+(titres à empattements, angles droits, filets noirs) faisait « poussiéreux » (Roman). Format et principes tirés de
+https://github.com/VoltAgent/awesome-design-md (licence MIT ; fiches lues : Airbnb, Miro, Figma, Notion). On a pris leurs principes, pas
+leur apparence : les couleurs sont celles de Roman.
 
-## La palette de Roman
+## L'idée
+
+**Le cadre est blanc et calme, la couleur vient de la famille.** Bandeau, menus et boutons sont blancs, gris clair ou bleu nuit. Les
+couleurs vives sont réservées aux personnes (roue, branches, fiche) et à quelques blocs pleins qui racontent quelque chose.
+
+## Couleurs
 
 | Nom | Couleur | Rôle |
 |---|---|---|
-| bleu nuit | `#2E4552` | bandeau, choix en cours, bouton principal, centre de la roue, **père** |
-| vert d'eau | `#4F9B8F` | page ouverte, interrupteur allumé, barres des métiers, contour au clavier |
-| jaune | `#E3C577` | « i » d'un récit, onglet ouvert dans le bandeau, texte sélectionné |
+| bleu nuit | `#2E4552` | choix en cours, bouton principal, centre de la roue, bloc « récit », **père** |
+| vert d'eau | `#4F9B8F` | interrupteur allumé, barres des métiers, curseur du temps, contour au clavier |
+| jaune | `#E3C577` | « Ce jour-là », lettre du « i », trait sous l'onglet ouvert |
 | orange | `#E8A66C` | branche Leman |
 | terre cuite | `#D87659` | branche Lepoutre |
 
-Teintes tirées d'elle, plus foncées pour rester lisibles sur du blanc : liens `#2A756B`, **mère**, dates et « ce jour-là » `#C0512F`,
-texte `#1B2A32`, texte secondaire `#566872`. Fonds : blanc, et `#F1F5F6` pour la colonne de gauche. Pas d'autre couleur.
+Tirées de cette palette : texte `#1B2A32`, texte secondaire `#566872`, liens `#2A756B`, **mère** `#C0512F`, fonds `#F2F6F7` et `#E9EFF1`.
 
-## Les grands-parents
-
-Une couleur par grand-parent, la même partout (roue, branches, carte, constellation, fiche). **Côté Carole : couleurs chaudes. Côté
-Olivier : couleurs froides.** Les cases deviennent plus claires quand on s'éloigne du centre.
+**Une couleur par grand-parent**, la même partout. Côté Carole : chaudes. Côté Olivier : froides.
 
 - Carole : van Hille `#E3C577` (André et Noël), Leman `#E8A66C`, Lepoutre `#D87659`.
-- Olivier : Certain `#8AA3AF`, Rabourdin `#4F9B8F`, Pennehouat `#A3CDC3`, Auffret `#B9C58C`.
+- Olivier : Certain `#7FAAC0`, Rabourdin `#4F9B8F`, Pennehouat `#98D3C5`, Auffret `#BCD088`.
 
-Au choix de chacun : une couleur par nom de famille (« Voir plutôt par nom de famille »).
+Au choix de chacun : une couleur par nom de famille. Ne pas griser ces couleurs : c'est ce qui les rendait ternes.
 
-## L'arbre sur ordinateur
+## Texte
 
-- **La barre du haut sert à choisir** : la façon de regarder à gauche ; les deux, Carole ou Olivier, frères et sœurs, photos à droite.
-- **La colonne de gauche sert à comprendre** : où l'on est, le lien de parenté, ce que veulent dire les couleurs.
-- **La roue est seule au milieu.** Zoom, « Voir toute la roue » et impression en bas à droite.
-- Au clavier : `+`, `-`, flèches, `0` pour toute la roue, `Échap` pour fermer une fiche.
+Une seule police, **Figtree**. La hiérarchie vient de la taille et de la graisse : titres en 700 ou 800, un peu serrés ; boutons en 600 ;
+texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'images). Ne pas en ajouter.
+
+## Formes et profondeur
+
+- Boutons, choix, recherche : entièrement arrondis. Images et cases : 10 à 18 px. Panneaux et blocs de couleur : 20 px.
+- **Une seule ombre** (`--pose`), et seulement pour ce qui est posé sur la roue, la carte ou la page : panneau, menu, bouton de zoom.
+- Pas de filet noir pour séparer : de l'espace, ou un bloc de couleur pleine. Un trait gris très clair suffit entre deux lignes d'une liste.
+
+## Place des choses, sur ordinateur
+
+- **Bandeau blanc** : nom et icône, les quatre onglets, la recherche au centre, « Envoyer des photos » à droite.
+- **Au-dessus de la roue, on choisit** : la façon de regarder à gauche ; les deux, Carole ou Olivier, frères et sœurs, photos à droite.
+- **Le panneau de gauche aide à comprendre** : où l'on est, le lien de parenté, le sens des couleurs.
+- **La roue occupe toute la page**, les panneaux sont posés dessus. Zoom, « Voir toute la roue » et impression en bas à droite.
+- Clavier : `+`, `-`, flèches, `0` pour toute la roue, `Échap` pour fermer une fiche.
 - Téléphone : une seule barre, les choix en bas, à portée de pouce, les couleurs dans les réglages.
 
-## Règles
+## Pièces
 
-- Textes : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes). Besley pour les titres, Libre Franklin pour le reste.
-- Contraste d'un texte : 4,5 au moins ; d'un bouton ou d'une icône : 3 au moins. Une couleur n'est jamais seule à dire quelque chose.
-- Angles de 3 px, un trait plutôt qu'une ombre, pas de boîte dans une boîte.
-- Pas de barre de couleur sur un seul côté d'une boîte ; pas de petit titre en capitales au-dessus d'un titre.
-- Icônes : `components/Icone.js` seulement, jamais un caractère comme × ou ▶.
-- Un bouton montre son survol, son choix en cours et le contour au clavier. Au doigt : 44 px de haut.
+- **Case de la roue** : coins arrondis, vrai vide entre voisines ; petite prise bleu nuit (père) ou terre cuite (mère) là où arrive le trait.
+- **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
+  il apparaît en zoomant (des petits points partout salissaient la roue).
+- **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
+- **Branches** : cases pleines de la couleur du grand-parent.
+- **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.
+- **Choix entre plusieurs** : piste grise arrondie, choix en cours en bleu nuit. **Bouton secondaire** : gris clair, sans bord.
+- Page du code d'accès (`middleware.js`) : mêmes couleurs ; c'est la première page que voit la famille.
+
+## À faire, à ne pas faire
+
+- Faire : contraste d'au moins 4,5 pour un texte, 3 pour un bouton ou une icône ; un mot à côté de chaque couleur ; 44 px de haut au doigt.
+- Faire : les icônes de `components/Icone.js` ; le même mot pour la même action (« Envoyer des photos » partout).
+- Ne pas faire : police à empattements, fond beige, angles droits, bandeau foncé, filets noirs, boîte dans une boîte, dégradé décoratif,
+  barre de couleur sur un seul côté, petit titre en capitales au-dessus d'un titre, caractère comme × ou ▶ à la place d'une icône.

@@ -42,7 +42,7 @@ const SOUS = [
   ['lignees', 'Lignées'],
   ['ciel', 'Constellation'],
 ];
-const COLONNE = 248; // largeur de la colonne à gauche de la roue, sur ordinateur
+const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'lignees', 'ciel'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE]; // vues possibles dans un lien (#v=…)
@@ -206,11 +206,11 @@ export default function App() {
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
   const couche = !!stage && !phone && stage.h < 420; // téléphone couché
   // ordinateur : une barre au-dessus de la roue (façons de regarder à gauche, réglages à droite), sur deux lignes si elle est étroite
-  const barre = phone || !stage ? 0 : stage.w - (selected ? 410 : 0) < 960 ? 92 : 50;
-  const bars = phone ? { top: 58, bottom: 62 } : { top: barre + (strip && !couche ? 50 : 0), bottom: 0 };
+  const barre = phone || !stage ? 0 : couche ? 60 : stage.w - (selected ? 410 : 0) < 1000 ? 100 : 60;
+  const bars = phone ? { top: 58, bottom: 62 } : { top: barre + (strip && !couche ? 48 : 0), bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   // le dessin ne remplit pas tout son cercle : la roue entière peut être un peu plus grande que la place libre (Roue.js la centre sur ce qui est dessiné)
-  const avail = stage ? Math.max(150, Math.floor((Math.min(phone || strip ? stage.w : stage.w - COLONNE, (stage.h - (phone ? 120 : strip && !couche ? 100 : 50)) * (phone || cote ? 1 : 1.07)) / 2 - 3) / 3) * 3) : 340;
+  const avail = stage ? Math.max(150, Math.floor((Math.min(phone || strip ? stage.w : stage.w - COLONNE, (stage.h - (phone ? 120 : strip && !couche ? 108 : 60)) * (phone || cote ? 1 : 1.07)) / 2 - 3) / 3) * 3) : 340;
   const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
   const opts = useMemo(() => ({ fratries: !direct, avail, rond }), [direct, avail, rond]);
   const geo = useMemo(() => (model ? model.roueDe({ ...opts, root: cote }) : null), [model, opts, cote]);
@@ -445,15 +445,25 @@ export default function App() {
     <div className={'app view-' + view + (fiche ? ' has-fiche' : '') + (carte ? ' has-carte' : '')}>
       <header className="top">
         <div className="brand">
+          <img src="/icon.png" alt="" width="34" height="34" />
           <h1>Carole &amp; Olivier</h1>
-          <a className="send-photos" href="/photos">Envoyer des photos</a>
         </div>
         <div className="barre-tel">
           <button className="burger" onClick={ouvrirMenu} aria-label="Ouvrir le menu" aria-expanded={menu}><i /><i /><i /></button>
           <strong onClick={ouvrirMenu}>{nomVue}</strong>
           <button className="loupe" onClick={() => { flushSync(() => setCherche(true)); champ.current.focus(); }} aria-label="Chercher une personne"><Icone n="loupe" t={22} /></button>
         </div>
+        <nav className="tabs" aria-label="Vues">
+          {VIEWS.map(([k, t]) => (
+            <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
+              setView(k);
+              if (k === 'roue' && selected) pendingFocus.current = selected;
+              else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
+            }}>{t}</button>
+          ))}
+        </nav>
         <div className={'search' + (cherche ? ' ouverte' : '')} role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
+          <Icone n="loupe" />
           <input
             ref={champ} type="search" value={q} placeholder={phone ? 'Nom, lieu ou métier' : `Chercher parmi ${Object.keys(P).length.toLocaleString('fr-FR')} personnes`}
             aria-label="Chercher une personne"
@@ -486,15 +496,7 @@ export default function App() {
           )}
           {qOpen && q.length > 1 && results.length === 0 && <div className="results empty">Aucune personne ne correspond. Essayez un nom de famille ou un lieu.</div>}
         </div>
-        <nav className="tabs" aria-label="Vues">
-          {VIEWS.map(([k, t]) => (
-            <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
-              setView(k);
-              if (k === 'roue' && selected) pendingFocus.current = selected;
-              else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
-            }}>{t}</button>
-          ))}
-        </nav>
+        <a className="send-photos" href="/photos">Envoyer des photos</a>
       </header>
 
       {Menu}
@@ -505,7 +507,7 @@ export default function App() {
             <nav className="sous" aria-label="Façons de regarder l'arbre">
               {SOUS.map(([k, t]) => <button key={k} className={sous === k ? 'on' : ''} aria-current={sous === k ? 'page' : undefined} onClick={() => allerA(k)}>{t}</button>)}
             </nav>
-            {view === 'roue' && <div className="barre-choix">{Cotes}{shape === 'cercle' && FratriesBtn}{shape === 'cercle' && PhotosBtn}</div>}
+            {view === 'roue' && <div className="barre-choix">{Cotes}{shape === 'cercle' && !couche && <>{FratriesBtn}{PhotosBtn}</>}</div>}
           </div>
         )}
         {view === 'roue' && (

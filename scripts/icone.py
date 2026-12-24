@@ -2,8 +2,8 @@
 import json, math, sys, cairocffi as cairo
 root = sys.argv[1]
 w = json.load(open(root + '/public/data/wheels.json'))['direct']
-COL = {'vanhille': '#E3C577', 'leman': '#E8A66C', 'lepoutre': '#D87659', 'certain': '#8AA3AF',
-       'rabourdin': '#4F9B8F', 'pennehouat': '#A3CDC3', 'auffret': '#B9C58C', 'c': '#F0DEB4', 'o': '#C3DCD9'}
+COL = {'vanhille': '#E3C577', 'leman': '#E8A66C', 'lepoutre': '#D87659', 'certain': '#7FAAC0',
+       'rabourdin': '#4F9B8F', 'pennehouat': '#98D3C5', 'auffret': '#BCD088', 'c': '#F4DE9F', 'o': '#BDE1DB'}
 def rgb(h): return tuple(int(h[i:i+2], 16) / 255 for i in (1, 3, 5))
 rings = w['rings']
 NR = 7  # anneaux montrés

@@ -446,8 +446,9 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
 
 // couleur d'une flèche : celle de la branche, plus soutenue, pour qu'un trait fin se voie sur le fond gris
 function vif(hex) {
-  const v = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)), haut = Math.max(...v);
-  return 'rgb(' + v.map((x) => Math.round(Math.max(0, haut - (haut - x) * 2.1) * 0.8)).join(',') + ')';
+  // la couleur de la branche, un cran plus foncée : un trait fin se perdrait sur le fond clair de la carte
+  const n = parseInt(hex.slice(1), 16);
+  return `rgb(${[n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.round(v * 0.76)).join(',')})`;
 }
 
 // la pointe des flèches : un triangle vers la droite, coloré par la carte

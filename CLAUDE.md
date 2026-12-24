@@ -81,7 +81,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## Décisions
 
 - **« i » doré** (Roman, 24 décembre 2026 ; remplace en partie le choix de Nils du 9 décembre, « pas de pastilles sur la roue ») : seulement pour un **récit** qui parle de
-  la personne, jamais pour « à savoir ». Petite pièce jaune (`--or`), ne cache jamais le nom ni la photo, ouvre le récit au clic, avec un retour à la personne. Pas à l'impression.
+  la personne, jamais pour « à savoir ». Lettre jaune sur rond bleu nuit, dès que la case est assez grande ; ne cache jamais le nom ni la photo, ouvre le récit au clic, avec un retour à la personne. Pas à l'impression.
 - Roue (Roman, 23 décembre 2026 ; remplace les règles de taille de Nils du 15 décembre) : **une image fixe, comme une carte** : on
   zoome et on déplace l'écran, rien ne change de place. **Ne pas revenir au zoom qui change de personne au centre ni aux étiquettes
   « parents de … »** (essayés et refusés : « on ne sait jamais où on est »). **Roue complète à l'ouverture** ; cases de même taille sur un
@@ -92,10 +92,11 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   lien, même pour les portraits trouvés sur Geneanet, dans un livre ou une vente. Rond de profil sur la roue (une vraie photo se montre dès
   l'ouverture, même dans une petite case), silhouette sans photo ; carré ailleurs. Restent valables : personnes décédées seulement, image regardée et identité vérifiée, source et auteur écrits,
   jamais un lieu à la place d'un visage, pas d'image avec le filigrane d'une agence.
-- **Style du site (Roman, 24 décembre 2026 ; tout est dans `DESIGN.md`, à lire avant de toucher au design)** : palette de Roman, bleu nuit `#2E4552`, vert d'eau
-  `#4F9B8F`, jaune `#E3C577`, orange `#E8A66C`, terre cuite `#D87659`, sur page blanche ; père en bleu nuit, mère en terre cuite ; **une couleur par grand-parent au
-  départ**, chaudes côté Carole, froides côté Olivier. Sur ordinateur : une barre pour choisir, une colonne pour comprendre, la roue seule au milieu. Angles presque
-  droits, pas d'ombre, pas de boîte quand un trait suffit. Besley pour les titres, Libre Franklin pour le reste. Ne pas revenir au vert foncé ni aux pastels.
+- **Style du site (Roman, 24 décembre 2026 ; tout est dans `DESIGN.md`, à lire avant de toucher au design)** : cadre blanc et calme, la couleur vient
+  de la famille. Palette de Roman : bleu nuit `#2E4552`, vert d'eau `#4F9B8F`, jaune `#E3C577`, orange `#E8A66C`, terre cuite `#D87659` ; père en bleu nuit, mère en
+  terre cuite ; **une couleur par grand-parent au départ**, chaudes côté Carole, froides côté Olivier. Une seule police, Figtree ; boutons arrondis ; une seule ombre, pour
+  ce qui est posé sur la roue ou la carte ; blocs de couleur pleine. **Ne pas revenir** aux titres à empattements, au bandeau foncé, aux angles droits ni aux filets noirs
+  (« poussiéreux »).
 - Textes du site (Roman, 23 décembre 2026) : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes) ; ne pas en ajouter.
   Écrire pour quelqu'un qui ne connaît ni la généalogie ni le site : pas d'abréviation (sauf dates sur la roue), pas de
   chiffre sans son explication, « touchez » plutôt que « cliquez ».
@@ -192,7 +193,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Roue (23 décembre 2026, troisième version) : image fixe, zoom (molette, deux doigts, double toucher, + et −) et déplacement ; petite
   carte avec le cadre de la vue, « Vous êtes ici », « Voir toute la roue » ; toucher ou chercher quelqu'un l'amène à l'écran et trace son
   fil ; « Les deux / Carole / Olivier » ; frères et sœurs enlevés au départ ; ronds de profil ; téléphone : carte courte au toucher, menu unique.
-  Depuis le 24 décembre : barre de choix en haut, colonne avec le lien et le sens des couleurs, clavier.
+  Depuis le 24 décembre : barre de choix en haut, panneau à gauche avec le lien et le sens des couleurs, clavier, cases arrondies.
 - Onglet Métiers (18 décembre 2026) : répartition des métiers parmi ceux qui travaillaient, par siècle,
   par branche, femmes, de père en fils, charges.
 - Branches : cartes par génération, bouton « … ancêtres ». Récits illustrés, « Ce jour-là » en haut. Icône du site = miniature de la roue.
@@ -250,6 +251,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **design plus vivant** (« un peu poussiéreux »), d'après les principes du dépôt « awesome-design-md » (fiches Airbnb, Miro, Figma, Notion). Bandeau blanc, une seule police moderne (Figtree), boutons arrondis, panneaux posés sur la roue ; cases de la roue arrondies, couleurs dérivées moins grises, plus de petits points ; fiche avec un en-tête de la couleur du grand-parent, récits et « Ce jour-là » en blocs pleins ; page du code d'accès refaite (elle était restée beige). `DESIGN.md` réécrit.
 - 2026-12-24, Roman : **palette de Roman et arbre plus simple à utiliser** (bleu nuit, vert d'eau, jaune, orange, terre cuite). Une couleur par grand-parent : chaudes côté Carole, froides côté Olivier, avec leur explication toujours visible à gauche de la roue (« Voir plutôt par nom de famille » reste possible). Sur ordinateur, une barre en haut pour choisir, une colonne pour comprendre, la roue seule au milieu ; clavier (+, -, flèches, 0, Échap). Père en bleu nuit, mère en terre cuite. Règles dans `DESIGN.md`, d'après le skill « Impeccable ».
 - 2026-12-24, Nils : **registres du Hainaut lus** (Néchin, Leers, Mouscron, Dottignies) : 36 actes ou relevés pour les Spriet, Bracaval, Trentesaux, Dujardin et Lecomte, et douze frères et sœurs. Marguerite Jeanne Dhaze est née en 1735 et non en 1745 ; « Jeanne » Dubus s'appelait Jossine. **Pas encore dans la base ni sur le site** : la confirmation demandée par Supabase n'a pas pu s'afficher. Tout est prêt dans `scripts/archives/2026-12-24-hainaut-A-APPLIQUER.json`.
 - 2026-12-24, Roman : **« i » doré sur les personnes dont parle un récit** (195 personnes) : roue, branches, portraits, lignées ; un clic ouvre le récit, « Revenir à la roue » (ou le bouton retour du navigateur) ramène à la personne. Quand elle a plusieurs récits, le plus personnel s'ouvre d'abord ; tous sont sur sa fiche, avec une ligne dorée en haut.
@@ -259,4 +261,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Roman : **famille Dodet à Villenavotte (Yonne)** : une génération de plus, **Savinien Dodet**, laboureur, greffier en 1791 et adjoint au maire en 1813, grand-père de Jean-Baptiste Désiré ; deux sœurs ajoutées (Marie Louise 1813, Sophie 1815) ; « Marie Louise Ménard » confirmée par trois actes. 3 285 personnes. **33 lieux ajoutés à la carte** (environ 75 naissances et décès de plus). Papiers van Renynghe de Bruges notés. Pas lus : Brantôme (conditions du site de la Dordogne à accepter par Roman ou Nils), Lanrivain et Kerien (site en panne), Maurecourt. Trace : `scripts/archives/2026-12-24-dodet-villenavotte-et-lieux.*`.
 - 2026-12-24, Nils : **registres belges lus en ligne** : 15 actes lus (van Hille, van Woumen, van Renynghe, Vercamer), une soixantaine de relevés, 43 personnes ajoutées (3 282). Dates exactes pour Charles Robert van Hille père (27 mai 1799 - 28 février 1847) et fils (2 mai 1831), Virginie van Woumen (28 mai 1802 - 20 décembre 1858), Élise van Renynghe (20 février 1838 - 23 décembre 1901) ; **William est né le 17 février 1867**, pas le 27. Corrigé : Louis van Woumen et sa sœur n'étaient pas jumeaux (1775 et 1778). Les van Renynghe « de Voxvrie » remontent d'une ou deux générations, les Duflocq et Raulé jusqu'à la 9e. Mariage Dodet-Faucheron de 1839 ajouté. Trace : `scripts/archives/2026-12-24-van-hille-van-renynghe-archives-belges.*`.
 - 2026-12-24, Nils : **génération 6 : 29 ancêtres de plus ont un acte ou un relevé**, 19 personnes ajoutées (3 239). Pierre Clair Faucheron, grand-père d'Angélique Dodet, était marchand de fruits à Paris ; les Charlet et les Jollivet tenaient le bac et une auberge à la Fin d'Oise ; « Adolphe » Lecomte s'appelait Charles Louis Joseph ; un « décès » de 1835 est en fait un mariage. Restent 12 ancêtres sans rien (`docs/PISTES.md`). Trace : `scripts/archives/2026-12-24-generation-6-filae.*`.
-- 2026-12-24, Nils : **contrat de mariage Certain-Dodet localisé** (6 août 1867) : original chez Me Bertrand, que Me Jozon remplaçait ; Archives nationales, MC/ET/LXI/989, à lire à Paris. **Affaire « Dodet et Certain » née après le mariage** : absente des almanachs de 1867 et 1868, parc repris après un nommé Lelièvre. Fiches de Joseph Désiré Certain, d'Angélique et de son père complétées. Restent : acte de société, actes belges, génération 6. Trace : `scripts/archives/2026-12-24-dodet-certain-contrat-et-almanachs.*`.

@@ -46,19 +46,21 @@ function pageCode(suite, message, status = 401) {
 <title>Arbre de Carole et Olivier</title>
 <style>
   body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
-    font-family:Georgia,'Times New Roman',serif;background:#f6f1e7;color:#3b2f22}
-  form{background:#fffdf8;border:1px solid #d9cdb8;border-radius:12px;padding:32px 28px;
-    width:min(340px,88vw);box-shadow:0 6px 24px rgba(60,40,20,.08);text-align:center}
-  h1{font-size:1.35rem;font-weight:normal;margin:0 0 6px}
-  p{margin:0 0 18px;font-size:.95rem;color:#6b5a45}
-  input{width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:10px 12px;
-    border:1px solid #c9b99d;border-radius:8px;text-align:center}
-  button{margin-top:14px;width:100%;font:inherit;font-size:1rem;padding:10px;border:0;
-    border-radius:8px;background:#6b4f2c;color:#fff;cursor:pointer}
-  .err{color:#a13a2a;margin:12px 0 0;font-size:.9rem}
+    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#E3C577;color:#1B2A32}
+  form{background:#fff;border-radius:24px;padding:32px 28px;
+    width:min(340px,88vw);box-shadow:0 10px 28px rgba(27,42,50,.14);text-align:center}
+  h1{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+  p{margin:0 0 18px;font-size:.95rem;color:#566872}
+  input{width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:13px 16px;
+    border:0;background:#EDF2F4;border-radius:999px;text-align:center}
+  input:focus{outline:3px solid #4F9B8F;outline-offset:2px}
+  button{margin-top:14px;width:100%;font:inherit;font-size:1rem;padding:13px;border:0;
+    border-radius:999px;background:#2E4552;color:#fff;font-weight:600;cursor:pointer}
+  .err{color:#A5341A;margin:12px 0 0;font-size:.9rem}
 </style></head>
 <body>
 <form method="post" action="/acces">
+  <img src="/icon.png" alt="" width="88" height="88">
   <h1>Arbre de Carole et Olivier</h1>
   <p>Ce site est réservé à la famille. Entrez le code d'accès. Vous ne l'avez pas ? Demandez-le à la personne qui vous a envoyé le lien.</p>
   <input type="hidden" name="suite" value="${echappe(suite)}">

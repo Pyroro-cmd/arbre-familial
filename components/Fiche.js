@@ -170,7 +170,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   return (
     <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
       <button className="close" onClick={onClose} aria-label="Fermer la fiche"><Icone n="fermer" /></button>
-      <div className="fiche-head">
+      <div className="fiche-head" style={br ? { '--b': br.c } : undefined}>
         {profil ? (
           <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setVue(profil)}
             title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>

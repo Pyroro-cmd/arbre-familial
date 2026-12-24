@@ -81,7 +81,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
             y += 2 * r + 24 * u;
           }
         }
-        if (titre.trim()) ecrire(titre.trim(), 40, { police: titrage, inter: 1.12, apres: 12 });
+        if (titre.trim()) ecrire(titre.trim(), 40, { police: titrage, gras: 700, inter: 1.12, apres: 12 });
         if (root) {
           if (years(P[root])) ecrire(capital(years(P[root], true)), 19, { gras: 600, apres: 2 });
           const lien = relation(model, root).text;

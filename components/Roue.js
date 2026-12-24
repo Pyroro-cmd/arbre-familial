@@ -15,7 +15,7 @@ import { years, relation } from '@/lib/model';
 
 // Parenté : bleu nuit = père, terre cuite = mère, partout (bord des cases, traits, mots, fil).
 export const PERE = '#2E4552', MERE = '#C0512F';
-const ROLE = { pere: { c: PERE, ink: '#24404E', mot: 'père', vide: 'père inconnu' }, mere: { c: MERE, ink: '#7A2C14', mot: 'mère', vide: 'mère inconnue' } };
+const ROLE = { pere: { c: PERE, mot: 'père', vide: 'père inconnu' }, mere: { c: MERE, mot: 'mère', vide: 'mère inconnue' } };
 const ENCRE = '#1B2A32', NOIR = '#8A979D';
 const FADE = 0.3; // une personne est choisie : ce qui n'est ni son fil ni ses ancêtres s'efface
 const DBL = 320; // deux touchers en moins de 320 ms : se rapprocher
@@ -28,8 +28,6 @@ const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm »
 const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, onRecit, fontFamily, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
-  const titre = useRef('serif'); // police des titres, pour le « i » des récits
-  useEffect(() => { titre.current = getComputedStyle(document.documentElement).getPropertyValue('--font-display') || 'serif'; st.current.dirty = true; }, []);
   const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true, bouge: 0 });
   const [hover, setHover] = useState(null);
   const P = model.P;
@@ -63,8 +61,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     });
     const f = prenom(P, it.id), dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
     if (it.kind === 1) { if (it.g > 1) put(shortName(P, it.id), [dates], 0); put(f, [dates], 1); put(f, [], NOM); put(simple, [], 5); return out; }
-    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(prenom(P, e))}`, 0, R.ink];
-    const long = e && it.g > 3 ? [`${R.mot} ${deQui(shortName(P, e))}`, 0, R.ink] : court;
+    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(prenom(P, e))}`, 0];
+    const long = e && it.g > 3 ? [`${R.mot} ${deQui(shortName(P, e))}`, 0] : court;
     if (it.kind === 2) put(nom, [['suite ailleurs dans la roue', 0]], 0);
     put(nom, [long, dates], 0);
     put(nom, [long], 1);
@@ -262,9 +260,24 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       ecrire(ctx, ls.map((t) => [t, 1]), 0, c0 * 0.02 + 4 + (ls.length * LH_NAME) / 2, '#FFFFFF');
     } else ecrire(ctx, [...ls.map((t) => [t, 1]), ...(ls.length < 3 && years(P[root]) ? [[years(P[root]), 0]] : [])], 0, 0, '#FFFFFF');
   };
-  // contour d'une case, à l'échelle s ; une case étroite est tracée avec des droites
+  // contour d'une case, à l'échelle s : coins arrondis et un vide entre voisines ; une case étroite est tracée avec des droites
   const tracer = (ctx, it, s) => {
-    const r0 = it.r0 * s, r1 = it.r1 * s, large = (it.a1 - it.a0) * r1;
+    const r0 = it.r0 * s, r1 = it.r1 * s, large = (it.a1 - it.a0) * r1, ep = r1 - r0;
+    if (r0 > 6 && ep > 9 && (it.a1 - it.a0) * r0 > 11 && it.a1 - it.a0 < TAU - 0.01) {
+      const q = Math.min(10, ep * 0.2, (it.a1 - it.a0) * r0 * 0.24), g = Math.min(1.5, (it.a1 - it.a0) * r0 * 0.03);
+      const pt = (r, a) => [Math.cos(a) * r, Math.sin(a) * r], d = (r) => it.a0 + g / r, f = (r) => it.a1 - g / r;
+      ctx.moveTo(...pt(r1, d(r1) + q / r1));
+      ctx.arc(0, 0, r1, d(r1) + q / r1, f(r1) - q / r1);
+      ctx.quadraticCurveTo(...pt(r1, f(r1)), ...pt(r1 - q, f(r1 - q)));
+      ctx.lineTo(...pt(r0 + q, f(r0 + q)));
+      ctx.quadraticCurveTo(...pt(r0, f(r0)), ...pt(r0, f(r0) - q / r0));
+      ctx.arc(0, 0, r0, f(r0) - q / r0, d(r0) + q / r0, true);
+      ctx.quadraticCurveTo(...pt(r0, d(r0)), ...pt(r0 + q, d(r0 + q)));
+      ctx.lineTo(...pt(r1 - q, d(r1 - q)));
+      ctx.quadraticCurveTo(...pt(r1, d(r1)), ...pt(r1, d(r1) + q / r1));
+      ctx.closePath();
+      return;
+    }
     if (large < 40 || large * large < r1 * 1.2) {
       const c0 = Math.cos(it.a0), s0 = Math.sin(it.a0), c1 = Math.cos(it.a1), s1 = Math.sin(it.a1);
       ctx.moveTo(c0 * r1, s0 * r1); ctx.lineTo(c1 * r1, s1 * r1); ctx.lineTo(c1 * r0, s1 * r0); ctx.lineTo(c0 * r0, s0 * r0);
@@ -344,18 +357,18 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       for (const it of l) tracer(ctx, it, s);
       ctx.fill();
     }
-    // séparations blanches et bord du côté du centre : bleu nuit pour un père, terre cuite pour une mère
+    // séparations blanches et petite prise où arrive le trait : bleu nuit pour un père, terre cuite pour une mère
     for (const it of vus) {
       if (!it.g && !it.kind) continue;
       const large = (it.a1 - it.a0) * it.r0 * s, epais = (it.r1 - it.r0) * s;
       if (large < 7 || epais < 7) continue;
       ctx.globalAlpha = garde(it) ? 1 : FADE;
       if (it.kind === 2) { ctx.beginPath(); tracer(ctx, it, s); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#8A979D'; ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); }
-      else { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.min(1.2, large * 0.05); ctx.stroke(); }
+      else if (large < 12 || epais < 10) { ctx.beginPath(); tracer(ctx, it, s); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = Math.min(1.2, large * 0.05); ctx.stroke(); }
       if (it.role && it.id) {
-        const e = Math.min(4, epais * 0.12, large * 0.16), m = Math.min(1 / (it.r0 * s), (it.a1 - it.a0) * 0.05);
+        const e = Math.min(4, epais * 0.12, large * 0.16), m = Math.min(large * 0.22, 30) / (it.r0 * s);
         ctx.beginPath();
-        ctx.arc(0, 0, it.r0 * s + e / 2, it.a0 + m, it.a1 - m);
+        ctx.arc(0, 0, it.r0 * s + e / 2, it.mid - m, it.mid + m);
         ctx.strokeStyle = ROLE[it.role].c;
         ctx.lineWidth = e;
         ctx.stroke();
@@ -431,24 +444,20 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       }
       ctx.restore();
     }
-    // le « i » doré des personnes qui ont un récit : dans le coin de la case ; un simple point quand elle est trop petite
+    // le « i » doré des personnes qui ont un récit : dans le coin de la case, dès qu'elle est assez grande
     S.infos = [];
     if (onRecit) for (const it of vus) {
       if (!it.id || !it.g || it.kind > 1 || !model.noticesBy[it.id]) continue;
       const b0 = Math.min(8.5, (it.r1 - it.r0) * s * 0.2, (it.a1 - it.a0) * it.r1 * s * 0.16);
-      if (b0 < 1.4) continue;
-      const { x, y, b } = coin(it, s, b0), lettre = b >= 5;
+      if (b0 < 5) continue; // trop petit pour une lettre : rien ; il apparaît en zoomant
+      const { x, y, b } = coin(it, s, b0);
       ctx.globalAlpha = garde(it) ? 1 : FADE;
       ctx.beginPath();
       ctx.arc(x, y, b, 0, TAU);
-      ctx.fillStyle = OR;
-      ctx.fill();
-      ctx.strokeStyle = NUIT;
-      ctx.lineWidth = lettre ? 1.4 : Math.min(1, b * 0.3);
-      ctx.stroke();
-      if (!lettre) continue;
       ctx.fillStyle = NUIT;
-      ctx.font = `700 ${b * 1.5}px ${titre.current}`;
+      ctx.fill();
+      ctx.fillStyle = OR;
+      ctx.font = `800 ${b * 1.55}px ${fontFamily}`;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'alphabetic';
       ctx.fillText('i', x, y + b * 0.54);
