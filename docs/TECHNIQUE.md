@@ -25,6 +25,8 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
   `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
 - `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
+  Synthèses « Ce que disent les sources » : `public/data/syntheses.json` (`{ id: [paragraphe, …] }`, 143 personnes le 24 décembre 2026), lu une fois à la première fiche ouverte ; pas dans la base Supabase. Pas de fichier ou pas d'entrée : la partie ne s'affiche pas.
+  « Sa famille » est un `<details className="volet">` ; le bouton « Famille » du sommaire et la ligne « Enfants » l'ouvrent (`aller('f-famille')`).
 - Photos : `PhotosEnvoi.js` (`/photos`), `PhotosValider.js` (`/photos/valider`),
   `app/api/photo-url/route.js` (import depuis une adresse web).
 - `app/api/arbre/route.js` : données depuis Supabase (cache de 2 minutes). Réponse allégée par `lib/transport.js`

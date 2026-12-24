@@ -38,6 +38,19 @@ function Proches({ titre, list, P, onOpen }) {
   );
 }
 
+// Synthèse d'une vie à partir de ses archives (Nils, 24 décembre 2026) : textes écrits d'avance, lus une seule fois, à la première fiche ouverte.
+let lesSyntheses = null;
+function useSynthese(id) {
+  const [tout, setTout] = useState(null);
+  useEffect(() => {
+    let vivant = true;
+    if (!lesSyntheses) lesSyntheses = fetch('/data/syntheses.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    lesSyntheses.then((d) => { if (vivant) setTout(d); }).catch(() => { lesSyntheses = null; }); // sans réseau : la fiche s'affiche sans synthèse
+    return () => { vivant = false; };
+  }, [id]);
+  return (tout && tout[id]) || null;
+}
+
 // Un élément d'« Archives et faits » : l'histoire d'abord, sa preuve dessous, en petit. Un texte long est coupé à quatre lignes.
 const LONG = 260, DEBUT = 8;
 function Fait({ a, pos, an, montre, children }) {
@@ -168,7 +181,10 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [deplie, setDeplie] = useState(null); // la personne dont toutes les archives sont montrées
   const [admin, setAdmin] = useState(false); // liens « Retirer » sous chaque élément
   const [vue, setVue] = useState(null);
+  const [famille, setFamille] = useState(false); // « Sa famille » est repliée à l'ouverture de chaque fiche (Nils, 24 décembre 2026)
+  const synthese = useSynthese(id);
   useEffect(() => {
+    setFamille(false);
     setForm(false);
     setPhotoForm(false);
     setPhotoSent(false);
@@ -212,9 +228,12 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   // du côté de quel grand-parent : utile seulement pour les ancêtres plus lointains
   const cle = cleDe(P, id), cote = br && br !== BRANCHES.c && br !== BRANCHES.o && !(cle && cle.length <= 3) ? br.qui.replace(/,.*/, '') : '';
   const vie = !!(p.an || p.note || p.unc || images.length);
-  const aller = (k) => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  const aller = (k) => {
+    if (k === 'f-famille') setFamille(true);
+    setTimeout(() => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 0);
+  };
   const sommaire = [
-    (vie || archives.length > 0) && [vie ? 'f-vie' : 'f-archives', 'Sa vie'],
+    (vie || archives.length > 0) && [vie ? 'f-vie' : synthese ? 'f-synthese' : 'f-archives', 'Sa vie'],
     (p.spl.length + p.par.length + p.ch.length + p.sib.length > 0) && ['f-famille', 'Famille'],
     notices.length > 1 && ['ses-recits', 'Récits'],
     persoBy[id] && ['f-perso', 'Personnalités'],
@@ -297,6 +316,14 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         )}
       </section>
 
+      {synthese && (
+        <section className="synthese" id="f-synthese">
+          <h3>Ce que disent les sources</h3>
+          {synthese.map((t, i) => <p key={i}>{t}</p>)}
+          <p className="arc-aide">Synthèse écrite par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>
+        </section>
+      )}
+
       {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
       {archives.length > 0 && (
         <section className="archives" id="f-archives">
@@ -324,8 +351,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
 
-      <section id="f-famille" className="sa-famille">
-        <h3>Sa famille</h3>
+      {p.spl.length + p.par.length + p.ch.length + p.sib.length > 0 && <section id="f-famille" className="sa-famille">
+        <details className="volet" open={famille} onToggle={(e) => setFamille(e.currentTarget.open)}>
+        <summary><h3>Sa famille</h3><Icone n="droite" t={20} /></summary>
         {avecFil && rel && rel.text && id !== 'carole' && id !== 'olivier' && (
           <>
             <h4>Son lien avec {(rel.root || '') === 'olivier' ? 'Olivier' : 'Carole'}</h4>
@@ -336,7 +364,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         <Proches titre="Ses parents" list={p.par} P={P} onOpen={onOpen} />
         <Proches titre="Ses enfants" list={p.ch} P={P} onOpen={onOpen} />
         <Proches titre="Ses frères et sœurs" list={p.sib} P={P} onOpen={onOpen} />
-      </section>
+        </details>
+      </section>}
 
       {notices.length > 1 && (
         <section id="ses-recits">
