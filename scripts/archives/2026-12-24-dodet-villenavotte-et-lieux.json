@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-24",
+ "par": "Roman",
+ "personnes_ajoutees": {
+  "dodet_ml": {
+   "n": "Marie Louise Dodet",
+   "b": "24 août 1813, Villenavotte",
+   "d": "après le 1er août 1820",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_dodet0",
+     "n": "Jean Baptiste Dodet"
+    },
+    {
+     "id": "fv_menard0",
+     "n": "Marie Louise Ménard"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "dodet_so",
+     "n": "Sophie Dodet"
+    },
+    {
+     "id": "dodet_j",
+     "n": "Jean-Baptiste Désiré Dodet"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1813-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 41, à droite), lu le 24 décembre 2026",
+     "t": "Naissance de Marie Louise Dodet à Villenavotte, le 24 août 1813, vers 10 h. C'est son grand-père, Savinien Dodet, laboureur et adjoint au maire, qui la déclare : la mère, Marie Louise Ménard, est la femme de Jean Baptiste Dodet, laboureur, « son fils ». Témoins : Étienne Dodet et Louis Aupineau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/41",
+     "conf": 95
+    },
+    {
+     "d": "1820-08-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, recensement de Villenavotte, 1er août 1820, 7 M 2/23 (vue 2), lu le 24 décembre 2026",
+     "t": "La famille Dodet au recensement de Villenavotte, le 1er août 1820 : Jean Baptiste Dodet, sa femme Marie Louise Ménard, leur fille Marie Louise et leur fils Jean Baptiste Désiré. Sophie, née en 1815, n'y est pas.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta547d39a897507/daogrp/0/2",
+     "conf": 95
+    }
+   ]
+  },
+  "dodet_so": {
+   "n": "Sophie Dodet",
+   "b": "septembre 1815, Villenavotte",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "id": "fv_dodet0",
+     "n": "Jean Baptiste Dodet"
+    },
+    {
+     "id": "fv_menard0",
+     "n": "Marie Louise Ménard"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "id": "dodet_ml",
+     "n": "Marie Louise Dodet"
+    },
+    {
+     "id": "dodet_j",
+     "n": "Jean-Baptiste Désiré Dodet"
+    }
+   ],
+   "unc": "L'acte ne nomme pas sa mère : le lien est très probable, car le témoin est le domestique de Jean Baptiste Dodet. Absente du recensement de 1820 : sans doute morte avant.",
+   "src": [],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1815-09-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 46, à droite), lu le 24 décembre 2026",
+     "t": "Naissance de Sophie Dodet à Villenavotte, acte du 23 septembre 1815 : elle est née à 8 h du matin. Le père est « Baptiste Dodé » ; la mère n'est pas nommée. Témoin : Louis Legrand, domestique de Jean Baptiste Dodet.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/46",
+     "conf": 80
+    },
+    {
+     "d": "1820-08-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, recensement de Villenavotte, 1er août 1820, 7 M 2/23 (vue 2), lu le 24 décembre 2026",
+     "t": "La famille Dodet au recensement de Villenavotte, le 1er août 1820 : Jean Baptiste Dodet, sa femme Marie Louise Ménard, leur fille Marie Louise et leur fils Jean Baptiste Désiré. Sophie, née en 1815, n'y est pas.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta547d39a897507/daogrp/0/2",
+     "conf": 95
+    }
+   ]
+  },
+  "dodet_sav": {
+   "n": "Savinien Dodet",
+   "b": "",
+   "d": "après le 24 août 1813",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_dodet0",
+     "n": "Jean Baptiste Dodet"
+    }
+   ],
+   "sib": [],
+   "unc": "Le greffier de 1791 et l'adjoint au maire de 1813 portent le même prénom rare dans le même village : sans doute le même homme. Sa femme n'est pas encore connue.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Greffier de la municipalité, laboureur, adjoint au maire de Villenavotte",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1791-03-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 216 et 218), lu le 24 décembre 2026",
+     "t": "Savinien Dodet est greffier de la municipalité de Villenavotte en 1791. Le 14 mars, il assiste à l'enterrement de Nicolas Bertrand, laboureur, trouvé noyé dans l'Yonne, et signe « Dodet greffier ». Le 5 juillet, il signe encore au mariage de Genou Dodet et d'Anne Vanneux.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/216",
+     "conf": 85
+    },
+    {
+     "d": "1813-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 41, à droite), lu le 24 décembre 2026",
+     "t": "Naissance de Marie Louise Dodet à Villenavotte, le 24 août 1813, vers 10 h. C'est son grand-père, Savinien Dodet, laboureur et adjoint au maire, qui la déclare : la mère, Marie Louise Ménard, est la femme de Jean Baptiste Dodet, laboureur, « son fils ». Témoins : Étienne Dodet et Louis Aupineau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/41",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "elements_ajoutes": {
+  "fv_dodet0": [
+   {
+    "d": "1813-08-24",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 41, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Marie Louise Dodet à Villenavotte, le 24 août 1813, vers 10 h. C'est son grand-père, Savinien Dodet, laboureur et adjoint au maire, qui la déclare : la mère, Marie Louise Ménard, est la femme de Jean Baptiste Dodet, laboureur, « son fils ». Témoins : Étienne Dodet et Louis Aupineau.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/41",
+    "conf": 95
+   },
+   {
+    "d": "1815-09-23",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 46, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Sophie Dodet à Villenavotte, acte du 23 septembre 1815 : elle est née à 8 h du matin. Le père est « Baptiste Dodé » ; la mère n'est pas nommée. Témoin : Louis Legrand, domestique de Jean Baptiste Dodet.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/46",
+    "conf": 80
+   },
+   {
+    "d": "1816-09-20",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 48, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Jean Baptiste Désiré Dodet à Villenavotte, le 19 septembre 1816 vers 11 h du soir, déclarée le lendemain. Le père, Jean Baptiste Dodet, 25 ans, est laboureur au village ; la mère est Marie Louise Ménard. Témoins : Étienne Dodet le jeune, dit Saint-Vincent, marchand de bestiaux, et Nicolas Alexis Moreau, garde champêtre.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/48",
+    "conf": 95
+   },
+   {
+    "d": "1816-12-11",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, mariages, 2 E 458/6 (vue 44), lu le 24 décembre 2026",
+    "t": "Jean Baptiste Dodet, 25 ans, laboureur, est témoin au mariage de son domestique Louis Legrand avec Marie Madeleine Couraillon, le 11 décembre 1816 à Villenavotte. Il sait écrire : il signe « Dodet jean baptiste ».",
+    "u": "https://archives.yonne.fr/ark:/56431/vta5362483c2c6d1/daogrp/0/44",
+    "conf": 90
+   },
+   {
+    "d": "1820-08-01",
+    "k": "document",
+    "s": "Archives de l'Yonne, recensement de Villenavotte, 1er août 1820, 7 M 2/23 (vue 2), lu le 24 décembre 2026",
+    "t": "La famille Dodet au recensement de Villenavotte, le 1er août 1820 : Jean Baptiste Dodet, sa femme Marie Louise Ménard, leur fille Marie Louise et leur fils Jean Baptiste Désiré. Sophie, née en 1815, n'y est pas.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta547d39a897507/daogrp/0/2",
+    "conf": 95
+   }
+  ],
+  "fv_menard0": [
+   {
+    "d": "1813-08-24",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 41, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Marie Louise Dodet à Villenavotte, le 24 août 1813, vers 10 h. C'est son grand-père, Savinien Dodet, laboureur et adjoint au maire, qui la déclare : la mère, Marie Louise Ménard, est la femme de Jean Baptiste Dodet, laboureur, « son fils ». Témoins : Étienne Dodet et Louis Aupineau.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/41",
+    "conf": 95
+   },
+   {
+    "d": "1816-09-20",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 48, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Jean Baptiste Désiré Dodet à Villenavotte, le 19 septembre 1816 vers 11 h du soir, déclarée le lendemain. Le père, Jean Baptiste Dodet, 25 ans, est laboureur au village ; la mère est Marie Louise Ménard. Témoins : Étienne Dodet le jeune, dit Saint-Vincent, marchand de bestiaux, et Nicolas Alexis Moreau, garde champêtre.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/48",
+    "conf": 95
+   },
+   {
+    "d": "1820-08-01",
+    "k": "document",
+    "s": "Archives de l'Yonne, recensement de Villenavotte, 1er août 1820, 7 M 2/23 (vue 2), lu le 24 décembre 2026",
+    "t": "La famille Dodet au recensement de Villenavotte, le 1er août 1820 : Jean Baptiste Dodet, sa femme Marie Louise Ménard, leur fille Marie Louise et leur fils Jean Baptiste Désiré. Sophie, née en 1815, n'y est pas.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta547d39a897507/daogrp/0/2",
+    "conf": 95
+   }
+  ],
+  "dodet_j": [
+   {
+    "d": "1816-09-20",
+    "k": "document",
+    "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 48, à droite), lu le 24 décembre 2026",
+    "t": "Naissance de Jean Baptiste Désiré Dodet à Villenavotte, le 19 septembre 1816 vers 11 h du soir, déclarée le lendemain. Le père, Jean Baptiste Dodet, 25 ans, est laboureur au village ; la mère est Marie Louise Ménard. Témoins : Étienne Dodet le jeune, dit Saint-Vincent, marchand de bestiaux, et Nicolas Alexis Moreau, garde champêtre.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/48",
+    "conf": 95
+   },
+   {
+    "d": "1820-08-01",
+    "k": "document",
+    "s": "Archives de l'Yonne, recensement de Villenavotte, 1er août 1820, 7 M 2/23 (vue 2), lu le 24 décembre 2026",
+    "t": "La famille Dodet au recensement de Villenavotte, le 1er août 1820 : Jean Baptiste Dodet, sa femme Marie Louise Ménard, leur fille Marie Louise et leur fils Jean Baptiste Désiré. Sophie, née en 1815, n'y est pas.",
+    "u": "https://archives.yonne.fr/ark:/56431/vta547d39a897507/daogrp/0/2",
+    "conf": 95
+   }
+  ],
+  "renynghe_lbj": [
+   {
+    "d": "1831",
+    "k": "document",
+    "s": "Archives de l'État à Bruges, inventaire du fonds familial van Renynghe de Voxvrie (BE-A0513.362), n° 116 à 118, lu le 24 décembre 2026",
+    "t": "Les papiers de Louis Benoît van Renynghe sont conservés aux Archives de Bruges : le contrat de son second mariage (1831), les lettres qu'il a reçues de 1805 à 1833 et le partage de ses biens (1834). Ils ne sont pas en ligne.",
+    "u": "https://agatha.arch.be/data/ead/BE-A0513_102221_100669/annexes/BE-A0513_102221_100669_dut.ead.pdf",
+    "conf": 85
+   }
+  ],
+  "renynghe_cl": [
+   {
+    "d": "1826",
+    "k": "document",
+    "s": "Archives de l'État à Bruges, inventaire du fonds familial van Renynghe de Voxvrie (BE-A0513.362), n° 155 à 161, lu le 24 décembre 2026",
+    "t": "Les papiers de Charles-Louis van Renynghe sont conservés aux Archives de Bruges : sa thèse et son diplôme de docteur de l'université de Gand (1826), son contrat de mariage du 9 février 1836, sa nomination de bourgmestre de Poperinge en 1836 (d'autres sources disent 1833) et l'éloge lu à son enterrement, le 6 juillet 1871. Ils ne sont pas en ligne.",
+    "u": "https://agatha.arch.be/data/ead/BE-A0513_102221_100669/annexes/BE-A0513_102221_100669_dut.ead.pdf",
+    "conf": 85
+   }
+  ]
+ },
+ "champs_modifies": {
+  "fv_dodet0": {
+   "job": "Laboureur à Villenavotte",
+   "unc": "25 ans en septembre et en décembre 1816, donc né vers 1791. Son baptême n'est pas à Villenavotte entre 1789 et 1791 ; un Jean Baptiste Dodet baptisé là le 7 mars 1790 est le fils de Nicolas Dodet et de Geneviève Férien : c'est un autre homme. Marié avant août 1813 (et non vers 1815, comme le dit le relevé de 1996), sans doute dans la commune de sa femme."
+  },
+  "fv_menard0": {
+   "unc": "Marie Louise dans les actes de 1813, 1816 et 1820 ; l'index du mariage de son fils, en 1839, écrit Marie Alphonsine. Son mariage n'est pas à Villenavotte entre 1813 et 1816."
+  }
+ },
+ "freres_soeurs": {
+  "dodet_j": [
+   {
+    "id": "dodet_ml",
+    "n": "Marie Louise Dodet"
+   },
+   {
+    "id": "dodet_so",
+    "n": "Sophie Dodet"
+   }
+  ]
+ },
+ "enfants": {
+  "fv_dodet0": [
+   {
+    "id": "dodet_ml",
+    "n": "Marie Louise Dodet"
+   },
+   {
+    "id": "dodet_so",
+    "n": "Sophie Dodet"
+   }
+  ],
+  "fv_menard0": [
+   {
+    "id": "dodet_ml",
+    "n": "Marie Louise Dodet"
+   },
+   {
+    "id": "dodet_so",
+    "n": "Sophie Dodet"
+   }
+  ]
+ },
+ "parents": {
+  "fv_dodet0": [
+   {
+    "id": "dodet_sav",
+    "n": "Savinien Dodet"
+   }
+  ]
+ },
+ "lieux": {
+  "Saint-Mayeux": [
+   48.264,
+   -3.021
+  ],
+  "Saint-Guen": [
+   48.209,
+   -2.9133
+  ],
+  "Le Boullay-les-Deux-Églises": [
+   48.6302,
+   1.3275
+  ],
+  "Néron": [
+   48.5979,
+   1.4987
+  ],
+  "Allainville": [
+   48.7211,
+   1.2907
+  ],
+  "Combleux": [
+   47.8991,
+   1.9847
+  ],
+  "Saulnot": [
+   47.5673,
+   6.6339
+  ],
+  "La Chaussée-d'Ivry": [
+   48.8906,
+   1.493
+  ],
+  "La Baule-Escoublac": [
+   47.2925,
+   -2.3622
+  ],
+  "Lourdes": [
+   43.109,
+   -0.0806
+  ],
+  "Chaumont": [
+   48.0965,
+   5.1566
+  ],
+  "Secenans": [
+   47.5479,
+   6.5665
+  ],
+  "Verzy": [
+   49.1451,
+   4.1619
+  ],
+  "Poisvilliers": [
+   48.5072,
+   1.46
+  ],
+  "Villafans": [
+   47.5831,
+   6.4764
+  ],
+  "Pont-de-Roide": [
+   47.3872,
+   6.7657
+  ],
+  "Lopérec": [
+   48.3062,
+   -4.0352
+  ],
+  "Ploërdut": [
+   48.0979,
+   -3.2802
+  ],
+  "Mellionnec": [
+   48.168,
+   -3.296
+  ],
+  "Châteauneuf-sur-Loire": [
+   47.8829,
+   2.2415
+  ],
+  "Maintenon": [
+   48.5828,
+   1.5815
+  ],
+  "Callac": [
+   48.4192,
+   -3.4138
+  ],
+  "Lorient": [
+   47.7494,
+   -3.3799
+  ],
+  "Pacy-sur-Eure": [
+   49.019,
+   1.3764
+  ],
+  "Mantes-la-Jolie": [
+   48.9961,
+   1.6918
+  ],
+  "Épernon": [
+   48.5947,
+   1.6859
+  ],
+  "Oulins": [
+   48.8661,
+   1.4939
+  ],
+  "Brest": [
+   48.4085,
+   -4.4996
+  ],
+  "Quimerch": [
+   48.2738,
+   -4.1109
+  ],
+  "Gironville-et-Neuville": [
+   48.59,
+   1.3871
+  ],
+  "Bléville": [
+   49.53,
+   0.1
+  ],
+  "Proven": [
+   50.89,
+   2.65
+  ],
+  "Roesbrugge-Haringe": [
+   50.915,
+   2.625
+  ]
+ }
+}

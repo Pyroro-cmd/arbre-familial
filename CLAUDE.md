@@ -191,7 +191,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » en une liste par ordre de date, ligne métier / mandat en haut,
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026.
-- Arbre : 3 282 personnes (24 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
+- Arbre : 3 285 personnes (24 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 
@@ -228,7 +228,8 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
-- Contrôle du 24 décembre 2026 : une vingtaine de dates impossibles avant 1620, trois doublons possibles, 34 lieux à placer sur la carte (`docs/PISTES.md`).
+- Dodet de Villenavotte : femme de Savinien, mariage Dodet-Ménard (avant août 1813), mort de Sophie ; Brantôme : registre repéré, conditions du site à accepter (`docs/PISTES.md`).
+- Contrôle du 24 décembre 2026 : une vingtaine de dates impossibles avant 1620, trois doublons possibles (`docs/PISTES.md`).
 - Doutes de l'arbre : Dillies/Dupret, van Hille cousins, doublon Delebecque
   (deux hommes distincts dans la base, registres de Roubaix à voir), fusions Geneanet.
 - Second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent (mort à Conflans le 20 novembre 1851,
@@ -241,6 +242,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **famille Dodet à Villenavotte (Yonne)** : une génération de plus, **Savinien Dodet**, laboureur, greffier en 1791 et adjoint au maire en 1813, grand-père de Jean-Baptiste Désiré ; deux sœurs ajoutées (Marie Louise 1813, Sophie 1815) ; « Marie Louise Ménard » confirmée par trois actes. 3 285 personnes. **33 lieux ajoutés à la carte** (environ 75 naissances et décès de plus). Papiers van Renynghe de Bruges notés. Pas lus : Brantôme (conditions du site de la Dordogne à accepter par Roman ou Nils), Lanrivain et Kerien (site en panne), Maurecourt. Trace : `scripts/archives/2026-12-24-dodet-villenavotte-et-lieux.*`.
 - 2026-12-24, Nils : **registres belges lus en ligne** : 15 actes lus (van Hille, van Woumen, van Renynghe, Vercamer), une soixantaine de relevés, 43 personnes ajoutées (3 282). Dates exactes pour Charles Robert van Hille père (27 mai 1799 - 28 février 1847) et fils (2 mai 1831), Virginie van Woumen (28 mai 1802 - 20 décembre 1858), Élise van Renynghe (20 février 1838 - 23 décembre 1901) ; **William est né le 17 février 1867**, pas le 27. Corrigé : Louis van Woumen et sa sœur n'étaient pas jumeaux (1775 et 1778). Les van Renynghe « de Voxvrie » remontent d'une ou deux générations, les Duflocq et Raulé jusqu'à la 9e. Mariage Dodet-Faucheron de 1839 ajouté. Trace : `scripts/archives/2026-12-24-van-hille-van-renynghe-archives-belges.*`.
 - 2026-12-24, Nils : **génération 6 : 29 ancêtres de plus ont un acte ou un relevé**, 19 personnes ajoutées (3 239). Pierre Clair Faucheron, grand-père d'Angélique Dodet, était marchand de fruits à Paris ; les Charlet et les Jollivet tenaient le bac et une auberge à la Fin d'Oise ; « Adolphe » Lecomte s'appelait Charles Louis Joseph ; un « décès » de 1835 est en fait un mariage. Restent 12 ancêtres sans rien (`docs/PISTES.md`). Trace : `scripts/archives/2026-12-24-generation-6-filae.*`.
 - 2026-12-24, Nils : **contrat de mariage Certain-Dodet localisé** (6 août 1867) : original chez Me Bertrand, que Me Jozon remplaçait ; Archives nationales, MC/ET/LXI/989, à lire à Paris. **Affaire « Dodet et Certain » née après le mariage** : absente des almanachs de 1867 et 1868, parc repris après un nommé Lelièvre. Fiches de Joseph Désiré Certain, d'Angélique et de son père complétées. Restent : acte de société, actes belges, génération 6. Trace : `scripts/archives/2026-12-24-dodet-certain-contrat-et-almanachs.*`.
@@ -250,4 +252,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-23, Nils : **compte créé aux Archives de l'État belges** (genealogie.arch.be). Lecture des actes van Hille en attente : l'ordinateur de Nils n'est pas joignable. Ordre prévu dans `docs/PISTES.md`.
 - 2026-12-23, Nils : **génération 6 commencée** : 44 ancêtres sur 112 n'ont aucun acte ; l'index Filae donne au moins un acte pour dix couples, sept frères et sœurs absents de l'arbre, et un prénom à vérifier (Adolphe Lecomte s'appellerait Charles Louis Joseph). **Aucune fiche changée** : l'ordinateur de Nils ne répondait plus avant l'ouverture des actes. Liste et références dans `docs/PISTES.md` (« Génération 6 »).
 - 2026-12-23, Nils : **liens directs partout** : 124 mentions qui menaient à un accueil ou à un formulaire mènent maintenant à l'acte (ou, pour une liste d'enfants, à une recherche Filae déjà remplie). Trouvé au passage : Henri Louis Marie Pennehouat est mort à Lourdes le 9 août 1979, Marie Renée Perrot à Lanrivain le 8 février 1868. **Van Hille et van Woumen** : mariage du 6 juin 1823 à Beerst ; Caroline s'est mariée le 13 août 1798, et non en 1793, le même jour que son demi-frère. Toute la génération 5 a maintenant un acte ou un relevé. 12 frères et sœurs ajoutés ; 3 220 personnes. Trace : `scripts/archives/2026-12-23-liens-directs-van-hille.*`.
-- 2026-12-23, Nils : **fiches : « Archives et faits » passe avant la parenté** (époux, parents, enfants, frères et sœurs), sur toutes les fiches. **Photos en grand réparées** : la fenêtre s'ouvrait coincée et coupée dans le panneau de la fiche (Safari) ; elle s'ouvre maintenant au-dessus de toute la page, comme les formulaires, et se ferme aussi avec Échap. L'origine de chaque photo est écrite sur la fiche, avec le lien. Règle rappelée : toujours le lien direct vers l'archive.
