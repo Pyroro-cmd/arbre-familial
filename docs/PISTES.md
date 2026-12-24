@@ -970,3 +970,16 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
   Page non lue (site fermé à la lecture automatique) : on ne sait pas si c'est la veuve d'Étainhus.
 - **Rien trouvé en ligne** sur les parents de François Certain (v. 1688 - v. 1751) et de Jeanne Angélique Gimay. À lire aux Archives de la Seine-Maritime :
   leur mariage à Bléville en 1736, puis le mariage Certain-Vivier de 1767. Un Charles Gimay est mort à Octeville en 1692 ([liste](https://gghsm.forumpro.fr/t36-octeville)) : paroisse voisine à essayer.
+
+## Carte : frontières et États selon l'année (idée de Nils, 24 décembre 2026 ; proposée, pas commencée)
+
+- **Déjà dans le site mais jamais affiché** : `regions` dans `public/data/geo.json` (aussi `site_assets`), 20 régions avec l'État qui les gouverne, de 1300 à
+  aujourd'hui (Flandre wallonne : bourguignonne, espagnole en 1556, française en 1668…). Il manque le contour de chaque région : à construire en regroupant
+  les communes ou départements actuels (données ouvertes à choisir).
+- **Écarté** : [historical-basemaps](https://github.com/aourednik/historical-basemaps) (licence GPL 3, 1 à 3 Mo par date). Essai du 24 décembre sur sept villes :
+  Lille classée « Luxembourg » en 1650 et 1700, Strasbourg « Bade » en 1715 et 1783, Le Havre hors de tout pays. Trop imprécis près des frontières.
+- **À corriger avant d'afficher** : pas de région pour le Tournaisis (Leers, Pecq, Tournai) ; fin de la période française d'Ypres (1697 dans les données, 1713 probable) ;
+  dates à revoir une par une, avec une source.
+- **Proposition** : un bouton « Frontières de l'époque » par-dessus les trois cartes (pas un quatrième onglet, décision de Roman), une couleur par État, une phrase
+  quand on touche un lieu, arrêts du curseur aux grandes dates (1556, 1668, 1678, 1713, 1795, 1815, 1830).
+- **Autres idées** : filtre par État de naissance, trajets qui passent une frontière, période (de… à…), type d'événement, preuve lue ou non, cartes anciennes en fond.
