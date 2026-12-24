@@ -1,0 +1,4352 @@
+{
+ "etat": "Appliqué à la base le 24 décembre 2026 par Roman (accord de Roman : appliquer d'office tout lot préparé par Nils).",
+ "auteur": "Nils",
+ "tache": "Hainaut : Néchin, Leers, Mouscron, Dottignies (générations 6 à 10)",
+ "personnes_a_creer": {
+  "hn_t1": {
+   "nom": "Marie Anne Josèphe Trentesaux",
+   "sexe": "F",
+   "naissance": "24 novembre 1760 (baptême), Mouscron",
+   "note": "",
+   "generation": 6
+  },
+  "hn_t2": {
+   "nom": "Amand Fidèle Joseph Trentesaux",
+   "sexe": "M",
+   "naissance": "25 janvier 1763, Mouscron",
+   "note": "",
+   "generation": 6
+  },
+  "hn_t3": {
+   "nom": "Antoine Joseph Trentesaux",
+   "sexe": "M",
+   "naissance": "17 décembre 1730 (baptême), Néchin",
+   "note": "",
+   "generation": 7
+  },
+  "hn_t4": {
+   "nom": "Jean Baptiste Trentesaux",
+   "sexe": "M",
+   "naissance": "12 février 1732 (baptême), Néchin",
+   "note": "Parents déduits du nom, du lieu et de l'année : acte à lire.",
+   "generation": 7
+  },
+  "hn_t5": {
+   "nom": "Amable Joseph Trentesaux",
+   "sexe": "M",
+   "naissance": "25 octobre 1736 (baptême), Néchin",
+   "note": "",
+   "generation": 7
+  },
+  "hn_d1": {
+   "nom": "Jean Philippe Dujardin",
+   "sexe": "M",
+   "naissance": "",
+   "note": "",
+   "generation": 7
+  },
+  "hn_d2": {
+   "nom": "Jeanne Françoise Dujardin",
+   "sexe": "F",
+   "naissance": "",
+   "note": "Citée à la mort de sa mère en 1739, plus à celle de son père en 1742 : sans doute morte entre les deux.",
+   "generation": 7
+  },
+  "hn_d3": {
+   "nom": "Marie Anne Josèphe Dujardin",
+   "sexe": "F",
+   "naissance": "",
+   "note": "Appelée « Anne Joseph » en 1739 et « Marie Joseph » en 1742.",
+   "generation": 7
+  },
+  "hn_d4": {
+   "nom": "Marie Claire Dujardin",
+   "sexe": "F",
+   "naissance": "",
+   "note": "",
+   "generation": 7
+  },
+  "hn_d5": {
+   "nom": "Jacques François Dujardin",
+   "sexe": "M",
+   "naissance": "vers 1736, Mouscron",
+   "note": "Parrain de sa nièce Henriette Joseph en 1766.",
+   "generation": 7
+  },
+  "hn_d6": {
+   "nom": "Marie Josèphe Dujardin",
+   "sexe": "F",
+   "naissance": "",
+   "note": "",
+   "generation": 8
+  },
+  "hn_d7": {
+   "nom": "Marie Jeanne Dujardin",
+   "sexe": "F",
+   "naissance": "",
+   "note": "",
+   "generation": 8
+  }
+ },
+ "familles": [
+  {
+   "parents": [
+    "fv_trentesaux1734",
+    "fv_catoire1721"
+   ],
+   "enfants": [
+    "fv_trentesaux1759",
+    "hn_t1",
+    "hn_t2"
+   ]
+  },
+  {
+   "parents": [
+    "fv_trentesaux1700",
+    "fv_pluquet1698"
+   ],
+   "enfants": [
+    "fv_trentesaux1734",
+    "hn_t3",
+    "hn_t4",
+    "hn_t5"
+   ]
+  },
+  {
+   "parents": [
+    "fv_dujardin1696",
+    "fv_moulin1703"
+   ],
+   "enfants": [
+    "fv_dujardin1729",
+    "hn_d1",
+    "hn_d2",
+    "hn_d3",
+    "hn_d4",
+    "hn_d5"
+   ]
+  },
+  {
+   "parents": [
+    "fv_dujardin1660_1",
+    "fv_delnatte1665"
+   ],
+   "enfants": [
+    "fv_dujardin1696",
+    "hn_d6",
+    "hn_d7"
+   ]
+  }
+ ],
+ "dates_a_corriger": {
+  "spriet_jb": {
+   "b": "22 février 1759 (baptême), Leers"
+  },
+  "fv_bracaval1725": {
+   "b": "4 mai 1725, Néchin"
+  },
+  "fv_bracaval1673": {
+   "b": "11 juillet 1673 (baptême), Néchin"
+  },
+  "fv_trentesaux1700": {
+   "b": "12 juillet 1700 (baptême), Néchin"
+  },
+  "fv_trentesaux1734": {
+   "b": "24 décembre 1734, Néchin"
+  },
+  "fv_trentesaux1759": {
+   "b": "5 septembre 1759 (baptême), Mouscron"
+  },
+  "fv_dujardin1766": {
+   "b": "24 août 1766, Mouscron"
+  },
+  "fv_dujardin1729": {
+   "b": "2 novembre 1729 (baptême), Mouscron"
+  },
+  "fv_dhaze1745": {
+   "b": "5 avril 1735 (baptême), Mouscron",
+   "note": "L'arbre disait 1745 : son baptême est de 1735 et elle se marie en 1756."
+  },
+  "fv_dujardin1696": {
+   "b": "6 septembre 1696 (baptême), Mouscron",
+   "d": "13 février 1742, Mouscron"
+  },
+  "fv_moulin1703": {
+   "d": "20 septembre 1739, Mouscron"
+  },
+  "fv_dujardin1660_1": {
+   "d": "23 juin 1745, Mouscron"
+  },
+  "fv_lecomte1739": {
+   "b": "28 août 1739 (baptême), Dottignies"
+  },
+  "fv_ferraille1715": {
+   "b": "29 septembre 1715 (baptême), Dottignies"
+  },
+  "fv_lecomte1717": {
+   "b": "13 janvier 1717 (baptême), Dottignies"
+  },
+  "fv_lecomte1677": {
+   "b": "15 avril 1677 (baptême), Dottignies",
+   "d": "28 mai 1742, Dottignies"
+  },
+  "fv_spriet1673": {
+   "b": "31 mai 1673 (baptême), Dottignies",
+   "d": "30 octobre 1755, Dottignies"
+  },
+  "fv_devoldre0": {
+   "d": "19 novembre 1689, Dottignies"
+  },
+  "fv_lecomte0_4": {
+   "d": "10 février 1714, Dottignies"
+  },
+  "fv_dubus0": {
+   "nom": "Jossine Dubus",
+   "note": "Appelée Jeanne dans l'arbre Geneanet ; son acte de mariage dit Jossine."
+  },
+  "fv_mullier1680": {
+   "d": "février 1735, Néchin"
+  }
+ },
+ "elements": [
+  {
+   "fiches": [
+    "spriet_jb",
+    "fv_spriet1725",
+    "fv_bracaval1725"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1759-02-22",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0277_000_01613_000/0_0003",
+    "s": "Archives de l'État en Belgique, Leers-Nord, paroisse Saint-Vaast, baptêmes 1759",
+    "t": "Baptême de Jean Baptiste Spriet à Leers-Nord, le 22 février 1759. Fils légitime de Jean Baptiste Spriet et de Marie Jeanne Bracaval. Parrain : Charles Alexandre Deffrenne ; marraine : Marie Joseph Despret.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_spriet1725",
+    "fv_bracaval1725"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1753-05-22",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0524",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1753, page 524",
+    "t": "Mariage de Jean Baptiste Spriet et de Jeanne Joseph Bracaval à Néchin, le 22 mai 1753, après une seule annonce au lieu de trois. Témoins : Jean François Prévost et Ferdinand Joseph Hespel.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_bracaval1725",
+    "fv_bracaval1673",
+    "fv_mullier1680"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1725-05-05",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+    "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_bracaval1673",
+    "fv_bracaval1640",
+    "fv_desbonnets0"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1673-07-11",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0085",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1673",
+    "t": "Baptême de Pierre Bracaval à Néchin, le 11 juillet 1673. Fils de Pierre Bracaval et de Marie Desbonnets.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_bracaval1640",
+    "fv_desbonnets0",
+    "fv_bracaval0"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1660-04-20",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/C_0015",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1660",
+    "t": "Mariage de Pierre Bracaval, fils de Philippe, et de Marie Desbonnets à Néchin, le 20 avril 1660. Témoins : Jean Glorieux et Pierre Descarnière.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_trentesaux1700",
+    "fv_trentesaux1675",
+    "fv_leclercq1672"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1700-07-12",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0167",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1700",
+    "t": "Baptême d'Antoine Trentesaux à Néchin, le 12 juillet 1700. Fils d'Arnould Trentesaux et de Michelle Leclercq. La marraine est Marie Jeanne Leclercq, de Wattrelos.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "hn_t3",
+    "fv_trentesaux1700",
+    "fv_pluquet1698"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1730-12-17",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+    "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "hn_t4"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1732-02-12",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/A_0127_r",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des baptêmes (acte à lire, page 225)",
+    "t": "Baptême de Jean Baptiste Trentesaux à Néchin, le 12 février 1732, d'après la table du registre.",
+    "conf": 80
+   }
+  },
+  {
+   "fiches": [
+    "fv_trentesaux1734",
+    "fv_trentesaux1700",
+    "fv_pluquet1698"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1734-12-24",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+    "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "hn_t5",
+    "fv_trentesaux1700",
+    "fv_pluquet1698"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1736-10-25",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+    "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_trentesaux1759",
+    "fv_trentesaux1734",
+    "fv_catoire1721"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1759-09-05",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+    "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "hn_t1",
+    "fv_trentesaux1734",
+    "fv_catoire1721"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1760-11-24",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+    "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "hn_t2",
+    "fv_trentesaux1734",
+    "fv_catoire1721"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1763-01-26",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+    "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1766",
+    "fv_dujardin1729",
+    "fv_dhaze1745",
+    "hn_d5"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1766-08-25",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+    "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1729",
+    "fv_dhaze1745",
+    "fv_dujardin1696",
+    "fv_moulin1703",
+    "fv_dhaze1699",
+    "fv_ducoulombi1696"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1756-10-12",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+    "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1729"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1770",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03074_000/0_0083_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, table alphabétique des sépultures (acte à lire)",
+    "t": "Pierre Toussaint Dujardin est enterré à Mouscron en 1770, d'après la table des registres.",
+    "conf": 80
+   }
+  },
+  {
+   "fiches": [
+    "fv_dhaze1745",
+    "fv_dhaze1699",
+    "fv_ducoulombi1696"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1735-04-05",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+    "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1729",
+    "fv_dujardin1696",
+    "fv_moulin1703"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1729-11-02",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+    "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1696",
+    "fv_moulin1703"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1727-06-29",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03053_000/0_1899_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1727",
+    "t": "Le mariage de Jean Baptiste Dujardin et de Marie Françoise Moulin, de la paroisse de Luingne, est annoncé à l'église de Mouscron les 22, 24 et 29 juin 1727. Le registre ne donne pas de mariage à Mouscron : ils se sont sans doute mariés à Luingne peu après.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_moulin1703",
+    "fv_dujardin1696",
+    "fv_dujardin1729",
+    "fv_moulin1669",
+    "fv_bonte1660",
+    "hn_d1",
+    "hn_d2",
+    "hn_d3",
+    "hn_d4",
+    "hn_d5"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1739-09-20",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+    "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1696",
+    "fv_dujardin1660_1",
+    "fv_delnatte1665",
+    "fv_dujardin1729",
+    "hn_d1",
+    "hn_d3",
+    "hn_d4",
+    "hn_d5"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1742-02-13",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+    "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1696",
+    "fv_dujardin1660_1",
+    "fv_delnatte1665"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1696-09-06",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03031_000/C_0106_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1696, acte n° 1556",
+    "t": "Baptême de Jean Baptiste Dujardin à Mouscron, le 6 septembre 1696. Fils de Georges Dujardin et de Claire Delnatte. Le parrain est Nicolas Delnatte.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin1660_1",
+    "fv_delnatte1665",
+    "fv_dujardin0_2",
+    "hn_d6",
+    "hn_d7"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1745-06-23",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+    "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_dujardin0_2",
+    "fv_dubus0"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1659-02-25",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03051_000/0_1719_r",
+    "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1659",
+    "t": "Mariage de Georges Dujardin et de Jossine Dubus à Mouscron, le 25 février 1659 ; ils s'étaient fiancés le 9 février. Un des témoins est Jean Roussel.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte1739",
+    "fv_lecomte1717",
+    "fv_ferraille1715"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1739-08-28",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02984_000/0_1150_r_a",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1739, acte n° 64",
+    "t": "Jean Jacques Joseph Lecomte est baptisé en urgence à Dottignies le 28 août 1739 ; la cérémonie est complétée le 30 août. Ses parents, Jean Baptiste Lecomte et Pétronille Ferraille, ne se marient que le mois suivant. Parrain : Louis Josse Ferraille ; marraine : Marie Joseph Ferraille.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte1717",
+    "fv_ferraille1715"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1739-09-28",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02993_000/0_0379_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, mariages 1739",
+    "t": "Mariage de Jean Baptiste Lecomte et de Pétronille Ferraille à Dottignies, en septembre 1739 (le 28 sans doute, le chiffre est mal écrit). Témoins : Louis Josse Ferraille et Laurent François Ferraille.",
+    "conf": 90
+   }
+  },
+  {
+   "fiches": [
+    "fv_ferraille1715",
+    "fv_feuraille0",
+    "fv_dubus1687"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1715-09-29",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0677_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1715",
+    "t": "Baptême de Marie Pétronille Ferraille à Dottignies, le 29 septembre 1715. Fille de Ghislain François Ferraille et de Marie Marguerite Dubus. Parrain : Pierre Le Maire, prêtre de la paroisse ; marraine : Marie Catherine Dubus.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte1717",
+    "fv_lecomte1677",
+    "fv_spriet1673"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1717-01-13",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0682_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1717",
+    "t": "Baptême de Jean Baptiste Lecomte à Dottignies, le 13 janvier 1717. Fils de Jacques Lecomte et de Marie Jacqueline Spriet. Le parrain est Louis Lecomte.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte1677",
+    "fv_lecomte0_4",
+    "fv_fleurquin1630"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1677-04-15",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02982_000/0_0473_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1677",
+    "t": "Baptême de Jacques Lecomte à Dottignies, le 15 avril 1677. Fils de Louis Lecomte et de Madeleine Fleurquin. Le parrain est Jacques Leclercq.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte1677",
+    "fv_spriet1673"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1742-05-30",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_0976_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1742",
+    "t": "Jacques Lecomte, mari de Marie Jacqueline Spriet, est enterré à Dottignies le 30 mai 1742 ; il est mort le 28. L'acte lui donne environ 59 ans ; il en avait 65.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_spriet1673",
+    "fv_spriet0",
+    "fv_devoldre0"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1673-05-31",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02981_000/0_0342_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1673",
+    "t": "Baptême de Marie Jacqueline Spriet à Dottignies, le 31 mai 1673. Fille de Jean Spriet et de Jeanne Devoldre. Parrain : Jacques du Rieux ; marraine : Jacqueline Verdière.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_spriet1673",
+    "fv_lecomte1677"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1755-10-31",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_1045_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1755",
+    "t": "Marie Jacqueline Spriet, veuve de Jacques Lecomte, est enterrée à Dottignies le 31 octobre 1755 ; elle est morte la veille. L'acte lui donne 80 ans ; elle en avait 82.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_devoldre0",
+    "fv_spriet0"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1689-11-19",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02996_000/0_0824_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1689",
+    "t": "Mort de Jeanne Devoldre, femme de Jean Spriet, à Dottignies, le 19 novembre 1689.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_lecomte0_4"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1714-02-10",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02996_000/0_0896_r",
+    "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1714",
+    "t": "Mort de Louis Lecomte à Dottignies, le 10 février 1714.",
+    "conf": 95
+   }
+  },
+  {
+   "fiches": [
+    "fv_bracaval1673"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1730",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+    "t": "Pierre Bracaval est enterré à Néchin en 1730, d'après la table des registres (le 3, mois à vérifier).",
+    "conf": 80
+   }
+  },
+  {
+   "fiches": [
+    "fv_mullier1680"
+   ],
+   "element": {
+    "k": "document",
+    "d": "1735-02-16",
+    "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+    "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+    "t": "Jeanne Mullier, veuve de Pierre Bracaval, est enterrée à Néchin le 16 février 1735, d'après la table des registres.",
+    "conf": 80
+   }
+  }
+ ],
+ "lignes": [
+  {
+   "id": "spriet_jb",
+   "name": "Jean Baptiste Spriet",
+   "birth": "22 février 1759 (baptême), Leers",
+   "death": "1838, Pecq",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "bracaval_ma",
+     "n": "Marie Anne Bracaval"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_spriet1725",
+     "n": "Jean Baptiste Spriet"
+    },
+    {
+     "id": "fv_bracaval1725",
+     "n": "Jeanne Bracaval"
+    }
+   ],
+   "children": [
+    {
+     "id": "spriet_mf",
+     "n": "Marie Françoise Spriet"
+    }
+   ],
+   "siblings": [
+    {
+     "n": "Amélie Spriet",
+     "id": "spriet_am"
+    }
+   ],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, Rose Marie Piat (parents et aperçu de l'arbre)",
+     "https://gw.geneanet.org/favrejhas?amp=&amp=&amp=&lang=fr&n=piat&oc=0&p=rose+marie"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "Meunier",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1759-02-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0277_000_01613_000/0_0003",
+     "s": "Archives de l'État en Belgique, Leers-Nord, paroisse Saint-Vaast, baptêmes 1759",
+     "t": "Baptême de Jean Baptiste Spriet à Leers-Nord, le 22 février 1759. Fils légitime de Jean Baptiste Spriet et de Marie Jeanne Bracaval. Parrain : Charles Alexandre Deffrenne ; marraine : Marie Joseph Despret.",
+     "conf": 95
+    },
+    {
+     "d": "1796",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de Jean Baptiste Spriet, meunier, et de Marie Anne Bracaval à Leers-Nord en 1796. Elle est fille de Pierre Joseph Bracaval.",
+     "u": "https://www.filae.com/viewer?filaeDocId=0DA302F4-BC68-4153-BFEC-0F4DBEC34360&idActe=DC3F6DB9-65A6-4F2C-8E8C-44E0CF7DE276&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_spriet1725",
+   "name": "Jean Baptiste Spriet",
+   "birth": "1725, Leers",
+   "death": "1787, Leers-Nord",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_bracaval1725",
+     "n": "Jeanne Bracaval"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "spriet_jb"
+    },
+    {
+     "n": "Amélie Spriet",
+     "id": "spriet_am"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Meunier",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1753-05-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0524",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1753, page 524",
+     "t": "Mariage de Jean Baptiste Spriet et de Jeanne Joseph Bracaval à Néchin, le 22 mai 1753, après une seule annonce au lieu de trois. Témoins : Jean François Prévost et Ferdinand Joseph Hespel.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1759-02-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0277_000_01613_000/0_0003",
+     "s": "Archives de l'État en Belgique, Leers-Nord, paroisse Saint-Vaast, baptêmes 1759",
+     "t": "Baptême de Jean Baptiste Spriet à Leers-Nord, le 22 février 1759. Fils légitime de Jean Baptiste Spriet et de Marie Jeanne Bracaval. Parrain : Charles Alexandre Deffrenne ; marraine : Marie Joseph Despret.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_bracaval1725",
+   "name": "Jeanne Bracaval",
+   "birth": "4 mai 1725, Néchin",
+   "death": "1809, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_spriet1725",
+     "n": "Jean Baptiste Spriet"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_bracaval1673",
+     "n": "Pierre Bracaval"
+    },
+    {
+     "id": "fv_mullier1680",
+     "n": "Jeanne Thérèse Mullier"
+    }
+   ],
+   "children": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "spriet_jb"
+    },
+    {
+     "n": "Amélie Spriet",
+     "id": "spriet_am"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1725-05-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+     "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1753-05-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0524",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1753, page 524",
+     "t": "Mariage de Jean Baptiste Spriet et de Jeanne Joseph Bracaval à Néchin, le 22 mai 1753, après une seule annonce au lieu de trois. Témoins : Jean François Prévost et Ferdinand Joseph Hespel.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1759-02-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0277_000_01613_000/0_0003",
+     "s": "Archives de l'État en Belgique, Leers-Nord, paroisse Saint-Vaast, baptêmes 1759",
+     "t": "Baptême de Jean Baptiste Spriet à Leers-Nord, le 22 février 1759. Fils légitime de Jean Baptiste Spriet et de Marie Jeanne Bracaval. Parrain : Charles Alexandre Deffrenne ; marraine : Marie Joseph Despret.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_bracaval1673",
+   "name": "Pierre Bracaval",
+   "birth": "11 juillet 1673 (baptême), Néchin",
+   "death": "1730, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_mullier1680",
+     "n": "Jeanne Thérèse Mullier"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_bracaval1640",
+     "n": "Pierre Bracaval"
+    },
+    {
+     "id": "fv_desbonnets0",
+     "n": "Marie Desbonnets"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_bracaval1725",
+     "n": "Jeanne Bracaval"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Laboureur",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1673-07-11",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0085",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1673",
+     "t": "Baptême de Pierre Bracaval à Néchin, le 11 juillet 1673. Fils de Pierre Bracaval et de Marie Desbonnets.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1725-05-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+     "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1730",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+     "t": "Pierre Bracaval est enterré à Néchin en 1730, d'après la table des registres (le 3, mois à vérifier).",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_mullier1680",
+   "name": "Jeanne Thérèse Mullier",
+   "birth": "1680, Roubaix",
+   "death": "février 1735, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_bracaval1673",
+     "n": "Pierre Bracaval"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_mullier1648",
+     "n": "Jacques Mullier"
+    },
+    {
+     "id": "fv_corman1654",
+     "n": "Marie Madeleine Corman"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_bracaval1725",
+     "n": "Jeanne Bracaval"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af16",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1725-05-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0170",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1725",
+     "t": "Baptême de Jeanne Joseph Bracaval à Néchin, le 5 mai 1725 ; elle est née la veille au soir. Fille de Pierre Bracaval et de Jeanne Thérèse Mullier. Parrain : Philippe Legrand ; marraine : Marie Quevalet, tous deux de Néchin.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1735-02-16",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/C_0006_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des sépultures (acte à lire)",
+     "t": "Jeanne Mullier, veuve de Pierre Bracaval, est enterrée à Néchin le 16 février 1735, d'après la table des registres.",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_bracaval1640",
+   "name": "Pierre Bracaval",
+   "birth": "v. 1640, Néchin",
+   "death": "1698, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_desbonnets0",
+     "n": "Marie Desbonnets"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_bracaval0",
+     "n": "Philippe Bracaval"
+    },
+    {
+     "id": "fv_delecroix0",
+     "n": "Barbe Delecroix"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_bracaval1673",
+     "n": "Pierre Bracaval"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1660-04-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/C_0015",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1660",
+     "t": "Mariage de Pierre Bracaval, fils de Philippe, et de Marie Desbonnets à Néchin, le 20 avril 1660. Témoins : Jean Glorieux et Pierre Descarnière.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1673-07-11",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0085",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1673",
+     "t": "Baptême de Pierre Bracaval à Néchin, le 11 juillet 1673. Fils de Pierre Bracaval et de Marie Desbonnets.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_desbonnets0",
+   "name": "Marie Desbonnets",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_bracaval1640",
+     "n": "Pierre Bracaval"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_bracaval1673",
+     "n": "Pierre Bracaval"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1660-04-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/C_0015",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1660",
+     "t": "Mariage de Pierre Bracaval, fils de Philippe, et de Marie Desbonnets à Néchin, le 20 avril 1660. Témoins : Jean Glorieux et Pierre Descarnière.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1673-07-11",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0085",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1673",
+     "t": "Baptême de Pierre Bracaval à Néchin, le 11 juillet 1673. Fils de Pierre Bracaval et de Marie Desbonnets.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_bracaval0",
+   "name": "Philippe Bracaval",
+   "birth": "",
+   "death": "1669, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_delecroix0",
+     "n": "Barbe Delecroix"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_bracaval1640",
+     "n": "Pierre Bracaval"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Rose Marie Piat (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=piat&oc=0&p=rose+marie&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Censier du Haut Pont à Néchin",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1660-04-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/C_0015",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1660",
+     "t": "Mariage de Pierre Bracaval, fils de Philippe, et de Marie Desbonnets à Néchin, le 20 avril 1660. Témoins : Jean Glorieux et Pierre Descarnière.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_trentesaux1759",
+   "name": "Louis Joseph Trentesaux",
+   "birth": "5 septembre 1759 (baptême), Mouscron",
+   "death": "1832, Wattrelos",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dujardin1766",
+     "n": "Henriette Joseph Dujardin"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "fv_catoire1721",
+     "n": "Marie Jeanne Catoire"
+    }
+   ],
+   "children": [
+    {
+     "n": "Ferdinand Joseph Trentesaux",
+     "id": "fv_trentesaux1805"
+    },
+    {
+     "n": "Louise Adélaïde Trentesaux",
+     "id": "tren_la"
+    }
+   ],
+   "siblings": [
+    {
+     "id": "hn_t1",
+     "n": "Marie Anne Josèphe Trentesaux"
+    },
+    {
+     "id": "hn_t2",
+     "n": "Amand Fidèle Joseph Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af36",
+   "gen": 6,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Fabricant",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1759-09-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "conf": 95
+    },
+    {
+     "d": "1795-04-28",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de Louis Trentesaux et d'Henriette Dujardin à Mouscron le 28 avril 1795. Elle est fille de Pierre Dujardin et de Marguerite Dhaze.",
+     "u": "https://www.filae.com/viewer?filaeDocId=E0DE920F-A4B1-4816-92B4-F74CCCBFBA3D&idActe=E5BC9AB0-2B45-4B1D-83CD-9246F05E97EB&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1836-08-31",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de leur fille Louise Adélaïde Trentesaux avec Martial Charles Clarisse, tisserand, à Wattrelos le 31 août 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=BC6AA7C8-B649-41BD-9C99-58F09686742C&idActe=C5A62700-5BE2-41A2-98BB-81FF15500A26&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_dujardin1766",
+   "name": "Henriette Joseph Dujardin",
+   "birth": "24 août 1766, Mouscron",
+   "death": "1844, Wattrelos",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_trentesaux1759",
+     "n": "Louis Joseph Trentesaux"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "children": [
+    {
+     "n": "Ferdinand Joseph Trentesaux",
+     "id": "fv_trentesaux1805"
+    },
+    {
+     "n": "Louise Adélaïde Trentesaux",
+     "id": "tren_la"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "d": "1795-04-28",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de Louis Trentesaux et d'Henriette Dujardin à Mouscron le 28 avril 1795. Elle est fille de Pierre Dujardin et de Marguerite Dhaze.",
+     "u": "https://www.filae.com/viewer?filaeDocId=E0DE920F-A4B1-4816-92B4-F74CCCBFBA3D&idActe=E5BC9AB0-2B45-4B1D-83CD-9246F05E97EB&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1836-08-31",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de leur fille Louise Adélaïde Trentesaux avec Martial Charles Clarisse, tisserand, à Wattrelos le 31 août 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=BC6AA7C8-B649-41BD-9C99-58F09686742C&idActe=C5A62700-5BE2-41A2-98BB-81FF15500A26&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_lecomte1739",
+   "name": "Jean Jacques Joseph Lecomte",
+   "birth": "28 août 1739 (baptême), Dottignies",
+   "death": "1816, Bousbecque",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_courouble1737",
+     "n": "Marie Ursule Joseph Courouble"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_lecomte1717",
+     "n": "Jean Baptiste Lecomte"
+    },
+    {
+     "id": "fv_ferraille1715",
+     "n": "Pétronille Ferraille"
+    }
+   ],
+   "children": [
+    {
+     "n": "Charles Louis Joseph Lecomte",
+     "id": "lecomte_ad"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af26",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Fermier du ch. bailli puis maire de Bousbecque",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-08-28",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02984_000/0_1150_r_a",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1739, acte n° 64",
+     "t": "Jean Jacques Joseph Lecomte est baptisé en urgence à Dottignies le 28 août 1739 ; la cérémonie est complétée le 30 août. Ses parents, Jean Baptiste Lecomte et Pétronille Ferraille, ne se marient que le mois suivant. Parrain : Louis Josse Ferraille ; marraine : Marie Joseph Ferraille.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_trentesaux1734",
+   "name": "Arnould Joseph Trentesaux",
+   "birth": "24 décembre 1734, Néchin",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_catoire1721",
+     "n": "Marie Jeanne Catoire"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    },
+    {
+     "id": "fv_pluquet1698",
+     "n": "Marie Angélique Pluquet"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_trentesaux1759",
+     "n": "Louis Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t1",
+     "n": "Marie Anne Josèphe Trentesaux"
+    },
+    {
+     "id": "hn_t2",
+     "n": "Amand Fidèle Joseph Trentesaux"
+    }
+   ],
+   "siblings": [
+    {
+     "id": "hn_t3",
+     "n": "Antoine Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t4",
+     "n": "Jean Baptiste Trentesaux"
+    },
+    {
+     "id": "hn_t5",
+     "n": "Amable Joseph Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af36",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1759-09-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1760-11-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1763-01-26",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_catoire1721",
+   "name": "Marie Jeanne Catoire",
+   "birth": "1721, Tourcoing",
+   "death": "1778, Mouscron",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_catoire1697",
+     "n": "Charles Antoine Catoire"
+    },
+    {
+     "id": "fv_bourgeois1699",
+     "n": "Jeanne Françoise Bourgeois"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_trentesaux1759",
+     "n": "Louis Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t1",
+     "n": "Marie Anne Josèphe Trentesaux"
+    },
+    {
+     "id": "hn_t2",
+     "n": "Amand Fidèle Joseph Trentesaux"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1759-09-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1760-11-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1763-01-26",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dujardin1729",
+   "name": "Pierre Toussaint Dujardin",
+   "birth": "2 novembre 1729 (baptême), Mouscron",
+   "death": "1770, Mouscron",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1766",
+     "n": "Henriette Joseph Dujardin"
+    }
+   ],
+   "siblings": [
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Laboureur",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1770",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03074_000/0_0083_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, table alphabétique des sépultures (acte à lire)",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron en 1770, d'après la table des registres.",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "fv_dhaze1745",
+   "name": "Marguerite Jeanne Dhaze",
+   "birth": "5 avril 1735 (baptême), Mouscron",
+   "death": "",
+   "note": "L'arbre disait 1745 : son baptême est de 1735 et elle se marie en 1756.",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dhaze1699",
+     "n": "Jean Baptiste Dhaze"
+    },
+    {
+     "id": "fv_ducoulombi1696",
+     "n": "Marguerite Jeanne Ducoulombier"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1766",
+     "n": "Henriette Joseph Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_lecomte1717",
+   "name": "Jean Baptiste Lecomte",
+   "birth": "13 janvier 1717 (baptême), Dottignies",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_ferraille1715",
+     "n": "Pétronille Ferraille"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_lecomte1677",
+     "n": "Jacques Lecomte"
+    },
+    {
+     "id": "fv_spriet1673",
+     "n": "Marie Jacqueline Spriet"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_lecomte1739",
+     "n": "Jean Jacques Joseph Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af26",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1717-01-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0682_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1717",
+     "t": "Baptême de Jean Baptiste Lecomte à Dottignies, le 13 janvier 1717. Fils de Jacques Lecomte et de Marie Jacqueline Spriet. Le parrain est Louis Lecomte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-08-28",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02984_000/0_1150_r_a",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1739, acte n° 64",
+     "t": "Jean Jacques Joseph Lecomte est baptisé en urgence à Dottignies le 28 août 1739 ; la cérémonie est complétée le 30 août. Ses parents, Jean Baptiste Lecomte et Pétronille Ferraille, ne se marient que le mois suivant. Parrain : Louis Josse Ferraille ; marraine : Marie Joseph Ferraille.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-28",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02993_000/0_0379_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, mariages 1739",
+     "t": "Mariage de Jean Baptiste Lecomte et de Pétronille Ferraille à Dottignies, en septembre 1739 (le 28 sans doute, le chiffre est mal écrit). Témoins : Louis Josse Ferraille et Laurent François Ferraille.",
+     "conf": 90
+    }
+   ]
+  },
+  {
+   "id": "fv_ferraille1715",
+   "name": "Pétronille Ferraille",
+   "birth": "29 septembre 1715 (baptême), Dottignies",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_lecomte1717",
+     "n": "Jean Baptiste Lecomte"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_feuraille0",
+     "n": "Ghislain François Feuraille"
+    },
+    {
+     "id": "fv_dubus1687",
+     "n": "Marie Marguerite Dubus"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_lecomte1739",
+     "n": "Jean Jacques Joseph Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1715-09-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0677_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1715",
+     "t": "Baptême de Marie Pétronille Ferraille à Dottignies, le 29 septembre 1715. Fille de Ghislain François Ferraille et de Marie Marguerite Dubus. Parrain : Pierre Le Maire, prêtre de la paroisse ; marraine : Marie Catherine Dubus.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-08-28",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02984_000/0_1150_r_a",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1739, acte n° 64",
+     "t": "Jean Jacques Joseph Lecomte est baptisé en urgence à Dottignies le 28 août 1739 ; la cérémonie est complétée le 30 août. Ses parents, Jean Baptiste Lecomte et Pétronille Ferraille, ne se marient que le mois suivant. Parrain : Louis Josse Ferraille ; marraine : Marie Joseph Ferraille.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-28",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02993_000/0_0379_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, mariages 1739",
+     "t": "Mariage de Jean Baptiste Lecomte et de Pétronille Ferraille à Dottignies, en septembre 1739 (le 28 sans doute, le chiffre est mal écrit). Témoins : Louis Josse Ferraille et Laurent François Ferraille.",
+     "conf": 90
+    }
+   ]
+  },
+  {
+   "id": "fv_trentesaux1700",
+   "name": "Antoine Trentesaux",
+   "birth": "12 juillet 1700 (baptême), Néchin",
+   "death": "1785, Néchin",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_pluquet1698",
+     "n": "Marie Angélique Pluquet"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_trentesaux1675",
+     "n": "Arnould Trentesaux"
+    },
+    {
+     "id": "fv_leclercq1672",
+     "n": "Marie Michelle Leclercq"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t3",
+     "n": "Antoine Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t4",
+     "n": "Jean Baptiste Trentesaux"
+    },
+    {
+     "id": "hn_t5",
+     "n": "Amable Joseph Trentesaux"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af36",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "Marchand de filets à Lannoy",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1700-07-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0167",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1700",
+     "t": "Baptême d'Antoine Trentesaux à Néchin, le 12 juillet 1700. Fils d'Arnould Trentesaux et de Michelle Leclercq. La marraine est Marie Jeanne Leclercq, de Wattrelos.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1736-10-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+     "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_pluquet1698",
+   "name": "Marie Angélique Pluquet",
+   "birth": "1698, Leers",
+   "death": "1754, Lannoy",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_pluquet1652",
+     "n": "Florent Pluquet"
+    },
+    {
+     "id": "fv_lamerand1660",
+     "n": "Catherine Lamerand"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t3",
+     "n": "Antoine Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t4",
+     "n": "Jean Baptiste Trentesaux"
+    },
+    {
+     "id": "hn_t5",
+     "n": "Amable Joseph Trentesaux"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1736-10-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+     "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dujardin1696",
+   "name": "Jean Baptiste Dujardin",
+   "birth": "6 septembre 1696 (baptême), Mouscron",
+   "death": "13 février 1742, Mouscron",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    },
+    {
+     "id": "fv_delnatte1665",
+     "n": "Claire Delnatte"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "siblings": [
+    {
+     "id": "hn_d6",
+     "n": "Marie Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d7",
+     "n": "Marie Jeanne Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1696-09-06",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03031_000/C_0106_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1696, acte n° 1556",
+     "t": "Baptême de Jean Baptiste Dujardin à Mouscron, le 6 septembre 1696. Fils de Georges Dujardin et de Claire Delnatte. Le parrain est Nicolas Delnatte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1727-06-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03053_000/0_1899_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1727",
+     "t": "Le mariage de Jean Baptiste Dujardin et de Marie Françoise Moulin, de la paroisse de Luingne, est annoncé à l'église de Mouscron les 22, 24 et 29 juin 1727. Le registre ne donne pas de mariage à Mouscron : ils se sont sans doute mariés à Luingne peu après.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_moulin1703",
+   "name": "Marie Françoise Moulin",
+   "birth": "1703, Luingne",
+   "death": "20 septembre 1739, Mouscron",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_moulin1669",
+     "n": "Charles Moulin"
+    },
+    {
+     "id": "fv_bonte1660",
+     "n": "Jeanne Bonte"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1727-06-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03053_000/0_1899_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1727",
+     "t": "Le mariage de Jean Baptiste Dujardin et de Marie Françoise Moulin, de la paroisse de Luingne, est annoncé à l'église de Mouscron les 22, 24 et 29 juin 1727. Le registre ne donne pas de mariage à Mouscron : ils se sont sans doute mariés à Luingne peu après.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dhaze1699",
+   "name": "Jean Baptiste Dhaze",
+   "birth": "1699, Mouscron",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_ducoulombi1696",
+     "n": "Marguerite Jeanne Ducoulombier"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dhaze1670",
+     "n": "Jean Dhaze"
+    },
+    {
+     "id": "fv_roussel1670",
+     "n": "Catherine Roussel"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_ducoulombi1696",
+   "name": "Marguerite Jeanne Ducoulombier",
+   "birth": "1696, Tourcoing",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dhaze1699",
+     "n": "Jean Baptiste Dhaze"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_ducoulombi1662",
+     "n": "Jean Baptiste Ducoulombier"
+    },
+    {
+     "id": "fv_lepers1667",
+     "n": "Jeanne Lepers"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dhaze1745",
+     "n": "Marguerite Jeanne Dhaze"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1735-04-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_lecomte1677",
+   "name": "Jacques Lecomte",
+   "birth": "15 avril 1677 (baptême), Dottignies",
+   "death": "28 mai 1742, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_spriet1673",
+     "n": "Marie Jacqueline Spriet"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_lecomte0_4",
+     "n": "Louis Lecomte"
+    },
+    {
+     "id": "fv_fleurquin1630",
+     "n": "Madeleine Fleurquin"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_lecomte1717",
+     "n": "Jean Baptiste Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af26",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1677-04-15",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02982_000/0_0473_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1677",
+     "t": "Baptême de Jacques Lecomte à Dottignies, le 15 avril 1677. Fils de Louis Lecomte et de Madeleine Fleurquin. Le parrain est Jacques Leclercq.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1717-01-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0682_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1717",
+     "t": "Baptême de Jean Baptiste Lecomte à Dottignies, le 13 janvier 1717. Fils de Jacques Lecomte et de Marie Jacqueline Spriet. Le parrain est Louis Lecomte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-05-30",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_0976_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1742",
+     "t": "Jacques Lecomte, mari de Marie Jacqueline Spriet, est enterré à Dottignies le 30 mai 1742 ; il est mort le 28. L'acte lui donne environ 59 ans ; il en avait 65.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1755-10-31",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_1045_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1755",
+     "t": "Marie Jacqueline Spriet, veuve de Jacques Lecomte, est enterrée à Dottignies le 31 octobre 1755 ; elle est morte la veille. L'acte lui donne 80 ans ; elle en avait 82.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_spriet1673",
+   "name": "Marie Jacqueline Spriet",
+   "birth": "31 mai 1673 (baptême), Dottignies",
+   "death": "30 octobre 1755, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_lecomte1677",
+     "n": "Jacques Lecomte"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_spriet0",
+     "n": "Jean Spriet"
+    },
+    {
+     "id": "fv_devoldre0",
+     "n": "Jeanne Devoldre"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_lecomte1717",
+     "n": "Jean Baptiste Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1673-05-31",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02981_000/0_0342_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1673",
+     "t": "Baptême de Marie Jacqueline Spriet à Dottignies, le 31 mai 1673. Fille de Jean Spriet et de Jeanne Devoldre. Parrain : Jacques du Rieux ; marraine : Jacqueline Verdière.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1717-01-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0682_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1717",
+     "t": "Baptême de Jean Baptiste Lecomte à Dottignies, le 13 janvier 1717. Fils de Jacques Lecomte et de Marie Jacqueline Spriet. Le parrain est Louis Lecomte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-05-30",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_0976_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1742",
+     "t": "Jacques Lecomte, mari de Marie Jacqueline Spriet, est enterré à Dottignies le 30 mai 1742 ; il est mort le 28. L'acte lui donne environ 59 ans ; il en avait 65.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1755-10-31",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02997_000/0_1045_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, sépultures 1755",
+     "t": "Marie Jacqueline Spriet, veuve de Jacques Lecomte, est enterrée à Dottignies le 31 octobre 1755 ; elle est morte la veille. L'acte lui donne 80 ans ; elle en avait 82.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_feuraille0",
+   "name": "Ghislain François Feuraille",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dubus1687",
+     "n": "Marie Marguerite Dubus"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_ferraille1715",
+     "n": "Pétronille Ferraille"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1715-09-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0677_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1715",
+     "t": "Baptême de Marie Pétronille Ferraille à Dottignies, le 29 septembre 1715. Fille de Ghislain François Ferraille et de Marie Marguerite Dubus. Parrain : Pierre Le Maire, prêtre de la paroisse ; marraine : Marie Catherine Dubus.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dubus1687",
+   "name": "Marie Marguerite Dubus",
+   "birth": "1687",
+   "death": "1730, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_feuraille0",
+     "n": "Ghislain François Feuraille"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dubus1658",
+     "n": "Laurent Dubus"
+    },
+    {
+     "id": "fv_laderiere1662",
+     "n": "Marie Jeanne Laderière"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_ferraille1715",
+     "n": "Pétronille Ferraille"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1715-09-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02983_000/0_0677_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1715",
+     "t": "Baptême de Marie Pétronille Ferraille à Dottignies, le 29 septembre 1715. Fille de Ghislain François Ferraille et de Marie Marguerite Dubus. Parrain : Pierre Le Maire, prêtre de la paroisse ; marraine : Marie Catherine Dubus.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_trentesaux1675",
+   "name": "Arnould Trentesaux",
+   "birth": "1675, Leers",
+   "death": "1761, Leers",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_leclercq1672",
+     "n": "Marie Michelle Leclercq"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_trentesaux1637",
+     "n": "Clément Trentesaux"
+    },
+    {
+     "id": "fv_masurel0_1",
+     "n": "Adrienne Masurel"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af36",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1700-07-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0167",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1700",
+     "t": "Baptême d'Antoine Trentesaux à Néchin, le 12 juillet 1700. Fils d'Arnould Trentesaux et de Michelle Leclercq. La marraine est Marie Jeanne Leclercq, de Wattrelos.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_leclercq1672",
+   "name": "Marie Michelle Leclercq",
+   "birth": "1672, Wattrelos",
+   "death": "1744, Leers",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_trentesaux1675",
+     "n": "Arnould Trentesaux"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1700-07-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01067_000/A_0167",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1700",
+     "t": "Baptême d'Antoine Trentesaux à Néchin, le 12 juillet 1700. Fils d'Arnould Trentesaux et de Michelle Leclercq. La marraine est Marie Jeanne Leclercq, de Wattrelos.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dujardin1660_1",
+   "name": "Georges Dujardin",
+   "birth": "1660, Mouscron",
+   "death": "23 juin 1745, Mouscron",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_delnatte1665",
+     "n": "Claire Delnatte"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_dujardin0_2",
+     "n": "Georges Dujardin"
+    },
+    {
+     "id": "fv_dubus0",
+     "n": "Jossine Dubus"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "hn_d6",
+     "n": "Marie Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d7",
+     "n": "Marie Jeanne Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1696-09-06",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03031_000/C_0106_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1696, acte n° 1556",
+     "t": "Baptême de Jean Baptiste Dujardin à Mouscron, le 6 septembre 1696. Fils de Georges Dujardin et de Claire Delnatte. Le parrain est Nicolas Delnatte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1745-06-23",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+     "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_delnatte1665",
+   "name": "Claire Delnatte",
+   "birth": "1665, Mouscron",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_delnatte1630",
+     "n": "Jean Delnatte"
+    },
+    {
+     "id": "fv_liagre0",
+     "n": "Marie Angélique Liagre"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "hn_d6",
+     "n": "Marie Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d7",
+     "n": "Marie Jeanne Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1696-09-06",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03031_000/C_0106_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1696, acte n° 1556",
+     "t": "Baptême de Jean Baptiste Dujardin à Mouscron, le 6 septembre 1696. Fils de Georges Dujardin et de Claire Delnatte. Le parrain est Nicolas Delnatte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1745-06-23",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+     "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_moulin1669",
+   "name": "Charles Moulin",
+   "birth": "1669, Estaimpuis",
+   "death": "1745, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_bonte1660",
+     "n": "Jeanne Bonte"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_bonte1660",
+   "name": "Jeanne Bonte",
+   "birth": "1660, Luingne",
+   "death": "1756, Luingne",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_moulin1669",
+     "n": "Charles Moulin"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_lecomte0_4",
+   "name": "Louis Lecomte",
+   "birth": "",
+   "death": "10 février 1714, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_fleurquin1630",
+     "n": "Madeleine Fleurquin"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_lecomte1677",
+     "n": "Jacques Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "line": "af26",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1677-04-15",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02982_000/0_0473_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1677",
+     "t": "Baptême de Jacques Lecomte à Dottignies, le 15 avril 1677. Fils de Louis Lecomte et de Madeleine Fleurquin. Le parrain est Jacques Leclercq.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1714-02-10",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02996_000/0_0896_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1714",
+     "t": "Mort de Louis Lecomte à Dottignies, le 10 février 1714.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_fleurquin1630",
+   "name": "Madeleine Fleurquin",
+   "birth": "1630",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_lecomte0_4",
+     "n": "Louis Lecomte"
+    }
+   ],
+   "parents": [
+    {
+     "id": "fv_fleurquin1590",
+     "n": "Jacques Fleurquin"
+    },
+    {
+     "id": "fv_derbaudren1590",
+     "n": "Natalidis Derbaudrenghien"
+    }
+   ],
+   "children": [
+    {
+     "id": "fv_lecomte1677",
+     "n": "Jacques Lecomte"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1677-04-15",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02982_000/0_0473_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1677",
+     "t": "Baptême de Jacques Lecomte à Dottignies, le 15 avril 1677. Fils de Louis Lecomte et de Madeleine Fleurquin. Le parrain est Jacques Leclercq.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_spriet0",
+   "name": "Jean Spriet",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_devoldre0",
+     "n": "Jeanne Devoldre"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_spriet1673",
+     "n": "Marie Jacqueline Spriet"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1673-05-31",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02981_000/0_0342_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1673",
+     "t": "Baptême de Marie Jacqueline Spriet à Dottignies, le 31 mai 1673. Fille de Jean Spriet et de Jeanne Devoldre. Parrain : Jacques du Rieux ; marraine : Jacqueline Verdière.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1689-11-19",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02996_000/0_0824_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1689",
+     "t": "Mort de Jeanne Devoldre, femme de Jean Spriet, à Dottignies, le 19 novembre 1689.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_devoldre0",
+   "name": "Jeanne Devoldre",
+   "birth": "",
+   "death": "19 novembre 1689, Dottignies",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_spriet0",
+     "n": "Jean Spriet"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_spriet1673",
+     "n": "Marie Jacqueline Spriet"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1673-05-31",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02981_000/0_0342_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, baptêmes 1673",
+     "t": "Baptême de Marie Jacqueline Spriet à Dottignies, le 31 mai 1673. Fille de Jean Spriet et de Jeanne Devoldre. Parrain : Jacques du Rieux ; marraine : Jacqueline Verdière.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1689-11-19",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_02996_000/0_0824_r",
+     "s": "Archives de l'État en Belgique, Dottignies, paroisse Saint-Léger, décès 1689",
+     "t": "Mort de Jeanne Devoldre, femme de Jean Spriet, à Dottignies, le 19 novembre 1689.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dujardin0_2",
+   "name": "Georges Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dubus0",
+     "n": "Jossine Dubus"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1659-02-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03051_000/0_1719_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1659",
+     "t": "Mariage de Georges Dujardin et de Jossine Dubus à Mouscron, le 25 février 1659 ; ils s'étaient fiancés le 9 février. Un des témoins est Jean Roussel.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1745-06-23",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+     "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "fv_dubus0",
+   "name": "Jossine Dubus",
+   "birth": "",
+   "death": "",
+   "note": "Appelée Jeanne dans l'arbre Geneanet ; son acte de mariage dit Jossine.",
+   "spouse_text": "",
+   "spouses": [
+    {
+     "id": "fv_dujardin0_2",
+     "n": "Georges Dujardin"
+    }
+   ],
+   "parents": [],
+   "children": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    }
+   ],
+   "siblings": [],
+   "uncertain": "",
+   "sources": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "anecdote": "",
+   "imp": true,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "c",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1659-02-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03051_000/0_1719_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1659",
+     "t": "Mariage de Georges Dujardin et de Jossine Dubus à Mouscron, le 25 février 1659 ; ils s'étaient fiancés le 9 février. Un des témoins est Jean Roussel.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_t1",
+   "name": "Marie Anne Josèphe Trentesaux",
+   "birth": "24 novembre 1760 (baptême), Mouscron",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "fv_catoire1721",
+     "n": "Marie Jeanne Catoire"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_trentesaux1759",
+     "n": "Louis Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t2",
+     "n": "Amand Fidèle Joseph Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1760-11-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_t2",
+   "name": "Amand Fidèle Joseph Trentesaux",
+   "birth": "25 janvier 1763, Mouscron",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "fv_catoire1721",
+     "n": "Marie Jeanne Catoire"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_trentesaux1759",
+     "n": "Louis Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t1",
+     "n": "Marie Anne Josèphe Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1763-01-26",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_t3",
+   "name": "Antoine Joseph Trentesaux",
+   "birth": "17 décembre 1730 (baptême), Néchin",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    },
+    {
+     "id": "fv_pluquet1698",
+     "n": "Marie Angélique Pluquet"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t4",
+     "n": "Jean Baptiste Trentesaux"
+    },
+    {
+     "id": "hn_t5",
+     "n": "Amable Joseph Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_t4",
+   "name": "Jean Baptiste Trentesaux",
+   "birth": "12 février 1732 (baptême), Néchin",
+   "death": "",
+   "note": "Parents déduits du nom, du lieu et de l'année : acte à lire.",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    },
+    {
+     "id": "fv_pluquet1698",
+     "n": "Marie Angélique Pluquet"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t3",
+     "n": "Antoine Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t5",
+     "n": "Amable Joseph Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1732-02-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0283_000_00127_000/A_0127_r",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, table alphabétique des baptêmes (acte à lire, page 225)",
+     "t": "Baptême de Jean Baptiste Trentesaux à Néchin, le 12 février 1732, d'après la table du registre.",
+     "conf": 80
+    }
+   ]
+  },
+  {
+   "id": "hn_t5",
+   "name": "Amable Joseph Trentesaux",
+   "birth": "25 octobre 1736 (baptême), Néchin",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_trentesaux1700",
+     "n": "Antoine Trentesaux"
+    },
+    {
+     "id": "fv_pluquet1698",
+     "n": "Marie Angélique Pluquet"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_trentesaux1734",
+     "n": "Arnould Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t3",
+     "n": "Antoine Joseph Trentesaux"
+    },
+    {
+     "id": "hn_t4",
+     "n": "Jean Baptiste Trentesaux"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1736-10-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0268",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1736",
+     "t": "Baptême d'Amable Joseph Trentesaux à Néchin, le 25 octobre 1736. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d1",
+   "name": "Jean Philippe Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d2",
+   "name": "Jeanne Françoise Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "Citée à la mort de sa mère en 1739, plus à celle de son père en 1742 : sans doute morte entre les deux.",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d3",
+   "name": "Marie Anne Josèphe Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "Appelée « Anne Joseph » en 1739 et « Marie Joseph » en 1742.",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d4",
+   "name": "Marie Claire Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d5",
+     "n": "Jacques François Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d5",
+   "name": "Jacques François Dujardin",
+   "birth": "vers 1736, Mouscron",
+   "death": "",
+   "note": "Parrain de sa nièce Henriette Joseph en 1766.",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "fv_moulin1703",
+     "n": "Marie Françoise Moulin"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1729",
+     "n": "Pierre Toussaint Dujardin"
+    },
+    {
+     "id": "hn_d1",
+     "n": "Jean Philippe Dujardin"
+    },
+    {
+     "id": "hn_d2",
+     "n": "Jeanne Françoise Dujardin"
+    },
+    {
+     "id": "hn_d3",
+     "n": "Marie Anne Josèphe Dujardin"
+    },
+    {
+     "id": "hn_d4",
+     "n": "Marie Claire Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "M",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d6",
+   "name": "Marie Josèphe Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    },
+    {
+     "id": "fv_delnatte1665",
+     "n": "Claire Delnatte"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "hn_d7",
+     "n": "Marie Jeanne Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1745-06-23",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+     "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+     "conf": 95
+    }
+   ]
+  },
+  {
+   "id": "hn_d7",
+   "name": "Marie Jeanne Dujardin",
+   "birth": "",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "spouses": [],
+   "parents": [
+    {
+     "id": "fv_dujardin1660_1",
+     "n": "Georges Dujardin"
+    },
+    {
+     "id": "fv_delnatte1665",
+     "n": "Claire Delnatte"
+    }
+   ],
+   "children": [],
+   "siblings": [
+    {
+     "id": "fv_dujardin1696",
+     "n": "Jean Baptiste Dujardin"
+    },
+    {
+     "id": "hn_d6",
+     "n": "Marie Josèphe Dujardin"
+    }
+   ],
+   "uncertain": "",
+   "sources": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "anecdote": "",
+   "imp": false,
+   "sex": "F",
+   "decorations": [],
+   "job": "",
+   "anc": "",
+   "archives": [
+    {
+     "k": "document",
+     "d": "1745-06-23",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03058_000/A_1277_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1745, acte n° 15",
+     "t": "Mort de Georges Dujardin à Mouscron, le 23 juin 1745, à 86 ans d'après l'acte. Il est fils de Georges, et mari de Claire Delnatte. L'acte nomme deux filles : Marie Joseph et Marie Jeanne.",
+     "conf": 95
+    }
+   ]
+  }
+ ]
+}
