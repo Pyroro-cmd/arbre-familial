@@ -672,6 +672,10 @@ au début du registre, ou au début de la bobine suivante.
 - Leers : 1700-1739 `dfpz1s92wq4j`, 1740-1751 `pfxmgzbc56v3`, 1751-1802 `nzqgkp5w2864`, avec une table alphabétique 1740-1792 à la fin (baptêmes vue 600,
   mariages vue 631, décès vue 648).
 
+**Conditions du site (24 décembre 2026, réponse de Nils attendue)** : la visionneuse demande d'accepter les conditions de réutilisation ; sans cela, les images répondent maintenant « 403 ». Usage non
+commercial gratuit, à condition de citer « Archives départementales du Nord, cote » et la date de dernière mise à jour, sans déformer les informations. Les lectures du 24 décembre ont été faites par les
+adresses directes des images, sans passer par cet écran. Si Nils accepte : ajouter les cotes aux sources déjà écrites (table des baptêmes 1595-1709 = 1 Mi 333 R 002).
+
 **Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 54 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
 Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
 
