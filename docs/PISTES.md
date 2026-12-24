@@ -371,6 +371,17 @@ Certain et de Jeanne Angélique Gimay au Havre (y a-t-il un Louis ?) ; la suite 
 (pétitions adressées au comité des rapports de l'Assemblée, aux Archives nationales, cote à
 trouver).
 
+**Croisement avec les actes de Bléville (24 décembre 2026, Nils)** : toujours aucun lien prouvé.
+- **Frère : presque exclu.** François Certain et Jeanne Angélique Gimay, mariés en 1736, n'ont que trois enfants connus à Bléville (1737, 1738, 1743), registres lus de 1737 à 1764, à quelques pages tachées
+  près ; aucun Louis. Aucun Louis non plus parmi les autres Certain relevés à Bléville.
+- **Cousin plus lointain : possible.** À suivre : les Certain pas rattachés (Jean, v. 1680-1738, et ses fils ; Charles ; Robert) et ceux qui ont quitté Bléville (Graville, Octeville).
+- **Autre famille : possible aussi.** Des Certain vivent ailleurs dans le pays de Caux : Catherine Certain, mariée à Valmont en 1719, fille de Jean et d'Anne Chretaigne
+  ([revue RGN n° 85](https://www.geneacaux.net/RGNcd2/85-2003.pdf), d'après les contrats de Montivilliers) ; Notre-Dame-de-Gravenchon et Hattenville, 1704-1771
+  ([liste d'Eure-Généalogie](https://www.eure-genealogie.org/publications/liste_eclair_adherents.pdf)).
+- Une « Suzanne Angélique » se marie le 20 septembre 1772 d'après la [page de J.-L. Loisel](http://jeanluc.loisel.pagesperso-orange.fr/r0006.htm), dans un extrait qui cite aussi Étainhus ; page inaccessible,
+  nom de famille pas vu. Si c'était elle, un fils né de ce mariage n'aurait que 16 ans en 1789 : il ne pourrait pas être le fils majeur du mémoire.
+- **À lire d'abord** : mariage Certain-Acher et sépulture de Louis à Étainhus ; ces actes doivent nommer ses parents ou sa paroisse d'origine.
+
 ## Angélique Dodet à Saint-Yon : ce que disent le rapport Cortyl et l'article de Carbonel (18 décembre 2026, Nils)
 
 Sources lues (fournies par Nils) : Dr Éd. Cortyl, *Asile public d'aliénés de Saint-Yon. Compte-rendu du
