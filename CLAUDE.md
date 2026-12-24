@@ -202,7 +202,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Fiche : photo de profil et galerie (portraits, documents, lieux), « Archives et faits » en une liste par ordre de date, ligne métier / mandat en haut,
   badge de confiance et lien direct vers le document, signalement d'erreur.
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026 ; nouveau dessin le 24 (fait chez Roman, à mettre à jour chez Nils).
-- Arbre : 3 355 personnes (24 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
+- Arbre : 3 360 personnes (24 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 
@@ -241,6 +241,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
 - Dodet de Villenavotte : femme de Savinien, mariage Dodet-Ménard (avant août 1813), mort de Sophie ; Brantôme : registre repéré, conditions du site à accepter (`docs/PISTES.md`).
 - Contrôle du 24 décembre 2026 : une vingtaine de dates impossibles avant 1620, trois doublons possibles (`docs/PISTES.md`).
+- Faits divers : les journaux de Roubaix se lisent en entier et gratuitement (Bn-R) ; à lire : un Rabourdin gracié pour un meurtre en 1730, accident de M. Pennehouat en 1938 (`docs/PISTES.md`).
 - Personnalités : cousinages Geneanet à suivre acte par acte ; Michel Coisne et de Gaulle, Raymond Devos, mariage Rousseau-Thirouin de 1700 (`docs/PISTES.md`).
 - Doutes de l'arbre : Dillies/Dupret, van Hille cousins, doublon Delebecque
   (deux hommes distincts dans la base, registres de Roubaix à voir), fusions Geneanet.
@@ -254,6 +255,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-24, Roman : **faits divers de la famille**, lus dans les journaux anciens de Roubaix (Bn-R) : le 20 novembre 1898, Rose-Marie Piat a la jambe cassée à Lille parce qu'une automobile fait peur au cheval ; incendies de 1885, 1891 et 1901 ; cousin patron de La Blanche Porte mort dans une avalanche en 1931. Quatre récits (107), cinq frères et sœurs Wibaux ajoutés (3 360 personnes), dates de décès d'Augustin Piat, d'Achille et de Théodore Wibaux, de Guillaume Pennehouat ; deux personnalités de plus (28). Reste à lire : `docs/PISTES.md`, « Faits divers ». Trace : `scripts/archives/2026-12-24-faits-divers.*`.
 - 2026-12-24, Roman : **Vincent van Hille est le fils d'Yves** (frère de Bernadette) : son mariage avec Kathy Kelly est écrit sur la fiche d'Yves ; étoile aussi sur Yves, Noël et Germaine. Trace : `scripts/archives/2026-12-24-yves-van-hille-kelly.*`.
 - 2026-12-24, Roman : **Kelly Family** : la chanteuse Kathy Kelly a été mariée de 1990 à 2001 à Vincent van Hille, neveu de Bernadette (lien donné par Roman, mariage confirmé par la presse) ; étoile sur Bernadette et Carole. Aussi Iris Mittenaere, Nathalie Loiseau et Michel Leclercq (Decathlon), par les Delebecque de Roubaix. 26 personnalités.
 - 2026-12-24, Roman : **personnalités vivantes ajoutées** (choix de Roman) : Julien Lepers, Gérard Mulliez, Michel Desjoyeaux, Laurent Wauquiez ; et Eugène Motte, maire de Roubaix (sa famille est bien celle du mari d'Élise Wibaux, mariée en 1845), Theodore Roosevelt (voisin de ranch de Pierre Wibaux). 22 personnalités. Kelly Family : signalée par Roman, aucun lien dans l'arbre ; à lui de dire par qui.
@@ -263,4 +265,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-24, Roman : **design plus vivant** (« un peu poussiéreux »), d'après les principes du dépôt « awesome-design-md » (fiches Airbnb, Miro, Figma, Notion). Bandeau blanc, une seule police moderne (Figtree), boutons arrondis, panneaux posés sur la roue ; cases de la roue arrondies, couleurs dérivées moins grises, plus de petits points ; fiche avec un en-tête de la couleur du grand-parent, récits et « Ce jour-là » en blocs pleins ; page du code d'accès refaite (elle était restée beige). `DESIGN.md` réécrit.
 - 2026-12-24, Roman : **palette de Roman et arbre plus simple à utiliser** (bleu nuit, vert d'eau, jaune, orange, terre cuite). Une couleur par grand-parent : chaudes côté Carole, froides côté Olivier, avec leur explication toujours visible à gauche de la roue (« Voir plutôt par nom de famille » reste possible). Sur ordinateur, une barre en haut pour choisir, une colonne pour comprendre, la roue seule au milieu ; clavier (+, -, flèches, 0, Échap). Père en bleu nuit, mère en terre cuite. Règles dans `DESIGN.md`, d'après le skill « Impeccable ».
 - 2026-12-24, Nils : **registres du Hainaut lus** (Néchin, Leers, Mouscron, Dottignies) : 36 actes ou relevés pour les Spriet, Bracaval, Trentesaux, Dujardin et Lecomte, et douze frères et sœurs. Marguerite Jeanne Dhaze est née en 1735 et non en 1745 ; « Jeanne » Dubus s'appelait Jossine. Appliqué à la base par Roman le même jour. Trace : `scripts/archives/2026-12-24-hainaut.*`.
-- 2026-12-24, Roman : **« i » doré sur les personnes dont parle un récit** (195 personnes) : roue, branches, portraits, lignées ; un clic ouvre le récit, « Revenir à la roue » (ou le bouton retour du navigateur) ramène à la personne. Quand elle a plusieurs récits, le plus personnel s'ouvre d'abord ; tous sont sur sa fiche, avec une ligne dorée en haut.

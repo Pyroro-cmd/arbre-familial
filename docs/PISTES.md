@@ -834,3 +834,43 @@ L'inventaire nomme la seconde femme de Louis Benoît Marie Thérèse de Kytspott
 - **Côté Olivier** : aucune page Geneanet trouvée avec un couple de l'arbre (Rabourdin, Thirouin, Pennehouat, Boncors, Cévaër, Jollivet).
 - **Motte** : Élise Wibaux épouse Philippe Étienne Motte en 1845, Bonami Wibaux épouse Marie-Justine Motte en 1885. Philippe Étienne (1821-1906) est fils de Philippe Motte-Roussel, frère de Jean-Baptiste Motte-Brédart ; Étienne Motte (1821-1879), fils de Jean-Baptiste, serait le père d'Eugène Motte (1860-1932), maire de Roubaix (thierryprouvost.com ; filiation d'Eugène à confirmer par son acte de naissance).
 - **Madame Élisabeth** : la nourrice, Marie Madeleine Bonnet, femme de Charles Rabourdin de Blancheface ; rattachement par un arbre en ligne, acte à lire.
+
+## Faits divers (24 décembre 2026, Roman)
+
+**Méthode.**
+1. Chercher un nom rare dans la bibliothèque de Geneanet, à la main, dans le navigateur intégré :
+   `https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=NOM&size=100&q=accident` (`q` = un lieu ou un mot : accident, incendie,
+   vol, avalanche, une ville). Sans abonnement, on ne voit qu'un extrait, mais il donne le titre et la date du journal.
+2. Si c'est un journal de Roubaix, lire la page entière, gratuitement, sur la Bn-R, avec la date et la page (001 à 004) :
+   `https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf`. Codes : `PRA_JRX` Journal de Roubaix (1856-1944),
+   `PRA_ERT` L'Égalité, `PRA_AVE` L'Avenir, `PRA_CRT` La Croix, `PRA_CTG` Le Courrier de Tourcoing. Le texte se lit avec
+   WebFetch ; pour voir l'image, ajouter `#zoom=250,560,430` à l'adresse dans le navigateur. Certaines pages manquent.
+3. Chercher aussi les noms doubles du Nord (« Piat-Agache », « Vanhille-Piat », « Lepoutre-Wibaux ») : ils prouvent l'identité.
+
+**Mis sur le site** : accident de Rose-Marie Piat (20 novembre 1898), fillette renversée et café cambriolé (William van Hille), incendies
+Wibaux-Motte (1885), Wibaux-Florin (1891), rue du Pays (1901, Augustin Piat), avalanche du Chenaillet (1931), accident de Daniel Wibaux (1923),
+mort de Désiré Wibaux en 1848 (deux arbres, sans acte).
+
+**À lire ou à trancher (rien sur les fiches) :**
+- **Un Rabourdin gracié pour un meurtre en 1730.** Bailliage de Janville, Archives d'Eure-et-Loir, B 883 (septembre-décembre 1730) :
+  enquête sur l'assassinat de Jean Provenchère à « Ussaune », puis « lettres de rémission pour Charles Rabourdin, convaincu d'assassinat »
+  (inventaire imprimé de la série B, page 107 : https://en.geneanet.org/library/viewer/17461?name=RABOURDIN&page=107). C'est la
+  région de la famille (Dommerville, Autruy, Sainville). L'arbre a deux Charles vivants à cette date (`rb_charles1682`, 48 ans, et
+  `rb_j08_sib4`, 17 ans), mais d'autres Rabourdin portaient ce prénom. Rien ne dit non plus que les deux lignes parlent de la même affaire.
+  À faire : demander une copie de la liasse aux Archives d'Eure-et-Loir. Ne rien écrire sur une fiche avant de l'avoir lue.
+- **M. Pennehouat, accident de voiture** : L'Ouest-Éclair (Rennes), 11 avril 1938 (« ne put éviter la voiture de celui qui venait à sa
+  rencontre »). Sans doute Paul (`pen_p`), mécanicien à Saint-Nicolas-du-Pélem, ou son frère Henri. À lire sur Gallica (bloqué dans le navigateur intégré).
+- **Pierre-François Lepoutre** (`pf1851`) : « Lepoutre-Wibaux (Pierre-Franç.-J.), manufacturier à Roubaix, jugement du 23 avril 1885 », puis
+  « ex-négociant, 7 août 1885 » (Archives commerciales de la France, 5 octobre et 30 décembre 1885). Faillite, séparation de biens ou autre : à lire.
+  Rien trouvé dans le Journal de Roubaix du 24 avril et des 8, 9 et 10 août 1885. Sa veuve dirige une retorderie en 1904.
+- **Boncors de Rostrenen** : un « M. Boncors, horloger, rue de Verdun » est volé en mai 1937 (Le Petit Breton) ; un ouvrier de l'entrepreneur Alfred
+  Boncors est pris sous un éboulement en juin 1911 (Ar Bobl) ; Léon Boncors est primé pour ses cartes postales bretonnes en août 1907, peut-être
+  `bon_sib4` ; Yves Boncors, employé des contributions à Brest, perd sa femme Maria Le Coq, 20 ans, en octobre 1901 ; Auguste Boncors
+  (né vers 1906) publie les « Odes triomphales ». Parentés à établir.
+- **Anna Boncors** (`bon_sib7`) : une Anna Boncors, 51 ans, morte à Rostrenen vers 1932-1933 (revue Fleurs de Lys). Acte à chercher.
+- **Léonie Féry** (`fery_l`) : « Mme Pennehoat née Féry, institutrice honoraire à Saint-Nicolas-du-Pélem » au Journal officiel du 26 juillet 1925 et dans
+  L'Ouest-Éclair du 17 juillet 1932, sans doute pour une décoration. Elle vit donc encore en 1932.
+- **Guillaume Pennehouat** : remplacé dans une fonction officielle après sa mort (Journal officiel, 10 août 1924) : laquelle ?
+- **Jean van Renynghe**, « doyen » d'une société, gracié par le roi Philippe IV le 8 novembre 1653 (Annales, sur Geneanet, page 53, extrait seulement).
+- **Piat-Agache** : grève à Leers en mars 1904 ; vol à la gare en 1896 ; procès en 1888 (Journal de Roubaix, 10 juin 1888, page à trouver).
+- **Sophie Wibaux**, sœur de Bonami, sans date connue : pas de fiche.
