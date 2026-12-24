@@ -344,6 +344,8 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 
 ## Mémoire de la veuve Certain, Étainhus, 1789-1790 (18 décembre 2026, Nils)
 
+**Réglé le 25 décembre 2026 (Roman) : Louis Certain n'est pas de notre famille proche.** Voir « Branche Certain : l'arbre de Patrice Fillastre » en bas de ce fichier.
+
 Imprimé trouvé par Nils (photos d'une annonce de vente, 4 pages photographiées sur 12) :
 *Mémoire de Suzanne-Angélique Acher, veuve Certain, contre le sieur Jean-Baptiste François
 Gueroux, lieutenant-général civil et criminel au bailliage de Caux et siège présidial de Caudebec,
@@ -1101,3 +1103,31 @@ baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 
 - **Trouvé** : les Gimay vivent à Manéglise de 1684 à 1690 : Catherine (1684), Jean (1686), Jeanne (1690). Le mot « Manéglise » du mariage de 1705 est confirmé. Marie Gimay, femme de Jean Fagot, et Catherine Gimay, de Montivilliers, sont peut-être des sœurs de Jacques.
 - **Lu sans résultat** : Ingouville 1671-1679 et 1680-1683 (parcouru par les marges ; 1684 abîmé, 1685-1686 pas lus) et baptêmes de 1650 à 1656 : ni Marie Morin, ni Certain né là ; Manéglise 1670-1673, 1680-1688 (1688 déchiré), 1690, 1696-1699 : pas de mariage Gimay-Brindel. Sanvic 1701 : pages très tachées. Manéglise 1674-1679 pas en ligne.
 - **À lire ensuite** : Montivilliers avant 1675 (mariage Gimay-Brindel) ; Rouelles 1680-1689 (`73c3b2c637994569fdaec5f1a4b1931f`) ; Manéglise 1700-1709 (`8325d7e1ffe30536906dc45d4c4df1eb`) ; Ingouville 1684-1686 et autre copie de 1670-1684 pour Marie Morin et le mariage Morin-Lemarchand ; Sanvic pour les Martin et les Marais ; Graville pour l'oncle François.
+
+## Branche Certain : l'arbre de Patrice Fillastre, et Louis Certain d'Étainhus (25 décembre 2026, Roman)
+
+Trace : `scripts/archives/2026-12-25-certain-fillastre.*`.
+
+**Arbre de [Patrice Fillastre](https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=guillaume) (Geneanet, `fillastre1`)** : un cousin, descendant de Guillaume Certain et de Jeanne Tabare par leur fils Pierre.
+Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généalogique du Havre) pour les années qui ne sont pas en ligne. Tout ce qui est en ligne a été relu sur les registres : tout est juste.
+- **Trouvé et relu** : baptême de Guillaume (19 octobre 1642, 4 E 2738, vue 37), mort de son père François (30 septembre 1656, vue 80), mort de Guillaume (5 décembre 1703, 1701-1703, vue 28),
+  Élisabeth (1678, vues 7 et 8), Marie Anne (1682, vue 14), Jeanne dite Élisabeth (1684, vue 7), Pierre (1685, vue 7), Jean (1690, vue 8), mariages de Robert (Graville, 26 mai 1705, vue 63) et de Pierre
+  (Octeville, 25 octobre 1707, vue 112 ; Fontaine-la-Mallet, 23 janvier 1734, vue 24).
+- **Relevés seulement, à contrôler** : mariages de 1670 (Certain-Pillette), 1676 (Certain-Pion) et 1717 (Certain-Maugis) ; Marie Lefebvre morte en mars 1676 à 57 ans ; Guion (1647), Ysabeau (1654, hors mariage), Marie (1672),
+  Jean (1679), **François (23 mai 1681)**, Guillaume (1688), Jean et Anne morts en octobre 1693, Jeanne Tabare morte en mai 1704. Références des relevés : R-M-351-1 et R-BS-351-1.
+- **Mère de François, marié en 1701** : très probablement Jeanne Tabare (baptême de 1681, aucun autre François parmi les treize enfants de Guillaume). Le lien n'est **pas remis** : Nils l'avait retiré le 24 décembre, question posée à Roman.
+- **Les deux François séparés** : au mariage de 1705, le rond barré est celui de l'oncle, la croix simple celle du « cousin ». Jeanne Maugis est la seconde femme de l'oncle (« veuf de Jeanne Pion » en 1717), pas du neveu. L'enterrement de 1726
+  (17 août, et non 14) reste à attribuer.
+- **Robert**, qui signe de 1696 à 1705, est le fils de François et de Jeanne Pion. **Jean** (v. 1680-1738), veuf d'Étiennette Baril, est très probablement le fils de Guillaume né en novembre 1679.
+- **Origine de François (mort en 1656)** : la famille est déjà à Bléville en 1642, avant Sanvic. Le parrain de Guillaume est un Lefebvre de **Graville**. Graville, mariages de juin 1631 à fin 1634 lus (`119e6e6943bd20b148cbd85812720b54`, vues 46 et 47) :
+  aucun Certain ; **les années 1635 à 1639 ne sont pas en ligne**.
+- **À faire** : écrire à Patrice Fillastre (messagerie Geneanet) : lui demander, dans les relevés du GGHSM, le baptême de François Certain fils de François et de Marie Morin (vers 1703-1704), la mort de Marie Morin, le mariage Certain-Lefebvre avant 1642
+  et l'acte de 1681. Chercher le baptême de Marie Lefebvre à Graville vers 1619 (`0657635e207a054a18a7e427c055858d`, 1602-1622, écriture difficile). Tabare : piste Raimbertot et Saint-Jouin (Robert Tabare, baptisé en 1625), non prouvée.
+- Des arbres en ligne donnent à Marie Lefebvre des parents, Jacques Lefebvre et Marie Anne Frigot : aucune preuve, non repris.
+
+**Louis Certain, fermier à Étainhus, et la veuve du mémoire de 1789-1790**
+- Enterré à Étainhus le 25 janvier 1786, à 55 ans environ, mort le lundi d'avant (`d41996fa384b61d40864a8c7fd1e633d`, 4 E 2590, vue 1) ; présents : son fils Jean, Jean Acher, son beau-frère, de Goderville, et Étienne Acher, de Bielleville.
+- Marié à Manneville-la-Goupil le 13 juillet 1761 (`0415a7e0d8f1eaa3c5a1cb2b64c09a9b`, 4 E 2799, vues 10 et 11) : **fils unique de Pierre Certain et de feue Anne Gille, de Saint-Gilles-de-la-Neuville** ; Suzanne Angélique Acher est fille de Jean et de Marie Hélène Demare, de Goderville.
+- D'après des arbres en ligne (non relu) : Pierre (La Remuée 1696 - Saint-Gilles 1766) < Pierre (né à La Loiselière en 1673) et Marie Mériot < Pierre (v. 1640-1680) et Suzanne Le Sauvage. Suzanne Angélique meurt à Montivilliers en 1812.
+- **Conclusion** : ni frère ni cousin proche. Les deux familles vivent à une vingtaine de kilomètres, sans ancêtre commun connu avant 1640. Rien n'est ajouté à l'arbre.
+- Méthode Geneanet : la recherche par lieu marche sans abonnement avec `&place__0__=<commune>` ; le filtre par conjoint est réservé aux abonnés.

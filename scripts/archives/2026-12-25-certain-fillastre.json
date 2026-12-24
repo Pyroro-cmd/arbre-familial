@@ -1,0 +1,4336 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Roman",
+ "tache": "Branche Certain : baptême et mort de Guillaume, mort de ses parents, sept enfants de plus, les deux François séparés",
+ "sources": [
+  "Arbre de Patrice Fillastre (fillastre1) sur Geneanet, qui cite les relevés du GGHSM",
+  "Archives de la Seine-Maritime : Bléville, Graville, Octeville, Fontaine-la-Mallet"
+ ],
+ "fiches_creees": {
+  "co_certguion": {
+   "n": "Guion Certain",
+   "b": "novembre 1647, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "Peut-être l'enfant sans prénom de François Certain enterré à Bléville le 12 mai 1648.",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1647-11-03",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 3 novembre 1647, de Guion Certain, fils de François et d'une Lefebvre. Il porte le prénom de son parrain, maître Guion Saint-Léger. L'acte n'est pas dans l'exemplaire du registre mis en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain+certein&p=guion",
+     "conf": 75
+    },
+    {
+     "d": "1648-05-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 49, lu le 25 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville le 12 mai 1648. Le registre ne donne ni son prénom ni son âge ; c'est peut-être Guion, baptisé six mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/49",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certysa": {
+   "n": "Ysabeau Certain",
+   "b": "mai 1654, Bléville (Le Havre)",
+   "d": "",
+   "note": "Demi-sœur de Guillaume, née hors mariage. Sa mère, Madeleine Debré, était la femme d'un nommé Boucher.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "Connue par un relevé seulement : son baptême n'est pas dans l'exemplaire du registre mis en ligne.",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1654-05-05",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 5 mai 1654, d'Ysabeau Certain, fille illégitime de François et de Madeleine Debré, femme Boucher. Parrain : Étienne Hérault ; marraine : Ysabeau Faux. L'acte n'est pas dans l'exemplaire du registre mis en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain+certein&p=ysabeau",
+     "conf": 70
+    }
+   ]
+  },
+  "co_certel78": {
+   "n": "Élisabeth Certain",
+   "b": "10 août 1678, Bléville (Le Havre)",
+   "d": "14 septembre 1678, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1678-08-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 7, lu le 25 décembre 2026",
+     "t": "Naissance et baptême à Bléville, le 10 août 1678, d'Élisabeth Certain, premier enfant connu de Guillaume et de Jeanne Tabare. Marraine : Élisabeth Toutain ; parrain : Jean Léger. Le père fait une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1678-09-14",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 8, lu le 25 décembre 2026",
+     "t": "Élisabeth Certain meurt à Bléville le 14 septembre 1678, à un mois. Présents : Jean Léger et son oncle François, qui fait son rond barré d'une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/8",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certje79": {
+   "n": "Jean Certain",
+   "b": "novembre 1679, Bléville (Le Havre)",
+   "d": "juin 1738, Bléville (Le Havre)",
+   "note": "",
+   "sp": "Étiennette Baril, puis Marie Heuzé (19 mai 1733, Bléville)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "Ses mariages et sa mort sont très probables : un Jean Certain est enterré à Bléville en juin 1738 à 58 ans, l'âge juste, mais aucun de ces actes ne nomme ses parents.",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1679-11-09",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 9 novembre 1679, de Jean Certain, fils de Guillaume et de Jeanne Tabare. Le registre de 1679 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=jean",
+     "conf": 80
+    },
+    {
+     "d": "1733-05-19",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1730-1734, vue 43, lu le 24 décembre 2026",
+     "t": "Un Jean Certain, veuf d'Étiennette Baril, se remarie à Bléville avec Marie Heuzé le 19 mai 1733. C'est très probablement lui.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6cb9f6d203f9a3429f935d7482ddbd06/dao/0/43",
+     "conf": 75
+    },
+    {
+     "d": "1738-06",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 60, lu le 24 décembre 2026",
+     "t": "Jean Certain est enterré à Bléville en juin 1738, à 58 ans. L'âge correspond juste à celui de Jean, fils de Guillaume, baptisé en novembre 1679.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/60",
+     "conf": 75
+    }
+   ]
+  },
+  "co_certma82": {
+   "n": "Marie Anne Certain",
+   "b": "28 décembre 1682, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1682-12-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1682, vue 14, lu le 25 décembre 2026",
+     "t": "Naissance à Bléville, le 28 décembre 1682, de Marie Anne Certain, fille de Guillaume, baptisée le lendemain. Marraine : Marie Bayer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/0f0c1dec854615735e7d910a457ab58e/dao/0/14",
+     "conf": 92
+    }
+   ]
+  },
+  "co_certgu88": {
+   "n": "Guillaume Certain",
+   "b": "février 1688, Bléville (Le Havre)",
+   "d": "mai 1688, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1688-02-15",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 15 février 1688, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. Il meurt le 24 mai suivant, à trois mois ; un autre Guillaume naîtra l'année d'après. C'est un relevé, les actes de ces mois-là ne sont pas en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=2&p=guillaume",
+     "conf": 80
+    }
+   ]
+  },
+  "co_certje90": {
+   "n": "Jean Certain",
+   "b": "septembre 1690, Bléville (Le Havre)",
+   "d": "octobre 1693, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1690-09-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1690, vue 8, lu le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 12 septembre 1690, de Jean Certain, fils de Guillaume et de Jeanne Tabare. Il est baptisé « sous condition » : sans doute avait-il déjà reçu l'eau à la maison, dans l'urgence.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/028cb7958c69e4b03c9ae49679d817f0/dao/0/8",
+     "conf": 90
+    },
+    {
+     "d": "1693-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Octobre 1693, l'année de la grande famine : Jean Certain, trois ans, est enterré à Bléville le 22, et sa sœur Anne, dix-huit mois, le 25. Le registre de 1693 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=jean",
+     "conf": 80
+    }
+   ]
+  }
+ },
+ "fiches_modifiees": {
+  "co_certainf": {
+   "n": "François Certain",
+   "b": "v. 1681",
+   "d": "av. 1736",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Morin",
+     "id": "co_morinm"
+    }
+   ],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "ch": [
+    {
+     "n": "François Certain",
+     "id": "certain_f1688"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "Très probablement le François baptisé le 23 mai 1681, fils de Jeanne Tabare, la seconde femme de Guillaume : on ne connaît pas d'autre François parmi les enfants de Guillaume. Mais l'acte de mariage de 1701 ne donne ni son âge ni le nom de sa mère.",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1681-05-23",
+     "k": "verifier",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Un François Certain, fils de Guillaume et de Jeanne Tabare, est baptisé à Bléville le 23 mai 1681. C'est très probablement le marié de 1701 : on ne connaît pas d'autre François parmi les enfants de Guillaume. Il se serait donc marié à 20 ans, ce qui est jeune ; l'acte de 1701 ne donne ni son âge ni le nom de sa mère. Le registre de 1681 n'est pas en ligne : c'est un relevé, à contrôler.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=francois",
+     "conf": 75
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1703-12-05",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 28, lu le 25 décembre 2026",
+     "t": "Guillaume Certain, 62 ans, est enterré à Bléville le 5 décembre 1703. Deux François Certain font une croix, sans doute son frère et son fils ; Robert Certain, son neveu, signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/28",
+     "conf": 95
+    },
+    {
+     "d": "1704-05-24",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Jeanne Tabare, 53 ans, est enterrée à Bléville le 24 mai 1704, en présence de deux François Certain : sans doute son beau-frère et son fils. Le registre de 1704 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=tabare&oc=2&p=jeanne",
+     "conf": 80
+    },
+    {
+     "d": "1705-05-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2652, Graville, registre paroissial 1700-1710, vue 63, lu le 25 décembre 2026",
+     "t": "Mariage à Graville, le 26 mai 1705, de Robert Certain, environ 24 ans, qui signe, et de Marie Langlois, environ 20 ans. Les deux François y sont ensemble : le père du marié fait son rond barré d'une croix ; l'autre, noté « cousin », une croix simple.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/3bb8c80e3c19efdd298b448d325382de/dao/0/63",
+     "conf": 95
+    },
+    {
+     "d": "1707-10-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2842, Octeville-sur-Mer, registre paroissial 1702-1709, vue 112, lu le 25 décembre 2026",
+     "t": "Mariage à Octeville, le 25 octobre 1707, de Pierre Certain (écrit « Sertain »), environ 22 ans, et d'Élisabeth Catelan. François Certain, sans doute son frère, est présent et fait une croix simple.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c62a424ff2265fc24f97b0740db2b8b0/dao/0/112",
+     "conf": 90
+    },
+    {
+     "d": "1726-08-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 8, lu le 24 décembre 2026",
+     "t": "Un François Certain est enterré à Bléville le 17 août 1726 (le chiffre se lit mal ; l'acte d'avant est du 16), en présence de Jean Certain et de Pierre Heuzé. L'acte ne dit ni son âge ni sa famille. C'est François né en 1650, qui aurait 76 ans, ou son neveu, marié en 1701 et mort avant 1736.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/8",
+     "conf": 60
+    },
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certelis": {
+   "n": "Jeanne (Élisabeth) Certain",
+   "b": "31 juillet 1684, Bléville (Le Havre)",
+   "d": "octobre 1684, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "Appelée Jeanne à son baptême et Élisabeth à son enterrement ; son âge correspond.",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1684-07-31",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 7, lu le 25 décembre 2026",
+     "t": "Naissance à Bléville, le 31 juillet 1684, de Jeanne Certain, enfant de Guillaume, baptisée le lendemain. Sa marraine se prénomme Élisabeth.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/7",
+     "conf": 92
+    },
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à deux mois et demi. Elle avait été baptisée sous le prénom de Jeanne. Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certgj": {
+   "n": "Guillaume Certain",
+   "b": "mai 1689, Bléville (Le Havre)",
+   "d": "août 1689, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certpierre": {
+   "n": "Pierre Certain",
+   "b": "août 1685, Bléville (Le Havre)",
+   "d": "mai 1754, Bléville (Le Havre)",
+   "note": "",
+   "sp": "Élisabeth Catelan (v. 1685-1725), puis Madeleine Doucé (v. 1702-1760)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1685-08-21",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1685, vue 7, lu le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 21 août 1685, de Pierre Certain, fils de Guillaume. L'acte appelle sa mère Marie Tabare, sans doute par erreur pour Jeanne. Parrain : Pierre Le Page.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1437cb89b9298abffc65370643e22bcf/dao/0/7",
+     "conf": 90
+    },
+    {
+     "d": "1707-10-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2842, Octeville-sur-Mer, registre paroissial 1702-1709, vue 112, lu le 25 décembre 2026",
+     "t": "Mariage à Octeville, le 25 octobre 1707, de Pierre Certain (écrit « Sertain »), environ 22 ans, et d'Élisabeth Catelan. François Certain, sans doute son frère, est présent et fait une croix simple.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c62a424ff2265fc24f97b0740db2b8b0/dao/0/112",
+     "conf": 90
+    },
+    {
+     "d": "1718-04-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1718-1719, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 23 avril 1718, de son fils Pierre, dont la mère est Élisabeth Catelan, sa première femme. Marraine : Marie Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d28d5f47b2b83321e889bb109cdc2148/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1718-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1718-1719, vue 7, lu le 24 décembre 2026",
+     "t": "Sa fille Marguerite, trois ans, est enterrée à Bléville le 11 août 1718.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d28d5f47b2b83321e889bb109cdc2148/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1721-05-13",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 17, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 13 mai 1721, de sa fille Marie Anne Catherine Élisabeth, dont la mère est Élisabeth Catelan.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/17",
+     "conf": 90
+    },
+    {
+     "d": "1724-08-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 53, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 12 août 1724, de sa fille Marie Anne, dont la mère est Élisabeth Catelan. Parrain : François Certain, qui fait une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/53",
+     "conf": 95
+    },
+    {
+     "d": "1725-10-03",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 64, lu le 24 décembre 2026",
+     "t": "Sa femme Élisabeth Catelan, environ 40 ans, morte la veille, est enterrée à Bléville le 3 octobre 1725. Il se remariera avec Madeleine Doucé.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/64",
+     "conf": 95
+    },
+    {
+     "d": "1734-01-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2611, Fontaine-la-Mallet, registre paroissial 1730-1739, vue 24, lu le 25 décembre 2026",
+     "t": "Pierre Certain, veuf d'Élisabeth Catelan, se remarie à Fontaine-la-Mallet le 23 janvier 1734 avec Marie Madeleine Doucé (écrit « Douché »), veuve de Nicolas Buisson. Charles Certain signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/f386514b3b2519cc12e8e78b2fb6ac35/dao/0/24",
+     "conf": 95
+    },
+    {
+     "d": "1751-11-08",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1750-1754, vue 28, lu le 24 décembre 2026",
+     "t": "François Certain, journalier, mort la veille à 48 ans, est enterré à Bléville le 8 novembre 1751. Présents : Jacques Hérouard, son beau-frère, et Pierre Certain, son oncle.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a67743dfece8eb31d7be52c037e64d87/dao/0/28",
+     "conf": 95
+    },
+    {
+     "d": "1754-05",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1750-1754, vue 62, lu le 24 décembre 2026",
+     "t": "Pierre Certain, mort subitement la veille à 70 ans, est enterré à Bléville en mai 1754, en présence de son gendre Philippe Quemin et de son neveu François Hérault.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a67743dfece8eb31d7be52c037e64d87/dao/0/62",
+     "conf": 90
+    },
+    {
+     "d": "1760-12-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 15, lu le 24 décembre 2026",
+     "t": "Madeleine Doucé, femme de Pierre Certain, née à Octeville, est enterrée à Bléville le 29 décembre 1760, à 58 ans. Présents : son fils Pierre André Certain et ses gendres Philippe Quemin, Jean Isaac Dureu et Pierre Catelan.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/15",
+     "conf": 95
+    },
+    {
+     "d": "1762-01-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 40, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 26 janvier 1762, de son fils Pierre André Certain, laboureur, 22 ans, avec Armande Toinette Charlotte Fleury. C'est lui, « André », que la famille choisit en 1767 comme tuteur de Jean-Baptiste François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/40",
+     "conf": 85
+    }
+   ]
+  },
+  "co_tabarej": {
+   "n": "Jeanne Tabare",
+   "b": "v. 1655",
+   "d": "mai 1704, Bléville (Le Havre)",
+   "note": "Seconde femme de Guillaume Certain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "sib": [],
+   "unc": "Née entre 1651 et 1655 : elle a 22 ans à son mariage en 1677, mais 53 ans à sa mort en 1704. Elle est très probablement la mère de François, marié en 1701. Elle est peut-être la fille de Robert Tabare, de Raimbertot, et la sœur de François Tabare, témoin de son mariage : à prouver.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1677-10-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 8, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 4 octobre 1677, de Guillaume Certain, laboureur, 32 ans, et de Jeanne Tabare, 22 ans, tous deux de la paroisse. Présents : François Certain, Jean Léger, François Tabare et Guillaume Toustain. C'est le second mariage de Guillaume, trois mois après la mort de sa première femme.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1678-08-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 7, lu le 25 décembre 2026",
+     "t": "Naissance et baptême à Bléville, le 10 août 1678, d'Élisabeth Certain, premier enfant connu de Guillaume et de Jeanne Tabare. Marraine : Élisabeth Toutain ; parrain : Jean Léger. Le père fait une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1681-05-23",
+     "k": "verifier",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Un François Certain, fils de Guillaume et de Jeanne Tabare, est baptisé à Bléville le 23 mai 1681. C'est très probablement le marié de 1701 : on ne connaît pas d'autre François parmi les enfants de Guillaume. Il se serait donc marié à 20 ans, ce qui est jeune ; l'acte de 1701 ne donne ni son âge ni le nom de sa mère. Le registre de 1681 n'est pas en ligne : c'est un relevé, à contrôler.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=francois",
+     "conf": 75
+    },
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    },
+    {
+     "d": "1693-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Octobre 1693, l'année de la grande famine : Jean Certain, trois ans, est enterré à Bléville le 22, et sa sœur Anne, dix-huit mois, le 25. Le registre de 1693 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=jean",
+     "conf": 80
+    },
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1704-05-24",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Jeanne Tabare, 53 ans, est enterrée à Bléville le 24 mai 1704, en présence de deux François Certain : sans doute son beau-frère et son fils. Le registre de 1704 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=tabare&oc=2&p=jeanne",
+     "conf": 80
+    }
+   ]
+  },
+  "co_certfo": {
+   "n": "François Certain",
+   "b": "mai 1650, Bléville (Le Havre)",
+   "d": "ap. mai 1725",
+   "note": "",
+   "sp": "Jeanne Pion (v. 1645-1701), puis Jeanne Maugis (v. 1660-1725)",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1676-02-17",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Mariage à Bléville, le 17 février 1676, de François Certain, 25 ans, et de Jeanne Pion, 26 ans, de Fontaine. Le registre de 1676 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=francois",
+     "conf": 80
+    },
+    {
+     "d": "1676-03-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Marie Lefebvre, 57 ans, est enterrée à Bléville le 10 mars 1676, en présence de ses fils Guillaume et François Certain. Le registre de 1676 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=lefebvre&oc=5&p=marie",
+     "conf": 80
+    },
+    {
+     "d": "1678-09-14",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 8, lu le 25 décembre 2026",
+     "t": "Élisabeth Certain meurt à Bléville le 14 septembre 1678, à un mois. Présents : Jean Léger et son oncle François, qui fait son rond barré d'une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/8",
+     "conf": 90
+    },
+    {
+     "d": "1678-12-13",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 13, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 13 décembre 1678, de sa fille Marie, dont la mère est Jeanne Pion. L'enfant meurt trois jours plus tard ; Guillaume Certain et Robert Derrey, dit oncle, sont présents.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/13",
+     "conf": 90
+    },
+    {
+     "d": "1679-11-20",
+     "k": "fait",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Enfants connus de François et de Jeanne Pion, en plus des filles mortes petites : Robert (20 novembre 1679), qui saura signer, Jean François (1681), Marie Catherine (1686) et Marie Anne (1687).",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=francois",
+     "conf": 80
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à deux mois et demi. Elle avait été baptisée sous le prénom de Jeanne. Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 90
+    },
+    {
+     "d": "1685-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1685, vue 8, lu le 24 décembre 2026",
+     "t": "Catherine Certain, fille de François, âgée de quelques mois, est enterrée à Bléville le 7 novembre 1685, en présence de Robert Derrey et de Guillaume Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1437cb89b9298abffc65370643e22bcf/dao/0/8",
+     "conf": 85
+    },
+    {
+     "d": "1689-03-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 4, lu le 24 décembre 2026",
+     "t": "François Certain perd une fille de huit mois, enterrée à Bléville le 25 mars 1689.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/4",
+     "conf": 75
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    },
+    {
+     "d": "1696-01",
+     "k": "fait",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 2, lu le 24 décembre 2026",
+     "t": "François Certain est parmi les habitants de Bléville qui choisissent ensemble, après la messe, le trésorier de la paroisse pour l'année 1696. Il signe d'un rond barré d'une croix, sa marque habituelle.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/2",
+     "conf": 75
+    },
+    {
+     "d": "1700-07-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1700, vue 5, lu le 24 décembre 2026",
+     "t": "Marie Henriette Certain, sa fille, de la paroisse de Graville, est enterrée à Bléville le 23 juillet 1700, à environ 18 ans. Son père François est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1456a54a231144993789b51c56a381c7/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1701-12-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 12, lu le 24 décembre 2026",
+     "t": "Jeanne Pion, femme de François Certain, est enterrée à Bléville le 9 décembre 1701, à environ 56 ans. Robert Certain signe l'acte.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/12",
+     "conf": 80
+    },
+    {
+     "d": "1703-12-05",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 28, lu le 25 décembre 2026",
+     "t": "Guillaume Certain, 62 ans, est enterré à Bléville le 5 décembre 1703. Deux François Certain font une croix, sans doute son frère et son fils ; Robert Certain, son neveu, signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/28",
+     "conf": 95
+    },
+    {
+     "d": "1705-05-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2652, Graville, registre paroissial 1700-1710, vue 63, lu le 25 décembre 2026",
+     "t": "Mariage à Graville, le 26 mai 1705, de Robert Certain, environ 24 ans, qui signe, et de Marie Langlois, environ 20 ans. Les deux François y sont ensemble : le père du marié fait son rond barré d'une croix ; l'autre, noté « cousin », une croix simple.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/3bb8c80e3c19efdd298b448d325382de/dao/0/63",
+     "conf": 95
+    },
+    {
+     "d": "1717-09-05",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Mariage à Bléville, le 5 septembre 1717, de François Certain, veuf de Jeanne Pion, et de Jeanne Maugis. Il a 67 ans. Le registre de 1717 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=francois",
+     "conf": 80
+    },
+    {
+     "d": "1725-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 60, lu le 24 décembre 2026",
+     "t": "Jeanne Maugis, sa seconde femme, est enterrée à Bléville à la fin de mai 1725, à environ 65 ans. Il est présent. Le prêtre dessine la même croix simple pour tout le monde sur cette page : on n'y retrouve pas le rond barré de François.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/60",
+     "conf": 85
+    },
+    {
+     "d": "1726-08-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 8, lu le 24 décembre 2026",
+     "t": "Un François Certain est enterré à Bléville le 17 août 1726 (le chiffre se lit mal ; l'acte d'avant est du 16), en présence de Jean Certain et de Pierre Heuzé. L'acte ne dit ni son âge ni sa famille. C'est François né en 1650, qui aurait 76 ans, ou son neveu, marié en 1701 et mort avant 1736.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/8",
+     "conf": 60
+    }
+   ]
+  },
+  "co_certaing": {
+   "n": "Guillaume Certain",
+   "b": "octobre 1642, Bléville (Le Havre)",
+   "d": "décembre 1703, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Laboureur",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1642-10-19",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 37, lu le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 19 octobre 1642, de Guillaume Certain, fils de François et de Marie Lefebvre. Le parrain est un Lefebvre de Graville ; la marraine, Geneviève Aubin, vient du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1670-11-27",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Mariage à Bléville, le 27 novembre 1670, de Guillaume Certain et de Madeleine Pillette, 22 ans, fille de Jean. L'acte donne 26 ans à Guillaume ; il en a 28. Le registre de 1670 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=guillaume",
+     "conf": 80
+    },
+    {
+     "d": "1671-03-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1671, vue 4, lu le 24 décembre 2026",
+     "t": "Guillaume Certain et sa femme Madeleine Pillette sont parrain et marraine de Guillaume Ternon, fils de Mathurin Ternon et de Madeleine Certain, né à Bléville le 30 mars 1671. Madeleine Certain est peut-être une sœur de Guillaume ; l'acte ne le dit pas.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1673-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain est témoin au mariage de Robert Pillette et de Marguerite Mignot, à Bléville, le 30 mai 1673. Il est dit frère par alliance du marié : Robert est donc le frère de Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1676-03-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Marie Lefebvre, 57 ans, est enterrée à Bléville le 10 mars 1676, en présence de ses fils Guillaume et François Certain. Le registre de 1676 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=lefebvre&oc=5&p=marie",
+     "conf": 80
+    },
+    {
+     "d": "1677-07-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 6, lu le 24 décembre 2026",
+     "t": "Madeleine Pillette, femme de Guillaume Certain, meurt à Bléville le 9 juillet 1677, à environ 27 ans. Présents : François Certain et Robert Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6",
+     "conf": 95
+    },
+    {
+     "d": "1677-10-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 8, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 4 octobre 1677, de Guillaume Certain, laboureur, 32 ans, et de Jeanne Tabare, 22 ans, tous deux de la paroisse. Présents : François Certain, Jean Léger, François Tabare et Guillaume Toustain. C'est le second mariage de Guillaume, trois mois après la mort de sa première femme.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1681-05-23",
+     "k": "verifier",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Un François Certain, fils de Guillaume et de Jeanne Tabare, est baptisé à Bléville le 23 mai 1681. C'est très probablement le marié de 1701 : on ne connaît pas d'autre François parmi les enfants de Guillaume. Il se serait donc marié à 20 ans, ce qui est jeune ; l'acte de 1701 ne donne ni son âge ni le nom de sa mère. Le registre de 1681 n'est pas en ligne : c'est un relevé, à contrôler.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=francois",
+     "conf": 75
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à deux mois et demi. Elle avait été baptisée sous le prénom de Jeanne. Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 90
+    },
+    {
+     "d": "1685-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1685, vue 8, lu le 24 décembre 2026",
+     "t": "Catherine Certain, fille de François, âgée de quelques mois, est enterrée à Bléville le 7 novembre 1685, en présence de Robert Derrey et de Guillaume Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1437cb89b9298abffc65370643e22bcf/dao/0/8",
+     "conf": 85
+    },
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    },
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    },
+    {
+     "d": "1693-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Octobre 1693, l'année de la grande famine : Jean Certain, trois ans, est enterré à Bléville le 22, et sa sœur Anne, dix-huit mois, le 25. Le registre de 1693 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=jean",
+     "conf": 80
+    },
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1703-12-05",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 28, lu le 25 décembre 2026",
+     "t": "Guillaume Certain, 62 ans, est enterré à Bléville le 5 décembre 1703. Deux François Certain font une croix, sans doute son frère et son fils ; Robert Certain, son neveu, signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/28",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certma": {
+   "n": "Marie Anne Certain",
+   "b": "septembre 1696, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "co_pillettem": {
+   "n": "Madeleine Pillette",
+   "b": "mars 1650, Bléville (Le Havre)",
+   "d": "9 juillet 1677, Bléville (Le Havre)",
+   "note": "Première femme de Guillaume Certain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jean Pillette",
+     "id": "co_pillettej"
+    },
+    {
+     "n": "Marie Preudhomme",
+     "id": "co_preudhm"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    }
+   ],
+   "sib": [],
+   "unc": "François Certain, marié en 1701, n'est sans doute pas son fils : un François, fils de Guillaume et de sa seconde femme, est baptisé en mai 1681.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1650-03-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 6 mars 1650, de Madeleine Pillette, fille de Jean et de Marie Preudhomme. Elle a bien 27 ans à sa mort, en juillet 1677.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 85
+    },
+    {
+     "d": "1670-11-27",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Mariage à Bléville, le 27 novembre 1670, de Guillaume Certain et de Madeleine Pillette, 22 ans, fille de Jean. L'acte donne 26 ans à Guillaume ; il en a 28. Le registre de 1670 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=guillaume",
+     "conf": 80
+    },
+    {
+     "d": "1671-03-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1671, vue 4, lu le 24 décembre 2026",
+     "t": "Guillaume Certain et sa femme Madeleine Pillette sont parrain et marraine de Guillaume Ternon, fils de Mathurin Ternon et de Madeleine Certain, né à Bléville le 30 mars 1671. Madeleine Certain est peut-être une sœur de Guillaume ; l'acte ne le dit pas.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1672-02-21",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Naissance à Bléville, le 21 février 1672, de Marie Madeleine Certain, dite Marie, fille de Guillaume et de Madeleine Pillette. Parrain : Pierre Férey ; marraine : Blanche Léger. Le registre de 1672 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=marie+magdeleine",
+     "conf": 80
+    },
+    {
+     "d": "1673-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain est témoin au mariage de Robert Pillette et de Marguerite Mignot, à Bléville, le 30 mai 1673. Il est dit frère par alliance du marié : Robert est donc le frère de Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1677-07-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 6, lu le 24 décembre 2026",
+     "t": "Madeleine Pillette, femme de Guillaume Certain, meurt à Bléville le 9 juillet 1677, à environ 27 ans. Présents : François Certain et Robert Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    }
+   ]
+  },
+  "co_certmi": {
+   "n": "Michelle Certain",
+   "b": "29 mars 1675, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certmar": {
+   "n": "Marie Certain",
+   "b": "21 février 1672, Bléville (Le Havre)",
+   "d": "avril 1692, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1672-02-21",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Naissance à Bléville, le 21 février 1672, de Marie Madeleine Certain, dite Marie, fille de Guillaume et de Madeleine Pillette. Parrain : Pierre Férey ; marraine : Blanche Léger. Le registre de 1672 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&p=marie+magdeleine",
+     "conf": 80
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    }
+   ]
+  },
+  "co_certan": {
+   "n": "Anne Certain",
+   "b": "avril 1692, Bléville (Le Havre)",
+   "d": "octobre 1693, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certel78"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje79"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma82"
+    },
+    {
+     "n": "Jeanne (Élisabeth) Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgu88"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje90"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    },
+    {
+     "d": "1693-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Octobre 1693, l'année de la grande famine : Jean Certain, trois ans, est enterré à Bléville le 22, et sa sœur Anne, dix-huit mois, le 25. Le registre de 1693 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain&oc=1&p=jean",
+     "conf": 80
+    }
+   ]
+  },
+  "co_certfp": {
+   "n": "François Certain",
+   "b": "",
+   "d": "septembre 1656, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "sib": [],
+   "unc": "On ne sait pas d'où il vient : ni son baptême ni son mariage, avant octobre 1642, ne sont trouvés.",
+   "src": [],
+   "line": "ce",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1642-10-19",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 37, lu le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 19 octobre 1642, de Guillaume Certain, fils de François et de Marie Lefebvre. Le parrain est un Lefebvre de Graville ; la marraine, Geneviève Aubin, vient du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1644-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2994, Sanvic, registre paroissial 1600-1649, vue 100, lu le 24 décembre 2026",
+     "t": "François Certain est témoin d'un mariage à Sanvic, le 7 novembre 1644, avec Guillaume Léger et Guillaume Houel, « tous de Sanvic ». Un Guillaume Léger, de Sanvic, sera le parrain de son fils François en 1650 : la famille passe donc quelque temps à Sanvic, entre deux séjours à Bléville, où Guillaume est baptisé en 1642.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d1573e966f483130a6f36f30f7f1734a/dao/0/100",
+     "conf": 90
+    },
+    {
+     "d": "1647-11-03",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 3 novembre 1647, de Guion Certain, fils de François et d'une Lefebvre. Il porte le prénom de son parrain, maître Guion Saint-Léger. L'acte n'est pas dans l'exemplaire du registre mis en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain+certein&p=guion",
+     "conf": 75
+    },
+    {
+     "d": "1648-05-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 49, lu le 25 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville le 12 mai 1648. Le registre ne donne ni son prénom ni son âge ; c'est peut-être Guion, baptisé six mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/49",
+     "conf": 90
+    },
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1654-05-05",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 5 mai 1654, d'Ysabeau Certain, fille illégitime de François et de Madeleine Debré, femme Boucher. Parrain : Étienne Hérault ; marraine : Ysabeau Faux. L'acte n'est pas dans l'exemplaire du registre mis en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain+certein&p=ysabeau",
+     "conf": 70
+    },
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    },
+    {
+     "d": "1656-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 80, lu le 25 décembre 2026",
+     "t": "François Certain est enterré à Bléville le 30 septembre 1656. Le registre n'écrit qu'une ligne : « le dernier de septembre ».",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/80",
+     "conf": 92
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certms": {
+   "n": "Marie Certain",
+   "b": "février 1653, Bléville (Le Havre)",
+   "d": "octobre 1683, Ingouville (Le Havre)",
+   "note": "",
+   "sp": "Jacques Le Sec (28 août 1681, Ingouville)",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1682-09-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 42, lu le 24 décembre 2026",
+     "t": "Baptême à Ingouville, le 15 septembre 1682, de son fils Guillaume David Le Sec. Parrain : Guillaume David ; marraine : Catherine Roze. Le père signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/42",
+     "conf": 95
+    },
+    {
+     "d": "1683-01-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 46, lu le 24 décembre 2026",
+     "t": "Son fils Guillaume David est enterré à Ingouville le 20 janvier 1683, à quatre mois.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/46",
+     "conf": 95
+    },
+    {
+     "d": "1683-10-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 54, lu le 24 décembre 2026",
+     "t": "Marie Certain, femme de Jacques Le Sec, est enterrée à Ingouville le 30 octobre 1683, à 30 ans, neuf mois après son enfant.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/54",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certje": {
+   "n": "Jean Certain",
+   "b": "avril 1655, Bléville (Le Havre)",
+   "d": "juillet 1655, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Ysabeau Certain",
+     "id": "co_certysa"
+    }
+   ],
+   "unc": "Date de mort très probable : l'acte de 1655 ne donne pas le prénom de l'enfant.",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    }
+   ]
+  },
+  "co_lefebvrem": {
+   "n": "Marie Lefebvre",
+   "b": "v. 1619",
+   "d": "mars 1676, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Guion Certain",
+     "id": "co_certguion"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "sib": [],
+   "unc": "Naissance calculée d'après son âge à sa mort (57 ans). Des arbres en ligne lui donnent pour parents Jacques Lefebvre et Marie Anne Frigot, sans citer aucun acte : non repris ici.",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1642-10-19",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 37, lu le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 19 octobre 1642, de Guillaume Certain, fils de François et de Marie Lefebvre. Le parrain est un Lefebvre de Graville ; la marraine, Geneviève Aubin, vient du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1647-11-03",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Baptême à Bléville, le 3 novembre 1647, de Guion Certain, fils de François et d'une Lefebvre. Il porte le prénom de son parrain, maître Guion Saint-Léger. L'acte n'est pas dans l'exemplaire du registre mis en ligne.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=certain+certein&p=guion",
+     "conf": 75
+    },
+    {
+     "d": "1648-05-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 49, lu le 25 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville le 12 mai 1648. Le registre ne donne ni son prénom ni son âge ; c'est peut-être Guion, baptisé six mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/49",
+     "conf": 90
+    },
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    },
+    {
+     "d": "1676-03-10",
+     "k": "document",
+     "s": "Relevé des registres par le groupement généalogique du Havre (GGHSM), cité dans l'arbre de Patrice Fillastre sur Geneanet, consulté le 25 décembre 2026",
+     "t": "Marie Lefebvre, 57 ans, est enterrée à Bléville le 10 mars 1676, en présence de ses fils Guillaume et François Certain. Le registre de 1676 n'est pas en ligne : c'est un relevé.",
+     "u": "https://gw.geneanet.org/fillastre1?lang=fr&n=lefebvre&oc=5&p=marie",
+     "conf": 80
+    }
+   ]
+  }
+ },
+ "avant": {
+  "co_certainf": {
+   "n": "François Certain",
+   "b": "",
+   "d": "av. 1736",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Morin",
+     "id": "co_morinm"
+    }
+   ],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "ch": [
+    {
+     "n": "François Certain",
+     "id": "certain_f1688"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "Sa mère n'est pas connue : son père a eu deux femmes, Madeleine Pillette (morte en juillet 1677), puis Jeanne Tabare (épousée en octobre 1677). L'acte de mariage de 1701 ne donne ni son âge ni le nom de sa mère.",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "La mère de François, marié en 1701, n'est pas sûre. Guillaume a eu deux femmes : Madeleine Pillette, morte en juillet 1677, puis Jeanne Tabare, épousée en octobre 1677. Si François avait plus de 24 ans à son mariage, il est le fils de Madeleine ; sinon, celui de Jeanne. L'acte ne donne pas son âge.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 50
+    },
+    {
+     "d": "1725-05-30",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 60, lu le 24 décembre 2026",
+     "t": "Une Jeanne Maugis, femme de François Certain, est enterrée à Bléville à la fin de mai 1725, à environ 65 ans. Son mari signe d'une croix simple, comme François le jour de son mariage en 1701, alors que son oncle dessinait un rond barré d'une croix. François serait donc veuf de Marie Morin et remarié ; l'acte ne le dit pas clairement.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/60",
+     "conf": 55
+    },
+    {
+     "d": "1726-08-14",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1726-1729, vue 8, lu le 24 décembre 2026",
+     "t": "Un François Certain est enterré à Bléville le 14 août 1726, en présence de Jean Certain et de Pierre Heuzé. L'acte ne dit ni son âge ni sa famille. C'est peut-être lui, puisqu'il est mort avant 1736, ou son oncle du même nom.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/12704c060c95297dca4cf3f7ae173076/dao/0/8",
+     "conf": 60
+    },
+    {
+     "d": "1736-02-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1735-1739, vue 22, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 6 février 1736, de François Certain, fils de feu François et de feue Marie Morin, et de Jeanne Angélique Gimay, fille de feu Jacques et de Jeanne Toustain. Témoins : Charles Certain, Jacques Hérouard, Jean-Baptiste Mucret et Georges Doubet, beau-frère de la mariée. Les époux ne savent pas signer.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/2965c1ad3641ec42ef20459cd828217b/dao/0/22",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certelis": {
+   "n": "Élisabeth Certain",
+   "b": "v. 1684",
+   "d": "octobre 1684, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à environ deux mois et demi (âge à confirmer). Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 85
+    }
+   ]
+  },
+  "co_certgj": {
+   "n": "Guillaume Certain",
+   "b": "mai 1689, Bléville (Le Havre)",
+   "d": "août 1689, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certpierre": {
+   "n": "Pierre Certain",
+   "b": "v. 1684",
+   "d": "mai 1754, Bléville (Le Havre)",
+   "note": "",
+   "sp": "Élisabeth Catelan (v. 1685-1725), puis Madeleine Doucé (v. 1702-1760)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1718-04-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1718-1719, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 23 avril 1718, de son fils Pierre, dont la mère est Élisabeth Catelan, sa première femme. Marraine : Marie Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d28d5f47b2b83321e889bb109cdc2148/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1718-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1718-1719, vue 7, lu le 24 décembre 2026",
+     "t": "Sa fille Marguerite, trois ans, est enterrée à Bléville le 11 août 1718.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d28d5f47b2b83321e889bb109cdc2148/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1721-05-13",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 17, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 13 mai 1721, de sa fille Marie Anne Catherine Élisabeth, dont la mère est Élisabeth Catelan.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/17",
+     "conf": 90
+    },
+    {
+     "d": "1724-08-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 53, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 12 août 1724, de sa fille Marie Anne, dont la mère est Élisabeth Catelan. Parrain : François Certain, qui fait une croix.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/53",
+     "conf": 95
+    },
+    {
+     "d": "1725-10-03",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 64, lu le 24 décembre 2026",
+     "t": "Sa femme Élisabeth Catelan, environ 40 ans, morte la veille, est enterrée à Bléville le 3 octobre 1725. Il se remariera avec Madeleine Doucé.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/64",
+     "conf": 95
+    },
+    {
+     "d": "1751-11-08",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1750-1754, vue 28, lu le 24 décembre 2026",
+     "t": "François Certain, journalier, mort la veille à 48 ans, est enterré à Bléville le 8 novembre 1751. Présents : Jacques Hérouard, son beau-frère, et Pierre Certain, son oncle.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a67743dfece8eb31d7be52c037e64d87/dao/0/28",
+     "conf": 95
+    },
+    {
+     "d": "1754-05",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1750-1754, vue 62, lu le 24 décembre 2026",
+     "t": "Pierre Certain, mort subitement la veille à 70 ans, est enterré à Bléville en mai 1754, en présence de son gendre Philippe Quemin et de son neveu François Hérault.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a67743dfece8eb31d7be52c037e64d87/dao/0/62",
+     "conf": 90
+    },
+    {
+     "d": "1760-12-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 15, lu le 24 décembre 2026",
+     "t": "Madeleine Doucé, femme de Pierre Certain, née à Octeville, est enterrée à Bléville le 29 décembre 1760, à 58 ans. Présents : son fils Pierre André Certain et ses gendres Philippe Quemin, Jean Isaac Dureu et Pierre Catelan.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/15",
+     "conf": 95
+    },
+    {
+     "d": "1762-01-26",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2740, Bléville, registre paroissial 1760-1764, vue 40, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 26 janvier 1762, de son fils Pierre André Certain, laboureur, 22 ans, avec Armande Toinette Charlotte Fleury. C'est lui, « André », que la famille choisit en 1767 comme tuteur de Jean-Baptiste François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/40",
+     "conf": 85
+    }
+   ]
+  },
+  "co_tabarej": {
+   "n": "Jeanne Tabare",
+   "b": "v. 1655",
+   "d": "ap. 1696",
+   "note": "Seconde femme de Guillaume Certain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "sib": [],
+   "unc": "Elle est peut-être la mère de François Certain, marié en 1701 : l'acte ne dit pas de laquelle des deux femmes de Guillaume il est le fils.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1677-10-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 8, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 4 octobre 1677, de Guillaume Certain, laboureur, 32 ans, et de Jeanne Tabare, 22 ans, tous deux de la paroisse. Présents : François Certain, Jean Léger, François Tabare et Guillaume Toustain. C'est le second mariage de Guillaume, trois mois après la mort de sa première femme.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    },
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "La mère de François, marié en 1701, n'est pas sûre. Guillaume a eu deux femmes : Madeleine Pillette, morte en juillet 1677, puis Jeanne Tabare, épousée en octobre 1677. Si François avait plus de 24 ans à son mariage, il est le fils de Madeleine ; sinon, celui de Jeanne. L'acte ne donne pas son âge.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 50
+    }
+   ]
+  },
+  "co_certfo": {
+   "n": "François Certain",
+   "b": "mai 1650, Bléville (Le Havre)",
+   "d": "ap. 1701",
+   "note": "",
+   "sp": "Jeanne Pion (v. 1645-1701)",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1678-12-13",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1678, vue 13, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 13 décembre 1678, de sa fille Marie, dont la mère est Jeanne Pion. L'enfant meurt trois jours plus tard ; Guillaume Certain et Robert Derrey, dit oncle, sont présents.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/c0d3af3492243d447439aabbde423343/dao/0/13",
+     "conf": 90
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à environ deux mois et demi (âge à confirmer). Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 85
+    },
+    {
+     "d": "1685-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1685, vue 8, lu le 24 décembre 2026",
+     "t": "Catherine Certain, fille de François, âgée de quelques mois, est enterrée à Bléville le 7 novembre 1685, en présence de Robert Derrey et de Guillaume Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1437cb89b9298abffc65370643e22bcf/dao/0/8",
+     "conf": 85
+    },
+    {
+     "d": "1689-03-25",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 4, lu le 24 décembre 2026",
+     "t": "François Certain perd une fille de huit mois, enterrée à Bléville le 25 mars 1689.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/4",
+     "conf": 75
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    },
+    {
+     "d": "1696-01",
+     "k": "fait",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 2, lu le 24 décembre 2026",
+     "t": "François Certain est parmi les habitants de Bléville qui choisissent ensemble, après la messe, le trésorier de la paroisse pour l'année 1696. Il signe d'un rond barré d'une croix, sa marque habituelle.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/2",
+     "conf": 75
+    },
+    {
+     "d": "1700-07-23",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1700, vue 5, lu le 24 décembre 2026",
+     "t": "Marie Henriette Certain, sa fille, de la paroisse de Graville, est enterrée à Bléville le 23 juillet 1700, à environ 18 ans. Son père François est présent.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1456a54a231144993789b51c56a381c7/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    },
+    {
+     "d": "1701-12-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 12, lu le 24 décembre 2026",
+     "t": "Jeanne Pion, femme de François Certain, est enterrée à Bléville le 9 décembre 1701, à environ 56 ans. Robert Certain signe l'acte.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/12",
+     "conf": 80
+    },
+    {
+     "d": "1725-05-30",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1720-1725, vue 60, lu le 24 décembre 2026",
+     "t": "Une Jeanne Maugis, femme de François Certain, est enterrée à Bléville à la fin de mai 1725, à environ 65 ans. Son mari signe d'une croix simple, comme François le jour de son mariage en 1701, alors que son oncle dessinait un rond barré d'une croix. François serait donc veuf de Marie Morin et remarié ; l'acte ne le dit pas clairement.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a46bf5e4365d05f224457b0571b85ebe/dao/0/60",
+     "conf": 55
+    }
+   ]
+  },
+  "co_certaing": {
+   "n": "Guillaume Certain",
+   "b": "v. 1645",
+   "d": "ap. 1701",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "sib": [
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Laboureur",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1645",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2994, Sanvic, registre paroissial 1600-1649, lu le 24 décembre 2026",
+     "t": "Son baptême, vers 1645, reste introuvable. Son père vivait à Sanvic en novembre 1644, mais les baptêmes de Sanvic de 1642 à 1649, en partie effacés, ont été lus sans le voir, comme ceux de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d1573e966f483130a6f36f30f7f1734a/dao/0/99",
+     "conf": 60
+    },
+    {
+     "d": "1671-03-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1671, vue 4, lu le 24 décembre 2026",
+     "t": "Guillaume Certain et sa femme Madeleine Pillette sont parrain et marraine de Guillaume Ternon, fils de Mathurin Ternon et de Madeleine Certain, né à Bléville le 30 mars 1671. Madeleine Certain est peut-être une sœur de Guillaume ; l'acte ne le dit pas.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1673-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain est témoin au mariage de Robert Pillette et de Marguerite Mignot, à Bléville, le 30 mai 1673. Il est dit frère par alliance du marié : Robert est donc le frère de Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1677-07-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 6, lu le 24 décembre 2026",
+     "t": "Madeleine Pillette, femme de Guillaume Certain, meurt à Bléville le 9 juillet 1677, à environ 27 ans. Présents : François Certain et Robert Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6",
+     "conf": 95
+    },
+    {
+     "d": "1677-10-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 8, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 4 octobre 1677, de Guillaume Certain, laboureur, 32 ans, et de Jeanne Tabare, 22 ans, tous deux de la paroisse. Présents : François Certain, Jean Léger, François Tabare et Guillaume Toustain. C'est le second mariage de Guillaume, trois mois après la mort de sa première femme.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1684-10-27",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1684, vue 9, lu le 24 décembre 2026",
+     "t": "Élisabeth Certain, fille de Guillaume, est enterrée à Bléville le 27 octobre 1684, à environ deux mois et demi (âge à confirmer). Présents : François Certain et François Tabare.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/384ae84abed8102c1bef25eaccc90ff5/dao/0/9",
+     "conf": 85
+    },
+    {
+     "d": "1685-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1685, vue 8, lu le 24 décembre 2026",
+     "t": "Catherine Certain, fille de François, âgée de quelques mois, est enterrée à Bléville le 7 novembre 1685, en présence de Robert Derrey et de Guillaume Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/1437cb89b9298abffc65370643e22bcf/dao/0/8",
+     "conf": 85
+    },
+    {
+     "d": "1689-05-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 5, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 10 mai 1689, de Guillaume Certain, fils de Guillaume et de Jeanne Tabare. La marraine est sa tante Jeanne Pion, femme de François Certain.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1689-08-11",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1689, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain, fils de Guillaume Certain et de Jeanne Tabare, est enterré à Bléville le 11 août 1689, à trois mois. Son père et son oncle François Certain sont présents ; ils signent chacun d'une marque.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d8bb83c93ca6d0ff2dabbf623b3c6eaa/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    },
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    },
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    },
+    {
+     "d": "1701-10-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "La mère de François, marié en 1701, n'est pas sûre. Guillaume a eu deux femmes : Madeleine Pillette, morte en juillet 1677, puis Jeanne Tabare, épousée en octobre 1677. Si François avait plus de 24 ans à son mariage, il est le fils de Madeleine ; sinon, celui de Jeanne. L'acte ne donne pas son âge.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 50
+    },
+    {
+     "d": "1701-10-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "Mariage à Bléville, le 17 octobre 1701, de François Certain, de Bléville, et de Marie Morin, de la paroisse Saint-Michel d'Ingouville. Présents : Guillaume Certain, père du marié, et François Certain, son oncle, qui font une marque ; Robert Certain, qui signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certma": {
+   "n": "Marie Anne Certain",
+   "b": "septembre 1696, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1696-09-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1696, vue 7, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 30 septembre 1696, de Marie Anne Certain, fille de Guillaume Certain et de Jeanne Tabare. Parrain : Robert Certain, qui signe ; marraine : Catherine Fauquet.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/7b711a72e09b34637308e9b66ee9a997/dao/0/7",
+     "conf": 95
+    }
+   ]
+  },
+  "co_pillettem": {
+   "n": "Madeleine Pillette",
+   "b": "mars 1650, Bléville (Le Havre)",
+   "d": "9 juillet 1677, Bléville (Le Havre)",
+   "note": "Première femme de Guillaume Certain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jean Pillette",
+     "id": "co_pillettej"
+    },
+    {
+     "n": "Marie Preudhomme",
+     "id": "co_preudhm"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    }
+   ],
+   "sib": [],
+   "unc": "Elle est peut-être la mère de François Certain, marié en 1701 : l'acte ne dit pas de laquelle des deux femmes de Guillaume il est le fils.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1650-03-06",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 6 mars 1650, de Madeleine Pillette, fille de Jean et de Marie Preudhomme. Elle a bien 27 ans à sa mort, en juillet 1677.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 85
+    },
+    {
+     "d": "1671-03-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1671, vue 4, lu le 24 décembre 2026",
+     "t": "Guillaume Certain et sa femme Madeleine Pillette sont parrain et marraine de Guillaume Ternon, fils de Mathurin Ternon et de Madeleine Certain, né à Bléville le 30 mars 1671. Madeleine Certain est peut-être une sœur de Guillaume ; l'acte ne le dit pas.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4",
+     "conf": 90
+    },
+    {
+     "d": "1673-05-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1673, vue 7, lu le 24 décembre 2026",
+     "t": "Guillaume Certain est témoin au mariage de Robert Pillette et de Marguerite Mignot, à Bléville, le 30 mai 1673. Il est dit frère par alliance du marié : Robert est donc le frère de Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/dcf1483a914d71767320f2b071db8a60/dao/0/7",
+     "conf": 85
+    },
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    },
+    {
+     "d": "1677-07-09",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1677, vue 6, lu le 24 décembre 2026",
+     "t": "Madeleine Pillette, femme de Guillaume Certain, meurt à Bléville le 9 juillet 1677, à environ 27 ans. Présents : François Certain et Robert Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6",
+     "conf": 95
+    },
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    },
+    {
+     "d": "1701-10-17",
+     "k": "verifier",
+     "s": "Archives de la Seine-Maritime, 4 E 2739, Bléville, registre paroissial 1701-1703, vue 10, lu le 24 décembre 2026",
+     "t": "La mère de François, marié en 1701, n'est pas sûre. Guillaume a eu deux femmes : Madeleine Pillette, morte en juillet 1677, puis Jeanne Tabare, épousée en octobre 1677. Si François avait plus de 24 ans à son mariage, il est le fils de Madeleine ; sinon, celui de Jeanne. L'acte ne donne pas son âge.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6878256f40f1c9a97232d41cb18fde39/dao/0/10",
+     "conf": 50
+    }
+   ]
+  },
+  "co_certmi": {
+   "n": "Michelle Certain",
+   "b": "29 mars 1675, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1675-03-29",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1675, vue 5, lu le 24 décembre 2026",
+     "t": "Naissance à Bléville, le 29 mars 1675, de Michelle Certain, fille de Guillaume Certain et de Madeleine Pillette. Marraine : Michelle Duval ; parrain : Louis Le Febvre, du Havre.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certmar": {
+   "n": "Marie Certain",
+   "b": "v. 1672",
+   "d": "avril 1692, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Madeleine Pillette",
+     "id": "co_pillettem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Anne Certain",
+     "id": "co_certan"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1692-04-10",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Marie Certain, fille de Guillaume, est enterrée à Bléville vers le 10 avril 1692, à environ 20 ans, en présence de son père et de son oncle François Certain. Née vers 1672, elle est la fille de sa première femme, Madeleine Pillette.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 85
+    }
+   ]
+  },
+  "co_certan": {
+   "n": "Anne Certain",
+   "b": "avril 1692, Bléville (Le Havre)",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "Jeanne Tabare",
+     "id": "co_tabarej"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Certain",
+     "id": "co_certmar"
+    },
+    {
+     "n": "Michelle Certain",
+     "id": "co_certmi"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certainf"
+    },
+    {
+     "n": "Pierre Certain",
+     "id": "co_certpierre"
+    },
+    {
+     "n": "Élisabeth Certain",
+     "id": "co_certelis"
+    },
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certgj"
+    },
+    {
+     "n": "Marie Anne Certain",
+     "id": "co_certma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1692-04-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1692, vue 4, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 20 avril 1692, d'Anne Certain, fille de Guillaume et de Jeanne Tabare, dix jours après l'enterrement de sa demi-sœur Marie. Parrain : Jacques Fafin ; marraine : Anne Le Seigneur.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8e48dbf3a9a28b4903e1e08312341e17/dao/0/4",
+     "conf": 95
+    }
+   ]
+  },
+  "co_certfp": {
+   "n": "François Certain",
+   "b": "",
+   "d": "entre juillet 1655 et août 1681",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "sib": [],
+   "unc": "Père de Guillaume très probable : il est le père de François, que l'acte de 1701 dit frère de Guillaume (oncle du marié). Le baptême de Guillaume n'est pas trouvé.",
+   "src": [],
+   "line": "ce",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1644-11-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2994, Sanvic, registre paroissial 1600-1649, vue 100, lu le 24 décembre 2026",
+     "t": "François Certain est témoin d'un mariage à Sanvic, le 7 novembre 1644, avec Guillaume Léger et Guillaume Houel, « tous de Sanvic ». Un Guillaume Léger, de Sanvic, sera le parrain de son fils François en 1650 : la famille vivait donc à Sanvic avant de venir à Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/d1573e966f483130a6f36f30f7f1734a/dao/0/100",
+     "conf": 90
+    },
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certms": {
+   "n": "Marie Certain",
+   "b": "février 1653, Bléville (Le Havre)",
+   "d": "octobre 1683, Ingouville (Le Havre)",
+   "note": "",
+   "sp": "Jacques Le Sec (28 août 1681, Ingouville)",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1681-08-28",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 26, lu le 24 décembre 2026",
+     "t": "Mariage à Ingouville, le 28 août 1681, de Marie Certain, environ 28 ans, fille de feu François Certain, avec Jacques Le Sec, veuf, 27 ans. François et Guillaume Certain sont témoins. Chacun fait sa marque : une croix pour Guillaume, un rond barré d'une croix pour François, comme dans les actes de Bléville. Ce sont ses frères ; l'acte ne le dit pas, mais le baptême de François, en 1650, donne les mêmes parents qu'à Marie.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/26",
+     "conf": 90
+    },
+    {
+     "d": "1682-09-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 42, lu le 24 décembre 2026",
+     "t": "Baptême à Ingouville, le 15 septembre 1682, de son fils Guillaume David Le Sec. Parrain : Guillaume David ; marraine : Catherine Roze. Le père signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/42",
+     "conf": 95
+    },
+    {
+     "d": "1683-01-20",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 46, lu le 24 décembre 2026",
+     "t": "Son fils Guillaume David est enterré à Ingouville le 20 janvier 1683, à quatre mois.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/46",
+     "conf": 95
+    },
+    {
+     "d": "1683-10-30",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2754, Ingouville, registre paroissial 1680-1686, vue 54, lu le 24 décembre 2026",
+     "t": "Marie Certain, femme de Jacques Le Sec, est enterrée à Ingouville le 30 octobre 1683, à 30 ans, neuf mois après son enfant.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/68b1f9e65600cbb8910c4ef2b708da02/dao/0/54",
+     "conf": 90
+    }
+   ]
+  },
+  "co_certje": {
+   "n": "Jean Certain",
+   "b": "avril 1655, Bléville (Le Havre)",
+   "d": "juillet 1655, Bléville (Le Havre)",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    },
+    {
+     "n": "Marie Lefebvre",
+     "id": "co_lefebvrem"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    }
+   ],
+   "unc": "Date de mort très probable : l'acte de 1655 ne donne pas le prénom de l'enfant.",
+   "src": [],
+   "line": "ce",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    }
+   ]
+  },
+  "co_lefebvrem": {
+   "n": "Marie Lefebvre",
+   "b": "",
+   "d": "ap. avril 1655",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "François Certain",
+     "id": "co_certfp"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Guillaume Certain",
+     "id": "co_certaing"
+    },
+    {
+     "n": "François Certain",
+     "id": "co_certfo"
+    },
+    {
+     "n": "Marie Certain",
+     "id": "co_certms"
+    },
+    {
+     "n": "Jean Certain",
+     "id": "co_certje"
+    }
+   ],
+   "sib": [],
+   "unc": "Mère de Guillaume probable : elle est la mère de ses frère et sœur, nés en 1650 et 1653, mais son baptême à lui, vers 1645, n'est pas trouvé.",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1650-05-15",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 52, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 15 mai 1650, de François Certain, fils de François et de Marie Lefebvre (écrit « Le Febure »). Parrain : Guillaume Léger, de Sanvic ; marraine : Marie Banville, de Bléville.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/52",
+     "conf": 90
+    },
+    {
+     "d": "1653-02-17",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 63, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 17 février 1653, de Marie Certain, fille de François et de Marie Lefebvre. Elle a bien 28 ans à son mariage de 1681.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/63",
+     "conf": 90
+    },
+    {
+     "d": "1655-04-22",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 73, lu le 24 décembre 2026",
+     "t": "Baptême à Bléville, le 22 avril 1655, de Jean Certain, fils de François et de Marie Lefebvre. La marraine s'appelle Françoise Lefebvre : sans doute une parente de la mère.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/73",
+     "conf": 85
+    },
+    {
+     "d": "1655-07",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 2738, Bléville, registre paroissial 1630-1658, vue 78, lu le 24 décembre 2026",
+     "t": "Un enfant de François Certain est enterré à Bléville en juillet 1655. L'acte ne dit pas son prénom ; c'est très probablement Jean, baptisé trois mois plus tôt.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/78",
+     "conf": 75
+    }
+   ]
+  }
+ },
+ "syntheses_avant": {
+  "co_certainf": [
+   "De François Certain, on sait surtout une journée : le 17 octobre 1701, il épouse à Bléville une fille d'Ingouville, le faubourg qui domine Le Havre. Son père et son oncle sont là et signent d'une marque ; un parent, Robert, sait écrire.",
+   "Il a grandi pendant les années les plus noires du règne de Louis XIV : la famine de 1693-1694, puis le bombardement du Havre par la flotte anglaise et hollandaise en juillet 1694.",
+   "Tout le reste est incertain. L'acte ne dit pas laquelle des deux femmes de son père est sa mère. Il est mort avant 1736, comme sa femme. Un François Certain enterré en 1726 est peut-être lui, ou peut-être son oncle : trois hommes de la famille portent le même nom."
+  ],
+  "co_certaing": [
+   "Guillaume Certain est le premier de la lignée dont la vie se dessine. Laboureur à Bléville, il a sans doute ses chevaux et sa charrue, ce qui le place au-dessus des journaliers du village.",
+   "Sa première femme meurt à 27 ans, en juillet 1677. Il se remarie trois mois plus tard : avec au moins une petite fille à la maison, c'est alors une nécessité plus qu'une hâte.",
+   "Les deux couples ont huit enfants connus. Au moins trois meurent avant lui : deux nourrissons, et Marie, à 20 ans, en avril 1692. Dix jours après cet enterrement, il fait baptiser une autre fille.",
+   "Il traverse la famine de 1693-1694 et le bombardement du Havre de 1694. En 1701, il marie son fils François, à environ 56 ans.",
+   "Il ne sait pas écrire : sa croix, et le rond barré de son frère, ont permis de reconnaître les deux hommes d'un acte à l'autre et de remonter d'une génération."
+  ],
+  "co_certfo": [
+   "François Certain est le frère de Guillaume, et le témoin fidèle de la famille : on le retrouve à ses enterrements et à ses mariages, de 1677 à 1701.",
+   "Sa marque, un rond barré d'une croix, vaut une signature. C'est grâce à elle, et aux mots « oncle du marié » en 1701, que l'on a pu relier les deux frères et nommer leurs parents.",
+   "Il ne sait pas écrire, mais il compte au village : en 1696, il est parmi les habitants qui choisissent le trésorier de la paroisse, la petite assemblée qui gère les affaires communes.",
+   "Sa vie familiale est dure. Avec Jeanne Pion, il perd au moins trois filles en bas âge, puis une autre à 18 ans, en 1700. Sa femme meurt l'année suivante."
+  ],
+  "co_certfp": [
+   "François Certain est l'ancêtre le plus ancien connu de la lignée. Il apparaît en 1644 comme témoin d'un mariage à Sanvic, à côté de Guillaume Léger, qui sera le parrain de son fils.",
+   "Vers 1650, la famille s'installe à Bléville, le village voisin. Ce sont les années de la Fronde, des troubles et des mauvaises récoltes ; on ne sait pas pourquoi elle a déménagé.",
+   "Il a au moins quatre enfants. Le dernier, Jean, est très probablement l'enfant enterré sans prénom en juillet 1655. Lui-même meurt entre cette date et 1681.",
+   "D'où venait-il ? Aucun Certain n'apparaît à Sanvic avant 1637, ni au Havre dans les listes lues. La famille arrive sans doute d'une autre paroisse, encore à trouver. Le lien avec Guillaume est très probable, mais le baptême qui le prouverait manque."
+  ],
+  "co_certpierre": [
+   "Pierre Certain est l'oncle de François, le journalier. Né après la mort de la première femme de son père, il est l'un des seuls enfants du second mariage à avoir vécu longtemps.",
+   "Il se marie deux fois et a des enfants des deux lits. Sa fille Marguerite meurt à trois ans, en 1718, et sa première femme à 40 ans, en 1725.",
+   "Il remplit bien son rôle d'aîné : il est parrain en 1737 et enterre son neveu en 1751. Il meurt subitement en 1754, à 70 ans.",
+   "Son fils André est laboureur. C'est lui que la famille choisira comme tuteur du jeune Jean-Baptiste François : cette branche a gardé une position plus solide que celle des journaliers."
+  ],
+  "co_pillettem": [
+   "Madeleine Pillette vit et meurt à Bléville, entre 1650 et 1677. Elle est mariée avant mars 1671 à Guillaume Certain, un laboureur.",
+   "On ne lui connaît que deux filles sûres, Marie et Michelle. Elle est peut-être aussi la mère de François, l'ancêtre de la lignée : cela dépend de l'âge de ce dernier, que son acte de mariage ne donne pas.",
+   "Elle meurt à 27 ans, un âge où les couches tuaient beaucoup ; l'acte ne dit pas de quoi. Son frère Robert est présent à l'enterrement. Trois mois plus tard, Guillaume est remarié."
+  ],
+  "co_tabarej": [
+   "Jeanne Tabare épouse à 22 ans un veuf de dix ans son aîné, père d'au moins une petite fille, trois mois après la mort de la première femme. Elle entre donc dans un foyer déjà en marche.",
+   "On lui connaît cinq enfants entre 1684 et 1696 ; deux meurent à quelques semaines ou quelques mois. En avril 1692, elle accouche d'une fille alors que l'on vient d'enterrer Marie, l'aînée du premier lit, à 20 ans.",
+   "Ses derniers enfants naissent autour de la grande famine de 1693-1694. On perd sa trace après 1696. Elle est peut-être la mère de François, marié en 1701, mais l'acte ne le dit pas."
+  ]
+ }
+}
