@@ -198,7 +198,9 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
 - Leers-Nord : cahiers annuels, sans images pour 1767, 1769 et 1770-1780 (donc pas le baptême de Julien Joseph Delreux, 1776).
 - Dixmude : registres paroissiaux perdus, sauf 1650-1664, 1779 et la garnison (1671-1759).
 - Sépultures de Néchin de 1716 à 1768 environ (volume 4) : film `527_0236_000_01070_000`, page = image, à partir de `0_0001`. Lues : Pierre Bracaval et Jacques Mullier (1730), Jeanne Mullier (1735).
-- Reste à lire : sépulture de Pierre Toussaint Dujardin à Mouscron (1770, film `527_0236_000_03059_000`, images `D_1444_r`, `D_1445_r` et moitié gauche de `D_1449_r` ; les autres sont vues) ; baptême de Jean Baptiste Dhaze (1737, page 337) ; sépultures de Néchin (Bracaval 1698, 1809 ; Trentesaux 1785, table C_0067) ; Moulin et Bonte à Luingne et Estaimpuis ; Delreux et Decraene à Leers.
+- Luingne : la page de la table est le numéro de l'image, en trois films : `527_0236_000_03012_000` (pages 78 à 163), `03013` (242 à 273), `03014` (273 à 311). Le mariage Moulin-Bonte est de 1696.
+- Doutes à lever : Jeanne Bonte « née en 1660 » aurait eu 36 ans à son mariage et 43 ans à la naissance de Marie Françoise (1703), et ce baptême de 1703 n'est ni dans la table de Luingne ni dans celle de Dottignies ; la mort de Charles Moulin (1745) n'est pas dans la table de Dottignies, ni celle d'Antoine Trentesaux (1785) dans celle de Néchin. Marie Catherine Trentesaux, morte à Néchin le 4 février 1724 à 36 ans : parenté à chercher.
+- Reste à lire : sépultures de Néchin (Pierre Bracaval 1698, table C ; Jeanne Bracaval 1809, état civil) ; Delreux et Decraene à Leers (les cahiers belges commencent en 1754 : voir plutôt Leers côté Nord) ; Decraene et Moulin à Estaimpuis.
 
 ## Léonore (Légion d'honneur), étape C.1 du plan
 

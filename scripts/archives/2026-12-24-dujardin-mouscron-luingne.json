@@ -1,0 +1,688 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Filles de Pierre Toussaint Dujardin, mariages de Luingne, Jean Baptiste Dhaze",
+ "fiches_creees": {
+  "hn_j4": {
+   "n": "Catherine Josèphe Dujardin",
+   "b": "février 1764 (baptême), Mouscron",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Toussaint Dujardin",
+     "id": "fv_dujardin1729"
+    },
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Rosalie Josèphe Dujardin",
+     "id": "hn_j1"
+    },
+    {
+     "n": "Marguerite Josèphe Dujardin",
+     "id": "hn_j2"
+    },
+    {
+     "n": "Marguerite Jeanne Dujardin",
+     "id": "hn_j3"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    },
+    {
+     "n": "Angélique Josèphe Dujardin",
+     "id": "hn_j5"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1764-02",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1764",
+     "t": "Baptême de Catherine Josèphe Dujardin, fille de Pierre Toussaint, à Mouscron, dans les premiers jours de février 1764. La page est déchirée : le jour et le nom de la mère ne se lisent plus. Le parrain est Jean Baptiste Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0501_v",
+     "conf": 95
+    },
+    {
+     "d": "1770-05-26",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 597",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron le 26 mai 1770 ; l'acte lui donne 41 ans. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin, et mari de Marguerite Jeanne Dhaze. Il laisse cinq filles : Rosalie, Marguerite Jeanne, Catherine Joseph, Henriette Joseph et Angélique Joseph, qui n'a que neuf mois.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1445_r",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_j1": {
+   "n": "Rosalie Josèphe Dujardin",
+   "b": "17 juin 1757 (baptême), Mouscron",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Toussaint Dujardin",
+     "id": "fv_dujardin1729"
+    },
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marguerite Josèphe Dujardin",
+     "id": "hn_j2"
+    },
+    {
+     "n": "Marguerite Jeanne Dujardin",
+     "id": "hn_j3"
+    },
+    {
+     "n": "Catherine Josèphe Dujardin",
+     "id": "hn_j4"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    },
+    {
+     "n": "Angélique Josèphe Dujardin",
+     "id": "hn_j5"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1757-06-17",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1757, acte n° 376",
+     "t": "Baptême de Rosalie Josèphe Dujardin à Mouscron, le 17 juin 1757. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jean Baptiste Dhaze ; marraine : Marie Anne Josèphe Dujardin.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0476_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-05-26",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 597",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron le 26 mai 1770 ; l'acte lui donne 41 ans. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin, et mari de Marguerite Jeanne Dhaze. Il laisse cinq filles : Rosalie, Marguerite Jeanne, Catherine Joseph, Henriette Joseph et Angélique Joseph, qui n'a que neuf mois.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1445_r",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_j3": {
+   "n": "Marguerite Jeanne Dujardin",
+   "b": "4 novembre 1761 (baptême), Mouscron",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Toussaint Dujardin",
+     "id": "fv_dujardin1729"
+    },
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Rosalie Josèphe Dujardin",
+     "id": "hn_j1"
+    },
+    {
+     "n": "Marguerite Josèphe Dujardin",
+     "id": "hn_j2"
+    },
+    {
+     "n": "Catherine Josèphe Dujardin",
+     "id": "hn_j4"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    },
+    {
+     "n": "Angélique Josèphe Dujardin",
+     "id": "hn_j5"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1761-11-04",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1761, acte n° 883",
+     "t": "Baptême de Marguerite Jeanne Dujardin à Mouscron, le 4 novembre 1761. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jean Charles Leveugle ; marraine : Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0495_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-05-26",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 597",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron le 26 mai 1770 ; l'acte lui donne 41 ans. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin, et mari de Marguerite Jeanne Dhaze. Il laisse cinq filles : Rosalie, Marguerite Jeanne, Catherine Joseph, Henriette Joseph et Angélique Joseph, qui n'a que neuf mois.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1445_r",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_j2": {
+   "n": "Marguerite Josèphe Dujardin",
+   "b": "4 décembre 1758 (baptême), Mouscron",
+   "d": "",
+   "note": "Sans doute morte avant novembre 1761 : une sœur reçoit alors le même premier prénom, et l'acte de 1770 ne la nomme pas.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Toussaint Dujardin",
+     "id": "fv_dujardin1729"
+    },
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Rosalie Josèphe Dujardin",
+     "id": "hn_j1"
+    },
+    {
+     "n": "Marguerite Jeanne Dujardin",
+     "id": "hn_j3"
+    },
+    {
+     "n": "Catherine Josèphe Dujardin",
+     "id": "hn_j4"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    },
+    {
+     "n": "Angélique Josèphe Dujardin",
+     "id": "hn_j5"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1758-12-04",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1758, acte n° 542",
+     "t": "Baptême de Marguerite Josèphe Dujardin à Mouscron, le 4 décembre 1758. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jean Charles Leveugle ; marraine : Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0485_r",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_j5": {
+   "n": "Angélique Josèphe Dujardin",
+   "b": "28 août 1769 (baptême), Mouscron",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Toussaint Dujardin",
+     "id": "fv_dujardin1729"
+    },
+    {
+     "n": "Marguerite Jeanne Dhaze",
+     "id": "fv_dhaze1745"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Rosalie Josèphe Dujardin",
+     "id": "hn_j1"
+    },
+    {
+     "n": "Marguerite Josèphe Dujardin",
+     "id": "hn_j2"
+    },
+    {
+     "n": "Marguerite Jeanne Dujardin",
+     "id": "hn_j3"
+    },
+    {
+     "n": "Catherine Josèphe Dujardin",
+     "id": "hn_j4"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1769-08-28",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1769",
+     "t": "Baptême d'Angélique Josèphe Dujardin à Mouscron, le 28 août 1769. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Ferdinand Joseph Leveugle.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0519_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-05-26",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 597",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron le 26 mai 1770 ; l'acte lui donne 41 ans. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin, et mari de Marguerite Jeanne Dhaze. Il laisse cinq filles : Rosalie, Marguerite Jeanne, Catherine Joseph, Henriette Joseph et Angélique Joseph, qui n'a que neuf mois.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1445_r",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_dujardin1696": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1696-09-06",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03031_000/C_0106_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1696, acte n° 1556",
+     "t": "Baptême de Jean Baptiste Dujardin à Mouscron, le 6 septembre 1696. Fils de Georges Dujardin et de Claire Delnatte. Le parrain est Nicolas Delnatte.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1727-06-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03053_000/0_1899_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1727",
+     "t": "Le mariage de Jean Baptiste Dujardin et de Marie Françoise Moulin, de la paroisse de Luingne, est annoncé à l'église de Mouscron les 22, 24 et 29 juin 1727. Le registre ne donne pas de mariage à Mouscron : ils se sont sans doute mariés à Luingne peu après.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_moulin1703": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1727-06-29",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03053_000/0_1899_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1727",
+     "t": "Le mariage de Jean Baptiste Dujardin et de Marie Françoise Moulin, de la paroisse de Luingne, est annoncé à l'église de Mouscron les 22, 24 et 29 juin 1727. Le registre ne donne pas de mariage à Mouscron : ils se sont sans doute mariés à Luingne peu après.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dhaze1745": {
+   "ch": [
+    {
+     "id": "fv_dujardin1766",
+     "n": "Henriette Joseph Dujardin"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1735-04-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "conf": 95
+    },
+    {
+     "d": "1756-10-12",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "conf": 95
+    },
+    {
+     "d": "1766-08-25",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dhaze1699": {
+   "arc": [
+    {
+     "d": "1735-04-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "conf": 95
+    },
+    {
+     "d": "1756-10-12",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_ducoulombi1696": {
+   "arc": [
+    {
+     "d": "1735-04-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "conf": 95
+    },
+    {
+     "d": "1756-10-12",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dujardin1766": {
+   "sib": [],
+   "arc": [
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "d": "1795-04-28",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de Louis Trentesaux et d'Henriette Dujardin à Mouscron le 28 avril 1795. Elle est fille de Pierre Dujardin et de Marguerite Dhaze.",
+     "u": "https://www.filae.com/viewer?filaeDocId=E0DE920F-A4B1-4816-92B4-F74CCCBFBA3D&idActe=E5BC9AB0-2B45-4B1D-83CD-9246F05E97EB&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1836-08-31",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de leur fille Louise Adélaïde Trentesaux avec Martial Charles Clarisse, tisserand, à Wattrelos le 31 août 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=BC6AA7C8-B649-41BD-9C99-58F09686742C&idActe=C5A62700-5BE2-41A2-98BB-81FF15500A26&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  "fv_bonte1660": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_moulin1669": {
+   "arc": [
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dujardin1729": {
+   "d": "1770, Mouscron",
+   "ch": [
+    {
+     "id": "fv_dujardin1766",
+     "n": "Henriette Joseph Dujardin"
+    }
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "d": "1729-11-02",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0264_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1729, acte n° 364",
+     "t": "Baptême de Pierre Toussaint Dujardin à Mouscron, le 2 novembre 1729, au lendemain de la Toussaint. Fils de Jean Baptiste Dujardin et de Marie Françoise Moulin. La marraine est Claire Delnatte, qui porte le nom de sa grand-mère.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1739-09-20",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1235_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1739, acte n° 151",
+     "t": "Mort de Marie Françoise Moulin à Mouscron, le 20 septembre 1739, à 36 ans. Elle est fille de Charles Moulin et de Jeanne Bonte, et femme de Jean Baptiste Dujardin. L'acte nomme ses six enfants : Jean Philippe, Pierre Toussaint, Jeanne Françoise, Anne Joseph, Marie Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1742-02-13",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03057_000/A_1245_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, décès 1742, acte n° 392",
+     "t": "Mort de Jean Baptiste Dujardin à Mouscron, le 13 février 1742. L'acte lui donne 42 ans ; il en avait 45. Il est fils de Georges Dujardin et de Claire Delnatte. L'acte nomme cinq enfants : Jean Philippe, Toussaint, Marie Joseph, Claire et Jacques François.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1756-10-12",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1766-08-25",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03037_000/0_0510_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1766",
+     "t": "Baptême d'Henriette Joseph Dujardin à Mouscron, le 25 août 1766 ; elle est née la veille. Fille de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze. Parrain : Jacques François Dujardin ; marraine : Jeanne Françoise Ducoulombier.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1770",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03074_000/0_0083_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, table alphabétique des sépultures (acte à lire)",
+     "t": "Pierre Toussaint Dujardin est enterré à Mouscron en 1770, d'après la table des registres.",
+     "conf": 80
+    }
+   ]
+  },
+  "hn_h1": {
+   "b": "1737, Mouscron",
+   "arc": [
+    {
+     "d": "1737",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, table alphabétique des baptêmes (acte à lire, page 337)",
+     "t": "Baptême d'un Jean Baptiste Dhaze à Mouscron en 1737, d'après la table des registres ; c'est sans doute lui.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03072_000/0_0082_r",
+     "conf": 75
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "hn_t3": {
+   "d": "",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1730-12-17",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0212",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1730",
+     "t": "Baptême d'Antoine Joseph Trentesaux à Néchin, le 17 décembre 1730. Fils d'Antoine Trentesaux et d'Angélique Pluquet.",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
