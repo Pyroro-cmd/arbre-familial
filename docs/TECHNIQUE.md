@@ -414,7 +414,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `lib/retour.js` : `useCouche(ouverte, fermer, true)` = une couche qui est une page (récit ouvert depuis la liste) : si l'on part ailleurs, « retour » y revient.
 - Petites photos : `app/api/visage` (avec `sharp`) coupe le visage et renvoie un carré de 96, 192 ou 384 px, gardé longtemps en mémoire. Images acceptées : notre
   espace Supabase, `/images/` et Wikimedia Commons, rien d'autre. Adresse : `vignette(photo, t)` (`lib/photos.js`). Si elle échoue, `Rond` et la roue prennent l'image entière.
-- Roue : `S.medailles` (`Roue.js`) = les vraies photos dessinées dès l'ouverture, au moins 24 px de large, sans se chevaucher ni couvrir un nom lisible ; elles se touchent.
+- Roue : `S.medailles` (`Roue.js`) = les petites photos des cases trop petites pour leur nom et leur photo : 42 % de l'épaisseur de la case, 5 px de rayon au moins, au milieu
+  (ou à un bout si le nom est écrit), sans se chevaucher. `douce(im)` = la même photo en sépia clair, mélangée à la vraie entre 9 et 15 px de rayon. Dessin à 3 points par pixel sur téléphone.
   Un lien ouvert sur une personne attend que la roue connaisse sa taille (`quandPret`).
 - Vitesse : la roue n'est calculée qu'une fois la taille de l'écran connue (elle l'était deux fois) ; `/api/arbre` est demandé avant le code du site (`preload`, `app/page.js`).
 - `components/Astuce.js` : une phrase d'aide, aux trois premières visites, qui s'efface au premier toucher.

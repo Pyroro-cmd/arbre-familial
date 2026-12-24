@@ -196,6 +196,22 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     return { im: image(photo.src), v: photo.v };
   };
 
+  // la même photo dans un ton doux : une peinture, une photo grise et une photo jaunie vont alors ensemble quand elles sont minuscules
+  const douces = useRef(new Map());
+  const douce = (im) => {
+    let c = douces.current.get(im);
+    if (c) return c;
+    c = document.createElement('canvas');
+    c.width = c.height = 96;
+    const g = c.getContext('2d'), m = Math.min(im.naturalWidth, im.naturalHeight), couche = (mode, al, f) => { g.globalCompositeOperation = mode; g.globalAlpha = al; g.fillStyle = f; g.fillRect(0, 0, 96, 96); };
+    g.drawImage(im, (im.naturalWidth - m) / 2, (im.naturalHeight - m) / 2, m, m, 0, 0, 96, 96);
+    couche('saturation', 0.75, '#808080');
+    couche('color', 0.5, '#C9A37E');
+    couche('soft-light', 1, '#E8E0D8');
+    douces.current.set(im, c);
+    return c;
+  };
+
   const selIt = useMemo(() => {
     if (!selected) return null;
     const { id, key } = selected;
@@ -455,6 +471,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       const dx = l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0;
       it.ecrit = { x: Math.cos(m) * rc + Math.cos(rot) * dx * k, y: Math.sin(m) * rc + Math.sin(rot) * dx * k, rot, w: (l.v.bw * k) / 2, h: (l.v.bh * k) / 2 };
       if (f >= MICRO) ecrire(ctx, l.v.ls, dx, 0, it.ink);
+      else if (it.photo && !finesse && visage(it.photo).im) it.ecrit = null; // sa petite photo suffit
       else {
         // trop petit pour être lu : un trait à la place du nom, qui annonce qu'il est là
         ctx.globalAlpha = al * 0.3;
@@ -484,24 +501,30 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       S.infos.push({ x: x + ox, y: y + oy, b, it });
     }
     ctx.globalAlpha = 1;
-    // Médaillons (Roman, 24 décembre 2026) : une vraie photo se voit dès l'ouverture, même quand la case est minuscule. Du plus proche au plus
-    // lointain ; jamais l'un sur l'autre, ni sur un nom que l'on peut lire. En zoomant, ils rejoignent peu à peu leur place dans la case.
+    // Petites photos (Roman, 24 décembre 2026) : une vraie photo se voit dès l'ouverture, même quand la case est minuscule. Elle tient dans sa
+    // case, à sa place, et grandit avec elle ; toutes ont le même ton doux, et retrouvent leurs couleurs en grandissant.
     S.medailles = [];
     if (photos && !finesse) {
-      const rmin = W < 760 ? 12 : 13, noms = vus.filter((it) => it.ecrit && it.gr && taille(it, s) >= 7);
-      const libre_ = (x, y, r) => !S.medailles.some((m) => Math.hypot(m.x - x, m.y - y) < m.r + r - 3)
-        && !noms.some((n) => { const dx = x - n.ecrit.x, dy = y - n.ecrit.y, co = Math.cos(n.ecrit.rot), si = Math.sin(n.ecrit.rot); return Math.hypot(Math.max(0, Math.abs(dx * co + dy * si) - n.ecrit.w), Math.max(0, Math.abs(dy * co - dx * si) - n.ecrit.h)) < r - 2; })
-        && !S.infos.some((i) => Math.hypot(i.x - ox - x, i.y - oy - y) < i.b + r - 3);
-      for (const it of vus.filter((x) => x.photo && x.g).sort((a, b) => a.g - b.g)) {
-        const f = taille(it, s);
-        if (f >= 8.5 || (it.rond && it.rond.r >= rmin)) continue; // la photo de la case suffit
-        const co = Math.cos(it.mid), si = Math.sin(it.mid), rc = it.rm * s, pas = [0, 7, -7, 13, 19, 26];
-        const d = pas.find((q) => rc + q > geo.c0 * s + rmin && libre_(co * (rc + q), si * (rc + q), rmin));
-        if (d === undefined || !visage(it.photo).im) continue;
-        const x = co * (rc + d), y = si * (rc + d);
-        ctx.globalAlpha = garde(it) ? 1 : FADE + 0.1;
-        disque(ctx, x, y, rmin, it.photo, it.ink);
-        S.medailles.push({ x, y, r: rmin, it });
+      ctx.imageSmoothingQuality = 'high';
+      for (const it of vus.filter((x) => x.photo && x.g && !x.rond).sort((a, b) => a.g - b.g)) {
+        const { im } = visage(it.photo);
+        if (!im) continue;
+        const e = it.ecrit, ep = (it.r1 - it.r0) * s, rc = it.rm * s, r = Math.max(5, Math.min(e ? 13 : 24, ep * 0.42, (it.a1 - it.a0) * rc * 0.46));
+        const libre_ = (x, y) => !S.medailles.some((m) => Math.hypot(m.x - x, m.y - y) < m.r + r + 1) && !S.infos.some((q) => Math.hypot(q.x - ox - x, q.y - oy - y) < q.b + r)
+          && (!e || Math.hypot(Math.max(0, Math.abs((x - e.x) * Math.cos(e.rot) + (y - e.y) * Math.sin(e.rot)) - e.w), Math.max(0, Math.abs((y - e.y) * Math.cos(e.rot) - (x - e.x) * Math.sin(e.rot)) - e.h)) > r);
+        // au milieu de la case ; si son nom y est écrit, à un bout, quand il reste de la place
+        const p = (e ? [it.a0 + (r + 4) / rc, it.a1 - (r + 4) / rc] : [it.mid]).map((a) => [Math.cos(a) * rc, Math.sin(a) * rc]).find(([x, y]) => libre_(x, y));
+        if (!p) continue;
+        const al = garde(it) ? 1 : FADE + 0.1, [x, y] = p, vrai = Math.max(0, Math.min(1, (r - 9) / 6));
+        ctx.save();
+        ctx.globalAlpha = al;
+        ctx.translate(x, y);
+        ctx.beginPath(); ctx.arc(0, 0, r + Math.min(1.6, r * 0.16), 0, TAU); ctx.fillStyle = '#FFFFFF'; ctx.fill();
+        ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.clip();
+        if (vrai < 1) ctx.drawImage(douce(im), -r, -r, 2 * r, 2 * r);
+        if (vrai) { ctx.globalAlpha = al * vrai; const c = Math.min(im.naturalWidth, im.naturalHeight); ctx.drawImage(im, (im.naturalWidth - c) / 2, (im.naturalHeight - c) / 2, c, c, -r, -r, 2 * r, 2 * r); }
+        ctx.restore();
+        S.medailles.push({ x, y, r, it });
       }
       ctx.globalAlpha = 1;
     }
@@ -646,7 +669,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const ro = new ResizeObserver(() => {
       const r = el.getBoundingClientRect(), S = st.current, c = canvasRef.current;
       S.w = r.width; S.h = r.height;
-      S.dpr = finesse || Math.min(2, window.devicePixelRatio || 1); // finesse : points par pixel, pour l'impression
+      S.dpr = finesse || Math.min(r.width < 760 ? 3 : 2, window.devicePixelRatio || 1); // finesse : points par pixel, pour l'impression ; 3 sur téléphone : les petites photos restent nettes
       c.width = Math.round(r.width * S.dpr); c.height = Math.round(r.height * S.dpr);
       c.style.width = r.width + 'px'; c.style.height = r.height + 'px';
       fn.current.mettre(S.chezSoi ? fn.current.depart() : S.anim ? S.anim.a : S);
@@ -669,7 +692,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     let a = Math.atan2(dy, dx);
     if (a < Math.PI / 2) a += TAU;
     // d'abord un visage : il dépasse de sa case
-    const md = (S.medailles || []).find((m) => Math.hypot(m.x - dx, m.y - dy) < m.r + 3);
+    const md = (S.medailles || []).find((m) => Math.hypot(m.x - dx, m.y - dy) < Math.max(m.r + 2, 9));
     if (md) return md.it;
     // une case très fine se touche à quelques pixels près
     const jeu = Math.min(3, 0.5 * S.s) / S.s / Math.max(1, r);

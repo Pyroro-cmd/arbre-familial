@@ -73,7 +73,7 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 
 - **Une page = un toucher.** Les quatre pages et « Plus » sont en bas, à portée de pouce ; l'onglet ouvert a son icône sur fond jaune. Jamais de menu à ouvrir pour changer de page.
 - **La recherche est toujours ouverte**, en haut. Les façons de regarder l'arbre sont sur une ligne juste dessous.
-- **Les photos se voient sans rien toucher** : ronds sur la roue dès l'ouverture, dans la recherche, sur la petite fiche et ses proches.
+- **Les photos se voient sans rien toucher** : petits ronds sur la roue dès l'ouverture (voir « Pièces »), dans la recherche, sur la petite fiche et ses proches.
 - **La petite fiche** monte du bas : photo, nom, lien, puis « Sa fiche » en bleu nuit, le récit et l'étoile, puis ses proches en ronds (bord bleu nuit : père ; terre cuite : mère).
 - **Les gestes en plus, jamais seuls** : pousser, tirer et balayer ont toujours un bouton qui fait la même chose.
 - Les panneaux arrivent en 0,2 à 0,3 seconde, sans rebond ; rien ne bouge si le téléphone demande moins d'animations.
@@ -84,6 +84,8 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **« i » d'un récit** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :
   il apparaît en zoomant (des petits points partout salissaient la roue).
 - **Étoile d'une personnalité** : étoile bleu nuit sur rond jaune, à côté du « i », sur les cartes et la fiche, jamais sur la roue.
+- **Photo sur la roue** (Roman, 24 décembre 2026 : « trop grosses ») : elle tient dans sa case, à sa place, et rapetisse avec elle d'une génération à l'autre (10 px au moins) ;
+  jamais posée par-dessus les voisines, un nom ou un « i ». Très petite, elle prend un ton sépia clair, le même pour toutes ; elle retrouve ses couleurs en grandissant.
 - **Case ou carte choisie** : jamais de contour noir (Roman, 24 décembre 2026 : « trop dur »). Elle est soulevée par une ombre douce, avec un trait fin (1,5 px) de sa propre
   couleur, un peu plus foncée ; les autres pâlissent.
 - **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; récit en bloc bleu nuit ; le reste sur fond blanc.
