@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-24, Nils : **Montivilliers (Saint-Sauveur 1676-1679), Rouelles 1671-1679, Sainte-Adresse et Graville 1640-1649 parcourus, sans résultat** : ni mariage Gimay-Brindel, ni Certain. Octeville n'est en ligne qu'à partir de 1669. Rien changé dans la base. Suite : Bléville 1630-1640 et Fontaine-la-Mallet, dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Sanvic 1613-1637 et Montivilliers 1675-1679 parcourus, sans résultat** : aucun Certain à Sanvic avant 1637, donc la famille vient sans doute d'ailleurs ; mariage Gimay-Brindel pas trouvé à Sainte-Croix, à Saint-Germain (haut des pages pas vu), ni à Saint-Sauveur jusqu'en avril 1676. Rien changé dans la base. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
 - 2026-12-24, Nils : **Jeanne Tabare n'est plus la mère de François Certain (marié en 1701)**, accord de Nils : sa mère est inconnue, le doute est écrit sur les trois fiches. Aucune fiche supprimée. Lecture de Sanvic 1600-1640 commencée, puis arrêtée : ordinateur de Nils déconnecté ; reprendre à la vue 28. Ensuite Montivilliers pour les Gimay. Trace : `scripts/archives/2026-12-24-certain-tabare-lien-retire.*`.
 - 2026-12-24, Nils : mariage de François Certain et de Marie Lefebvre cherché à Bléville (1639-1652) et à Sanvic (1637-1639, 1643-1649) : pas trouvé. Suite dans `docs/PISTES.md`, « Bléville, 1630-1658 ».
