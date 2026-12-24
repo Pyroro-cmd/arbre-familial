@@ -1,0 +1,1686 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Génération 6, actes et relevés Filae, frères et sœurs",
+ "fiches_creees": {
+  "lc_fr": {
+   "n": "François Le Clech",
+   "b": "v. 1791, Maël-Pestivien",
+   "d": "9 décembre 1859, Plounévez-Quintin",
+   "note": "",
+   "sp": "Françoise Duguellenec (19 février 1814, Peumerit-Quintin)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Yves Le Clech",
+     "id": "fv_leclech1763"
+    },
+    {
+     "n": "Marguerite Le Cam",
+     "id": "fv_lecam0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Le Clech",
+     "id": "fv_leclech1805"
+    },
+    {
+     "n": "Marguerite Le Clech",
+     "id": "lc_ma"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1814-02-19",
+     "k": "document",
+     "s": "Archives des Côtes-d'Armor, état civil de Peumerit-Quintin, mariages 1814, sur Filae",
+     "t": "Mariage de François Le Clech, né à Maël-Pestivien, fils d'Yves Le Clech et de Marguerite Le Cam, avec Françoise Duguellenec, née à Plélauff, le 19 février 1814 à Peumerit-Quintin.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D53CD5C5-9B7F-4491-9C43-9D43EE738223&idActe=E70022B9-870B-4AF7-8F35-E27E1918643C&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1859-12-09",
+     "k": "document",
+     "s": "Archives des Côtes-d'Armor, état civil de Plounévez-Quintin, décès 1859, sur Filae",
+     "t": "Mort à Plounévez-Quintin le 9 décembre 1859, à 68 ans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D5DB6246-164E-4095-BF8F-BF2F8C239FF1&idActe=2ED7C9B8-EE26-4347-9151-3053CE819C13&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "lep_mh": {
+   "n": "Marguerite Honorine Françoise Lepeuve",
+   "b": "v. 1817, Conflans-Sainte-Honorine",
+   "d": "3 avril 1860, Conflans-Sainte-Honorine",
+   "note": "",
+   "sp": "Alexandre Leviel",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Claude Lepeuve",
+     "id": "fv_lepeuve1787"
+    },
+    {
+     "n": "Marie Louise Clotilde Hure",
+     "id": "fv_hure1786"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Antoine Lepeuve",
+     "id": "fv_lepeuve1810"
+    },
+    {
+     "n": "Clotilde Marie Louise Lepeuve",
+     "id": "lep_cl"
+    },
+    {
+     "n": "Joséphine Lepeuve",
+     "id": "lep_jo"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af50",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1860-04-03",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, décès 1860, sur Filae",
+     "t": "Morte à Conflans le 3 avril 1860, à 43 ans, femme d'Alexandre Leviel.",
+     "u": "https://www.filae.com/viewer?filaeDocId=85BD3BD5-C65E-41AA-A2DC-ED66DFAAD815&idActe=452C1377-9BE8-4F6F-80C0-3583A2D32BB4&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "fau_ml": {
+   "n": "Marie Louise Faucheron",
+   "b": "24 mai 1814, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "Née chez son grand-père Cochon, à Conflans ; ses parents vivaient à Paris.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Clair Pierre Faucheron",
+     "id": "faucheron_c"
+    },
+    {
+     "n": "Élisabeth Angélique Cochon",
+     "id": "cochon_ea"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Victoire Pierrette Faucheron",
+     "id": "faucheron_vp"
+    },
+    {
+     "n": "Marie Caroline Faucheron",
+     "id": "faucheron_mc"
+    },
+    {
+     "n": "Angélique Cécile Faucheron",
+     "id": "faucheron_ac"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1814-05-24",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, naissances 1814, sur Filae, lu le 24 décembre 2026",
+     "t": "Naissance de Marie Louise Faucheron à Conflans le 24 mai 1814, à une heure du matin. Son père, Pierre Clair Faucheron, est marchand de fruits à Paris. Sa mère, Élisabeth Angélique Cochon, a accouché chez Martin Pierre Louis Cochon.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5ABCC271-E6C6-47EA-BA0B-B0429ADDD6FC&idActe=F697746C-A041-438B-A3E4-582D8D6F3B79&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  },
+  "bou_ft93": {
+   "n": "François Théodore Bouchard",
+   "b": "1793, Beaune",
+   "d": "22 novembre 1793, Beaune",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Antoine-Philibert-Joseph Bouchard",
+     "id": "apj"
+    },
+    {
+     "n": "Rose Judith Théodorine Dechaux",
+     "id": "dechaux_r"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Bernard Bouchard",
+     "id": "bernard"
+    },
+    {
+     "n": "Joseph-Théodore Bouchard",
+     "id": "ber_sib0"
+    },
+    {
+     "n": "Judith Bouchard",
+     "id": "ber_sib1"
+    },
+    {
+     "n": "Françoise-Éléonore Bouchard",
+     "id": "ber_sib2"
+    },
+    {
+     "n": "Adolphe Bouchard",
+     "id": "ber_sib3"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "bou",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1793-11-22",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1793, sur Filae",
+     "t": "François Théodore Bouchard, leur fils, meurt tout petit à Beaune en novembre 1793 ; acte daté du 22 novembre.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5C596E2A-D1D0-475D-AF40-CFB9363BCF01&idActe=5B3EE487-9782-4BB8-A221-7B5D507D1562&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "ln_pi": {
+   "n": "Pierre Le Néun",
+   "b": "v. 1782, Saint-Nicolas-du-Pélem",
+   "d": "16 janvier 1822, Plounévez-Quintin",
+   "note": "",
+   "sp": "Marie Thérèse Robin",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marc Le Néun",
+     "id": "fv_leneun0"
+    },
+    {
+     "n": "Anne Le Flohic",
+     "id": "fv_leflohic0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Anne Le Néun",
+     "id": "fv_leneun1789"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af58",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1822-01-16",
+     "k": "document",
+     "s": "Archives des Côtes-d'Armor, état civil de Plounévez-Quintin, décès 1822, sur Filae",
+     "t": "Pierre Le Néun, fils de Marc Le Néun et d'Anne Le Flohic, meurt à Plounévez-Quintin le 16 janvier 1822, à 40 ans. Il était né à Bothoa, aujourd'hui dans Saint-Nicolas-du-Pélem.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D0731C32-DAA3-4FBD-9E3F-EADEE207057A&idActe=380822C9-8447-470F-9E89-E470B0428134&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "coc_ldf": {
+   "n": "Louis Denis Firmin Cochon",
+   "b": "22 octobre 1792, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "Marié deux fois : à Conflans en 1815, puis à Paris en 1823.",
+   "sp": "Marie Françoise Dumesnil (23 octobre 1815, Conflans-Sainte-Honorine), puis Denise Lucile Lacroix (19 août 1823, Paris)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Martin Cochon",
+     "id": "cochon_plm"
+    },
+    {
+     "n": "Cécile Geneviève Flot",
+     "id": "flot_cg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Élisabeth Angélique Cochon",
+     "id": "cochon_ea"
+    },
+    {
+     "n": "Marie Opportune Cochon",
+     "id": "cochon_mo"
+    },
+    {
+     "n": "Louis Michel Cochon",
+     "id": "coc_lm"
+    },
+    {
+     "n": "Alexandre Constant Cochon",
+     "id": "coc_ac"
+    },
+    {
+     "n": "Antoine Martin Cochon",
+     "id": "coc_am"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1815-10-23",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1815, sur Filae",
+     "t": "Mariage de Louis Denis Firmin Cochon, né à Conflans le 22 octobre 1792, avec Marie Françoise Dumesnil, née à Conflans le 27 septembre 1791, le 23 octobre 1815 à Conflans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=E1A81B55-58BE-481F-9198-71EC8C4A7D03&idActe=6263E905-D81A-4FDF-B010-F0347098F8CB&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1823-08-19",
+     "k": "document",
+     "s": "Archives de Paris, actes reconstitués, mariage du 19 août 1823, sur Filae",
+     "t": "Second mariage à Paris le 19 août 1823, avec Denise Lucile Lacroix, 17 ans, née le 21 mars 1806.",
+     "u": "https://www.filae.com/viewer?filaeDocId=30E37713-F472-4EEE-914D-AA5A77A00841&idActe=9E216663-001B-4164-AFD2-C71E8CCB4D69&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "jol_mc": {
+   "n": "Marie Catherine Jollivet",
+   "b": "v. 1802, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "",
+   "sp": "Jacques Désiré Guilbert (30 mai 1825, Conflans-Sainte-Honorine)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Jollivet",
+     "id": "fv_jollivet1779"
+    },
+    {
+     "n": "Marie Catherine Félicienne Charlet",
+     "id": "fv_charlet0_1"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Marcellin Jollivet",
+     "id": "jollivet_lm"
+    },
+    {
+     "n": "Pierre Louis Jollivet",
+     "id": "jol_pl"
+    },
+    {
+     "n": "Pierre Prosper Jollivet",
+     "id": "jol_pp"
+    }
+   ],
+   "unc": "L'index de Filae la dit née en 1798, avant le mariage de ses parents ; l'acte de 1825 lui donne 23 ans révolus.",
+   "src": [],
+   "line": "af49",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1825-05-30",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1825, sur Filae, lu le 24 décembre 2026",
+     "t": "Mariage de Marie Catherine Jollivet, 23 ans, avec Jacques Désiré Guilbert, né à Chauny (Aisne), le 30 mai 1825 à Conflans. Elle vit chez sa mère, veuve. Témoins : ses oncles Charlet, le fermier du bac et le tailleur. Le père est nommé Jean Louis par erreur : la date et le lieu de sa mort sont ceux de Pierre Louis.",
+     "u": "https://www.filae.com/viewer?filaeDocId=EB5832C0-FDFF-4DE2-A47D-81AC7414643B&idActe=D10C0FBD-0592-4C09-AEFF-0D7E901083D6&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  },
+  "spriet_am": {
+   "n": "Amélie Spriet",
+   "b": "",
+   "d": "",
+   "note": "Habite Leers-Nord à son mariage.",
+   "sp": "Louis Vandevenne (16 janvier 1798, Néchin)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "fv_spriet1725"
+    },
+    {
+     "n": "Jeanne Bracaval",
+     "id": "fv_bracaval1725"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "spriet_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1798-01-16",
+     "k": "document",
+     "s": "Geniwal, relevé, sur Filae",
+     "t": "Mariage avec Louis Vandevenne, cultivateur, à Néchin le 16 janvier 1798.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C6C7D2E4-1F28-4909-93BE-9532F5E2B5A7&idActe=499BD615-3D59-4C9C-94F1-09E6DCB0EBC4&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  "lep_cl": {
+   "n": "Clotilde Marie Louise Lepeuve",
+   "b": "20 septembre 1811, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Claude Lepeuve",
+     "id": "fv_lepeuve1787"
+    },
+    {
+     "n": "Marie Louise Clotilde Hure",
+     "id": "fv_hure1786"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Antoine Lepeuve",
+     "id": "fv_lepeuve1810"
+    },
+    {
+     "n": "Marguerite Honorine Françoise Lepeuve",
+     "id": "lep_mh"
+    },
+    {
+     "n": "Joséphine Lepeuve",
+     "id": "lep_jo"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af50",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1811-09-20",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, naissances 1811, sur Filae",
+     "t": "Naissance à Conflans le 20 septembre 1811.",
+     "u": "https://www.filae.com/viewer?filaeDocId=ACD2B919-F9CD-4550-9E5C-B8613ECCE804&idActe=5AF28D5D-0F63-432E-808B-3B76D140433B&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "lc_ma": {
+   "n": "Marguerite Le Clech",
+   "b": "23 septembre 1798, Maël-Pestivien",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Yves Le Clech",
+     "id": "fv_leclech1763"
+    },
+    {
+     "n": "Marguerite Le Cam",
+     "id": "fv_lecam0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Le Clech",
+     "id": "fv_leclech1805"
+    },
+    {
+     "n": "François Le Clech",
+     "id": "lc_fr"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1798-09-23",
+     "k": "document",
+     "s": "Archives des Côtes-d'Armor, état civil de Maël-Pestivien, naissances an VII, sur Filae",
+     "t": "Naissance de Marguerite Le Clech à Maël-Pestivien le 23 septembre 1798.",
+     "u": "https://www.filae.com/viewer?filaeDocId=8BB9DAFC-5D71-44B6-9C74-EB29E3642473&idActe=1909CA9A-8508-4399-A77A-A0D75667C3F0&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "lep_jo": {
+   "n": "Joséphine Lepeuve",
+   "b": "6 septembre 1827, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "",
+   "sp": "Louis Leprince (8 novembre 1847, Conflans-Sainte-Honorine)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Claude Lepeuve",
+     "id": "fv_lepeuve1787"
+    },
+    {
+     "n": "Marie Louise Clotilde Hure",
+     "id": "fv_hure1786"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Antoine Lepeuve",
+     "id": "fv_lepeuve1810"
+    },
+    {
+     "n": "Clotilde Marie Louise Lepeuve",
+     "id": "lep_cl"
+    },
+    {
+     "n": "Marguerite Honorine Françoise Lepeuve",
+     "id": "lep_mh"
+    }
+   ],
+   "unc": "Son acte de mariage la dit née le 8 septembre 1827.",
+   "src": [],
+   "line": "af50",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1827-09-06",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, naissances 1827, sur Filae",
+     "t": "Naissance à Conflans le 6 septembre 1827.",
+     "u": "https://www.filae.com/viewer?filaeDocId=F47D0011-4FB9-444E-9BE3-804909B6FE03&idActe=64CF2E7B-8206-4F3D-90BC-2F87956E6F30&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1847-11-08",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1847, sur Filae",
+     "t": "Mariage avec Louis Leprince, né à Conflans le 15 décembre 1824, le 8 novembre 1847 à Conflans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C1B47793-FCFB-4A6F-AB01-711190656C55&idActe=9B724CE2-46F5-4B9C-AA4A-4286EBBB520E&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "jol_pp": {
+   "n": "Pierre Prosper Jollivet",
+   "b": "22 novembre 1817, Andrésy",
+   "d": "",
+   "note": "",
+   "sp": "Aglaé Virginie Larchevêque (5 janvier 1837, Conflans-Sainte-Honorine)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Jollivet",
+     "id": "fv_jollivet1779"
+    },
+    {
+     "n": "Marie Catherine Félicienne Charlet",
+     "id": "fv_charlet0_1"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Marcellin Jollivet",
+     "id": "jollivet_lm"
+    },
+    {
+     "n": "Marie Catherine Jollivet",
+     "id": "jol_mc"
+    },
+    {
+     "n": "Pierre Louis Jollivet",
+     "id": "jol_pl"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af49",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1837-01-05",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1837, sur Filae",
+     "t": "Mariage de Pierre Prosper Jollivet, né à Andrésy le 22 novembre 1817, avec Aglaé Virginie Larchevêque, née au Pecq, le 5 janvier 1837 à Conflans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=3560BEB0-6671-4526-98FF-A39AF09F0B7F&idActe=41F26EAD-44CC-4EE1-8790-EF0B626ADF02&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "bracaval_pj": {
+   "n": "Pierre Joseph Bracaval",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Anne Bracaval",
+     "id": "bracaval_ma"
+    }
+   ],
+   "sib": [],
+   "unc": "Le nom de sa femme est coupé dans le relevé : « Marie Joseph… ».",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1796",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de Jean Baptiste Spriet, meunier, et de Marie Anne Bracaval à Leers-Nord en 1796. Elle est fille de Pierre Joseph Bracaval.",
+     "u": "https://www.filae.com/viewer?filaeDocId=0DA302F4-BC68-4153-BFEC-0F4DBEC34360&idActe=DC3F6DB9-65A6-4F2C-8E8C-44E0CF7DE276&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  "tren_la": {
+   "n": "Louise Adélaïde Trentesaux",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "Martial Charles Clarisse (31 août 1836, Wattrelos)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Joseph Trentesaux",
+     "id": "fv_trentesaux1759"
+    },
+    {
+     "n": "Henriette Joseph Dujardin",
+     "id": "fv_dujardin1766"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Ferdinand Joseph Trentesaux",
+     "id": "fv_trentesaux1805"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af36",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1836-08-31",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Mariage de leur fille Louise Adélaïde Trentesaux avec Martial Charles Clarisse, tisserand, à Wattrelos le 31 août 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=BC6AA7C8-B649-41BD-9C99-58F09686742C&idActe=C5A62700-5BE2-41A2-98BB-81FF15500A26&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  "coc_lm": {
+   "n": "Louis Michel Cochon",
+   "b": "v. 1790",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Martin Cochon",
+     "id": "cochon_plm"
+    },
+    {
+     "n": "Cécile Geneviève Flot",
+     "id": "flot_cg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Élisabeth Angélique Cochon",
+     "id": "cochon_ea"
+    },
+    {
+     "n": "Marie Opportune Cochon",
+     "id": "cochon_mo"
+    },
+    {
+     "n": "Louis Denis Firmin Cochon",
+     "id": "coc_ldf"
+    },
+    {
+     "n": "Alexandre Constant Cochon",
+     "id": "coc_ac"
+    },
+    {
+     "n": "Antoine Martin Cochon",
+     "id": "coc_am"
+    }
+   ],
+   "unc": "Connu seulement comme témoin de la mort de sa mère, en 1832.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Propriétaire",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1832-11-08",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, décès 1832, sur Filae, lu le 24 décembre 2026",
+     "t": "Cécile Geneviève Flot meurt chez elle à Conflans le 8 novembre 1832, à onze heures du matin, à 69 ans. Son mari, Pierre Louis Martin Cochon, est cultivateur. Témoins : son fils Louis Michel Cochon, 42 ans, propriétaire à Gaillon, commune d'Herblay, et son gendre Louis Marcellin Jollivet, aide au pont de Pontoise. Tous signent.",
+     "u": "https://www.filae.com/viewer?filaeDocId=633E98A4-94D9-4952-8FD3-A717ECE7D8EE&idActe=81E838E2-DD32-48D7-A82A-5A3AD5C954BA&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  },
+  "coc_ac": {
+   "n": "Alexandre Constant Cochon",
+   "b": "19 novembre 1796, Conflans-Sainte-Honorine",
+   "d": "28 décembre 1798, Conflans-Sainte-Honorine",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Martin Cochon",
+     "id": "cochon_plm"
+    },
+    {
+     "n": "Cécile Geneviève Flot",
+     "id": "flot_cg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Élisabeth Angélique Cochon",
+     "id": "cochon_ea"
+    },
+    {
+     "n": "Marie Opportune Cochon",
+     "id": "cochon_mo"
+    },
+    {
+     "n": "Louis Michel Cochon",
+     "id": "coc_lm"
+    },
+    {
+     "n": "Louis Denis Firmin Cochon",
+     "id": "coc_ldf"
+    },
+    {
+     "n": "Antoine Martin Cochon",
+     "id": "coc_am"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1796-11-19",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, naissances an V, sur Filae",
+     "t": "Naissance d'Alexandre Constant Cochon à Conflans le 19 novembre 1796. Il meurt à 2 ans, le 28 décembre 1798.",
+     "u": "https://www.filae.com/viewer?filaeDocId=62138508-DA9D-4685-B9CE-8C464CD03E07&idActe=A968FF3A-1BA8-4774-9524-28A33519A9A2&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1798-12-28",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, décès an VII, sur Filae",
+     "t": "Mort à Conflans le 28 décembre 1798, à 2 ans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=2108D08F-A690-4281-B1DA-2A3289E795D0&idActe=2C8BC097-6328-4597-B578-8FD3E9BB3A8E&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "jol_pl": {
+   "n": "Pierre Louis Jollivet",
+   "b": "11 mai 1800, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "Marié deux fois à Conflans, le 10 juin 1823 et le 10 juin 1833.",
+   "sp": "Félicienne Valentine Bourdel (10 juin 1823), puis Marie Madeleine Adélaïde Sarrazin (10 juin 1833)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Jollivet",
+     "id": "fv_jollivet1779"
+    },
+    {
+     "n": "Marie Catherine Félicienne Charlet",
+     "id": "fv_charlet0_1"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louis Marcellin Jollivet",
+     "id": "jollivet_lm"
+    },
+    {
+     "n": "Marie Catherine Jollivet",
+     "id": "jol_mc"
+    },
+    {
+     "n": "Pierre Prosper Jollivet",
+     "id": "jol_pp"
+    }
+   ],
+   "unc": "Un acte de 1833 donne le 12 mai 1800.",
+   "src": [],
+   "line": "af49",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1823-06-10",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1823, sur Filae",
+     "t": "Mariage de Pierre Louis Jollivet fils, né à Conflans le 11 mai 1800, avec Félicienne Valentine Bourdel, le 10 juin 1823 à Conflans.",
+     "u": "https://www.filae.com/viewer?filaeDocId=487E50BE-7336-4536-8746-C9DCA8C7FD4E&idActe=C108E478-E1EA-4FB5-ACB6-C211676D3AF6&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1833-06-10",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, mariages 1833, sur Filae",
+     "t": "Second mariage, dix ans jour pour jour après le premier : le 10 juin 1833 à Conflans, avec Marie Madeleine Adélaïde Sarrazin, née à Sagy le 23 avril 1802.",
+     "u": "https://www.filae.com/viewer?filaeDocId=EE39CE03-6053-4CC6-82ED-1420E021F2B0&idActe=FA6302B2-808E-4623-A52B-94F11B3A49A7&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "coc_am": {
+   "n": "Antoine Martin Cochon",
+   "b": "16 avril 1807, Conflans-Sainte-Honorine",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Louis Martin Cochon",
+     "id": "cochon_plm"
+    },
+    {
+     "n": "Cécile Geneviève Flot",
+     "id": "flot_cg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Élisabeth Angélique Cochon",
+     "id": "cochon_ea"
+    },
+    {
+     "n": "Marie Opportune Cochon",
+     "id": "cochon_mo"
+    },
+    {
+     "n": "Louis Michel Cochon",
+     "id": "coc_lm"
+    },
+    {
+     "n": "Louis Denis Firmin Cochon",
+     "id": "coc_ldf"
+    },
+    {
+     "n": "Alexandre Constant Cochon",
+     "id": "coc_ac"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1807-04-16",
+     "k": "document",
+     "s": "Archives des Yvelines, état civil de Conflans-Sainte-Honorine, naissances 1807, sur Filae",
+     "t": "Naissance d'Antoine Martin Cochon à Conflans le 16 avril 1807.",
+     "u": "https://www.filae.com/viewer?filaeDocId=4F09EA08-023D-43DE-A3EE-D02C5E28AD78&idActe=E30CE1CF-C753-482D-A000-680718059248&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "catry_jp95": {
+   "n": "Jean Philippe Catry",
+   "b": "26 juillet 1795, Bousbecque",
+   "d": "",
+   "note": "Encore vivant en novembre 1841, à 46 ans.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Philippe Catry",
+     "id": "fv_catry1755"
+    },
+    {
+     "n": "Julie Françoise Henriette Bonte",
+     "id": "fv_bonte1765"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Sophie Catry",
+     "id": "catry_s"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "af32",
+   "gen": 5,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Cultivateur",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1795-07-26",
+     "k": "document",
+     "s": "CHGW, relevé, sur Filae",
+     "t": "Naissance de Jean Philippe Catry fils à Bousbecque le 26 juillet 1795.",
+     "u": "https://www.filae.com/viewer?filaeDocId=6014D9B6-3A29-423A-991C-0B03DB1BC3CC&idActe=14768BAD-7A22-44B2-8728-6F50CD41EEC8&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_spriet1725": {
+   "ch": [
+    {
+     "id": "spriet_jb",
+     "n": "Jean Baptiste Spriet"
+    }
+   ]
+  },
+  "fv_leneun1789": {
+   "sib": []
+  },
+  "lecomte_c": {
+   "b": "1809, Bousbecque",
+   "par": [
+    {
+     "id": "lecomte_ad",
+     "n": "Adolphe Lecomte"
+    },
+    {
+     "id": "lepoutre_cat",
+     "n": "Catherine Lepoutre"
+    }
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 48 ans, né à Tourcoing le 24 juin 1820, et de Marie Élise Charlotte Joseph Lecomte, 24 ans, née à Bousbecque le 4 juin 1844, le 19 octobre 1868 à midi à Bousbecque. Les parents du marié sont morts à Tourcoing : Louis Joseph Leman le 16 février 1861, Angélique Joseph Fouant le 6 mars 1853. Ses grands-parents aussi : Pierre Antoine Ferdinand Joseph Leman le 7 avril 1800, Marie Bonne Destombes le 26 juin 1839, Jean-Baptiste Joseph Fouant le 18 janvier 1831, Rosalie Joseph Voreux le 30 mars 1844. Le père de la mariée, Charles Adolphe Auguste Lecomte, est mort à Bousbecque le 12 octobre 1848 ; sa mère, Sophie Joseph Catry, 63 ans, rentière, est présente. Témoins : Louis Leman, 44 ans, et Henri Leman, 42 ans, frères du marié ; Charles Lecomte, 35 ans, cultivateur à Comines, et Adolphe Lecomte, 33 ans, marchand brasseur, frères de la mariée.",
+     "s": "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6",
+     "conf": 95,
+     "d": "1868-10-19"
+    }
+   ]
+  },
+  "fv_leclech1805": {
+   "sib": []
+  },
+  "bernard": {
+   "sib": [
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ]
+  },
+  "fv_marhem1775": {
+   "arc": null
+  },
+  "dechaux_r": {
+   "ch": [
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ],
+   "arc": null
+  },
+  "fv_charlet0_2": {
+   "job": "Cultivateur (1805)",
+   "arc": null
+  },
+  "flot_cg": {
+   "ch": [
+    {
+     "id": "cochon_ea",
+     "n": "Élisabeth Angélique Cochon"
+    },
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "arc": null
+  },
+  "moyne_l": {
+   "arc": null
+  },
+  "fv_beghin1782": {
+   "arc": null
+  },
+  "ferrand_jc": {
+   "arc": null
+  },
+  "lepoutre_cat": {
+   "sp": "Adolphe Lecomte",
+   "spl": [
+    {
+     "id": "lecomte_ad",
+     "n": "Adolphe Lecomte"
+    }
+   ],
+   "arc": null
+  },
+  "fv_jollivet1779": {
+   "ch": [
+    {
+     "id": "jollivet_lm",
+     "n": "Louis Marcellin Jollivet"
+    }
+   ],
+   "job": "Charretier de bateau (1805)",
+   "arc": null
+  },
+  "jollivet_lm": {
+   "sib": [],
+   "arc": [
+    {
+     "d": "1862-06-30",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1862, acte n° 15 (4E 690, vue 150)",
+     "t": "Acte de décès du 30 juin 1862 : « Marcellin Louis Jollivet », propriétaire, 57 ans et 3 mois, né à Conflans, mort la veille à 14 h en son domicile, quartier du Cahart ; fils de Pierre Louis Jollivet et de Marie Catherine Charlet, décédés ; laisse pour veuve Marie Opportune Cochon, 60 ans, rentière. Témoins : ses fils Désiré Marcellin, 30 ans, marchand fruitier à Paris, et Louis Félix Amand, 27 ans, limonadier à Conflans (relu le 20 décembre 2026).",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg",
+     "conf": 95
+    }
+   ]
+  },
+  "apj": {
+   "ch": [
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1785",
+     "k": "fait",
+     "s": "Wikipédia (anglais)",
+     "t": "Sous sa direction, la maison prend le nom de Bouchard Père et Fils (1785 selon Wikipédia ; 1811 selon d'autres sources).",
+     "u": "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+    },
+    {
+     "d": "1791",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1791, lors de la vente des biens nationaux, il acquiert la « Vigne de l'Enfant Jésus » (3,91 ha au cœur de Beaune Grèves), ancienne propriété des Carmélites, ainsi que des parcelles du Clos Saint-Landry et des Teurons.",
+     "u": "https://medias.bouchard-pereetfils.com/files/default/user-1/bpf-t2sheets-en-beaune-les-greves-vej-67507fa0f39b9405533061.pdf"
+    }
+   ]
+  },
+  "fv_six1787": {
+   "arc": null
+  },
+  "fv_courouble1737": {
+   "ch": [
+    {
+     "id": "lecomte_ad",
+     "n": "Adolphe Lecomte"
+    }
+   ]
+  },
+  "morelot_s": {
+   "arc": null
+  },
+  "cochon_mo": {
+   "sib": [
+    {
+     "id": "cochon_ea",
+     "n": "Élisabeth Angélique Cochon"
+    }
+   ]
+  },
+  "faucheron_vp": {
+   "sib": [
+    {
+     "id": "faucheron_mc",
+     "n": "Marie Caroline Faucheron"
+    },
+    {
+     "id": "faucheron_ac",
+     "n": "Angélique Cécile Faucheron"
+    }
+   ]
+  },
+  "emgd_sib0": {
+   "d": "1838",
+   "arc": [
+    {
+     "d": "1830",
+     "k": "fait",
+     "s": "Proantic",
+     "t": "Portraitiste, elle travaille avec son père Pierre-Édouard Dagoty à Bordeaux dans les années 1830 ; un dessin signé « Julia Dagoty » et daté de 1830 est passé dans le commerce d'art.",
+     "u": "https://www.proantic.com/en/649570-portrait-of-a-man-drawing-signed-julia-dagoty-dated-1830.html"
+    }
+   ]
+  },
+  "bracaval_ma": {
+   "par": [],
+   "arc": null
+  },
+  "cochon_ea": {
+   "ch": [
+    {
+     "id": "faucheron_vp",
+     "n": "Victoire Pierrette Faucheron"
+    },
+    {
+     "id": "faucheron_mc",
+     "n": "Marie Caroline Faucheron"
+    },
+    {
+     "id": "faucheron_ac",
+     "n": "Angélique Cécile Faucheron"
+    }
+   ],
+   "sib": [
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "arc": null
+  },
+  "fv_leclech1763": {
+   "ch": [
+    {
+     "id": "fv_leclech1805",
+     "n": "Marie Le Clech"
+    }
+   ],
+   "arc": null
+  },
+  "fv_lepeuve1787": {
+   "d": "1849, Conflans-Sainte-Honorine",
+   "ch": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    }
+   ],
+   "arc": null
+  },
+  "emgd_sib2": {
+   "b": "1816",
+   "arc": null
+  },
+  "fv_dujardin1766": {
+   "ch": [
+    {
+     "id": "fv_trentesaux1805",
+     "n": "Ferdinand Joseph Trentesaux"
+    }
+   ],
+   "arc": null
+  },
+  "fv_delreux1776": {
+   "arc": null
+  },
+  "fv_bracaval1725": {
+   "ch": [
+    {
+     "id": "spriet_jb",
+     "n": "Jean Baptiste Spriet"
+    }
+   ]
+  },
+  "catry_s": {
+   "b": "1803, Bousbecque",
+   "d": "1884, Bousbecque",
+   "sib": [],
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 48 ans, né à Tourcoing le 24 juin 1820, et de Marie Élise Charlotte Joseph Lecomte, 24 ans, née à Bousbecque le 4 juin 1844, le 19 octobre 1868 à midi à Bousbecque. Les parents du marié sont morts à Tourcoing : Louis Joseph Leman le 16 février 1861, Angélique Joseph Fouant le 6 mars 1853. Ses grands-parents aussi : Pierre Antoine Ferdinand Joseph Leman le 7 avril 1800, Marie Bonne Destombes le 26 juin 1839, Jean-Baptiste Joseph Fouant le 18 janvier 1831, Rosalie Joseph Voreux le 30 mars 1844. Le père de la mariée, Charles Adolphe Auguste Lecomte, est mort à Bousbecque le 12 octobre 1848 ; sa mère, Sophie Joseph Catry, 63 ans, rentière, est présente. Témoins : Louis Leman, 44 ans, et Henri Leman, 42 ans, frères du marié ; Charles Lecomte, 35 ans, cultivateur à Comines, et Adolphe Lecomte, 33 ans, marchand brasseur, frères de la mariée.",
+     "s": "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241) ; lu le 23 décembre 2026",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6",
+     "conf": 95,
+     "d": "1868-10-19"
+    }
+   ]
+  },
+  "emgd_sib3": {
+   "b": "1819",
+   "d": "1833",
+   "arc": null
+  },
+  "fv_lepeuve1810": {
+   "sib": []
+  },
+  "spriet_jb": {
+   "sib": [],
+   "arc": null
+  },
+  "ber_sib2": {
+   "d": "1863",
+   "sp": "",
+   "sib": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ],
+   "arc": null
+  },
+  "fv_lecam0": {
+   "ch": [
+    {
+     "id": "fv_leclech1805",
+     "n": "Marie Le Clech"
+    }
+   ],
+   "arc": null
+  },
+  "fv_trentesaux1805": {
+   "sib": []
+  },
+  "faucheron_ac": {
+   "sib": [
+    {
+     "id": "faucheron_vp",
+     "n": "Victoire Pierrette Faucheron"
+    },
+    {
+     "id": "faucheron_mc",
+     "n": "Marie Caroline Faucheron"
+    }
+   ]
+  },
+  "fv_lecomte1739": {
+   "ch": [
+    {
+     "id": "lecomte_ad",
+     "n": "Adolphe Lecomte"
+    }
+   ]
+  },
+  "ber_sib0": {
+   "sib": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ]
+  },
+  "fv_leneun0": {
+   "ch": [
+    {
+     "id": "fv_leneun1789",
+     "n": "Anne Le Néun"
+    }
+   ],
+   "arc": null
+  },
+  "ber_sib1": {
+   "sib": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    },
+    {
+     "id": "ber_sib3",
+     "n": "Adolphe Bouchard"
+    }
+   ]
+  },
+  "cochon_plm": {
+   "ch": [
+    {
+     "id": "cochon_ea",
+     "n": "Élisabeth Angélique Cochon"
+    },
+    {
+     "id": "cochon_mo",
+     "n": "Marie Opportune Cochon"
+    }
+   ],
+   "job": "",
+   "arc": null
+  },
+  "fv_trentesaux1759": {
+   "ch": [
+    {
+     "id": "fv_trentesaux1805",
+     "n": "Ferdinand Joseph Trentesaux"
+    }
+   ],
+   "arc": null
+  },
+  "ber_sib3": {
+   "b": "1795",
+   "sib": [
+    {
+     "id": "bernard",
+     "n": "Bernard Bouchard"
+    },
+    {
+     "id": "ber_sib0",
+     "n": "Joseph-Théodore Bouchard"
+    },
+    {
+     "id": "ber_sib1",
+     "n": "Judith Bouchard"
+    },
+    {
+     "id": "ber_sib2",
+     "n": "Françoise-Éléonore Bouchard"
+    }
+   ],
+   "arc": null
+  },
+  "lecomte_ad": {
+   "n": "Adolphe Lecomte",
+   "d": "1847, Bousbecque",
+   "sp": "Catherine Lepoutre",
+   "unc": "",
+   "arc": null
+  },
+  "faucheron_mc": {
+   "b": "v. 1819",
+   "sp": "Florentin Charlet",
+   "sib": [
+    {
+     "id": "faucheron_vp",
+     "n": "Victoire Pierrette Faucheron"
+    },
+    {
+     "id": "faucheron_ac",
+     "n": "Angélique Cécile Faucheron"
+    }
+   ],
+   "unc": "",
+   "arc": [
+    {
+     "d": "1867-08-08",
+     "k": "document",
+     "s": "Archives de Paris, mariages du 17e arrondissement, 8 août 1867, acte n° 532 (copie Filae) ; cote V4E 2049, vue 13",
+     "t": "Son fils Florentin Charlet, rentier, 27 ans (né vers 1840), demeurant à Beauvais, est témoin au mariage de sa cousine germaine Angélique Dodet avec Joseph Désiré Certain (Paris 17e, 8 août 1867), comme « cousin de l'épouse ».",
+     "u": "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13/full/full/0/default.jpg",
+     "conf": 90
+    }
+   ]
+  },
+  "fv_catry1755": {
+   "d": "1836, Bousbecque",
+   "ch": [
+    {
+     "id": "catry_s",
+     "n": "Sophie Catry"
+    }
+   ],
+   "arc": null
+  },
+  "fv_leflohic0": {
+   "ch": [
+    {
+     "id": "fv_leneun1789",
+     "n": "Anne Le Néun"
+    }
+   ],
+   "arc": null
+  },
+  "fv_destombes1790": {
+   "arc": null
+  },
+  "faucheron_c": {
+   "ch": [
+    {
+     "id": "faucheron_vp",
+     "n": "Victoire Pierrette Faucheron"
+    },
+    {
+     "id": "faucheron_mc",
+     "n": "Marie Caroline Faucheron"
+    },
+    {
+     "id": "faucheron_ac",
+     "n": "Angélique Cécile Faucheron"
+    }
+   ],
+   "job": "",
+   "arc": null
+  },
+  "emgd_sib1": {
+   "d": "",
+   "sp": "Augustin Clavel",
+   "arc": null
+  },
+  "fv_charlet0_1": {
+   "ch": [
+    {
+     "id": "jollivet_lm",
+     "n": "Louis Marcellin Jollivet"
+    }
+   ],
+   "arc": [
+    {
+     "d": "1854-10-31",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1854, acte n° 44 (4E 689, vue 56)",
+     "t": "Acte de décès du 31 octobre 1854 : rentière, 77 ans, née à Conflans, morte le jour même à 13 h en son domicile, quartier de la Fin d'Oise ; « veuve en premières noces de Pierre Louis Jollivet et en secondes de Baptiste Charles Laurent ». Témoins : son fils Louis Marcelin Jollivet, 49 ans, marchand de vin, et Pierre Louis Charlet (relu le 20 décembre 2026).",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1824",
+     "k": "fait",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1854, acte n° 44",
+     "t": "Second mariage, inconnu de l'arbre : après la mort de Pierre Louis Jollivet (1824), elle a épousé Baptiste Charles Laurent, rentier, né vers 1793 à Nogent-les-Vierges (Oise), de 16 ans son cadet, mort à Conflans le 20 novembre 1851. Encore « veuve Pierre Louis Jollivet » en février 1832 : mariage entre 1832 et 1851, ni à Conflans ni à Andrésy (tables décennales lues). Acte de mariage à chercher.",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg",
+     "conf": 90
+    },
+    {
+     "d": "1851-11-20",
+     "k": "document",
+     "s": "Archives des Yvelines, Conflans-Sainte-Honorine, décès 1851, acte n° 36 (4E 688, vue 183)",
+     "t": "Acte de décès de son second mari, du 20 novembre 1851 : Baptiste Charles Laurent, rentier, 58 ans, né à Nogent-les-Vierges (arrondissement de Clermont, Oise), mort le jour même à 6 h en son domicile de Conflans, quartier de la Fin d'Oise, « laissant pour veuve Marie Catherine Félicienne Charlet ». Témoins : Pierre Louis Charlet, cultivateur, 49 ans, et Louis Marcelin Jollivet, marchand de vin, 46 ans (son fils à elle), tous deux « amis du défunt ». La table décennale indique le 10 novembre, l'acte dit bien le 20.",
+     "u": "https://archives.yvelines.fr/_recherche-images/show/946511/image/1449191/182/full/full/0/default.jpg",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_beulque1784": {
+   "arc": null
+  },
+  "fv_hure1786": {
+   "d": "1865, Conflans-Sainte-Honorine",
+   "ch": [
+    {
+     "id": "fv_lepeuve1810",
+     "n": "Louis Antoine Lepeuve"
+    }
+   ],
+   "arc": null
+  },
+  "fv_bonte1765": {
+   "ch": [
+    {
+     "id": "catry_s",
+     "n": "Sophie Catry"
+    }
+   ],
+   "arc": null
+  }
+ }
+}
