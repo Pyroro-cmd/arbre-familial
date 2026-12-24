@@ -1,0 +1,1628 @@
+{
+ "date": "2026-12-24",
+ "auteur": "Nils",
+ "tache": "Delreux et Decraene de Leers, mariages de Tourcoing (tables et actes)",
+ "fiches_creees": {
+  "to_pollet": {
+   "n": "Pierre Pollet",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Jeanne Dewasier",
+     "id": "to_dewasier"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Agnès Pollet",
+     "id": "fv_pollet1716"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1738-09-23",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 26",
+     "t": "Mariage de Josse Joseph Desmettre, laboureur, 27 ans, et de Marie Agnès Pollet, 22 ans, à Tourcoing, le 23 septembre 1738, avec une dispense du troisième degré de parenté : ils sont cousins. Il est fils de Gaspard et de Marie Christine Lenfant ; elle est fille de Pierre Pollet et de Marie Jeanne Dewasier.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/56c1516f-f938-449e-80f5-b63f328747c8",
+     "conf": 95
+    }
+   ]
+  },
+  "to_tonnel": {
+   "n": "Jean Baptiste Tonnel",
+   "b": "",
+   "d": "",
+   "note": "Mort avant janvier 1752 : il est dit « feu » au mariage de sa fille.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Josèphe Deldalle",
+     "id": "to_deldalle"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Elisabeth Tonnel",
+     "id": "fv_tonnel0"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1752-01-08",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 307",
+     "t": "Mariage de Louis François Béghin, peigneur, 28 ans, et de Marie Elisabeth Tonnel, fileuse, 25 ans, à Tourcoing, le 8 janvier 1752. Il est fils de feu René et de feue Marie Françoise Ameloot ; elle est fille de feu Jean Baptiste Tonnel et de feue Marie Josèphe Deldalle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/c18ba088-78d5-43ae-b97f-3e145ebbc965",
+     "conf": 95
+    }
+   ]
+  },
+  "to_deldalle": {
+   "n": "Marie Josèphe Deldalle",
+   "b": "",
+   "d": "",
+   "note": "Morte avant janvier 1752 : elle est dite « feue » au mariage de sa fille.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean Baptiste Tonnel",
+     "id": "to_tonnel"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Elisabeth Tonnel",
+     "id": "fv_tonnel0"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1752-01-08",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 307",
+     "t": "Mariage de Louis François Béghin, peigneur, 28 ans, et de Marie Elisabeth Tonnel, fileuse, 25 ans, à Tourcoing, le 8 janvier 1752. Il est fils de feu René et de feue Marie Françoise Ameloot ; elle est fille de feu Jean Baptiste Tonnel et de feue Marie Josèphe Deldalle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/c18ba088-78d5-43ae-b97f-3e145ebbc965",
+     "conf": 95
+    }
+   ]
+  },
+  "to_dewasier": {
+   "n": "Marie Jeanne Dewasier",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Pierre Pollet",
+     "id": "to_pollet"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Agnès Pollet",
+     "id": "fv_pollet1716"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1738-09-23",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 26",
+     "t": "Mariage de Josse Joseph Desmettre, laboureur, 27 ans, et de Marie Agnès Pollet, 22 ans, à Tourcoing, le 23 septembre 1738, avec une dispense du troisième degré de parenté : ils sont cousins. Il est fils de Gaspard et de Marie Christine Lenfant ; elle est fille de Pierre Pollet et de Marie Jeanne Dewasier.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/56c1516f-f938-449e-80f5-b63f328747c8",
+     "conf": 95
+    }
+   ]
+  },
+  "to_deltete": {
+   "n": "Jacques Antoine Deltete",
+   "b": "",
+   "d": "",
+   "note": "Mort avant mai 1781 : il est dit « feu » au mariage de sa fille.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Jeanne Vienne",
+     "id": "to_vienne"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Catherine Deltete",
+     "id": "fv_deltete1747"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1781-05-01",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 945",
+     "t": "Mariage de Toussaint Destombes, peigneur, 28 ans, veuf d'Ursule Joseph Tiberghien, et de Catherine Joseph Deltete, 34 ans, veuve de Jacques Dandenarde, à Tourcoing, le 1er mai 1781. Il est fils de feu Jacques François et de feue Marie Anne Dervaux ; elle est native de Roncq, fille de feu Jacques Antoine Deltete et de feue Marie Jeanne Vienne.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/1b5df60d-78ba-411e-a9dc-56663778047f",
+     "conf": 95
+    }
+   ]
+  },
+  "le_c3": {
+   "n": "Marie Anne Josèphe Decraene",
+   "b": "8 juin 1755, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Decraene",
+     "id": "fv_decraene1715"
+    },
+    {
+     "n": "Angélique Glorieux",
+     "id": "fv_glorieux0_4"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    },
+    {
+     "n": "Pierre Joseph Decraene",
+     "id": "le_c1"
+    },
+    {
+     "n": "Marie Rose Decraene",
+     "id": "le_c2"
+    },
+    {
+     "n": "Ferdinand François Decraene",
+     "id": "le_c4"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1755-06-08",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 30",
+     "t": "Baptême de Marie Anne Josèphe Decraene à Leers, le 8 juin 1755 ; elle est née le jour même. Fille de Pierre Decraene et d'Angélique Glorieux.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/73b0bc1e-0f83-47f3-ba33-41358a129594",
+     "conf": 95
+    }
+   ]
+  },
+  "le_d2": {
+   "n": "Lambert Joseph Delreux",
+   "b": "17 septembre 1733 (baptême), Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Delreux",
+     "id": "fv_delreux1710"
+    },
+    {
+     "n": "Jossine Buisse",
+     "id": "fv_buisse1710"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Delreux",
+     "id": "le_d1"
+    },
+    {
+     "n": "Jean Baptiste Delreux",
+     "id": "le_d3"
+    },
+    {
+     "n": "Jeanne Françoise Delreux",
+     "id": "le_d4"
+    },
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1733-09-17",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1700-1739, vue 102",
+     "t": "Baptême de Lambert Joseph Delreux à Leers, le 17 septembre 1733. Fils de Pierre Delreux et de Jossine Buisse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/5cd86622-4d8a-4cfd-8e67-8aa3b806a514",
+     "conf": 95
+    },
+    {
+     "d": "1766-01-14",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 210",
+     "t": "Second mariage de Lambert Joseph Delreux à Leers, le 14 janvier 1766, avec Euphrosine Joseph Wilmo, 25 ans, native de Wattrelos. Il a 32 ans, il est cabaretier et veuf d'Anne Catherine Joseph Renard. Il signe l'acte.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/9ca81414-b3cd-4a48-bc81-63e4e7ee1d84",
+     "conf": 95
+    }
+   ]
+  },
+  "le_d3": {
+   "n": "Jean Baptiste Delreux",
+   "b": "10 février 1736 (baptême), Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Delreux",
+     "id": "fv_delreux1710"
+    },
+    {
+     "n": "Jossine Buisse",
+     "id": "fv_buisse1710"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Delreux",
+     "id": "le_d1"
+    },
+    {
+     "n": "Lambert Joseph Delreux",
+     "id": "le_d2"
+    },
+    {
+     "n": "Jeanne Françoise Delreux",
+     "id": "le_d4"
+    },
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1736-02-10",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1700-1739, vue 113",
+     "t": "Baptême de Jean Baptiste Delreux à Leers, le 10 février 1736. Fils de Pierre Delreux et de Jossine Buisse. Le parrain est Antoine Joseph Bourgeois.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/8a1a981b-5c72-498b-9403-c01dcefa03ae",
+     "conf": 95
+    }
+   ]
+  },
+  "le_c2": {
+   "n": "Marie Rose Decraene",
+   "b": "7 décembre 1752, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Decraene",
+     "id": "fv_decraene1715"
+    },
+    {
+     "n": "Angélique Glorieux",
+     "id": "fv_glorieux0_4"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    },
+    {
+     "n": "Pierre Joseph Decraene",
+     "id": "le_c1"
+    },
+    {
+     "n": "Marie Anne Josèphe Decraene",
+     "id": "le_c3"
+    },
+    {
+     "n": "Ferdinand François Decraene",
+     "id": "le_c4"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1752-12-07",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 15",
+     "t": "Baptême de Marie Rose Decraene à Leers, le 7 décembre 1752 ; elle est née le jour même. Fille de Pierre Decraene et d'Angélique Glorieux. La marraine est Marie Rose Feraille.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/eded672a-7a0b-484f-ab03-2a1d1a78a3eb",
+     "conf": 95
+    },
+    {
+     "d": "1780-07-14",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 384",
+     "t": "Baptême d'Amélie Delreux à Leers, le 14 juillet 1780 ; elle est née la veille. Fille de Charles Delreux et d'Angélique Decraene. La marraine est Marie Rose Joseph Decraene.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/a1b772aa-7421-4e6b-9022-9ef9f63120a5",
+     "conf": 95
+    }
+   ]
+  },
+  "le_c4": {
+   "n": "Ferdinand François Decraene",
+   "b": "10 avril 1758, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Decraene",
+     "id": "fv_decraene1715"
+    },
+    {
+     "n": "Angélique Glorieux",
+     "id": "fv_glorieux0_4"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    },
+    {
+     "n": "Pierre Joseph Decraene",
+     "id": "le_c1"
+    },
+    {
+     "n": "Marie Rose Decraene",
+     "id": "le_c2"
+    },
+    {
+     "n": "Marie Anne Josèphe Decraene",
+     "id": "le_c3"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1758-04-11",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 48",
+     "t": "Baptême de Ferdinand François Decraene à Leers, le 11 avril 1758 ; il est né la veille. Fils de Pierre Decraene et d'Angélique Glorieux.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/8cf0648c-9839-45df-94c0-b76197d917b0",
+     "conf": 95
+    }
+   ]
+  },
+  "le_e3": {
+   "n": "Amélie Delreux",
+   "b": "13 juillet 1780, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    },
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Angélique Josèphe Delreux",
+     "id": "le_e1"
+    },
+    {
+     "n": "Julien Joseph Delreux",
+     "id": "fv_delreux1776"
+    },
+    {
+     "n": "Virginie Josèphe Delreux",
+     "id": "le_e2"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1780-07-14",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 384",
+     "t": "Baptême d'Amélie Delreux à Leers, le 14 juillet 1780 ; elle est née la veille. Fille de Charles Delreux et d'Angélique Decraene. La marraine est Marie Rose Joseph Decraene.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/a1b772aa-7421-4e6b-9022-9ef9f63120a5",
+     "conf": 95
+    }
+   ]
+  },
+  "le_e1": {
+   "n": "Marie Angélique Josèphe Delreux",
+   "b": "11 novembre 1772, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    },
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Julien Joseph Delreux",
+     "id": "fv_delreux1776"
+    },
+    {
+     "n": "Virginie Josèphe Delreux",
+     "id": "le_e2"
+    },
+    {
+     "n": "Amélie Delreux",
+     "id": "le_e3"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1772-11-11",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 260",
+     "t": "Baptême de Marie Angélique Josèphe Delreux à Leers, le 11 novembre 1772 ; elle est née le jour même, vers 9 heures du matin. Fille de Charles Louis Delreux et d'Angélique Decraene.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/b30400b5-fb0c-4381-a811-454929d2adb2",
+     "conf": 95
+    }
+   ]
+  },
+  "le_e2": {
+   "n": "Virginie Josèphe Delreux",
+   "b": "13 mars 1778, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    },
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Angélique Josèphe Delreux",
+     "id": "le_e1"
+    },
+    {
+     "n": "Julien Joseph Delreux",
+     "id": "fv_delreux1776"
+    },
+    {
+     "n": "Amélie Delreux",
+     "id": "le_e3"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1778-03-13",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1751-1802, vue 346",
+     "t": "Baptême de Virginie Josèphe Delreux à Leers, le 13 mars 1778 ; elle est née le jour même. Fille de Charles Delreux et d'Angélique Decraene, tous deux natifs de Leers.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/nzqgkp5w2864/1214288a-6112-4b83-adb4-f24c6c1d1553",
+     "conf": 95
+    }
+   ]
+  },
+  "le_c1": {
+   "n": "Pierre Joseph Decraene",
+   "b": "9 août 1750, Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Decraene",
+     "id": "fv_decraene1715"
+    },
+    {
+     "n": "Angélique Glorieux",
+     "id": "fv_glorieux0_4"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Joseph Decraene",
+     "id": "fv_decraene1747"
+    },
+    {
+     "n": "Marie Rose Decraene",
+     "id": "le_c2"
+    },
+    {
+     "n": "Marie Anne Josèphe Decraene",
+     "id": "le_c3"
+    },
+    {
+     "n": "Ferdinand François Decraene",
+     "id": "le_c4"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1750-08-10",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1740-1751, vue 54",
+     "t": "Baptême de Pierre Joseph Decraene à Leers, le 10 août 1750 ; il est né la veille. Fils de Pierre Decraene et d'Angélique Glorieux.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/pfxmgzbc56v3/d97c4895-4fda-41bc-8a01-115b4de0cb28",
+     "conf": 95
+    }
+   ]
+  },
+  "le_d4": {
+   "n": "Jeanne Françoise Delreux",
+   "b": "9 septembre 1738 (baptême), Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Delreux",
+     "id": "fv_delreux1710"
+    },
+    {
+     "n": "Jossine Buisse",
+     "id": "fv_buisse1710"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Angélique Delreux",
+     "id": "le_d1"
+    },
+    {
+     "n": "Lambert Joseph Delreux",
+     "id": "le_d2"
+    },
+    {
+     "n": "Jean Baptiste Delreux",
+     "id": "le_d3"
+    },
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1738-09-09",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1700-1739, vue 125",
+     "t": "Baptême de Jeanne Françoise Delreux à Leers, le 9 septembre 1738. Fille de Pierre Delreux et de Jossine Buisse. Parrain : Jean Cuvelle ; marraine : Anne Marie Delreux.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/7ff6b537-12dd-4558-9725-31bb1b7988b7",
+     "conf": 95
+    }
+   ]
+  },
+  "le_d1": {
+   "n": "Angélique Delreux",
+   "b": "18 septembre 1731 (baptême), Leers",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Delreux",
+     "id": "fv_delreux1710"
+    },
+    {
+     "n": "Jossine Buisse",
+     "id": "fv_buisse1710"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Lambert Joseph Delreux",
+     "id": "le_d2"
+    },
+    {
+     "n": "Jean Baptiste Delreux",
+     "id": "le_d3"
+    },
+    {
+     "n": "Jeanne Françoise Delreux",
+     "id": "le_d4"
+    },
+    {
+     "n": "Charles Louis Delreux",
+     "id": "fv_delreux1742"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1731-09-18",
+     "k": "document",
+     "s": "Archives du Nord, Leers, baptêmes, mariages et sépultures 1700-1739, vue 94",
+     "t": "Baptême d'Angélique Delreux à Leers, le 18 septembre 1731. Fille de Pierre Delreux et de Jossine Buisse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/109941e4-af7f-4e6c-af7e-5e61a99ec32a",
+     "conf": 95
+    }
+   ]
+  },
+  "to_vienne": {
+   "n": "Marie Jeanne Vienne",
+   "b": "",
+   "d": "",
+   "note": "Morte avant mai 1781 : elle est dite « feue » au mariage de sa fille.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Antoine Deltete",
+     "id": "to_deltete"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Catherine Deltete",
+     "id": "fv_deltete1747"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1781-05-01",
+     "k": "document",
+     "s": "Archives du Nord, Tourcoing, mariages 1737-1792, vue 945",
+     "t": "Mariage de Toussaint Destombes, peigneur, 28 ans, veuf d'Ursule Joseph Tiberghien, et de Catherine Joseph Deltete, 34 ans, veuve de Jacques Dandenarde, à Tourcoing, le 1er mai 1781. Il est fils de feu Jacques François et de feue Marie Anne Dervaux ; elle est native de Roncq, fille de feu Jacques Antoine Deltete et de feue Marie Jeanne Vienne.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/1b5df60d-78ba-411e-a9dc-56663778047f",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_pollet0_2": {
+   "arc": null
+  },
+  "fv_honore1670": {
+   "arc": null
+  },
+  "fv_lerouge1634": {
+   "arc": null
+  },
+  "fv_bonenfant1739": {
+   "arc": null
+  },
+  "fv_leman1684": {
+   "arc": null
+  },
+  "fv_ledru0": {
+   "arc": null
+  },
+  "fv_lemerre0": {
+   "arc": null
+  },
+  "fv_desmettre1651": {
+   "arc": null
+  },
+  "fv_esquinet1653": {
+   "arc": null
+  },
+  "fv_fouant0": {
+   "arc": null
+  },
+  "fv_masurel1701": {
+   "arc": null
+  },
+  "fv_pollet1716": {
+   "par": [],
+   "arc": null
+  },
+  "fv_lenfant0": {
+   "arc": null
+  },
+  "fv_piat1675": {
+   "arc": null
+  },
+  "fv_dervaux1650": {
+   "arc": null
+  },
+  "fv_marhem1740": {
+   "arc": null
+  },
+  "fv_honore1727": {
+   "arc": null
+  },
+  "fv_bourgeois1699": {
+   "arc": null
+  },
+  "fv_catoire1697": {
+   "arc": null
+  },
+  "fv_tonnel0": {
+   "b": "",
+   "par": [],
+   "job": "",
+   "arc": null
+  },
+  "fv_catoire1715": {
+   "arc": null
+  },
+  "fv_dervaux1724": {
+   "arc": null
+  },
+  "fv_despatures1689": {
+   "arc": null
+  },
+  "fv_honore1698": {
+   "arc": null
+  },
+  "fv_catoire1659": {
+   "arc": null
+  },
+  "fv_heddebaut1662": {
+   "arc": null
+  },
+  "fv_houpline1670": {
+   "arc": null
+  },
+  "fv_delepoulle0": {
+   "arc": null
+  },
+  "fv_scamps1647": {
+   "arc": null
+  },
+  "fv_deltete1747": {
+   "par": [],
+   "arc": null
+  },
+  "fv_leman0_2": {
+   "arc": null
+  },
+  "fv_clarisse1650": {
+   "arc": null
+  },
+  "fv_carpentier1680": {
+   "arc": null
+  },
+  "fv_bataille1718": {
+   "arc": null
+  },
+  "fv_flipo1651": {
+   "arc": null
+  },
+  "fv_catoire1645": {
+   "arc": null
+  },
+  "fv_desmettre1702": {
+   "arc": null
+  },
+  "fv_dervaux1668": {
+   "arc": null
+  },
+  "fv_glorieux0_1": {
+   "ch": [
+    {
+     "id": "fv_glorieux0",
+     "n": "Anne Marie Glorieux"
+    }
+   ],
+   "arc": null
+  },
+  "fv_voreux1676": {
+   "arc": null
+  },
+  "fv_destombes1637": {
+   "arc": null
+  },
+  "fv_lepers1715": {
+   "arc": null
+  },
+  "fv_marhem1666": {
+   "arc": null
+  },
+  "fv_chombart1664": {
+   "arc": null
+  },
+  "fv_decottigni1686": {
+   "arc": null
+  },
+  "fv_ferret1651": {
+   "arc": null
+  },
+  "fv_lorthioir1638": {
+   "arc": null
+  },
+  "fv_leman1648": {
+   "arc": null
+  },
+  "fv_catoire1668": {
+   "arc": null
+  },
+  "fv_desbonnets0_1": {
+   "arc": null
+  },
+  "fv_ferret1701": {
+   "arc": null
+  },
+  "fv_beghin1724": {
+   "job": "",
+   "arc": null
+  },
+  "fv_desmettre1741": {
+   "job": "",
+   "arc": null
+  },
+  "fv_desmettre1710": {
+   "job": "",
+   "arc": null
+  },
+  "fv_six1756": {
+   "job": "",
+   "arc": null
+  },
+  "fv_destombes1724": {
+   "job": "",
+   "arc": null
+  },
+  "fv_destombes1714": {
+   "job": "",
+   "arc": null
+  },
+  "fv_destombes1753": {
+   "job": "",
+   "arc": null
+  },
+  "fv_marhem1700": {
+   "job": "",
+   "arc": null
+  },
+  "fv_esquinet1715": {
+   "job": "",
+   "arc": null
+  },
+  "fv_leman1730": {
+   "job": "Peigneur de laine",
+   "arc": null
+  },
+  "fv_dervaux1733": {
+   "unc": "",
+   "arc": null
+  },
+  "fv_trentesaux1734": {
+   "unc": "",
+   "job": "",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1734-12-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0252",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, baptêmes 1734",
+     "t": "Baptême d'Arnould Joseph Trentesaux à Néchin, le 24 décembre 1734 ; il est né le jour même. Fils d'Antoine Trentesaux et d'Angélique Pluquet. Parrain : François Trentesaux, de Leers ; marraine : Marie Catherine Watelle, de Lys.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1759-09-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1760-11-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1763-01-26",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_lepers1667": {
+   "arc": [
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_ducoulombi1662": {
+   "arc": [
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_ducoulombi1696": {
+   "arc": [
+    {
+     "d": "1735-04-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "conf": 95
+    },
+    {
+     "d": "1737-01-09",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1737, acte n° 145",
+     "t": "Baptême de Jean Baptiste Dhaze à Mouscron, le 9 janvier 1737. Fils de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Baptiste Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03035_000/A_0337_r",
+     "conf": 95
+    },
+    {
+     "d": "1756-10-12",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dumortier1727": {
+   "unc": "",
+   "arc": null
+  },
+  "fv_delevinqui1720": {
+   "b": "1720-1740, Tourcoing",
+   "arc": null
+  },
+  "fv_bodin0": {
+   "b": "",
+   "arc": null
+  },
+  "fv_descamps1687": {
+   "ch": [
+    {
+     "id": "fv_glorieux0",
+     "n": "Anne Marie Glorieux"
+    }
+   ],
+   "arc": null
+  },
+  "fv_delreux1710": {
+   "b": "1710",
+   "d": "1766, Leers",
+   "ch": [
+    {
+     "id": "fv_delreux1742",
+     "n": "Charles Louis Delreux"
+    }
+   ],
+   "unc": "",
+   "arc": null
+  },
+  "fv_delreux1742": {
+   "b": "1742, Leers",
+   "ch": [
+    {
+     "id": "fv_delreux1776",
+     "n": "Julien Joseph Delreux"
+    }
+   ],
+   "sib": [],
+   "job": "",
+   "arc": null
+  },
+  "fv_delreux1776": {
+   "b": "1776, Leers",
+   "sib": [],
+   "arc": [
+    {
+     "d": "1813-11-03",
+     "k": "document",
+     "s": "Archives du Nord, état civil de Tourcoing, mariages 1813, sur Filae ; parents d'après un relevé du CHGW",
+     "t": "Mariage de Julien Joseph Delreux, journalier, et de Marie Catherine Joseph Six à Tourcoing le 3 novembre 1813. Parents : Charles Louis Delreux et Angélique Decraene ; Adrien Six et Marie Catherine Bodin.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1EE572D7-6345-4909-85CF-55D2B0C1E0F9&idActe=A283A7E4-F655-4CAD-98F8-74E784CFE4DB&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "fv_decraene1747": {
+   "b": "1747, Leers",
+   "d": "1781, Leers",
+   "ch": [
+    {
+     "id": "fv_delreux1776",
+     "n": "Julien Joseph Delreux"
+    }
+   ],
+   "sib": [],
+   "arc": null
+  },
+  "fv_buisse1710": {
+   "b": "1710",
+   "d": "1777",
+   "ch": [
+    {
+     "id": "fv_delreux1742",
+     "n": "Charles Louis Delreux"
+    }
+   ],
+   "unc": "",
+   "arc": null
+  },
+  "fv_beghin1757": {
+   "unc": "",
+   "job": "",
+   "arc": null
+  },
+  "fv_catoire1721": {
+   "unc": "",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1759-09-05",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0488_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1759, acte n° 627",
+     "t": "Baptême de Louis Joseph Trentesaux à Mouscron, le 5 septembre 1759. Fils d'Arnould Joseph Trentesaux et de Marie Jeanne Joseph Catoire. La marraine est Marie Rose Catoire.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1760-11-24",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0493_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1760, acte n° 774",
+     "t": "Baptême de Marie Anne Josèphe Trentesaux à Mouscron, le 24 novembre 1760. Fille d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1763-01-26",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03036_000/A_0498_r",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1763, acte n° 1011",
+     "t": "Baptême d'Amand Fidèle Joseph Trentesaux à Mouscron, le 26 janvier 1763 ; il est né la veille au soir. Fils d'Arnould Trentesaux et de Marie Jeanne Catoire. Parrain : Jean François Joseph Catoire ; marraine : Marie Catherine Joseph Fievet.",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_dervaux1695": {
+   "arc": null
+  },
+  "fv_dumortier1690": {
+   "arc": null
+  },
+  "fv_desbonnets1741": {
+   "arc": null
+  },
+  "fv_bodin1666": {
+   "arc": null
+  },
+  "fv_desmettre1671": {
+   "arc": null
+  },
+  "fv_marquant1633": {
+   "arc": null
+  },
+  "fv_descamps0": {
+   "arc": null
+  },
+  "fv_ferret1669": {
+   "arc": null
+  },
+  "fv_louage1639": {
+   "arc": null
+  },
+  "fv_duforeau1644": {
+   "arc": null
+  },
+  "fv_desmettre1633": {
+   "arc": null
+  },
+  "fv_vandebeulq1686": {
+   "arc": null
+  },
+  "fv_six1721": {
+   "arc": null
+  },
+  "fv_piat1702": {
+   "arc": null
+  },
+  "fv_carette0_2": {
+   "arc": null
+  },
+  "fv_delevinqui0": {
+   "arc": null
+  },
+  "fv_duprez0": {
+   "arc": null
+  },
+  "fv_flipo1677": {
+   "arc": null
+  },
+  "fv_groillon0_1": {
+   "arc": null
+  },
+  "fv_lemaire1652": {
+   "arc": null
+  },
+  "fv_flipo1746": {
+   "arc": null
+  },
+  "fv_ferret1729": {
+   "arc": null
+  },
+  "fv_deroulers1634": {
+   "arc": null
+  },
+  "fv_selosse1638": {
+   "arc": null
+  },
+  "fv_roussel1707": {
+   "arc": null
+  },
+  "fv_duchastel1636": {
+   "arc": null
+  },
+  "fv_leman0_5": {
+   "arc": null
+  },
+  "fv_desmettre0": {
+   "arc": null
+  },
+  "fv_bodin1721": {
+   "arc": null
+  },
+  "fv_bodin1696": {
+   "arc": null
+  },
+  "fv_lefebvre1672": {
+   "arc": null
+  },
+  "fv_esquinet1686": {
+   "arc": null
+  },
+  "fv_carton1739": {
+   "arc": null
+  },
+  "fv_dervaux1697": {
+   "arc": null
+  },
+  "fv_destombes1646": {
+   "arc": null
+  },
+  "fv_dervaux1701": {
+   "arc": null
+  },
+  "fv_decraene1715": {
+   "ch": [
+    {
+     "id": "fv_decraene1747",
+     "n": "Angélique Joseph Decraene"
+    }
+   ],
+   "unc": "",
+   "job": "",
+   "arc": null
+  },
+  "fv_clarisse1667": {
+   "arc": null
+  },
+  "fv_delebecque1695": {
+   "arc": null
+  },
+  "fv_wanin0": {
+   "arc": null
+  },
+  "fv_dervaux1639": {
+   "arc": null
+  },
+  "fv_lerouge1668": {
+   "arc": null
+  },
+  "fv_fouant1737": {
+   "arc": null
+  },
+  "fv_piat1735": {
+   "arc": null
+  },
+  "fv_dervaux1631": {
+   "arc": null
+  },
+  "fv_ferret0_1": {
+   "arc": null
+  },
+  "fv_vandebeulq1729": {
+   "arc": null
+  },
+  "fv_fremaux0_3": {
+   "arc": null
+  },
+  "fv_honore0_1": {
+   "arc": null
+  },
+  "fv_voreux1744": {
+   "arc": null
+  },
+  "fv_cruque1682": {
+   "arc": null
+  },
+  "fv_dhaze1699": {
+   "arc": [
+    {
+     "d": "1735-04-05",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1735, acte n° 930",
+     "t": "Baptême de Marguerite Jeanne Dhaze à Mouscron, le 5 avril 1735. Fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Dhaze.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03034_000/A_0324_r",
+     "conf": 95
+    },
+    {
+     "d": "1737-01-09",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, baptêmes 1737, acte n° 145",
+     "t": "Baptême de Jean Baptiste Dhaze à Mouscron, le 9 janvier 1737. Fils de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier. Le parrain est Jean Baptiste Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03035_000/A_0337_r",
+     "conf": 95
+    },
+    {
+     "d": "1756-10-12",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, mariages 1756, acte n° 125",
+     "t": "Mariage de Pierre Toussaint Dujardin et de Marguerite Jeanne Dhaze à Mouscron, le 12 octobre 1756. Il est fils de Jean Baptiste Dujardin et de Marie Françoise Moulin ; elle est fille de Jean Baptiste Dhaze et de Marguerite Jeanne Ducoulombier.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03054_000/0_1994_r",
+     "conf": 95
+    },
+    {
+     "d": "1770-11-06",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, Mouscron, paroisse Saint-Barthélemy, sépultures 1770, acte n° 651",
+     "t": "Marguerite Jeanne Ducoulombier est enterrée à Mouscron le 6 novembre 1770, à 75 ans. Elle est fille de Jean Baptiste Ducoulombier et de Marie Jeanne Lepers, et femme de Jean Baptiste Dhaze. L'acte nomme deux enfants : Marguerite Jeanne et Jean Baptiste.",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_03059_000/D_1448_r",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_glorieux0_4": {
+   "b": "",
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_decraene1747",
+     "n": "Angélique Joseph Decraene"
+    }
+   ],
+   "sib": [],
+   "arc": null
+  },
+  "fv_ducoulombi1632": {
+   "arc": null
+  },
+  "fv_glorieux0": {
+   "sib": [],
+   "arc": null
+  },
+  "fv_dervaux1662": {
+   "arc": null
+  },
+  "fv_beghin1685": {
+   "arc": null
+  },
+  "fv_dumortier1664": {
+   "arc": null
+  },
+  "fv_yon1658": {
+   "arc": null
+  },
+  "fv_voreux1704": {
+   "arc": null
+  },
+  "fv_flipo1619": {
+   "arc": null
+  },
+  "fv_masurel1667": {
+   "arc": null
+  },
+  "fv_bonte1657": {
+   "arc": null
+  },
+  "fv_leleu1670": {
+   "arc": null
+  },
+  "fv_decraene0": {
+   "arc": null
+  },
+  "fv_six1730": {
+   "arc": null
+  },
+  "fv_flipo1719": {
+   "arc": null
+  },
+  "fv_destombes1678": {
+   "arc": null
+  },
+  "fv_delerue1650": {
+   "arc": null
+  },
+  "fv_esquinet1758": {
+   "arc": null
+  },
+  "fv_vandebeulq1640": {
+   "arc": null
+  },
+  "fv_carette0_3": {
+   "arc": null
+  },
+  "fv_ameloot0": {
+   "arc": null
+  },
+  "fv_selosse1678": {
+   "arc": null
+  },
+  "fv_ferfaille0": {
+   "arc": null
+  },
+  "fv_clarisse1702": {
+   "arc": null
+  },
+  "fv_voreux1695": {
+   "arc": null
+  },
+  "fv_delecourt1708": {
+   "arc": null
+  }
+ }
+}

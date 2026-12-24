@@ -663,6 +663,28 @@ Dans la visionneuse, `/visualizer/api?arkName=<ark>&uuid=<image>` donne la liste
 de la dernière) ; image : `/images/<uuid>.jpg` ; lien direct : `/ark:/33518/<ark>/<uuid>`. À Roubaix, la table de l'année est
 au début du registre, ou au début de la bobine suivante.
 
+## Leers et Tourcoing aux Archives du Nord (24 décembre 2026, Nils)
+
+**Tables à réutiliser** (Archives du Nord, `/ark:/33518/<registre>/<image>`) :
+- Tourcoing, **table des mariages 1629-1792** : `n5sm0jq378xc`, 365 vues, noms des hommes et des femmes ; la colonne « de … » est le nom de la mère,
+  le nom de lieu souligné est la paroisse de l'autre conjoint. Table des sépultures 1737-1792 : `6bqmtgvx0c37` (A-D), `pr1wnk6xs237` (F-V). Table des
+  baptêmes 1710-1792 : `3phxm28vwck9`. Registre des mariages 1737-1792 : `fgj3k1qwrsdh` (1744 = vues 126-145, 1755 = 375-395, 1766 = 607-630, 1781 = 938-965).
+- Leers : 1700-1739 `dfpz1s92wq4j`, 1740-1751 `pfxmgzbc56v3`, 1751-1802 `nzqgkp5w2864`, avec une table alphabétique 1740-1792 à la fin (baptêmes vue 600,
+  mariages vue 631, décès vue 648).
+
+**Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 53 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
+Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
+
+**Doutes ouverts** :
+- Marie Catherine Joseph Dervaux (`fv_dervaux1733`) : l'acte de 1755 dit sa mère morte et la nomme Marie Françoise Delecourt. L'arbre la dit fille de Jean Antoine
+  Dervaux et de Marie Joseph Delecourt (mariés le 10 mai 1729), morte en 1789. Autre couple : Jean François Dervaux et Marie Françoise Delecourt (8 février 1729).
+  À trancher par le baptême de 1733 ; si l'autre couple est le bon, la lignée paternelle Dervaux change.
+- Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : mère Desbonnets ou Desrumaux.
+- Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne
+  Joseph Desplechin), Marie Thérèse (23 ans, mariée le 21 juin 1746 avec Pierre Joseph Rose), Anne Marie (28 ans, mariée le 12 juillet 1746). Mariage non trouvé entre 1709 et 1717.
+- Pas trouvés : mariage de Charles Louis Delreux et d'Angélique Decraene (pas à Leers), sépulture de Pierre Decraene en 1762 à Tourcoing.
+- Philippe Honoré et Jeanne Dalle : la table a un Philippe Honoré marié en 1680 avec Jeanne Dael, de Neuville ; il aurait 17 ans, donc non retenu.
+
 ## Actes des générations 3 et 4 (N6) (23 décembre 2026, Nils)
 
 **Fait (premier lot, neuf actes lus)** : quatre mariages du Nord (van Hille-Piat, Roubaix 1890 ; Leman-Trentesaux, Tourcoing 1894 ;
