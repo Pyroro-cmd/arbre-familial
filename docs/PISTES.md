@@ -463,16 +463,16 @@ ressources des familles des aliénés (lettre E, page à relire). Prochaine éta
    place du Vieux-Marché ; absent en 1885 ; la mère, étal 92 (poisson). Donc pas de trace d'une fermeture en 1882. À chercher :
    dissolution de la société Dodet et Certain (vers 1869-1870, tribunal de commerce). **Date de l'association (analyse du 23 décembre 2026) : après le mariage
    d'après tout ce qui est lu.** Août 1867 : Certain « employé » au Havre, Dodet propriétaire à Paris ; septembre 1868 : Certain marchand
-   d'huîtres en gros au 4 rue de l'Église (adresse de la société en 1869), Dodet « rentier » au Havre ; 1869 : société ; 1870 : Certain seul. À vérifier :
-   almanachs de 1867 et 1868 (résultat jamais noté), contrat de mariage du 6 août 1867, acte de société au tribunal de commerce du Havre.
-   **Cherché le 23 décembre 2026 au soir, sans le navigateur de Nils : aucun des trois documents lu, mais où les trouver est précisé.**
-   (1) Almanachs : Nutrisco, à ouvrir dans le navigateur (bloqué depuis la session de Claude) ; chercher « Certain » et « Dodet » en 1867 et 1868.
-   (2) Contrat : deux notaires Jozon en exercice en 1867. Auguste, étude XXX : minutes MC/ET/XXX/839-1178, répertoires MC/RE/XXX/21-33
-   (inventaire FRAN_IR_041850) ; Émile Alexandre, étude XCVI : minutes MC/ET/XCVI/819-1072, répertoires MC/RE/XCVI/29-31 (FRAN_IR_043012).
-   Méthode : dans la salle des inventaires virtuelle, ouvrir le répertoire d'août 1867 de chacun (images à vérifier) et chercher « Certain » au 6 août ;
-   cela donne la bonne étude, puis la liasse. Minutes à lire en salle à Paris.
-   (3) Acte de société : AD76, 6 U 6 (tribunal de commerce du Havre) ; actes de sociétés 1808-1835 = 6 U 6/300-301, la suite est sans doute dans les
-   cotes voisines (inventaire à ouvrir). Une petite société a pu ne rien déposer. Rien sur le web pour « Dodet et Certain ». Méthode : `/services/ContentSearch?ark=<ark
+   d'huîtres en gros au 4 rue de l'Église (adresse de la société en 1869), Dodet « rentier » au Havre ; 1869 : société ; 1870 : Certain seul. Seul l'acte de société reste à chercher.
+   **Fait le 24 décembre 2026 (Nils).** (1) Almanachs de 1865 à 1868 (arks bd6t53468996, bd6t53472563, bd6t5346898t, bd6t5347255q) : aucun Dodet au Havre,
+   aucun Certain marchand d'huîtres ; Lelièvre tient le même parc en 1865-1866, personne au n° 20 en 1867-1868. L'affaire naît donc après le mariage,
+   au plus tard en septembre 1868. (2) **Contrat de mariage localisé** : répertoire d'Émile Jozon (étude XCVI), n° 649, « substituant Me Bertrand » ; répertoire
+   d'Adolphe Ernest Bertrand (étude LXI), n° 568, en minute, enregistré le 9 août, droits lus 69 francs. **Original : MC/ET/LXI/989 (juillet-août 1867), à lire ou à
+   commander aux Archives nationales, site de Paris.** Rien au 6 août chez Auguste Jozon (étude XXX). (3) Acte de société : pas encore cherché ; AD76, 6 U 6
+   (1808-1835 = 6 U 6/300-301, la suite dans l'inventaire).
+   Méthode des répertoires de notaires parisiens : salle de lecture virtuelle, page « Images des répertoires du notaire … » (Auguste Jozon FRAN_IR_052792, Émile
+   Jozon FRAN_IR_051407, Bertrand FRAN_IR_052269), choisir le registre puis l'année ; images `/mm/media/download/<nom>-medium.jpg` (2 000 pixels), numéros qui se suivent.
+   Quand la ligne dit « substituant Me X », l'original est chez Me X. Méthode : `/services/ContentSearch?ark=<ark
    sans préfixe>&query=Certain` (réponse par page ; `PAG_n` = vue n), arks dans `scripts/archives/2026-12-23-almanach-*`.
 3. **Fait le 23 décembre 2026 : délibérations de Saint-Yon, L8** (`/ark:/50278/vtab5543ded8e9ce477/dao/0/<vue>`, page paire p = vue
    p/2+2). Table des matières lue : tout est administratif (budget, marchés, personnel), ni Certain ni Dodet. Corps du volume : seules
