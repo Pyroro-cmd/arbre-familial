@@ -70,6 +70,15 @@ html { scrollbar-color: #A9BAC2 transparent; accent-color: var(--eau); caret-col
 .results i { width: 12px; height: 12px; border-radius: 50%; grid-row: span 2; }
 .r-name { font-weight: 600; }
 .r-sub { color: var(--mute); font-size: 13px; }
+.results ul { margin: 0; padding: 0; list-style: none; }
+.results h3 { margin: 10px 12px 4px; font-size: 13px; font-weight: 600; color: var(--mute); }
+.results > li:first-child h3 { margin-top: 4px; }
+.results .info-i { grid-row: span 2; margin-left: -5px; }
+.results li button:has(.info-i) { grid-template-columns: 22px 1fr; gap: 0 7px; }
+.results mark, .trouve mark { background: color-mix(in srgb, var(--jaune) 55%, #fff); color: var(--ink); border-radius: 4px; padding: 0 2px; }
+.results .r-plus { display: block; width: auto; margin: 2px 0 4px 12px; font-size: 13px; font-weight: 600; color: var(--lien); }
+[data-pos] { transition: background 0.6s, box-shadow 0.6s; border-radius: 10px; }
+[data-pos].trouve { background: color-mix(in srgb, var(--jaune) 34%, #fff); box-shadow: 0 0 0 6px color-mix(in srgb, var(--jaune) 34%, #fff); }
 .tabs { display: flex; gap: 2px; align-self: stretch; }
 .tabs button { position: relative; border: 0; background: none; padding: 0 13px; font-weight: 600; font-size: 15px; color: var(--mute); transition: color 0.15s; }
 .tabs button:hover { color: var(--ink); }

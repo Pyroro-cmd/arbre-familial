@@ -337,6 +337,14 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `borner(v)` (`lib/photos.js`), à mettre dans `onLoad` : ramène un cadrage qui dépasserait du bord de l'image.
 - Wikimedia : essais serrés = attente de 10 minutes (`retry-after: 600`). Demander les largeurs standard (960), une image à la fois, 50 secondes après un refus.
 
+## Recherche dans tout le site (24 décembre 2026, Roman)
+
+- `lib/recherche.js` (`chercher`) : personnes (`searchPeople`, `lib/model.js`), récits, et textes des fiches (`arc`, `an`, `note`, `dec`), préparés
+  une seule fois à la première recherche (environ 50 ms, puis 2 à 15 ms). Le début du mot suffit, sans accents, pluriel compris. Un acte copié sur
+  plusieurs fiches ne donne qu'une réponse, chez la personne la plus proche. `extrait` = le passage, avec les mots trouvés.
+- `components/Recherche.js` : le champ et les trois groupes ; le mot reste écrit après avoir ouvert un récit ou un passage, pour lire les autres.
+- `cible` (`App.js`, `Fiche.js`) : l'élément de la fiche à montrer ; `data-pos` = sa place dans `arc`, ou « savoir », « note », « distinctions ».
+
 ## Hébergement européen (étude du 24 décembre 2026, rien n'est décidé)
 
 - Aujourd'hui : Vercel (société américaine, fonctions à Washington par défaut, pas de `vercel.json` dans le dépôt) et Supabase

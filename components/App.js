@@ -15,7 +15,8 @@ import Fil from './Fil';
 import Portraits from './Portraits';
 import CeJour from './CeJour';
 import Imprimer from './Imprimer';
-import { buildModel, searchPeople, years, pathToRoot, relation } from '@/lib/model';
+import Recherche from './Recherche';
+import { buildModel, years, pathToRoot, relation } from '@/lib/model';
 import { shortName, prenom } from '@/lib/names';
 import { retablir } from '@/lib/transport';
 import { completerEvenements } from '@/lib/evenements';
@@ -100,10 +101,8 @@ export default function App() {
   const [photos, setPhotos] = useState(true); // ronds de profil sur la roue
   const [mini, setMini] = useState(true); // téléphone : carte courte au toucher ; false : fiche entière ; 'rien' : la roue seule
   const [colorMode, setColorMode] = useState('branches'); // branches (une couleur par grand-parent) | lignees (par nom de famille)
-  const [q, setQ] = useState('');
-  const [qOpen, setQOpen] = useState(false);
-  const [qi, setQi] = useState(0);
   const [mapReq, setMapReq] = useState({});
+  const [cible, setCible] = useState(null); // recherche : l'élément de la fiche à montrer, { id, pos, t }
   const [noticeReq, setNoticeReq] = useState(null); // récit demandé : { i, t } (t change à chaque demande, même pour le même récit)
   const [font, setFont] = useState('sans-serif');
   const [showKey, setShowKey] = useState(false); // familles alliées masquées par défaut
@@ -313,10 +312,7 @@ export default function App() {
     window.addEventListener('keydown', k);
     return () => window.removeEventListener('keydown', k);
   }, []);
-  const results = useMemo(() => (model && q.length > 1 ? searchPeople(model, q) : []), [model, q]);
   const choose = (id) => {
-    setQ('');
-    setQOpen(false);
     if (view !== 'roue') {
       setSelected(id);
       if (view !== 'carte' && view !== 'metiers') { setView('roue'); pendingFocus.current = id; }
@@ -464,40 +460,9 @@ export default function App() {
             }}>{t}</button>
           ))}
         </nav>
-        <div className={'search' + (cherche ? ' ouverte' : '')} role="combobox" aria-expanded={qOpen && results.length > 0} aria-haspopup="listbox">
-          <Icone n="loupe" />
-          <input
-            ref={champ} type="search" value={q} placeholder={phone ? 'Nom, lieu ou métier' : `Chercher parmi ${Object.keys(P).length.toLocaleString('fr-FR')} personnes`}
-            aria-label="Chercher une personne"
-            onChange={(e) => { setQ(e.target.value); setQOpen(true); setQi(0); }}
-            onFocus={() => setQOpen(true)}
-            onBlur={() => setTimeout(() => { setQOpen(false); setCherche(false); }, 150)}
-            onKeyDown={(e) => {
-              if (e.key === 'ArrowDown') { e.preventDefault(); setQi(Math.min(qi + 1, results.length - 1)); }
-              if (e.key === 'ArrowUp') { e.preventDefault(); setQi(Math.max(qi - 1, 0)); }
-              if (e.key === 'Enter' && results[qi]) choose(results[qi]);
-              if (e.key === 'Escape') { setQOpen(false); e.currentTarget.blur(); }
-            }}
-          />
-          {qOpen && results.length > 0 && (
-            <ul className="results" role="listbox">
-              {results.map((id, i) => {
-                const p = P[id];
-                const br = BRANCHES[model.branchOf[id]];
-                return (
-                  <li key={id} role="option" aria-selected={i === qi}>
-                    <button className={i === qi ? 'on' : ''} onMouseDown={(e) => e.preventDefault()} onClick={() => choose(id)}>
-                      <i style={{ background: br ? br.c : '#C4CFD4' }} />
-                      <span className="r-name">{p.n}</span>
-                      <span className="r-sub">{[years(p, true), p.job].filter(Boolean).join(', ')}</span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-          {qOpen && q.length > 1 && results.length === 0 && <div className="results empty">Aucune personne ne correspond. Essayez un nom de famille ou un lieu.</div>}
-        </div>
+        <Recherche model={model} phone={phone} ouverte={cherche} setOuverte={setCherche} champ={champ} onPersonne={choose}
+          onRecit={(i) => { etape.current = view !== 'recits'; setVenu(null); setNoticeReq({ i, t: Date.now() }); setView('recits'); setSelected(null); setSelCle(null); }}
+          onFait={(id, pos) => { choose(id); setMini(false); setCible({ id, pos, t: Date.now() }); }} />
         <a className="send-photos" href="/photos">Envoyer des photos</a>
       </header>
 
@@ -609,7 +574,7 @@ export default function App() {
         </div>
       )}
       {fiche && (
-        <Fiche avecFil={!roue || strip || serre} model={model} id={selected} inWheel={inWheel(selected)}
+        <Fiche avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} inWheel={inWheel(selected)}
           others={places.length}
           onOther={() => { const i = places.indexOf(filCle), k = places[(i + 1) % places.length]; setSelCle(k); pendingFocus.current = selected; }}
           onOpen={(id) => openPerson(id)}

@@ -6,6 +6,10 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 ## Ce que contient le site
 Quatre onglets : **Arbre** (Roue, Branches, Portraits, Lignées, Constellation), **Carte**, **Métiers**, **Récits**.
 Sur téléphone : une seule barre, avec un menu (à gauche) et la recherche (à droite).
+
+**Recherche** (en haut de chaque page) : un nom, un lieu, un métier ou n'importe quel mot (« incendie », « notaire »,
+« Légion d'honneur »). Les réponses sont en trois groupes : les personnes, les récits, et les passages des fiches ; toucher un
+passage ouvre la fiche au bon endroit.
 - **Roue** : Carole et Olivier au centre, tous leurs ancêtres autour, sur une image fixe qui se lit comme une carte : on **zoome**
   (molette, deux doigts, double toucher ou boutons + et −) et on la **déplace** en la faisant glisser ; rien n'y change de place.
   Au-dessus de chaque personne, son père (trait bleu nuit) et sa mère (trait terre cuite). Les noms sont dessinés dans leur case et grandissent

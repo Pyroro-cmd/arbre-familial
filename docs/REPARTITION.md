@@ -53,7 +53,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D19 | Palette de Roman (bleu nuit, vert d'eau, jaune, orange, terre cuite) et ergonomie de l'arbre | `app/globals.css`, `lib/colors.js`, `lib/lineages.js`, `components/App.js`, `Roue.js` | fait (24 décembre) |
 | D20 | Design plus vivant, moins « poussiéreux » (principes de awesome-design-md : police, formes, blocs de couleur, panneaux posés sur la roue) | `app/globals.css`, `app/layout.js`, `lib/colors.js`, `components/Roue.js`, `App.js`, `Fiche.js`, `Recits.js`, `DESIGN.md` | fait (24 décembre) |
 | D21 | Widget du jour redessiné comme le site (`widget-du-jour/`) | page blanche, roue en couleurs, panneau bleu nuit ; toutes les tailles contrôlées | fait chez Roman (24 décembre) ; à mettre à jour chez Nils |
-| D22 | Recherche dans tout le site : personnes, récits, archives et faits, notes (un mot comme « incendie » ou « notaire » doit donner des réponses) | aujourd'hui : noms, lieux et métiers seulement | en cours (Roman, 24 décembre) |
+| D22 | Recherche dans tout le site : personnes, récits, archives et faits, notes (un mot comme « incendie » ou « notaire » doit donner des réponses) | « incendie » : 0 réponse avant, 5 maintenant ; « notaire » : 3 avant, 16 maintenant | fait (24 décembre) |
 | D23 | Page « Questions à poser en famille » : ce qui manque sur les proches, à lire sur le téléphone ou à imprimer pour Noël | une page prête le 24 décembre | en cours (Roman, 24 décembre) |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».

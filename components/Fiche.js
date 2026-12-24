@@ -1,6 +1,6 @@
 'use client';
 import Icone from './Icone';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
@@ -126,7 +126,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -156,6 +156,20 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       .then(({ data }) => { if (vivant) setCorr(data || []); });
     return () => { vivant = false; };
   }, [id]);
+  // ouverte depuis la recherche : on va droit au passage trouvé, montré en jaune un instant
+  const boite = useRef(null);
+  useEffect(() => {
+    if (!cible || cible.pos == null) return undefined;
+    let el = null;
+    const t = setTimeout(() => {
+      el = boite.current && boite.current.querySelector(`[data-pos="${cible.pos}"]`);
+      if (!el) return;
+      el.scrollIntoView({ block: 'center' });
+      el.classList.add('trouve');
+    }, 60);
+    const f = setTimeout(() => el && el.classList.remove('trouve'), 4000);
+    return () => { clearTimeout(t); clearTimeout(f); if (el) el.classList.remove('trouve'); };
+  }, [cible]);
   if (!p) return null;
   const br = BRANCHES[model.branchOf[id]];
   const fam = FAMILLES[p.line];
@@ -169,7 +183,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const profil = gal.find((im) => im.k !== 'lieu' && im.k !== 'metier');
 
   return (
-    <aside className="fiche" aria-label={`Fiche de ${p.n}`}>
+    <aside className="fiche" ref={boite} aria-label={`Fiche de ${p.n}`}>
       <button className="close" onClick={onClose} aria-label="Fermer la fiche"><Icone n="fermer" /></button>
       <div className="fiche-head" style={br ? { '--b': br.c } : undefined}>
         {profil ? (
@@ -216,7 +230,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       )}
 
       {p.an && (
-        <div className="asavoir">
+        <div className="asavoir" data-pos="savoir">
           <strong>À savoir</strong>
           <p>{p.an}</p>
         </div>
@@ -239,7 +253,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       )}
 
       {/* Gérard et Bernadette : une seule petite phrase, en petit (demande de Roman) */}
-      {p.note && <p className={'note' + (id === 'gerard' || id === 'bernadette' ? ' petite' : '')}>{p.note}</p>}
+      {p.note && <p data-pos="note" className={'note' + (id === 'gerard' || id === 'bernadette' ? ' petite' : '')}>{p.note}</p>}
       {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
 
       {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
@@ -253,7 +267,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
             {enOrdre(p.arc).filter((x) => !gone.includes(x.pos)).map(({ a, pos, d }, i, l) => {
               const img = docUrl(a.img), an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
               return (
-                <li key={pos} className={a.k === 'verifier' ? 'arc-verifier' : undefined}>
+                <li key={pos} data-pos={pos} className={a.k === 'verifier' ? 'arc-verifier' : undefined}>
                   <time dateTime={d || undefined}>{an === avant ? '' : an ? +an : 'Sans date'}</time>
                   <div>
                     {img && (
@@ -313,7 +327,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
       {p.dec && p.dec.length > 0 && (
-        <section>
+        <section data-pos="distinctions">
           <h3>Distinctions</h3>
           <ul className="links">{p.dec.map(([t, u], i) => <li key={i}>{u ? <a href={u} target="_blank" rel="noreferrer">{t}</a> : t}</li>)}</ul>
         </section>
