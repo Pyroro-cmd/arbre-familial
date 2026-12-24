@@ -158,12 +158,11 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   `fv_decouroubl0` supprimés), Peronne Delecourt avec un seul mari (son cousin germain),
   Péronne Facon de mère inconnue. 2 901 personnes, aucun lien cassé. Trace et fiches d'avant :
   `scripts/archives/2026-12-10-corrections-courouble*`.
-- Fiche, photo de profil et galerie : toutes les images de la personne (photo de famille
-  validée, table `images`, documents d'archives avec image) sont rangées de la meilleure à la
-  moins bonne (photo, portrait sûr, document, lieu, métier ; puis confiance). La première est
-  la photo de profil (avec une étiquette « Son lieu », « Document »… si ce n'est pas un
-  portrait), toutes sont en vignettes sous l'en-tête ; clic = grande image avec légende,
-  source, licence, badge de confiance et retrait par code (`retirer_image`).
+- Fiche, photo de profil et images (`galerie`, `lib/photos.js`) : la photo du haut est seulement une photo ou un portrait de la personne,
+  jamais un document ni une œuvre (sinon « Ajouter sa photo »). La rangée de « Sa vie » ne montre que les villes et villages (`kind` = `lieu`), chacun avec son nom ;
+  les autres portraits ont leur propre rangée. Un document de la table `images` se montre dans « Archives et faits », sous le premier élément qui a la même
+  adresse (`url` = `u`), sinon en bas de la liste avec sa légende ; le mot « Document » n'est jamais affiché seul (demande de Nils, 24 décembre 2026).
+  Toucher une image l'agrandit, avec légende, source, licence, confiance et retrait par code (`retirer_image`).
 - Fiche, « Archives et faits » : un élément peut porter `img` (image du compartiment
   `documents`, affichée directement, clic = pleine taille) et `conf` (badge « sûr » 80+,
   « probable » 50-79, « à vérifier » sinon). Lien « Ce n'est pas la bonne personne ? » : retrait

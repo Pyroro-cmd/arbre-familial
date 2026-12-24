@@ -69,7 +69,7 @@ function useApercus(id) {
 
 // Un élément d'« Archives et faits » : l'histoire d'abord, sa preuve dessous, en petit. Un texte long est coupé à quatre lignes.
 const LONG = 260, DEBUT = 8;
-function Fait({ a, pos, an, montre, apercu, onApercu, children }) {
+function Fait({ a, pos, an, montre, apercu, image, onApercu, children }) {
   const [casse, setCasse] = useState(false); // image introuvable : l'élément reste comme sans aperçu
   const long = a.t.length > LONG, img = docUrl(a.img);
   const [tout, setTout] = useState(!!montre);
@@ -83,6 +83,11 @@ function Fait({ a, pos, an, montre, apercu, onApercu, children }) {
         {apercu && !casse && (
           <button className="arc-apercu" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
             <img src={apercu(640)} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setCasse(true)} />
+          </button>
+        )}
+        {image && !casse && (
+          <button className="arc-apercu entiere" onClick={() => onApercu(image)} aria-label={`Agrandir : ${image.t}`}>
+            <img src={image.src} alt="" loading="lazy" onError={() => setCasse(true)} />
           </button>
         )}
         {long && <button className="linkbtn arc-suite" aria-expanded={tout} onClick={() => setTout(!tout)}>{tout ? 'Réduire' : 'Lire la suite'}</button>}
@@ -106,7 +111,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
         <button className="close" onClick={onClose} aria-label="Fermer l'image"><Icone n="fermer" /></button>
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
-          <div><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
+          <div>{im.k === 'document' ? textOf(im) : <><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}</>}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
           {(im.s || im.l) && (
             <small className="credit">
               {im.k !== 'document' && "D'où vient l'image : "}
@@ -241,17 +246,36 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const notices = (model.noticesBy[id] || []).map((i) => [i, model.raw.notices[i]]);
   const hasPlaces = model.raw.geo.ev.some((e) => e.ids.includes(id));
   const gal = galerie(p).filter((im) => !goneImg.includes(im.key) && !(im.pos != null && gone.includes(im.pos)));
-  // photo de profil : jamais l'image d'un lieu ni d'un métier (ce n'est pas la personne) ;
+  // photo de profil : seulement la personne (jamais un lieu, un métier, un document ni une œuvre) ;
   // sans photo de la personne, une case pour l'ajouter
-  const profil = gal.find((im) => im.k !== 'lieu' && im.k !== 'metier');
-  const images = gal.filter((im) => im !== profil); // celle du haut n'est pas répétée
+  const profil = gal.find((im) => im.k === 'photo' || im.k === 'portrait');
+  // la rangée de « Sa vie » ne montre que les villes et villages (demande de Nils, 24 décembre 2026)
+  const villes = gal.filter((im) => im.k === 'lieu');
+  const portraits = gal.filter((im) => im !== profil && (im.k === 'photo' || im.k === 'portrait')); // celui du haut n'est pas répété
   const archives = enOrdre(p.arc).filter((x) => !gone.includes(x.pos));
+  // les documents vont dans « Archives et faits » : sous l'élément qui a la même source, sinon en bas de la liste
+  const imageDe = {}, documents = [];
+  for (const im of gal.filter((x) => x.id && !villes.includes(x) && x !== profil && !portraits.includes(x))) {
+    const x = im.u && archives.find(({ a, pos }) => a.u === im.u && !a.img && !imageDe[pos]);
+    if (x) imageDe[x.pos] = im; else documents.push(im);
+  }
+  const rangee = (liste, nom, texte) => liste.length > 0 && (
+    <div className="galerie" role="group" aria-label={nom}>
+      {liste.map((im) => (
+        <button key={im.key} className="vignette" onClick={() => setVue(im)} title={im.t || nom}>
+          <img src={im.src} alt={im.t || nom} loading="lazy" onError={() => setGoneImg((g) => [...g, im.key])} />
+          {texte(im) && <span>{texte(im)}</span>}
+          {im.s && <small>{im.s}</small>}
+        </button>
+      ))}
+    </div>
+  );
   // une très longue liste s'arrête après huit éléments ; un bouton montre la suite (tout de suite si la recherche y mène)
   const plie = archives.length > DEBUT + 3 && deplie !== id && !(cible && archives.findIndex((x) => x.pos === cible.pos) >= DEBUT);
   // du côté de quel grand-parent : utile seulement pour les ancêtres plus lointains
   const cle = cleDe(P, id), cote = br && br !== BRANCHES.c && br !== BRANCHES.o && !(cle && cle.length <= 3) ? br.qui.replace(/,.*/, '') : '';
   const petite = id === 'gerard' || id === 'bernadette';
-  const vie = !!(synthese || p.an || p.note || p.unc || images.length);
+  const vie = !!(synthese || p.an || p.note || p.unc || villes.length || portraits.length);
   const aller = (k) => {
     if (k === 'f-famille') setFamille(true);
     setTimeout(() => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 0);
@@ -271,9 +295,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       <div className="fiche-head" style={br ? { '--b': br.c } : undefined}>
         {profil ? (
           <button className="portrait portrait-img" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setVue(profil)}
-            title={profil.k === 'photo' ? `Photo de ${p.n}` : `${KIND_LABEL[profil.k]} : ${profil.t}`}>
-            <img src={profil.src} onError={() => setGoneImg((g) => [...g, profil.key])} style={profil.v ? cadrage(profil.v) : undefined} alt={profil.k === 'photo' || profil.k === 'portrait' ? `Portrait de ${p.n}` : profil.t} />
-            {profil.k !== 'photo' && profil.k !== 'portrait' && <span className="portrait-kind">{KIND_LABEL[profil.k]}</span>}
+            title={profil.k === 'photo' ? `Photo de ${p.n}` : profil.t}>
+            <img src={profil.src} onError={() => setGoneImg((g) => [...g, profil.key])} style={profil.v ? cadrage(profil.v) : undefined} alt={`Portrait de ${p.n}`} />
           </button>
         ) : (
           <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
@@ -327,36 +350,28 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         {p.note && (petite || synthese === null) && <p data-pos="note" className={'note' + (petite ? ' petite' : '')}>{p.note}</p>}
         {p.unc && <p className="unc"><strong>Incertain : </strong>{p.unc}</p>}
         {synthese && <p className="arc-aide">Texte écrit par Claude en décembre 2026, d'après les documents ci-dessous. Les grands événements cités donnent le contexte : ils ne prouvent rien sur cette personne.</p>}
-        {images.length > 0 && (
-          <div className="galerie" role="group" aria-label="Images">
-            {images.map((im) => (
-              <button key={im.key} className="vignette" onClick={() => setVue(im)} title={`${labelOf(im)}${textOf(im) ? ' : ' + textOf(im) : ''}`}>
-                <img src={im.src} alt={im.t || labelOf(im)} loading="lazy" onError={() => setGoneImg((g) => [...g, im.key])} />
-                <span>{labelOf(im)}</span>
-                {im.s && im.k !== 'document' && <small>{im.s}</small>}
-              </button>
-            ))}
-          </div>
-        )}
-        {profil && profil.k !== 'document' && (
+        {rangee(villes, 'Ses villes et villages', labelOf)}
+        {profil && (
           <p className="origine">Photo du haut : {profil.u ? <a href={profil.u} target="_blank" rel="noreferrer">{profil.s || 'voir la source'}</a> : profil.s || 'album de la famille'}{profil.l ? ` (${profil.l})` : ''}</p>
         )}
+        {portraits.length > 0 && <><p className="origine">{portraits.length > 1 ? 'Ses autres portraits' : 'Un autre portrait'}</p>{rangee(portraits, `Portrait de ${p.n}`, () => null)}</>}
       </section>
 
       {/* « Archives et faits » avant la parenté (demande de Nils, 23 décembre 2026) */}
-      {archives.length > 0 && (
+      {(archives.length > 0 || documents.length > 0) && (
         <section className="archives" id="f-archives">
           <h3>Archives et faits</h3>
           <ol className="fil-temps">
             {(plie ? archives.slice(0, DEBUT) : archives).map(({ a, pos, d }, i, l) => {
               const an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
               return (
-                <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} onApercu={setVue}>
+                <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} image={imageDe[pos]} onApercu={setVue}>
                   {admin && (a.img || a.conf != null) && <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />}
                 </Fait>
               );
             })}
           </ol>
+          {rangee(documents, 'Images de ses archives', (im) => im.t)}
           {plie && <button className="perso-toutes" onClick={() => setDeplie(id)}>Voir les {archives.length - DEBUT} éléments suivants</button>}
           {p.arc.some((a) => a.conf != null) && (
             <p className="arc-aide">L'étiquette dit si le document parle bien de cette personne : <Confiance conf={90} /> <Confiance conf={60} /> ou <Confiance conf={20} />.</p>
