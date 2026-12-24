@@ -676,13 +676,12 @@ au début du registre, ou au début de la bobine suivante.
 Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
 
 **Doutes ouverts** :
-- **Dervaux, erreur prouvée, correction en attente de l'accord de Nils** : l'épouse d'Adrien Joseph Six (`fv_dervaux1733`) est fille de Jean François Dervaux et de
-  Marie Françoise Delecourt (mariés à Tourcoing le 8 février 1729), d'après son baptême (8 mai 1733, n° 143), son mariage (1755) et son décès (19 novembre 1769).
-  L'arbre la donne à Jean Antoine Dervaux et Marie Joseph Delecourt, parents d'une autre Marie Catherine Joseph baptisée la veille (n° 142). À faire : changer ses parents ;
-  sept Dervaux et alliés quittent alors la lignée directe (`fv_dervaux1701`, `1662`, `1631`, `1597`, `fv_lemerre0`, `fv_ledru0`, `fv_delemotte0_1`), sans être effacés.
-  **Actes de 1729 lus** : Jean François est fils de Guillaume Dervaux et de Marie Honoré (mariés le 2 mai 1689, `svc964bnkf02`, vue 9, parents non nommés). Marie Françoise
-  et Marie Joseph Delecourt sont sœurs, toutes deux filles d'Antoine et de Marie Jeanne Phalempin : les ancêtres Delecourt et Phalempin restent donc les mêmes.
-  À créer après accord : Jean François, Marie Françoise, Guillaume, Marie Honoré. Suite : naissance de Guillaume et de Marie Honoré (table des baptêmes 1595-1709, `h3dz4f12ltg5`).
+- **Dervaux : corrigé le 24 décembre 2026 avec l'accord de Nils.** L'épouse d'Adrien Joseph Six (`fv_dervaux1733`) est fille de Jean François Dervaux (`to_dervauxjf`) et de
+  Marie Françoise Delecourt (`to_delecourtmf`), mariés le 8 février 1729 ; preuves : baptême (8 mai 1733, n° 143), mariage (1755), décès (19 novembre 1769). L'ancienne filiation la confondait
+  avec sa cousine baptisée la veille (n° 142). Jean Antoine Dervaux, Marie Joseph Delecourt (sœur de Marie Françoise) et les ascendants de Jean Antoine jusqu'à Guillaume (1597) gardent leur fiche,
+  mais ne sont plus ancêtres directs. Pour revenir en arrière : `scripts/archives/2026-12-24-dervaux-correction-parents.json`, partie « avant ».
+  Suite : naissances de Guillaume Dervaux et de Marie Honoré, mariés le 2 mai 1689 (table des baptêmes 1595-1709, `h3dz4f12ltg5`) ; autres enfants Dervaux-Delecourt dans la table des baptêmes
+  (`3phxm28vwck9`, vues 176 et 177) : la table ne dit que « Jean » et « Delecourt », donc lire chaque acte pour savoir de quel couple il s'agit.
 - Arnould Joseph Trentesaux : mère Pluquet (baptême 1734) ou Florin (mariage 1758). Marie Christine Dumortier : réglé, mère Desbonnets (baptême du 26 février 1727).
 - Pierre Delreux (mort en 1766 à 91 ans) : sans doute veuf de Jeanne Bourgeois, dont trois enfants : Jacques Joseph (25 ans, marié le 2 novembre 1745 avec Marie Anne
   Joseph Desplechin), Marie Thérèse (23 ans, mariée le 21 juin 1746 avec Pierre Joseph Rose), Anne Marie (28 ans, mariée le 12 juillet 1746). Mariage non trouvé entre 1709 et 1717.
