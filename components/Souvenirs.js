@@ -4,10 +4,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import { firstYear } from '@/lib/model';
+import Modale from './Modale';
 
 const FICHIERS = (process.env.NEXT_PUBLIC_SUPABASE_URL || '') + '/storage/v1/object/public/souvenirs/';
 const MAX = 25 * 1024 * 1024;
 const TROP_LONG = 20 * 60; // 20 minutes d'enregistrement au plus
+// Ce qui est écrit ou enregistré mais pas encore envoyé : fermer la fenêtre par erreur ne le perd pas (jusqu'à ce qu'on quitte la page).
+const brouillons = {};
+const commence = (id, q = '') => { const b = brouillons[id + '|' + q]; return !!b && (!!b.voix || (b.texte || '').trim().length > 2); };
 // Le type du fichier d'après son nom : les téléphones ne le donnent pas toujours, ou sous un autre nom.
 const TYPES = {
   jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', heic: 'image/heic', pdf: 'application/pdf', txt: 'text/plain',
@@ -61,6 +65,7 @@ export default function Souvenirs({ id, p, demande = null }) { // demande : une 
   const [liste, setListe] = useState([]);
   const [form, setForm] = useState(false); // true, ou la question à laquelle on répond
   const [envoye, setEnvoye] = useState(false);
+  const [, revoir] = useState(0); // la voix en cours d'enregistrement est gardée un instant après la fermeture
   useEffect(() => {
     let vivant = true;
     setListe([]); setForm(false); setEnvoye(false);
@@ -78,19 +83,23 @@ export default function Souvenirs({ id, p, demande = null }) { // demande : une 
       {liste.map((x) => <Souvenir key={x.id} x={x}><Retirer id={x.id} onDone={() => setListe((l) => l.filter((y) => y.id !== x.id))} /></Souvenir>)}
       {envoye && <p className="sent">Merci. Votre souvenir s'affichera ici dès que Roman l'aura validé.</p>}
       {!liste.length && !envoye && <p className="arc-aide">{connu ? `Vous l'avez connu${e}, ou on vous en a parlé ? Racontez, même en deux phrases.` : 'Vous avez une lettre, un papier ou une histoire transmise ? Ajoutez-les.'}</p>}
-      <button className="souvenir-plus" onClick={() => { setForm(true); setEnvoye(false); }}>Ajouter un souvenir ou un document</button>
-      {form && <Formulaire id={id} p={p} question={form === true ? '' : form} onDone={(ok) => { setForm(false); if (ok) setEnvoye(true); }} />}
+      <button className="souvenir-plus" onClick={() => { setForm(true); setEnvoye(false); }}>{commence(id) ? 'Reprendre mon souvenir, pas encore envoyé' : 'Ajouter un souvenir ou un document'}</button>
+      {form && <Formulaire id={id} p={p} question={form === true ? '' : form} onDone={(ok) => { setForm(false); if (ok) setEnvoye(true); setTimeout(() => revoir((x) => x + 1), 600); }} />}
     </section>
   );
 }
 
 function Formulaire({ id, p, question = '', onDone }) {
-  const [genre, setGenre] = useState('texte');
-  const [titre, setTitre] = useState(question);
-  const [texte, setTexte] = useState('');
+  const cle = id + '|' + question, b0 = brouillons[cle] || {};
+  const garder = (x) => { brouillons[cle] = { ...brouillons[cle], ...x }; };
+  const [genre, setGenre] = useState(b0.voix ? 'voix' : 'texte');
+  const [titre, setTitre] = useState(b0.titre || question);
+  const [texte, setTexte] = useState(b0.texte || '');
   const [auteur, setAuteur] = useState('');
   const [fichiers, setFichiers] = useState([]);
-  const [voix, setVoix] = useState(null); // { blob, url, duree }
+  const [voix, setVoixVue] = useState(b0.voix || null); // { blob, url, duree }
+  const setVoix = (v) => { garder({ voix: v }); setVoixVue(v); }; // gardé même si la fenêtre s'est fermée pendant l'enregistrement
+  useEffect(() => { garder({ texte, titre }); }, [texte, titre]); // eslint-disable-line
   const [etat, setEtat] = useState('');
   const [occupe, setOccupe] = useState(false);
   useEffect(() => { try { setAuteur(localStorage.getItem('photo-auteur') || ''); } catch (e) { /* stockage refusé */ } }, []);
@@ -126,6 +135,7 @@ function Formulaire({ id, p, question = '', onDone }) {
           setFichiers(fichiers.slice(i + 1)); // si la suite échoue, « Envoyer » ne renvoie pas ceux qui sont arrivés
         }
       }
+      delete brouillons[cle];
       onDone(true);
     } catch (x) {
       setOccupe(false);
@@ -133,7 +143,7 @@ function Formulaire({ id, p, question = '', onDone }) {
     }
   };
   return (
-    <div className="modal" role="dialog" aria-label="Ajouter un souvenir">
+    <Modale titre="Ajouter un souvenir" onClose={() => { if (!occupe) onDone(false); }}>
       <form className="modal-card souvenir-form" onSubmit={envoyer}>
         <h3>Un souvenir de {p.n}</h3>
         {question && <p className="souvenir-question">{question}</p>}
@@ -171,7 +181,7 @@ function Formulaire({ id, p, question = '', onDone }) {
           <button type="submit" className="primary" disabled={occupe}>{occupe ? 'Envoi…' : 'Envoyer'}</button>
         </div>
       </form>
-    </div>
+    </Modale>
   );
 }
 

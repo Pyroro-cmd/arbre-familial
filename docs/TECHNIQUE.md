@@ -388,3 +388,25 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Essai fait depuis le site : la Seine-Maritime laisse afficher directement une zone cadrée sur l'acte (0,7 seconde, sans rien stocker chez nous).
 - Le champ `img` d'un élément existe déjà. Prévoir : chargement seulement quand on arrive à l'élément, clic pour agrandir, cote sous l'image.
 - Pas possible : Filae (abonnement), archives belges (compte), Marne (lien seulement). Conditions de la Seine-Maritime à vérifier avant. Lire `DESIGN.md`.
+
+## Bouton retour, fenêtres et écrans (24 décembre 2026, Roman)
+
+- `lib/retour.js` : le bouton « retour » ferme d'abord ce qui est ouvert par-dessus la page, puis revient à l'écran d'avant. Tout ce qui s'ouvre par-dessus
+  (menu, recherche du téléphone, image, formulaire, impression, personnalités, récit ouvert depuis la liste) appelle `useCouche(ouverte, fermer)`. Ne jamais appeler
+  `history.pushState` ou `history.back` ailleurs que dans ce fichier : passer par `noter` et `revenir`.
+- Étapes écrites par `App.js` : un écran (vue, forme, départ des branches), une petite carte, une fiche, un nom touché **dans** une fiche. Toucher quelqu'un
+  d'autre sur la roue remplace l'étape. `prof` = nombre de fiches par-dessus l'écran : la croix les retire toutes (`fermerFiche`), pour ne pas laisser d'étape morte.
+- L'adresse contient toujours ce que l'on voit, récit compris (`#v=recits&n=titre-du-recit`) : on peut l'envoyer à quelqu'un. La page du code garde la fin de l'adresse.
+- `components/Modale.js` : toutes les fenêtres (Échap, retour, clavier gardé dans la fenêtre). `dehors` : toucher à côté ferme aussi, jamais pour un formulaire.
+- Souvenirs : texte et voix pas encore envoyés gardés en mémoire (`brouillons`) tant que la page reste ouverte.
+- Écrans : téléphone jusqu'à 760 px ; tablette droite avec une fiche = `etroit` (barre qui défile, moins de boutons) ; téléphone couché = `couche`. Avec une fiche
+  ouverte sur ordinateur, chaque page se range à sa gauche (`.has-fiche`), rien ne passe dessous.
+- Branches : `Branches.js` calcule ce qui tient dans une carte (nom entier d'abord, puis dates, puis « père de… »).
+- Carte : `padOf` et `cadre` partent de la place vraiment libre ; l'onglet « Carte » montre toujours toute la famille (`setMapReq({ t })`).
+
+### Tests à refaire après un changement d'écran ou de navigation
+
+Dans `scripts/tests/` (Python, Playwright, moteurs WebKit = Safari et Chromium ; envois simulés, rien n'est écrit dans la base) :
+`parcours.py` (194 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
+`hasard.py` (touchers au hasard), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
+

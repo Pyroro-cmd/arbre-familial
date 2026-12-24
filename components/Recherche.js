@@ -35,7 +35,7 @@ export default function Recherche({ model, phone, ouverte, setOuverte, champ, on
   // la réponse choisie avec les flèches reste visible
   useEffect(() => { const e = ici > 0 && liste.current && liste.current.querySelector('button.on'); if (e) e.scrollIntoView({ block: 'nearest' }); }, [ici]);
 
-  const fermer = () => { setVue(false); if (champ.current) champ.current.blur(); };
+  const fermer = () => { setVue(false); setOuverte(false); if (champ.current) champ.current.blur(); };
   const choisir = ({ k, x }) => {
     // une personne : la recherche est finie ; un texte : on garde le mot, pour revenir lire les autres réponses
     if (k === 'personnes') { setQ(''); onPersonne(x); }

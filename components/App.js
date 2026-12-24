@@ -12,6 +12,7 @@ import Recits from './Recits';
 import Constellation from './Constellation';
 import Metiers from './Metiers';
 import Fil from './Fil';
+import { noter, revenir, quandRevenu, useCouche } from '@/lib/retour';
 import Portraits from './Portraits';
 import CeJour from './CeJour';
 import Imprimer from './Imprimer';
@@ -115,11 +116,13 @@ export default function App() {
   const repereRef = useRef(null);
   const pendingFocus = useRef(null); // personne à montrer dès que la vue est prête
   const pendingCadre = useRef(null); // … et à cadrer avec tous ses ancêtres
-  const lastRoot = useRef(null);
+  const la = useRef(null); // ce que montrait l'adresse la dernière fois qu'elle a été écrite
+  const depuisFiche = useRef(false); // un nom touché dans une fiche : « retour » ramène à cette fiche
+  const enRetour = useRef(false); // on vient de revenir en arrière : pas de nouvelle étape
+  const [tour, setTour] = useState(0); // demande d'écrire l'adresse encore une fois
   const recitVoulu = useRef(null); // récit demandé par l'adresse
-  const [venu, setVenu] = useState(null); // récit ouvert depuis une personne : { id, key, ou } pour y revenir
-  const venuRef = useRef(null);
-  venuRef.current = venu;
+  const [recit, setRecit] = useState(null); // récit affiché (son rang), pour l'adresse
+  const [venu, setVenu] = useState(null); // récit ouvert depuis une personne : { ou }, l'endroit où l'on revient
   const etape = useRef(false); // la prochaine adresse est une nouvelle étape : « retour » du navigateur revient en arrière
   const champ = useRef(null); // le champ de recherche
 
@@ -137,10 +140,10 @@ export default function App() {
     if (h.p) { setSelected(h.p); pendingFocus.current = h.p; }
     recitVoulu.current = h.n || null;
     // une personne de départ : pour les branches ; sur la roue, on la montre avec ses ancêtres
-    if (h.r && h.f === 'arbre') { setLieu({ root: h.r, cle: undefined }); lastRoot.current = h.r; } // le chemin est cherché une fois l'arbre chargé
+    if (h.r && h.f === 'arbre') { setLieu({ root: h.r, cle: undefined }); } // le chemin est cherché une fois l'arbre chargé
     else if (h.r) { setSelected(h.r); pendingCadre.current = h.r; }
     if (h.c === 'carole' || h.c === 'olivier') setCote(h.c);
-    if (h.f === 'arbre') { setShape('arbre'); if (GP_OF[h.b]) { setLieu({ root: GP_OF[h.b], cle: undefined }); lastRoot.current = GP_OF[h.b]; } }
+    if (h.f === 'arbre') { setShape('arbre'); if (GP_OF[h.b]) { setLieu({ root: GP_OF[h.b], cle: undefined }); } }
   }, []);
   const model = useMemo(() => (raw ? buildModel(raw) : null), [raw]);
   // une adresse avec un récit (#v=recits&n=le-debut-du-titre) : le widget du téléphone s'en sert
@@ -149,8 +152,10 @@ export default function App() {
     if (!n) return;
     recitVoulu.current = null;
     const i = (model.raw.notices || []).findIndex((x) => adresse(x.t).startsWith(n));
-    if (i >= 0) setNoticeReq({ i, t: 0 });
-  }, [model]);
+    if (i >= 0) setNoticeReq({ i, t: Date.now() });
+  }, [model, tour]);
+  // une adresse avec une personne qui n'existe pas (ou plus) : la page sans elle
+  useEffect(() => { if (model && selected && !model.P[selected]) setSelected(null); }, [model, selected]);
   // une adresse avec une personne : son chemin, ou le départ si elle est inconnue ou sans parents connus
   useEffect(() => {
     if (!model || cle !== undefined) return;
@@ -168,52 +173,69 @@ export default function App() {
     ro.current.observe(el);
   }, []);
 
-  // lien partageable
+  // roue affichée
+  const phone = !!stage && stage.w < 760;
+
+  // L'adresse dit toujours où l'on est (on peut l'envoyer à quelqu'un), et le bouton « retour » revient à l'écran d'avant :
+  // une étape par écran, par personne ouverte et par récit (règles : docs/TECHNIQUE.md, « Bouton retour »).
+  const niveau = !selected ? 0 : phone && view === 'roue' && shape === 'cercle' && mini !== false ? 1 : 2; // rien, petite carte, fiche entière
   useEffect(() => {
+    if (!model) return;
     const h = new URLSearchParams();
     if (view !== 'roue') h.set('v', view);
     if (view === 'roue' && shape === 'arbre') h.set('f', 'arbre');
     if (view === 'roue' && shape === 'cercle' && cote) h.set('c', cote);
     const deBranches = view === 'roue' && shape === 'arbre' ? root : null;
     if (deBranches) h.set('r', deBranches);
+    if (view === 'recits' && recit != null && model.raw.notices[recit]) h.set('n', adresse(model.raw.notices[recit].t));
     if (selected) h.set('p', selected);
+    const a = la.current, ecran = [view, view === 'roue' ? shape : '', deBranches].join('|');
+    const autre = !!a && !enRetour.current && (etape.current || a.ecran !== ecran);
+    const dessus = !!a && !enRetour.current && !autre && !!selected && ((niveau > a.niveau && (a.selected !== selected || a.mini !== mini)) || (depuisFiche.current && a.selected !== selected));
+    const prof = autre ? 0 : ((window.history.state || {}).prof || 0) + (dessus ? 1 : 0); // combien de fiches ouvertes par-dessus l'écran
     const s = h.toString();
-    const url = s ? '#' + s : window.location.pathname;
-    // avancer dans les branches ajoute une étape : le bouton « retour » du navigateur revient en arrière
-    if (deBranches !== lastRoot.current || etape.current) window.history.pushState({ cle }, '', url);
-    else window.history.replaceState({ cle }, '', url);
-    lastRoot.current = deBranches;
-    etape.current = false;
-  }, [view, selected, shape, root, cle, cote]);
+    noter({ cle, selCle, mini, venu, prof }, s ? '#' + s : window.location.pathname, autre || dessus, !a);
+    la.current = { ecran, selected, niveau, mini, n: h.get('n') };
+    etape.current = false; enRetour.current = false; depuisFiche.current = false;
+  }, [model, view, selected, selCle, mini, venu, shape, root, cle, cote, recit, tour]); // eslint-disable-line
+  // fermer la fiche ou la petite carte : on retire aussi ses étapes, pour que « retour » ne la rouvre pas
+  const fermerFiche = useCallback(() => {
+    setSelected(null); setSelCle(null); setMini(true);
+    const n = (window.history.state || {}).prof || 0;
+    if (n) revenir(n);
+  }, []);
+  useEffect(() => quandRevenu(() => { enRetour.current = true; setTour((t) => t + 1); }), []);
   useEffect(() => {
     const back = (e) => {
-      const h = readHash();
-      lastRoot.current = h.r || null;
-      setLieu({ root: h.r || null, cle: h.r ? (e.state ? e.state.cle : undefined) : '' });
-      // retour d'un récit : on retrouve la personne d'où l'on venait
-      const v = venuRef.current && h.v !== 'recits' ? venuRef.current : null;
-      setVenu(null);
-      setSelected(v ? v.id : h.p || null);
-      setSelCle(v ? v.cle : null);
-      if (v) { setMini(true); pendingFocus.current = v.id; }
-      setView(h.v && CONNUES.includes(h.v) ? h.v : 'roue');
+      const h = readHash(), s = e.state || {}, v = h.v && CONNUES.includes(h.v) ? h.v : 'roue';
+      enRetour.current = true;
+      setTour((t) => t + 1);
+      setLieu({ root: h.r || null, cle: h.r ? s.cle : '' });
+      setVenu(s.venu || null);
+      setSelected(h.p || null);
+      setSelCle(s.selCle || null);
+      setMini(s.mini === undefined ? true : s.mini);
+      if (h.p && la.current && (la.current.selected !== h.p || !la.current.ecran.startsWith(v + '|'))) pendingFocus.current = h.p;
+      setView(v);
       // sans cela, l'adresse revenait aux branches mais l'écran restait sur la roue
-      if (!h.v) { setShape(h.f === 'arbre' ? 'arbre' : 'cercle'); if (h.f !== 'arbre') setCote(h.c === 'carole' || h.c === 'olivier' ? h.c : null); }
+      if (v === 'roue') { setShape(h.f === 'arbre' ? 'arbre' : 'cercle'); if (h.f !== 'arbre') setCote(h.c === 'carole' || h.c === 'olivier' ? h.c : null); }
+      if (v === 'recits') { if (!h.n) setNoticeReq(null); else if (!la.current || la.current.n !== h.n) recitVoulu.current = h.n; } // déjà à l'écran : rien à rouvrir
     };
     window.addEventListener('popstate', back);
     return () => window.removeEventListener('popstate', back);
   }, []);
-
-  // roue affichée
-  const phone = !!stage && stage.w < 760;
+  useCouche(menu, () => setMenu(false));
+  useCouche(cherche && phone, () => { setCherche(false); if (champ.current) champ.current.blur(); });
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
   const couche = !!stage && !phone && stage.h < 420; // téléphone couché
   // ordinateur : une barre au-dessus de la roue (façons de regarder à gauche, réglages à droite), sur deux lignes si elle est étroite
-  const barre = phone || !stage ? 0 : couche ? 60 : stage.w - (selected ? 410 : 0) < 1000 ? 100 : 60;
+  // place de la roue ou des branches, à gauche de la fiche ouverte ; étroit : une tablette tenue droite, avec une fiche
+  const large = stage ? stage.w - (selected && !phone ? 410 : 0) : 0, etroit = !!stage && !phone && large < 560;
+  const barre = phone || !stage ? 0 : couche || view !== 'roue' ? 60 : large < (shape === 'cercle' ? 1000 : 720) ? 100 : 60;
   const bars = phone ? { top: 58, bottom: 62 } : { top: barre + (strip && !couche ? 48 : 0), bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   // le dessin ne remplit pas tout son cercle : la roue entière peut être un peu plus grande que la place libre (Roue.js la centre sur ce qui est dessiné)
-  const avail = stage ? Math.max(150, Math.floor((Math.min(phone || strip ? stage.w : stage.w - COLONNE, (stage.h - (phone ? 120 : strip && !couche ? 108 : 60)) * (phone || cote ? 1 : 1.07)) / 2 - 3) / 3) * 3) : 340;
+  const avail = stage ? Math.max(couche ? 111 : 150, Math.floor((Math.min(phone || strip ? stage.w : stage.w - COLONNE, (stage.h - (phone ? 120 : strip && !couche ? 108 : 60)) * (phone || cote ? 1 : 1.07)) / 2 - 3) / 3) * 3) : 340;
   const rond = photos ? (phone ? 26 : 30) : 0; // diamètre minimal des ronds de profil
   const opts = useMemo(() => ({ fratries: !direct, avail, rond }), [direct, avail, rond]);
   const geo = useMemo(() => (model ? model.roueDe({ ...opts, root: cote }) : null), [model, opts, cote]);
@@ -309,11 +331,13 @@ export default function App() {
   useEffect(() => {
     const k = (e) => {
       if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('.modal') || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName || '')) return;
-      setSelected(null); setSelCle(null); setMini(true); setMenu(false);
+      if (menuRef.current) setMenu(false); else fermerFiche();
     };
     window.addEventListener('keydown', k);
     return () => window.removeEventListener('keydown', k);
-  }, []);
+  }, [fermerFiche]);
+  const menuRef = useRef(false);
+  menuRef.current = menu;
   const choose = (id) => {
     if (view !== 'roue') {
       setSelected(id);
@@ -323,7 +347,13 @@ export default function App() {
     openPerson(id);
   };
 
-  if (err) return <div className="loading">Impossible de charger l'arbre. {err}</div>;
+  if (err) return (
+    <div className="loading panne">
+      <p>L'arbre ne se charge pas. Vérifiez la connexion, puis réessayez.</p>
+      <button onClick={() => window.location.reload()}>Recharger la page</button>
+      <small>Détail pour Roman ou Nils : {err}</small>
+    </div>
+  );
   if (!model) return <div className="loading"><span className="spin" />Chargement de l'arbre…</div>;
 
   const P = model.P;
@@ -349,6 +379,7 @@ export default function App() {
   };
   // case touchée sur la roue
   const toucher = (id, key) => {
+    if (!id) { fermerFiche(); return; }
     setMini(true);
     setSelected(id);
     setSelCle(id && key && !key.includes('/') ? pre + key : null);
@@ -357,16 +388,16 @@ export default function App() {
   const places = roue && selected ? geo.cases.filter((c) => c.id === selected && c.kind !== 1).map((c) => pre + c.key) : [];
   // ouvrir un récit depuis une personne ; le bouton « retour » ramène à elle
   const lireRecit = (i, id, k = null) => {
+    etape.current = true;
     if (view !== 'recits') {
-      etape.current = true;
-      setVenu({ id, cle: k, ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers' }[view === 'roue' ? shape : view] });
+      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers' }[view === 'roue' ? shape : view] });
     }
     setNoticeReq({ i, t: Date.now() });
     setView('recits');
     setSelected(null);
     setSelCle(null);
   };
-  const versQuestions = () => { etape.current = true; setVenu(null); setSelected(null); setView('questions'); };
+  const versQuestions = () => { setVenu(null); setSelected(null); setView('questions'); };
   const retour = () => { if (dessous) allerChez(dessous.id, dessous.cle); };
   // la roue a bougé : le cadre de la petite carte suit, et le texte « Vous êtes ici » quand on change d'endroit
   const surVue = (v) => {
@@ -420,10 +451,16 @@ export default function App() {
   const Couleurs = <Legende model={model} mode={colorMode} setMode={choisirCouleurs} cote={cote} onOpen={(id) => { setShowKey(false); if (parentsDe(P, id).some(Boolean)) openWheel(id); else openPerson(id); }} />;
   // téléphone : tout est dans un seul menu ; la barre du haut dit où l'on est
   const nomVue = view === 'questions' ? 'Questions' : [...SOUS, ...VIEWS].find(([k]) => k === (DANS_ARBRE.includes(view) ? sous : view))[1];
+  // un onglet montre toujours sa page de départ : la carte de toute la famille, la liste des récits
+  const onglet = (v) => {
+    if (v === 'carte') setMapReq({ t: Date.now() });
+    if (v === 'recits') { setVenu(null); if (phone) { setNoticeReq(null); setRecit(null); } }
+    setView(v);
+  };
   const ouvrir = (v, k) => {
     setMenu(false);
     if (v === 'arbre') allerA(k);
-    else { setView(v); setSelected(null); }
+    else { onglet(v); setSelected(null); }
   };
   const ouvrirMenu = () => { setAutres(DANS_ARBRE.includes(view) && !roue); setMenu(true); }; // déplié si l'on est déjà dans une autre vue de l'arbre
   const Menu = menu && (
@@ -458,14 +495,14 @@ export default function App() {
         <nav className="tabs" aria-label="Vues">
           {VIEWS.map(([k, t]) => (
             <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
-              setView(k);
+              onglet(k);
               if (k === 'roue' && selected) pendingFocus.current = selected;
               else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
             }}>{t}</button>
           ))}
         </nav>
         <Recherche model={model} phone={phone} ouverte={cherche} setOuverte={setCherche} champ={champ} onPersonne={choose}
-          onRecit={(i) => { etape.current = view !== 'recits'; setVenu(null); setNoticeReq({ i, t: Date.now() }); setView('recits'); setSelected(null); setSelCle(null); }}
+          onRecit={(i) => { etape.current = true; setVenu(null); setNoticeReq({ i, t: Date.now() }); setView('recits'); setSelected(null); setSelCle(null); }}
           onFait={(id, pos) => { choose(id); setMini(false); setCible({ id, pos, t: Date.now() }); }} />
         <a className="send-photos" href="/photos">Envoyer des photos</a>
       </header>
@@ -485,16 +522,16 @@ export default function App() {
           <>
             {cartesBr && stage && cle !== undefined && (
               <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? 410 : 0}
-                place={{ top: phone ? 78 : barre + 76, bottom: phone ? 72 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
+                place={{ top: phone ? 88 : couche ? barre + 6 : barre + 76, bottom: phone ? 72 : couche ? 10 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
                 selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} onRecit={lireRecit} />
             )}
             {shape === 'cercle' && (
               <Roue ref={wheelRef} onRecit={(id, key) => lireRecit(model.noticesBy[id][0], id, key && !key.includes('/') ? pre + key : null)} model={model} geo={geo} cle={pre} colorMode={colorMode} photos={photos} selected={selected ? { id: selected, key: selCle && selCle.startsWith(pre) ? selCle.slice(pre.length) : null } : null}
                 onSelect={toucher} onVue={surVue} fontFamily={font} inset={inset} />
             )}
-            {((shape === 'cercle' && strip) || cartesBr) && (
+            {((shape === 'cercle' && strip) || cartesBr) && !(couche && cartesBr) && (
               selected || (cartesBr && center)
-                ? <Fil model={model} id={selected || center} cle={filCle} center={cartesBr ? center : null} ligne onOpen={surFil} onHome={cartesBr ? () => allerChez(null) : () => { setSelected(null); wheelRef.current && wheelRef.current.home(); }} />
+                ? <Fil model={model} id={selected || center} cle={filCle} center={cartesBr ? center : null} ligne onOpen={surFil} onHome={cartesBr ? () => allerChez(null) : () => { fermerFiche(); wheelRef.current && wheelRef.current.home(); }} />
                 : lieuDit
                   ? <p className="fil fil-ligne fil-aide"><span><strong>Du côté {deQui(shortName(P, lieuDit.b))}</strong><br />{lieuDit.gens > 3 ? `${lieuDit.gens} générations avant ${lieuDit.de}` : lieuDit.lien}{lieuDit.gens > 3 && lieuDit.an ? `, vers ${lieuDit.an}` : ''}</span></p>
                   : <p className="fil fil-ligne fil-aide"><span>{cartesBr ? (phone ? <>Au-dessus de chaque personne : ses parents.<br />« Suite » mène à leurs ancêtres.</> : <>À droite de chaque personne : son père et sa mère.<br />Au bout d'une ligne, le bouton « ancêtres » mène plus loin.</>) : <>{phone ? 'Écartez deux doigts pour zoomer,' : 'Zoomez avec deux doigts ou avec la molette,'}<br />touchez un <i className="info-i">i</i> pour lire une histoire.</>}</span></p>
@@ -537,10 +574,10 @@ export default function App() {
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1.7)} aria-label="Zoomer" title="Zoomer (touche +)"><Icone n="plus" /></button>
                 <button onClick={() => wheelRef.current && wheelRef.current.zoom(1 / 1.7)} aria-label="Dézoomer" title="Dézoomer (touche −)"><Icone n="moins" /></button>
                 <button className="z-text" title="Touche 0" onClick={() => wheelRef.current && wheelRef.current.home()}>{phone ? 'Tout voir' : 'Voir toute la roue'}</button>
-                {!phone && <button className="z-text" onClick={() => setImpression({ root: cote })}>Imprimer</button>}
+                {!phone && !etroit && <button className="z-text" onClick={() => setImpression({ root: cote })}>Imprimer</button>}
               </>}
             </div>
-            {!cartesBr && !colonne && !carte && (phone ? showKey : true) && (
+            {!cartesBr && !colonne && !carte && !etroit && (phone ? showKey : true) && (
               <div className={'legend' + (showKey ? '' : ' closed')}>
                 {showKey ? <>{Couleurs}<p className="fil-cle"><span className="est-pere">père</span><span className="est-mere">mère</span><span className="cle-i"><i className="info-i">i</i>une histoire à lire</span></p></> : null}
                 <button className="legend-toggle" onClick={() => setShowKey(!showKey)} aria-expanded={showKey}>{showKey ? 'Fermer' : 'Les couleurs'}</button>
@@ -556,7 +593,7 @@ export default function App() {
         {view === 'questions' && <Questions model={model} onOpen={(id) => { setRaconte(null); setSelected(id); }} onRaconter={(id, q) => { setSelected(id); setRaconte({ id, q, t: Date.now() }); }} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
-          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} retour={venu && { ou: venu.ou, aller: () => window.history.back() }} onOpen={(id) => setSelected(id)} onQuestions={versQuestions}
+          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} retour={venu && { ou: venu.ou, aller: () => window.history.go(-1 - ((window.history.state || {}).prof || 0)) }} onOuvert={setRecit} onOpen={(id) => setSelected(id)} onQuestions={versQuestions}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
             onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}
@@ -565,7 +602,7 @@ export default function App() {
 
       {carte && (
         <div className="carte" role="dialog" aria-label={carte.n}>
-          <button className="close" onClick={() => setSelected(null)} aria-label="Fermer"><Icone n="fermer" /></button>
+          <button className="close" onClick={fermerFiche} aria-label="Fermer"><Icone n="fermer" /></button>
           {portraitDe(carte) ? <Rond p={carte} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(selected)}>Ajouter sa photo</a>}
           <h2>{shortName(P, selected)}</h2>
           <p>{relation(model, selected).text}</p>
@@ -582,10 +619,10 @@ export default function App() {
         <Fiche avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} raconte={view === 'questions' && raconte && raconte.id === selected ? raconte : null} inWheel={inWheel(selected)}
           others={places.length}
           onOther={() => { const i = places.indexOf(filCle), k = places[(i + 1) % places.length]; setSelCle(k); pendingFocus.current = selected; }}
-          onOpen={(id) => openPerson(id)}
+          onOpen={(id) => { depuisFiche.current = true; openPerson(id); }}
           onWheel={peutOuvrir || ((P[selected].par || []).some((x) => P[x.id]) && !roue && !cartesBr) ? () => openWheel(selected, filCle || undefined) : null}
           onPrint={(P[selected].par || []).some((x) => P[x.id]) ? () => setImpression({ root: selected }) : null}
-          onClose={() => { setSelected(null); setMini(true); }}
+          onClose={fermerFiche}
           onMap={(id) => { setMapReq({ person: id, t: Date.now() }); setMapMode('lieux'); setView('carte'); if (phone) setSelected(null); }}
           onNotice={(i) => lireRecit(i, selected, filCle)} />
       )}

@@ -99,7 +99,7 @@ export default function Metiers({ model, onOpen }) {
             les autres vivaient de leurs biens, étaient déclarées « au foyer », ou n'ont qu'une charge connue (échevin, bailli…).
           </p>
           <div className="met-filters">
-            <Seg label="Côté" value={cote} onChange={setCote} options={[['tous', 'Toute la famille'], ['c', 'Côté Carole'], ['o', 'Côté Olivier']]} />
+            <Seg label="Côté" value={cote} onChange={setCote} options={[['tous', 'Les deux'], ['c', 'Côté Carole'], ['o', 'Côté Olivier']]} />
             <Seg label="Qui" value={qui} onChange={setQui} options={[['tous', 'Tous'], ['M', 'Hommes'], ['F', 'Femmes']]} />
             <label className="met-check"><input type="checkbox" checked={directOnly} onChange={(e) => setDirectOnly(e.target.checked)} /> Ancêtres directs seulement</label>
           </div>

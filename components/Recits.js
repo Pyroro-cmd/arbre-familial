@@ -5,6 +5,7 @@ import { keyYear, century, MARQUANTS, imagesDuRecit, vuesDesLieux } from '@/lib/
 import { borner, cadrage } from '@/lib/photos';
 import Rond from './Rond';
 import CeJour from './CeJour';
+import { useCouche } from '@/lib/retour';
 
 // La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
 const fiabilite = (f) => (f >= 85 ? 'bien documenté' : f >= 65 ? 'en grande partie documenté' : f >= 45 ? 'en partie supposé' : 'surtout une hypothèse');
@@ -72,11 +73,15 @@ function Images({ liste, P, onOpen }) {
   );
 }
 
-export default function Recits({ model, openIndex, demande, retour, onOpen, onMap, onVoyage, onQuestions }) {
+export default function Recits({ model, openIndex, demande, retour, onOuvert, onOpen, onMap, onVoyage, onQuestions }) {
   const N = model.raw.notices || [];
   const [theme, setTheme] = useState('');
   const [cur, setCur] = useState(openIndex ?? null);
-  useEffect(() => { if (openIndex != null) setCur(openIndex); }, [openIndex, demande]);
+  const [deListe, setDeListe] = useState(false); // téléphone : ouvert depuis la liste, « retour » y ramène
+  useEffect(() => { if (openIndex != null) { setCur(openIndex); setDeListe(false); } }, [openIndex, demande]);
+  useEffect(() => { onOuvert(cur); }, [cur]); // eslint-disable-line
+  useCouche(deListe && cur != null, () => setCur(null));
+  const choisir = (i) => { if (cur == null) setDeListe(window.innerWidth <= 760); setCur(i); };
   const themes = useMemo(() => {
     const c = {};
     N.forEach((n) => (c[n.th] = (c[n.th] || 0) + 1));
@@ -138,7 +143,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
               {themes.map(([t, k]) => <option key={t} value={t}>{t} ({k})</option>)}
             </select>
           </label>
-          <button className="r-hasard" onClick={() => setCur(auHasard(cur))}>Lire un récit au hasard</button>
+          <button className="r-hasard" onClick={() => choisir(auHasard(cur))}>Lire un récit au hasard</button>
           <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
         </header>
         {count === 0 && <p className="r-empty">Aucun récit marquant dans ce thème. Choisissez « Tous les récits » ou un autre thème.</p>}
@@ -148,7 +153,7 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
             <ol>
               {g.rows.map(({ i, n: x, star }) => (
                 <li key={i}>
-                  <button className={cur === i ? 'on' : ''} onClick={() => setCur(i)}>
+                  <button className={cur === i ? 'on' : ''} onClick={() => choisir(i)}>
                     {images[i][0] && images[i][0].id && <Rond p={P[images[i][0].id]} className="r-vig" />}
                     <span className="r-p">{x.p}</span>
                     <span className="r-t">{star && <span className="r-star" role="img" aria-label="Récit marquant"><Icone n="etoile" t={13} /> </span>}{x.t}</span>
@@ -171,8 +176,8 @@ export default function Recits({ model, openIndex, demande, retour, onOpen, onMa
           <button className="close" onClick={() => setCur(null)} aria-label="Fermer le récit"><Icone n="fermer" /></button>
           {retour && <button className="r-retour" onClick={retour.aller}><Icone n="gauche" t={14} /> Revenir {retour.ou}</button>}
           <div className="r-nav">
-            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined}><Icone n="gauche" t={14} /> Récit précédent</button>
-            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined}>Récit suivant <Icone n="droite" t={14} /></button>
+            <button disabled={avant == null} onClick={() => setCur(avant)} title={avant != null ? N[avant].t : undefined} aria-label="Récit précédent"><Icone n="gauche" t={14} /> Précédent</button>
+            <button disabled={apres == null} onClick={() => setCur(apres)} title={apres != null ? N[apres].t : undefined} aria-label="Récit suivant">Suivant <Icone n="droite" t={14} /></button>
           </div>
           <p className="r-meta">{n.p}, {n.th}</p>
           <h2>{n.t}</h2>

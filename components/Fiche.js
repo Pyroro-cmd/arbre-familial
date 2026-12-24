@@ -1,7 +1,6 @@
 'use client';
 import Icone from './Icone';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
 import { years, relation, contextAt, firstYear, epoque, enClair, capital } from '@/lib/model';
 import { BRANCHES, FAMILLES } from '@/lib/colors';
 import { supabase } from '@/lib/supabase';
@@ -9,6 +8,7 @@ import Fil from './Fil';
 import { LigneRecit } from './InfoRecit';
 import { BlocPerso } from './Personnalites';
 import Souvenirs from './Souvenirs';
+import Modale from './Modale';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL } from '@/lib/photos';
 
 // « Archives et faits » : une seule liste, du plus ancien au plus récent (demande de Nils, 23 décembre 2026). `d` est la date
@@ -30,20 +30,11 @@ function Chips({ list, P, onOpen }) {
   );
 }
 
-// Les fenêtres (image, formulaires) s'ouvrent au-dessus de toute la page. Rangées dans la fiche, elles restaient coincées dans son
-// panneau et coupées (Safari).
-const Fenetre = ({ children }) => createPortal(children, document.body);
-
 // Grande image avec sa légende, sa source, sa licence et son badge. Se ferme avec ×, un clic à côté ou la touche Échap.
 function Visionneuse({ im, id, onClose, onRemoved }) {
-  useEffect(() => {
-    const k = (e) => { if (e.key === 'Escape') { e.stopPropagation(); onClose(); } };
-    window.addEventListener('keydown', k, true);
-    return () => window.removeEventListener('keydown', k, true);
-  }, [onClose]);
   return (
-    <div className="modal visionneuse" role="dialog" aria-label="Image" onClick={onClose}>
-      <figure className="modal-card" onClick={(e) => e.stopPropagation()}>
+    <Modale titre="Image" className="visionneuse" dehors onClose={onClose}>
+      <figure className="modal-card">
         <button className="close" onClick={onClose} aria-label="Fermer l'image"><Icone n="fermer" /></button>
         <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
         <figcaption>
@@ -59,7 +50,7 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
           {im.pos != null && <Retirer id={id} pos={im.pos} texte={im.arcText} onDone={onRemoved} />}
         </figcaption>
       </figure>
-    </div>
+    </Modale>
   );
 }
 
@@ -355,33 +346,39 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         </section>
       )}
       {vue && (
-        <Fenetre><Visionneuse im={vue.pos != null ? { ...vue, pos: rang(vue.pos) } : vue} id={id} onClose={() => setVue(null)}
-          onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} /></Fenetre>
+        <Visionneuse im={vue.pos != null ? { ...vue, pos: rang(vue.pos) } : vue} id={id} onClose={() => setVue(null)}
+          onRemoved={() => { if (vue.pos != null) setGone((g) => [...g, vue.pos]); setGoneImg((g) => [...g, vue.key]); setVue(null); }} />
       )}
-      {photoForm && <Fenetre><PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} /></Fenetre>}
-      {form && <Fenetre><CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} /></Fenetre>}
+      {photoForm && <PhotoForm id={id} name={p.n} onDone={(ok) => { setPhotoForm(false); if (ok) setPhotoSent(true); }} />}
+      {form && <CorrectionForm id={id} name={p.n} onDone={(row) => { setForm(false); if (row) setCorr([row, ...corr]); }} />}
     </aside>
   );
 }
+
+// le nom donné la dernière fois, pour ne pas le retaper
+const monNom = () => { try { return localStorage.getItem('photo-auteur') || ''; } catch (e) { return ''; } };
+const garderNom = (n) => { try { if (n.trim()) localStorage.setItem('photo-auteur', n.trim()); } catch (e) { /* stockage refusé */ } };
 
 function CorrectionForm({ id, name, onDone }) {
   const [kind, setKind] = useState('erreur');
   const [message, setMessage] = useState('');
   const [source, setSource] = useState('');
-  const [author, setAuthor] = useState('');
+  const [author, setAuthor] = useState(monNom);
   const [state, setState] = useState('');
   const send = async (e) => {
     e.preventDefault();
     if (!supabase) { setState("L'envoi n'est pas configuré sur ce site."); return; }
     if (message.trim().length < 3) { setState('Décrivez la correction en quelques mots.'); return; }
+    if (state === 'Envoi…') return; // déjà parti
     setState('Envoi…');
+    garderNom(author);
     const row = { person_id: id, kind, message: message.trim(), source: source.trim() || null, author: author.trim() || null };
     const { error } = await supabase.from('corrections').insert(row);
     if (error) { setState("Échec de l'envoi : " + error.message); return; }
     onDone({ ...row, id: Math.random().toString(36), created_at: new Date().toISOString() });
   };
   return (
-    <div className="modal" role="dialog" aria-label="Signaler une erreur">
+    <Modale titre="Signaler une erreur" onClose={() => onDone(null)}>
       <form onSubmit={send} className="modal-card">
         <h3>Corriger la fiche de {name}</h3>
         <label>Type
@@ -407,7 +404,7 @@ function CorrectionForm({ id, name, onDone }) {
           <button type="submit" className="primary">Envoyer</button>
         </div>
       </form>
-    </div>
+    </Modale>
   );
 }
 
@@ -439,7 +436,7 @@ function archiveLinks(p) {
 
 function PhotoForm({ id, name, onDone }) {
   const [file, setFile] = useState(null);
-  const [author, setAuthor] = useState('');
+  const [author, setAuthor] = useState(monNom);
   const [note, setNote] = useState('');
   const [state, setState] = useState('');
   const send = async (ev) => {
@@ -448,7 +445,9 @@ function PhotoForm({ id, name, onDone }) {
     if (!file) { setState('Choisissez une image.'); return; }
     if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) { setState('Format non accepté : choisissez un JPG, un PNG ou un WEBP.'); return; }
     if (file.size > 8 * 1024 * 1024) { setState("L'image dépasse 8 Mo. Choisissez une version plus légère."); return; }
+    if (state === 'Envoi…') return; // déjà parti
     setState('Envoi…');
+    garderNom(author);
     const ext = (file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
     const path = `${id}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
     const up = await supabase.storage.from('propositions').upload(path, file, { contentType: file.type, upsert: false });
@@ -458,7 +457,7 @@ function PhotoForm({ id, name, onDone }) {
     onDone(true);
   };
   return (
-    <div className="modal" role="dialog" aria-label="Envoyer une photo">
+    <Modale titre="Envoyer une photo" onClose={() => onDone(false)}>
       <form onSubmit={send} className="modal-card">
         <h3>Une photo de {name}</h3>
         <p className="state">Une photo, un portrait peint ou un dessin. Il s'affichera sur la fiche une fois validé par Roman. Plusieurs images ? <a href={`/photos?p=${id}`}>Envoyez-les ensemble</a>.</p>
@@ -478,6 +477,6 @@ function PhotoForm({ id, name, onDone }) {
           <button type="submit" className="primary">Envoyer la photo</button>
         </div>
       </form>
-    </div>
+    </Modale>
   );
 }

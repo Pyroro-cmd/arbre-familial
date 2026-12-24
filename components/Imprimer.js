@@ -3,6 +3,7 @@
 // à imprimer, à enregistrer en PDF ou en image. La roue est dessinée par Roue.js, à la finesse de l'impression,
 // dans un cadre hors de l'écran, puis posée sur la page.
 import Icone from './Icone';
+import Modale from './Modale';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import Roue, { PERE, MERE } from './Roue';
@@ -113,7 +114,7 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
 
   const nom = (titre.trim() || 'Roue').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '');
   return (
-    <div className="modal impression" role="dialog" aria-label="Imprimer la roue">
+    <Modale titre="Imprimer la roue" className="impression" onClose={onClose}>
       <div className="modal-card">
         <button className="close" onClick={onClose} aria-label="Fermer"><Icone n="fermer" /></button>
         <h3>Imprimer {root ? 'cette roue' : "l'arbre"}</h3>
@@ -141,6 +142,6 @@ export default function Imprimer({ model, root, cle, direct, colorMode, photos, 
         <Roue ref={wheel} model={model} geo={geo} cle={cle} colorMode={colorMode} photos={photos} selected={null} onSelect={() => {}} fontFamily={fontFamily} finesse={finesse} />
       </div>
       {image && createPortal(<><style>{`@page { size: ${format} landscape; margin: 0; }`}</style><img className="impression-page" src={image} alt="" /></>, document.body)}
-    </div>
+    </Modale>
   );
 }

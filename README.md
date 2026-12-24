@@ -127,3 +127,6 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 ## Vue Arbre
 
 Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, « Les deux / Carole / Olivier » choisit le départ), Portraits, Lignées, Constellation.
+
+**Retour et liens** : le bouton « retour » du téléphone ferme la fiche, le menu ou l'image, puis revient à l'écran d'avant. L'adresse de la page peut être
+envoyée à quelqu'un : elle ouvre la même personne ou le même récit, même après la page du code.

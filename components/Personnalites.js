@@ -6,6 +6,7 @@ import { PERSONNALITES, TYPES, SURETE, persoBy, imgPerso } from '@/lib/personnal
 import { shortName } from '@/lib/names';
 import { borner, cadrage } from '@/lib/photos';
 import Icone from './Icone';
+import { useCouche } from '@/lib/retour';
 
 const recitDe = (model, p) => (p.n ? (model.raw.notices || []).findIndex((x) => x.t.startsWith(p.n)) : -1);
 
@@ -55,6 +56,7 @@ function Une({ model, p, lien, proches, onOpen, onRecit }) {
 function Fenetre({ model, id, onOpen, onRecit, onClose }) {
   const [toutes, setToutes] = useState(!id);
   const ref = useRef(null);
+  useCouche(true, onClose);
   useEffect(() => {
     const d = ref.current, avant = document.activeElement;
     d.showModal();

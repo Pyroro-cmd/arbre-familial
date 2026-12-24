@@ -6,6 +6,8 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
   const ref = useRef(null);
   const S = useRef({ rx: -0.35, ry: 0.6, z: 1, auto: true, hover: null, w: 800, h: 600, dpr: 1, drag: null });
   const [hover, setHover] = useState(null);
+  const [pres, setPres] = useState(false); // on a zoomé : le texte s'efface pour laisser voir les noms
+  const intro = useRef(null);
   const pts = model.raw.ciel || [];
 
   useEffect(() => {
@@ -17,13 +19,17 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
       st.w = r.width; st.h = r.height; st.dpr = Math.min(2, window.devicePixelRatio || 1);
       c.width = r.width * st.dpr; c.height = r.height * st.dpr;
       c.style.width = r.width + 'px'; c.style.height = r.height + 'px';
+      // le dessin prend la place que le texte laisse : en dessous sur un écran étroit, à sa droite sur un écran moyen
+      const t = intro.current, bas = t.offsetTop + t.offsetHeight, dr = t.offsetLeft + t.offsetWidth, haut = c.parentElement.clientHeight > r.height ? 0 : t.offsetTop - 16;
+      const dessous = r.width < 760 || (r.width < 1000 && r.height > r.width), cote = !dessous && r.width < 1300;
+      st.zone = dessous ? { x: 0, y: bas, w: r.width, h: r.height - bas } : cote ? { x: dr, y: haut, w: r.width - dr, h: r.height - haut } : { x: 0, y: haut, w: r.width, h: r.height - haut };
     };
     resize();
     const ro = new ResizeObserver(resize);
     ro.observe(c.parentElement);
     let proj = [];
     const project = () => {
-      const { rx, ry, z, w, h } = st;
+      const { rx, ry, z } = st, { x: zx, y: zy, w, h } = st.zone;
       const cy = Math.cos(ry), sy = Math.sin(ry), cx = Math.cos(rx), sx = Math.sin(rx);
       const scale = Math.min(w, h) / 12 * z;
       proj = pts.map((p) => {
@@ -31,7 +37,7 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
         const x1 = x * cy + zz * sy, z1 = -x * sy + zz * cy;
         const y1 = y * cx - z1 * sx, z2 = y * sx + z1 * cx;
         const f = 6 / (6 + z2);
-        return { p, X: w / 2 + x1 * scale * f, Y: h / 2 + y1 * scale * f, f, d: z2 };
+        return { p, X: zx + w / 2 + x1 * scale * f, Y: zy + h / 2 + y1 * scale * f, f, d: z2 };
       });
       return Object.fromEntries(proj.map((q) => [q.p.id, q]));
     };
@@ -103,15 +109,24 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
       raf = requestAnimationFrame(draw);
     };
     raf = requestAnimationFrame(draw);
-    const pick = (x, y) => {
-      let best = null, bd = 14;
+    const pick = (x, y, bd = 14) => {
+      let best = null;
       for (const q of proj) { const d = Math.hypot(q.X - x, q.Y - y); if (d < bd) { bd = d; best = q.p.id; } }
       return best;
     };
     const pos = (e) => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-    const down = (e) => { c.setPointerCapture(e.pointerId); st.drag = { p: pos(e), moved: 0 }; };
+    const doigts = new Map();
+    const ecart = () => { const [a, b] = [...doigts.values()]; return Math.max(20, Math.hypot(a[0] - b[0], a[1] - b[1])); };
+    const zoomer = (k) => { st.z = Math.min(4, Math.max(0.6, st.z * k)); setPres(st.z > 1.15); };
+    const down = (e) => {
+      c.setPointerCapture(e.pointerId);
+      doigts.set(e.pointerId, pos(e));
+      st.drag = { p: pos(e), moved: doigts.size > 1 ? 99 : 0, pince: doigts.size > 1 ? ecart() : 0 };
+    };
     const move = (e) => {
       const p = pos(e);
+      if (doigts.has(e.pointerId)) doigts.set(e.pointerId, p);
+      if (st.drag && doigts.size > 1) { const n = ecart(); zoomer(n / st.drag.pince); st.drag.pince = n; st.auto = false; return; }
       if (st.drag) {
         const dx = p[0] - st.drag.p[0], dy = p[1] - st.drag.p[1];
         st.ry += dx * 0.006; st.rx += dy * 0.006; st.drag.p = p; st.drag.moved += Math.abs(dx) + Math.abs(dy);
@@ -124,26 +139,32 @@ export default function Constellation({ model, selected, onOpen, fontFamily }) {
     };
     const up = (e) => {
       const p = pos(e);
-      if (st.drag && st.drag.moved < 5) { const id = pick(p[0], p[1]); if (id) onOpen(id); }
+      doigts.delete(e.pointerId);
+      if (doigts.size) { st.drag = { p: [...doigts.values()][0], moved: 99, pince: 0 }; return; }
+      if (st.drag && st.drag.moved < 5 && e.type === 'pointerup') { const id = pick(p[0], p[1], e.pointerType === 'mouse' ? 14 : 22); if (id) { st.auto = false; onOpen(id); } }
       st.drag = null;
     };
-    const wheel = (e) => { e.preventDefault(); st.z = Math.min(4, Math.max(0.6, st.z * Math.exp(-e.deltaY * 0.0015))); };
+    const wheel = (e) => { e.preventDefault(); zoomer(Math.exp(-e.deltaY * 0.0015)); };
+    // sans cela, le téléphone envoie un second toucher à la fiche qui vient de s'ouvrir sous le doigt
+    const fin = (e) => { if (e.cancelable) e.preventDefault(); };
+    c.addEventListener('touchend', fin, { passive: false });
+    c.addEventListener('pointercancel', up);
     c.addEventListener('pointerdown', down); c.addEventListener('pointermove', move); c.addEventListener('pointerup', up);
     c.addEventListener('wheel', wheel, { passive: false });
     return () => {
       cancelAnimationFrame(raf); ro.disconnect();
       c.removeEventListener('pointerdown', down); c.removeEventListener('pointermove', move); c.removeEventListener('pointerup', up);
-      c.removeEventListener('wheel', wheel);
+      c.removeEventListener('wheel', wheel); c.removeEventListener('touchend', fin); c.removeEventListener('pointercancel', up);
     };
-  }, [pts, model, selected, onOpen, fontFamily]);
+  }, [pts, model, selected, fontFamily]); // eslint-disable-line
 
   const hp = hover && pts.find((p) => p.id === hover.id);
   return (
     <div className="ciel">
       <canvas ref={ref} aria-label={`Constellation des ${pts.length} personnes les plus proches`} />
-      <div className="ciel-intro">
+      <div className={'ciel-intro' + (pres ? ' efface' : '')} ref={intro}>
         <h2>Constellation</h2>
-        <p>Les {pts.length} personnes les plus proches de Carole et Olivier, reliées à leurs parents. Plus un point est loin du centre, plus la génération est ancienne. Une couleur par grand-parent ; en gris, les frères, sœurs et proches. Faites glisser pour tourner, touchez un point pour ouvrir sa fiche.</p>
+        <p>Les {pts.length} personnes les plus proches de Carole et Olivier, reliées à leurs parents.<span> Plus un point est loin du centre, plus la génération est ancienne. Une couleur par grand-parent ; en gris, les frères, sœurs et proches.</span> Faites glisser pour tourner, touchez un point pour ouvrir sa fiche.</p>
       </div>
       {hp && (
         <div className="tip" style={{ left: hover.x + 14, top: hover.y + 14 }}>

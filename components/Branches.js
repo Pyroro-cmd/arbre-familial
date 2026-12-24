@@ -11,6 +11,14 @@ import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
 import { EtoilePerso } from './Personnalites';
+import { portraitDe } from '@/lib/photos';
+
+// Combien de lignes prend un texte, avec n caractères par ligne (coupé entre les mots et après un trait d'union).
+function lignesDe(texte, n) {
+  let l = 1, x = 0;
+  for (const m of texte.split(/(?<=[ -])/)) { const k = m.trimEnd().length; if (x && x + k > n) { l++; x = 0; } x += m.length; }
+  return l;
+}
 
 export default function Branches({ model, root, cle, stage, phone, place, dessous, selected, fiche = 0, onSelect, onRoot, onRecit, onRetour }) {
   const P = model.P;
@@ -19,7 +27,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
   // autant de générations que l'écran en montre avec des cartes lisibles
   const gens = useMemo(() => {
     let n = 1;
-    if (phone) while (n < 3 && base.length * 2 ** (n + 1) * 86 <= W && (n + 2) * 150 <= Ht) n++;
+    if (phone) while (n < 3 && base.length * 2 ** (n + 1) * 86 <= W && (n + 2) * 148 <= Ht) n++;
     else while (n < 4 && base.length * 2 ** (n + 1) * 58 <= Ht && (n + 2) * 188 + SUITE <= W) n++;
     return n;
   }, [W, Ht, phone, base.length]);
@@ -46,10 +54,11 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
   const pas = phone ? 0 : (W - SUITE) / cols;
   const box = (c) => {
     if (phone) {
-      const w = W / c.n, bas = 72, h = c.g ? Math.min(haut - 56, 150) : bas; // la personne de départ : une carte basse
-      return { left: place.left + c.i * w + 3, width: w - 6, top: c.g ? place.top + Ht - bas - c.g * haut + (haut - h) / 2 : place.top + Ht - bas, height: h };
+      const w = W / c.n, bas = 72, h = c.g ? Math.min(haut - 52, 160) : bas; // la personne de départ : une carte basse
+      const j = w < 90 ? 2 : 3; // écart entre deux cartes
+      return { left: place.left + c.i * w + j, width: w - 2 * j, top: c.g ? place.top + Ht - bas - c.g * haut + (haut - h) / 2 : place.top + Ht - bas, height: h };
     }
-    const h = Ht / c.n, ch = Math.min(h - 8, 92);
+    const h = Ht / c.n, ch = Math.min(h - 8, pas < 220 ? 112 : 92);
     return { left: place.left + c.g * pas, width: pas - 40, top: place.top + c.i * h + (h - ch) / 2, height: ch };
   };
   const trait = (c) => {
@@ -69,7 +78,7 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
 
   return (
     <div className={'branches' + (phone ? ' br-tel' : '')} style={decale ? { transform: `translateX(${-decale}px)` } : undefined}>
-      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: box(cartes[0]).top - 54 }} onClick={onRetour}><Icone n="gauche" t={14} /> Revenir {dessous.id ? 'chez ' + prenom(P, dessous.id) : 'à Carole et Olivier'}</button>}
+      {!phone && root && dessous && <button className="fil-retour br-retour" style={{ left: box(cartes[0]).left, top: Math.max(place.top - 6, box(cartes[0]).top - 54) }} onClick={onRetour}><Icone n="gauche" t={14} /> Revenir {dessous.id ? 'chez ' + prenom(P, dessous.id) : 'à Carole et Olivier'}</button>}
       <svg width={stage.w} height={stage.h} aria-hidden="true">
         {liens.map((c) => <path key={c.key} d={trait(c)} className={c.id ? 'tr-' + c.role : 'tr-vide'} />)}
       </svg>
@@ -78,14 +87,19 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
         if (!c.id) return <div key={c.key} className="br-carte br-vide" style={b}>{c.role === 'pere' ? 'Père inconnu' : 'Mère inconnue'}</div>;
         const p = P[c.id], sait = parentsDe(P, c.id).some(Boolean);
         const n = bout && sait ? auDessus(model, c.id).n : 0;
-        const dates = (phone ? c.g > 0 : b.height >= (shortName(P, c.id).length > 20 ? 84 : 62)) && years(p);
+        // ce qui tient dans la carte : le nom toujours en entier, puis les dates et « père de… » s'il reste de la place
+        const nom = shortName(P, c.id), serre = !phone && b.width < 180, place_ = b.width - (phone ? 10 : serre ? 20 : 32) - (portraitDe(p) && !phone ? (serre ? 44 : 56) : 0);
+        const nl = lignesDe(nom, place_ / (phone ? 7.9 : 8.4)), libre = b.height - 10 - (phone && portraitDe(p) ? 40 : 0) - nl * 19;
+        const role = c.role && (c.role === 'pere' ? 'père' : 'mère'), long = role && `${role} ${deQui(prenom(P, c.enfant))}`;
+        const rl = role ? lignesDe(long, place_ / 6.6) : 0, dates = (phone ? c.g > 0 : true) && years(p) && libre >= (rl > 1 && libre < 36 + 17 ? 17 : rl * 17) + 17 && years(p);
+        const mot = role && (libre - (dates ? 17 : 0) >= rl * 17 - 1 ? long : libre - (dates ? 17 : 0) >= 16 ? role : null);
         return (
-          <div key={c.key} className={'br-carte' + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
+          <div key={c.key} className={'br-carte' + (bout ? ' br-bout' : '') + (serre ? ' br-serre' : '') + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
             <button className="br-nom" style={c.g ? { '--b': (BRANCHES[model.branchOf[c.id]] || {}).c } : undefined} onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
               <Rond p={p} />
               <span>
-                {c.role && <small>{c.role === 'pere' ? 'père' : 'mère'} {deQui(prenom(P, c.enfant))}</small>}
-                <strong>{shortName(P, c.id)}</strong>
+                {mot && <small>{mot}</small>}
+                <strong>{nom}</strong>
                 {dates && <em>{dates}</em>}
               </span>
             </button>

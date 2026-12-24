@@ -3,6 +3,7 @@ import Icone from './Icone';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import { BRANCHES, BRANCH_ORDER, FAMILLES, FAMILY_ORDER, THREAD, deep } from '@/lib/colors';
 import { contextAt, epoque, capital } from '@/lib/model';
+import { shortName } from '@/lib/names';
 import { makeOrigins, REGIONS, REGION_ORDER, SOCLE } from '@/lib/origines';
 
 const STYLE = 'https://tiles.openfreemap.org/styles/positron';
@@ -20,10 +21,15 @@ const EUROPE = [[-6, 37], [34, 57]];
 // téléphone : l'ouest de l'Europe seulement, sinon les lieux de la famille sont trop petits pour être touchés
 const OUEST = [[-5.5, 42.5], [12, 52]];
 const petit = () => window.innerWidth <= 760;
-const cadre = () => (petit() ? OUEST : EUROPE);
-// place libre : à droite du panneau sur grand écran, sous le panneau sur téléphone
-const padOf = (panel) => (petit() ? { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 60) + 24, bottom: 84, left: 16, right: 16 }
-  : window.innerWidth > 900 ? { top: 60, bottom: 110, left: 370, right: 40 } : { top: 40, bottom: 120, left: 20, right: 20 });
+// place libre : à droite du panneau sur grand écran, sous le panneau sur téléphone (le panneau est caché quand une fiche prend la place)
+function padOf(panel) {
+  const boite = panel && panel.parentNode, w = boite ? boite.clientWidth : window.innerWidth, h = boite ? boite.clientHeight : window.innerHeight;
+  if (petit()) return { top: (panel ? Math.min(panel.offsetHeight, window.innerHeight * 0.4) : 60) + 24, bottom: 84, left: 16, right: 16 };
+  const bas = h < 460; // téléphone couché
+  return { top: bas ? 14 : 50, bottom: bas ? 76 : 110, left: (panel && panel.offsetWidth ? panel.offsetWidth + 16 : 0) + 14, right: w < 900 ? 24 : 40 };
+}
+// peu de place : seulement l'ouest de l'Europe
+const cadre = (panel) => { const p = padOf(panel), w = panel ? panel.parentNode.clientWidth : window.innerWidth; return petit() || w - p.left - p.right < 640 ? OUEST : EUROPE; };
 
 // Noms de pays et de villes en français (le fond de carte les donne en anglais et dans la langue locale).
 function enFrancais(map) {
@@ -45,6 +51,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   const [plus, setPlus] = useState(false); // téléphone : le reste du panneau, replié au départ pour laisser voir la carte
   const mapRef = useRef(null);
   const [ready, setReady] = useState(false);
+  const [panne, setPanne] = useState(false); // le fond de carte (openfreemap.org) ne répond pas
   const [year, setYear] = useState(yearProp || Y1);
   const [playing, setPlaying] = useState(false);
   const [branches, setBranches] = useState(() => new Set(BRANCH_ORDER));
@@ -56,8 +63,8 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   const geo = model.raw.geo;
   const voyages = model.raw.voyages || [];
 
-  useEffect(() => { if (person) { setFocusPerson(person); setActiveVoyage(null); } }, [person, demande]);
-  useEffect(() => { if (voyage) { setActiveVoyage(voyage); setFocusPerson(null); } }, [voyage, demande]);
+  // une nouvelle demande : une personne, un voyage, ou (l'onglet « Carte ») toute la famille
+  useEffect(() => { setFocusPerson(person || null); setActiveVoyage(voyage || null); }, [person, voyage, demande]);
   useEffect(() => { if (yearProp) setYear(yearProp); }, [yearProp, demande]);
 
   // événements géolocalisés
@@ -117,12 +124,19 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     import('maplibre-gl').then(({ default: maplibregl }) => {
       if (cancelled) return;
       map = new maplibregl.Map({
-        container: el.current, style: STYLE, bounds: cadre(), fitBoundsOptions: { padding: padOf(panel.current) }, minZoom: 2, maxZoom: 13,
+        container: el.current, style: STYLE, bounds: cadre(panel.current), fitBoundsOptions: { padding: padOf(panel.current) }, minZoom: 2, maxZoom: 13,
         attributionControl: { compact: true }, cooperativeGestures: false,
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
       mapRef.current = map;
+      let prete = false;
+      map.on('error', (e) => {
+        if (e.error && e.error.name === 'AbortError') return; // carte quittée avant la fin du chargement
+        if (!prete) setPanne(true); else console.warn('Carte :', e.error && e.error.message);
+      });
       map.on('load', () => {
+        prete = true;
+        setPanne(false);
         enFrancais(map);
         const empty = { type: 'FeatureCollection', features: [] };
         ['places', 'moves', 'route', 'stops', 'life', 'orig', 'orig-arrows'].forEach((id) => map.addSource(id, { type: 'geojson', data: empty }));
@@ -176,7 +190,11 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
         setReady(true);
       });
     });
-    return () => { cancelled = true; map && map.remove(); mapRef.current = null; };
+    return () => {
+      cancelled = true;
+      if (map) { if (map.style) map.style.on('error', () => {}); map.remove(); } // quittée en plein chargement : ce n'est pas une erreur
+      mapRef.current = null;
+    };
   }, []);
 
   // lieux (selon l'année et les branches)
@@ -239,7 +257,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
     if (mode === 'origines') setYear(Y1);
     // un parcours ou un voyage demandé garde son propre cadrage
     else if (focusPerson || activeVoyage) return;
-    map.fitBounds(cadre(), { padding: padOf(panel.current), duration: 1000 });
+    map.fitBounds(cadre(panel.current), { padding: padOf(panel.current), duration: 1000 });
   }, [ready, mode]); // eslint-disable-line
   useEffect(() => {
     const map = mapRef.current;
@@ -310,6 +328,9 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
 
   const ditCarte = CARTES.find(([k]) => k === mode) || CARTES[0];
   const suivi = activeVoyage && voyages.find((v) => v.id === activeVoyage);
+  const suiviP = !suivi && mode !== 'origines' && focusPerson && model.P[focusPerson];
+  const lieuxP = suiviP ? [...new Set(evs.filter((e) => e.ids.includes(focusPerson)).sort((a, b) => a.y - b.y).map((e) => e.pl))] : [];
+  const touteLaCarte = () => mapRef.current && mapRef.current.fitBounds(cadre(panel.current), { padding: padOf(panel.current), duration: 1000 });
   const yr = Math.round(year);
   const ctx = contextAt(model.raw.frise, yr);
   const toggleBranch = (k) => setBranches((s) => { const n = new Set(s); n.has(k) ? n.delete(k) : n.add(k); return n.size ? n : new Set(BRANCH_ORDER); });
@@ -318,6 +339,7 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
   return (
     <div className="map-view">
       <div ref={el} className="map" />
+      {panne && !ready && <p className="map-panne" role="status">Le fond de carte ne se charge pas. Vérifiez la connexion, puis rechargez la page. Le reste du site fonctionne.</p>}
       <div ref={panel} className={'map-panel' + (plus ? '' : ' court')}>
         <div className="seg" role="tablist" aria-label="Affichage de la carte">
           {CARTES.map(([k, t]) => (
@@ -325,9 +347,11 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           ))}
         </div>
         <div className="map-dit">
-          <h2>{suivi ? suivi.titre : ditCarte[2]}</h2>
-          {!suivi && <p className="hint">{mode === 'origines' && <span className="badge-est">Estimation</span>} {ditCarte[3]}</p>}
-          {suivi && <button className="linkbtn" onClick={() => { setActiveVoyage(null); mapRef.current && mapRef.current.fitBounds(cadre(), { padding: padOf(panel.current), duration: 1000 }); }}>Revenir à tous les trajets</button>}
+          <h2>{suivi ? suivi.titre : suiviP ? `Où a vécu ${shortName(model.P, focusPerson)} ?` : ditCarte[2]}</h2>
+          {suiviP && <p className="hint">{lieuxP.length > 1 ? `${lieuxP.length} lieux connus, reliés dans l'ordre de sa vie.` : lieuxP.length ? `Un seul lieu connu : ${lieuxP[0]}.` : 'Aucun lieu connu pour le moment.'}</p>}
+          {!suivi && !suiviP && <p className="hint">{mode === 'origines' && <span className="badge-est">Estimation</span>} {ditCarte[3]}</p>}
+          {suivi && <button className="linkbtn" onClick={() => { setActiveVoyage(null); touteLaCarte(); }}>Revenir à tous les trajets</button>}
+          {suiviP && <button className="linkbtn" onClick={() => { setFocusPerson(null); touteLaCarte(); }}>Revenir à toute la famille</button>}
         </div>
         <button className="map-plus-btn" onClick={() => setPlus(!plus)} aria-expanded={plus}>
           {plus ? 'Replier' : { lieux: 'Choisir une branche', migrations: 'Choisir une branche ou un grand voyage', origines: 'Voir la liste des régions' }[mode]}
@@ -389,12 +413,6 @@ export default function MapView({ model, mode, setMode, person, voyage, year: ye
           </ul>
           </Fragment>
         ))}
-        {focusPerson && model.P[focusPerson] && (
-          <div className="focus">
-            <span>Parcours de <strong>{model.P[focusPerson].n}</strong></span>
-            <button onClick={() => setFocusPerson(null)}>Tout afficher</button>
-          </div>
-        )}
         {mode === 'migrations' && <div className="voyages">
           <h3>Grands voyages : touchez-en un pour le suivre</h3>
           {voyages.map((v) => (
@@ -469,10 +487,10 @@ function fitTo(map, coords, delay = 0, panel = null) {
   if (!coords.length) return;
   let w = 180, s = 90, e = -180, n = -90;
   coords.forEach(([x, y]) => { w = Math.min(w, x); e = Math.max(e, x); s = Math.min(s, y); n = Math.max(n, y); });
-  const pad = window.innerWidth > 900 ? { top: 80, bottom: 120, left: 380, right: 80 } : { ...padOf(panel), left: 40, right: 40 };
   setTimeout(() => {
+    const p = padOf(panel), pad = petit() ? { ...p, left: 40, right: 40 } : { ...p, left: p.left + 24, right: p.right + 30, top: p.top + 10 };
     if (map._removed) return; // la carte a été quittée entre-temps
-    if (w === e && s === n) map.flyTo({ center: [w, s], zoom: 9 });
+    if (w === e && s === n) map.flyTo({ center: [w, s], zoom: 9, padding: pad });
     else map.fitBounds([[w, s], [e, n]], { padding: pad, maxZoom: 9, duration: 1200 });
   }, delay);
 }
