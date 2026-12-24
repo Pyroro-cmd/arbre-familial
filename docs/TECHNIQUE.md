@@ -381,3 +381,10 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Avantage : la publication ne dépendrait plus de Vercel, donc le dépôt pourrait repasser en privé sans bloquer Nils.
 - **À régler avant le pays de l'hébergeur** : `public/data/` est lisible par tous dans le dépôt public, sans le code d'accès ; les tables
   Supabase se lisent avec la clé publique. Retirer le fichier ne suffit pas (l'historique le garde) : c'est le dépôt qu'il faut fermer.
+
+## Aperçu des archives sur les fiches (idée de Nils, 24 décembre 2026 ; pas commencé)
+
+- Environ 2 000 éléments d'archives ; 486 pointent vers une vue précise, soit 158 images différentes (Nord 332, Seine-Maritime 71, Bordeaux 23, Yonne 16…).
+- Essai fait depuis le site : la Seine-Maritime laisse afficher directement une zone cadrée sur l'acte (0,7 seconde, sans rien stocker chez nous).
+- Le champ `img` d'un élément existe déjà. Prévoir : chargement seulement quand on arrive à l'élément, clic pour agrandir, cote sous l'image.
+- Pas possible : Filae (abonnement), archives belges (compte), Marne (lien seulement). Conditions de la Seine-Maritime à vérifier avant. Lire `DESIGN.md`.

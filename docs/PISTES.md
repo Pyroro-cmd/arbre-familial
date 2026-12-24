@@ -992,7 +992,7 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
 - **Rien trouvé en ligne** sur les parents de François Certain (v. 1688 - v. 1751) et de Jeanne Angélique Gimay. À lire aux Archives de la Seine-Maritime :
   leur mariage à Bléville en 1736, puis le mariage Certain-Vivier de 1767. Un Charles Gimay est mort à Octeville en 1692 ([liste](https://gghsm.forumpro.fr/t36-octeville)) : paroisse voisine à essayer.
 
-## Carte : frontières et États selon l'année (idée de Nils, 24 décembre 2026 ; proposée, pas commencée)
+## Carte : frontières et États selon l'année (24 décembre 2026 ; **refusée par Nils**)
 
 - **Déjà dans le site mais jamais affiché** : `regions` dans `public/data/geo.json` (aussi `site_assets`), 20 régions avec l'État qui les gouverne, de 1300 à
   aujourd'hui (Flandre wallonne : bourguignonne, espagnole en 1556, française en 1668…). Il manque le contour de chaque région : à construire en regroupant
@@ -1004,3 +1004,19 @@ Recherches faites sur internet seulement (ordinateur de Nils éteint). Rien de c
 - **Proposition** : un bouton « Frontières de l'époque » par-dessus les trois cartes (pas un quatrième onglet, décision de Roman), une couleur par État, une phrase
   quand on touche un lieu, arrêts du curseur aux grandes dates (1556, 1668, 1678, 1713, 1795, 1815, 1830).
 - **Autres idées** : filtre par État de naissance, trajets qui passent une frontière, période (de… à…), type d'événement, preuve lue ou non, cartes anciennes en fond.
+
+## Branche Certain : actes lus aux Archives de la Seine-Maritime (24 décembre 2026, Nils)
+
+- **Lus** : mariages Certain-Gimay (Bléville, 6 février 1736), Certain-Vivier (Bléville, 27 juillet 1767), Poret-Leleu (Vattetot, 4 février 1725), Poret-Letellier (Vattetot,
+  10 janvier 1752), Letellier-Friboulet (Criquebeuf, février **1731**, et non 1730) ; baptêmes de Jacques Poret (26 septembre 1725) et de Marie Anne Poret (16 janvier 1752).
+- **Doutes levés** : le mari de Catherine Leleu est Pierre Poret ; Marie « Legembre » est bien écrit ainsi ; la mère de Suzanne Friboulet est Geneviève Chicot.
+- **Reste** : baptême de François Certain (registres de Bléville de 1686, 1690, 1691, 1692, 1696, 1697 ; 1687 presque illisible), sa sépulture (après le milieu de 1752 ?), mariage de François
+  Certain et de Marie Morin, baptême de Jeanne Angélique Gimay (1705-1707, 1712-1714), mariage de Jean Vivier et de Marguerite Martin, parents de Pierre Poret (Pierre et Geneviève Heuzé ?),
+  mariages de 1678 (Froberville) et de 1700 (Les Loges).
+- **À rattacher** : François et Guillaume Certain, frères, à Bléville en 1689 ; Jean Certain, mort à Bléville le 20 janvier 1751 à 45 ans, avec deux fils, Jean et Jean-Baptiste
+  (4 E 2740, vue 19) ; Charles Certain, témoin en 1736 ; André Certain, cousin germain, tuteur en 1767.
+- **Méthode AD76** : `/archive/resultats/etatcivil/n:113?RECH_S=<commune>&RECH_unitdate_debut=…&RECH_unitdate_fin=…&type=etatcivil` (20 résultats au plus), puis `/ark:/50278/<id>/manifest` ;
+  image : `<adresse>/<x,y,l,h>/<largeur>,/0/default.jpg` (largeur jamais plus grande que la zone demandée).
+
+**Tourcoing, table des sépultures 1656-1716** (`0dtgv3p4zsj9`, vues 35-36 et 80) : Guillaume Dervaux en 1706, 1709 et 1711 ; Jean Dervaux en 1671 et 1709 ; Marie Honoré en 1715.
+La table ne donne ni le jour ni le conjoint : actes à lire dans le registre 1694-1715 (`zk3lwv9g2qnd`).
