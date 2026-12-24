@@ -336,3 +336,21 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Images : champ `img`, une liste `{ f, t, c, u, v }` = fichier dans `public/images/personnalites/`, légende, crédit (auteur et licence), page d'origine, cadrage `{ x, y, r }` (centre du visage en part de la largeur et de la hauteur, rayon en part de la largeur) ; sans `v`, l'image est montrée entière (armoiries, tombe, objet). La première sert de vignette ; toucher l'ouvre sur place. Les récits dont le titre commence par `n` les montrent aussi (`imagesDuRecit`, quatre images au plus).
 - `borner(v)` (`lib/photos.js`), à mettre dans `onLoad` : ramène un cadrage qui dépasserait du bord de l'image.
 - Wikimedia : essais serrés = attente de 10 minutes (`retry-after: 600`). Demander les largeurs standard (960), une image à la fois, 50 secondes après un refus.
+
+## Hébergement européen (étude du 24 décembre 2026, rien n'est décidé)
+
+- Aujourd'hui : Vercel (société américaine, fonctions à Washington par défaut, pas de `vercel.json` dans le dépôt) et Supabase
+  (société américaine, base à Francfort). Taille réelle : base 22 Mo, images 60 Mo.
+- **Candidat : alwaysdata**, offre Free (société et serveurs à Paris, 0 € à vie, usage personnel, sans carte) : 1 Go de disque, 256 Mo de
+  mémoire, un quart de processeur, 3 jours de sauvegardes, adresse en `alwaysdata.net` seulement, pas de « services » permanents
+  (un site Node.js reste permis). Au-dessus : 5 € HT par mois. Mesure faite avec une fausse base locale de 3 366 personnes et
+  `--max-old-space-size=160` : 84 Mo au repos, 147 Mo après 3 lectures, 195 Mo au plus avec 8 lectures en même temps. Ça passe, avec peu de
+  marge. Construire le site ailleurs (GitHub Actions), pas sur alwaysdata. À confirmer par un vrai essai.
+- Autres : Scaleway (France), pas tout à fait gratuit (base à partir d'environ 0,10 € par mois, plus le calcul) ; Eurobase (Estonie, serveurs
+  Scaleway en France), proche de Supabase mais société créée en juillet 2026 ; Nhost (Suède), mais sur les serveurs d'Amazon.
+- À réécrire en cas de départ : appels `supabase-js` (pages, `/photos`, souvenirs, corrections), les 17 fonctions SQL à reprendre, les images
+  (fichiers sur disque), `deposer-document`, `moissonneuse` et sa tâche de nuit. **Le connecteur Supabase de Claude ne servirait plus** :
+  les ajouts de Roman et de Nils passeraient par un fichier SQL poussé sur GitHub et appliqué à la publication.
+- Avantage : la publication ne dépendrait plus de Vercel, donc le dépôt pourrait repasser en privé sans bloquer Nils.
+- **À régler avant le pays de l'hébergeur** : `public/data/` est lisible par tous dans le dépôt public, sans le code d'accès ; les tables
+  Supabase se lisent avec la clé publique. Retirer le fichier ne suffit pas (l'historique le garde) : c'est le dépôt qu'il faut fermer.
