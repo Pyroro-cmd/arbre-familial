@@ -52,6 +52,7 @@ même cercle va de 1 à plus de 100. Tant que le texte dépend de la case, aucun
 | D18 | « i » doré sur les personnes qui ont un récit : on touche, on lit | roue, petite carte, fiche, branches, portraits, lignées | fait (24 décembre) |
 | D19 | Palette de Roman (bleu nuit, vert d'eau, jaune, orange, terre cuite) et ergonomie de l'arbre | `app/globals.css`, `lib/colors.js`, `lib/lineages.js`, `components/App.js`, `Roue.js` | fait (24 décembre) |
 | D20 | Design plus vivant, moins « poussiéreux » (principes de awesome-design-md : police, formes, blocs de couleur, panneaux posés sur la roue) | `app/globals.css`, `app/layout.js`, `lib/colors.js`, `components/Roue.js`, `App.js`, `Fiche.js`, `Recits.js`, `DESIGN.md` | fait (24 décembre) |
+| D21 | Widget du jour redessiné comme le site (`widget-du-jour/`) | page blanche, roue en couleurs, panneau bleu nuit ; toutes les tailles contrôlées | fait chez Roman (24 décembre) ; à mettre à jour chez Nils |
 
 D1 remplace le choix de Nils du 15 décembre (une taille par cercle) et le principe « rien n'est jamais caché ».
 Résultat (écran 1440 × 790) : 2 tailles de texte, 122 noms écrits sur 123 à l'ouverture (28 ancêtres sur 28) ;

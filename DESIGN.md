@@ -79,6 +79,7 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **Branches** : cases pleines de la couleur du grand-parent.
 - **« Ce jour-là »** : bloc jaune. **Récit suivant** : bloc bleu nuit. **Chiffres des métiers** : blocs jaune, orange, vert d'eau.
 - **Choix entre plusieurs** : piste grise arrondie, choix en cours en bleu nuit. **Bouton secondaire** : gris clair, sans bord.
+- **Widget du jour** (`widget-du-jour/modele.js`) : page blanche, roue aux mêmes couleurs, histoire dans un panneau bleu nuit, titre jaune.
 - Page du code d'accès (`middleware.js`) : mêmes couleurs ; c'est la première page que voit la famille.
 
 ## À faire, à ne pas faire

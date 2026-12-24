@@ -1,5 +1,5 @@
 {
- "skill": "1599dc8e.d9ea1cb0",
+ "skill": "e73a1e9e.8370b5f1",
  "harness": "1.1",
  "name": "La famille, chaque jour",
  "prompt": "Un carré qui prend la moitié de l'écran et donne chaque jour une ou deux nouvelles de la famille : qui est né ce jour-là, un fait insolite. Cela change tous les jours.",
@@ -9,7 +9,7 @@
   "idea": "Whose family date it is today, one story",
   "hero": "The year of the day's birth or wedding, with the person's name and kinship",
   "archetype": "headline",
-  "palette": "royal blue ground, deeper blue band, white ink, yellow for Carole's side, light blue for Olivier's",
+  "palette": "white ground (deep navy in dark mode), one colour per grandparent in the wheel, navy block with yellow title",
   "type": "default, bold year"
  },
  "hosts": [],

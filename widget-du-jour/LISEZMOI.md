@@ -17,6 +17,13 @@ Tout est fabriqué et contrôlé : ne rien redessiner, ne pas relancer les contr
    `widget.json`. Rien d'autre.
 4. Donner à la personne les étapes ci-dessous.
 
+## Mettre à jour un widget déjà créé (pour le Claude de Nils)
+
+1. `git pull`, puis trouver l'artefact « La famille, chaque jour » dans le compte de la personne (`list_artifacts`) et sa version (`list_files`).
+2. Avec `publish_files` (mode `patch`, libellé « Widget », `base_version` = cette version), y remettre `preview.json`, `widget.js` et `widget.json`.
+   Ne pas créer un second artefact.
+3. Sur le téléphone, rien à refaire : ouvrir l'app Claude une fois, et toucher « Mettre à jour » sur la carte du widget si le bouton s'affiche.
+
 ## Poser le widget sur le téléphone
 
 1. Mettre à jour l'app Claude dans l'App Store, puis l'ouvrir une fois.
