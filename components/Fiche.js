@@ -15,8 +15,10 @@ import { useGlisser } from '@/lib/glisser';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL, portraitDe } from '@/lib/photos';
 import Rond from './Rond';
 import Croix from './Croix';
+import Silhouette from './Silhouette';
 import { shortName, metierEcrit } from '@/lib/names';
 import { cleDe, deQui } from '@/lib/roue';
+import { dequoi } from '@/lib/parente';
 import { fiabilite, explique, NIVEAUX } from '@/lib/fiabilite';
 
 // « Archives et faits » : une seule liste, du plus ancien au plus récent (demande de Nils, 23 décembre 2026). `d` est la date
@@ -336,7 +338,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           </button>
         ) : (
           <button className="portrait portrait-add" style={{ '--b': br ? br.c : '#8A979D' }} onClick={() => setPhotoForm(true)} title="Ajouter une photo">
-            Ajouter sa photo
+            <Silhouette p={p} className="sil" />Ajouter sa photo
           </button>
         )}
         <div>
@@ -348,9 +350,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
       {/* Peu de choses à la fois (Roman, 25 décembre 2026) : quatre repères, une histoire courte, une anecdote ; tout le reste est là, dans des
           parties repliées qui disent ce qu'elles contiennent. Règle : DESIGN.md, « Fiche ». */}
       <dl className="facts">
-        <Row label={p.sx === 'F' ? 'Née' : 'Né'}>{capital(enClair(p.b))}</Row>
-        <Row label={p.sx === 'F' ? 'Morte' : 'Mort'}>{capital(enClair(p.d))}</Row>
-        <Row label={p.sx === 'F' ? 'Mariée' : 'Marié'}>{p.sp || (p.spl.length > 0 && p.spl.map((x, i) => <span key={x.id}>{i > 0 && ', '}{P[x.id] ? <button className="linkbtn" onClick={() => onOpen(x.id)}>{shortName(P, x.id)}</button> : x.n}</span>))}</Row>
+        <Row label="Naissance">{capital(enClair(p.b))}</Row>
+        <Row label="Décès">{capital(enClair(p.d))}</Row>
+        <Row label="Mariage">{p.sp || (p.spl.length > 0 && p.spl.map((x, i) => <span key={x.id}>{i > 0 && ', '}{P[x.id] ? <button className="linkbtn" onClick={() => onOpen(x.id)}>{shortName(P, x.id)}</button> : x.n}</span>))}</Row>
         <Row label="Enfants">{p.ch.length > 0 && <button className="linkbtn" onClick={() => aller('f-famille')}>{p.ch.length > 1 ? `${p.ch.length} connus` : p.ch[0].n && P[p.ch[0].id] ? shortName(P, p.ch[0].id) : 'un connu'}</button>}</Row>
       </dl>
       <Fiabilite key={'fiab-' + id} p={p} P={P} onDoute={voirDoute} />
@@ -418,9 +420,9 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
           {!inWheel && <p className="arc-aide">{p.sx === 'F' ? 'Elle' : 'Il'} n'est pas sur la roue, qui montre seulement les ancêtres et leurs frères et sœurs.</p>}
         </Volet>
         {notices.length > 1 && (
-          <Volet {...volet('ses-recits')} icone="recits" titre="Autres anecdotes" resume={notices.length > 2 ? `${notices.length - 1} où l'on parle ${p.sx === 'F' ? "d'elle" : 'de lui'}` : notices[1][1].t}>
+          <Volet {...volet('ses-recits')} icone="recits" titre="Autres anecdotes" resume={notices.length > 2 ? `${notices.length - 1} sur ${p.sx === 'F' ? 'elle' : 'lui'} ou sa famille` : notices[1][1].t}>
             <ul className="links">
-              {notices.slice(1).map(([i, n]) => <li key={i}><button className="linkbtn" onClick={() => onNotice(i)}>{n.t}</button></li>)}
+              {notices.slice(1).map(([i, n]) => <li key={i}><button className="linkbtn" onClick={() => onNotice(i)}>{n.t}</button><small>{capital(dequoi(P, id, n))}</small></li>)}
             </ul>
           </Volet>
         )}

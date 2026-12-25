@@ -332,7 +332,8 @@ export default function MapView({ tel, model, mode, setMode, person, voyage, yea
       const dt = now - last;
       last = now;
       setYear((y) => {
-        const ny = y + dt * 0.03;
+        // environ huit secondes en tout (Roman, 25 décembre 2026 : « plus vite ») ; les siècles où l'on connaît peu de monde passent plus vite encore
+        const ny = y + dt * (y < 1500 ? 0.17 : y < 1700 ? 0.1 : 0.065);
         if (ny >= Y1) { setPlaying(false); return Y1; }
         return ny;
       });

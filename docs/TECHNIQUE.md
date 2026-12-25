@@ -255,8 +255,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Clé d'une case = chemin depuis le centre (`p` père, `m` mère ; `c` ou `o` au début pour le couple ; `/n` pour un frère). Chemin complet
   d'une personne : `cleDe`, `suivre`. Dans `App.js`, `lieu = { root, cle }` ne sert plus qu'aux branches ; `selCle` = case choisie.
 - `components/Roue.js` : vue `{ s, x, y }` (zoom, décalage du centre). `seuil(gr)` = zoom où les noms d'un cercle tiennent à 13 px ;
-  avant, le même texte est dessiné plus petit (un trait sous 4 px, rien sous 1,9 px) ; après, la case se complète. `plafond` arrête
-  le zoom quand la case visée est bien lisible (sinon elle remplit l'écran et on se perd). `suit` ramène le nom d'une grande case
+  avant, le même texte est dessiné plus petit (un trait sous 4 px, rien sous 1,9 px) ; après, la case se complète. `SMAX` est la
+  limite du zoom, la même partout (`plafond`, qui l'arrêtait plus tôt près du centre, a été retiré le 25 décembre 2026). `suit` ramène le nom d'une grande case
   dans la partie visible, mais seulement une fois le mouvement fini (`S.bouge`), lentement, et s'il ne se voyait plus. `borner` : la roue ne quitte pas l'écran et revient à sa place en dézoomant. `montrer` amène une case à
   l'écran, `cadrer` montre une personne avec autant de générations d'ancêtres que l'on peut en lire. `onVue` dit à `App.js` ce que
   l'on regarde. `touchend` est annulé : sinon le téléphone envoie un second toucher à la fiche qui vient de s'ouvrir.
@@ -450,6 +450,19 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `useGlisser` (`lib/glisser.js`) : `reste` = la hauteur qui doit rester visible quand on tire vers le bas (74 px pour la petite fiche). On ferme au-delà de 90 px, ou de la moitié du panneau s'il est petit.
 - `PetiteFiche.js` : `bas` = réduite à une ligne (`.carte.reduite`). `MapView.js` sur téléphone (`tel`) : panneau en bas, `reduit` = les trois choix seulement, `plus` = déplié ; le curseur du temps (`Temps`) est dans le panneau ;
   `Bulle` = le lieu ou le trajet touché, à la place du panneau (`.a-pop`) ; `padOf` garde libre le bas de la carte.
+
+## Demandes du 25 décembre 2026 au matin (Roman)
+
+- `lib/retour.js` : chaque étape de l'historique a son rang (`pas`). `rang()` = celui de l'écran affiché, `revenirA(pas)` y retourne d'un coup. `venu = { ou, pas }` (`App.js`) : l'écran d'où une anecdote a été ouverte (personne, recherche,
+  étoile) ; la croix et « Revenir à … » y ramènent, même après « Suivant » ou une autre fiche.
+- `lib/parente.js` : `dequoi(P, id, notice)` = « sur elle », « sur son père, … », « où elle est citée ». Dans la table `notices` : `sujet` = les personnes dont l'anecdote parle vraiment, `qui` = `{ personne : texte }` quand le personnage n'est pas dans l'arbre.
+  **À remplir pour toute nouvelle anecdote.** `imagesDuRecit` (`lib/recits.js`) ne montre que les `sujet`.
+- `lib/silhouette.js` + `components/Silhouette.js` : `genre(p)` = femme, homme ou enfant (moins de 13 ans) ; les mêmes tracés dans le canvas et les pages.
+- `Roue.js`, `versions` : prénom, NOM (`nomEnCapitales`, `lib/names.js`), dates. `seuil` = zoom où le nom **et les dates** tiennent ; `g` = le texte grandit (1,4 au plus) dans une grande case.
+- **Zoom continu** (essai, `roue-zoom-continu` dans le navigateur, éteint au départ) : `lib/loupe.js` = `T` (point de la roue → écran), `inverse`, `dir` ; `autoZoom` = grossissement selon la distance au centre. Dans `Roue.js` : `continu`, `drawLoupe`,
+  `vueDe(fx, fy, u)` (le point au milieu, et ce que deux doigts ajoutent), `route` (déplacement à vitesse égale), `S.elan`. Pas pour l'impression.
+- `Constellation.js` : un doigt déplace (`ox`, `oy`), deux doigts zooment et tournent autour d'eux (`zoomer(k, x, y, t)`) ; boutons « Faire tourner » et « Tout voir ».
+- Carte, lecture des années : huit secondes de 1300 à aujourd'hui, plus vite avant 1700 (`MapView.js`).
 
 ### Tests à refaire après un changement d'écran ou de navigation
 

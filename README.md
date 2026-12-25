@@ -23,11 +23,12 @@ passage ouvre la fiche au bon endroit.
 - **Roue** : Carole et Olivier au centre, tous leurs ancêtres autour, sur une image fixe qui se lit comme une carte : on **zoome**
   (molette, deux doigts, double toucher ou boutons + et −) et on la **déplace** en la faisant glisser ; rien n'y change de place.
   Au-dessus de chaque personne, son père (trait bleu nuit) et sa mère (trait terre cuite). Les noms sont dessinés dans leur case et grandissent
-  avec le zoom ; la case se complète ensuite (« mère de Gérard », dates, photo). Une petite carte montre, par un cadre,
+  avec le zoom ; le NOM de famille est en capitales, les dates dessous ; la photo, ou une silhouette de femme, d'homme ou d'enfant, vient ensuite. Une petite carte montre, par un cadre,
   l'endroit affiché : on peut y toucher un endroit pour y aller ; « Vous êtes ici » dit de quel côté de la famille on se trouve, et
   « Voir toute la roue » ramène au départ. Toucher une personne, ou chercher un nom, l'amène à l'écran, ouvre sa fiche et trace son
   fil jusqu'à Carole ou Olivier ; « Voir ses ancêtres » la cadre avec ses ancêtres. « Les deux / Carole / Olivier » montre toute la
   famille ou un seul côté (les cases sont alors deux fois plus larges, ou plus). Bouton « Frères et sœurs ».
+  « Zoom continu », à l'essai et éteint au départ : ce qui est au milieu de l'écran est grand, le reste rapetisse vers les bords ; on se déplace sans zoomer.
   Une couleur par grand-parent, chaude côté Carole, froide côté Olivier, expliquée à gauche de la roue (sur téléphone, dans les réglages) ; ou une par nom de famille.
   Au clavier : + et -, flèches, 0 pour toute la roue, Échap pour fermer une fiche.
 - **Noms** : prénom double en entier ; un deuxième prénom est ajouté quand deux personnes proches dans le temps portent le même nom.

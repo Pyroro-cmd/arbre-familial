@@ -5,6 +5,7 @@ import { useMemo, useRef, useState } from 'react';
 import { pathToRoot, relation, years, firstYear } from '@/lib/model';
 import { shortName } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
+import Silhouette from './Silhouette';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
 import { EtoilePerso, ToutesPerso } from './Personnalites';
@@ -45,7 +46,7 @@ function Visage({ model, id, onOpen, onRecit, vide = false }) {
   return (
     <li>
       <button onClick={() => onOpen(id)} className={vide ? 'pt-vide' : ''}>
-        {vide ? <span className="rond pt-sil" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="7" /><ellipse cx="20" cy="38" rx="13" ry="12" /></svg></span> : <Rond p={p} t={384} />}
+        {vide ? <Silhouette p={p} /> : <Rond p={p} t={384} />}
         <strong>{shortName(model.P, id)}</strong>
         <span>{relation(model, id).text.replace(/, \d+ générations avant .*/, '')}</span>
         <small>{years(p, true)}</small>

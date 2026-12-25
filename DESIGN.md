@@ -83,6 +83,14 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 ## Pièces
 
 - **Case de la roue** : coins arrondis, vrai vide entre voisines ; petite prise bleu nuit (père) ou terre cuite (mère) là où arrive le trait.
+- **Le nom dans une case** (roue et branches ; Roman, 25 décembre 2026) : le prénom, le NOM DE FAMILLE en capitales, les dates juste dessous. Jamais « père de », « mère de » : les traits et leurs couleurs le disent.
+  Les dates passent avant la silhouette quand la place manque ; dans une grande case, le texte grandit jusqu'à 1,4 fois.
+- **Sans photo** (Roman, 25 décembre 2026) : une silhouette du même dessin partout, femme, homme, ou enfant pour une personne décédée avant ses 13 ans (`lib/silhouette.js`).
+- **La croix ramène d'où l'on vient** (Roman, 25 décembre 2026) : une anecdote ouverte depuis la roue se ferme sur la roue, avec la même personne ; ouverte depuis la liste, elle se ferme sur la liste.
+- **De qui parle une anecdote** (Roman, 25 décembre 2026) : toujours dit, « sur elle » ou « sur son grand-père, Guillaume Pennehouat » ; ses images montrent seulement les personnes dont elle parle.
+- **« Décès », « décédé »**, jamais « mort » dans les étiquettes et les dates (Roman, 25 décembre 2026) ; les histoires gardent leurs mots.
+- **Une rangée de choix qui déborde glisse vers la gauche**, elle ne s'empile pas (lignées : deux lignes de noms ; Roman, 25 décembre 2026).
+- **Zoom** (Roman, 25 décembre 2026) : la même limite partout sur la roue, jamais bloqué plus tôt à un endroit qu'à un autre ; ce qui est sous les doigts y reste (roue, constellation).
 - **La croix** (Roman, 25 décembre 2026) : la même partout, un rond blanc de 40 px (44 au doigt) en haut à droite, `components/Croix.js`. Jamais le mot « Fermer », ni « Annuler » dans une fenêtre qui a déjà sa croix.
 - **Le mot « anecdote »**, jamais « récit », dans tout ce qui se lit sur le site (Roman, 25 décembre 2026). Dans le code et les adresses, `recits` reste.
 - **« i » d'une anecdote** : lettre jaune sur rond bleu nuit, lisible sur toutes les couleurs. Rien tant que la case est trop petite pour la lettre :

@@ -4,14 +4,17 @@
 // C'est une image fixe, comme une carte (Roman, 23 décembre 2026) : on zoome vers le pointeur ou entre les deux doigts, on
 // la déplace en la faisant glisser, et rien n'y change jamais de place. Dézoomer à fond ramène toujours à la même vue.
 // Les noms sont dessinés dans leur case dès qu'ils font quelques pixels et grandissent avec le zoom jusqu'à leur
-// taille normale ; après, la case se complète (« mère de Gérard », dates, photo).
+// taille normale ; après, la case se complète (photo) et le texte grandit encore un peu.
 import { useEffect, useMemo, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { wedgeColor, OR, NUIT } from '@/lib/colors';
-import { shortName, prenom } from '@/lib/names';
+import { shortName, prenom, nomEnCapitales } from '@/lib/names';
+import { SILHOUETTES, genre } from '@/lib/silhouette';
 import { NAME, SUB, LH_NAME, LH_SUB, EDGE, PAD, nameCuts, caser } from '@/lib/texteRoue';
 import { TAU, GP, deQui } from '@/lib/roue';
 import { portraitDe, vignette } from '@/lib/photos';
+import { loupe, autoZoom } from '@/lib/loupe';
 import { years, relation } from '@/lib/model';
+import { dequoi } from '@/lib/parente';
 
 // Parenté : bleu nuit = père, terre cuite = mère, partout (bord des cases, traits, mots, fil).
 export const PERE = '#2E4552', MERE = '#C0512F';
@@ -25,12 +28,14 @@ const LISIBLE = 9; // taille des noms, en pixels, à partir de laquelle on les l
 const TRAIT = 1.9, MICRO = 4; // au-dessous de MICRO pixels, un nom est figuré par un trait ; au-dessous de TRAIT, rien
 const lerp = (a, b, t) => a + (b - a) * t;
 const doux = (t) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
+const formes = {};
+const silhouette = (g) => formes[g] || (formes[g] = new Path2D(SILHOUETTES[g]));
 const socle = (key) => key.split('/')[0]; // « pm/3 » (un frère) → « pm » (l'ancêtre dont il est le frère)
 
-const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, selected, onSelect, onVue, onRecit, fontFamily, inset, finesse = 0 }, ref) {
+const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos = true, continu = false, selected, onSelect, onVue, onRecit, fontFamily, inset, finesse = 0 }, ref) {
   const canvasRef = useRef(null);
   const wrapRef = useRef(null);
-  const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true, bouge: 0 });
+  const st = useRef({ w: 800, h: 600, dpr: 1, s: 1, x: 0, y: 0, dirty: true, anim: null, pulse: null, chezSoi: true, bouge: 0, u: 1 }); // u : zoom continu, ce que la personne ajoute au zoom automatique
   const [hover, setHover] = useState(null);
   const P = model.P;
 
@@ -52,26 +57,24 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     };
   }, [fontFamily]);
 
-  // Versions du texte d'une case, de la plus complète (rang 0) à la plus courte. On dit toujours de qui la personne est
-  // le père ou la mère : par son prénom près du centre, par son nom entier plus loin, où les prénoms se répètent.
+  // Versions du texte d'une case, de la plus complète (rang 0) à la plus courte : le prénom, le NOM en capitales, et les dates dessous
+  // (Roman, 25 décembre 2026 : plus de « père de », « mère de » ; les traits et les couleurs le disent déjà).
   const NOM = 3; // rang du nom entier seul
+  // coupé d'abord entre le prénom et le nom ; sinon là où c'est le plus étroit
+  const coupes = ([f, nom]) => { const l = nameCuts(nom ? f + ' ' + nom : f, (t) => widthOf(t, true)); return nom && f.includes(' ') + nom.includes(' ') ? [l[0], [f, nom], ...l.slice(1)] : l; };
   const versions = (it) => {
     const out = [];
-    const put = (nom, subs, rang) => nameCuts(nom, (t) => widthOf(t, true)).forEach((nm) => {
+    const put = (nom, subs, rang) => coupes(nom).forEach((nm) => {
       const ls = [...nm.map((t) => [t, 1]), ...subs.filter(Boolean)];
       out.push({ ls, rang, bw: Math.max(...ls.map(([t, b]) => widthOf(t, !!b) * (b ? NAME : SUB))), bh: nm.length * LH_NAME + (ls.length - nm.length) * LH_SUB });
     });
-    const f = prenom(P, it.id), dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
-    if (it.kind === 1) { if (it.g > 1) put(shortName(P, it.id), [dates], 0); put(f, [dates], 1); put(f, [], NOM); put(simple, [], 5); return out; }
-    const nom = shortName(P, it.id), R = ROLE[it.role], e = it.enfant, court = e && [`${R.mot} ${deQui(prenom(P, e))}`, 0];
-    const long = e && it.g > 3 ? [`${R.mot} ${deQui(shortName(P, e))}`, 0] : court;
+    const nom = nomEnCapitales(P, it.id), f = nom[0], dates = years(it.p) && [years(it.p), 0], simple = f.split(' ')[0].split('-')[0];
+    if (it.kind === 1) { if (it.g > 1) put(nom, [dates], 0); put([f], [dates], 1); if (dates) put([f], [], NOM); put([simple], [], 5); return out; }
     if (it.kind === 2) put(nom, [['suite ailleurs dans la roue', 0]], 0);
-    put(nom, [long, dates], 0);
-    put(nom, [long], 1);
-    if (long !== court) put(nom, [court], 2);
-    put(nom, [], NOM);
-    put(`${simple} ${nom.slice(f.length).trim()}`, [], 4);
-    put(f, [], 5);
+    put(nom, [dates], 0);
+    if (dates) put(nom, [], NOM);
+    if (simple !== f && nom[1]) put([simple, nom[1]], [], 4);
+    put([f], [], 5);
     return out;
   };
 
@@ -125,11 +128,11 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     }
     return best;
   };
-  // échelle à partir de laquelle les noms d'un groupe tiennent à leur taille normale
+  // échelle à partir de laquelle les noms d'un groupe tiennent à leur taille normale, avec leurs dates
   const seuil = (gr) => {
     if (gr.seuil) return gr.seuil;
     let s = 0.6;
-    while (s < 200 && !facon(gr, s)) s *= 1.06;
+    for (let f = facon(gr, s); s < 200 && !(f && f.rang < NOM); f = facon(gr, s)) s *= 1.06;
     return (gr.seuil = s);
   };
   const placer = (it, s, mode, v, d, c) => {
@@ -160,7 +163,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   // texte d'une case à l'échelle s : { l, k } ; k < 1 = le même texte dessiné plus petit, dans une case encore trop petite
   const texte = (it, s) => {
     const gr = it.gr, s1 = seuil(gr), petit = s < s1;
-    const cran = petit ? 'p' : Math.floor(Math.log(s / s1) / 0.08), sc = petit ? s1 : s1 * Math.exp(cran * 0.08);
+    // dans une grande case, le texte grandit aussi (jusqu'à 1,4 fois) : g
+    const cran = petit ? 'p' : Math.floor(Math.log(s / s1) / 0.08), sn = petit ? s1 : s1 * Math.exp(cran * 0.08), g = Math.max(1, Math.min(1.4, Math.sqrt(sn / s1) / 1.08)), sc = sn / g;
     let pal = gr.paliers.get(cran);
     if (!pal) { pal = { f: facon(gr, sc), lays: new Map() }; gr.paliers.set(cran, pal); if (gr.paliers.size > 14) gr.paliers.delete([...gr.paliers.keys()].find((x) => x !== 'p' && x !== cran)); }
     if (!pal.f) return null;
@@ -169,7 +173,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       pal.lays.set(it, (it.photo && !(l && l.d) && avecPhoto(it, sc, pal.f)) || l);
     }
     const l = pal.lays.get(it), q = (l && l.q) || 1;
-    return l && { l, k: (petit ? s / s1 : 1) / q, z: (petit ? s / s1 : s / sc) / q };
+    return l && { l, k: (petit ? s / s1 : g) / q, z: (petit ? s / s1 : s / sc) / q };
   };
   const taille = (it, s) => (it.gr ? NAME * Math.min(1, s / seuil(it.gr)) : NAME); // taille du nom à l'écran
 
@@ -232,8 +236,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       y += h;
     }
   };
-  // rond de profil, toujours droit (un visage se lit debout) ; une silhouette sans portrait
-  const disque = (ctx, x, y, rad, photo, ink) => {
+  // rond de profil, toujours droit (un visage se lit debout) ; sans portrait, une silhouette d'homme, de femme ou d'enfant
+  const disque = (ctx, x, y, rad, photo, ink, p) => {
     ctx.save();
     ctx.translate(x, y);
     ctx.beginPath();
@@ -249,13 +253,10 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       ctx.drawImage(im, v ? -v.x * iw : -iw / 2, v ? -v.y * ih : -rad - (ih - 2 * rad) * 0.2, iw, ih);
     } else {
       ctx.fillStyle = ink;
-      ctx.globalAlpha *= 0.3;
-      ctx.beginPath();
-      ctx.arc(0, -rad * 0.2, rad * 0.36, 0, TAU);
-      ctx.fill();
-      ctx.beginPath();
-      ctx.ellipse(0, rad * 0.88, rad * 0.66, rad * 0.62, 0, 0, TAU);
-      ctx.fill();
+      ctx.globalAlpha *= 0.34;
+      ctx.scale(rad / 20, rad / 20);
+      ctx.translate(-20, -20);
+      ctx.fill(silhouette(genre(p)));
     }
     ctx.restore();
     if (im) { ctx.beginPath(); ctx.arc(0, 0, rad, 0, TAU); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 2; ctx.stroke(); }
@@ -333,13 +334,13 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
 
   // place du « i » (rayon b) : le premier coin de la case où il ne cache ni le nom ni la photo, au besoin à cheval sur le bord,
   // au besoin un peu plus petit ; sinon l'endroit où il en cache le moins
-  const coin = (it, s, b0) => {
+  const coin = (it, s, b0, T) => {
     const e = it.ecrit, o = it.rond;
     let mieux = null;
     for (const q of [1, 0.8, 0.65]) {
       const b = b0 * q, R1 = it.r1 * s, R0 = it.r0 * s;
       for (const [r, cote] of [[R1 - b * 1.25, 1], [R1 - b * 1.25, 0], [R1, 1], [R1, 0], [R0 + b * 1.6, 1], [R0 + b * 1.6, 0]]) {
-        const a = cote ? it.a1 - (b * 1.25) / r : it.a0 + (b * 1.25) / r, x = Math.cos(a) * r, y = Math.sin(a) * r;
+        const a = cote ? it.a1 - (b * 1.25) / r : it.a0 + (b * 1.25) / r, t = T && T((Math.cos(a) * r) / s, (Math.sin(a) * r) / s), x = T ? t.x : Math.cos(a) * r, y = T ? t.y : Math.sin(a) * r;
         let libre = Infinity;
         if (e) {
           const u = (x - e.x) * Math.cos(e.rot) + (y - e.y) * Math.sin(e.rot), v = (y - e.y) * Math.cos(e.rot) - (x - e.x) * Math.sin(e.rot);
@@ -353,9 +354,164 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     return mieux;
   };
 
+  const lettreI = (ctx, x, y, b) => {
+    ctx.beginPath();
+    ctx.arc(x, y, b, 0, TAU);
+    ctx.fillStyle = NUIT;
+    ctx.fill();
+    ctx.fillStyle = OR;
+    ctx.font = `800 ${b * 1.55}px ${fontFamily}`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText('i', x, y + b * 0.54);
+  };
+  const medaille = (ctx, im, x, y, r, al, vrai) => {
+    ctx.save();
+    ctx.globalAlpha = al;
+    ctx.translate(x, y);
+    ctx.beginPath(); ctx.arc(0, 0, r + Math.min(1.6, r * 0.16), 0, TAU); ctx.fillStyle = '#FFFFFF'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.clip();
+    if (vrai < 1) ctx.drawImage(douce(im), -r, -r, 2 * r, 2 * r);
+    if (vrai) { ctx.globalAlpha = al * vrai; const c = Math.min(im.naturalWidth, im.naturalHeight); ctx.drawImage(im, (im.naturalWidth - c) / 2, (im.naturalHeight - c) / 2, c, c, -r, -r, 2 * r, 2 * r); }
+    ctx.restore();
+  };
+
+  // ---- zoom continu (lib/loupe.js) : les mêmes cases, vues à travers la loupe ----
+  const milieu = () => { const S = st.current, I = libre(); return { x: (S.w + I.left - I.right) / 2, y: (S.h + I.top - I.bottom) / 2, A: Math.max(60, (S.w - I.left - I.right) / 2 - 3), B: Math.max(60, (S.h - I.top - I.bottom) / 2 - 3) }; };
+  const verre = () => { const S = st.current, m = milieu(); return { m, ...loupe({ s: S.s, fx: (m.x - S.w / 2 - S.x) / S.s, fy: (m.y - S.h / 2 - S.y) / S.s, A: m.A, B: m.B }) }; };
+  const drawLoupe = () => {
+    const c = canvasRef.current, ctx = c.getContext('2d'), S = st.current, { m, T, dir } = verre(), P_ = (r, a) => T(Math.cos(a) * r, Math.sin(a) * r);
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.setTransform(S.dpr, 0, 0, S.dpr, S.dpr * m.x, S.dpr * m.y);
+    const sel = selIt, sk = sel ? socle(sel.key) : null, garde = (it) => !sel || it === sel || (it.kind !== 1 && (it.key.startsWith(sk) || sk.startsWith(it.key)));
+    // chaque case : sa place et sa taille à l'écran (h du centre vers le bord, l en travers) ; s : le zoom équivalent pour son texte
+    const vus = [];
+    for (const it of H.items) {
+      const t = P_(it.rm, it.mid), [ex, ey] = dir(t, Math.cos(it.mid), Math.sin(it.mid)), [tx, ty] = dir(t, -Math.sin(it.mid), Math.cos(it.mid)), h1 = Math.hypot(ex, ey), l1 = Math.hypot(tx, ty);
+      const h = h1 * (it.r1 - it.r0), l = l1 * Math.min(it.a1 - it.a0, 2) * it.rm;
+      if (h * l > 0.5) vus.push({ it, t, h, l, h1, l1, s: Math.min(h1, l1) });
+    }
+    const chemin = ({ it, h, l, h1, l1 }) => {
+      const nl = it.a1 - it.a0 > 3 ? 60 : Math.max(1, Math.min(12, Math.ceil(l / 16))), nh = Math.max(1, Math.min(4, Math.ceil(h / 40))), rond = h > 9 && l > 11 && it.r0 > 0.5;
+      const q = rond ? Math.min(10, h * 0.2, l * 0.2) : 0, qa = q / (l1 * it.rm), qr = q / h1, va = (r, a) => { const p = P_(r, a); ctx.lineTo(p.x, p.y); }, coude = (r, a, r2, a2) => { const p = P_(r, a), z = P_(r2, a2); ctx.quadraticCurveTo(p.x, p.y, z.x, z.y); };
+      const p0 = P_(it.r1, it.a0 + qa);
+      ctx.moveTo(p0.x, p0.y);
+      for (let k = 1; k <= nl; k++) va(it.r1, it.a0 + qa + ((it.a1 - it.a0 - 2 * qa) * k) / nl);
+      if (it.r0 < 0.5) { if (it.a1 - it.a0 < TAU - 0.01) va(0, 0); ctx.closePath(); return; }
+      if (rond) coude(it.r1, it.a1, it.r1 - qr, it.a1);
+      for (let k = 1; k <= nh; k++) va(it.r1 - qr - ((it.r1 - it.r0 - 2 * qr) * k) / nh, it.a1);
+      if (rond) coude(it.r0, it.a1, it.r0, it.a1 - qa);
+      for (let k = 1; k <= nl; k++) va(it.r0, it.a1 - qa - ((it.a1 - it.a0 - 2 * qa) * k) / nl);
+      if (rond) coude(it.r0, it.a0, it.r0 + qr, it.a0);
+      for (let k = 1; k <= nh; k++) va(it.r0 + qr + ((it.r1 - it.r0 - 2 * qr) * k) / nh, it.a0);
+      if (rond) coude(it.r1, it.a0, it.r1, it.a0 + qa);
+      ctx.closePath();
+    };
+    const vsel = sel && vus.find((v) => v.it === sel);
+    if (vsel) { ctx.save(); ctx.shadowColor = 'rgba(27, 42, 50, 0.45)'; ctx.shadowBlur = 16 * S.dpr; ctx.shadowOffsetY = 3 * S.dpr; ctx.fillStyle = sel.fill; ctx.beginPath(); chemin(vsel); ctx.fill(); ctx.restore(); }
+    const par = new Map();
+    for (const v of vus) { const k = v.it.fill + (garde(v.it) ? '|1' : '|' + FADE); if (!par.has(k)) par.set(k, []); par.get(k).push(v); }
+    for (const [k, l] of par) { const [f, al] = k.split('|'); ctx.globalAlpha = +al; ctx.fillStyle = f; ctx.beginPath(); for (const v of l) chemin(v); ctx.fill(); }
+    ctx.globalAlpha = 1;
+    for (const v of vus) {
+      const { it, h, l } = v;
+      if ((!it.g && !it.kind) || l < 5 || h < 5) continue;
+      ctx.globalAlpha = garde(it) ? 1 : FADE;
+      if (it.kind === 2) { ctx.beginPath(); chemin(v); ctx.setLineDash([5, 4]); ctx.strokeStyle = '#8A979D'; ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); }
+      else if (l < 11 || h < 9) { ctx.beginPath(); chemin(v); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 0.6; ctx.stroke(); }
+      if (it.role && it.id && l > 7) {
+        const e = Math.min(4, h * 0.12, l * 0.16), da = Math.min(l * 0.22, 30) / (v.l1 * it.r0), r = it.r0 + e / 2 / v.h1;
+        ctx.beginPath();
+        for (let k = -2; k <= 2; k++) { const p = P_(r, it.mid + (da * k) / 2); ctx[k === -2 ? 'moveTo' : 'lineTo'](p.x, p.y); }
+        ctx.strokeStyle = ROLE[it.role].c; ctx.lineWidth = e; ctx.stroke();
+      }
+    }
+    // traits de parenté
+    const trait = (l, coul, gros) => { ctx.beginPath(); l.forEach(([r, a], k) => { const p = P_(r, a); ctx[k ? 'lineTo' : 'moveTo'](p.x, p.y); }); ctx.strokeStyle = coul; ctx.lineWidth = gros; ctx.stroke(); };
+    const lies = (it, gros, seul = -1) => {
+      const r0 = it.g === 0 ? H.autour || it.r1 : it.r1, r1 = (it.parents[0] || it.parents[1]).r0, md = lerp(r0, r1, [0.5, 0.78, 0.24][it.etage || 0]), a = it.mid;
+      it.parents.forEach((p, i) => {
+        if (!p || (seul >= 0 && i !== seul)) return;
+        const n = Math.max(2, Math.min(40, Math.ceil(Math.abs(p.mid - a) * 24)));
+        trait([[r0, a], ...Array.from({ length: n + 1 }, (_, k) => [md, lerp(a, p.mid, k / n)]), [r1, p.mid]], i ? MERE : PERE, gros);
+      });
+      if (seul < 0 && it.parents[0] && it.parents[1]) trait([[r0, a], [md, a]], NOIR, gros);
+    };
+    ctx.lineJoin = 'round';
+    const ou = new Map(vus.map((v) => [v.it, v]));
+    for (const it of H.familles) {
+      const p = it.parents[0] || it.parents[1], v = ou.get(p) || ou.get(it), jeu = v && (p.r0 - (it.g === 0 && H.autour ? H.autour : it.r1)) * v.h1;
+      if (!v || jeu < 1.6 || v.l < 3) continue;
+      ctx.globalAlpha = garde(it) && garde(p) ? 1 : FADE;
+      lies(it, Math.max(0.6, Math.min(2.4, jeu * 0.16)));
+    }
+    ctx.globalAlpha = 1;
+    { const t = T(0, 0), z = Math.min(t.fr, t.ft) * S.s; if (geo.c0 * z > 7) { ctx.save(); ctx.translate(t.x, t.y); centre(ctx, geo.c0 * z); ctx.restore(); } }
+    // textes : au bord, le nom écrit plus petit ; au milieu, la photo en plus, et le texte grandit
+    for (const v of vus) {
+      const { it } = v;
+      it.ecrit = it.rond = null;
+      if (!it.gr || v.h < 5 || v.l < 5) continue;
+      const s1 = seuil(it.gr), sq = v.s < s1 ? v.s : s1 * Math.exp(Math.floor(Math.log(v.s / s1) / 0.24) * 0.24), t = texte(it, sq);
+      if (!t) continue;
+      const { l } = t, al = garde(it) ? 1 : FADE + 0.12, rb = (l.rc * t.z) / sq, dc = Math.cos(l.rot), ds = Math.sin(l.rot);
+      let k = Math.min(1.7, t.k * (v.s / sq));
+      // les deux bouts de la ligne, vus à travers la loupe : le texte suit la case et rapetisse s'il y tient moins bien qu'au milieu
+      const demi = (l.v.bw * k) / 2 / Math.hypot(...dir(v.t, dc, ds)), bx = Math.cos(it.mid) * rb, by = Math.sin(it.mid) * rb, pa = T(bx - dc * demi, by - ds * demi), pb = T(bx + dc * demi, by + ds * demi);
+      const large = Math.hypot(pb.x - pa.x, pb.y - pa.y);
+      k *= Math.min(1, large / Math.max(1, l.v.bw * k), ((l.mode === 'bout' ? v.l : v.h) * 0.96) / ((l.v.bh + (l.mode === 'dessous' ? l.d : 0)) * k));
+      if (NAME * k < 5) continue;
+      const rot = Math.atan2(pb.y - pa.y, pb.x - pa.x), c0 = { x: (pa.x + pb.x) / 2, y: (pa.y + pb.y) / 2 };
+      ctx.globalAlpha = al;
+      if (l.d && NAME * k >= MICRO) {
+        const p = P_((l.rd * t.z) / sq, it.mid), o = l.mode === 'cote' ? (-(l.v.bw + 4) / 2) * k : 0;
+        it.rond = { x: p.x + Math.cos(rot) * o, y: p.y + Math.sin(rot) * o, r: (l.d / 2) * k };
+        disque(ctx, it.rond.x, it.rond.y, it.rond.r, it.photo, it.ink, it.p);
+      }
+      const dx = l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0;
+      it.ecrit = { x: c0.x + Math.cos(rot) * dx * k, y: c0.y + Math.sin(rot) * dx * k, rot, w: (l.v.bw * k) / 2, h: (l.v.bh * k) / 2 };
+      ctx.save();
+      ctx.translate(c0.x, c0.y); ctx.rotate(rot); ctx.scale(k, k);
+      ecrire(ctx, l.v.ls, dx, 0, it.ink);
+      ctx.restore();
+    }
+    S.infos = [];
+    for (const v of vus) {
+      const { it } = v, b0 = Math.min(9, v.h * 0.2, v.l * 0.16);
+      if (!it.id || !it.g || it.kind > 1 || !model.noticesBy[it.id] || b0 < 6) continue;
+      const { x, y, b } = coin(it, v.s, b0, T);
+      ctx.globalAlpha = garde(it) ? 1 : FADE;
+      lettreI(ctx, x, y, b);
+      S.infos.push({ x: x + m.x, y: y + m.y, b, it });
+    }
+    S.medailles = [];
+    if (photos) for (const v of vus) {
+      const { it } = v;
+      if (!it.photo || !it.g || it.rond || it.ecrit) continue;
+      const { im } = visage(it.photo), r = Math.max(4, Math.min(24, v.h * 0.42, v.l * 0.46));
+      if (!im || S.medailles.some((q) => Math.hypot(q.x - v.t.x, q.y - v.t.y) < q.r + r + 1)) continue;
+      medaille(ctx, im, v.t.x, v.t.y, r, garde(it) ? 1 : FADE + 0.1, Math.max(0, Math.min(1, (r - 9) / 6)));
+      S.medailles.push({ x: v.t.x, y: v.t.y, r, it });
+    }
+    ctx.globalAlpha = 1;
+    const fil = sel || (hover && hover.it);
+    if (fil && fil.g) {
+      const k = socle(fil.key);
+      ctx.lineCap = 'round';
+      for (const it of H.familles) if (k.startsWith(it.key) && it.key !== k) { const i = { p: 0, m: 1 }[k[it.key.length]]; if (i !== undefined && it.parents[i]) lies(it, 3, i); }
+      ctx.lineCap = 'butt';
+    }
+    const contour = (v, coul, large) => { ctx.beginPath(); chemin(v); ctx.strokeStyle = coul; ctx.lineWidth = large; ctx.stroke(); };
+    if (vsel && sel.g) contour(vsel, fonce(sel.fill, 0.34), 1.5);
+    if (hover && hover.it && hover.it !== sel && hover.it.g) { const v = ou.get(hover.it); if (v) contour(v, fonce(hover.it.fill, 0.3), 1.4); }
+  };
+
   const draw = () => {
     const c = canvasRef.current;
     if (!c) return;
+    if (continu) { drawLoupe(); return; }
     const ctx = c.getContext('2d'), S = st.current, { s, w: W, h: Ht, dpr } = S;
     const ox = W / 2 + S.x, oy = Ht / 2 + S.y, now = performance.now();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -426,10 +582,10 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const I = libre(), xa = I.left - ox, xb = W - I.right - ox, ya = I.top - oy, yb = Ht - I.bottom - oy;
     const calme = now - S.bouge > 160 && !S.anim, pas = 1 - Math.exp(-Math.min(60, now - (S.image || now)) / 260), RIEN = { r: 0, a: 0 };
     S.image = now;
-    const suit = (it, l, z) => {
+    const suit = (it, l, z, k) => {
       const ep = (it.r1 - it.r0) * s, large = (it.a1 - it.a0) * it.rm * s;
       if (ep < 190 && large < 190) { it.dep = null; return RIEN; }
-      const rt = l.d ? (l.rc + l.rd) / 2 * z : l.rc * z, demiT = (l.v.bw + (l.d && l.mode !== 'dessous' ? l.d + 4 : 0)) / 2 + 12, demiR = l.v.bh / 2 + l.d / 2 + 8, [mr, ma] = l.mode === 'bout' ? [demiT, demiR] : [demiR, demiT];
+      const rt = l.d ? (l.rc + l.rd) / 2 * z : l.rc * z, demiT = ((l.v.bw + (l.d && l.mode !== 'dessous' ? l.d + 4 : 0)) / 2) * k + 12, demiR = (l.v.bh / 2 + l.d / 2) * k + 8, [mr, ma] = l.mode === 'bout' ? [demiT, demiR] : [demiR, demiT];
       const d = it.dep || (it.dep = { r: 0, a: 0, va: 0, vr: 0 });
       const vu = (r, a, m) => { const x = Math.cos(it.mid + a) * r, y = Math.sin(it.mid + a) * r; return x > xa + m && x < xb - m && y > ya + m && y < yb - m; };
       if (calme && (ep < 0.45 * Math.min(xb - xa, yb - ya) || large < 0.7 * (xb - xa)) && vu(rt, 0, 34)) d.vr = d.va = 0; // la case entière se voit : retour à sa place
@@ -455,19 +611,19 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       if (!it.gr) continue;
       const t = texte(it, s);
       if (!t) continue;
-      const { l, k, z } = t, f = NAME * k, dep = suit(it, l, z);
+      const { l, k, z } = t, f = NAME * k, dep = suit(it, l, z, k);
       if (f < TRAIT) continue;
       const al = garde(it) ? 1 : FADE + 0.12, rc = l.rc * z + dep.r, m = it.mid + dep.a, rot = l.rot + dep.a;
       ctx.globalAlpha = al;
       if (l.d && f >= MICRO) {
         const rd = l.rd * z + dep.r, o = l.mode === 'cote' ? (-(l.v.bw + 4) / 2) * k : 0;
         it.rond = { x: Math.cos(m) * rd + Math.cos(rot) * o, y: Math.sin(m) * rd + Math.sin(rot) * o, r: (l.d / 2) * k };
-        disque(ctx, it.rond.x, it.rond.y, it.rond.r, it.photo, it.ink);
+        disque(ctx, it.rond.x, it.rond.y, it.rond.r, it.photo, it.ink, it.p);
       }
       ctx.save();
       ctx.translate(Math.cos(m) * rc, Math.sin(m) * rc);
       ctx.rotate(rot);
-      if (k < 1) ctx.scale(k, k);
+      if (k !== 1) ctx.scale(k, k);
       const dx = l.d && l.mode === 'cote' ? (l.d + 4) / 2 : 0;
       it.ecrit = { x: Math.cos(m) * rc + Math.cos(rot) * dx * k, y: Math.sin(m) * rc + Math.sin(rot) * dx * k, rot, w: (l.v.bw * k) / 2, h: (l.v.bh * k) / 2 };
       if (f >= MICRO) ecrire(ctx, l.v.ls, dx, 0, it.ink);
@@ -489,15 +645,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       if (b0 < 5) continue; // trop petit pour une lettre : rien ; il apparaît en zoomant
       const { x, y, b } = coin(it, s, b0);
       ctx.globalAlpha = garde(it) ? 1 : FADE;
-      ctx.beginPath();
-      ctx.arc(x, y, b, 0, TAU);
-      ctx.fillStyle = NUIT;
-      ctx.fill();
-      ctx.fillStyle = OR;
-      ctx.font = `800 ${b * 1.55}px ${fontFamily}`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'alphabetic';
-      ctx.fillText('i', x, y + b * 0.54);
+      lettreI(ctx, x, y, b);
       S.infos.push({ x: x + ox, y: y + oy, b, it });
     }
     ctx.globalAlpha = 1;
@@ -516,14 +664,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
         const p = (e ? [it.a0 + (r + 4) / rc, it.a1 - (r + 4) / rc] : [it.mid]).map((a) => [Math.cos(a) * rc, Math.sin(a) * rc]).find(([x, y]) => libre_(x, y));
         if (!p) continue;
         const al = garde(it) ? 1 : FADE + 0.1, [x, y] = p, vrai = Math.max(0, Math.min(1, (r - 9) / 6));
-        ctx.save();
-        ctx.globalAlpha = al;
-        ctx.translate(x, y);
-        ctx.beginPath(); ctx.arc(0, 0, r + Math.min(1.6, r * 0.16), 0, TAU); ctx.fillStyle = '#FFFFFF'; ctx.fill();
-        ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); ctx.clip();
-        if (vrai < 1) ctx.drawImage(douce(im), -r, -r, 2 * r, 2 * r);
-        if (vrai) { ctx.globalAlpha = al * vrai; const c = Math.min(im.naturalWidth, im.naturalHeight); ctx.drawImage(im, (im.naturalWidth - c) / 2, (im.naturalHeight - c) / 2, c, c, -r, -r, 2 * r, 2 * r); }
-        ctx.restore();
+        medaille(ctx, im, x, y, r, al, vrai);
         S.medailles.push({ x, y, r, it });
       }
       ctx.globalAlpha = 1;
@@ -558,40 +699,40 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   // ---- vue : échelle s (1 = la roue entière) et décalage x, y du centre de la roue par rapport au centre de l'écran ----
   const libre = () => ({ top: 0, bottom: 0, left: 0, right: 0, ...inset });
   const depart = () => {
+    if (continu) return vueDe(0, 0, 1);
     const S = st.current, I = libre(), { x0, x1, y0, y1 } = H.B;
     // au milieu de la page à droite de la colonne ; décalé juste assez quand une fiche ou une barre prend de la place
     const mid = (size, a, b, m0, m1) => { const lo = a - m0 + 4, hi = size - b - m1 - 4; return (lo <= hi ? Math.min(hi, Math.max(lo, (a + size - m0 - m1) / 2)) : (lo + hi) / 2) - size / 2; };
     return { s: 1, x: mid(S.w, I.left, I.right, x0, x1), y: mid(S.h, I.top, I.bottom, y0, y1) };
   };
   const SMAX = useMemo(() => Math.min(160, Math.max(12, ...H.groupes.filter((g) => g.l.length > 3).map((g) => seuil(g))) * 1.9), [H]); // eslint-disable-line
+  // zoom continu : le milieu de l'écran, en pixels de la roue, décide du zoom ; u : ce que la personne y ajoute avec deux doigts
+  const auto = useMemo(() => (continu ? autoZoom([[0, 1.6], ...H.groupes.filter((g) => !g.frere).map((g) => [(g.r0 + g.r1) / 2, Math.min(SMAX, Math.max(1.6, seuil(g) * 1.7))])]) : null), [H, SMAX, continu]); // eslint-disable-line
+  const vueDe = (fx, fy, u) => { const S = st.current, m = milieu(), r = Math.hypot(fx, fy), q = r > geo.R ? geo.R / r : 1, s = Math.max(1, auto(Math.min(r, geo.R)) * u); return { s, u, x: m.x - S.w / 2 - fx * q * s, y: m.y - S.h / 2 - fy * q * s }; };
+  const foyer = (v) => { const S = st.current, m = milieu(); return [(m.x - S.w / 2 - v.x) / v.s, (m.y - S.h / 2 - v.y) / v.s]; };
   // la roue ne quitte jamais l'écran ; en dézoomant, on revient peu à peu à la vue de départ
   const borner = (v) => {
+    if (continu) return vueDe(...foyer(v), v.u || st.current.u);
     const d = depart(), s = Math.max(1, Math.min(SMAX, v.s));
     // le point sous le pointeur ne bouge pas en zoomant ; en dézoomant, la roue revient d'elle-même à sa place
     const I = libre(), k = Math.min(1, s - 1), cx = lerp(d.x, (I.left - I.right) / 2, k), cy = lerp(d.y, (I.top - I.bottom) / 2, k);
     const r = Math.hypot(v.x - cx, v.y - cy), max = geo.R * (s < 2 ? 2 * (s - 1) : s), q = r > max ? max / r : 1;
     return { s, x: cx + (v.x - cx) * q, y: cy + (v.y - cy) * q };
   };
-  const mettre = (v) => { const S = st.current; Object.assign(S, borner(v), { anim: null, dirty: true, bouge: performance.now() }); S.chezSoi = S.s < 1.001; };
-  const aller = (v, ms = 700) => { const S = st.current, b = borner(v); S.anim = { de: { s: S.s, x: S.x, y: S.y }, a: b, t0: performance.now(), ms }; S.chezSoi = b.s < 1.001; };
-  // Jusqu'où zoomer à cet endroit : la case la plus proche bien lisible, avec ses voisines autour. Au-delà, elle remplirait
-  // l'écran et on ne saurait plus où l'on est.
-  const plafond = (px, py) => {
-    const S = st.current, dx = px - S.w / 2 - S.x, dy = py - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
-    let a = Math.atan2(dy, dx), best = null, bd = Infinity;
-    if (a < Math.PI / 2) a += TAU;
-    for (const it of H.items) {
-      if (!it.gr) continue;
-      const da = Math.max(0, it.a0 - a, a - it.a1) * r, dr = Math.max(0, it.r0 - r, r - it.r1), d = da * da + dr * dr;
-      if (d < bd) { bd = d; best = it; }
-    }
-    if (!best) return SMAX;
-    const lisible = seuil(best.gr); // près du centre, où tout est écrit d'emblée : la case peut prendre la moitié de l'écran
-    return Math.min(SMAX, lisible < 2 ? Math.max(3, (0.5 * Math.min(S.w, S.h)) / Math.min(best.r1 - best.r0, (best.a1 - best.a0) * best.rm)) : lisible * 1.8);
+  const chez = (v) => (continu ? Math.hypot(...foyer(v)) < 1 && Math.abs(v.u - 1) < 0.02 : v.s < 1.001);
+  const mettre = (v) => { const S = st.current; Object.assign(S, borner(v), { anim: null, dirty: true, bouge: performance.now() }); S.chezSoi = chez(S); };
+  const aller = (v, ms = 700) => { const S = st.current, b = borner(v); S.anim = { de: { s: S.s, x: S.x, y: S.y }, a: b, t0: performance.now(), ms, ...(continu ? route(S, b) : {}) }; S.chezSoi = chez(b); S.elan = null; };
+  // zoom continu : on va d'un endroit à l'autre à vitesse égale pour l'œil, en ligne droite dans la roue
+  const route = (de, a) => {
+    const [x0, y0] = foyer(de), [x1, y1] = foyer(a), N = 60, l = Math.hypot(x1 - x0, y1 - y0) / N, cumul = [0];
+    for (let i = 1; i <= N; i++) cumul.push(cumul[i - 1] + l * auto(Math.hypot(lerp(x0, x1, (i - 0.5) / N), lerp(y0, y1, (i - 0.5) / N))) + 0.01);
+    return { ms: Math.max(320, Math.min(1100, 260 + cumul[N] * 0.4)), en: (e) => { const but = e * cumul[N], i = Math.max(1, cumul.findIndex((x) => x >= but - 1e-9)), k = (i - 1 + (but - cumul[i - 1]) / (cumul[i] - cumul[i - 1])) / N; return vueDe(lerp(x0, x1, k), lerp(y0, y1, k), lerp(de.u, a.u, e)); } };
   };
-  // zoomer d'un facteur f autour d'un point de l'écran, qui reste sous le pointeur
+  // zoomer d'un facteur f autour d'un point de l'écran, qui reste sous le pointeur. La limite (SMAX) est la même partout : jamais un
+  // endroit où le zoom se bloque plus tôt qu'ailleurs (Roman, 25 décembre 2026)
   const vers = (px, py, f) => {
-    const S = st.current, s = Math.max(1, f > 1 ? Math.max(S.s, Math.min(plafond(px, py), S.s * f)) : S.s * f), k = s / S.s, ox = px - S.w / 2, oy = py - S.h / 2;
+    if (continu) { const { s, x, y, u } = st.current; return { s, x, y, u: Math.max(0.4, Math.min(4, u * f)) }; }
+    const S = st.current, s = Math.max(1, Math.min(SMAX, S.s * f)), k = s / S.s, ox = px - S.w / 2, oy = py - S.h / 2;
     return { s, x: ox - (ox - S.x) * k, y: oy - (oy - S.y) * k };
   };
   // amener une case au milieu de la place libre, assez près pour la lire
@@ -601,12 +742,13 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     const s = Math.min(SMAX, Math.max(force ? 0 : S.s, it.gr ? seuil(it.gr) * pres : 1, 1));
     const px = (v) => [S.w / 2 + v.x + Math.cos(it.mid) * it.rm * v.s, S.h / 2 + v.y + Math.sin(it.mid) * it.rm * v.s];
     const [x, y] = px(S), dans = x > I.left + 40 && x < S.w - I.right - 40 && y > I.top + 30 && y < S.h - I.bottom - 30;
-    if (!force && dans && taille(it, S.s) >= LISIBLE) return true; // on la lit déjà : on ne bouge pas
+    if (!continu && !force && dans && taille(it, S.s) >= LISIBLE) return true; // on la lit déjà : on ne bouge pas
     aller({ s, x: (I.left - I.right) / 2 - Math.cos(it.mid) * it.rm * s, y: (I.top - I.bottom) / 2 - Math.sin(it.mid) * it.rm * s }, 900);
     return true;
   };
   // cadrer une personne et ses ancêtres : autant de générations que l'on peut en lire d'un coup, au moins ses parents
   const cadrer = (it) => {
+    if (continu) { const r = it.r1 + (it.r1 - it.r0) * 0.4; return aller({ s: 1, u: 0.8, x: -Math.cos(it.mid) * r + milieu().x - st.current.w / 2, y: -Math.sin(it.mid) * r + milieu().y - st.current.h / 2 }); }
     const k = socle(it.key), tous = H.items.filter((x) => x.kind !== 1 && x.id && x.key.startsWith(k));
     if (k.length < 2 && !geo.root) return aller(depart());
     for (let n = Math.min(6, Math.max(...tous.map((x) => x.g)) - it.g); n > 1; n--) {
@@ -628,17 +770,19 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   const ins = inset ? [inset.top, inset.bottom, inset.left, inset.right].join() : '';
   useEffect(() => { if (st.current.chezSoi) aller(depart(), 380); st.current.dirty = true; }, [ins, geo]); // eslint-disable-line
   useEffect(() => { st.current.dirty = true; }, [H, selIt, hover]);
+  const avant = useRef(continu);
+  useEffect(() => { if (avant.current === continu) return; avant.current = continu; const S = st.current; S.anim = null; mettre(S.chezSoi ? depart() : { s: S.s, x: S.x, y: S.y, u: 1 }); }, [continu]); // eslint-disable-line
 
   // ce que l'on regarde : la case la plus proche du milieu de la place libre (pour « Vous êtes ici » et la petite carte)
   const regarder = () => {
     const S = st.current, I = libre(), px = (I.left + S.w - I.right) / 2 - S.w / 2 - S.x, py = (I.top + S.h - I.bottom) / 2 - S.h / 2 - S.y;
     let best = null, bd = Infinity;
-    if (S.s > 1.25) for (const it of H.items) {
+    if (S.s > 1.25 && !(continu && S.chezSoi)) for (const it of H.items) {
       if (!it.id || !it.g || it.kind) continue;
       const d = Math.hypot(Math.cos(it.mid) * it.rm * S.s - px, Math.sin(it.mid) * it.rm * S.s - py);
       if (d < bd) { bd = d; best = it; }
     }
-    return { s: S.s, it: best, lu: !!best && taille(best, S.s) >= 6, cadre: { x: -(S.w / 2 + S.x - I.left) / S.s / geo.R, y: -(S.h / 2 + S.y - I.top) / S.s / geo.R, w: (S.w - I.left - I.right) / S.s / geo.R, h: (S.h - I.top - I.bottom) / S.s / geo.R } };
+    return { s: continu ? (S.chezSoi ? 1 : 2) : S.s, it: best, lu: !!best && taille(best, S.s) >= 6, cadre: { x: -(S.w / 2 + S.x - I.left) / S.s / geo.R, y: -(S.h / 2 + S.y - I.top) / S.s / geo.R, w: (S.w - I.left - I.right) / S.s / geo.R, h: (S.h - I.top - I.bottom) / S.s / geo.R } };
   };
 
   const fn = useRef({});
@@ -649,12 +793,19 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       if (S.anim) {
         const { de, a, t0, ms } = S.anim, k = Math.min(1, (now - t0) / ms), e = doux(k);
         // zoom régulier, et le point visé avance en ligne droite dans le dessin
+        if (S.anim.en) Object.assign(S, S.anim.en(e)); else {
         const s = Math.exp(lerp(Math.log(de.s), Math.log(a.s), e)), q = Math.abs(a.s - de.s) < 1e-3 ? e : (1 / de.s - 1 / s) / (1 / de.s - 1 / a.s);
         S.s = s;
         S.x = lerp(de.x / de.s, a.x / a.s, q) * s;
         S.y = lerp(de.y / de.s, a.y / a.s, q) * s;
+        }
         S.dirty = true;
         if (k >= 1) { Object.assign(S, a); S.anim = null; }
+      }
+      if (S.elan) { // le doigt est parti vite : la roue continue un peu et ralentit
+        const dt = Math.min(40, now - S.elan.t), f = Math.exp(-dt / 260);
+        fn.current.mettre({ s: S.s, x: S.x + S.elan.x * dt, y: S.y + S.elan.y * dt });
+        S.elan = Math.hypot(S.elan.x, S.elan.y) * f < 0.03 ? null : { x: S.elan.x * f, y: S.elan.y * f, t: now };
       }
       if (S.bouge && now - S.bouge > 170) { S.bouge = 0; S.dirty = true; } // le mouvement est fini : les noms peuvent se replacer
       if (S.dirty) { S.dirty = false; fn.current.draw(); S.vu = false; } else S.image = 0;
@@ -688,11 +839,14 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
     return best;
   };
   const toucher = (x, y) => {
-    const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y, r = Math.hypot(dx, dy) / S.s;
-    let a = Math.atan2(dy, dx);
+    const S = st.current, dx = x - S.w / 2 - S.x, dy = y - S.h / 2 - S.y;
+    const L = continu && verre(), b = L && L.inverse(x - L.m.x, y - L.m.y);
+    if (L && !b) return null;
+    const r = b ? Math.hypot(...b) : Math.hypot(dx, dy) / S.s;
+    let a = b ? Math.atan2(b[1], b[0]) : Math.atan2(dy, dx);
     if (a < Math.PI / 2) a += TAU;
     // d'abord un visage : il dépasse de sa case
-    const md = (S.medailles || []).find((m) => Math.hypot(m.x - dx, m.y - dy) < Math.max(m.r + 2, 9));
+    const vx = L ? x - L.m.x : dx, vy = L ? y - L.m.y : dy, md = (S.medailles || []).find((m) => Math.hypot(m.x - vx, m.y - vy) < Math.max(m.r + 2, 9));
     if (md) return md.it;
     // une case très fine se touche à quelques pixels près
     const jeu = Math.min(3, 0.5 * S.s) / S.s / Math.max(1, r);
@@ -729,12 +883,14 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
   }), [H, ins, SMAX]); // eslint-disable-line
 
   // case touchée : si on ne peut pas encore lire son nom, on s'en approche
-  const approcher = (it) => { if (it && it.gr && taille(it, st.current.s) < LISIBLE) montrer(it, { pres: 1.12 }); };
-  fn.current = { montrer, cadrer, draw, recitSous, onRecit, toucher, vers, mettre, aller, depart, regarder, approcher, onSelect, onVue };
+  const approcher = (it) => { if (it && it.gr && (continu || taille(it, st.current.s) < LISIBLE)) montrer(it, { pres: 1.12 }); };
+  // deux touchers : s'approcher de cet endroit ; zoom continu : l'amener au milieu
+  const rejoindre = (x, y) => { const L = continu && verre(), b = L && L.inverse(x - L.m.x, y - L.m.y); aller(b ? { ...st.current, x: L.m.x - st.current.w / 2 - b[0] * st.current.s, y: L.m.y - st.current.h / 2 - b[1] * st.current.s } : vers(x, y, 2.2), 560); };
+  fn.current = { montrer, cadrer, draw, recitSous, onRecit, toucher, vers, mettre, aller, depart, regarder, approcher, rejoindre, continu, onSelect, onVue };
   useEffect(() => {
     const c = canvasRef.current, F = () => fn.current, S = st.current;
     const doigts = new Map();
-    let bouge = 0, dernier = null, pince = null, tap = null;
+    let bouge = 0, dernier = null, pince = null, tap = null, vite = null;
     const pos = (e) => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
     const ecart = () => { const [a, b] = [...doigts.values()]; return { d: Math.max(20, Math.hypot(a[0] - b[0], a[1] - b[1])), x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2 }; };
     const down = (e) => {
@@ -743,7 +899,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       doigts.set(e.pointerId, pos(e));
       if (doigts.size === 1) bouge = 0;
       dernier = pos(e);
-      S.anim = null;
+      S.anim = S.elan = vite = null;
       if (doigts.size === 2) { pince = ecart(); bouge = 99; }
     };
     const move = (e) => {
@@ -756,9 +912,9 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       }
       doigts.set(e.pointerId, p);
       if (doigts.size === 2 && pince) {
-        // deux doigts : zoomer et déplacer en même temps
-        const n = ecart(), v = F().vers(pince.x, pince.y, (n.d / pince.d) ** 0.8);
-        F().mettre({ s: v.s, x: v.x + n.x - pince.x, y: v.y + n.y - pince.y });
+        // deux doigts : zoomer et déplacer en même temps ; ce qui est sous les doigts y reste
+        const n = ecart(), v = F().vers(pince.x, pince.y, n.d / pince.d);
+        F().mettre({ ...v, x: v.x + n.x - pince.x, y: v.y + n.y - pince.y });
         pince = n;
         return;
       }
@@ -767,6 +923,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       dernier = p;
       if (bouge < 7) return;
       F().mettre({ s: S.s, x: S.x + dx, y: S.y + dy });
+      const quand = performance.now(), dt = Math.max(8, quand - (vite ? vite.t : quand - 16));
+      vite = { t: quand, x: 0.6 * (dx / dt) + 0.4 * (vite ? vite.x : 0), y: 0.6 * (dy / dt) + 0.4 * (vite ? vite.y : 0) };
       setHover(null);
       c.style.cursor = 'grabbing';
     };
@@ -774,14 +932,15 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       const p = pos(e);
       doigts.delete(e.pointerId);
       if (doigts.size < 2) pince = null;
-      if (doigts.size === 1) dernier = [...doigts.values()][0];
+      if (doigts.size === 1) { dernier = [...doigts.values()][0]; vite = null; }
+      if (F().continu && !doigts.size && vite && performance.now() - vite.t < 60 && Math.hypot(vite.x, vite.y) > 0.25) S.elan = { x: Math.max(-2.5, Math.min(2.5, vite.x)), y: Math.max(-2.5, Math.min(2.5, vite.y)), t: performance.now() };
       if (doigts.size || bouge > 8 || e.type === 'pointercancel') return;
       const now = performance.now();
       setHover(null);
       if (tap && now - tap.t < DBL && Math.hypot(p[0] - tap.x, p[1] - tap.y) < 20) {
         // deux touchers : se rapprocher de cet endroit
         clearTimeout(tap.plus);
-        F().aller(F().vers(tap.x, tap.y, 2.2), 560);
+        F().rejoindre(tap.x, tap.y);
         tap = null;
         return;
       }
@@ -845,7 +1004,7 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
           {years(hp) && <span className="tip-y">{years(hp, true)}</span>}
           {info.de && <span className="tip-r">{info.de}</span>}
           {info.lien && <span className="tip-y">{info.lien}</span>}
-          {onRecit && model.noticesBy[hover.it.id] && <span className={'tip-i' + (hover.info ? ' on' : '')}><i className="info-i">i</i><span>{hover.info ? 'Lire' : 'Une anecdote'} : {model.raw.notices[model.noticesBy[hover.it.id][0]].t}</span></span>}
+          {onRecit && model.noticesBy[hover.it.id] && <span className={'tip-i' + (hover.info ? ' on' : '')}><i className="info-i">i</i><span>{hover.info ? 'Lire l\'anecdote' : 'Une anecdote'} {dequoi(P, hover.it.id, model.raw.notices[model.noticesBy[hover.it.id][0]])} : {model.raw.notices[model.noticesBy[hover.it.id][0]].t}</span></span>}
           {hover.it.kind === 2 && <span className="tip-a">Déjà dessiné ailleurs dans la roue, avec ses ancêtres.</span>}
         </div>
       )}

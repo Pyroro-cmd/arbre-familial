@@ -11,7 +11,7 @@ import Recits from './Recits';
 import Constellation from './Constellation';
 import Metiers from './Metiers';
 import Fil from './Fil';
-import { noter, revenir, quandRevenu, useCouche } from '@/lib/retour';
+import { noter, rang, revenir, revenirA, quandRevenu, useCouche } from '@/lib/retour';
 import Portraits from './Portraits';
 import CeJour from './CeJour';
 import Imprimer from './Imprimer';
@@ -99,6 +99,7 @@ export default function App() {
   const [perso, setPerso] = useState(false); // la liste des personnalités, depuis « Plus »
   const [hCarte, setHCarte] = useState(250); // hauteur de la petite fiche : la roue lui laisse la place
   const [pres, setPres] = useState(false); // on a zoomé sur la roue
+  const [continu, setContinu] = useState(false); // zoom continu, à l'essai (Roman, 25 décembre 2026) : éteint au départ
   const [cherche, setCherche] = useState(false); // téléphone : la recherche ouverte dans la barre du haut
   const [mapMode, setMapMode] = useState('lieux'); // carte : lieux | migrations | origines
   const [direct, setDirect] = useState(true); // roue sans les frères et sœurs (au départ : parents directs seulement)
@@ -126,7 +127,7 @@ export default function App() {
   const recitVoulu = useRef(null); // récit demandé par l'adresse
   const [listeRecits, setListeRecits] = useState(0); // demande de montrer la liste des récits
   const [recit, setRecit] = useState(null); // récit affiché (son rang), pour l'adresse
-  const [venu, setVenu] = useState(null); // récit ouvert depuis une personne : { ou }, l'endroit où l'on revient
+  const [venu, setVenu] = useState(null); // récit ouvert depuis un autre écran : { ou, pas }, l'endroit où la croix et « Revenir » ramènent
   const etape = useRef(false); // la prochaine adresse est une nouvelle étape : « retour » du navigateur revient en arrière
   const champ = useRef(null); // le champ de recherche
 
@@ -137,6 +138,7 @@ export default function App() {
     try {
       setDirect(localStorage.getItem('roue-fratries') !== 'oui');
       setPhotos(localStorage.getItem('roue-photos') !== 'non');
+      setContinu(localStorage.getItem('roue-zoom-continu') === 'oui');
       if (localStorage.getItem('roue-couleurs') === 'lignees') setColorMode('lignees');
     } catch (e) { /* stockage refusé : réglages de départ */ }
     const h = readHash();
@@ -391,11 +393,11 @@ export default function App() {
   };
   // cases d'une même personne, quand elle est l'ancêtre de plusieurs branches
   const places = roue && geo && selected ? geo.cases.filter((c) => c.id === selected && c.kind !== 1).map((c) => pre + c.key) : [];
-  // ouvrir un récit depuis une personne ; le bouton « retour » ramène à elle
+  // ouvrir un récit depuis une personne, la recherche… ; « retour », « Revenir » et la croix ramènent à cet endroit (Roman, 25 décembre 2026)
   const lireRecit = (i, id, k = null) => {
     etape.current = true;
     if (view !== 'recits') {
-      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers' }[view === 'roue' ? shape : view] });
+      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers', questions: 'aux questions' }[view === 'roue' ? shape : view], pas: rang() });
     }
     setNoticeReq({ i, t: Date.now() });
     setView('recits');
@@ -453,6 +455,12 @@ export default function App() {
   const PhotosBtn = (
     <button className="fratries" role="switch" aria-checked={photos} onClick={() => { setPhotos(!photos); try { localStorage.setItem('roue-photos', photos ? 'non' : 'oui'); } catch (e) { /* stockage refusé */ } }}>
       <i />Photos
+    </button>
+  );
+  const ContinuBtn = (
+    <button className="fratries" role="switch" aria-checked={continu} title="Ce qui est au milieu de l'écran est grand, le reste rapetisse : on se déplace sans zoomer"
+      onClick={() => { setContinu(!continu); try { localStorage.setItem('roue-zoom-continu', continu ? 'non' : 'oui'); } catch (e) { /* stockage refusé */ } }}>
+      <i />Zoom continu
     </button>
   );
   const Couleurs = <Legende model={model} mode={colorMode} setMode={choisirCouleurs} cote={cote} onOpen={(id) => { setShowKey(false); if (parentsDe(P, id).some(Boolean)) openWheel(id); else openPerson(id); }} />;
@@ -513,7 +521,7 @@ export default function App() {
           ))}
         </nav>
         <Recherche model={model} phone={phone} ouverte={cherche} setOuverte={setCherche} champ={champ} onPersonne={choose}
-          onRecit={(i) => { etape.current = true; setVenu(null); setNoticeReq({ i, t: Date.now() }); setView('recits'); setSelected(null); setSelCle(null); }}
+          onRecit={(i) => lireRecit(i, null)}
           onFait={(id, pos) => { choose(id); setMini(false); setCible({ id, pos, t: Date.now() }); }} />
         <a className="send-photos" href="/photos">Envoyer des photos</a>
       </header>
@@ -529,7 +537,7 @@ export default function App() {
             <nav className="sous" aria-label="Façons de regarder l'arbre">
               {SOUS.map(([k, t]) => <button key={k} className={sous === k ? 'on' : ''} aria-current={sous === k ? 'page' : undefined} onClick={() => allerA(k)}>{t}</button>)}
             </nav>
-            {view === 'roue' && <div className="barre-choix">{Cotes}{shape === 'cercle' && !couche && <>{FratriesBtn}{PhotosBtn}</>}</div>}
+            {view === 'roue' && <div className="barre-choix">{Cotes}{shape === 'cercle' && !couche && <>{FratriesBtn}{PhotosBtn}{ContinuBtn}</>}</div>}
           </div>
         )}
         {view === 'roue' && (
@@ -540,7 +548,7 @@ export default function App() {
                 selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} onRecit={lireRecit} />
             )}
             {shape === 'cercle' && geo && (
-              <Roue ref={wheelRef} onRecit={(id, key) => lireRecit(model.noticesBy[id][0], id, key && !key.includes('/') ? pre + key : null)} model={model} geo={geo} cle={pre} colorMode={colorMode} photos={photos} selected={selected ? { id: selected, key: selCle && selCle.startsWith(pre) ? selCle.slice(pre.length) : null } : null}
+              <Roue ref={wheelRef} onRecit={(id, key) => lireRecit(model.noticesBy[id][0], id, key && !key.includes('/') ? pre + key : null)} model={model} geo={geo} cle={pre} colorMode={colorMode} photos={photos} continu={continu} selected={selected ? { id: selected, key: selCle && selCle.startsWith(pre) ? selCle.slice(pre.length) : null } : null}
                 onSelect={toucher} onVue={surVue} fontFamily={font} inset={inset} />
             )}
             {((shape === 'cercle' && strip) || cartesBr) && !(couche && cartesBr) && (
@@ -580,7 +588,8 @@ export default function App() {
             {phone && !cartesBr && (tools ? (
               <Tirable className="wheel-tools" onFermer={() => setTools(false)} quoi="les réglages" tel>
                 <h3>Réglages</h3>
-                {FratriesBtn}{PhotosBtn}
+                {FratriesBtn}{PhotosBtn}{ContinuBtn}
+                <p className="reglage-dit">À l'essai : le milieu de l'écran est toujours grand, le reste rapetisse. On se déplace sans avoir à zoomer.</p>
                 <button className="branch-all" onClick={() => { setShowKey(true); setTools(false); }}>Que veulent dire les couleurs ?</button>
                 <button className="branch-all" onClick={() => { setTools(false); setImpression({ root: cote }); }}>Imprimer la roue</button>
               </Tirable>
@@ -616,7 +625,7 @@ export default function App() {
         {view === 'questions' && <Questions model={model} onOpen={(id) => { setRaconte(null); setSelected(id); }} onRaconter={(id, q) => { setSelected(id); setRaconte({ id, q, t: Date.now() }); }} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
-          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} debut={listeRecits} retour={venu && { ou: venu.ou, aller: () => window.history.go(-1 - ((window.history.state || {}).prof || 0)) }} onOuvert={setRecit} onOpen={(id) => setSelected(id)} onQuestions={versQuestions}
+          <Recits model={model} openIndex={noticeReq && noticeReq.i} demande={noticeReq && noticeReq.t} debut={listeRecits} retour={venu && { ou: venu.ou, aller: () => revenirA(venu.pas) }} onOuvert={setRecit} onOpen={(id) => setSelected(id)} onQuestions={versQuestions}
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
             onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}

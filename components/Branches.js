@@ -6,7 +6,7 @@ import Icone from './Icone';
 import { BRANCHES } from '@/lib/colors';
 import { useMemo } from 'react';
 import { years, auDessus } from '@/lib/model';
-import { shortName, prenom } from '@/lib/names';
+import { prenom, nomEnCapitales } from '@/lib/names';
 import { parentsDe, deQui } from '@/lib/roue';
 import Rond from './Rond';
 import InfoRecit from './InfoRecit';
@@ -87,19 +87,16 @@ export default function Branches({ model, root, cle, stage, phone, place, dessou
         if (!c.id) return <div key={c.key} className="br-carte br-vide" style={b}>{c.role === 'pere' ? 'Père inconnu' : 'Mère inconnue'}</div>;
         const p = P[c.id], sait = parentsDe(P, c.id).some(Boolean);
         const n = bout && sait ? auDessus(model, c.id).n : 0;
-        // ce qui tient dans la carte : le nom toujours en entier, puis les dates et « père de… » s'il reste de la place
-        const nom = shortName(P, c.id), serre = !phone && b.width < 180, place_ = b.width - (phone ? 10 : serre ? 20 : 32) - (portraitDe(p) && !phone ? (serre ? 44 : 56) : 0);
-        const nl = lignesDe(nom, place_ / (phone ? 7.9 : 8.4)), libre = b.height - 10 - (phone && portraitDe(p) ? 40 : 0) - nl * 19;
-        const role = c.role && (c.role === 'pere' ? 'père' : 'mère'), long = role && `${role} ${deQui(prenom(P, c.enfant))}`;
-        const rl = role ? lignesDe(long, place_ / 6.6) : 0, dates = (phone ? c.g > 0 : true) && years(p) && libre >= (rl > 1 && libre < 36 + 17 ? 17 : rl * 17) + 17 && years(p);
-        const mot = role && (libre - (dates ? 17 : 0) >= rl * 17 - 1 ? long : libre - (dates ? 17 : 0) >= 16 ? role : null);
+        // comme sur la roue (Roman, 25 décembre 2026) : le prénom, le NOM en capitales, les dates dessous ; les traits disent qui est le père ou la mère
+        const [pre, fam] = nomEnCapitales(P, c.id), serre = !phone && b.width < 180, place_ = b.width - (phone ? 10 : serre ? 20 : 32) - (portraitDe(p) && !phone ? (serre ? 44 : 56) : 0);
+        const nl = lignesDe(pre, place_ / (phone ? 7.9 : 8.4)) + (fam ? lignesDe(fam, place_ / (phone ? 9.4 : 10)) : 0), libre = b.height - 10 - (phone && portraitDe(p) ? 40 : 0) - nl * 19;
+        const dates = libre >= 16 && years(p);
         return (
           <div key={c.key} className={'br-carte' + (bout ? ' br-bout' : '') + (serre ? ' br-serre' : '') + (c.role ? ' est-' + c.role : ' br-base') + (selected === c.id ? ' on' : '')} style={b}>
             <button className="br-nom" style={c.g ? { '--b': (BRANCHES[model.branchOf[c.id]] || {}).c } : undefined} onClick={() => onSelect(c.id)} title={`Ouvrir la fiche ${deQui(p.n)}`}>
               <Rond p={p} />
               <span>
-                {mot && <small>{mot}</small>}
-                <strong>{nom}</strong>
+                <strong>{pre}{fam && <> <span className="br-fam" style={phone ? { fontSize: Math.max(11, Math.min(14, place_ / (Math.min(12, fam.length) * 0.67))) } : undefined}>{fam}</span></>}</strong>
                 {dates && <em>{dates}</em>}
               </span>
             </button>

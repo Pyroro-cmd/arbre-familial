@@ -196,7 +196,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
       )}
       {n && (
         <article className={'recit' + (sens.current < 0 ? ' de-gauche' : '')} key={cur} ref={page}>
-          <Croix onClick={() => setCur(null)} quoi="l'anecdote" />
+          <Croix onClick={retour ? retour.aller : () => setCur(null)} quoi="l'anecdote" />
           {retour && <button className="r-retour" onClick={retour.aller}><Icone n="gauche" t={14} /> Revenir {retour.ou}</button>}
           <div className="r-nav">
             <button disabled={avant == null} onClick={() => vers(avant, -1)} title={avant != null ? N[avant].t : undefined} aria-label="Anecdote précédente"><Icone n="gauche" t={14} /> Précédent</button>

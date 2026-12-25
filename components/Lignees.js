@@ -4,6 +4,7 @@ import { FAMILLES, FAMILY_ORDER, ALLIED } from '@/lib/colors';
 import { years, firstYear, contextAt, relation, sous } from '@/lib/model';
 import { portraitDe } from '@/lib/photos';
 import Rond from './Rond';
+import Icone from './Icone';
 import InfoRecit from './InfoRecit';
 import { EtoilePerso } from './Personnalites';
 
@@ -58,6 +59,8 @@ export default function Lignees({ model, onOpen, onRecit }) {
   const allies = model.raw.allies || [];
   const [fam, setFam] = useState('vh');
   const [open, setOpen] = useState({});
+  const [autres, setAutres] = useState(false); // familles alliées
+  const choisir = (k, e) => { setFam(k); e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); };
   const info = FAMILLES[fam] || { nom: allies.find((a) => a.line === fam)?.name || '', c: ALLIED };
   const L = useMemo(() => lineage(P, fam), [P, fam]);
   const frise = model.raw.frise;
@@ -66,25 +69,25 @@ export default function Lignees({ model, onOpen, onRecit }) {
     <div className="lignees">
       <nav className="fam-nav" aria-label="Familles">
         <p className="fam-aide">Choisissez un nom : ceux qui l'ont porté, de père en fils.</p>
-        <p className="fam-group">Côté Carole</p>
-        {FAMILY_ORDER.filter((k) => FAMILLES[k].cote === 'c').map((k) => (
-          <button key={k} className={fam === k ? 'on' : ''} style={{ '--b': FAMILLES[k].c }} onClick={() => setFam(k)}>{FAMILLES[k].nom}</button>
+        {[['c', 'Côté Carole'], ['o', 'Côté Olivier']].map(([c, titre]) => (
+          <div className="fam-ligne" key={c} role="group" aria-label={titre}>
+            <p className="fam-group" aria-hidden="true"><span>Côté </span>{titre.slice(5)}</p>
+            {FAMILY_ORDER.filter((k) => FAMILLES[k].cote === c).map((k) => (
+              <button key={k} className={fam === k ? 'on' : ''} style={{ '--b': FAMILLES[k].c }} onClick={(e) => choisir(k, e)}>{FAMILLES[k].nom}</button>
+            ))}
+            {c === 'o' && <button className="fam-autres" aria-expanded={autres} onClick={() => setAutres(!autres)}>Familles alliées ({allies.length}) <Icone n="droite" t={14} /></button>}
+          </div>
         ))}
-        <p className="fam-group">Côté Olivier</p>
-        {FAMILY_ORDER.filter((k) => FAMILLES[k].cote === 'o').map((k) => (
-          <button key={k} className={fam === k ? 'on' : ''} style={{ '--b': FAMILLES[k].c }} onClick={() => setFam(k)}>{FAMILLES[k].nom}</button>
-        ))}
-        <details className="allies">
-          <summary>Familles alliées ({allies.length})</summary>
-          <p className="allies-aide">Entrées dans la famille par un mariage.</p>
-          <div className="allies-grid">
+        {autres && (
+          <div className="allies-grid" role="group" aria-label="Familles alliées, entrées dans la famille par un mariage">
+            <p className="allies-aide">Entrées dans la famille par un mariage.</p>
             {allies.map((a) => (
-              <button key={a.id} className={fam === a.line ? 'on' : ''} onClick={() => setFam(a.line)}>
+              <button key={a.id} className={fam === a.line ? 'on' : ''} onClick={(e) => choisir(a.line, e)}>
                 {a.name} <small>{a.gens} générations</small>
               </button>
             ))}
           </div>
-        </details>
+        )}
       </nav>
       <div className="fam-body" style={{ '--b': info.c }}>
         <header className="fam-head">

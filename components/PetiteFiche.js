@@ -6,13 +6,14 @@ import { useEffect, useMemo, useState } from 'react';
 import Rond from './Rond';
 import { EtoilePerso } from './Personnalites';
 import { useGlisser } from '@/lib/glisser';
-import { relation, years } from '@/lib/model';
+import { capital, relation, years } from '@/lib/model';
+import { dequoi } from '@/lib/parente';
 import { parentsDe } from '@/lib/roue';
 import { shortName, prenom, metierEcrit } from '@/lib/names';
 import { portraitDe } from '@/lib/photos';
 import Croix from './Croix';
+import Silhouette from './Silhouette';
 
-const Silhouette = () => <span className="rond pt-sil" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="7" /><ellipse cx="20" cy="38" rx="13" ry="12" /></svg></span>;
 
 export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche, onAncetres, onRecit, onPersonne, onHauteur }) {
   const P = model.P, p = P[id];
@@ -42,7 +43,7 @@ export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche
       <Croix onClick={onFermer} />
       <div className="carte-vient" key={sens}>
         <div className="carte-tete">
-          {portraitDe(p) ? <Rond p={p} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(id)}>Ajouter sa photo</a>}
+          {portraitDe(p) ? <Rond p={p} /> : <a className="sans-photo" href={'/photos?p=' + encodeURIComponent(id)} aria-label="Ajouter sa photo"><Silhouette p={p} className="sil" />Ajouter</a>}
           <button onClick={bas ? () => setBas(false) : onFiche}>
             <h2>{shortName(P, id)}</h2>
             <span>{relation(model, id).text}</span>
@@ -51,7 +52,7 @@ export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche
         </div>
         <div className="carte-actions">
           <button className="plein" onClick={onFiche}>Sa fiche</button>
-          {recit != null && <button className="carte-recit" onClick={() => onRecit(recit, id)} aria-label={"Lire l'anecdote : " + model.raw.notices[recit].t}><i className="info-i" aria-hidden="true">i</i><span>Anecdote</span></button>}
+          {recit != null && <button className="carte-recit" onClick={() => onRecit(recit, id)} aria-label={"Lire l'anecdote : " + model.raw.notices[recit].t}><i className="info-i" aria-hidden="true">i</i><span>{capital('anecdote ' + dequoi(P, id, model.raw.notices[recit], true))}</span></button>}
           <EtoilePerso model={model} id={id} onOpen={(x) => onPersonne(x)} onRecit={onRecit} long />
           {onAncetres && <button onClick={onAncetres}>Ses ancêtres</button>}
         </div>
@@ -59,7 +60,7 @@ export default function PetiteFiche({ model, id, cle, surRoue, onFermer, onFiche
           <div className="carte-proches" role="group" aria-label="Sa famille proche">
             {proches.map((x) => (
               <button key={x.id} onClick={() => onPersonne(x.id, x.c)} className={x.mot === 'son père' ? 'est-pere' : x.mot === 'sa mère' ? 'est-mere' : undefined}>
-                {portraitDe(P[x.id]) ? <Rond p={P[x.id]} /> : <Silhouette />}
+                {portraitDe(P[x.id]) ? <Rond p={P[x.id]} /> : <Silhouette p={P[x.id]} />}
                 <small>{x.mot}</small><strong>{prenom(P, x.id)}</strong>
               </button>
             ))}

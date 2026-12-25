@@ -1,0 +1,27 @@
+{
+ "demande": "Roman, 25 décembre 2026 : ne plus mettre en avant les ancêtres en double ; dire plutôt que le père de Carole commandait le plus gros pétrolier du monde",
+ "à savoir, avant": {
+  "carole": "Six arrière-grands-parents au lieu de huit : William van Hille et Rose-Marie Piat comptent deux fois. Elle descend aussi deux fois du député Pierre-François Lepoutre, par son père et par sa mère. Une famille de Tourcoing et de Roubaix : sur 579 ancêtres de Carole dont le lieu de naissance est connu, 190 sont nés à Tourcoing et 83 à Roubaix, près de la moitié. Elle compte 2 025 ancêtres distincts sur 20 générations, jusqu'à Willem van Hille, vers 1300 à Zedelgem.",
+  "olivier": "Comme Carole, il a des ancêtres en double : Pierre Louis Martin Cochon et Cécile Geneviève Flot (Conflans-Sainte-Honorine, fin du XVIIIᵉ siècle) apparaissent deux fois dans son arbre, par les Dodet et par les Jollivet. Un arbre encore déséquilibré : Olivier compte 75 ancêtres connus sur 16 générations, contre 2 025 pour Carole. La différence vient des sources (le côté Certain n'a pas encore été enrichi depuis Geneanet), pas de la famille."
+ },
+ "à savoir, après": {
+  "carole": "Son père, Gérard van Hille, commandait le « Pierre Guillaumat », alors le plus gros pétrolier du monde. Une famille de Tourcoing et de Roubaix : sur 579 ancêtres de Carole dont le lieu de naissance est connu, 190 sont nés à Tourcoing et 83 à Roubaix, près de la moitié. Elle compte 2 025 ancêtres distincts sur 20 générations, jusqu'à Willem van Hille, vers 1300 à Zedelgem.",
+  "olivier": "Ses ancêtres viennent surtout de trois régions : la Normandie (les Certain, du Havre), la Beauce et l'Orléanais (les Rabourdin), la Bretagne intérieure (les Pennehouat)."
+ },
+ "anecdote 1, personnes avant": [
+  "fv_willant1450",
+  "gerard",
+  "bernadette"
+ ],
+ "anecdote 1, personnes après": [
+  "fv_willant1450"
+ ],
+ "anecdote 100, personnes avant": [
+  "gerard"
+ ],
+ "anecdote 100, personnes après": [
+  "gerard",
+  "carole",
+  "bernadette"
+ ]
+}
