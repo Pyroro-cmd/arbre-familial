@@ -116,3 +116,17 @@ https://francearchives.gouv.fr/article/38170
 - Papiers de famille : livrets de famille, faire-part, lettres, photos (envoi sur `/photos`).
 - Questions aux plus anciens à Noël (dates, lieux, surnoms, métiers).
 - Tests ADN (MyHeritage, Geneanet) : cousins inconnus ; à décider en famille.
+
+## 10. Bases publiques repérées le 25 décembre 2026 (Nils), pas encore interrogées
+
+Dans l'ordre d'intérêt pour l'arbre. « Vu » = existence vérifiée en ligne ; aucune recherche de nom n'a encore été faite.
+
+| Base | Ce qu'elle apporterait | Limites |
+|---|---|---|
+| **Base de noms de FranceArchives (Socface)** — https://francearchives.gouv.fr/basedenoms_recensement | recensements de 1836 à 1936 indexés par nom, gratuits (291 millions de notices en mars 2026) : foyers, métiers, adresses | lecture automatique, donc erreurs de noms ; départements à vérifier sur https://socface.teklia.com/ ; en mars 2026, pas encore de lien direct vers l'image |
+| **Recensements de Paris 1926, 1931, 1936 (POPP)**, sur https://archives.paris.fr | recherche par nom ou par adresse, avec la page du registre | lecture automatique |
+| **BelgicaPress** — https://www.belgicapress.be | presse belge de 1814 à 1950, texte entier : van Hille, van Renynghe, van Woumen | les journaux les plus récents peuvent être réservés à la salle de lecture |
+| **Archives de l'INPI** — https://archives.inpi.fr | brevets 1791-1901 et marques 1857-1920, par nom, métier, adresse : Wibaux, Lepoutre, Parent, Dagoty, Latombe et Certain, Bouchard, « La Druidique » | |
+| **Prize Papers, série HCA 32** (Archives nationales britanniques) — https://discovery.nationalarchives.gov.uk/details/r/C8630 | papiers des navires pris par les Anglais jusqu'en 1815 : chercher La Dorade de Bordeaux (décembre 1797, Ferrand) | dossiers souvent à commander. Attention : « La Dorade » du Havre, capitaine Charles Vimont (1745, HCA 32/106/11), est un autre navire ; aucun lien connu avec les Vimont de Néron |
+| **Navigocorpus / Portic** — https://navigocorpus.huma-num.fr | départs de navires des ports français en 1787, avec capitaines : Bordeaux (Dagoty, Ferrand), Le Havre | surtout 1787 |
+| **Prisonniers de 1914-1918 (Croix-Rouge)** — https://grandeguerre.icrc.org | fiches des prisonniers et disparus | recherche par nom puis lecture des fiches |
