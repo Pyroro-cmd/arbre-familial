@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Nils",
+ "tache": "Dates précises de 22 ancêtres, d'après des arbres en ligne et la presse",
+ "fiches_creees": {},
+ "avant": {
+  "gueudet_c": {
+   "d": "1875, Brantôme"
+  },
+  "merandon_n": {
+   "b": "1731, Beaune",
+   "d": "1769, Beaune"
+  },
+  "fv_baylet1765": {
+   "b": "1765, Brantôme",
+   "d": "1819, Brantôme",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "fv_dechaux1688": {
+   "b": "1688, Dijon",
+   "d": "1734, Dijon",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "fv_baylet1740": {
+   "b": "1740, Brantôme",
+   "d": "1769, Brantôme",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "roussel_c": {
+   "b": "1784, Roubaix",
+   "d": "1858, Roubaix",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, arbre de D. Hauchard",
+     "https://gw.geneanet.org/dhauchard?lang=en&n=lepoutre&oc=2&p=pierre+francois"
+    ],
+    [
+     "Geneanet, patber33, branches Roussel",
+     "https://gw.geneanet.org/patber33?m=N&u=4436&v=roussel"
+    ],
+    [
+     "Geneanet, Fraternelle (wikifrat), branches Roussel",
+     "https://gw.geneanet.org/wikifrat?lang=en&m=N&v=roussel"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "État civil de Roubaix (Nord), relevé du CHGW, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=0B269865-8592-4EB2-AE58-8373144D7087&idActe=3B785FED-D522-4114-8794-9821EBB17BAE&baseType=2&withImage=false"
+    ],
+    [
+     "État civil de Roubaix (Nord), relevé de Généalogie en Corrèze, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=00FF9A45-BE0B-49D0-93A7-107FCB218877&idActe=6716C7D4-7284-4777-A85B-886C080EA0E2&baseType=2&withImage=false"
+    ]
+   ]
+  },
+  "fv_trentesaux1805": {
+   "b": "1805, Mouscron",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a"
+    ]
+   ]
+  },
+  "wibaux_b": {
+   "d": "1898, Roubaix",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, D. Mamet, Bonami Willebaud Wibaux (grands-parents Wibaux, Florin, Bulteau, Caigny)",
+     "https://gw.geneanet.org/bmamet?lang=en&n=wibaux&nz=mamet&ocz=0&p=bonami+willebaud+jean&pz=dominique"
+    ],
+    [
+     "Geni, Bonami Désiré Joseph Wibaux",
+     "https://www.geni.com/people/Bonami-Wibaux/4117270348110058950"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "État civil de Pont-à-Marcq (Nord), mariages 1847, vue 965, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=ED2BD7BB-149C-4984-A247-792098B038DA&idActe=738B58EE-8342-4C74-9783-0CF5AF2D5748&baseType=4&withImage=true"
+    ],
+    [
+     "État civil de Pont-à-Marcq (Nord), décès 1857, acte 32, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=48EC6214-6965-47D3-88BC-369FF24D35A9&idActe=33AF8901-626B-4F5E-9516-BA253E465AC3&baseType=4&withImage=true"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1824-05-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, naissances 1824, acte n° 255 (5 Mi 047 R 017, vue 87) ; consulté le 24 décembre 2026",
+     "t": "Acte de naissance du 3 mai 1824 à 15 h : né le même jour à 8 h du matin, fils de Hippolyte Désiré Joseph Wibaux, 37 ans, fabricant, né et domicilié à Roubaix, et de « Félicité Joseph Florin », son épouse (la fiche la nomme Félicité Hyacinthe). Témoins : Constant Duvergé, 30 ans, marchand, et Jean-Baptiste Joseph Leconte, 46 ans, agent de police (relu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dzxgkn60pjtm/f4f1784d-e961-4b08-97b5-8e9f10f0cda0",
+     "conf": 95
+    },
+    {
+     "d": "1847-10-24",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), mariages 1847, vue 965, sur Filae ; lu le 23 décembre 2026",
+     "t": "Mariage de Bonami Wibaux, 23 ans, et de Victorine Bulteau, 26 ans, à Pont-à-Marcq, le 24 octobre 1847. Elle est fille de Victor Ernest Joseph Bulteau, propriétaire et brasseur. La mère du marié, Félicité Florin, est morte moins de deux mois plus tôt, le 31 août.",
+     "u": "https://www.filae.com/viewer?filaeDocId=ED2BD7BB-149C-4984-A247-792098B038DA&idActe=738B58EE-8342-4C74-9783-0CF5AF2D5748&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1857-10-22",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), décès 1857, acte 32, sur Filae ; lu le 23 décembre 2026",
+     "t": "Décès de Victorine Bulteau, 36 ans, à Pont-à-Marcq, le 22 octobre 1857 à deux heures du matin, dans la maison de ses parents, Grande Rue. Elle vivait à Roubaix. Son père, brasseur, et son frère Florian, 23 ans, déclarent sa mort. (La Victorine Bulteau morte à Roubaix en 1864 est une autre personne : une ouvrière belge de 25 ans.)",
+     "u": "https://www.filae.com/viewer?filaeDocId=48EC6214-6965-47D3-88BC-369FF24D35A9&idActe=33AF8901-626B-4F5E-9516-BA253E465AC3&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Archives nationales, BB/18, rapport du 2 décembre 1891",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 92
+    }
+   ]
+  },
+  "lecomte_me": {
+   "d": "1927",
+   "unc": "Un arbre la dit morte en 1885 : c'est faux, elle est présente au mariage de son fils Émile en 1894. 1927 reste à vérifier.",
+   "src": [
+    [
+     "Wikipédia, Pierre-François Lepoutre (descendance Lecomte-Leman)",
+     "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"
+    ],
+    [
+     "Geneanet, patber33, branches Leman",
+     "https://gw.geneanet.org/patber33?lang=en&m=N&v=leman"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6"
+    ],
+    [
+     "Archives du Nord, Tourcoing, naissances 1869-1870, acte n° 1454 de 1869 (vue 403)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/dx1kj0bqpv58/1f8f8229-90da-46e9-880d-df2df4555b17"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1893-1894, 1 Mi EC 599 R 043, acte n° 458 (vue 514)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rnhpkm19g3wc/6f4404e7-1361-4b32-8309-2c89399390ce"
+    ]
+   ]
+  },
+  "fv_marhem1805": {
+   "b": "1805, Tourcoing",
+   "d": "1882, Tourcoing",
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a"
+    ]
+   ]
+  },
+  "joseph1720": {
+   "b": "1720, Le Monêtier-les-Bains",
+   "d": "1804, Beaune",
+   "src": [
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ],
+    [
+     "Bouchard Père & Fils, le domaine",
+     "https://bouchard-pereetfils.com/fr/le-domaine"
+    ],
+    [
+     "Bouchard Aîné & Fils, les grandes dates",
+     "https://www.bouchard-aine.fr/fr/la-maison.r-1/notre-histoire.r-3/les-grandes-dates.f-73.html"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "cuginaud_nd": {
+   "d": "1837, Brantôme"
+  },
+  "fv_mege1743": {
+   "d": "1827, Brantôme",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "fv_arboullie0": {
+   "b": "",
+   "d": "ap. 1788",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ]
+   ]
+  },
+  "ferrand_jc": {
+   "b": "1796, Bordeaux",
+   "d": "1891, Bordeaux",
+   "src": [
+    [
+     "Geneanet, F. de Surville, Pierre-Édouard",
+     "https://gw.geneanet.org/capreolus?lang=fr&n=gautier+dagoty&oc=0&p=jean+pierre+edouard"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "edouard": {
+   "b": "1744, Paris",
+   "d": "1783, Florence",
+   "src": [
+    [
+     "Geneanet, arbre de F. de Surville",
+     "https://gw.geneanet.org/capreolus?lang=en&n=gautier+dagoty&oc=0&p=jacques+fabien"
+    ],
+    [
+     "Geneanet, arbre d'A. Garric",
+     "https://gw.geneanet.org/garric?lang=fr&n=gautier+d+agoty&oc=0&p=jacques+fabien"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ]
+  },
+  "maufoux_t": {
+   "b": "1728, Beaune",
+   "d": "1827, Dijon",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Bernard Bouchard (aperçu : Dechaux, Maufoux)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=bouchard&oc=0&p=bernard"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": null
+  },
+  "apj": {
+   "d": "1860, Beaune",
+   "unc": "",
+   "src": [
+    [
+     "Wikipédia, Bouchard Père & Fils",
+     "https://fr.wikipedia.org/wiki/Bouchard_P%C3%A8re_&_Fils"
+    ],
+    [
+     "Bouchard Aîné & Fils, les grandes dates",
+     "https://www.bouchard-aine.fr/fr/la-maison.r-1/notre-histoire.r-3/les-grandes-dates.f-73.html"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1785",
+     "k": "fait",
+     "s": "Wikipédia (anglais)",
+     "t": "Sous sa direction, la maison prend le nom de Bouchard Père et Fils (1785 selon Wikipédia ; 1811 selon d'autres sources).",
+     "u": "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+    },
+    {
+     "d": "1791",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1791, lors de la vente des biens nationaux, il acquiert la « Vigne de l'Enfant Jésus » (3,91 ha au cœur de Beaune Grèves), ancienne propriété des Carmélites, ainsi que des parcelles du Clos Saint-Landry et des Teurons.",
+     "u": "https://medias.bouchard-pereetfils.com/files/default/user-1/bpf-t2sheets-en-beaune-les-greves-vej-67507fa0f39b9405533061.pdf"
+    },
+    {
+     "d": "1782-10-22",
+     "k": "document",
+     "s": "Cercle généalogique de la Côte-d'Or, relevé, sur Filae",
+     "t": "Mariage d'Antoine Philibert Joseph Bouchard et de Rose Judith Dechaux à Savigny-lès-Beaune, le 22 octobre 1782. Parents : Joseph Bouchard et Nicole Merandon ; Bernard Dechaux et Théodorine Maufoux.",
+     "u": "https://www.filae.com/viewer?filaeDocId=DFA5C26A-C8CC-4510-9073-9E73A8C160AD&idActe=C09AFB15-ABDD-45DA-B86C-1AD4BB9EF49F&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1793-11-22",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1793, sur Filae",
+     "t": "François Théodore Bouchard, leur fils, meurt tout petit à Beaune en novembre 1793 ; acte daté du 22 novembre.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5C596E2A-D1D0-475D-AF40-CFB9363BCF01&idActe=5B3EE487-9782-4BB8-A221-7B5D507D1562&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "fv_ferrand0": {
+   "b": "",
+   "d": "av. 1812, Bordeaux",
+   "unc": "",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": null
+  },
+  "parent_jp": {
+   "b": "1814, Roubaix",
+   "d": "1882, Roubaix",
+   "src": [
+    [
+     "man8rove, François Benjamin Lepoutre",
+     "https://man8rove.com/fr/profile/meztf7p9o-francois-benjamin-lepoutre"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "État civil de Roubaix (Nord), relevé de Généalogie en Corrèze, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=00FF9A45-BE0B-49D0-93A7-107FCB218877&idActe=6716C7D4-7284-4777-A85B-886C080EA0E2&baseType=2&withImage=false"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1836-09-05",
+     "k": "document",
+     "s": "État civil de Roubaix (Nord), relevé de Généalogie en Corrèze, sur Filae ; index consulté le 23 décembre 2026",
+     "t": "Mariage de François Benjamin Lepoutre et de Justine Pauline Parent à Roubaix, le 5 septembre 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=00FF9A45-BE0B-49D0-93A7-107FCB218877&idActe=6716C7D4-7284-4777-A85B-886C080EA0E2&baseType=2&withImage=false",
+     "conf": 80
+    }
+   ]
+  },
+  "clara": {
+   "d": "1921",
+   "src": [
+    [
+     "Geneanet, arbre de X. Garrigue",
+     "https://gw.geneanet.org/xasimir?lang=fr&n=bouchard&p=julien"
+    ],
+    [
+     "Gazette Drouot, pastel de Pierre-Édouard Dagoty",
+     "https://gazette-drouot.com/en/lots/25001568-late-19th-century-french-school-portrait---"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112"
+    ],
+    [
+     "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Jeanne Clara Marguerite Cuginaud à Bordeaux le 1er octobre 1844, déclarée le lendemain ; fille de Nicolas Jules Cuginaud, négociant, et de Marie Louise Élisabeth Émilie Dagoty.",
+     "s": "Archives Bordeaux Métropole, naissances 1844, section 1, 1 E 202, acte n° 1282 (vues 183 et 184) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtae8fc93ca76d1f71b/daogrp/0/183",
+     "conf": 95,
+     "d": "1844-10-01"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    },
+    {
+     "k": "document",
+     "t": "Naissance d'Émilie Bouchard à Bordeaux, 52 rue Huguerie, le 9 juin 1881 à 7 h 20 du soir ; fille de Julien Bouchard, négociant, 48 ans, et de Jeanne Clara Marguerite Cuginaud, 36 ans. En marge : mariée à Bordeaux le 12 janvier 1904 avec Joseph Adolphe Eugène Lepoutre ; morte à La Roche-Guyon le 8 décembre 1973.",
+     "s": "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111",
+     "conf": 95,
+     "d": "1881-06-09"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "dechaux_b": {
+   "b": "1719, Dijon",
+   "d": "1790, Dijon",
+   "unc": "",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, Bernard Bouchard (aperçu : Dechaux, Maufoux)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=bouchard&oc=0&p=bernard"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": null
+  },
+  "julien": {
+   "d": "8 nov. 1921"
+  }
+ }
+}
