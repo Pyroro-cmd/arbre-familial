@@ -98,6 +98,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N11 | Contenu : métiers cachés dans les notes (suite de N7), mention « incertain » sur les dates impossibles, images des bibliothèques de Roubaix | métiers remis dans `job` ; doutes écrits sur les fiches | fait (Roman, 24 décembre) |
 | N12 | Famille Certain, suite des actes : Louis Certain d'Étainhus, baptême de Guillaume, les deux François | parenté de Louis établie ou écartée ; actes manquants trouvés | fait (Roman, 25 décembre) ; tables du Havre après 1668 pas lues (Gimay, Morin) |
 | N13 | Famille Certain, XIXe et XXe siècles : recensements par nom (FranceArchives, Paris 1926-1936), brevets et marques, prisonniers de 1914-1918. Les registres de Bléville sont suivis dans une autre discussion de Nils | foyers et adresses trouvés, ou recherche close | fait pour Le Havre 1841-1861 (Nils, 25 décembre) ; brevets, prisonniers et Paris pas commencés |
+| N14 | Recensements par nom (FranceArchives) hors Certain : Besnard, Vimont, Dodet, Cuginaud, Grivot, Fery, Pennehouat, Lepoutre, van Hille en France ; puis BelgicaPress (van Hille) et brevets de l'INPI (Wibaux, Lepoutre, Rabourdin) | foyers trouvés ou recherche close | en cours (Nils, 25 décembre, 23 h) |
 
 ## Demandes à l'autre
 
