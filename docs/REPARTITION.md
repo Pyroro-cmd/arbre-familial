@@ -97,6 +97,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N10 | Images des personnalités liées (liste `lib/personnalites.js`) et des personnes marquantes de l'arbre sans portrait | images libres trouvées, vérifiées, créditées ; ce qui est introuvable noté | fait (24 décembre) ; ce qui manque est dans `docs/PISTES.md` |
 | N11 | Contenu : métiers cachés dans les notes (suite de N7), mention « incertain » sur les dates impossibles, images des bibliothèques de Roubaix | métiers remis dans `job` ; doutes écrits sur les fiches | fait (Roman, 24 décembre) |
 | N12 | Famille Certain, suite des actes : Louis Certain d'Étainhus, baptême de Guillaume, les deux François | parenté de Louis établie ou écartée ; actes manquants trouvés | fait (Roman, 25 décembre) ; tables du Havre après 1668 pas lues (Gimay, Morin) |
+| N13 | Famille Certain, XIXe et XXe siècles : recensements par nom (FranceArchives, Paris 1926-1936), brevets et marques, prisonniers de 1914-1918. Les registres de Bléville sont suivis dans une autre discussion de Nils | foyers et adresses trouvés, ou recherche close | en cours (Nils, 25 décembre, 22 h 35) |
 
 ## Demandes à l'autre
 
