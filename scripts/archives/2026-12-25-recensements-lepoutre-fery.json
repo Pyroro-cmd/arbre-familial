@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Nils",
+ "tache": "Recensements par nom : Lepoutre à Autun, Fery à Saint-Nicolas-du-Pélem",
+ "fiches_creees": {},
+ "avant": {
+  "emilie_b": {
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance d'Émilie Bouchard à Bordeaux, 52 rue Huguerie, le 9 juin 1881 à 7 h 20 du soir ; fille de Julien Bouchard, négociant, 48 ans, et de Jeanne Clara Marguerite Cuginaud, 36 ans. En marge : mariée à Bordeaux le 12 janvier 1904 avec Joseph Adolphe Eugène Lepoutre ; morte à La Roche-Guyon le 8 décembre 1973.",
+     "s": "Archives Bordeaux Métropole, naissances 1881, section 1, 1 E 320, acte n° 778 (vue 111) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta66002da9a71812bb/daogrp/0/111",
+     "conf": 95,
+     "d": "1881-06-09"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "fery_l": {
+   "arc": [
+    {
+     "d": "1837",
+     "k": "fait",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70
+    },
+    {
+     "d": "1890-01-15",
+     "k": "document",
+     "s": "Acte de la famille, Archives des Côtes-d'Armor ; les autres dates viennent de l'index Généarmor, lu le 23 décembre 2026",
+     "t": "Mariage de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry à Lanrivain, le 15 janvier 1890. Enfants nés à Lanrivain : Henri Louis Marie (20 octobre 1890), Maria Pauline Suzanne Joséphine (19 avril 1892), Paul Louis Léon Marie (28 mars 1893) et Lucie Augustine Yvonne Marie (18 mai 1896). Une « Louise Augustine » de la même famille meurt le 25 janvier 1898 : sans doute Lucie.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+     "conf": 80
+    },
+    {
+     "d": "1890-01-15",
+     "k": "document",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, mariages 1890, acte 1, 5 Mi EC 1810, vue 99 ; lu le 23 décembre 2026",
+     "t": "Mariage de Guillaume Marie Pennehouat, maréchal-ferrant, 29 ans, et de Léonie Anne Marie Féry, institutrice, 30 ans, à Lanrivain, le 15 janvier 1890. Louis Pennehouat, maréchal-ferrant, est présent ; sa femme Marie Renée Perrot est morte, comme les deux parents de la mariée. Le premier témoin est Théophile Marie Désiré Féry, huissier à Saint-Nicolas-du-Pélem, frère de la mariée.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+     "conf": 95
+    },
+    {
+     "d": "1890-10-20",
+     "k": "document",
+     "s": "État civil de Lanrivain (Côtes-d'Armor), naissances 1890, acte 47, sur Filae ; lu le 23 décembre 2026",
+     "t": "Naissance d'Henri Louis Marie Pennehouat à Lanrivain, le 20 octobre 1890 à quatre heures du matin. Son père Guillaume Marie est maréchal-ferrant, sa mère Léonie Féry est institutrice. Dans la marge : il s'est marié à Rostrenen avec Anna Clotilde Marie Yvonne Cojean, et il est mort à Lourdes le 9 août 1979.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C8C372BA-7375-44A9-91B4-0D8185CE95CF&idActe=E6B93E9B-96B2-44F4-8B6F-72EDAA673055&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_fery1805": {
+   "arc": [
+    {
+     "k": "document",
+     "t": "Naissance de Michel Fery à Athesans, déclarée le 4e jour complémentaire de l'an XIII (21 septembre 1805) : fils de Pierre Fery, sabotier à Athesans, 40 ans, et de Jeanne Claude Jacquot, sa femme. Le père ne sait pas signer.",
+     "s": "Archives de la Haute-Saône, Athesans, état civil 1802-1812, naissances de l'an XIII, acte n° 16 (vue 56) ; lu le 23 décembre 2026",
+     "u": "https://archives.haute-saone.fr/ark:/77977/vta345ace291ffe173f/daogrp/0/56",
+     "conf": 95,
+     "d": "1805-09-21"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Michel Fery et de Mathurine Suzanne Pinsivy à Mûr-de-Bretagne, le 12 avril 1836 ; il a 30 ans, elle en a 17. Michel meurt à Saint-Nicolas-du-Pélem le 5 mars 1873.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel",
+     "conf": 75,
+     "d": "1836-04-12"
+    },
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "fv_pinsivy1819": {
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mathurine Suzanne Pinsivy (ou Pensivy), née à Mûr-de-Bretagne le 26 mars 1819, morte à Lanrivain le 11 novembre 1887, ménagère ; fille de Joseph Pensivy et de Marie Rose Le Coedic. Sœurs : Rose (1820) et Anne Marie (née et morte en 1825) ; un enfant sans prénom, sans doute mort-né, en 1834.",
+     "s": "Geneanet, arbre beat75, fiche de Mathurine Suzanne Pensivy, d'après l'index Corail-Net du Centre généalogique des Côtes-d'Armor ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/beat75?lang=fr&n=pensivy&p=mathurine+suzanne",
+     "conf": 75,
+     "d": "1819-03-26"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Michel Fery et de Mathurine Suzanne Pinsivy à Mûr-de-Bretagne, le 12 avril 1836 ; il a 30 ans, elle en a 17. Michel meurt à Saint-Nicolas-du-Pélem le 5 mars 1873.",
+     "s": "Geneanet, arbre de Claire Le Bouar (clarinette19), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/clarinette19?lang=fr&n=fery&p=michel",
+     "conf": 75,
+     "d": "1836-04-12"
+    },
+    {
+     "k": "fait",
+     "t": "Treize enfants sont connus du mariage de Michel Fery et de Mathurine Suzanne Pinsivy, entre 1837 et 1862.",
+     "s": "Geneanet, arbre de Denis Le Poder (dlp2010), fiche de Michel Fery ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/dlp2010?lang=fr&n=fery&p=michel",
+     "conf": 70,
+     "d": "1837"
+    }
+   ]
+  },
+  "germaine": {
+   "arc": null
+  },
+  "joseph_l": {
+   "arc": [
+    {
+     "d": "1914",
+     "k": "document",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Livre « Lettres de Joseph Lepoutre à Émilie son épouse » : guerre de 1914-1918, Balkans 1919-1920, 1939 ; sa photo en uniforme est en couverture.",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "img": "joseph_l/geneanet-livre-lettres-1846223.jpg",
+     "conf": 85
+    },
+    {
+     "d": "1914",
+     "k": "fait",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Colonel ; a participé à la Grande Guerre (d'après l'arbre d'Eric Lepoutre, qui donne les mêmes dates et la même épouse).",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=joseph+adolphe+eugene",
+     "conf": 70
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "pen_guill": {
+   "arc": [
+    {
+     "d": "1860-06-06",
+     "k": "document",
+     "s": "Acte de la famille, Archives des Côtes-d'Armor ; les autres dates viennent de l'index Généarmor, lu le 23 décembre 2026",
+     "t": "Famille de Louis Marie Pennehouat et de Marie Renée Perrot, à Lanrivain. Enfants : Guillaume Marie (6 juin 1860), Joseph Marie (30 avril 1863, marié le 23 octobre 1884 avec Marie Rose Rivoallan), Louis Marie (17 mars 1865) et Jean Marie (2 janvier 1867). Louis Marie, le père, meurt à Lanrivain le 24 septembre 1902 ; il est fils de Guillaume Pennehouat et d'Anne Le Neun.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482372295",
+     "conf": 80
+    },
+    {
+     "d": "1890-01-15",
+     "k": "document",
+     "s": "Acte de la famille, Archives des Côtes-d'Armor ; les autres dates viennent de l'index Généarmor, lu le 23 décembre 2026",
+     "t": "Mariage de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry à Lanrivain, le 15 janvier 1890. Enfants nés à Lanrivain : Henri Louis Marie (20 octobre 1890), Maria Pauline Suzanne Joséphine (19 avril 1892), Paul Louis Léon Marie (28 mars 1893) et Lucie Augustine Yvonne Marie (18 mai 1896). Une « Louise Augustine » de la même famille meurt le 25 janvier 1898 : sans doute Lucie.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+     "conf": 80
+    },
+    {
+     "d": "1860-06-06",
+     "k": "document",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, naissances 1860, acte 39, 5 Mi EC 711, vue 341 ; lu le 23 décembre 2026",
+     "t": "Naissance de Guillaume Marie Pennehouat à Lanrivain, le 6 juin 1860 à dix heures du matin. Son père Louis, 25 ans, est maréchal-ferrant ; sa mère Marie Renée Perrot, 22 ans, est fileuse (« filandière »). Le premier témoin est Rolland Marie Pennehouat, charpentier, 43 ans.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090025482372295",
+     "conf": 95
+    },
+    {
+     "d": "1890-01-15",
+     "k": "document",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, mariages 1890, acte 1, 5 Mi EC 1810, vue 99 ; lu le 23 décembre 2026",
+     "t": "Mariage de Guillaume Marie Pennehouat, maréchal-ferrant, 29 ans, et de Léonie Anne Marie Féry, institutrice, 30 ans, à Lanrivain, le 15 janvier 1890. Louis Pennehouat, maréchal-ferrant, est présent ; sa femme Marie Renée Perrot est morte, comme les deux parents de la mariée. Le premier témoin est Théophile Marie Désiré Féry, huissier à Saint-Nicolas-du-Pélem, frère de la mariée.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=090283353153242",
+     "conf": 95
+    },
+    {
+     "d": "1902-09-24",
+     "k": "document",
+     "s": "Archives départementales des Côtes-d'Armor, Lanrivain, décès 1902, acte 31, 5 Mi EC 1995, vue 43 ; lu le 23 décembre 2026",
+     "t": "Décès de Louis Pennehouat, forgeron, au bourg de Lanrivain, le 24 septembre 1902 à sept heures du soir, à 69 ans. Né à Saint-Nicolas-du-Pélem, fils de Guillaume et d'Anne Le Neun, veuf de Marie Renée Perrot. Deux de ses fils le déclarent : Guillaume, forgeron mécanicien, et Joseph, forgeron à Magoar.",
+     "u": "https://sallevirtuelle.cotesdarmor.fr/EC/ecx/consult.aspx?image=092663674734255",
+     "conf": 95
+    },
+    {
+     "d": "1890-10-20",
+     "k": "document",
+     "s": "État civil de Lanrivain (Côtes-d'Armor), naissances 1890, acte 47, sur Filae ; lu le 23 décembre 2026",
+     "t": "Naissance d'Henri Louis Marie Pennehouat à Lanrivain, le 20 octobre 1890 à quatre heures du matin. Son père Guillaume Marie est maréchal-ferrant, sa mère Léonie Féry est institutrice. Dans la marge : il s'est marié à Rostrenen avec Anna Clotilde Marie Yvonne Cojean, et il est mort à Lourdes le 9 août 1979.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C8C372BA-7375-44A9-91B4-0D8185CE95CF&idActe=E6B93E9B-96B2-44F4-8B6F-72EDAA673055&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1924-02-26",
+     "k": "fait",
+     "s": "L'Ouest-Éclair, 26 février et 8 mars 1924, extraits lus sur Geneanet",
+     "t": "Avis d'enterrement de « Monsieur Guillaume Pennehouat » dans L'Ouest-Éclair du 26 février 1924 ; sa famille remercie les personnes venues, à Saint-Nicolas-du-Pélem, dans le numéro du 8 mars.",
+     "u": "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOUAT&size=50",
+     "conf": 85
+    },
+    {
+     "d": "1922-06-08",
+     "k": "fait",
+     "s": "L'Ouest-Éclair, 8 et 9 juin 1922, extraits lus sur Geneanet",
+     "t": "En juin 1922, sept ans après sa mort au front, le sergent Théophile Pennehouat est enterré : L'Ouest-Éclair des 8 et 9 juin annonce son convoi et son inhumation.",
+     "u": "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=PENNEHOUAT&size=50",
+     "conf": 85
+    }
+   ]
+  }
+ }
+}
