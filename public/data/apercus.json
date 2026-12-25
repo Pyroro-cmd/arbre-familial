@@ -22,7 +22,12 @@
   "co_pillettem",
   "co_certmi",
   "co_certfp",
-  "co_lefebvrem"
+  "co_lefebvrem",
+  "wibaux_b",
+  "parent_jp",
+  "fv_marhem1805",
+  "lecomte_me",
+  "fv_trentesaux1805"
  ],
  "images": {
   "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37#1642-10-19": {
@@ -60,6 +65,27 @@
   },
   "https://www.archivesdepartementales76.net/ark:/50278/e767e58193ee3be05636f2af70d1941b/dao/0/5#1834-04-05": {
    "f": "/images/actes/certain-joseph-desire-1834.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/4rtl1jnfs023/226eb100-0b20-491e-a8ff-052effdba972#1898-12-06": {
+   "f": "/images/actes/wibaux-bonami-1898.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/vldr3jcp2n9z/ccbc49c3-2d3f-4322-9e81-7f7af0f1b432#1814-09-11": {
+   "f": "/images/actes/parent-justine-1814.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/g9p1b43v5hfj/7c5b193e-dceb-49e5-9286-7bf22735538f#1882-04-10": {
+   "f": "/images/actes/parent-justine-1882.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/rtsgqbkpj6m9/675df7ed-ee52-4c0c-8a82-79c0725de399#1805-06-29": {
+   "f": "/images/actes/marhem-sophie-1805.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/f7mj4pkxcs03/b3115091-55ca-4154-8c9b-c0af36dbfc94#1882-12-29": {
+   "f": "/images/actes/marhem-sophie-1882.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/nl3jf0p6hm51/45da499b-af18-40e0-9c03-fcf161032c2c#1927-06-05": {
+   "f": "/images/actes/lecomte-marie-elise-1927.jpg"
+  },
+  "https://archivesdepartementales.lenord.fr/ark:/33518/pts8rwm7g2kn/674e9b15-d856-41b6-9504-d48c6398033e#1849-10-18": {
+   "f": "/images/actes/trentesaux-ferdinand-1849.jpg"
   }
  }
 }

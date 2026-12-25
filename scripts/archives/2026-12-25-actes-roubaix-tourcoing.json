@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Nils",
+ "etat": "en attente de l'accord de Nils, pas confirmé dans la base",
+ "fiches": [
+  "wibaux_b",
+  "parent_jp",
+  "fv_marhem1805",
+  "fv_trentesaux1805",
+  "lecomte_me",
+  "roussel_c"
+ ],
+ "histoires": {
+  "wibaux_b": "Remplacer la dernière phrase : « Il meurt dans la nuit du 6 au 7 décembre 1898, à 74 ans, rue de la Fosse-aux-Chênes. Son gendre négociant et son neveu industriel déclarent sa mort. »",
+  "lecomte_me": "Remplacer le dernier paragraphe : « Elle meurt à Tourcoing le 5 juin 1927, au lendemain de ses 83 ans. Dans sa vieillesse, elle a connu quatre années d'occupation allemande, de 1914 à 1918. » (sa présence à Tourcoing pendant l'occupation n'est pas prouvée)"
+ }
+}
