@@ -232,6 +232,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
+- **Doublons de recensements à enlever, accord de Nils attendu** (25 décembre 2026) : deux discussions de Nils ont rempli les mêmes fiches Certain en même temps ; garder les pages lues (Archives 76), retirer 17 éléments d'index FranceArchives (liste : fin de `docs/PISTES.md`). `people.json` n'a pas encore les ajouts de l'autre discussion : **le refaire d'après la base, ne pas l'écraser**.
 - **Anecdotes, règle de création** (25 décembre 2026, réponse de Nils attendue) : proposée seulement pour une vraie histoire avec une source précise, publiée après l'accord de Nils ou de Roman.
 - **Zoom continu sur la roue** (Roman, 25 décembre 2026) : **à l'essai**, case à cocher éteinte au départ ; Roman dira s'il le garde, et s'il devient le réglage normal.
 - **Hébergement (24 décembre 2026, choix de Roman attendu)** : passer ou non chez alwaysdata (France, gratuit), et repasser ou non le dépôt en privé
