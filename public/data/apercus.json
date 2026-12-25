@@ -144,6 +144,46 @@
   },
   "https://www.archivesdepartementales76.net/ark:/50278/c692a9cbef80f4b8b37be0d66419cc07/dao/0/75#1763-11-12": {
    "f": "/images/actes/certain-marie-anne-bapteme-1763.jpg"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/cceff3e2d13001a86fa34036b18e97ef/dao/0/18#1841": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0028/bleville/FRAD076_6M0028_0018.JPG",
+   "z": "500,2273,2020,420"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/eaa836e1e4badc2a8f9ad4246e4194e6/dao/0/8#1846": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0069/bleville/FRAD076_6M69_0008.jpg",
+   "z": "2700,1480,2250,480"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/5c62f62fce5ab6903dffd7c2b5dae84b/dao/0/55#1846": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0069/sanvic/FRAD076_6M69_0055.jpg",
+   "z": "610,3120,1930,370"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/6a4e674a9af58eff64e869a364651f9d/dao/0/78#1851": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0088/sanvic/FRAD076_6M88_0078.jpg",
+   "z": "420,950,2207,460"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309#1851": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0092/havre_le_canton_sud/FRAD076_6M0092_0309.jpg",
+   "z": "799,1471,1785,662"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/313#1851": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0092/havre_le_canton_sud/FRAD076_6M0092_0313.jpg",
+   "z": "770,2740,1800,540"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/286#1851": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0092/havre_le_canton_sud/FRAD076_6M0092_0286.jpg",
+   "z": "831,2940,1780,600"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802#1854": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0073bis/canton_sud/FRAD076_6M73BIS_0802.jpg",
+   "z": "428,2650,2060,690"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/c68de26637c9020e72599bf07ceb5abc/dao/0/803#1856": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0137/havre_le_sud/FRAD076_6M0137_0803.JPG",
+   "z": "255,2830,2040,540"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/8e32e12e5711c48a5d0a8906b0afead3/dao/0/184#1861": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_M_recensements/6M0155/havre_le_canton_sud/FRAD076_6M0155_0184.JPG",
+   "z": "230,880,2250,780"
   }
  }
 }

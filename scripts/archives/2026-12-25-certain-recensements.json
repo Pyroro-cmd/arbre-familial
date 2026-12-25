@@ -1,0 +1,289 @@
+{
+ "note": "Recensements 1841-1936 de la famille Certain, 25 décembre 2026 (Nils)",
+ "ajouts": {
+  "fv_certain1799": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 309 (ménage 324), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, la famille habite 13 rue des Étoupières, au Havre : Joseph Certain, maître ramoneur, 50 ans ; Honorine Saint-Requier, 45 ans ; leurs enfants Joseph, 17 ans, apprenti maçon, Louis, 14 ans, marin novice, et Louise, 10 ans. Deux ouvriers ramoneurs de 17 ans vivent avec eux, Stanislas Oscar et Théophile Pierre Jule (noms difficiles à lire).",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309",
+    "conf": 95
+   },
+   {
+    "d": "1854",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre, canton sud, 6 M 73 bis, vue 802 ; registre classé en 1846, mais les âges et les voisins le placent vers 1853-1854, lu le 25 décembre 2026",
+    "t": "Vers 1853-1854, toujours 13 rue des Étoupières : Joseph Certain, maître ramoneur, 55 ans ; Honorine, 49 ans ; Joseph, 20 ans, maçon ; Louis, 16 ans, marin novice ; Louise, 13 ans, apprentie repasseuse ; et deux ouvriers ramoneurs de 17 et 18 ans. Le registre donne par erreur le nom Certain à l'un des deux, Stanislas, qui porte un autre nom en 1851.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802",
+    "conf": 85
+   },
+   {
+    "d": "1856",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1856, quartier Saint-François, 6 M 137, vue 803 (ménage 19), lu le 25 décembre 2026",
+    "t": "Au recensement de 1856, rue des Étoupières : Joseph Certain, maître ramoneur (60 ans selon le registre, 56 en réalité), Honorine Saint-Requier, 50 ans, leur fils Joseph, 22 ans, ramoneur lui aussi, et un ouvrier ramoneur de 18 ans, Jules Lemarinier. Louis n'est plus là ; Louise est morte en 1854.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/c68de26637c9020e72599bf07ceb5abc/dao/0/803",
+    "conf": 95
+   }
+  ],
+  "fv_saintrequi1805": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 309 (ménage 324), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, la famille habite 13 rue des Étoupières, au Havre : Joseph Certain, maître ramoneur, 50 ans ; Honorine Saint-Requier, 45 ans ; leurs enfants Joseph, 17 ans, apprenti maçon, Louis, 14 ans, marin novice, et Louise, 10 ans. Deux ouvriers ramoneurs de 17 ans vivent avec eux, Stanislas Oscar et Théophile Pierre Jule (noms difficiles à lire).",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309",
+    "conf": 95
+   },
+   {
+    "d": "1854",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre, canton sud, 6 M 73 bis, vue 802 ; registre classé en 1846, mais les âges et les voisins le placent vers 1853-1854, lu le 25 décembre 2026",
+    "t": "Vers 1853-1854, toujours 13 rue des Étoupières : Joseph Certain, maître ramoneur, 55 ans ; Honorine, 49 ans ; Joseph, 20 ans, maçon ; Louis, 16 ans, marin novice ; Louise, 13 ans, apprentie repasseuse ; et deux ouvriers ramoneurs de 17 et 18 ans. Le registre donne par erreur le nom Certain à l'un des deux, Stanislas, qui porte un autre nom en 1851.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802",
+    "conf": 85
+   },
+   {
+    "d": "1856",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1856, quartier Saint-François, 6 M 137, vue 803 (ménage 19), lu le 25 décembre 2026",
+    "t": "Au recensement de 1856, rue des Étoupières : Joseph Certain, maître ramoneur (60 ans selon le registre, 56 en réalité), Honorine Saint-Requier, 50 ans, leur fils Joseph, 22 ans, ramoneur lui aussi, et un ouvrier ramoneur de 18 ans, Jules Lemarinier. Louis n'est plus là ; Louise est morte en 1854.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/c68de26637c9020e72599bf07ceb5abc/dao/0/803",
+    "conf": 95
+   },
+   {
+    "d": "1861",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1861, quartier Saint-François, 6 M 155, vue 184, lu le 25 décembre 2026",
+    "t": "Au recensement de 1861, rue des Étoupières : Honorine, veuve Certain, poissonnière, 56 ans, vit avec son fils Joseph, 27 ans, ramoneur, et avec la famille de sa fille Honorine : Jacques Fornairon, marin, 45 ans, sa femme, 37 ans, et trois enfants de 13, 12 et 7 ans. Un ramoneur de 15 ans, Adolphe Malandin, loge avec eux. Joseph le père est mort en décembre 1860.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/8e32e12e5711c48a5d0a8906b0afead3/dao/0/184",
+    "conf": 95
+   }
+  ],
+  "certain_js": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 309 (ménage 324), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, la famille habite 13 rue des Étoupières, au Havre : Joseph Certain, maître ramoneur, 50 ans ; Honorine Saint-Requier, 45 ans ; leurs enfants Joseph, 17 ans, apprenti maçon, Louis, 14 ans, marin novice, et Louise, 10 ans. Deux ouvriers ramoneurs de 17 ans vivent avec eux, Stanislas Oscar et Théophile Pierre Jule (noms difficiles à lire).",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309",
+    "conf": 95
+   },
+   {
+    "d": "1854",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre, canton sud, 6 M 73 bis, vue 802 ; registre classé en 1846, mais les âges et les voisins le placent vers 1853-1854, lu le 25 décembre 2026",
+    "t": "Vers 1853-1854, toujours 13 rue des Étoupières : Joseph Certain, maître ramoneur, 55 ans ; Honorine, 49 ans ; Joseph, 20 ans, maçon ; Louis, 16 ans, marin novice ; Louise, 13 ans, apprentie repasseuse ; et deux ouvriers ramoneurs de 17 et 18 ans. Le registre donne par erreur le nom Certain à l'un des deux, Stanislas, qui porte un autre nom en 1851.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802",
+    "conf": 85
+   },
+   {
+    "d": "1856",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1856, quartier Saint-François, 6 M 137, vue 803 (ménage 19), lu le 25 décembre 2026",
+    "t": "Au recensement de 1856, rue des Étoupières : Joseph Certain, maître ramoneur (60 ans selon le registre, 56 en réalité), Honorine Saint-Requier, 50 ans, leur fils Joseph, 22 ans, ramoneur lui aussi, et un ouvrier ramoneur de 18 ans, Jules Lemarinier. Louis n'est plus là ; Louise est morte en 1854.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/c68de26637c9020e72599bf07ceb5abc/dao/0/803",
+    "conf": 95
+   },
+   {
+    "d": "1861",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1861, quartier Saint-François, 6 M 155, vue 184, lu le 25 décembre 2026",
+    "t": "Au recensement de 1861, rue des Étoupières : Honorine, veuve Certain, poissonnière, 56 ans, vit avec son fils Joseph, 27 ans, ramoneur, et avec la famille de sa fille Honorine : Jacques Fornairon, marin, 45 ans, sa femme, 37 ans, et trois enfants de 13, 12 et 7 ans. Un ramoneur de 15 ans, Adolphe Malandin, loge avec eux. Joseph le père est mort en décembre 1860.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/8e32e12e5711c48a5d0a8906b0afead3/dao/0/184",
+    "conf": 95
+   }
+  ],
+  "certain_louisalphonse": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 309 (ménage 324), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, la famille habite 13 rue des Étoupières, au Havre : Joseph Certain, maître ramoneur, 50 ans ; Honorine Saint-Requier, 45 ans ; leurs enfants Joseph, 17 ans, apprenti maçon, Louis, 14 ans, marin novice, et Louise, 10 ans. Deux ouvriers ramoneurs de 17 ans vivent avec eux, Stanislas Oscar et Théophile Pierre Jule (noms difficiles à lire).",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309",
+    "conf": 95
+   },
+   {
+    "d": "1854",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre, canton sud, 6 M 73 bis, vue 802 ; registre classé en 1846, mais les âges et les voisins le placent vers 1853-1854, lu le 25 décembre 2026",
+    "t": "Vers 1853-1854, toujours 13 rue des Étoupières : Joseph Certain, maître ramoneur, 55 ans ; Honorine, 49 ans ; Joseph, 20 ans, maçon ; Louis, 16 ans, marin novice ; Louise, 13 ans, apprentie repasseuse ; et deux ouvriers ramoneurs de 17 et 18 ans. Le registre donne par erreur le nom Certain à l'un des deux, Stanislas, qui porte un autre nom en 1851.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802",
+    "conf": 85
+   },
+   {
+    "d": "1856",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1856, quartier Saint-François, 6 M 137, vue 803 (ménage 19), lu le 25 décembre 2026",
+    "t": "Au recensement de 1856, rue des Étoupières : Joseph Certain, maître ramoneur (60 ans selon le registre, 56 en réalité), Honorine Saint-Requier, 50 ans, leur fils Joseph, 22 ans, ramoneur lui aussi, et un ouvrier ramoneur de 18 ans, Jules Lemarinier. Louis n'est plus là ; Louise est morte en 1854.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/c68de26637c9020e72599bf07ceb5abc/dao/0/803",
+    "conf": 95
+   }
+  ],
+  "certain_louise": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 309 (ménage 324), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, la famille habite 13 rue des Étoupières, au Havre : Joseph Certain, maître ramoneur, 50 ans ; Honorine Saint-Requier, 45 ans ; leurs enfants Joseph, 17 ans, apprenti maçon, Louis, 14 ans, marin novice, et Louise, 10 ans. Deux ouvriers ramoneurs de 17 ans vivent avec eux, Stanislas Oscar et Théophile Pierre Jule (noms difficiles à lire).",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/309",
+    "conf": 95
+   },
+   {
+    "d": "1854",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre, canton sud, 6 M 73 bis, vue 802 ; registre classé en 1846, mais les âges et les voisins le placent vers 1853-1854, lu le 25 décembre 2026",
+    "t": "Vers 1853-1854, toujours 13 rue des Étoupières : Joseph Certain, maître ramoneur, 55 ans ; Honorine, 49 ans ; Joseph, 20 ans, maçon ; Louis, 16 ans, marin novice ; Louise, 13 ans, apprentie repasseuse ; et deux ouvriers ramoneurs de 17 et 18 ans. Le registre donne par erreur le nom Certain à l'un des deux, Stanislas, qui porte un autre nom en 1851.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/ae2cb5d6aeddd664ce5c897b3e9584aa/dao/0/802",
+    "conf": 85
+   }
+  ],
+  "certain_honorine": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 313 (ménage 358), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, Honorine Certain, 26 ans, tient un débit de boissons 5 rue de la Fontaine, au Havre. Avec elle : son mari Jacques Fornairon, marin, 34 ans (le registre écrit « Fournero »), leurs fils Paul, 3 ans, et Arthur, 2 ans, et une domestique de 19 ans.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/313",
+    "conf": 95
+   },
+   {
+    "d": "1861",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1861, quartier Saint-François, 6 M 155, vue 184, lu le 25 décembre 2026",
+    "t": "Au recensement de 1861, rue des Étoupières : Honorine, veuve Certain, poissonnière, 56 ans, vit avec son fils Joseph, 27 ans, ramoneur, et avec la famille de sa fille Honorine : Jacques Fornairon, marin, 45 ans, sa femme, 37 ans, et trois enfants de 13, 12 et 7 ans. Un ramoneur de 15 ans, Adolphe Malandin, loge avec eux. Joseph le père est mort en décembre 1860.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/8e32e12e5711c48a5d0a8906b0afead3/dao/0/184",
+    "conf": 95
+   }
+  ],
+  "certain_nicolas": [
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement du Havre de 1851, canton sud, 6 M 92, vue 286 (ménage 151), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, Nicolas Certain, cafetier, 48 ans, vit 21 rue des Volontaires, au Havre (nom de la rue probable), avec sa femme Eugénie Saint-Requier, 48 ans, qui loue des chambres meublées, et quatre enfants : Louis, 17 ans, apprenti serrurier ; Henry, 12 ans, apprenti fondeur ; Héloïse, 8 ans ; et Esther, 3 ans.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/07487f463db222037f4ce405c5f24595/dao/0/286",
+    "conf": 95
+   }
+  ],
+  "certain_flore": [
+   {
+    "d": "1846",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1846, 6 M 69, vue 55 (ménage 579), lu le 25 décembre 2026",
+    "t": "Au recensement de 1846, Flore Certain, 54 ans, vit à Sanvic avec son mari Louis Michaux, journalier, 49 ans, et leurs enfants Alphonse, 18 ans, Eugène, 13 ans, et Louise, 10 ans.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/5c62f62fce5ab6903dffd7c2b5dae84b/dao/0/55",
+    "conf": 95
+   },
+   {
+    "d": "1851",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1851, 6 M 88, vue 78 (ménage 346), lu le 25 décembre 2026",
+    "t": "Au recensement de 1851, Flore Certain, femme Michaux, journalière, 59 ans, vit 8 rue d'Alger, à Sanvic (nom de la rue probable), avec ses fils Adolphe, 23 ans, et Eugène, 19 ans, tous deux maçons. Elle garde un nourrisson de 6 mois. Son mari n'est pas dans le foyer ce jour-là.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/6a4e674a9af58eff64e869a364651f9d/dao/0/78",
+    "conf": 95
+   }
+  ],
+  "fv_certain1769": [
+   {
+    "d": "1841",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Bléville de 1841, 6 M 28, vue 18 (ménage 110), lu le 25 décembre 2026",
+    "t": "Au recensement de 1841, Jean-Baptiste Certain et Geneviève Poret vivent seuls à Bléville, sans profession.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/cceff3e2d13001a86fa34036b18e97ef/dao/0/18",
+    "conf": 90
+   },
+   {
+    "d": "1846",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Bléville de 1846, 6 M 69, vue 8 (ménage 36), lu le 25 décembre 2026",
+    "t": "Au recensement de 1846, Jean-Baptiste Certain, 77 ans, sans profession, et sa femme Geneviève Poret, 73 ans, vivent seuls à Bléville.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/eaa836e1e4badc2a8f9ad4246e4194e6/dao/0/8",
+    "conf": 95
+   }
+  ],
+  "fv_poret1773": [
+   {
+    "d": "1841",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Bléville de 1841, 6 M 28, vue 18 (ménage 110), lu le 25 décembre 2026",
+    "t": "Au recensement de 1841, Jean-Baptiste Certain et Geneviève Poret vivent seuls à Bléville, sans profession.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/cceff3e2d13001a86fa34036b18e97ef/dao/0/18",
+    "conf": 90
+   },
+   {
+    "d": "1846",
+    "k": "document",
+    "s": "Archives départementales de la Seine-Maritime, recensement de Bléville de 1846, 6 M 69, vue 8 (ménage 36), lu le 25 décembre 2026",
+    "t": "Au recensement de 1846, Jean-Baptiste Certain, 77 ans, sans profession, et sa femme Geneviève Poret, 73 ans, vivent seuls à Bléville.",
+    "u": "https://www.archivesdepartementales76.net/ark:/50278/eaa836e1e4badc2a8f9ad4246e4194e6/dao/0/8",
+    "conf": 95
+   }
+  ],
+  "certain_jh": [
+   {
+    "d": "1911",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Cormeilles-en-Parisis de 1911, page 57 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1911, la famille habite Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Marcel, Marie Jeanne et Gabriel, avec Marie Anne Grigon (nom à vérifier), sans doute employée de la maison.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+    "conf": 80
+   }
+  ],
+  "jollivet_e": [
+   {
+    "d": "1911",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Cormeilles-en-Parisis de 1911, page 57 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1911, la famille habite Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Marcel, Marie Jeanne et Gabriel, avec Marie Anne Grigon (nom à vérifier), sans doute employée de la maison.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+    "conf": 80
+   }
+  ],
+  "certain_marcel": [
+   {
+    "d": "1911",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Cormeilles-en-Parisis de 1911, page 57 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1911, la famille habite Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Marcel, Marie Jeanne et Gabriel, avec Marie Anne Grigon (nom à vérifier), sans doute employée de la maison.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+    "conf": 80
+   }
+  ],
+  "certain_marie97": [
+   {
+    "d": "1911",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Cormeilles-en-Parisis de 1911, page 57 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1911, la famille habite Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Marcel, Marie Jeanne et Gabriel, avec Marie Anne Grigon (nom à vérifier), sans doute employée de la maison.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+    "conf": 80
+   }
+  ],
+  "gabriel_c": [
+   {
+    "d": "1911",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Cormeilles-en-Parisis de 1911, page 57 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1911, la famille habite Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Marcel, Marie Jeanne et Gabriel, avec Marie Anne Grigon (nom à vérifier), sans doute employée de la maison.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+    "conf": 80
+   },
+   {
+    "d": "1936",
+    "k": "document",
+    "s": "FranceArchives, base de noms, index du recensement de Versailles de 1936, page 3461 (lecture automatique ; la page elle-même n'a pas été lue)",
+    "t": "Au recensement de 1936, Gabriel Certain, négociant en tissus, vit à Versailles avec sa femme Thérèse Rabourdin et leurs enfants. La famille y est inscrite deux fois, à deux pages différentes : peut-être un déménagement ou une double inscription.",
+    "u": "https://francearchives.gouv.fr/fr/basedenoms/91d99ac3a398b1f37b46f8f25604b4820d4f9a75",
+    "conf": 80
+   }
+  ]
+ },
+ "metiers": {
+  "fv_certain1799": "Maçon, débitant de boissons, maître ramoneur",
+  "certain_louisalphonse": "Marin novice",
+  "certain_louise": "Apprentie repasseuse",
+  "certain_js": "Maçon, ramoneur, entrepreneur du transport de dépêches, employé de la poste maritime, marchand d'huîtres, marchand de fruits, sauveteur en mer"
+ }
+}
