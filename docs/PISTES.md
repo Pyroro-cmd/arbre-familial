@@ -911,7 +911,7 @@ les photos récentes de la collection Daniel Labbé (cheminée Lepoutre-Wibaux) 
 - **Jugement du 23 avril 1885 contre Pierre-François Lepoutre** (`pf1851`), « manufacturier » : faillite ou autre ? Le livre de caisse s'ouvre deux mois plus tard. Journal du
   23 avril au 8 mai 1885 fouillé : rien trouvé. À chercher : tribunal de commerce de Roubaix (Archives du Nord).
 - **Le fils curé de Lomme-Mont-à-Camp en 1930** : Édouard (1881-1937) ou Maurice (1882-1940) Lepoutre ? La Semaine religieuse de Lille le dirait.
-- **Bonami Wibaux**, père de Jeanne : date exacte de sa mort (1898) et article du journal.
+- **Bonami Wibaux**, père de Jeanne : mort le 7 décembre 1898 (deux arbres en ligne, 25 décembre 2026) ; reste à lire l'avis dans le Journal de Roubaix du 8 au 10 décembre 1898 et l'acte.
 - **Henri Joseph Lepers-Agache**, Mouvaux, janvier 1887 : lien avec Adèle Agache (`agache_ac`) à chercher.
 - **Arbre des Pennehouat fait par sœur Geneviève** (`pen_sib2`, morte en 2020) : qui l'a gardé ? Question ajoutée à la page « Questions à poser en famille ».
   Demander aussi à la communauté de Gouarec : elle en tenait les archives.
@@ -1131,3 +1131,17 @@ Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généa
 - D'après des arbres en ligne (non relu) : Pierre (La Remuée 1696 - Saint-Gilles 1766) < Pierre (né à La Loiselière en 1673) et Marie Mériot < Pierre (v. 1640-1680) et Suzanne Le Sauvage. Suzanne Angélique meurt à Montivilliers en 1812.
 - **Conclusion** : ni frère ni cousin proche. Les deux familles vivent à une vingtaine de kilomètres, sans ancêtre commun connu avant 1640. Rien n'est ajouté à l'arbre.
 - Méthode Geneanet : la recherche par lieu marche sans abonnement avec `&place__0__=<commune>` ; le filtre par conjoint est réservé aux abonnés.
+
+## Dates manquantes des ancêtres proches (25 décembre 2026, Nils)
+
+**Méthode, sans navigateur** : chercher sur le web « prénom nom année année lieu conjoint Geneanet ». Les résultats montrent souvent la date complète d'arbres publics ; la noter avec la source « arbre en ligne »
+(l'indice de fiabilité ne monte pas), puis lire l'acte. 22 fiches complétées ; trace `scripts/archives/2026-12-25-dates-ancetres-proches.*`.
+- **Actes à lire, dates maintenant connues** : Roubaix, Bonami Wibaux (décès, 7 décembre 1898), Justine Parent (naissance, 12 septembre 1814 ; décès, 10 avril 1882), Clémentine Roussel (décès, 27 juin 1858) ; Tourcoing, Sophie Marhem
+  (naissance, 19 ou 29 juin 1805 ; décès, 29 décembre 1882), Marie-Élise Lecomte (décès, 5 juin 1927) ; Lille, mariage Wibaux-Olivier (18 juillet 1859) ; Saint-Loup-de-la-Salle, Clara Cuginaud (29 août 1921) ;
+  Beaune, Antoine Bouchard (naissance, 3 avril ou 13 août 1759 ; décès, 27 janvier 1860) ; Bordeaux, Jean-Baptiste Ferrand (3 mars 1799).
+- **Généalogie Garrigue** (famillegarrigue.canalblog.com, cousins Bouchard et Cuginaud) : pages Cuginaud, Bouchard, Dechaux et Gautier-Dagoty lues. Restent Gueudet, Baylet et Arboullie (liens dans le menu du blog).
+- **Jean-Baptiste Ferrand et le corsaire « La Dorade »** (Manche, 1796) : à chercher dans les archives de la Marine et de Bordeaux. Sa femme serait Jeanne Grousset d'après son acte de décès, et Jeanne Clara une fille née hors mariage de Marie Catherine Carrière.
+- **Claude Rebourg** : la page Dechaux la dit morte le 23 avril 1728 ; notre fiche dit entre 1748 et 1773. Pas changé, acte de Dijon à lire.
+- **Encore sans date complète, générations 3 à 5** : Guillaume Pennehouat (février 1924), Léonie Féry, Paul Auffret et Catherine Cévère, Eugène Besnard (octobre 1897), Charles Robert van Hille (mars 1893), Auguste Destombes (1900), Louis Leman et Angélique Fouant (naissances, 1790 et 1794), Marie Françoise Spriet (1875 ou 1876).
+- **Brindel** : Étienne Brindel (v. 1636-1681) et Marie Quesnel ont un fils Pierre, né à Octeville en 1674 (Geneanet, arbre fribge) ; un Pierre Brindel, venu avec sa femme de Rouelles et d'Octeville, vit ensuite à Montivilliers, paroisse Saint-Sauveur, où Élisabeth meurt en 1709
+  (blog genealogiepro). Aucun lien prouvé avec Jacqueline, mais **Octeville est à lire** pour le mariage Gimay-Brindel (vers 1670-1676).
