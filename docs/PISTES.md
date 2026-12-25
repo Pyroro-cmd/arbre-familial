@@ -1056,7 +1056,7 @@ baptême de Jean-Baptiste François (19 août 1743), Marie Anne Vivier (20 juin 
 - **Certain à rattacher** : Jean (v. 1680-1738), veuf d'Étiennette Baril, remarié à Marie Heuzé le 19 mai 1733 (1730-1734, vue 43), père d'Étienne (mort à dix mois environ en juillet 1734, vue 60) ; Charles ; Robert, qui signe en 1701 et 1702 ;
   Marie, morte à 22 ans en décembre 1729 devant Pierre Certain (1726-1729, vue 46) ; Marie, femme d'Étienne Hérault, d'Octeville, sans doute sœur de Pierre (neveu François Hérault en 1754 ; mariage de Pierre Hérault le 19 novembre 1764,
   1760-1764, vue 90) ; Angélique, femme de Pierre Lizet, née à Graville, morte en septembre 1759 à 36 ans environ (1755-1759, vue 60). Jean et Marie Geneviève Mollet : Marie Geneviève (juillet 1758), Pierre Jean (3 décembre 1759), Marie Rose (15 septembre 1764).
-  Pierre Certain et Marie Anne Longuemare, mariés le 18 novembre 1762 : Marie Anne (12 novembre 1763).
+  Pierre Certain et Marie Anne Longuemare, mariés le 18 novembre 1762 (1760-1764, vues 49-50 ; lui fils de feu Jean et de feue Marie Le Boucher, elle fille de Jacques et de Geneviève Deschamps) : Marie Anne (12 novembre 1763, vue 75).
 - **Tabare** : François Tabare, sans doute frère de Jeanne ; sa femme, 28 ans, et sa fille Marie Anne meurent à deux jours d'écart en octobre 1684, devant Guillaume Certain (1684, vue 9).
 - **Suite** : voir le paragraphe suivant.
 
@@ -1159,8 +1159,8 @@ Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généa
 ## Liens à rendre directs et images à capturer (25 décembre 2026, Nils)
 
 Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presque tous vont à la bonne page. Le numéro de vue du lien a été comparé à celui du texte ; les liens eux-mêmes n'ont pas été ouverts (pas de navigateur). Restent :
-- **Trois liens sur quatre trouvés le 25 décembre au soir** (Paris 1895, Bléville 1818, Het Advertentieblad 1909, page 2). Reste le décès de Gérard van Hille (fiche matchID, lien avec identifiant).
-- **Extraits de journaux lus sur Geneanet** (15 liens de recherche) : chercher la page du journal sur Gallica ou Retronews ; Journal de Roubaix du 12 avril 1882 sur la Bn-R.
+- **Trois liens sur quatre trouvés le 25 décembre au soir** (Paris 1895, Bléville 1818, Het Advertentieblad 1909, page 2). Décès de Gérard van Hille et faire-part de Justine Parent : faits aussi.
+- **Extraits de journaux lus sur Geneanet** (15 liens de recherche) : chercher la page du journal sur Gallica ou Retronews.
 - **Restent des listes, faute d'acte unique** : 8 listes d'enfants ou de recherches sur Filae, base des morts pour la France (« il n'y est pas »).
 - **Images à capturer** : Nord (environ 70 vues, une à la fois, quand on lit l'acte). Seine-Maritime, Finistère et Bordeaux : faits le 25 décembre 2026 (Roman, tâche automatique) ; Côtes-d'Armor : réessayé chaque nuit.
 
@@ -1168,5 +1168,19 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 
 - Prouvé par quatre actes de Bléville : mariage du 7 novembre 1791 (4 E 2741, vues 38-39), baptême de Flore le 4 juin 1792 (4 E 7996, vue 9), mort de Marie Anne Certain le 17 avril 1795 (4 E 8004, vue 11), mariage de Flore avec Louis Stanislas Michaux le 18 septembre 1818 (4 E 8007, vues 25-26). Le grand-père y a 75 ans en 1818, l'âge exact de Jean-Baptiste François né en 1743.
 - **Registres de Bléville** (`/ark:/50278/<id>/dao/0/<vue>`) : 1790-1791 `124a884e4e3518e1d5db7dee9dd72b74` ; 1792 `3ff17fc691fd109dd55b8be5dd9f9dc2` ; 1793-1794 `0a7a9efadacd612b85b916f57e8973b3` ; an III décès `ac92c87d8204a25865e9f55be6c0f1d2`, mariages `117992fd701e6d68afd1f2e2c47bde49`, naissances `c2e3738752ef79e2c0e343466eddf7ad` ; ans IV-V `d6daabf770703bedfe766013d306cdf8` (mariage Certain-Poret de mai 1796) ; an VI `fd5f27b85cd3dc66be045c2613a25ed9`.
-- À chercher : d'où vient Jean-Baptiste Pierre Certain, laboureur, né vers 1740 (même famille ou non ; registres 1735-1744) ; autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants ; mariage de mai 1796.
+- À chercher : d'où vient Jean Certain, mari de Marie Le Boucher, morts tous deux avant novembre 1762 (père de Jean-Baptiste Pierre, voir plus bas ; même famille que la nôtre ou non) ; autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants ; mariage de mai 1796.
 - Après une vingtaine de vues d'affilée, le site n'affiche plus les images pendant une dizaine de minutes : attendre, ne pas insister.
+- **Jean Certain et Marie Le Boucher** (acte du 18 novembre 1762) : leur fils Pierre, dit aussi Jean-Baptiste Pierre, a 22 ans, donc né vers 1740 ; cousin Jean-Baptiste Le Boucher, marchand à Sanvic. Ce Jean est peut-être celui qui meurt le 20 janvier 1751 à 45 ans (1750-1754, `a67743dfece8eb31d7be52c037e64d87`, vue 19, devant Jean et Jean-Baptiste Certain) : pas prouvé, l'acte ne nomme pas sa femme. À chercher : leur mariage avant 1740 (Bléville ou Sanvic), le baptême de Pierre vers 1740, les parents de Jean.
+
+## FranceArchives : le portail de toutes les archives de France (25 décembre 2026, Nils)
+
+- https://francearchives.gouv.fr/fr/search?q=NOM : il dit **où est** un document (service, cote), presque jamais ce qu'il contient. Chercher un nom rare seul, entre guillemets ; avec deux mots courants, des milliers de réponses sans rapport. Lien direct d'une notice : `/fr/facomponent/<id>`.
+- **Van Hille : 38 réponses, surtout aux Archives de Dunkerque** (fonds 6 Z, rien en ligne) : « Livre des orphelins de Dixmude », 1592-1655, original détruit en 1914 (**6 Z 359**, https://francearchives.gouv.fr/fr/facomponent/cb8dc1557f3f910fb555e3a18d2f50540f7b2741) ; « Généalogie Van Hille » de Willy van Hille, 1966 (**6 Z 363**, https://francearchives.gouv.fr/fr/facomponent/320e86848a3f61648ce136b89445ebbb9df122c3) ; les Van Hille de Dunkerque, 1600-1700 (6 Z 357) ; livres de Jean-Marc van Hille sur la branche Bailleul, Furnes, Ghyvelde, Dunkerque : 2014 (6 Z 582) et 2018, douze générations depuis Karel, v. 1560 (6 Z 591) ; sa « Lettre ouverte à un ancêtre », François, 1676-1751 (BRO 1269). Lien de cette branche avec la nôtre (Dixmude) : à vérifier. Priorité : demander 6 Z 359 et 6 Z 363.
+- Pennehouat : dossiers d'enseignants nés entre 1867 et 1916 (Côtes-d'Armor, 1 T 1602 ; peut-être Théophile, à vérifier) ; « Historique de Gouarec » (2 Ms 80).
+- Dagoty : dossier de Philippe Jacques Joseph Gautier-Dagoty, 1802-1803 (Archives nationales, F/1dII/G/4). Légion d'honneur : Marie Anne Madeleine Dagoty, née Poupion en 1782 (LH//646/33, numérisé), lien inconnu.
+- Cuginaud : Julien, prêtre né le 28 décembre 1877, vicaire à Ribérac puis à Saint-Sulpice (fichier des Cultes, diocèse de Périgueux), lien inconnu. Saint-Requier : un Henri dans le fichier de la Sûreté (19940474/22), pas identifié.
+- Rien d'utile vu pour : Latombe, Dodet avec Certain, van Woumen, Arboullie, Jollivet marinier, La Dorade, Wibaux avec Lepoutre (seulement une liste d'usines de Roubaix, 1858-1862, 5 I 18).
+
+## Gallica : essai du 25 décembre 2026 au soir (Nils)
+
+- Bloqué dans le navigateur intégré **et** dans le Chrome de Nils quand Claude ouvre une recherche (page « Sorry, you have been blocked »). Ne pas insister ni contourner. Solution : Nils ouvre Gallica lui-même et envoie la page ou le PDF. À lire en premier : L'Ouest-Éclair du 26 février 1924 et des 8-9 juin 1922 (Pennehouat), les Pennehouat en 1938, le livre sur La Dorade (1914).

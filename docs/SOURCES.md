@@ -82,7 +82,9 @@ https://francearchives.gouv.fr/article/38170
 
 ## 6. Presse, livres, images
 
-- **Gallica** — https://gallica.bnf.fr : presse nationale et régionale, annuaires (Didot-Bottin),
+- **FranceArchives** — https://francearchives.gouv.fr/fr/search : inventaires de toutes les archives de France ; dit où est un document,
+  avec sa cote. Méthode et résultats : `docs/PISTES.md`, « FranceArchives ».
+- **Gallica** (bloqué pour Claude le 25 décembre 2026, à ouvrir à la main) — https://gallica.bnf.fr : presse nationale et régionale, annuaires (Didot-Bottin),
   annuaires militaires, monographies communales, faire-part. Passe dans le navigateur de l'appli.
 - **Retronews** — https://www.retronews.fr : presse ancienne, recherche plein texte (payant).
 - **Presse locale** : Bibliothèque numérique de Roubaix (journaux de Roubaix-Tourcoing), presse
