@@ -1086,7 +1086,7 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .br-tel .br-carte > .info-i + .etoile-p { right: auto; left: -3px; }
 .portraits li > .info-i + .etoile-p { top: 46px; }
 .gen-card .info-i.etoile-p { margin-left: 8px; vertical-align: -4px; }
-.perso-liste, .perso-proches { list-style: none; margin: 0; padding: 0; }
+.perso-liste { list-style: none; margin: 0; padding: 0; }
 .perso-liste > li { padding: 12px 0; border-top: 1px solid var(--line); }
 .perso-liste > li:first-child { padding-top: 0; border-top: 0; }
 .perso-liste small { display: block; font-size: 14px; font-weight: 600; color: var(--lien); }
@@ -1095,7 +1095,6 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .perso-liste em { display: block; margin-top: 4px; font-size: 13px; font-style: normal; color: var(--mere); }
 .perso-liste p { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 4px 0 0; font-size: 14px; }
 .perso-liste .linkbtn, .perso-liste a { font-size: 14px; }
-.perso-proches { margin-top: 6px; }
 .perso-liste > .avec-img { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 0 16px; }
 .perso-imgs { display: grid; gap: 8px; align-content: start; }
 .perso-imgs button { position: relative; width: 96px; height: 116px; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #E9EFF1; cursor: zoom-in; }
@@ -1108,13 +1107,11 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 @media (max-width: 760px) {
   .perso-liste > .avec-img:not(.grand) { display: flow-root; }
   .perso-liste > .avec-img:not(.grand, .deux) .perso-imgs { float: left; margin: 0 16px 10px 0; }
-  .avec-img .perso-proches { clear: left; }
   .deux:not(.grand) .perso-imgs { display: flex; margin-bottom: 10px; }
   .deux:not(.grand) .perso-imgs button + button { width: 150px; height: 116px; }
 }
 .perso-legende { margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--mute); }
 .perso-liste .perso-legende a { font-size: 11px; color: inherit; }
-.perso-proches li { padding: 2px 0; font-size: 14px; line-height: 1.4; }
 .perso-toutes { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; padding: 0 18px; border: 0; border-radius: var(--rond); background: #E9EFF1; font-size: 14px; font-weight: 600; }
 .perso-toutes:hover { background: #DCE5E9; }
 .pt-outils .perso-toutes { margin-top: 0; }
@@ -1122,7 +1119,6 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .perso-fen::backdrop { background: rgba(27, 42, 50, 0.45); }
 .perso-fen > div { position: relative; padding: 24px; }
 .perso-fen h2 { margin: 0 0 16px; padding-right: 48px; font: 700 24px/1.15 var(--display); }
-.perso-fen h3 { margin: 24px 0 12px; font: 700 17px/1.25 var(--display); }
 
 /* ---------- questions à poser en famille (24 décembre 2026) ---------- */
 .questions { position: absolute; inset: 0; overflow-y: auto; padding: 24px clamp(16px, 4vw, 48px) 80px; }
@@ -1150,6 +1146,56 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .q-visages a:hover { background: #DCE6E9; }
 .q-lignes { display: none; }
 .souvenir-question { margin: 0; padding: 10px 14px; border-radius: 14px; background: var(--jaune); font-weight: 600; }
+/* les personnalités : une page, de grandes images, une phrase pour le lien (Roman, 25 décembre 2026) */
+.persos { position: absolute; inset: 0; overflow-y: auto; padding: 28px clamp(16px, 4vw, 48px) 80px; }
+.has-fiche .persos { right: 410px; }
+.persos header { max-width: 760px; }
+.persos header .recits-seg { width: auto; display: inline-flex; margin: 0 0 18px; }
+.persos h2 { margin: 0; font: 700 30px/1.1 var(--display); }
+.persos header p, .pc-aide { margin: 8px 0 14px; color: var(--mute); max-width: 70ch; }
+.persos section { margin-top: 34px; }
+.persos h3 { margin: 0 0 4px; font: 700 24px/1.2 var(--display); }
+.persos ul { list-style: none; margin: 0; padding: 0; }
+.pcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; align-items: start; margin-top: 14px !important; }
+.pc { display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--soft); }
+.pc-img { display: block; width: 100%; height: 250px; padding: 0; border: 0; background: #DDE5E8; cursor: zoom-in; }
+.pc-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pc-img.grand { height: auto; cursor: zoom-out; }
+.pc-img.grand img { height: auto; }
+.pc-dit { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 12px; }
+.pc h4 { margin: 0; font: 700 20px/1.2 var(--display); }
+.pc p { margin: 0; }
+.pc-qui { font-size: 14px; line-height: 1.4; color: var(--mute); }
+.pc .pc-lien { margin: 12px 0 0; padding: 12px 14px; border-radius: 14px; background: #fff; font-size: 15px; line-height: 1.4; font-weight: 600; }
+.pc .pc-doute { margin-top: 8px; font-size: 13px; color: var(--mere); }
+.pc-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: auto 0 0; padding-top: 14px; }
+.pc-actions button { min-height: 44px; padding: 0 16px; border: 0; border-radius: var(--rond); background: #DFE8EB; font-size: 14px; font-weight: 600; text-align: left; }
+.pc-actions button:hover { background: #D3DFE3; }
+.pc-actions .pc-lire { display: inline-flex; align-items: center; gap: 8px; padding: 0 16px 0 10px; }
+.pc-actions .info-i { width: 24px; height: 24px; margin: 0; font-size: 15px; }
+.pc .pc-legende { padding: 8px 18px 0; font-size: 13px; line-height: 1.35; color: var(--mute); }
+.pc-source { margin-top: 6px; font-size: 13px; color: var(--mute); }
+.pc-source summary { min-height: 36px; padding: 8px 0; cursor: pointer; }
+.pc-source p { margin: 0 0 8px; line-height: 1.4; }
+.pl { margin-top: 18px; }
+.pl > p { margin: 0 0 12px; font-size: 15px; line-height: 1.45; max-width: 70ch; }
+.pl > ul:not(.pcs) { display: flex; gap: 14px; overflow-x: auto; padding: 2px 2px 8px; scrollbar-width: thin; }
+.pl li { flex: none; }
+.pl li > button { display: grid; justify-items: center; align-content: start; gap: 2px; width: 128px; padding: 0; border: 0; background: none; text-align: center; }
+.pl-img { display: grid; place-items: center; overflow: hidden; width: 92px; height: 92px; margin-bottom: 6px; border-radius: 50%; background: var(--soft); color: var(--nuit); }
+.pl-img img { width: 100%; height: 100%; object-fit: cover; }
+.pl li button[aria-expanded='true'] .pl-img { box-shadow: 0 0 0 3px #fff, 0 0 0 5.5px var(--nuit); }
+.pl strong { font-size: 14px; line-height: 1.25; }
+.pl small { font-size: 13px; line-height: 1.3; color: var(--mute); }
+.pl-plus { max-width: 420px; grid-template-columns: 1fr; }
+@media (max-width: 760px) {
+  .persos, .has-fiche .persos { inset: 0; padding: 14px 14px 60px; }
+  .persos header .recits-seg { display: flex; }
+  .persos h2 { font-size: 24px; }
+  .persos .seg { max-width: 100%; }
+  .pcs { grid-template-columns: 1fr; }
+  .pc-img { height: 270px; }
+}
 @media (max-width: 760px) {
   .questions, .has-fiche .questions { inset: 0; padding: 16px 14px 60px; }
   .q-debut { padding: 16px 18px; }

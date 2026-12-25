@@ -25,7 +25,7 @@ import { suivre, cleDe, parentsDe, deQui } from '@/lib/roue';
 import Legende from './Legende';
 import PetiteFiche from './PetiteFiche';
 import Tirable from './Tirable';
-import { Fenetre as Personnalites } from './Personnalites';
+import PagePersonnalites from './PagePersonnalites';
 import Astuce from './Astuce';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
@@ -49,7 +49,7 @@ const voirChoisi = (n) => { const b = n && n.querySelector('.on'); if (b) n.scro
 const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'metiers', 'lignees', 'ciel'];
-const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions']; // vues possibles dans un lien (#v=…)
+const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions', 'personnalites']; // vues possibles dans un lien (#v=…)
 const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
 
 async function loadData() {
@@ -96,7 +96,6 @@ export default function App() {
   const [shape, setShape] = useState('cercle'); // cercle | arbre
   const [cote, setCote] = useState(null); // roue : null = Carole et Olivier, sinon « carole » ou « olivier » seulement
   const [menu, setMenu] = useState(false); // téléphone : le menu ouvert
-  const [perso, setPerso] = useState(false); // la liste des personnalités, depuis « Plus »
   const [hCarte, setHCarte] = useState(250); // hauteur de la petite fiche : la roue lui laisse la place
   const [pres, setPres] = useState(false); // on a zoomé sur la roue
   const [continu, setContinu] = useState(false); // zoom continu, à l'essai (Roman, 25 décembre 2026) : éteint au départ
@@ -230,6 +229,7 @@ export default function App() {
     window.addEventListener('popstate', back);
     return () => window.removeEventListener('popstate', back);
   }, []);
+  useEffect(() => { const f = () => { setVenu(null); setSelected(null); setView('personnalites'); }; window.addEventListener('voir-personnalites', f); return () => window.removeEventListener('voir-personnalites', f); }, []);
   useCouche(menu, () => setMenu(false));
   useCouche(cherche && phone, () => { setCherche(false); if (champ.current) champ.current.blur(); });
   const strip = !!stage && (phone || (stage.w < 1100 && stage.w < stage.h * 1.5)); // pas assez large pour le fil à gauche : il passe en haut
@@ -397,7 +397,7 @@ export default function App() {
   const lireRecit = (i, id, k = null) => {
     etape.current = true;
     if (view !== 'recits') {
-      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers', questions: 'aux questions' }[view === 'roue' ? shape : view], pas: rang() });
+      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers', questions: 'aux questions', personnalites: 'aux personnalités' }[view === 'roue' ? shape : view], pas: rang() });
     }
     setNoticeReq({ i, t: Date.now() });
     setView('recits');
@@ -482,7 +482,7 @@ export default function App() {
       <nav onClick={(e) => e.stopPropagation()}>
         <a href="/photos"><Icone n="photo" t={22} />Envoyer des photos</a>
         <button onClick={() => ouvrir('questions')}><Icone n="bulle" t={22} />Questions à poser en famille</button>
-        <button onClick={() => { setMenu(false); setPerso(true); }}><Icone n="etoile" t={22} />Personnalités autour de la famille</button>
+        <button onClick={() => ouvrir('personnalites')}><Icone n="etoile" t={22} />Personnalités autour de la famille</button>
         <button onClick={() => { setMenu(false); allerA('cercle'); setShowKey(true); }}><Icone n="couleurs" t={22} />Que veulent dire les couleurs ?</button>
         <button onClick={() => { setMenu(false); setImpression({ root: cote }); }}><Icone n="imprimer" t={22} />Imprimer la roue</button>
       </nav>
@@ -494,7 +494,7 @@ export default function App() {
   const Onglets = phone && (
     <nav className="onglets" aria-label="Pages">
       {VIEWS.map(([k, t], i) => {
-        const on = k === 'roue' ? dansArbre : view === k;
+        const on = k === 'roue' ? dansArbre : view === k || (k === 'recits' && view === 'personnalites');
         return <button key={k} className={on && !menu ? 'on' : ''} aria-current={on ? 'page' : undefined} onClick={() => { if (k === 'roue' && dansArbre) { setMenu(false); debut(); } else if (k === 'roue') ouvrir('arbre', 'cercle'); else ouvrir(k); }}><Icone n={['arbre', 'carte', 'recits'][i]} t={23} />{t}</button>;
       })}
       <button className={menu || view === 'questions' ? 'on' : ''} aria-expanded={menu} aria-label="Plus : questions, photos, impression" onClick={() => setMenu(!menu)}><Icone n="points" t={23} />Plus</button>
@@ -513,7 +513,7 @@ export default function App() {
         <button className="logo-tel" onClick={() => { setMenu(false); if (dansArbre) debut(); else ouvrir('arbre', 'cercle'); }} aria-label="Carole et Olivier : revenir à la roue"><img src="/roue-120.png" alt="" width="38" height="38" /></button>
         <nav className="tabs" aria-label="Vues">
           {VIEWS.map(([k, t]) => (
-            <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
+            <button key={k} className={view === k || (k === 'roue' && DANS_ARBRE.includes(view)) || (k === 'recits' && view === 'personnalites') ? 'on' : ''} aria-current={view === k ? 'page' : undefined} onClick={() => {
               onglet(k);
               if (k === 'roue' && selected) pendingFocus.current = selected;
               else if (phone) setSelected(null); // téléphone : la fiche ouverte cacherait la page choisie
@@ -622,6 +622,7 @@ export default function App() {
         )}
         {view === 'lignees' && <Lignees model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} />}
         {view === 'portraits' && <Portraits model={model} onOpen={(id) => setSelected(id)} onRecit={lireRecit} onQuestions={versQuestions} />}
+        {view === 'personnalites' && <PagePersonnalites model={model} onOpen={(id) => setSelected(id)} onRecit={(i) => lireRecit(i, null)} onAnecdotes={() => { onglet('recits'); setSelected(null); }} />}
         {view === 'questions' && <Questions model={model} onOpen={(id) => { setRaconte(null); setSelected(id); }} onRaconter={(id, q) => { setSelected(id); setRaconte({ id, q, t: Date.now() }); }} />}
         {view === 'metiers' && <Metiers model={model} onOpen={(id) => setSelected(id)} />}
         {view === 'recits' && (
@@ -648,7 +649,6 @@ export default function App() {
           onNotice={(i) => lireRecit(i, selected, filCle)} />
       )}
       {impression && <Imprimer model={model} root={impression.root} cle={impression.root ? cleDe(P, impression.root) : ''} direct={direct} photos={photos} colorMode={colorMode} fontFamily={font} onClose={() => setImpression(null)} />}
-      {perso && <Personnalites model={model} onOpen={(id) => openPerson(id)} onRecit={(i) => lireRecit(i, null)} onClose={() => setPerso(false)} />}
       {Menu}
       {Onglets}
     </div>

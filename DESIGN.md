@@ -114,6 +114,8 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
   - **Un élément d'archive** : l'histoire, coupée à quatre lignes si elle est longue ; dessous, en petit, l'étiquette et la source. Plus de onze éléments : huit, puis un bouton.
   - **Anecdotes** (téléphone) : « Pour commencer » en images, puis la date du jour, puis tout par siècle. Dans une anecdote : titre, images, texte ; la fiabilité en un mot en haut, en détail à la fin.
   - **Métiers** (dans l'Arbre depuis le 25 décembre 2026) : une phrase, les barres, puis des questions avec leur réponse en une ligne ; le tableau ou la liste s'ouvre au toucher.
+  - **Personnalités** (Roman, 25 décembre 2026 : « c'est ça qui est intéressant ») : une page dans Anecdotes. Une carte chacune : grande image avec sa légende, qui c'est, puis **une phrase qui dit le lien avec Carole ou Olivier**,
+    jamais « pour Untel : son neveu ». Les cousins très lointains sont rangés par ancêtre commun, en petits ronds. Sources repliées.
   - **Première visite sur téléphone** : une phrase dit ce que montre la roue ; elle s'efface au premier toucher. Pas de page d'accueil.
 - **Fiche** : en-tête en bloc plein de la couleur du grand-parent, grande photo ; anecdote en bloc bleu nuit ; le reste sur fond blanc.
 - **Branches** : cases pleines de la couleur du grand-parent.

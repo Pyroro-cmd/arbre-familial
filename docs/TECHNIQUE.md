@@ -461,6 +461,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - `Roue.js`, `versions` : prénom, NOM (`nomEnCapitales`, `lib/names.js`), dates. `seuil` = zoom où le nom **et les dates** tiennent ; `g` = le texte grandit (1,4 au plus) dans une grande case.
 - **Zoom continu** (essai, `roue-zoom-continu` dans le navigateur, éteint au départ) : `lib/loupe.js` = `T` (point de la roue → écran), `inverse`, `dir` ; `autoZoom` = grossissement selon la distance au centre. Dans `Roue.js` : `continu`, `drawLoupe`,
   `vueDe(fx, fy, u)` (le point au milieu, et ce que deux doigts ajoutent), `route` (déplacement à vitesse égale), `S.elan`. Pas pour l'impression.
+- `components/PagePersonnalites.js` (`#v=personnalites`) : la page des personnalités ; `lienPerso` (`lib/personnalites.js`) = la phrase du lien (`r` : [phrase, personne à ouvrir] ; sans `r`, un ancêtre commun). `voirToutes()` (`Personnalites.js`) y mène
+  de partout. La fenêtre de l'étoile ne montre plus que les personnalités liées à la personne.
 - `Constellation.js` : un doigt déplace (`ox`, `oy`), deux doigts zooment et tournent autour d'eux (`zoomer(k, x, y, t)`) ; boutons « Faire tourner » et « Tout voir ».
 - Carte, lecture des années : huit secondes de 1300 à aujourd'hui, plus vite avant 1700 (`MapView.js`).
 

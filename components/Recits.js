@@ -8,6 +8,8 @@ import CeJour from './CeJour';
 import { useCouche } from '@/lib/retour';
 import { useBalayer } from '@/lib/glisser';
 import Croix from './Croix';
+import { voirToutes } from './Personnalites';
+import { imgPerso } from '@/lib/personnalites';
 
 // La fiabilité en mots : un pourcentage seul ne dit rien au lecteur.
 const fiabilite = (f) => (f >= 85 ? 'bien documentée' : f >= 65 ? 'en grande partie documentée' : f >= 45 ? 'en partie supposée' : 'surtout une hypothèse');
@@ -146,17 +148,24 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
           {une.length > 0 && (
             <div className="r-une">
               <h3>Pour commencer</h3>
-              <div>{une.map(({ i, n: x }) => { const im = images[i][0].im; return (
+              <div>
+                <button onClick={voirToutes}>
+                  <img src={imgPerso('ma1775v.jpg')} alt="" loading="lazy" style={{ objectPosition: '50% 20%' }} />
+                  <strong>Les personnalités autour de la famille</strong><small>De Marie-Antoinette à Kathy Kelly</small>
+                </button>
+                {une.map(({ i, n: x }) => { const im = images[i][0].im; return (
                 <button key={i} onClick={() => choisir(i)}>
                   <img src={im.v ? vignette({ src: im.src, v: im.v }, 384) : im.src} alt="" loading="lazy" onError={(e) => { if (e.currentTarget.src !== im.src) e.currentTarget.src = im.src; }} />
                   <strong>{x.t}</strong><small>{x.p}</small>
-                </button>); })}</div>
+                </button>); })}
+              </div>
             </div>
           )}
           <CeJour model={model} onOpen={onOpen} />
           <div className="seg recits-seg">
-            <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Toutes les anecdotes</button>
-            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}><Icone n="etoile" t={14} /> Les plus marquantes</button>
+            <button className={!only ? 'on' : ''} onClick={() => setOnly(false)}>Toutes</button>
+            <button className={only ? 'on' : ''} onClick={() => setOnly(true)}>Les plus marquantes</button>
+            <button onClick={voirToutes}>Personnalités</button>
           </div>
           <label className="theme-pick">
             <span>Thème</span>
@@ -169,7 +178,7 @@ export default function Recits({ model, openIndex, demande, debut, retour, onOuv
           <button className="r-hasard r-questions" onClick={onQuestions}>Il manque des histoires : les questions à poser en famille</button>
           {groups.length > 3 && <nav className="r-siecles" aria-label="Aller à un siècle">{groups.map((g, i) => <button key={g.h} onClick={() => liste.current.querySelectorAll('.r-cent')[i].scrollIntoView({ behavior: 'smooth', block: 'start' })}>{g.h.replace(' siècle', '')}</button>)}</nav>}
         </header>
-        {count === 0 && <p className="r-empty">Aucune anecdote marquante dans ce thème. Choisissez « Toutes les anecdotes » ou un autre thème.</p>}
+        {count === 0 && <p className="r-empty">Aucune anecdote marquante dans ce thème. Choisissez « Toutes » ou un autre thème.</p>}
         {groups.map((g) => (
           <Fragment key={g.h}>
             <h3 className="r-cent">{g.h}</h3>

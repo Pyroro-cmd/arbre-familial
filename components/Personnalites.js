@@ -2,7 +2,7 @@
 // Les personnalités connues liées à la famille : étoile sur les cartes, bloc dans la fiche, liste complète.
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { PERSONNALITES, TYPES, SURETE, persoBy, imgPerso } from '@/lib/personnalites';
+import { SURETE, persoBy, imgPerso } from '@/lib/personnalites';
 import { shortName } from '@/lib/names';
 import { borner, cadrage } from '@/lib/photos';
 import Icone from './Icone';
@@ -26,7 +26,7 @@ function ImagesPerso({ p, grand, onClick }) {
   );
 }
 
-function Une({ model, p, lien, proches, onOpen, onRecit }) {
+function Une({ model, p, lien, onRecit }) {
   const i = recitDe(model, p);
   const [grand, setGrand] = useState(false);
   return (
@@ -36,11 +36,6 @@ function Une({ model, p, lien, proches, onOpen, onRecit }) {
         {lien && <small>{lien}</small>}
         <strong>{p.nom}</strong>
         <span>{p.qui}{p.d ? ` (${p.d})` : ''}</span>
-        {proches && (
-          <ul className="perso-proches">
-            {p.l.filter(([id]) => model.P[id]).map(([id, t]) => <li key={id}>Pour <button className="linkbtn" onClick={() => onOpen(id)}>{shortName(model.P, id)}</button> : {t[0].toLowerCase() + t.slice(1)}</li>)}
-          </ul>
-        )}
         {(SURETE[p.s] || p.doute) && <em>{p.doute || SURETE[p.s]}</em>}
         {(i >= 0 || p.u) && (
           <p>
@@ -48,14 +43,16 @@ function Une({ model, p, lien, proches, onOpen, onRecit }) {
             {p.u && <a href={p.u} target="_blank" rel="noreferrer">Voir la source</a>}
           </p>
         )}
-        {p.img && p.img.map((x) => <div key={x.f} className="perso-legende">{(grand || proches) && `${x.t}. `}<a href={x.u} target="_blank" rel="noreferrer">{x.c}</a></div>)}
+        {p.img && p.img.map((x) => <div key={x.f} className="perso-legende">{grand && `${x.t}. `}<a href={x.u} target="_blank" rel="noreferrer">{x.c}</a></div>)}
       </div>
     </li>
   );
 }
 
-export function Fenetre({ model, id, onOpen, onRecit, onClose }) {
-  const [toutes, setToutes] = useState(!id);
+// aller à la page des personnalités, d'où que l'on soit (App.js écoute)
+export const voirToutes = () => window.dispatchEvent(new Event('voir-personnalites'));
+
+function Fenetre({ model, id, onRecit, onClose }) {
   const ref = useRef(null);
   useCouche(true, onClose);
   useEffect(() => {
@@ -64,28 +61,21 @@ export function Fenetre({ model, id, onOpen, onRecit, onClose }) {
     return () => { if (avant && avant.focus) avant.focus(); };
   }, []);
   const fin = (f) => (...a) => { onClose(); f(...a); };
-  const outils = { model, onOpen: fin(onOpen), onRecit: fin((i) => onRecit(i, id)) };
+  const outils = { model, onRecit: fin((i) => onRecit(i, id)) };
   return createPortal(
     <dialog ref={ref} className="perso-fen" aria-label="Personnalités liées à la famille" onClose={onClose}
       onKeyDown={(e) => { if (e.key === 'Escape') e.stopPropagation(); }} onClick={(e) => { e.stopPropagation(); if (e.target === ref.current) onClose(); }}>
       <div>
         <Croix onClick={onClose} />
-        <h2>{toutes ? 'Les personnalités autour de la famille' : shortName(model.P, id)}</h2>
-        {toutes
-          ? Object.entries(TYPES).map(([k, t]) => (
-            <section key={k}>
-              <h3>{t}</h3>
-              <ul className="perso-liste">{PERSONNALITES.filter((p) => p.k === k).map((p) => <Une key={p.nom} p={p} proches {...outils} />)}</ul>
-            </section>
-          ))
-          : <ul className="perso-liste">{persoBy[id].map((x) => <Une key={x.p.nom} {...x} {...outils} />)}</ul>}
-        {!toutes && <button className="perso-toutes" onClick={() => setToutes(true)}>Voir toutes les personnalités</button>}
+        <h2>{shortName(model.P, id)}</h2>
+        <ul className="perso-liste">{persoBy[id].map((x) => <Une key={x.p.nom} {...x} {...outils} />)}</ul>
+        <button className="perso-toutes" onClick={fin(voirToutes)}>Voir toutes les personnalités</button>
       </div>
     </dialog>, document.body);
 }
 
 // L'étoile posée sur une carte.
-export function EtoilePerso({ model, id, onOpen, onRecit, long = false }) {
+export function EtoilePerso({ model, id, onRecit, long = false }) {
   const [vue, setVue] = useState(false);
   const l = persoBy[id];
   if (!l) return null;
@@ -95,23 +85,17 @@ export function EtoilePerso({ model, id, onOpen, onRecit, long = false }) {
       {long
         ? <button className="carte-recit" onClick={() => setVue(true)} aria-label={t}><span className="info-i etoile-p" aria-hidden="true"><Icone n="etoile" t={14} /></span><span>{l[0].p.nom}{l.length > 1 ? ` et ${l.length - 1} autre${l.length > 2 ? 's' : ''}` : ''}</span></button>
         : <button className="info-i etoile-p" onClick={(e) => { e.stopPropagation(); setVue(true); }} title={t} aria-label={t}><Icone n="etoile" t={15} /></button>}
-      {vue && <Fenetre model={model} id={id} onOpen={onOpen} onRecit={onRecit} onClose={() => setVue(false)} />}
+      {vue && <Fenetre model={model} id={id} onRecit={onRecit} onClose={() => setVue(false)} />}
     </>
   );
 }
 
 // Dans la fiche : la liste.
-export function BlocPerso({ model, id, onOpen, onRecit }) {
+export function BlocPerso({ model, id, onRecit }) {
   const l = persoBy[id];
-  return l ? <ul className="perso-liste">{l.map((x) => <Une key={x.p.nom} model={model} {...x} onOpen={onOpen} onRecit={onRecit} />)}</ul> : null;
+  return l ? <ul className="perso-liste">{l.map((x) => <Une key={x.p.nom} model={model} {...x} onRecit={onRecit} />)}</ul> : null;
 }
 
-export function ToutesPerso({ model, onOpen, onRecit }) {
-  const [vue, setVue] = useState(false);
-  return (
-    <>
-      <button className="perso-toutes" onClick={() => setVue(true)}><Icone n="etoile" t={16} /> Voir toutes les personnalités</button>
-      {vue && <Fenetre model={model} onOpen={onOpen} onRecit={onRecit} onClose={() => setVue(false)} />}
-    </>
-  );
+export function ToutesPerso() {
+  return <button className="perso-toutes" onClick={voirToutes}><Icone n="etoile" t={16} /> Voir toutes les personnalités</button>;
 }

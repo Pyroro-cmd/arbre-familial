@@ -81,7 +81,7 @@ async def tel_onglets(s):
     await s.t('.onglets button:has-text("Plus")'); await s.pg.touchscreen.tap(200,150); await s.w(400); s.ok('toucher à côté ferme « Plus »',not await s.vis('.menu'))
     await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("couleurs")',900); s.ok('Plus > couleurs',await s.vis('.legend .legende'))
     await s.t('.onglets button:has-text("Plus")'); await s.t('.onglets button:has-text("Anecdotes")',900); s.ok('« Plus » ouvert, un autre onglet : la page',await s.vis('.recits-list') and not await s.vis('.menu'))
-    await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("Personnalités")',900); s.ok('Plus > personnalités',await s.n('dialog[open] li')>10); await s.back(); s.ok('retour : ferme la fenêtre',not await s.vis('dialog[open]') and await s.vis('.recits-list')); await s.t('.r-une button',900); s.ok('« Pour commencer » : un récit',await s.vis('.recit h2')); await s.back()
+    await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("Personnalités")',900); s.ok('Plus > personnalités : une page',await s.n('.persos .pc')>8); await s.back(); s.ok('retour : la liste des anecdotes',not await s.vis('.persos') and await s.vis('.recits-list')); await s.t('.r-une button >> nth=1',900); s.ok('« Pour commencer » : un récit',await s.vis('.recit h2')); await s.back()
     await s.t('.logo-tel',900); s.ok('le logo ramène à la roue',await s.vis('canvas.wheel'))
 @parcours(True)
 async def tel_proches(s):
@@ -142,7 +142,7 @@ async def croix_anecdote(s):
     else: s.ok('une personne de l\'anecdote en a une autre',False,q)
     await s.go('/#v=portraits'); await s.pg.locator('.search input').click(); await s.pg.keyboard.type('caisse'); await s.w(900); await s.t('.results button:has-text("livre de caisse")',1200); s.ok('anecdote trouvée par la recherche',await s.vis('.recit h2')); await croix(); s.ok('recherche, anecdote, croix : la page d\'avant',await s.vis('.portraits') and not await s.vis('.recits'),await s.h())
     if s.tel:
-        await s.go('/'); await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("Personnalités")',900); await s.t('dialog button:has-text("anecdote")',1300); s.ok('anecdote d\'une personnalité',await s.vis('.recit h2')); await croix(); s.ok('personnalités, anecdote, croix : la roue',await s.vis('canvas.wheel') and not await s.vis('.recits'),await s.h())
+        await s.go('/'); await s.t('.onglets button:has-text("Plus")'); await s.t('.menu button:has-text("Personnalités")',900); await s.t('.persos .pc-lire',1300); s.ok('anecdote d\'une personnalité',await s.vis('.recit h2')); await croix(); s.ok('personnalités, anecdote, croix : la page des personnalités',await s.vis('.persos') and not await s.vis('.recits'),await s.h())
         await s.go('/#p=wibaux_j'); await s.t('.carte-recit',1200); await s.t('.onglets button:has-text("Anecdotes")',900); await s.t('.recits-list ol button >> nth=3',800); await croix(); s.ok('choisie dans la liste : la croix ramène à la liste',await s.vis('.recits-list') and not await s.vis('.recit'),await s.h())
 @parcours(None)
 async def demandes_noel(s):
@@ -157,6 +157,8 @@ async def demandes_noel(s):
     if s.tel:
         await s.go('/#v=lignees',2000); h=await s.pg.evaluate("document.querySelector('.fam-nav').offsetHeight"); s.ok('lignées : deux lignes de noms',h<120,h); d=await s.pg.evaluate("[...document.querySelectorAll('.fam-ligne')].map(e=>e.scrollWidth>e.clientWidth)"); s.ok('… qui glissent sur le côté',all(d),d)
         await s.go('/#v=carte',4500); await s.t('.play',100); await s.w(4000); t=await s.tx('.time-top strong'); await s.w(6500); u=await s.tx('.time-top strong'); s.ok('la frise défile en moins de dix secondes','aujourd' in u,(t,u))
+    await s.go('/#v=personnalites',2500); l=await s.pg.locator('.pc-lien').all_inner_texts(); s.ok('chaque personnalité : le lien avec la famille, en une phrase',len(l)>8 and all(len(x)>30 for x in l),l[:2]); s.ok('plus de « Pour untel »',"Pour " not in ' '.join(await s.pg.locator('.pc').all_inner_texts()))
+    await s.t('.persos .seg button:has-text("Olivier")',400); s.ok('côté Olivier',0<await s.n('.pc')<len(l)); await s.t('.persos .seg button:has-text("Toutes")',400); await s.t('.pl li button',600); s.ok('un cousin lointain s\'ouvre',await s.vis('.pl-plus .pc-lien')); await s.photo('personnalites')
     await s.go('/#v=ciel',2000); await s.t('.ciel-outils button'); s.ok('constellation : on peut l\'arrêter','Faire tourner' in (await s.tx('.ciel-outils') or ''))
     await s.go('/'); await (s.t('.tools-toggle') if s.tel else s.w(10)); b=s.pg.locator('button.fratries:has-text("Zoom continu")').first; s.ok('zoom continu : éteint au départ',await b.get_attribute('aria-checked')=='false'); await (b.tap() if s.tel else b.click()); await s.w(700); s.ok('… s\'allume',await b.get_attribute('aria-checked')=='true')
     await s.go('/#p=wibaux_j',3000); s.ok('… reste allumé, la recherche d\'une personne marche',await s.vis('.carte' if s.tel else '.fiche')); await s.photo('continu')
@@ -232,7 +234,7 @@ async def divers(s):
     await s.go('/#v=metiers',2000); await s.t('.met-bar',500); s.ok('métier : liste ouverte',await s.vis('.met-open')); await s.t('.met-open button',900); s.ok('métier > personne : fiche',await s.vis('.fiche')); await s.t('.fiche > .close')
     await s.t('.met-seg button:has-text("Femmes")',500); s.ok('métiers des femmes',await s.n('.met-bar')>0); await s.t('.metiers .volet > summary >> nth=0',400); s.ok('métiers : une question s\'ouvre',await s.vis('.met-table')); await s.pg.locator('.met-table td button').first.click(); await s.w(400); await s.photo('metiers')
     await s.go('/#v=lignees',2000); await s.t('.fam-nav button:has-text("Certain")',800); s.ok('lignée Certain','Certain' in (await s.tx('.fam-head h2')),await s.tx('.fam-head h2')); await s.t('.fam-autres',400); await s.t('.allies-grid button',800); s.ok('famille alliée',await s.vis('.fam-head h2'),await s.tx('.fam-head h2')); await s.photo('allie'); await s.t('.gen-name',900); s.ok('lignée > personne : fiche',await s.vis('.fiche')); 
-    await s.go('/#v=portraits',2500); a=await s.n('.portraits li'); await s.t('.portraits .seg button:has-text("Olivier")',500); b=await s.n('.portraits li'); s.ok('portraits : côté Olivier',0<b<a,(a,b)); await s.t('.perso-toutes',900); s.ok('toutes les personnalités',await s.n('dialog[open] li')>10); await s.photo('perso'); await s.pg.keyboard.press('Escape'); await s.w(400); s.ok('Échap ferme les personnalités',not await s.vis('dialog[open]')); s.ok('… et reste sur Portraits',await s.vis('.portraits'))
+    await s.go('/#v=portraits',2500); a=await s.n('.portraits li'); await s.t('.portraits .seg button:has-text("Olivier")',500); b=await s.n('.portraits li'); s.ok('portraits : côté Olivier',0<b<a,(a,b)); await s.t('.perso-toutes',900); s.ok('toutes les personnalités',await s.n('.persos .pc')>8); await s.photo('perso'); await s.back(1200); s.ok('retour : on retrouve les portraits',await s.vis('.portraits') and not await s.vis('.persos'))
     await s.t('.linkbtn:has-text("pas encore de photo")',1200); await s.t('.portraits li button',900); s.ok('portrait : fiche',await s.vis('.fiche'))
 @parcours(False)
 async def mac(s):
@@ -273,7 +275,7 @@ async def croix(s):
     for nom,q in (('souvenir','.souvenir-plus'),('erreur','.participer button:has-text("erreur")'),('photo','.participer button:has-text("photo")')): await s.t(q,700); await note(nom,'.modal .close'); await s.t('.modal .close')
     if s.tel: await s.go('/'); await s.t('.tools-toggle'); await note('réglages','.wheel-tools .close'); await s.t('.branch-all:has-text("couleurs")'); await note('couleurs','.legend .close')
     await s.go('/#v=recits&n=le-livre'); await note('anecdote','.recit > .close')
-    await s.go('/#v=portraits'); await s.t('.perso-toutes',700); await note('personnalités','dialog .close')
+    await s.go('/#p=wibaux_j'); await (s.t('.carte .etoile-p',700) if s.tel else s.t('#f-perso > summary',500)); await (note('personnalités','dialog .close') if s.tel else s.w(10))
     s.ok('la même croix partout',len(set(vus.values()))==1 and 'close' in list(vus.values())[0],vus); t=await s.pg.locator('button:visible').all_inner_texts(); s.ok('jamais le mot Fermer',not [x for x in t if x.strip()=='Fermer'])
 @parcours(True)
 async def tel_tourner(s):
