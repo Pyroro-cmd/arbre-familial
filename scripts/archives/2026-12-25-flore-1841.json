@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "auteur": "Nils",
- "tache": "Recensement de 1841 remis sur la fiche de Flore Certain",
+ "tache": "Flore Certain, recensement de 1841 : la page lue reste, l'index FranceArchives est retiré (demande de Nils)",
  "fiches_creees": {},
  "avant": {
   "certain_flore": {
@@ -45,9 +45,39 @@
      "t": "Au recensement de 1851, Flore Certain, femme Michaux, journalière, 59 ans, vit 8 rue d'Alger, à Sanvic (nom de la rue probable), avec ses fils Adolphe, 23 ans, et Eugène, 19 ans, tous deux maçons. Elle garde un nourrisson de 6 mois. Son mari n'est pas dans le foyer ce jour-là.",
      "u": "https://www.archivesdepartementales76.net/ark:/50278/6a4e674a9af58eff64e869a364651f9d/dao/0/78",
      "conf": 95
+    },
+    {
+     "d": "1841",
+     "k": "document",
+     "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1841, 6 M 28, vue 100 (ménage 660), lu le 25 décembre 2026",
+     "t": "Au recensement de 1841, Flore Certain vit à Sanvic, quartier des Quatre-Chemins, avec son mari Louis Michaux, journalier, et quatre de leurs enfants : Alphonse, Eugène, Delphine et Louise. Delphine n'est plus dans le foyer en 1846.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8ca3b23ebc1268d3c488e0233d738786/dao/0/100",
+     "conf": 95
+    },
+    {
+     "d": "1841",
+     "k": "document",
+     "s": "Recensement de 1841, commune rangée sous Le Havre, page 782 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1841, Flore Certain vit avec son mari Louis Michaux et leurs enfants : Eugène, Louise, Delphine et un autre fils, sans doute Alphonse.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/a2582cc4e7f0dd6f50ab2188c228e27d811ea0ec",
+     "conf": 70
     }
    ]
   },
-  "gabriel_c": {}
+  "certain_honorine": {},
+  "certain_jh": {},
+  "certain_js": {},
+  "certain_louisalphonse": {},
+  "certain_louise": {},
+  "certain_marcel": {},
+  "certain_marie97": {},
+  "certain_nicolas": {},
+  "fv_certain1769": {},
+  "fv_certain1799": {},
+  "fv_poret1773": {},
+  "fv_saintrequi1805": {},
+  "gabriel_c": {},
+  "jollivet_e": {},
+  "rb_therese": {}
  }
 }
