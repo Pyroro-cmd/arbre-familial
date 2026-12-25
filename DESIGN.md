@@ -114,6 +114,11 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
   - **Un élément d'archive** : l'histoire, coupée à quatre lignes si elle est longue ; dessous, en petit, l'étiquette et la source. Plus de onze éléments : huit, puis un bouton.
   - **Anecdotes** (téléphone) : « Pour commencer » en images, puis la date du jour, puis tout par siècle. Dans une anecdote : titre, images, texte ; la fiabilité en un mot en haut, en détail à la fin.
   - **Métiers** (dans l'Arbre depuis le 25 décembre 2026) : une phrase, les barres, puis des questions avec leur réponse en une ligne ; le tableau ou la liste s'ouvre au toucher.
+  - **Aperçu des liens** (Roman, 25 décembre 2026) : dans « Archives et faits », chaque lien a sa carte : une image, la source, puis où l'on va (« Voir l'original aux Archives du Nord »), avec ce qu'il faut
+    pour l'ouvrir (« abonnement », « compte gratuit »). Image : la page du registre si le site le permet, sinon un petit dessin (registre, arbre, liste, journal, livre, tableau, page), jamais une fausse image.
+    Toucher l'image l'agrandit ; toucher le texte ouvre le site.
+  - **Fiche élargie** (Roman, 25 décembre 2026) : sur ordinateur, le bord gauche se tire (poignée grise, bleu nuit au survol), de 410 à 1 240 points ; il reste au moins 340 points de roue. Au-delà de 620, les
+    aperçus grandissent ; au-delà de 780, ils passent à droite du texte. Un clic sur la poignée : grande, puis normale. La largeur est retenue.
   - **Personnalités** (Roman, 25 décembre 2026 : « c'est ça qui est intéressant ») : une page dans Anecdotes. Une carte chacune : grande image avec sa légende, qui c'est, puis **une phrase qui dit le lien avec Carole ou Olivier**,
     jamais « pour Untel : son neveu ». Les cousins très lointains sont rangés par ancêtre commun, en petits ronds. Sources repliées.
   - **Première visite sur téléphone** : une phrase dit ce que montre la roue ; elle s'efface au premier toucher. Pas de page d'accueil.

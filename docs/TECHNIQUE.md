@@ -390,8 +390,8 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - **En ligne depuis le 25 décembre 2026** : douze actes de la lignée Certain (1642 à 1850), petites copies dans `public/images/actes/`
   (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 70 Ko en moyenne. Un acte se montre sur toutes les fiches qui le citent,.
 - **Règle (Nils, 25 décembre 2026 au soir ; remplace « pas tous les actes »)** : montrer l'image de **tous** les documents quand c'est possible, sur toutes les fiches (la liste `essai` n'existe plus). Capturer l'acte **au moment où on le lit**.
-- **Images affichées depuis le site des archives, sans copie** : Paris et Yvelines (`b` = l'adresse de la vue sans `/full/full/0/default.jpg`, page entière tant que `z` n'est pas mesuré), Archives nationales (`f` = l'image). Si le site refuse, l'élément s'affiche sans image. Ajoutées sans navigateur : **à regarder une fois sur le site en ligne**, puis à cadrer avec `z`. `l` = la licence, « licence ouverte Etalab 2.0 » si absente.
-- **Conditions** : Seine-Maritime, Finistère et Bordeaux : licence ouverte Etalab ; Paris : licence ouverte (règlement, art. 35) ; Yvelines et Archives nationales : libre et gratuit ; Côtes-d'Armor et Nord : acceptées par Nils. **Pas d'images** : archives belges (62,90 € par image sur un site, tarif 2025), Filae (abonnement), Marne (lien seulement). Pas encore vérifié : Morbihan, Yonne, Haute-Saône, Eure-et-Loir, Loiret.
+- **Images affichées depuis le site des archives, sans copie** : Paris et Yvelines (`b` = l'adresse de la vue sans `/full/full/0/default.jpg`, page entière tant que `z` n'est pas mesuré), Archives nationales (`f` = l'image). Si le site refuse, l'élément s'affiche sans image. Ajoutées sans navigateur : **à regarder une fois sur le site en ligne**, puis à cadrer avec `z`. Regardé le soir même (Roman) : Yvelines refuse l'affichage (contrôle anti-robot), un dessin les remplace ; Paris est maintenant copié chez nous. `l` = la licence, « licence ouverte Etalab 2.0 » si absente.
+- **Conditions** : Seine-Maritime, Finistère et Bordeaux : licence ouverte Etalab ; Paris : licence ouverte (règlement, art. 35) ; Yvelines et Archives nationales : libre et gratuit ; Côtes-d'Armor et Nord : acceptées par Nils. **Pas d'images** : archives belges (62,90 € par image sur un site, tarif 2025), Filae (abonnement), Marne (lien seulement). Pas encore vérifié : Eure-et-Loir, Loiret (Morbihan, Yonne, Haute-Saône : « Aperçu des liens », plus bas).
 - **Téléphone** : la partie repliée annonce « dont 3 en image » ; l'acte agrandi est plus large que l'écran et se fait glisser (`.acte-grand`, page entière : `.acte-page`).
 - Méthode dans Chrome : ouvrir la vue, attendre 10 secondes, écarter le curseur, une seule capture agrandie de la page entière suffit ; découpe, agrandissement par deux. Écran noir : page pas chargée, recommencer.
   Pas réussi : 1656 (vue 80, ne se charge pas), 1673 (trop effacé).
@@ -404,6 +404,22 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 - Essai fait depuis le site : la Seine-Maritime laisse afficher directement une zone cadrée sur l'acte (0,7 seconde, sans rien stocker chez nous).
 - Le champ `img` d'un élément existe déjà. Prévoir : chargement seulement quand on arrive à l'élément, clic pour agrandir, cote sous l'image.
 - Pas possible : Filae (abonnement), archives belges (compte), Marne (lien seulement). Conditions de la Seine-Maritime à vérifier avant. Lire `DESIGN.md`.
+
+## Aperçu des liens et fiche élargie (25 décembre 2026, Roman)
+
+- `lib/liens.js` : `lienDe(u, images)` dit pour chaque lien où il mène, la sorte de document, ce qu'il faut pour l'ouvrir et l'image à montrer. Un nouveau site : ajouter une ligne à `SITES`.
+  `components/ApercuLien.js` : la carte (et les dessins). Ordre des images : acte découpé (`apercus.json`, `img`), galerie, page du registre, dessin.
+- Images : fonction Supabase `apercus` (une demande à la fois, avec des pauses), tâche `apercus-nuit` (5 h à 5 h 50, heure universelle, 15 liens par passage), table `apercus` (`cle`, `u`, `etat`, `erreur`), fichiers
+  `documents/apercus/<cle>-p.jpg` (480 points) et `-g.jpg` (1 400). Clé = `cleLien(u)`, la même fonction des deux côtés. **Un lien ajouté dans la base a donc son aperçu le lendemain, sans rien faire.**
+  À la main : `net.http_post` vers la fonction avec `{ n, site }` (voir la migration `apercus_nuit`). Copie de secours de la liste : `public/data/apercus-liens.json`.
+- Sites pris : Seine-Maritime (154), Finistère, Bordeaux, Yonne, Haute-Saône, Morbihan, Paris, Commons, Wikipédia (images libres seulement ; toucher ouvre la page, qui nomme l'auteur). Côtes-d'Armor : prêt, mais leur
+  serveur ne répondait pas le 25 décembre ; réessayé chaque nuit. Écartés exprès : la photo de Pierre Wibaux et une planche d'anatomie de Gautier d'Agoty.
+- **Archives du Nord** : leur site refuse les demandes automatiques et l'affichage depuis un autre site (403). 30 pages capturées dans le navigateur (`public/images/apercus/`, liste `lib/apercus-nord.json`), les plus proches et les plus
+  citées ; **ne pas en copier en série**, en ajouter une quand on lit l'acte. Belgique (compte), Filae et Geneanet (abonnement), Yvelines et Eure-et-Loir (contrôle anti-robot), Marne (lien seulement) : dessin.
+- Droits vérifiés le 25 décembre : réutilisation gratuite par défaut (francearchives.gouv.fr/article/28204488) ; licence ouverte pour Bordeaux (délibération 2020-269) et le Finistère ; Morbihan payant seulement au-delà de
+  10 000 images et pour un usage commercial. Pas de page trouvée pour l'Yonne et la Haute-Saône : règle par défaut. Toujours citer la source.
+- Fiche élargie : `components/BordFiche.js` ; la largeur est dans la variable CSS `--fiche` (posée sur `.app`), gardée dans `localStorage` (`fiche-largeur`). Pendant le geste seule la variable bouge ; au lâcher, `lF` change et la roue
+  se remet en place (`garder` dans `Roue.js`). Ne plus écrire 410 en dur : `var(--fiche, 410px)` ou `lF`. Mise en page large : `@container fiche`.
 
 ## Bouton retour, fenêtres et écrans (24 décembre 2026, Roman)
 

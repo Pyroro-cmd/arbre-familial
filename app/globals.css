@@ -119,7 +119,7 @@ html { scrollbar-color: #A9BAC2 transparent; accent-color: var(--eau); caret-col
 .tip-a { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--line); }
 
 .barre { position: absolute; inset: 0 0 auto; z-index: 14; display: flex; align-items: center; justify-content: space-between; gap: 0 24px; height: 60px; padding: 0 16px; background: linear-gradient(#fff 82%, rgba(255, 255, 255, 0)); }
-.has-fiche .barre { right: 410px; }
+.has-fiche .barre { right: var(--fiche, 410px); }
 .barre.deux { flex-wrap: wrap; height: 100px; align-content: center; gap: 6px 24px; padding-top: 2px; }
 
 .barre-choix { display: flex; align-items: center; gap: 18px; }
@@ -145,7 +145,7 @@ html { scrollbar-color: #A9BAC2 transparent; accent-color: var(--eau); caret-col
 .check.off { opacity: 0.45; }
 .check input { width: 17px; height: 17px; accent-color: var(--toile); }
 .zoom { position: absolute; right: 16px; bottom: 16px; z-index: 10; display: flex; gap: 8px; transition: right 0.35s; }
-.has-fiche .zoom { right: 426px; }
+.has-fiche .zoom { right: calc(var(--fiche, 410px) + 16px); }
 .zoom button { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 42px; height: 42px; border: 0; border-radius: var(--rond); background: var(--paper); box-shadow: var(--pose); font-weight: 600; font-size: 14px; transition: background 0.15s; }
 .zoom button:first-child:not(.z-text) { border-radius: 21px 0 0 21px; padding-left: 4px; margin-right: -8px; clip-path: inset(-30px 0 -40px -30px); }
 .zoom button:nth-child(2):not(.z-text) { border-radius: 0 21px 21px 0; padding-right: 4px; clip-path: inset(-30px -30px -40px 0); }
@@ -206,7 +206,7 @@ html { scrollbar-color: #A9BAC2 transparent; accent-color: var(--eau); caret-col
 .repere i { position: absolute; display: none; border: 1.5px solid var(--nuit); border-radius: 4px; background: rgba(27, 42, 50, 0.1); pointer-events: none; }
 .repere-bloc { display: grid; justify-items: center; padding-top: 4px; }
 .repere-coin { position: absolute; right: 16px; top: 172px; z-index: 9; background: #fff; box-shadow: var(--pose); }
-.has-fiche .repere-coin { right: 426px; }
+.has-fiche .repere-coin { right: calc(var(--fiche, 410px) + 16px); }
 .repere-coin.repos { display: none; }
 .fil-panneau > p strong { color: var(--ink); }
 
@@ -288,7 +288,7 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 
 .fil-ligne::-webkit-scrollbar { display: none; }
 .barre.deux ~ .fil-ligne { top: 100px; }
-.has-fiche .fil-ligne { right: 410px; }
+.has-fiche .fil-ligne { right: var(--fiche, 410px); }
 .fil.fil-ligne li { flex: none; padding: 0 0 0 14px; }
 .fil.fil-ligne li:first-child { padding-left: 0; }
 .fil.fil-ligne li::before { left: 3px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; }
@@ -347,11 +347,15 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .legend-toggle { min-height: 42px; padding: 0 16px; border: 0; background: none; font-size: 14px; font-weight: 600; }
 
 /* ---------- fiche ---------- */
-.fiche { position: absolute; top: 0; right: 0; bottom: 0; width: 410px; z-index: 30; background: var(--paper); border-left: 1px solid var(--line); overflow-y: auto; padding: 16px 20px 40px; margin-top: var(--top-h, 0); }
+/* ordinateur : le bord gauche se tire pour agrandir la fiche (BordFiche.js) */
+.app > .fiche-bord { grid-area: 2 / 1; justify-self: end; position: relative; right: calc(var(--fiche, 410px) - 8px); z-index: 31; width: 16px; height: 100%; display: grid; place-items: center; cursor: ew-resize; touch-action: none; user-select: none; -webkit-user-select: none; outline: none; }
+.fiche-bord i { width: 6px; height: 56px; border-radius: var(--rond); background: #B7C5CB; box-shadow: 0 0 0 3px var(--paper); transition: background 0.15s, height 0.15s; }
+.fiche-bord:hover i, .fiche-bord.tenue i, .fiche-bord:focus-visible i { height: 84px; background: var(--nuit); }
+.fiche { position: absolute; top: 0; right: 0; bottom: 0; width: var(--fiche, 410px); z-index: 30; background: var(--paper); border-left: 1px solid var(--line); overflow-y: auto; padding: 16px 20px 40px; margin-top: var(--top-h, 0); }
 /* la fiche commence sous la barre du haut : les onglets et la recherche restent visibles */
 .app > .top { grid-area: 1 / 1; }
 .app > .stage { grid-area: 2 / 1; min-height: 0; }
-.app > .fiche { grid-area: 2 / 1; justify-self: end; position: relative; margin: 0; height: 100%; min-height: 0; }
+.app > .fiche { grid-area: 2 / 1; justify-self: end; position: relative; margin: 0; height: 100%; min-height: 0; container: fiche / inline-size; }
 .fiche-head { display: grid; grid-template-columns: 108px 1fr; gap: 16px; align-items: center; min-height: 140px; padding: 16px 54px 16px 16px; border-radius: var(--rg); background: var(--b, #D9E4E8); }
 .portrait { position: relative; width: 108px; height: 108px; padding: 0; border: 0; border-radius: 16px; background: rgba(255, 255, 255, 0.55); display: grid; place-items: center; overflow: hidden; color: var(--ink); font: 700 24px var(--display); }
 .portrait img { width: 100%; height: 100%; object-fit: cover; }
@@ -432,10 +436,6 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .fiche h3, .voyages h3 { margin: 0 0 8px; font: 700 20px/1.25 var(--display); color: var(--ink); }
 .voyages h3 { font-size: 17px; }
 .fiche h4 { margin: 18px 0 8px; font: 600 14px/1.3 var(--ui); color: var(--mute); }
-.arc-apercu { display: block; width: 100%; height: 96px; margin: 8px 0; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: var(--soft); cursor: zoom-in; }
-.arc-apercu img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
-.arc-apercu.entiere { width: fit-content; max-width: 100%; height: auto; }
-.arc-apercu.entiere img { width: auto; max-width: 100%; height: auto; max-height: 180px; }
 .sa-vie > .arc-aide { margin: 10px 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: grid; text-align: left; border: 0; border-radius: 12px; background: var(--soft); padding: 7px 12px; font-size: 14px; font-weight: 600; transition: background 0.15s; }
@@ -687,7 +687,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 
 /* ---------- portraits ---------- */
 .portraits { position: absolute; inset: 60px 0 0; overflow-y: auto; padding: 16px clamp(16px, 4vw, 48px) 80px; }
-.has-fiche .portraits { right: 410px; }
+.has-fiche .portraits { right: var(--fiche, 410px); }
 .portraits h2 { margin: 0; font: 700 30px/1.1 var(--display); }
 .portraits header p { margin: 8px 0 14px; color: var(--mute); max-width: 75ch; }
 .pt-outils { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
@@ -940,7 +940,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 }
 /* la fiche ouverte ne cache rien : la page se range à sa gauche (sur téléphone, elle passe par-dessus) */
 @media (min-width: 761px) {
-  .has-fiche :is(.recits, .metiers, .lignees, .map-view, .ciel) { right: 410px; }
+  .has-fiche :is(.recits, .metiers, .lignees, .map-view, .ciel) { right: var(--fiche, 410px); }
 }
 /* tablette et petit ordinateur : avec une fiche, le menu de la page laisse la place à son contenu */
 @media (min-width: 761px) and (max-width: 1100px) {
@@ -999,6 +999,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .chip-ph .rond { width: 32px; height: 32px; }
 .r-sous { margin: 22px 0 8px; font: 600 14px var(--ui); color: var(--mute); }
 .fil-temps { list-style: none; margin: 4px 0 10px; padding: 0; display: grid; font-size: 15px; }
+.fil-temps li[data-pos] { border-radius: 0; }
 .fil-temps li { display: grid; grid-template-columns: 60px minmax(0, 1fr); border-top: 1px solid var(--line); }
 .fil-temps li:first-child { border-top: 0; }
 .fil-temps li > :last-child { padding: 10px 0; }
@@ -1010,8 +1011,39 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .arc-source a { color: inherit; }
 .arc-ligne { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .arc-source .conf { margin: 0 6px 0 0; }
-.archives .arc-img { display: block; margin: 4px 0 6px; }
-.archives .arc-img img { display: block; width: 100%; max-height: 360px; object-fit: contain; object-position: left top; background: var(--soft); border-radius: var(--r); border: 1px solid var(--line); }
+/* l'aperçu d'un lien (Roman, 25 décembre 2026) : une image à gauche, sa source et où elle mène à droite */
+.lien { display: grid; grid-template-columns: 104px minmax(0, 1fr); margin-top: 10px; border-radius: 14px; overflow: hidden; background: var(--soft); }
+.lien-vue { position: relative; display: block; width: 100%; min-height: 84px; padding: 0; border: 0; background: #E3EBEE; overflow: hidden; cursor: zoom-in; }
+a.lien-vue { cursor: pointer; }
+.lien-vue img, .lien-vue svg:not(.ico) { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.lien-loupe { position: absolute; right: 6px; bottom: 6px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: rgba(255, 255, 255, 0.92); color: var(--ink); }
+.lien-dit { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; padding: 9px 12px; }
+.lien .arc-source { margin: 0; }
+.lien-ouvrir { font-size: 14px; line-height: 1.35; font-weight: 600; color: var(--lien); text-decoration: none; }
+.lien-ouvrir:hover { text-decoration: underline; }
+.lien-ouvrir small { font-size: 13px; font-weight: 400; color: var(--mute); }
+.lien-ouvrir .ico { vertical-align: -2px; }
+.lien-fin { white-space: nowrap; }
+.lien:not(:has(.lien-vue)) { grid-template-columns: minmax(0, 1fr); }
+/* l'acte découpé par nous : en grand, au-dessus */
+.lien-grand { grid-template-columns: minmax(0, 1fr); }
+.lien-grand .lien-vue img { position: static; height: auto; max-height: 220px; object-position: left top; }
+/* la fiche agrandie : les aperçus grandissent avec elle, puis passent à droite du texte */
+@container fiche (min-width: 580px) {
+  .lien:not(.lien-grand):has(.lien-vue) { grid-template-columns: 220px minmax(0, 1fr); }
+  .lien-vue { min-height: 150px; }
+}
+@container fiche (min-width: 738px) {
+  .arc-fait:has(.lien) { display: grid; grid-template-columns: minmax(0, 54fr) minmax(0, 46fr); gap: 20px; align-items: start; padding-bottom: 14px !important; }
+  .arc-fait .lien, .arc-fait .lien:not(.lien-grand):has(.lien-vue) { grid-template-columns: minmax(0, 1fr); margin-top: 2px; }
+  .lien:not(.lien-dessin) .lien-vue { aspect-ratio: 4 / 3; }
+  .lien-grand .lien-vue { aspect-ratio: auto !important; min-height: 0; }
+  .lien-grand .lien-vue img { max-height: none; }
+  .arc-court { display: block; }
+  .arc-suite { display: none; }
+  .lien-dessin { grid-template-columns: 120px minmax(0, 1fr) !important; }
+  .lien-dessin .lien-vue { min-height: 90px; }
+}
 .conf { display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: var(--rond); font-size: 13px; font-weight: 600; vertical-align: 1px; }
 .conf-sur { background: #DBECE9; color: #1F5F57; }
 .conf-probable { background: #F8EDD0; color: #6B4F10; }
@@ -1085,6 +1117,8 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 }
 .visionneuse figcaption { margin-top: 8px; font-size: 14px; display: grid; gap: 4px; }
 .visionneuse .credit { font-size: 13px; color: var(--mute); }
+.visionneuse.grande figure, .visionneuse.grande .modal-card { max-width: min(94vw, 1200px); width: min(94vw, 1200px); } /* une page de registre doit se lire */
+@media (min-width: 761px) { .visionneuse.grande figure img { max-height: 70vh; } }
 .visionneuse .modal-card { position: relative; width: min(92vw, 900px); max-height: 94vh; overflow: auto; }
 
 /* Personnalités liées (24 décembre 2026) : étoile sur les cartes, bloc dans la fiche, fenêtre avec la liste */
@@ -1130,7 +1164,7 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 
 /* ---------- questions à poser en famille (24 décembre 2026) ---------- */
 .questions { position: absolute; inset: 0; overflow-y: auto; padding: 24px clamp(16px, 4vw, 48px) 80px; }
-.has-fiche .questions { right: 410px; }
+.has-fiche .questions { right: var(--fiche, 410px); }
 .questions > * { max-width: 1080px; margin-inline: auto; }
 .questions h2 { margin: 0; font: 700 30px/1.1 var(--display); }
 .questions header p { margin: 8px 0 14px; color: var(--mute); max-width: 68ch; }
@@ -1156,7 +1190,7 @@ button.info-i.etoile-p:hover { background: #EFD694; }
 .souvenir-question { margin: 0; padding: 10px 14px; border-radius: 14px; background: var(--jaune); font-weight: 600; }
 /* les personnalités : une page, de grandes images, une phrase pour le lien (Roman, 25 décembre 2026) */
 .persos { position: absolute; inset: 0; overflow-y: auto; padding: 28px clamp(16px, 4vw, 48px) 80px; }
-.has-fiche .persos { right: 410px; }
+.has-fiche .persos { right: var(--fiche, 410px); }
 .persos header { max-width: 760px; }
 .persos header .recits-seg { width: auto; display: inline-flex; margin: 0 0 18px; }
 .persos h2 { margin: 0; font: 700 30px/1.1 var(--display); }

@@ -281,9 +281,12 @@ async def croix(s):
 async def tel_tourner(s):
     await s.go('/#p=wibaux_j'); await s.pg.set_viewport_size({'width':844,'height':340}); await s.w(1500); await s.photo('couche'); s.ok('couché : la fiche ou la carte reste',await s.vis('.fiche') or await s.vis('.carte')); await s.pg.set_viewport_size({'width':390,'height':664}); await s.w(1500); s.ok('redressé : la petite carte revient',await s.vis('.carte')); await s.photo('droit')
     await s.go('/#v=recits&n=le-livre'); await s.pg.set_viewport_size({'width':844,'height':340}); await s.w(900); s.ok('récit gardé en tournant','caisse' in (await s.tx('.recit h2') or '')); 
+IMG=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'../../public/images/actes/certain-guillaume-1642.jpg')
+if not __import__('os').path.exists(IMG): IMG='public/images/actes/certain-guillaume-1642.jpg'
 async def simuler(ctx):
     async def r(route):
         q=route.request; u=q.url
+        if '/apercus/' in u: return await route.fulfill(path=IMG,content_type='image/jpeg')
         if q.method in('GET','HEAD','OPTIONS') and 'rpc' not in u: return await route.continue_()
         POSTS.append(q.method+' '+u.split('?')[0][-60:]); c={'access-control-allow-origin':'*','access-control-allow-headers':'*'}
         if 'photos_en_attente' in u:
@@ -295,6 +298,35 @@ async def simuler(ctx):
         return await route.fulfill(status=201,headers=c,json={'Key':'x','Id':'1'})
     await ctx.route('**/*supabase.co/**',r); await ctx.route('**/api/souvenirs',r); await ctx.route('**/api/photo-url',r)
     await ctx.route('**/api/souvenirs?**',lambda q:q.fulfill(json={'souvenirs':[]}))
+@parcours(False)
+async def liens_mac(s):
+    # un aperçu par lien, et la fiche que l'on élargit vers la gauche
+
+    await s.go('/#p=dodet_a'); await s.t('#f-archives > summary',500); await s.t('#f-archives .perso-toutes',700)
+    n=await s.n('.fil-temps > li'); s.ok('chaque lien a son aperçu',await s.n('.lien-vue')==await s.n('.lien-ouvrir')>20,(n,await s.n('.lien-vue'),await s.n('.lien-ouvrir')))
+    s.ok('chaque lien dit où il mène',all(len(x.strip())>12 for x in await s.pg.locator('.lien-ouvrir').all_inner_texts()))
+    l=lambda: s.pg.evaluate("document.querySelector('.fiche').offsetWidth")
+    async def tirer(dx):
+        b=await s.pg.locator('.fiche-bord').bounding_box(); x,y=b['x']+8,b['y']+b['height']/2
+        await s.pg.mouse.move(x,y); await s.pg.mouse.down(); await s.pg.mouse.move(x+dx/2,y,steps=4); await s.pg.mouse.move(x+dx,y,steps=4); await s.pg.mouse.up(); await s.w(600)
+    s.ok('largeur de départ',await l()==410,await l()); await tirer(-300); s.ok('tirer vers la gauche agrandit',abs(await l()-710)<4,await l())
+    await s.pg.reload(); await s.pg.wait_for_selector('.fiche'); await s.w(1500); s.ok('la largeur est retenue',abs(await l()-710)<4,await l())
+    z=await s.pg.evaluate("(()=>{const a=document.querySelector('.zoom').getBoundingClientRect(),f=document.querySelector('.fiche').getBoundingClientRect();return a.left>=0&&a.right<=f.left})()"); s.ok('les boutons de la roue restent visibles',z)
+    await tirer(-900); m=await l(); s.ok('il reste un bout de roue',m<=1280-330,m); await tirer(1200); s.ok('pas plus étroite que la normale',await l()==410,await l())
+    await s.t('.fiche-bord',600); s.ok('un clic sur la poignée : grande',await l()>700,await l()); await s.t('.fiche-bord',600); s.ok('un autre clic : normale',await l()==410)
+    await s.pg.locator('.fiche-bord').focus(); await s.pg.keyboard.press('ArrowLeft'); await s.w(400); s.ok('au clavier',await l()==470,await l())
+    for v in ('carte','recits','portraits','questions','personnalites','lignees','metiers','ciel'):
+        await s.go(f'/#v={v}&p=dodet_a',1500); 
+        if await s.vis('.fiche'): 
+            await tirer(-200); d=await s.pg.evaluate("document.documentElement.scrollWidth-innerWidth"); s.ok(f'{v} : rien ne déborde',d<=0,d); await tirer(200)
+@parcours(True)
+async def liens_tel(s):
+
+    await s.go('/#p=pf1735'); await s.t('.carte-fiche',900) if await s.n('.carte-fiche') else None
+    if not await s.vis('.fiche'): await s.t('.carte button:has-text("fiche")',900)
+    s.ok('pas de poignée sur téléphone',await s.n('.fiche-bord')==0); await s.t('#f-archives > summary',600); s.ok('des aperçus',await s.n('.lien-vue')>3,await s.n('.lien-vue'))
+    g=await s.pg.evaluate("Math.max(...[...document.querySelectorAll('.lien')].map(e=>e.getBoundingClientRect().right))"); s.ok('rien ne dépasse de l\'écran',g<=390,g)
+    await s.go('/#p=dodet_a'); await s.t('.carte button:has-text("fiche")',900); await s.t('#f-archives > summary',600); await s.t('button.lien-vue',900); s.ok('toucher l\'image l\'agrandit',await s.vis('.visionneuse')); await s.back(); s.ok('retour : la fiche',await s.vis('.fiche') and not await s.vis('.visionneuse'))
 async def main():
     async with async_playwright() as p:
         b=await (p.webkit.launch() if ENG=='webkit' else p.chromium.launch(args=['--use-gl=swiftshader']))

@@ -23,7 +23,7 @@ export async function GET() {
   if (!url || !key) return Response.json({ error: 'Supabase non configuré' }, { status: 503 });
   const sb = createClient(url, key, { auth: { persistSession: false } });
   try {
-    const [persons, places, events, moves, notices, assets, images] = await Promise.all([
+    const [persons, places, events, moves, notices, assets, images, apercus] = await Promise.all([
       all(sb, 'persons', '*', 'id'),
       all(sb, 'places', '*', 'name'),
       all(sb, 'events', '*', 'id'),
@@ -31,6 +31,7 @@ export async function GET() {
       all(sb, 'notices', 'ord,data', 'ord'),
       all(sb, 'site_assets', 'key,value', 'key'),
       all(sb, 'images', 'id,person_id,path,kind,legende,source,licence,url,conf,visage:details->visage', 'id').catch(() => []),
+      all(sb, 'apercus', 'cle,etat', 'cle').catch(() => []), // aperçus des liens d'« Archives et faits » (fonction « apercus »)
     ]);
     // galerie d'images par personne (table « images », remplie par la moissonneuse)
     const imgs = {};
@@ -53,7 +54,7 @@ export async function GET() {
       moves: moves.map((m) => ({ f: m.from_place, to: m.to_place, y0: m.year0, y: m.year, id: m.person_id, par: m.parent_id, line: m.line, k: m.kind })),
       regions: A.regions || [],
     };
-    return Response.json({ ...alleger(people), geo, notices: notices.map((n) => n.data), source: 'supabase' });
+    return Response.json({ ...alleger(people), geo, notices: notices.map((n) => n.data), apercus: apercus.filter((x) => x.etat === 'ok').map((x) => x.cle), source: 'supabase' });
   } catch (e) {
     return Response.json({ error: String(e.message || e) }, { status: 502 });
   }

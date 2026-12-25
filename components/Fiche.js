@@ -15,6 +15,8 @@ import { useGlisser } from '@/lib/glisser';
 import { docUrl, cadrage, galerie, labelOf, textOf, KIND_LABEL, portraitDe } from '@/lib/photos';
 import Rond from './Rond';
 import Croix from './Croix';
+import ApercuLien from './ApercuLien';
+import { lienDe } from '@/lib/liens';
 import Silhouette from './Silhouette';
 import { shortName, metierEcrit } from '@/lib/names';
 import { cleDe, deQui } from '@/lib/roue';
@@ -76,37 +78,33 @@ function useApercus(id) {
   };
 }
 
-// Un élément d'« Archives et faits » : l'histoire d'abord, sa preuve dessous, en petit. Un texte long est coupé à quatre lignes.
+// Un élément d'« Archives et faits » : l'histoire d'abord, puis sa preuve : l'aperçu du lien, à toucher (Roman, 25 décembre 2026).
+// Un texte long est coupé à quatre lignes. L'image vient, dans l'ordre, de l'acte découpé par nous, de la galerie, ou de la page du registre.
 const LONG = 260, DEBUT = 8;
-function Fait({ a, pos, an, montre, apercu, image, onApercu, children }) {
-  const [casse, setCasse] = useState(false); // image introuvable : l'élément reste comme sans aperçu
-  const long = a.t.length > LONG, img = docUrl(a.img);
+function Fait({ a, pos, an, montre, apercu, image, lien, l, onApercu, children }) {
+  const long = a.t.length > LONG, img = docUrl(a.img), sur = a.k === 'verifier' ? 0 : a.conf;
   const [tout, setTout] = useState(!!montre);
   useEffect(() => { if (montre) setTout(true); }, [montre]);
+  const acte = apercu && !apercu.page; // l'acte seul se montre en grand ; une page entière, en petit, comme les autres liens
+  const entiere = img || (acte ? apercu(640) : image ? image.src : null);
+  const vue = lien && !lien.grande && apercu && apercu.page ? { ...lien, petite: apercu(480), grande: apercu(1400) } : lien; // page montrée depuis le site des archives (Nils)
+  const voir = () => onApercu(img || !image || acte
+    ? { key: 'ap' + pos, k: 'document', src: img || (acte ? apercu(1600) : vue.grande), t: a.t, s: a.s, u: a.u, l: img ? '' : (apercu && apercu.licence) || lien.licence || '', acte: true, page: !img && !acte, conf: sur }
+    : image);
   return (
     <li data-pos={pos} className={a.k === 'verifier' ? 'arc-verifier' : undefined}>
       <time dateTime={a.d || undefined}>{an}</time>
-      <div>
-        {img && <a className="arc-img" href={img} target="_blank" rel="noreferrer"><img src={img} alt={a.t} loading="lazy" /></a>}
-        <p className={long && !tout ? 'arc-court' : undefined}>{a.t}</p>
-        {apercu && !casse && (
-          <button className="arc-apercu entiere" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, l: apercu.licence, acte: true, page: apercu.page, conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
-            <img src={apercu(640)} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setCasse(true)} />
-          </button>
+      <div className="arc-fait">
+        <div className="arc-texte">
+          <p className={long && !tout ? 'arc-court' : undefined}>{a.t}</p>
+          {long && <button className="linkbtn arc-suite" aria-expanded={tout} onClick={() => setTout(!tout)}>{tout ? 'Réduire' : 'Lire la suite'}</button>}
+          {children}
+        </div>
+        {(a.s || a.u || sur != null || entiere) && (
+          <ApercuLien u={a.u} lien={vue} entiere={entiere} l={l} legende={a.t} onGrand={voir}>
+            <p className={'arc-source' + (tout ? '' : ' arc-ligne')}>{sur != null && <Confiance conf={sur} />}{a.s}</p>
+          </ApercuLien>
         )}
-        {image && !casse && (
-          <button className="arc-apercu entiere" onClick={() => onApercu(image)} aria-label={`Agrandir : ${image.t}`}>
-            <img src={image.src} alt="" loading="lazy" onError={() => setCasse(true)} />
-          </button>
-        )}
-        {long && <button className="linkbtn arc-suite" aria-expanded={tout} onClick={() => setTout(!tout)}>{tout ? 'Réduire' : 'Lire la suite'}</button>}
-        {(a.s || a.conf != null || a.k === 'verifier') && (
-          <p className={'arc-source' + (tout ? '' : ' arc-ligne')}>
-            {(a.conf != null || a.k === 'verifier') && <Confiance conf={a.k === 'verifier' ? 0 : a.conf} />}
-            {a.u ? <a href={a.u} target="_blank" rel="noreferrer">{a.s || 'Voir le document'}</a> : a.s}
-          </p>
-        )}
-        {children}
       </div>
     </li>
   );
@@ -115,7 +113,7 @@ function Fait({ a, pos, an, montre, apercu, image, onApercu, children }) {
 // Grande image avec sa légende, sa source, sa licence et son badge. Se ferme avec ×, un clic à côté ou la touche Échap.
 function Visionneuse({ im, id, onClose, onRemoved }) {
   return (
-    <Modale titre="Image" className="visionneuse" dehors onClose={onClose}>
+    <Modale titre="Image" className={'visionneuse' + (im.k === 'document' ? ' grande' : '')} dehors onClose={onClose}>
       <figure className="modal-card">
         <Croix onClick={onClose} quoi="l'image" />
         {/* un acte reste lisible sur téléphone : plus large que l'écran, on le fait glisser */}
@@ -226,7 +224,7 @@ function Row({ label, children }) {
   );
 }
 
-export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null, raconte = null, tel = false, onBas }) {
+export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inWheel, others = 0, onOther, onWheel, onPrint, avecFil = true, cible = null, raconte = null, tel = false, largeur = 410, onBas }) {
   const P = model.P;
   const p = P[id];
   const rel = useMemo(() => (p ? relation(model, id) : null), [model, id, p]);
@@ -248,6 +246,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const [vieOuverte, setVieOuverte] = useState(false);
   const synthese = useSynthese(id);
   const apercuDe = useApercus(id);
+  const images = useMemo(() => new Set(model.raw.apercus || []), [model]); // les liens dont la page est rangée chez nous
+  const lVue = tel || largeur < 620 ? 104 : largeur < 780 ? 220 : Math.round((largeur - 100) * 0.46); // largeur d'un aperçu à l'écran (globals.css, « lien »)
   useEffect(() => {
     setOuverts({});
     setVieOuverte(false);
@@ -331,7 +331,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const volet = (k) => ({ id: k, ouvert: ouverts[k], onBascule: (v) => setOuverts((o) => (!!o[k] === v ? o : { ...o, [k]: v })) });
   const combien = (n, un, des) => (n ? `${n} ${n > 1 ? des : un}` : '');
   const annees = archives.map((x) => +x.d.slice(0, 4)).filter(Boolean);
-  const actesVus = archives.filter(({ a, pos }) => a.img || imageDe[pos] || apercuDe(a)).length; // annoncé même quand la partie est repliée
+  const actesVus = archives.filter(({ a, pos }) => a.img || imageDe[pos] || (apercuDe(a) && !apercuDe(a).page) || (a.u && (lienDe(a.u, images) || {}).petite)).length; // annoncé même quand la partie est repliée
   const resumeArchives = combien(archives.length + documents.length, 'élément', 'éléments') + (actesVus ? ` dont ${actesVus} en image` : '') + (annees.length > 1 && annees[0] !== annees[annees.length - 1] ? `, de ${annees[0]} à ${annees[annees.length - 1]}` : annees.length ? `, ${annees[0]}` : '');
   const resumeFamille = [combien(p.par.length, 'parent', 'parents'), combien(p.ch.length, 'enfant', 'enfants'), combien(p.sib.length, 'frère ou sœur', 'frères et sœurs')].filter(Boolean).join(', ') || (p.spl.length ? shortName(P, p.spl[0].id) : 'Aucun proche connu');
 
@@ -393,7 +393,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
               {(plie ? archives.slice(0, DEBUT) : archives).map(({ a, pos, d }, i, l) => {
                 const an = d.slice(0, 4), avant = i ? l[i - 1].d.slice(0, 4) : null;
                 return (
-                  <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} image={imageDe[pos]} onApercu={setVue}>
+                  <Fait key={id + pos} a={a} pos={pos} an={an === avant ? '' : an ? +an : 'Sans date'} montre={cible && cible.pos === pos ? cible.t : 0} apercu={apercuDe(a)} image={imageDe[pos]} lien={a.u ? lienDe(a.u, images) : null} l={lVue} onApercu={setVue}>
                     {admin && (a.img || a.conf != null) && <Retirer id={id} pos={rang(pos)} texte={a.t} onDone={() => setGone((g) => [...g, pos])} />}
                   </Fait>
                 );

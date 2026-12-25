@@ -1162,5 +1162,5 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - **À trouver avec un navigateur** : mariage de Joseph Henri Certain, Paris 1er, 15 juin 1895 (V4E 8036, acte 278, image 3 sur 26) ; mariage de Jean Certain, Bléville, 25 novembre 1818 (4 E 8007 : le lien ouvre la vue 1, vue de l'acte à trouver) ; Jules van Hille, Het Advertentieblad du 1er mai 1909 (historischekranten.be) ; décès de Gérard van Hille (fiche matchID, lien avec identifiant).
 - **Extraits de journaux lus sur Geneanet** (15 liens de recherche) : chercher la page du journal sur Gallica ou Retronews ; Journal de Roubaix du 12 avril 1882 sur la Bn-R.
 - **Restent des listes, faute d'acte unique** : 8 listes d'enfants ou de recherches sur Filae, base des morts pour la France (« il n'y est pas »).
-- **Images à capturer** : Seine-Maritime (142 vues), Nord (102), puis Finistère, Bordeaux, Côtes-d'Armor.
+- **Images à capturer** : Nord (environ 70 vues, une à la fois, quand on lit l'acte). Seine-Maritime, Finistère et Bordeaux : faits le 25 décembre 2026 (Roman, tâche automatique) ; Côtes-d'Armor : réessayé chaque nuit.
 

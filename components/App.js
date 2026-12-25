@@ -27,6 +27,7 @@ import PetiteFiche from './PetiteFiche';
 import Tirable from './Tirable';
 import PagePersonnalites from './PagePersonnalites';
 import Astuce from './Astuce';
+import BordFiche from './BordFiche';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="loading">Chargement de la carte…</div> });
 
@@ -47,6 +48,7 @@ const SOUS = [
 // téléphone : la façon choisie reste visible au milieu de la ligne, même ouverte par un lien
 const voirChoisi = (n) => { const b = n && n.querySelector('.on'); if (b) n.scrollLeft = b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2; };
 const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
+const FICHE = 410; // largeur de la fiche au départ, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
 const DANS_ARBRE = ['roue', 'portraits', 'metiers', 'lignees', 'ciel'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions', 'personnalites']; // vues possibles dans un lien (#v=…)
@@ -69,7 +71,8 @@ async function loadData() {
   } catch (e) {
     const [people, geo, notices] = await Promise.all(
       ['people', 'geo', 'notices'].map((n) => j(`/data/${n}.json`)));
-    base = { people, geo, notices, source: 'fichiers' };
+    const apercus = await j('/data/apercus-liens.json').catch(() => []);
+    base = { people, geo, notices, apercus, source: 'fichiers' };
   }
   return { ...base, geo: completerEvenements(base.geo, base.people), wheels, voyages, frise, ciel, allies };
 }
@@ -122,6 +125,7 @@ export default function App() {
   const la = useRef(null); // ce que montrait l'adresse la dernière fois qu'elle a été écrite
   const depuisFiche = useRef(false); // un nom touché dans une fiche : « retour » ramène à cette fiche
   const enRetour = useRef(false); // on vient de revenir en arrière : pas de nouvelle étape
+  const [largeurF, setLargeurF] = useState(FICHE); // ordinateur : la largeur choisie pour la fiche
   const [tour, setTour] = useState(0); // demande d'écrire l'adresse encore une fois
   const recitVoulu = useRef(null); // récit demandé par l'adresse
   const [listeRecits, setListeRecits] = useState(0); // demande de montrer la liste des récits
@@ -138,6 +142,7 @@ export default function App() {
       setDirect(localStorage.getItem('roue-fratries') !== 'oui');
       setPhotos(localStorage.getItem('roue-photos') !== 'non');
       setContinu(localStorage.getItem('roue-zoom-continu') === 'oui');
+      setLargeurF(+localStorage.getItem('fiche-largeur') || FICHE);
       if (localStorage.getItem('roue-couleurs') === 'lignees') setColorMode('lignees');
     } catch (e) { /* stockage refusé : réglages de départ */ }
     const h = readHash();
@@ -236,8 +241,15 @@ export default function App() {
   const couche = !!stage && !phone && stage.h < 420; // téléphone couché
   // ordinateur : une barre au-dessus de la roue (façons de regarder à gauche, réglages à droite), sur deux lignes si elle est étroite
   // place de la roue ou des branches, à gauche de la fiche ouverte ; étroit : une tablette tenue droite, avec une fiche
-  const large = stage ? stage.w - (selected && !phone ? 410 : 0) : 0, etroit = !!stage && !phone && large < 560;
-  const barre = phone || !stage ? 0 : couche || view !== 'roue' ? 60 : large < (shape === 'cercle' ? 1000 : 720) ? 100 : 60;
+  // largeur de la fiche sur ordinateur : on la tire vers la gauche (BordFiche.js) ; il reste toujours un bout de la roue
+  const maxF = stage && !phone ? Math.max(FICHE, Math.min(1240, stage.w - 340)) : FICHE;
+  const lF = Math.max(FICHE, Math.min(maxF, largeurF));
+  const choisirLargeur = (l) => {
+    setLargeurF(l);
+    setTimeout(() => { if (selected && wheelRef.current && wheelRef.current.garder) wheelRef.current.garder(selected, selCle || undefined); }, 80);
+    try { localStorage.setItem('fiche-largeur', String(l)); } catch (e) { /* stockage refusé */ } };
+  const large = stage ? stage.w - (selected && !phone ? lF : 0) : 0, etroit = !!stage && !phone && large < 560;
+  const barre = phone || !stage ? 0 : couche || view !== 'roue' ? 60 : large < (shape === 'cercle' ? 1180 : 720) ? 100 : 60;
   const bars = phone ? { top: 58, bottom: 62 } : { top: barre + (strip && !couche ? 48 : 0), bottom: 0 };
   // rayon libre pour la roue, en pixels (arrondi : une petite variation ne recalcule pas tout)
   // le dessin ne remplit pas tout son cercle : la roue entière peut être un peu plus grande que la place libre (Roue.js la centre sur ce qui est dessiné)
@@ -372,9 +384,9 @@ export default function App() {
   const fiche = selected && P[selected] && !carte && !(phone && roue && mini === 'rien');
   const peutOuvrir = selected && P[selected] && !(cartesBr && center === selected) && (P[selected].par || []).some((x) => P[x.id]);
   // fiche ouverte sur un écran étroit : elle montre le fil elle-même, le panneau de gauche lui laisse la place
-  const serre = !!fiche && !!stage && !phone && !strip && stage.w - 410 - COLONNE < 1.8 * avail;
+  const serre = !!fiche && !!stage && !phone && !strip && stage.w - lF - COLONNE < 1.8 * avail;
   const colonne = roue && !phone && !strip && !serre && !couche;
-  const inset = { ...bars, left: colonne ? COLONNE : 0, right: fiche && !phone ? 410 : 0, ...(carte ? { bottom: hCarte } : {}) };
+  const inset = { ...bars, left: colonne ? COLONNE : 0, right: fiche && !phone ? lF : 0, ...(carte ? { bottom: hCarte } : {}) };
   // chemin complet de la personne choisie (sa case exacte si on la connaît), ou de celle d'où partent les branches
   const filCle = selected ? (selCle && suivre(P, selCle).pop() === selected ? selCle : cleDe(P, selected)) : cartesBr ? cle || null : null;
   // toucher un nom du fil : le montrer sur la roue, ou partir de lui dans les branches (le chemin suivi est gardé)
@@ -504,7 +516,7 @@ export default function App() {
   const versProche = (id, c) => { depuisFiche.current = true; openPerson(id); if (c) setSelCle(c); };
 
   return (
-    <div className={'app view-' + view + (fiche ? ' has-fiche' : '') + (carte ? ' has-carte' : '')}>
+    <div className={'app view-' + view + (fiche ? ' has-fiche' : '') + (carte ? ' has-carte' : '')} style={{ '--fiche': lF + 'px' }}>
       <header className="top">
         <div className="brand">
           <img src="/roue-120.png" alt="" width="34" height="34" />
@@ -543,7 +555,7 @@ export default function App() {
         {view === 'roue' && (
           <>
             {cartesBr && stage && cle !== undefined && (
-              <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? 410 : 0}
+              <Branches model={model} root={center} cle={cle} stage={stage} phone={phone} dessous={dessous} onRetour={retour} fiche={fiche && !phone ? lF : 0}
                 place={{ top: phone ? 88 : couche ? barre + 6 : barre + 76, bottom: phone ? 72 : couche ? 10 : 24, left: phone ? 6 : 20, right: phone ? 6 : 20 }}
                 selected={selected} onSelect={(id) => { setMini(true); setSelected(id); }} onRoot={(id, c) => allerChez(id, c)} onRecit={lireRecit} />
             )}
@@ -637,8 +649,9 @@ export default function App() {
         <PetiteFiche model={model} id={selected} cle={filCle} surRoue={surRoue} onHauteur={setHCarte} onFermer={fermerFiche} onFiche={() => setMini(false)}
           onAncetres={peutOuvrir ? () => openWheel(selected, filCle || undefined) : null} onRecit={(i, id) => lireRecit(i, id, filCle)} onPersonne={versProche} />
       )}
+      {fiche && !phone && maxF > FICHE + 60 && <BordFiche largeur={lF} min={FICHE} max={maxF} onLargeur={choisirLargeur} />}
       {fiche && (
-        <Fiche tel={phone} onBas={() => { if (((window.history.state || {}).prof || 0) > 0) window.history.back(); else if (roue) setMini(true); else fermerFiche(); }} avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} raconte={view === 'questions' && raconte && raconte.id === selected ? raconte : null} inWheel={inWheel(selected)}
+        <Fiche tel={phone} largeur={lF} onBas={() => { if (((window.history.state || {}).prof || 0) > 0) window.history.back(); else if (roue) setMini(true); else fermerFiche(); }} avecFil={!roue || strip || serre} model={model} id={selected} cible={cible && cible.id === selected ? cible : null} raconte={view === 'questions' && raconte && raconte.id === selected ? raconte : null} inWheel={inWheel(selected)}
           others={places.length}
           onOther={() => { const i = places.indexOf(filCle), k = places[(i + 1) % places.length]; setSelCle(k); pendingFocus.current = selected; }}
           onOpen={(id) => { depuisFiche.current = true; openPerson(id); }}

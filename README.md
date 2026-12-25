@@ -91,6 +91,9 @@ Tout est dans une seule liste, du plus ancien au plus récent (champ `d`, date d
 En haut de la fiche, une ligne courte entre parenthèses donne le métier et les mandats (champ `job`).
 Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).
 
+Chaque lien a son aperçu : la page du registre quand le site le permet, sinon un dessin qui dit ce qu'on va trouver, avec le nom du site et ce qu'il faut pour l'ouvrir. Toucher l'image l'agrandit.
+Sur ordinateur, le bord gauche de la fiche se tire vers la gauche pour l'agrandir. Les images sont préparées chaque nuit (fonction Supabase `apercus`).
+
 Chaque fiche a un indice de fiabilité (« bien prouvée », « en partie prouvée », « à confirmer », « douteuse »), calculé d'après ses sources ; le toucher montre d'où viennent
 la naissance, les parents, le mariage et le décès (`lib/fiabilite.js`).
 

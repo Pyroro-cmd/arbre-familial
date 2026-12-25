@@ -869,6 +869,8 @@ const Roue = forwardRef(function Roue({ model, geo, cle = '', colorMode, photos 
       st.current.pulse = { id, t: performance.now() + 700 };
       return true;
     },
+    // la place libre a changé (fiche élargie) : garder la personne choisie à l'écran, sauf si l'on voit toute la roue
+    garder: (id, key) => { if (st.current.chezSoi) return; const it = (key != null && H.parCle.get(key)) || H.items.find((x) => x.id === id && x.kind !== 2); if (it) quandPret(() => fn.current.montrer(it, { pres: 1.12 })); },
     cadrer: (id, key) => { const it = (key != null && H.parCle.get(key)) || H.items.find((x) => x.id === id && !x.kind) || H.items.find((x) => x.id === id); if (it) quandPret(() => fn.current.cadrer(it)); return !!it; },
     // aller à un endroit de la petite carte : u, v = place en rayons de la roue
     aLEndroit: (u, v) => { const S = st.current, I = libre(), s = Math.max(S.s, 3); aller({ s, x: (I.left - I.right) / 2 - u * geo.R * s, y: (I.top - I.bottom) / 2 - v * geo.R * s }, 450); },
