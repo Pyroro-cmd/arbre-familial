@@ -1,17 +1,260 @@
 {
  "date": "2026-12-25",
  "auteur": "Nils",
- "etat": "en attente de l'accord de Nils, pas confirmé dans la base",
- "fiches": [
-  "wibaux_b",
-  "parent_jp",
-  "fv_marhem1805",
-  "fv_trentesaux1805",
-  "lecomte_me",
-  "roussel_c"
- ],
- "histoires": {
-  "wibaux_b": "Remplacer la dernière phrase : « Il meurt dans la nuit du 6 au 7 décembre 1898, à 74 ans, rue de la Fosse-aux-Chênes. Son gendre négociant et son neveu industriel déclarent sa mort. »",
-  "lecomte_me": "Remplacer le dernier paragraphe : « Elle meurt à Tourcoing le 5 juin 1927, au lendemain de ses 83 ans. Dans sa vieillesse, elle a connu quatre années d'occupation allemande, de 1914 à 1918. » (sa présence à Tourcoing pendant l'occupation n'est pas prouvée)"
+ "tache": "Sept actes lus à Roubaix et à Tourcoing, avec l'accord de Nils",
+ "fiches_creees": {},
+ "avant": {
+  "fv_marhem1805": {
+   "b": "juin 1805, Tourcoing",
+   "unc": "Née le 19 juin 1805 selon un arbre en ligne, le 29 selon un autre qui recopie son acte de mariage : acte à lire.",
+   "job": "Tricoteuse",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a"
+    ],
+    [
+     "Geneanet, plusieurs arbres d'accord sur la date de décès",
+     "https://en.geneanet.org/fonds/individus/?go=1&nom=MARHEM&place__0__=Tourcoing&size=50"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1862-04-29",
+     "k": "document",
+     "s": "Archives départementales du Nord, 5 Mi 049 R 110, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Trentesaux, marchand de laines, 23 ans, né à Tourcoing le 25 juin 1838, et de Marie Louise Joseph Destombes, 21 ans, née à Tourcoing le 10 février 1841, le 29 avril 1862 à 11 h 30 à Tourcoing ; contrat devant Me Delepoulle. Lui : fils de Ferdinand Joseph, mort à Tourcoing le 18 octobre 1849, et de Marie Sophie Victoire Joseph Marhem, marchande. Elle : fille d'Auguste Joseph Destombes, marchand épicier, et de Marie Angélique Joseph Delreux, morte à Tourcoing le 16 octobre 1848. Témoins : Louis Trentesaux, 28 ans, marchand de beurre, et Henri Trentesaux, négociant, frères du marié ; François Delreux, 45 ans, et Louis Destombes, 41 ans, négociant, oncles de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_trentesaux1805": {
+   "job": "Tisserand",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a"
+    ],
+    [
+     "Geneanet, J.-H. Favre, Ferdinand Joseph Trentesaux",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=trentesaux&p=ferdinand+joseph"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1862-04-29",
+     "k": "document",
+     "s": "Archives départementales du Nord, 5 Mi 049 R 110, Tourcoing, mariages 1859-1869, acte n° 59 de 1862 (vue 416) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Trentesaux, marchand de laines, 23 ans, né à Tourcoing le 25 juin 1838, et de Marie Louise Joseph Destombes, 21 ans, née à Tourcoing le 10 février 1841, le 29 avril 1862 à 11 h 30 à Tourcoing ; contrat devant Me Delepoulle. Lui : fils de Ferdinand Joseph, mort à Tourcoing le 18 octobre 1849, et de Marie Sophie Victoire Joseph Marhem, marchande. Elle : fille d'Auguste Joseph Destombes, marchand épicier, et de Marie Angélique Joseph Delreux, morte à Tourcoing le 16 octobre 1848. Témoins : Louis Trentesaux, 28 ans, marchand de beurre, et Henri Trentesaux, négociant, frères du marié ; François Delreux, 45 ans, et Louis Destombes, 41 ans, négociant, oncles de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/hx57zq2kb1p9/3889ce3b-189a-409b-b3df-c403fbf2aa2a",
+     "conf": 95
+    }
+   ]
+  },
+  "lecomte_me": {
+   "unc": "Un arbre la dit morte en 1885 : c'est faux, elle est présente au mariage de son fils Émile en 1894. Le 5 juin 1927 vient d'un autre arbre en ligne : acte à lire.",
+   "src": [
+    [
+     "Wikipédia, Pierre-François Lepoutre (descendance Lecomte-Leman)",
+     "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Lepoutre"
+    ],
+    [
+     "Geneanet, patber33, branches Leman",
+     "https://gw.geneanet.org/patber33?lang=en&m=N&v=leman"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6"
+    ],
+    [
+     "Archives du Nord, Tourcoing, naissances 1869-1870, acte n° 1454 de 1869 (vue 403)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/dx1kj0bqpv58/1f8f8229-90da-46e9-880d-df2df4555b17"
+    ],
+    [
+     "Archives du Nord, Tourcoing, mariages 1893-1894, 1 Mi EC 599 R 043, acte n° 458 (vue 514)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rnhpkm19g3wc/6f4404e7-1361-4b32-8309-2c89399390ce"
+    ],
+    [
+     "Arbre en ligne de Lewage (Belgique)",
+     "http://www.lewage.be/d0054/g0000093.html"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1868-10-19",
+     "k": "document",
+     "s": "Archives départementales du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 48 ans, né à Tourcoing le 24 juin 1820, et de Marie Élise Charlotte Joseph Lecomte, 24 ans, née à Bousbecque le 4 juin 1844, le 19 octobre 1868 à midi à Bousbecque. Les parents du marié sont morts à Tourcoing : Louis Joseph Leman le 16 février 1861, Angélique Joseph Fouant le 6 mars 1853. Ses grands-parents aussi : Pierre Antoine Ferdinand Joseph Leman le 7 avril 1800, Marie Bonne Destombes le 26 juin 1839, Jean-Baptiste Joseph Fouant le 18 janvier 1831, Rosalie Joseph Voreux le 30 mars 1844. Le père de la mariée, Charles Adolphe Auguste Lecomte, est mort à Bousbecque le 12 octobre 1848 ; sa mère, Sophie Joseph Catry, 63 ans, rentière, est présente. Témoins : Louis Leman, 44 ans, et Henri Leman, 42 ans, frères du marié ; Charles Lecomte, 35 ans, cultivateur à Comines, et Adolphe Lecomte, 33 ans, marchand brasseur, frères de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6",
+     "conf": 95
+    },
+    {
+     "d": "1869-12-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, 5 Mi 049 R 102, Tourcoing, naissances 1869-1870, acte n° 1454 de 1869 (vue 403) ; lu le 23 décembre 2026",
+     "t": "Naissance d'Émile Louis Auguste Joseph Leman à Tourcoing, rue de Gand, le 11 décembre 1869 à 2 h du matin ; fils d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 49 ans, et de Marie Élise Charlotte Joseph Lecomte, 25 ans. En marge : mort à Steenwerck le 1er novembre 1957.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dx1kj0bqpv58/1f8f8229-90da-46e9-880d-df2df4555b17",
+     "conf": 95
+    },
+    {
+     "d": "1894-10-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1893-1894, 1 Mi EC 599 R 043, acte n° 458 (vue 514) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Émile Louis Auguste Joseph Leman, clerc de notaire, 24 ans, et de Marguerite Sophie Henriette Joseph Trentesaux, 23 ans, le 11 octobre 1894 à 11 h à Tourcoing ; contrat signé le 8 octobre. Le père du marié est mort à Tourcoing le 31 mai 1888 ; sa mère, Marie Élise Charlotte Joseph Lecomte, rentière, est présente. Les parents de la mariée, Jean Trentesaux, négociant, et Marie Louise Joseph Destombes, sont présents. Témoins : Henri Leman, 69 ans, rentier, oncle du marié ; Auguste Bigo, 51 ans, ancien notaire, cousin ; Albert Trentesaux, 25 ans, négociant, frère de la mariée ; Louis Destombes, 47 ans, négociant, son oncle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rnhpkm19g3wc/6f4404e7-1361-4b32-8309-2c89399390ce",
+     "conf": 95
+    }
+   ]
+  },
+  "parent_jp": {
+   "b": "12 septembre 1814, Roubaix",
+   "src": [
+    [
+     "man8rove, François Benjamin Lepoutre",
+     "https://man8rove.com/fr/profile/meztf7p9o-francois-benjamin-lepoutre"
+    ],
+    [
+     "Geneanet, arbre de J.-H. Favre",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=joseph+bonami"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "État civil de Roubaix (Nord), relevé de Généalogie en Corrèze, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=00FF9A45-BE0B-49D0-93A7-107FCB218877&idActe=6716C7D4-7284-4777-A85B-886C080EA0E2&baseType=2&withImage=false"
+    ],
+    [
+     "Geneanet, arbre de P. Genelle",
+     "https://gw.geneanet.org/genellepat?lang=en&n=parent&oc=0&p=justine"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1836-09-05",
+     "k": "document",
+     "s": "État civil de Roubaix (Nord), relevé de Généalogie en Corrèze, sur Filae ; index consulté le 23 décembre 2026",
+     "t": "Mariage de François Benjamin Lepoutre et de Justine Pauline Parent à Roubaix, le 5 septembre 1836.",
+     "u": "https://www.filae.com/viewer?filaeDocId=00FF9A45-BE0B-49D0-93A7-107FCB218877&idActe=6716C7D4-7284-4777-A85B-886C080EA0E2&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1882-04-10",
+     "k": "fait",
+     "s": "Journal de Roubaix, 12 avril 1882, extrait lu dans la bibliothèque de Geneanet le 25 décembre 2026",
+     "t": "Elle meurt à Roubaix le 10 avril 1882, à 67 ans, veuve depuis près de neuf ans. Le Journal de Roubaix du 12 avril publie le faire-part de « Dame Justine Parent, veuve de Monsieur François Lepoutre ».",
+     "u": "https://en.geneanet.org/fonds/bibliotheque/?go=1&nom=parent&page=4&prenom=&prenom_operateur=&size=50&with_variantes_nom=&with_variantes_prenom=",
+     "conf": 85
+    }
+   ]
+  },
+  "roussel_c": {
+   "unc": ""
+  },
+  "wibaux_b": {
+   "d": "7 décembre 1898, Roubaix",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Geneanet, D. Mamet, Bonami Willebaud Wibaux (grands-parents Wibaux, Florin, Bulteau, Caigny)",
+     "https://gw.geneanet.org/bmamet?lang=en&n=wibaux&nz=mamet&ocz=0&p=bonami+willebaud+jean&pz=dominique"
+    ],
+    [
+     "Geni, Bonami Désiré Joseph Wibaux",
+     "https://www.geni.com/people/Bonami-Wibaux/4117270348110058950"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "État civil de Pont-à-Marcq (Nord), mariages 1847, vue 965, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=ED2BD7BB-149C-4984-A247-792098B038DA&idActe=738B58EE-8342-4C74-9783-0CF5AF2D5748&baseType=4&withImage=true"
+    ],
+    [
+     "État civil de Pont-à-Marcq (Nord), décès 1857, acte 32, sur Filae",
+     "https://www.filae.com/viewer?filaeDocId=48EC6214-6965-47D3-88BC-369FF24D35A9&idActe=33AF8901-626B-4F5E-9516-BA253E465AC3&baseType=4&withImage=true"
+    ],
+    [
+     "Geneanet, arbre de P. Dumont (dates de naissance, de mariage et de décès)",
+     "https://en.geneanet.org/fonds/individus/?go=1&nom=WIBAUX&place__0__=Roubaix%2C+59100&size=50"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1824-05-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, naissances 1824, acte n° 255 (5 Mi 047 R 017, vue 87) ; consulté le 24 décembre 2026",
+     "t": "Acte de naissance du 3 mai 1824 à 15 h : né le même jour à 8 h du matin, fils de Hippolyte Désiré Joseph Wibaux, 37 ans, fabricant, né et domicilié à Roubaix, et de « Félicité Joseph Florin », son épouse (la fiche la nomme Félicité Hyacinthe). Témoins : Constant Duvergé, 30 ans, marchand, et Jean-Baptiste Joseph Leconte, 46 ans, agent de police (relu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dzxgkn60pjtm/f4f1784d-e961-4b08-97b5-8e9f10f0cda0",
+     "conf": 95
+    },
+    {
+     "d": "1847-10-24",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), mariages 1847, vue 965, sur Filae ; lu le 23 décembre 2026",
+     "t": "Mariage de Bonami Wibaux, 23 ans, et de Victorine Bulteau, 26 ans, à Pont-à-Marcq, le 24 octobre 1847. Elle est fille de Victor Ernest Joseph Bulteau, propriétaire et brasseur. La mère du marié, Félicité Florin, est morte moins de deux mois plus tôt, le 31 août.",
+     "u": "https://www.filae.com/viewer?filaeDocId=ED2BD7BB-149C-4984-A247-792098B038DA&idActe=738B58EE-8342-4C74-9783-0CF5AF2D5748&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1857-10-22",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), décès 1857, acte 32, sur Filae ; lu le 23 décembre 2026",
+     "t": "Décès de Victorine Bulteau, 36 ans, à Pont-à-Marcq, le 22 octobre 1857 à deux heures du matin, dans la maison de ses parents, Grande Rue. Elle vivait à Roubaix. Son père, brasseur, et son frère Florian, 23 ans, déclarent sa mort. (La Victorine Bulteau morte à Roubaix en 1864 est une autre personne : une ouvrière belge de 25 ans.)",
+     "u": "https://www.filae.com/viewer?filaeDocId=48EC6214-6965-47D3-88BC-369FF24D35A9&idActe=33AF8901-626B-4F5E-9516-BA253E465AC3&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Archives nationales, BB/18, rapport du 2 décembre 1891",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 92
+    },
+    {
+     "d": "1859-07-18",
+     "k": "fait",
+     "s": "Geneanet, arbre de P. Dumont ; acte pas encore lu",
+     "t": "Second mariage de Bonami Wibaux avec Sophie Henriette Eugénie Olivier, le 18 juillet 1859, sans doute à Lille. Il est veuf depuis moins de deux ans, avec cinq enfants.",
+     "u": "https://en.geneanet.org/fonds/individus/?go=1&nom=WIBAUX&place__0__=Roubaix%2C+59100&size=50",
+     "conf": 75
+    },
+    {
+     "d": "1898-12-07",
+     "k": "fait",
+     "s": "Geni, Bonami Désiré Joseph Wibaux, et Geneanet, arbre de P. Dumont ; acte pas encore lu",
+     "t": "Il meurt le 7 décembre 1898 à Roubaix, à 74 ans. Deux arbres en ligne donnent la même date.",
+     "u": "https://www.geni.com/people/Bonami-Wibaux/4117270348110058950",
+     "conf": 75
+    }
+   ]
+  }
  }
 }
