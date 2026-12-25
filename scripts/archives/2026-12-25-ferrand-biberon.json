@@ -1,0 +1,1637 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Nils",
+ "tache": "Lignée Ferrand et Biberon de Bordeaux, familles Baylet, Gueudet et Arboullie, corsaire La Dorade",
+ "fiches_creees": {
+  "fv_malus0": {
+   "n": "Jeanne Malus",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean Mordret",
+     "id": "fv_mordret0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Morderet",
+     "id": "fv_morderet0"
+    }
+   ],
+   "sib": [],
+   "unc": "Nom de famille incertain, d'après la généalogie familiale.",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Arboullie",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971567.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "fv_mordret0": {
+   "n": "Jean Mordret",
+   "b": "",
+   "d": "av. 1751",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Malus",
+     "id": "fv_malus0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Morderet",
+     "id": "fv_morderet0"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Arboullie",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971567.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "bay_marie67": {
+   "n": "Marie Baylet",
+   "b": "10 décembre 1767, Brantôme",
+   "d": "18 juin 1779, Brantôme",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Antoine Baylet",
+     "id": "fv_baylet1740"
+    },
+    {
+     "n": "Marie Mege",
+     "id": "fv_mege1743"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baylet",
+     "id": "bay_jean"
+    },
+    {
+     "n": "Jeanne Baylet",
+     "id": "fv_baylet1765"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Cuginaud",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971506.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "ferr_louis": {
+   "n": "Louis Ferrand",
+   "b": "v. 1777",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean-Baptiste Ferrand",
+     "id": "fv_ferrand1720"
+    },
+    {
+     "n": "Jeanne Moniot",
+     "id": "fv_moniot1733"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baptiste Ferrand",
+     "id": "fv_ferrand0"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Gautier-Dagoty",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971633.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Officier de marine",
+   "anc": "",
+   "arc": []
+  },
+  "cail_charles": {
+   "n": "Charles Cailly",
+   "b": "",
+   "d": "ap. 1695",
+   "note": "",
+   "sp": "Catherine Dubernois (12 novembre 1695, Bordeaux)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Nicolas Cailly",
+     "id": "fv_cailly0"
+    },
+    {
+     "n": "Marguerite Lonel",
+     "id": "fv_lonel0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Maître vigneron",
+   "anc": "",
+   "arc": []
+  },
+  "fv_cailly0": {
+   "n": "Nicolas Cailly",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marguerite Lonel",
+     "id": "fv_lonel0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    },
+    {
+     "n": "Charles Cailly",
+     "id": "cail_charles"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Maître vigneron",
+   "anc": "c",
+   "arc": []
+  },
+  "fv_blanchard0": {
+   "n": "Françoise Blanchard",
+   "b": "",
+   "d": "ap. 1751",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Michel Arbouille",
+     "id": "fv_arbouille0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Arboullie",
+     "id": "fv_arboullie0"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Arboullie",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971567.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "bay_jean": {
+   "n": "Jean Baylet",
+   "b": "21 avril 1764, Brantôme",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Antoine Baylet",
+     "id": "fv_baylet1740"
+    },
+    {
+     "n": "Marie Mege",
+     "id": "fv_mege1743"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jeanne Baylet",
+     "id": "fv_baylet1765"
+    },
+    {
+     "n": "Marie Baylet",
+     "id": "bay_marie67"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Cuginaud",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971506.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "bib_marthe": {
+   "n": "Marthe Biberon",
+   "b": "1692",
+   "d": "1694",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "bib_michel": {
+   "n": "Michel Biberon",
+   "b": "1696",
+   "d": "1698",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "bib_antoine": {
+   "n": "Antoine Biberon",
+   "b": "1689",
+   "d": "1694",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "bay_marie39": {
+   "n": "Marie Baylet",
+   "b": "5 avril 1739, Brantôme",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baylet",
+     "id": "fv_baylet1686"
+    },
+    {
+     "n": "Catherine Dupeyson",
+     "id": "fv_dupeyson0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Antoine Baylet",
+     "id": "fv_baylet1740"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Cuginaud",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971506.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "fv_moniot0": {
+   "n": "Jean-Baptiste Moniot",
+   "b": "",
+   "d": "1761",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Faure",
+     "id": "fv_faure1704"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Moniot",
+     "id": "fv_moniot1733"
+    }
+   ],
+   "sib": [],
+   "unc": "Connu par un seul arbre en ligne : acte à lire.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "gue_jean": {
+   "n": "Jean Gueudet",
+   "b": "1er décembre 1790, Bordeaux",
+   "d": "4 avril 1843, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Léon Gueudet",
+     "id": "fv_gueudet0"
+    },
+    {
+     "n": "Marguerite Thérèse Arboullie",
+     "id": "fv_arboullie1759"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Christine Gueudet",
+     "id": "gueudet_c"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Gueudet",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971553.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand",
+   "anc": "",
+   "arc": []
+  },
+  "fv_collin0": {
+   "n": "Jeanne Collin",
+   "b": "",
+   "d": "1717",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques-Philippe Ferrand de Vignancourt",
+     "id": "fv_ferrand1663"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ],
+   "sib": [],
+   "unc": "Appelée Jeanne Golin dans un autre arbre.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "fv_moniot1733": {
+   "n": "Jeanne Moniot",
+   "b": "1733",
+   "d": "1781",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean-Baptiste Ferrand",
+     "id": "fv_ferrand1720"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jean-Baptiste Moniot",
+     "id": "fv_moniot0"
+    },
+    {
+     "n": "Jeanne Faure",
+     "id": "fv_faure1704"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean Baptiste Ferrand",
+     "id": "fv_ferrand0"
+    },
+    {
+     "n": "Louis Ferrand",
+     "id": "ferr_louis"
+    }
+   ],
+   "sib": [],
+   "unc": "Connue par un seul arbre en ligne : acte à lire.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "bib_jean": {
+   "n": "Jean Biberon",
+   "b": "",
+   "d": "ap. 1723",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "fv_arbouille0": {
+   "n": "Michel Arbouille",
+   "b": "",
+   "d": "ap. 1751",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Françoise Blanchard",
+     "id": "fv_blanchard0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Arboullie",
+     "id": "fv_arboullie0"
+    }
+   ],
+   "sib": [],
+   "unc": "Prénommé Michel ou Vital selon la généalogie familiale.",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Arboullie",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971567.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand",
+   "anc": "c",
+   "arc": []
+  },
+  "fv_lonel0": {
+   "n": "Marguerite Lonel",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Nicolas Cailly",
+     "id": "fv_cailly0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    },
+    {
+     "n": "Charles Cailly",
+     "id": "cail_charles"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "fv_faure1704": {
+   "n": "Jeanne Faure",
+   "b": "1704",
+   "d": "1740",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean-Baptiste Moniot",
+     "id": "fv_moniot0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Moniot",
+     "id": "fv_moniot1733"
+    }
+   ],
+   "sib": [],
+   "unc": "Connue par un seul arbre en ligne : acte à lire.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "arb_leon": {
+   "n": "Léonard Léon Arboullie",
+   "b": "",
+   "d": "ap. 1788",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Arboullie",
+     "id": "fv_arboullie0"
+    },
+    {
+     "n": "Marie Morderet",
+     "id": "fv_morderet0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marguerite Thérèse Arboullie",
+     "id": "fv_arboullie1759"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Généalogie Garrigue, famille Arboullie",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971567.html"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  },
+  "fv_ferrand1720": {
+   "n": "Jean-Baptiste Ferrand",
+   "b": "v. 1720",
+   "d": "1786",
+   "note": "",
+   "sp": "Jeanne Rousseau, puis Jeanne Moniot",
+   "spl": [
+    {
+     "n": "Jeanne Moniot",
+     "id": "fv_moniot1733"
+    }
+   ],
+   "par": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean Baptiste Ferrand",
+     "id": "fv_ferrand0"
+    },
+    {
+     "n": "Louis Ferrand",
+     "id": "ferr_louis"
+    }
+   ],
+   "sib": [],
+   "unc": "Père de l'armateur d'après un seul arbre en ligne : acte de naissance de 1769 à lire. Né en 1718 selon un autre arbre.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": []
+  },
+  "bib_nicolas": {
+   "n": "Nicolas Biberon",
+   "b": "29 décembre 1687, Bordeaux",
+   "d": "5 juillet 1737, Bordeaux",
+   "note": "",
+   "sp": "Anne Vierdeau (1714), puis Catherine Dumas (1723)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Sculpteur",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1723-09-30",
+     "k": "fait",
+     "s": "Familles Biberon et alliées, fiche de Nicolas Biberon ; acte pas encore lu",
+     "t": "Contrat de mariage du sculpteur Nicolas Biberon et de Catherine Dumas, le 30 septembre 1723, à Bordeaux. À ses côtés : sa mère Marie Cailly, sa sœur Catherine, son frère Jean et son beau-frère Nicolas Ferrand.",
+     "u": "http://origines.server101.com/origines/12782.htm",
+     "conf": 75
+    }
+   ]
+  },
+  "fv_biberon1653": {
+   "n": "Jacques Biberon",
+   "b": "1653, Paris",
+   "d": "26 décembre 1704, Bordeaux",
+   "note": "",
+   "sp": "Marie Cailly (20 avril 1687, Bordeaux)",
+   "spl": [
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "Maître sculpteur",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1686-09-19",
+     "k": "fait",
+     "s": "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "t": "Jacques Biberon participe à la réunion des sculpteurs de Bordeaux, décidés à défendre leurs droits contre les maîtres menuisiers.",
+     "u": "http://origines.server101.com/BIBERON2.html",
+     "conf": 70
+    },
+    {
+     "d": "1687-04-20",
+     "k": "fait",
+     "s": "Familles Biberon et alliées (dossier d'Alain Biberon) ; acte pas encore lu",
+     "t": "Mariage de Jacques Biberon, sculpteur né à Paris, et de Marie Cailly, fille d'un maître vigneron, dans l'église Saint-Michel de Bordeaux, le 20 avril 1687.",
+     "u": "http://origines.server101.com/BIBERON2.html",
+     "conf": 75
+    }
+   ]
+  },
+  "fv_biberon1694": {
+   "n": "Catherine Biberon",
+   "b": "19 février 1694, Bordeaux",
+   "d": "22 novembre 1768, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    },
+    {
+     "n": "Marie Cailly",
+     "id": "fv_cailly1663"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean-Baptiste Ferrand",
+     "id": "fv_ferrand1720"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1717",
+     "k": "fait",
+     "s": "Geneanet, arbre de D. Baron, branches Biberon ; acte pas encore lu",
+     "t": "Mariage de Nicolas Ferrand de Vignancourt et de Catherine Biberon, fille d'un maître sculpteur de Bordeaux, en 1717.",
+     "u": "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON",
+     "conf": 65
+    },
+    {
+     "d": "1723-09-30",
+     "k": "fait",
+     "s": "Familles Biberon et alliées, fiche de Nicolas Biberon ; acte pas encore lu",
+     "t": "Contrat de mariage du sculpteur Nicolas Biberon et de Catherine Dumas, le 30 septembre 1723, à Bordeaux. À ses côtés : sa mère Marie Cailly, sa sœur Catherine, son frère Jean et son beau-frère Nicolas Ferrand.",
+     "u": "http://origines.server101.com/origines/12782.htm",
+     "conf": 75
+    }
+   ]
+  },
+  "fv_cailly1663": {
+   "n": "Marie Cailly",
+   "b": "1663",
+   "d": "août 1733, Bordeaux",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Biberon",
+     "id": "fv_biberon1653"
+    }
+   ],
+   "par": [
+    {
+     "n": "Nicolas Cailly",
+     "id": "fv_cailly0"
+    },
+    {
+     "n": "Marguerite Lonel",
+     "id": "fv_lonel0"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Nicolas Biberon",
+     "id": "bib_nicolas"
+    },
+    {
+     "n": "Antoine Biberon",
+     "id": "bib_antoine"
+    },
+    {
+     "n": "Marthe Biberon",
+     "id": "bib_marthe"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    },
+    {
+     "n": "Michel Biberon",
+     "id": "bib_michel"
+    },
+    {
+     "n": "Jean Biberon",
+     "id": "bib_jean"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Charles Cailly",
+     "id": "cail_charles"
+    }
+   ],
+   "unc": "Née en 1671 selon un autre arbre.",
+   "src": [
+    [
+     "Familles Biberon et alliées (dossier d'Alain Biberon)",
+     "http://origines.server101.com/BIBERON2.html"
+    ],
+    [
+     "Geneanet, arbre de D. Baron, branches Biberon",
+     "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1687-04-20",
+     "k": "fait",
+     "s": "Familles Biberon et alliées (dossier d'Alain Biberon) ; acte pas encore lu",
+     "t": "Mariage de Jacques Biberon, sculpteur né à Paris, et de Marie Cailly, fille d'un maître vigneron, dans l'église Saint-Michel de Bordeaux, le 20 avril 1687.",
+     "u": "http://origines.server101.com/BIBERON2.html",
+     "conf": 75
+    },
+    {
+     "d": "1723-09-30",
+     "k": "fait",
+     "s": "Familles Biberon et alliées, fiche de Nicolas Biberon ; acte pas encore lu",
+     "t": "Contrat de mariage du sculpteur Nicolas Biberon et de Catherine Dumas, le 30 septembre 1723, à Bordeaux. À ses côtés : sa mère Marie Cailly, sa sœur Catherine, son frère Jean et son beau-frère Nicolas Ferrand.",
+     "u": "http://origines.server101.com/origines/12782.htm",
+     "conf": 75
+    }
+   ]
+  },
+  "fv_ferrand1663": {
+   "n": "Jacques-Philippe Ferrand de Vignancourt",
+   "b": "v. 1663",
+   "d": "1732",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Collin",
+     "id": "fv_collin0"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ],
+   "sib": [],
+   "unc": "Peut-être le peintre Jacques-Philippe Ferrand, peintre en émail de Louis XIV, mort à Paris en 1732 : c'est ce que dit un arbre en ligne. Même prénom, même année de mort, mais le peintre est né en 1653. Aucun acte ne le prouve.",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1732",
+     "k": "fait",
+     "s": "Geneastar, généalogie de Jacques-Philippe Ferrand (cousinage déclaré par X. Garrigue) ; Wikipédia",
+     "t": "Un arbre en ligne l'identifie au peintre Jacques-Philippe Ferrand (1653-1732), fils d'un médecin de Louis XIII, élève de Pierre Mignard, reçu à l'Académie royale de peinture en 1690 avec un portrait de Louis XIV en émail. Le lien reste à prouver.",
+     "u": "https://www.geneastar.org/celebrite/ferrandjacq/jacques-philippe-ferrand",
+     "conf": 35
+    }
+   ]
+  },
+  "fv_ferrand1688": {
+   "n": "Nicolas Ferrand de Vignancourt",
+   "b": "1688",
+   "d": "1748",
+   "note": "",
+   "sp": "Catherine Biberon (1717)",
+   "spl": [
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jacques-Philippe Ferrand de Vignancourt",
+     "id": "fv_ferrand1663"
+    },
+    {
+     "n": "Jeanne Collin",
+     "id": "fv_collin0"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean-Baptiste Ferrand",
+     "id": "fv_ferrand1720"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Geneastar, généalogie de Jean-Baptiste Ferrand (arbre de X. Garrigue)",
+     "https://www.geneastar.org/celebrite/ferrandjean/jean-baptiste-ferrand"
+    ]
+   ],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": true,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1717",
+     "k": "fait",
+     "s": "Geneanet, arbre de D. Baron, branches Biberon ; acte pas encore lu",
+     "t": "Mariage de Nicolas Ferrand de Vignancourt et de Catherine Biberon, fille d'un maître sculpteur de Bordeaux, en 1717.",
+     "u": "https://gw.geneanet.org/bar974?lang=fr&m=N&v=BIBERON",
+     "conf": 65
+    },
+    {
+     "d": "1723-09-30",
+     "k": "fait",
+     "s": "Familles Biberon et alliées, fiche de Nicolas Biberon ; acte pas encore lu",
+     "t": "Contrat de mariage du sculpteur Nicolas Biberon et de Catherine Dumas, le 30 septembre 1723, à Bordeaux. À ses côtés : sa mère Marie Cailly, sa sœur Catherine, son frère Jean et son beau-frère Nicolas Ferrand.",
+     "u": "http://origines.server101.com/origines/12782.htm",
+     "conf": 75
+    }
+   ]
+  }
+ },
+ "avant": {
+  "cuginaud_n": {
+   "arc": null
+  },
+  "fv_dupeyson0": {
+   "ch": [
+    {
+     "id": "fv_baylet1740",
+     "n": "Antoine Baylet"
+    }
+   ]
+  },
+  "fv_baylet1686": {
+   "d": "1766, Brantôme",
+   "ch": [
+    {
+     "id": "fv_baylet1740",
+     "n": "Antoine Baylet"
+    }
+   ]
+  },
+  "fv_arboullie0": {
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_arboullie1759",
+     "n": "Marguerite Thérèse Arboullie"
+    }
+   ],
+   "arc": null
+  },
+  "cuginaud_nd": {
+   "arc": null
+  },
+  "fv_arboullie1759": {
+   "b": "v. 1759, Bordeaux",
+   "d": "1843, Bordeaux",
+   "ch": [
+    {
+     "id": "gueudet_c",
+     "n": "Christine Gueudet"
+    }
+   ],
+   "sib": [],
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": null
+  },
+  "fv_baylet1740": {
+   "ch": [
+    {
+     "id": "fv_baylet1765",
+     "n": "Jeanne Baylet"
+    }
+   ],
+   "sib": [],
+   "arc": null
+  },
+  "fv_baylet1765": {
+   "sib": [],
+   "arc": null
+  },
+  "fv_ferrand0": {
+   "b": "v. 1769",
+   "par": [],
+   "sib": [],
+   "unc": "La généalogie familiale dit sa fille Jeanne Clara née hors mariage ; l'acte de décès donnerait pour épouse Jeanne Grousset, et non Marie Catherine Carrière. Acte à lire.",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Généalogie Garrigue, famille Gautier-Dagoty",
+     "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971633.html"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1796",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Gautier-Dagoty ; à vérifier dans les archives",
+     "t": "Négociant à Bordeaux, il est propriétaire de La Dorade, un navire corsaire : un bateau privé, autorisé par l'État à attaquer les navires de commerce ennemis. La Dorade se bat dans la Manche en 1796, pendant la guerre contre l'Angleterre. Il meurt trois ans plus tard, à 30 ans environ.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971633.html",
+     "conf": 65
+    }
+   ]
+  },
+  "fv_gueudet0": {
+   "ch": [
+    {
+     "id": "gueudet_c",
+     "n": "Christine Gueudet"
+    }
+   ],
+   "job": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Lepoutre (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ]
+   ],
+   "arc": null
+  },
+  "fv_mege1743": {
+   "b": "v. 1743",
+   "ch": [
+    {
+     "id": "fv_baylet1765",
+     "n": "Jeanne Baylet"
+    }
+   ],
+   "arc": null
+  },
+  "fv_morderet0": {
+   "par": [],
+   "ch": [
+    {
+     "id": "fv_arboullie1759",
+     "n": "Marguerite Thérèse Arboullie"
+    }
+   ],
+   "arc": null
+  },
+  "gueudet_c": {
+   "sib": [],
+   "arc": null
+  }
+ }
+}
