@@ -227,7 +227,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'une anecdote ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
 - Recherche (24 décembre 2026) : personnes, anecdotes et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026 ; nouveau dessin le 24, à jour chez Roman et chez Nils ; dates refaites le 24 après les recherches de Nils (celui de Roman peut reprendre les trois fichiers).
-- Arbre : 3 514 personnes (25 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
+- Arbre : 3 516 personnes (25 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 

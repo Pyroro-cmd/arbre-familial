@@ -160,7 +160,7 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   de connexion de la page pour appeler le service `api2/search/Persons` directement a été refusé par le contrôle
   de sécurité : ne pas réessayer. À vérifier sur image : mariage de Joseph Henri (15 juin 1895 selon l'index,
   19 juin dans l'arbre) ; décès de Jean-Baptiste François (1826 : acte du 1er février, arbre au 30 janvier) ;
-  première épouse possible de Jean-Baptiste François (1769) : Marie Anne Certain, morte en 1795.
+  première épouse de Jean-Baptiste François (1769) : Marie Anne Certain, morte en 1795, **prouvée le 25 décembre 2026** (fin de ce fichier).
 - Album de famille « Album_Certain » (16 photos, téléphone de Nils, 13 décembre 2026) : photo 2 légendée
   « Angélique Dodet avec sa fille Marie Certain ». **Légende très probablement fausse** : robes à crinoline,
   manches pagode et petits cols blancs = années 1860 (vers 1860-1867), alors que Marie est née en 1877 et avait
@@ -1159,8 +1159,14 @@ Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généa
 ## Liens à rendre directs et images à capturer (25 décembre 2026, Nils)
 
 Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presque tous vont à la bonne page. Le numéro de vue du lien a été comparé à celui du texte ; les liens eux-mêmes n'ont pas été ouverts (pas de navigateur). Restent :
-- **À trouver avec un navigateur** : mariage de Joseph Henri Certain, Paris 1er, 15 juin 1895 (V4E 8036, acte 278, image 3 sur 26) ; mariage de Jean Certain, Bléville, 25 novembre 1818 (4 E 8007 : le lien ouvre la vue 1, vue de l'acte à trouver) ; Jules van Hille, Het Advertentieblad du 1er mai 1909 (historischekranten.be) ; décès de Gérard van Hille (fiche matchID, lien avec identifiant).
+- **Trois liens sur quatre trouvés le 25 décembre au soir** (Paris 1895, Bléville 1818, Het Advertentieblad 1909, page 2). Reste le décès de Gérard van Hille (fiche matchID, lien avec identifiant).
 - **Extraits de journaux lus sur Geneanet** (15 liens de recherche) : chercher la page du journal sur Gallica ou Retronews ; Journal de Roubaix du 12 avril 1882 sur la Bn-R.
 - **Restent des listes, faute d'acte unique** : 8 listes d'enfants ou de recherches sur Filae, base des morts pour la France (« il n'y est pas »).
 - **Images à capturer** : Nord (environ 70 vues, une à la fois, quand on lit l'acte). Seine-Maritime, Finistère et Bordeaux : faits le 25 décembre 2026 (Roman, tâche automatique) ; Côtes-d'Armor : réessayé chaque nuit.
 
+## Première famille de Jean-Baptiste François Certain, 1769-1850 (25 décembre 2026, Nils)
+
+- Prouvé par quatre actes de Bléville : mariage du 7 novembre 1791 (4 E 2741, vues 38-39), baptême de Flore le 4 juin 1792 (4 E 7996, vue 9), mort de Marie Anne Certain le 17 avril 1795 (4 E 8004, vue 11), mariage de Flore avec Louis Stanislas Michaux le 18 septembre 1818 (4 E 8007, vues 25-26). Le grand-père y a 75 ans en 1818, l'âge exact de Jean-Baptiste François né en 1743.
+- **Registres de Bléville** (`/ark:/50278/<id>/dao/0/<vue>`) : 1790-1791 `124a884e4e3518e1d5db7dee9dd72b74` ; 1792 `3ff17fc691fd109dd55b8be5dd9f9dc2` ; 1793-1794 `0a7a9efadacd612b85b916f57e8973b3` ; an III décès `ac92c87d8204a25865e9f55be6c0f1d2`, mariages `117992fd701e6d68afd1f2e2c47bde49`, naissances `c2e3738752ef79e2c0e343466eddf7ad` ; ans IV-V `d6daabf770703bedfe766013d306cdf8` (mariage Certain-Poret de mai 1796) ; an VI `fd5f27b85cd3dc66be045c2613a25ed9`.
+- À chercher : d'où vient Jean-Baptiste Pierre Certain, laboureur, né vers 1740 (même famille ou non ; registres 1735-1744) ; autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants ; mariage de mai 1796.
+- Après une vingtaine de vues d'affilée, le site n'affiche plus les images pendant une dizaine de minutes : attendre, ne pas insister.
