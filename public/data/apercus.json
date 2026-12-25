@@ -1,34 +1,4 @@
 {
- "essai": [
-  "co_certaing",
-  "certain_js",
-  "fv_certain1799",
-  "fv_certain1769",
-  "fv_poret1773",
-  "fv_certain1744",
-  "fv_vivier1734",
-  "certain_f1688",
-  "gimay_ja",
-  "certain_nicolas",
-  "co_toustainj",
-  "co_gimaymf",
-  "co_morinm",
-  "co_vivierj",
-  "co_martinm",
-  "co_certainf",
-  "co_gimayj",
-  "co_tabarej",
-  "co_certfo",
-  "co_pillettem",
-  "co_certmi",
-  "co_certfp",
-  "co_lefebvrem",
-  "wibaux_b",
-  "parent_jp",
-  "fv_marhem1805",
-  "lecomte_me",
-  "fv_trentesaux1805"
- ],
  "images": {
   "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37#1642-10-19": {
    "f": "/images/actes/certain-guillaume-1642.jpg"
@@ -86,6 +56,66 @@
   },
   "https://archivesdepartementales.lenord.fr/ark:/33518/pts8rwm7g2kn/674e9b15-d856-41b6-9504-d48c6398033e#1849-10-18": {
    "f": "/images/actes/trentesaux-ferdinand-1849.jpg"
+  },
+  "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14/full/full/0/default.jpg#1870-04-16": {
+   "b": "https://archives.paris.fr/_recherche-images/show/139313/image/131320/14",
+   "l": "licence ouverte"
+  },
+  "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13/full/full/0/default.jpg#1867-08-08": {
+   "b": "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13",
+   "l": "licence ouverte"
+  },
+  "https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH96_061MIC06285_L-medium.jpg#1867-08-06": {
+   "f": "https://www.siv.archives-nationales.culture.gouv.fr/mm/media/download/DAFANCH96_061MIC06285_L-medium.jpg",
+   "l": "réutilisation libre"
+  },
+  "https://archives.paris.fr/_recherche-images/show/586429/image/335569/67/full/full/0/default.jpg#1847-10-27": {
+   "b": "https://archives.paris.fr/_recherche-images/show/586429/image/335569/67",
+   "l": "licence ouverte"
+  },
+  "https://archives.paris.fr/_recherche-images/show/3432/image/3362/94/full/full/0/default.jpg#1885-05-21": {
+   "b": "https://archives.paris.fr/_recherche-images/show/3432/image/3362/94",
+   "l": "licence ouverte"
+  },
+  "https://archives.paris.fr/_recherche-images/show/1574/image/1505/5/full/full/0/default.jpg#1895-01-06": {
+   "b": "https://archives.paris.fr/_recherche-images/show/1574/image/1505/5",
+   "l": "licence ouverte"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284/full/full/0/default.jpg#1832-02-13": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/284",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg#1862": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285/full/full/0/default.jpg#1832-02-18": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946508/image/1449188/285",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149/full/full/0/default.jpg#1862-06-30": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946513/image/1449193/149",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946514/image/1449194/163/full/full/0/default.jpg#1868-07-19": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946514/image/1449194/163",
+   "l": "réutilisation libre"
+  },
+  "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13/full/full/0/default.jpg#1867-08": {
+   "b": "https://archives.paris.fr/_recherche-images/show/365573/image/242696/13",
+   "l": "licence ouverte"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg#1854-10-31": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55/full/full/0/default.jpg#1824": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946512/image/1449192/55",
+   "l": "réutilisation libre"
+  },
+  "https://archives.yvelines.fr/_recherche-images/show/946511/image/1449191/182/full/full/0/default.jpg#1851-11-20": {
+   "b": "https://archives.yvelines.fr/_recherche-images/show/946511/image/1449191/182",
+   "l": "réutilisation libre"
   }
  }
 }

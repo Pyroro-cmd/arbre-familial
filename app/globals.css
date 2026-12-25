@@ -1075,6 +1075,14 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .origine { margin: 10px 0 0; font-size: 13px; color: var(--mute); }
 .visionneuse figure { margin: 0; max-width: min(92vw, 900px); }
 .visionneuse figure img { display: block; max-width: 100%; max-height: 72vh; margin: 0 auto; border-radius: var(--r); }
+.acte-aide { display: none; margin: 8px 0 0; font-size: 13px; color: var(--mute); }
+@media (max-width: 760px) {
+  .acte-grand { overflow-x: auto; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; border-radius: var(--r); }
+  .visionneuse figure .acte-grand img { width: 720px; max-width: none; max-height: none; border-radius: 0; }
+  .acte-page { max-height: 60vh; overflow: auto; }
+  .visionneuse figure .acte-page img { width: 1400px; }
+  .acte-aide { display: block; }
+}
 .visionneuse figcaption { margin-top: 8px; font-size: 14px; display: grid; gap: 4px; }
 .visionneuse .credit { font-size: 13px; color: var(--mute); }
 .visionneuse .modal-card { position: relative; width: min(92vw, 900px); max-height: 94vh; overflow: auto; }

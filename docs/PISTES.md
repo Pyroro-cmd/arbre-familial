@@ -1155,3 +1155,12 @@ Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généa
 - **Brindel** : Étienne Brindel (v. 1636-1681) et Marie Quesnel ont un fils Pierre, né à Octeville en 1674 (Geneanet, arbre fribge) ; un Pierre Brindel, venu avec sa femme de Rouelles et d'Octeville, vit ensuite à Montivilliers, paroisse Saint-Sauveur, où Élisabeth meurt en 1709
   (blog genealogiepro). Aucun lien prouvé avec Jacqueline, mais **Octeville est à lire** pour le mariage Gimay-Brindel (vers 1670-1676).
 - **Octeville, registre 1670-1673** (`003d36ee4fc4ba69971c30f2d6359d3d`, 84 vues) : ouvert le 25 décembre 2026, très taché et sans noms en marge ; pas lu. Autres registres : 1669 `65176b71deaf6b92e131cefb0766d396`, 1678 `02a6c71cf1b3614eebf8e6d5b8e6552c`, 1680-1684 `39a688ebe002ba3d7edfdbf0aa83c77a` ; pas de registre trouvé pour 1674-1677. Saint-Suplix 1670-1681 : `d7bb874a2d92867482c237cb5d8ac430`.
+
+## Liens à rendre directs et images à capturer (25 décembre 2026, Nils)
+
+Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presque tous vont à la bonne page. Le numéro de vue du lien a été comparé à celui du texte ; les liens eux-mêmes n'ont pas été ouverts (pas de navigateur). Restent :
+- **À trouver avec un navigateur** : mariage de Joseph Henri Certain, Paris 1er, 15 juin 1895 (V4E 8036, acte 278, image 3 sur 26) ; mariage de Jean Certain, Bléville, 25 novembre 1818 (4 E 8007 : le lien ouvre la vue 1, vue de l'acte à trouver) ; Jules van Hille, Het Advertentieblad du 1er mai 1909 (historischekranten.be) ; décès de Gérard van Hille (fiche matchID, lien avec identifiant).
+- **Extraits de journaux lus sur Geneanet** (15 liens de recherche) : chercher la page du journal sur Gallica ou Retronews ; Journal de Roubaix du 12 avril 1882 sur la Bn-R.
+- **Restent des listes, faute d'acte unique** : 8 listes d'enfants ou de recherches sur Filae, base des morts pour la France (« il n'y est pas »).
+- **Images à capturer** : Seine-Maritime (142 vues), Nord (102), puis Finistère, Bordeaux, Côtes-d'Armor.
+

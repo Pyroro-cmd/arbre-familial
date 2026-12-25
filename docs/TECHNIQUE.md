@@ -388,11 +388,14 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Aperçu des archives sur les fiches (essai demandé par Nils, 24 décembre 2026)
 
 - **En ligne depuis le 25 décembre 2026** : douze actes de la lignée Certain (1642 à 1850), petites copies dans `public/images/actes/`
-  (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 70 Ko en moyenne. Un acte se montre sur toutes les fiches qui le citent, si la personne est dans `essai` (23 personnes).
-- **Règle (accord de Nils)** : pas tous les actes. Baptême, mariage ou décès d'un ancêtre direct, si l'écriture est lisible, un ou deux par personne ; ensuite, capturer l'acte **au moment où on le lit** pour une recherche.
+  (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 70 Ko en moyenne. Un acte se montre sur toutes les fiches qui le citent,.
+- **Règle (Nils, 25 décembre 2026 au soir ; remplace « pas tous les actes »)** : montrer l'image de **tous** les documents quand c'est possible, sur toutes les fiches (la liste `essai` n'existe plus). Capturer l'acte **au moment où on le lit**.
+- **Images affichées depuis le site des archives, sans copie** : Paris et Yvelines (`b` = l'adresse de la vue sans `/full/full/0/default.jpg`, page entière tant que `z` n'est pas mesuré), Archives nationales (`f` = l'image). Si le site refuse, l'élément s'affiche sans image. Ajoutées sans navigateur : **à regarder une fois sur le site en ligne**, puis à cadrer avec `z`. `l` = la licence, « licence ouverte Etalab 2.0 » si absente.
+- **Conditions** : Seine-Maritime, Finistère et Bordeaux : licence ouverte Etalab ; Paris : licence ouverte (règlement, art. 35) ; Yvelines et Archives nationales : libre et gratuit ; Côtes-d'Armor et Nord : acceptées par Nils. **Pas d'images** : archives belges (62,90 € par image sur un site, tarif 2025), Filae (abonnement), Marne (lien seulement). Pas encore vérifié : Morbihan, Yonne, Haute-Saône, Eure-et-Loir, Loiret.
+- **Téléphone** : la partie repliée annonce « dont 3 en image » ; l'acte agrandi est plus large que l'écran et se fait glisser (`.acte-grand`, page entière : `.acte-page`).
 - Méthode dans Chrome : ouvrir la vue, attendre 10 secondes, écarter le curseur, une seule capture agrandie de la page entière suffit ; découpe, agrandissement par deux. Écran noir : page pas chargée, recommencer.
   Pas réussi : 1656 (vue 80, ne se charge pas), 1673 (trop effacé).
-- Données : `public/data/apercus.json` = `{ essai: [personnes où l'aperçu se montre], images: { "<u>#<d>": { b: "<adresse IIIF de la vue, sans / final>", z: "x,y,l,h" } } }`.
+- Données : `public/data/apercus.json` = `{ images: { "<u>#<d>": { b: "<adresse IIIF de la vue, sans / final>", z: "x,y,l,h" } } }`.
   `u` et `d` sont ceux de l'élément d'archives ; `b` vient du manifeste (`/ark:/50278/<id>/manifest`, vue n) ; `z` cadre l'acte, en points de l'image d'origine. Zone conseillée : large et peu haute (3 pour 1).
 - Vignette demandée en 640 points, grande image en 1 600, seulement au toucher ; image introuvable : l'élément s'affiche sans aperçu. Rien n'est copié chez nous.
 - Conditions, page officielle lue le 25 décembre 2026 (https://www.archivesdepartementales76.net/n/reproduction-reutilisation-communicabilite/n:80) : la Seine-Maritime applique la licence gratuite Etalab 2.0, sauf usage commercial massif ; citer « Archives départementales de la Seine-Maritime, cote » et la date. On peut donc garder des copies.

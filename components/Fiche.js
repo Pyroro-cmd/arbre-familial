@@ -56,7 +56,7 @@ function useSynthese(id) {
   return tout === undefined ? undefined : (tout && tout[id]) || null;
 }
 
-// Aperçu des actes (essai, Nils, 24 décembre 2026) : petite copie de l'acte dans public/images/actes (`f`), ou image du site des archives (`b`, `z`). docs/TECHNIQUE.md, « Aperçu des archives ».
+// Aperçu des actes (Nils, 24 décembre 2026 ; sur toutes les fiches depuis le 25) : petite copie de l'acte dans public/images/actes (`f`), ou image du site des archives (`b`, `z`). docs/TECHNIQUE.md, « Aperçu des archives ».
 let lesApercus = null;
 function useApercus(id) {
   const [tout, setTout] = useState(null);
@@ -67,8 +67,12 @@ function useApercus(id) {
     return () => { vivant = false; };
   }, [id]);
   return (a) => {
-    const x = tout && tout.essai.includes(id) && a.u && tout.images[a.u + '#' + a.d];
-    return x && x.f ? () => x.f : x ? (l) => `${x.b}/${x.z || 'full'}/${l},/0/default.jpg` : null; // l = largeur demandée, en points
+    const x = tout && a.u && tout.images[a.u + '#' + a.d];
+    if (!x) return null;
+    const adresse = x.f ? () => x.f : (l) => `${x.b}/${x.z || 'full'}/${l},/0/default.jpg`; // l = largeur demandée, en points
+    adresse.page = !x.f && !x.z; // la page entière du registre, pas l'acte seul
+    adresse.licence = x.l || 'licence ouverte Etalab 2.0';
+    return adresse;
   };
 }
 
@@ -86,7 +90,7 @@ function Fait({ a, pos, an, montre, apercu, image, onApercu, children }) {
         {img && <a className="arc-img" href={img} target="_blank" rel="noreferrer"><img src={img} alt={a.t} loading="lazy" /></a>}
         <p className={long && !tout ? 'arc-court' : undefined}>{a.t}</p>
         {apercu && !casse && (
-          <button className="arc-apercu entiere" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, l: 'licence ouverte Etalab 2.0', conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
+          <button className="arc-apercu entiere" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, l: apercu.licence, acte: true, page: apercu.page, conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
             <img src={apercu(640)} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setCasse(true)} />
           </button>
         )}
@@ -114,7 +118,11 @@ function Visionneuse({ im, id, onClose, onRemoved }) {
     <Modale titre="Image" className="visionneuse" dehors onClose={onClose}>
       <figure className="modal-card">
         <Croix onClick={onClose} quoi="l'image" />
-        <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
+        {/* un acte reste lisible sur téléphone : plus large que l'écran, on le fait glisser */}
+        <div className={im.acte ? 'acte-grand' + (im.page ? ' acte-page' : '') : undefined}>
+          <a href={im.src} target="_blank" rel="noreferrer"><img src={im.src} alt={im.t || KIND_LABEL[im.k]} /></a>
+        </div>
+        {im.acte && <p className="acte-aide">Faites glisser l'image pour lire la suite ; touchez-la pour l'ouvrir en grand.</p>}
         <figcaption>
           <div>{im.k === 'document' ? textOf(im) : <><strong>{labelOf(im)}</strong>{textOf(im) ? ` : ${textOf(im)}` : ''}</>}{im.k !== 'photo' && <Confiance conf={im.conf} />}</div>
           {(im.s || im.l) && (
@@ -323,7 +331,8 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
   const volet = (k) => ({ id: k, ouvert: ouverts[k], onBascule: (v) => setOuverts((o) => (!!o[k] === v ? o : { ...o, [k]: v })) });
   const combien = (n, un, des) => (n ? `${n} ${n > 1 ? des : un}` : '');
   const annees = archives.map((x) => +x.d.slice(0, 4)).filter(Boolean);
-  const resumeArchives = combien(archives.length + documents.length, 'élément', 'éléments') + (annees.length > 1 && annees[0] !== annees[annees.length - 1] ? `, de ${annees[0]} à ${annees[annees.length - 1]}` : annees.length ? `, ${annees[0]}` : '');
+  const actesVus = archives.filter(({ a, pos }) => a.img || imageDe[pos] || apercuDe(a)).length; // annoncé même quand la partie est repliée
+  const resumeArchives = combien(archives.length + documents.length, 'élément', 'éléments') + (actesVus ? ` dont ${actesVus} en image` : '') + (annees.length > 1 && annees[0] !== annees[annees.length - 1] ? `, de ${annees[0]} à ${annees[annees.length - 1]}` : annees.length ? `, ${annees[0]}` : '');
   const resumeFamille = [combien(p.par.length, 'parent', 'parents'), combien(p.ch.length, 'enfant', 'enfants'), combien(p.sib.length, 'frère ou sœur', 'frères et sœurs')].filter(Boolean).join(', ') || (p.spl.length ? shortName(P, p.spl[0].id) : 'Aucun proche connu');
 
   return (

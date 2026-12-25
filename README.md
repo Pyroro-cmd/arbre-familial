@@ -83,6 +83,8 @@ La photo apparaît sur le site au plus tard 10 minutes après.
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY` (clé publique « publishable »)
 
 ## Archives et faits
+Quand le document est affichable, son image se voit sous l'élément (`public/data/apercus.json`), sur ordinateur et sur téléphone.
+
 Chaque fiche peut avoir une section « Archives et faits » (colonne `archives` de la table `persons`) :
 fonctions, titres, faits, œuvres, documents et points à vérifier, chacun avec sa source.
 Tout est dans une seule liste, du plus ancien au plus récent (champ `d`, date de tri), avec l'année à gauche ; sans date, à la fin.
