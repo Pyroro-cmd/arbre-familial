@@ -4,6 +4,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 Les 10 dernières lignes sont aussi dans `CLAUDE.md`. Quand une ligne sort de `CLAUDE.md`, elle est gardée ici.
 
+- 2026-12-25, Nils : **douze actes de la lignée Certain se voient sur les fiches**, de Guillaume (1642) à Joseph Désiré (1834) et à la mort de Jean-Baptiste François (1850) ; chacun s'affiche aussi chez les autres personnes qu'il cite. Règle dans « Décisions » : seulement les actes importants, pris quand on les lit. **Lien corrigé dans la base** : le décès de 1850 menait à la page de titre, il mène à l'acte (deux fiches). Trace : `scripts/archives/2026-12-25-lien-deces-1850.*`.
 - 2026-12-25, Nils : **quatre actes se voient sur la fiche de Guillaume Certain** (baptême de 1642, 1671, 1675, mort de Madeleine Pillette en 1677) : petite image sous le texte, agrandie au toucher, avec la source. Conditions de la Seine-Maritime lues : réutilisation gratuite en citant la cote. Chrome de Nils coupé avant la fin : les autres actes restent à capturer. Rien changé dans la base.
 - 2026-12-25, Nils : **« les pauvres » remplacé dans sept histoires** (François Certain, Charles Robert van Hille, Arnould Trentesaux, Willebaud Wibaux, Jeanne Toustain, Pierre Poret, Jean Baptiste Dodet) : on nomme la situation, pas le groupe. Règle dans « Décisions ». Rien changé dans la base.
 - 2026-12-25, Nils : **ne plus écrire « les pauvres » dans les histoires des fiches** : sept phrases repérées, réécritures proposées, accord de Nils attendu. Rien changé sur le site.

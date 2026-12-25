@@ -387,10 +387,11 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 
 ## Aperçu des archives sur les fiches (essai demandé par Nils, 24 décembre 2026)
 
-- **En ligne depuis le 25 décembre 2026 pour Guillaume Certain (`co_certaing`)** : quatre actes (1642, 1671, 1675, juillet 1677), petites copies dans `public/images/actes/`
-  (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 20 à 60 Ko chacune, prises à l'écran dans Chrome puis découpées. Nils juge avant d'aller plus loin.
-- Méthode : ouvrir la vue, 10 crans de molette sur l'acte, écarter le curseur, capture agrandie, découpe, agrandissement par deux. L'acte de 1673 est trop effacé. Repérés, à capturer : mariage du
-  4 octobre 1677 (vue 8, page de droite, deuxième acte). À repérer : 1681, 1684, 1685, 1689 (deux), 1692 (deux), 1696, 1701, 1703.
+- **En ligne depuis le 25 décembre 2026** : douze actes de la lignée Certain (1642 à 1850), petites copies dans `public/images/actes/`
+  (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 70 Ko en moyenne. Un acte se montre sur toutes les fiches qui le citent, si la personne est dans `essai` (23 personnes).
+- **Règle (accord de Nils)** : pas tous les actes. Baptême, mariage ou décès d'un ancêtre direct, si l'écriture est lisible, un ou deux par personne ; ensuite, capturer l'acte **au moment où on le lit** pour une recherche.
+- Méthode dans Chrome : ouvrir la vue, attendre 10 secondes, écarter le curseur, une seule capture agrandie de la page entière suffit ; découpe, agrandissement par deux. Écran noir : page pas chargée, recommencer.
+  Pas réussi : 1656 (vue 80, ne se charge pas), 1673 (trop effacé).
 - Données : `public/data/apercus.json` = `{ essai: [personnes où l'aperçu se montre], images: { "<u>#<d>": { b: "<adresse IIIF de la vue, sans / final>", z: "x,y,l,h" } } }`.
   `u` et `d` sont ceux de l'élément d'archives ; `b` vient du manifeste (`/ark:/50278/<id>/manifest`, vue n) ; `z` cadre l'acte, en points de l'image d'origine. Zone conseillée : large et peu haute (3 pour 1).
 - Vignette demandée en 640 points, grande image en 1 600, seulement au toucher ; image introuvable : l'élément s'affiche sans aperçu. Rien n'est copié chez nous.
