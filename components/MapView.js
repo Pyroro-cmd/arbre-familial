@@ -151,7 +151,7 @@ export default function MapView({ tel, model, mode, setMode, person, voyage, yea
         prete = true;
         setPanne(false);
         // téléphone : l'origine du fond de carte tient dans le « i », à ouvrir au toucher
-        const attrib = tel && el.current && el.current.querySelector('.maplibregl-ctrl-attrib');
+        const attrib = window.innerWidth < 760 && el.current && el.current.querySelector('.maplibregl-ctrl-attrib');
         if (attrib) { attrib.classList.remove('maplibregl-compact-show'); attrib.removeAttribute('open'); }
         enFrancais(map);
         const empty = { type: 'FeatureCollection', features: [] };
