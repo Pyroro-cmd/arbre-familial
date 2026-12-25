@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-25",
+ "auteur": "Nils",
+ "tache": "Noms affichés des Ferrand (« de Vignancourt » en note) et doute reformulé",
+ "fiches_creees": {},
+ "avant": {
+  "fv_biberon1694": {
+   "spl": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ]
+  },
+  "fv_collin0": {
+   "ch": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ],
+   "spl": [
+    {
+     "n": "Jacques-Philippe Ferrand de Vignancourt",
+     "id": "fv_ferrand1663"
+    }
+   ]
+  },
+  "fv_ferrand0": {
+   "unc": "Ses parents et son jour de naissance viennent d'un seul arbre en ligne. La généalogie familiale dit sa fille Jeanne Clara née hors mariage ; l'acte de décès donnerait pour épouse Jeanne Grousset, et non Marie Catherine Carrière. Actes à lire."
+  },
+  "fv_ferrand1663": {
+   "n": "Jacques-Philippe Ferrand de Vignancourt",
+   "note": "",
+   "ch": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    }
+   ]
+  },
+  "fv_ferrand1688": {
+   "n": "Nicolas Ferrand de Vignancourt",
+   "note": "",
+   "par": [
+    {
+     "n": "Jacques-Philippe Ferrand de Vignancourt",
+     "id": "fv_ferrand1663"
+    },
+    {
+     "n": "Jeanne Collin",
+     "id": "fv_collin0"
+    }
+   ]
+  },
+  "fv_ferrand1720": {
+   "par": [
+    {
+     "n": "Nicolas Ferrand de Vignancourt",
+     "id": "fv_ferrand1688"
+    },
+    {
+     "n": "Catherine Biberon",
+     "id": "fv_biberon1694"
+    }
+   ]
+  }
+ }
+}
