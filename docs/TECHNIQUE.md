@@ -387,12 +387,14 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 
 ## Aperçu des archives sur les fiches (essai demandé par Nils, 24 décembre 2026)
 
-- **Fait** : l'affichage (`useApercus` et `Fait` dans `Fiche.js`), testé avec une image de remplacement seulement. **Reste à faire, avec un navigateur** : les cadrages des actes de
-  Guillaume Certain (`co_certaing`), puis un vrai essai sur téléphone. Tant que `images` est vide, rien ne change sur le site.
+- **En ligne depuis le 25 décembre 2026 pour Guillaume Certain (`co_certaing`)** : quatre actes (1642, 1671, 1675, juillet 1677), petites copies dans `public/images/actes/`
+  (`images["<u>#<d>"] = { f: "/images/actes/….jpg" }`), 20 à 60 Ko chacune, prises à l'écran dans Chrome puis découpées. Nils juge avant d'aller plus loin.
+- Méthode : ouvrir la vue, 10 crans de molette sur l'acte, écarter le curseur, capture agrandie, découpe, agrandissement par deux. L'acte de 1673 est trop effacé. Repérés, à capturer : mariage du
+  4 octobre 1677 (vue 8, page de droite, deuxième acte). À repérer : 1681, 1684, 1685, 1689 (deux), 1692 (deux), 1696, 1701, 1703.
 - Données : `public/data/apercus.json` = `{ essai: [personnes où l'aperçu se montre], images: { "<u>#<d>": { b: "<adresse IIIF de la vue, sans / final>", z: "x,y,l,h" } } }`.
   `u` et `d` sont ceux de l'élément d'archives ; `b` vient du manifeste (`/ark:/50278/<id>/manifest`, vue n) ; `z` cadre l'acte, en points de l'image d'origine. Zone conseillée : large et peu haute (3 pour 1).
 - Vignette demandée en 640 points, grande image en 1 600, seulement au toucher ; image introuvable : l'élément s'affiche sans aperçu. Rien n'est copié chez nous.
-- Conditions : la Seine-Maritime applique la licence ouverte Etalab 2.0 hors usage commercial massif (d'après Geneawiki et le portail EHRI, page officielle à relire) : garder la source et la date de lecture sous l'image.
+- Conditions, page officielle lue le 25 décembre 2026 (https://www.archivesdepartementales76.net/n/reproduction-reutilisation-communicabilite/n:80) : la Seine-Maritime applique la licence gratuite Etalab 2.0, sauf usage commercial massif ; citer « Archives départementales de la Seine-Maritime, cote » et la date. On peut donc garder des copies.
 
 - Environ 2 000 éléments d'archives ; 486 pointent vers une vue précise, soit 158 images différentes (Nord 332, Seine-Maritime 71, Bordeaux 23, Yonne 16…).
 - Essai fait depuis le site : la Seine-Maritime laisse afficher directement une zone cadrée sur l'acte (0,7 seconde, sans rien stocker chez nous).

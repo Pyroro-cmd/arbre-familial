@@ -54,7 +54,7 @@ function useSynthese(id) {
   return tout === undefined ? undefined : (tout && tout[id]) || null;
 }
 
-// Aperçu des actes (essai, Nils, 24 décembre 2026) : l'image vient du site des archives, rien n'est copié chez nous. docs/TECHNIQUE.md, « Aperçu des archives ».
+// Aperçu des actes (essai, Nils, 24 décembre 2026) : petite copie de l'acte dans public/images/actes (`f`), ou image du site des archives (`b`, `z`). docs/TECHNIQUE.md, « Aperçu des archives ».
 let lesApercus = null;
 function useApercus(id) {
   const [tout, setTout] = useState(null);
@@ -66,7 +66,7 @@ function useApercus(id) {
   }, [id]);
   return (a) => {
     const x = tout && tout.essai.includes(id) && a.u && tout.images[a.u + '#' + a.d];
-    return x ? (l) => `${x.b}/${x.z || 'full'}/${l},/0/default.jpg` : null; // l = largeur demandée, en points
+    return x && x.f ? () => x.f : x ? (l) => `${x.b}/${x.z || 'full'}/${l},/0/default.jpg` : null; // l = largeur demandée, en points
   };
 }
 
@@ -84,7 +84,7 @@ function Fait({ a, pos, an, montre, apercu, image, onApercu, children }) {
         {img && <a className="arc-img" href={img} target="_blank" rel="noreferrer"><img src={img} alt={a.t} loading="lazy" /></a>}
         <p className={long && !tout ? 'arc-court' : undefined}>{a.t}</p>
         {apercu && !casse && (
-          <button className="arc-apercu" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
+          <button className="arc-apercu entiere" onClick={() => onApercu({ key: 'ap' + pos, k: 'document', src: apercu(1600), t: a.t, s: a.s, u: a.u, l: 'licence ouverte Etalab 2.0', conf: a.k === 'verifier' ? 0 : a.conf })} aria-label="Agrandir le document">
             <img src={apercu(640)} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setCasse(true)} />
           </button>
         )}

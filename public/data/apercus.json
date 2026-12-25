@@ -2,5 +2,18 @@
  "essai": [
   "co_certaing"
  ],
- "images": {}
+ "images": {
+  "https://www.archivesdepartementales76.net/ark:/50278/ad03a6ab35ac82f3006417e9156e2ee3/dao/0/37#1642-10-19": {
+   "f": "/images/actes/certain-guillaume-1642.jpg"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/41cf8244744f96b374b9c96853c8255e/dao/0/4#1671-03-30": {
+   "f": "/images/actes/certain-guillaume-1671.jpg"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/461c34ed2ea5909a0c6dc56dfa7e16bd/dao/0/5#1675-03-29": {
+   "f": "/images/actes/certain-guillaume-1675.jpg"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/d5dfc15ac99a0a69991498a838ee11b8/dao/0/6#1677-07-09": {
+   "f": "/images/actes/certain-guillaume-1677-07.jpg"
+  }
+ }
 }
