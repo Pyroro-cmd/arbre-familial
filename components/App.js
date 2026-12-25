@@ -8,7 +8,6 @@ import Repere from './Repere';
 import Fiche from './Fiche';
 import Lignees from './Lignees';
 import Recits from './Recits';
-import Constellation from './Constellation';
 import Metiers from './Metiers';
 import Fil from './Fil';
 import { noter, rang, revenir, revenirA, quandRevenu, useCouche } from '@/lib/retour';
@@ -43,14 +42,13 @@ const SOUS = [
   ['portraits', 'Portraits'],
   ['metiers', 'Métiers'],
   ['lignees', 'Lignées'],
-  ['ciel', 'Constellation'],
 ];
 // téléphone : la façon choisie reste visible au milieu de la ligne, même ouverte par un lien
 const voirChoisi = (n) => { const b = n && n.querySelector('.on'); if (b) n.scrollLeft = b.offsetLeft - (n.clientWidth - b.offsetWidth) / 2; };
 const COLONNE = 276; // largeur de la colonne à gauche de la roue, sur ordinateur
 const FICHE = 410; // largeur de la fiche au départ, sur ordinateur
 const COTES = [[null, 'Les deux'], ['carole', 'Carole'], ['olivier', 'Olivier']]; // la roue entière, ou un seul côté
-const DANS_ARBRE = ['roue', 'portraits', 'metiers', 'lignees', 'ciel'];
+const DANS_ARBRE = ['roue', 'portraits', 'metiers', 'lignees'];
 const CONNUES = [...VIEWS.map(([k]) => k), ...DANS_ARBRE, 'questions', 'personnalites']; // vues possibles dans un lien (#v=…)
 const GP_OF = { vanhille: 'andre', leman: 'leman_jeanne', lepoutre: 'germaine', certain: 'gabriel_c', rabourdin: 'rb_therese', pennehouat: 'pen_p', auffret: 'pen_m' };
 
@@ -58,10 +56,10 @@ async function loadData() {
   const j = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
   const arbre = j('/api/arbre'); // demandé en même temps que le reste
   arbre.catch(() => {}); // une panne est traitée plus bas
-  // Données calculées depuis l'artefact (roues, voyages, frise, constellation, familles alliées) :
+  // Données calculées depuis l'artefact (roues, voyages, frise, familles alliées) :
   // toujours lues dans les fichiers, régénérés à chaque intégration.
-  const [wheels, voyages, frise, ciel, allies] = await Promise.all(
-    ['wheels', 'voyages', 'frise', 'ciel', 'allies'].map((n) => j(`/data/${n}.json`)));
+  const [wheels, voyages, frise, allies] = await Promise.all(
+    ['wheels', 'voyages', 'frise', 'allies'].map((n) => j(`/data/${n}.json`)));
   let base;
   try {
     base = await arbre;
@@ -74,7 +72,7 @@ async function loadData() {
     const apercus = await j('/data/apercus-liens.json').catch(() => []);
     base = { people, geo, notices, apercus, source: 'fichiers' };
   }
-  return { ...base, geo: completerEvenements(base.geo, base.people), wheels, voyages, frise, ciel, allies };
+  return { ...base, geo: completerEvenements(base.geo, base.people), wheels, voyages, frise, allies };
 }
 
 // titre d'un récit écrit comme dans une adresse (même règle dans widget-du-jour/faire.mjs)
@@ -409,7 +407,7 @@ export default function App() {
   const lireRecit = (i, id, k = null) => {
     etape.current = true;
     if (view !== 'recits') {
-      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', ciel: 'à la constellation', carte: 'à la carte', metiers: 'aux métiers', questions: 'aux questions', personnalites: 'aux personnalités' }[view === 'roue' ? shape : view], pas: rang() });
+      setVenu({ ou: { cercle: 'à la roue', arbre: 'aux branches', portraits: 'aux portraits', lignees: 'aux lignées', carte: 'à la carte', metiers: 'aux métiers', questions: 'aux questions', personnalites: 'aux personnalités' }[view === 'roue' ? shape : view], pas: rang() });
     }
     setNoticeReq({ i, t: Date.now() });
     setView('recits');
@@ -431,7 +429,7 @@ export default function App() {
     const ids = suivre(P, ici.key), b = ids[Math.min(2, ids.length - 1)], p = P[ici.id], an = ((p.b || p.d || '').match(/\d{4}/) || [])[0];
     return { b, lien: relation(model, b).text.toLowerCase().replace('carole', 'Carole').replace("d'olivier", "d'Olivier"), gens: ici.lu ? ici.g : 0, de: ici.key[0] === 'c' ? 'Carole' : 'Olivier', an: an ? Math.round(+an / 10) * 10 : null };
   })();
-  // façon de regarder l'arbre : roue, branches, dessin, portraits, lignées, constellation
+  // façon de regarder l'arbre : roue, branches, dessin, portraits, lignées
   const sous = view !== 'roue' ? view : shape;
   const allerA = (k) => {
     setTools(false);
@@ -642,7 +640,6 @@ export default function App() {
             onMap={(pid, y) => { setMapReq({ person: pid || undefined, year: y, t: Date.now() }); setMapMode('lieux'); setView('carte'); }}
             onVoyage={(v) => { setMapReq({ voyage: v, t: Date.now() }); setMapMode('migrations'); setView('carte'); }} />
         )}
-        {view === 'ciel' && <Constellation model={model} selected={selected} onOpen={(id) => setSelected(id)} fontFamily={font} />}
       </main>
 
       {carte && (

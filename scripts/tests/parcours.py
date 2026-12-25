@@ -75,7 +75,7 @@ async def tel_onglets(s):
     await s.t('.onglets button:has-text("Plus")'); s.ok('« Plus » ouvert',await s.vis('.menu nav')); await s.photo('plus'); await s.t('.menu nav > button:has-text("Questions")',900); s.ok('Plus > Questions',await s.vis('.questions, .view-questions') and not await s.vis('.menu'))
     await s.back(); s.ok('retour : page précédente (Carte)',await s.vis('.map-view'),s.pg.url)
     await s.t('.onglets button:has-text("Arbre")',900); s.ok('Arbre',await s.vis('canvas.wheel'))
-    for nom,vue in (('Branches','.branches'),('Portraits','.portraits'),('Métiers','.metiers'),('Lignées','.lignees'),('Constellation','.ciel')):
+    for nom,vue in (('Branches','.branches'),('Portraits','.portraits'),('Métiers','.metiers'),('Lignées','.lignees')):
         await s.t(f'.sous-tel button:text-is("{nom}")',900); s.ok('un toucher : '+nom,await s.vis(vue)); s.ok('… et on voit où l\'on est',await s.vis('.sous-tel button.on') and await s.tx('.sous-tel button.on')==nom,await s.tx('.sous-tel button.on'))
     await s.t('.onglets button:has-text("Arbre")',900); s.ok('Arbre, déjà ouvert : revient à la roue',await s.vis('canvas.wheel'))
     await s.t('.onglets button:has-text("Plus")'); await s.pg.touchscreen.tap(200,150); await s.w(400); s.ok('toucher à côté ferme « Plus »',not await s.vis('.menu'))
@@ -159,7 +159,7 @@ async def demandes_noel(s):
         await s.go('/#v=carte',4500); await s.t('.play',100); await s.w(4000); t=await s.tx('.time-top strong'); await s.w(6500); u=await s.tx('.time-top strong'); s.ok('la frise défile en moins de dix secondes','aujourd' in u,(t,u))
     await s.go('/#v=personnalites',2500); l=await s.pg.locator('.pc-lien').all_inner_texts(); s.ok('chaque personnalité : le lien avec la famille, en une phrase',len(l)>8 and all(len(x)>30 for x in l),l[:2]); s.ok('plus de « Pour untel »',"Pour " not in ' '.join(await s.pg.locator('.pc').all_inner_texts()))
     await s.t('.persos .seg button:has-text("Olivier")',400); s.ok('côté Olivier',0<await s.n('.pc')<len(l)); await s.t('.persos .seg button:has-text("Toutes")',400); await s.t('.pl li button',600); s.ok('un cousin lointain s\'ouvre',await s.vis('.pl-plus .pc-lien')); await s.photo('personnalites')
-    await s.go('/#v=ciel',2000); await s.t('.ciel-outils button'); s.ok('constellation : on peut l\'arrêter','Faire tourner' in (await s.tx('.ciel-outils') or ''))
+    await s.go('/#v=ciel',2000); s.ok('ancien lien de la constellation : ouvre la roue',await s.vis('canvas.wheel') and not await s.vis('.ciel'))
     await s.go('/'); await (s.t('.tools-toggle') if s.tel else s.w(10)); b=s.pg.locator('button.fratries:has-text("Zoom continu")').first; s.ok('zoom continu : éteint au départ',await b.get_attribute('aria-checked')=='false'); await (b.tap() if s.tel else b.click()); await s.w(700); s.ok('… s\'allume',await b.get_attribute('aria-checked')=='true')
     await s.go('/#p=wibaux_j',3000); s.ok('… reste allumé, la recherche d\'une personne marche',await s.vis('.carte' if s.tel else '.fiche')); await s.photo('continu')
 @parcours(True)
@@ -315,7 +315,7 @@ async def liens_mac(s):
     await tirer(-900); m=await l(); s.ok('il reste un bout de roue',m<=1280-330,m); await tirer(1200); s.ok('pas plus étroite que la normale',await l()==410,await l())
     await s.t('.fiche-bord',600); s.ok('un clic sur la poignée : grande',await l()>700,await l()); await s.t('.fiche-bord',600); s.ok('un autre clic : normale',await l()==410)
     await s.pg.locator('.fiche-bord').focus(); await s.pg.keyboard.press('ArrowLeft'); await s.w(400); s.ok('au clavier',await l()==470,await l())
-    for v in ('carte','recits','portraits','questions','personnalites','lignees','metiers','ciel'):
+    for v in ('carte','recits','portraits','questions','personnalites','lignees','metiers'):
         await s.go(f'/#v={v}&p=dodet_a',1500); 
         if await s.vis('.fiche'): 
             await tirer(-200); d=await s.pg.evaluate("document.documentElement.scrollWidth-innerWidth"); s.ok(f'{v} : rien ne déborde',d<=0,d); await tirer(200)

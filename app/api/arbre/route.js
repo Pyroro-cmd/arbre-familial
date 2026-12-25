@@ -46,7 +46,7 @@ export async function GET() {
         imp: r.imp, sx: r.sex, dec: r.decorations || [], job: r.job || '', anc: r.anc || '', photo: r.photo_url || null, arc: r.archives || [], imgs: imgs[r.id] || [],
       };
     }
-    // seulement les régions : la frise, la constellation et les familles alliées sont lues dans public/data (App.js)
+    // seulement les régions : la frise et les familles alliées sont lues dans public/data (App.js)
     const A = Object.fromEntries(assets.map((a) => [a.key, a.value]));
     const geo = {
       places: Object.fromEntries(places.map((p) => [p.name, [p.lat, p.lon, p.country, p.extra || '']])),

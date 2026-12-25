@@ -23,7 +23,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
   (voir « Roue et mise en page depuis le 23 décembre 2026 » ; ce qui parle plus bas de `Wheel.js` et `Tree.js` est ancien).
 - Autres onglets : `MapView.js` (carte ; mode « Origines » avec `lib/origines.js` et
   `lib/originesLieux.js`), `Lignees.js` + `lib/lineages.js`,
-  `Recits.js` + `lib/recits.js`, `Constellation.js` (3D).
+  `Recits.js` + `lib/recits.js`.
 - `Fiche.js` : fiche d'une personne (archives et faits, photo, signalement d'erreur).
   Synthèses, dans « Sa vie » : `public/data/syntheses.json` (`{ id: [paragraphe, …] }`, 143 personnes le 24 décembre 2026), lu une fois à la première fiche ouverte ; pas dans la base Supabase. Avec une synthèse, `an` (« À savoir ») et `note` ne s'affichent pas, mais restent dans la base (sauf la petite phrase de Gérard et Bernadette) ; `unc` (« Incertain ») s'affiche toujours. Sans synthèse, ou fichier illisible : `an` et `note` comme avant.
   Les parties repliées sont des `Volet` (voir « Fiche repliée, croix et panneaux », à la fin).
@@ -92,7 +92,7 @@ Ce fichier fait partie de la mémoire partagée du projet. Il n'est pas relu à 
 
 - Accès : depuis le 12 décembre 2026, une page demande le code d'accès (une fois par
   navigateur et par an) avant d'ouvrir le site.
-- Onglets (depuis le 25 décembre 2026) : Arbre (Roue, Branches, Portraits, Métiers, Lignées, Constellation), Carte,
+- Onglets (depuis le 25 décembre 2026) : Arbre (Roue, Branches, Portraits, Métiers, Lignées), Carte,
   Anecdotes (`#v=recits`). Envoi et validation des photos sur `/photos` et `/photos/valider`.
 - Roue (`components/Wheel.js`) : chaque case affiche toutes ses lignes (nom complet, dates,
   fonction, conjoint), comme sur l'ancien site. La taille du texte est calculée sur la case
@@ -301,7 +301,7 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
 ## Onglets (trois depuis le 25 décembre 2026, Métiers est dans l'Arbre), portraits, « Ce jour-là », récits illustrés, impression, souvenirs (23 décembre 2026, Roman)
 
 - `App.js` : `VIEWS` = les trois onglets ; `SOUS` = la barre de l'onglet Arbre ; `DANS_ARBRE` = vues qui en font partie
-  (`roue`, `portraits`, `lignees`, `ciel`) ; les anciens liens `#v=lignees` et `#v=ciel` marchent. Roue ou Branches = `shape`. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
+  (`roue`, `portraits`, `lignees`) ; les anciens liens `#v=lignees` marchent ; `#v=ciel` (Constellation, supprimée le 25 décembre 2026) ouvre la roue. Roue ou Branches = `shape`. Sous 420 px de haut (téléphone couché), la roue passe à droite (`bas`).
 - `components/Portraits.js` : visages par génération (`niveau` : générations au-dessus de Carole ou d'Olivier), puis les ancêtres
   proches sans photo.
 - `lib/cejour.js` : `dateExacte` lit « 23 déc. 1903, Capinghem » ; `ceJour` donne le jour même, sinon le prochain jour où il s'est
@@ -482,7 +482,6 @@ Remplace, dans les parties plus haut, tout ce qui parle de l'échelle `STEP`, de
   `vueDe(fx, fy, u)` (le point au milieu, et ce que deux doigts ajoutent), `route` (déplacement à vitesse égale), `S.elan`. Pas pour l'impression.
 - `components/PagePersonnalites.js` (`#v=personnalites`) : la page des personnalités ; `lienPerso` (`lib/personnalites.js`) = la phrase du lien (`r` : [phrase, personne à ouvrir] ; sans `r`, un ancêtre commun). `voirToutes()` (`Personnalites.js`) y mène
   de partout. La fenêtre de l'étoile ne montre plus que les personnalités liées à la personne.
-- `Constellation.js` : un doigt déplace (`ox`, `oy`), deux doigts zooment et tournent autour d'eux (`zoomer(k, x, y, t)`) ; boutons « Faire tourner » et « Tout voir ».
 - Carte, lecture des années : huit secondes de 1300 à aujourd'hui, plus vite avant 1700 (`MapView.js`).
 
 ### Tests à refaire après un changement d'écran ou de navigation

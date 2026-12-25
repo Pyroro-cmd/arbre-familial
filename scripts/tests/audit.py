@@ -1,7 +1,7 @@
 import asyncio,json,sys,collections
 from playwright.async_api import async_playwright
 B='http://localhost:3111'
-VUES={'roue':'/','roue-carole':'/#c=carole','p-gerard':'/#p=gerard','p-wibaux':'/#p=wibaux_j','branches':'/#f=arbre','branches-g':'/#f=arbre&r=germaine','portraits':'/#v=portraits','lignees':'/#v=lignees','ciel':'/#v=ciel','carte':'/#v=carte','metiers':'/#v=metiers','recits':'/#v=recits&n=le-livre','questions':'/#v=questions','carte-p':'/#v=carte&p=wibaux_j','photos':'/photos','valider':'/photos/valider'}
+VUES={'roue':'/','roue-carole':'/#c=carole','p-gerard':'/#p=gerard','p-wibaux':'/#p=wibaux_j','branches':'/#f=arbre','branches-g':'/#f=arbre&r=germaine','portraits':'/#v=portraits','lignees':'/#v=lignees','carte':'/#v=carte','metiers':'/#v=metiers','recits':'/#v=recits&n=le-livre','questions':'/#v=questions','carte-p':'/#v=carte&p=wibaux_j','photos':'/photos','valider':'/photos/valider'}
 TAILLES={'se':(320,568,1),'iphone':(375,667,1),'iphone13':(390,664,1),'max':(430,850,1),'couche':(844,340,1),'ipad':(768,1024,1),'ipadL':(1024,768,1),'mac':(1280,720,0),'grand':(1920,1000,0)}
 JS=r"""(touch)=>{
  const out={couverts:[],petits:[],coupes:[],sansnom:[],large:0};

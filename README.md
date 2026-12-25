@@ -4,7 +4,7 @@ Site généalogique (Next.js + Supabase, hébergé sur Vercel), refait à partir
 « Arbre de Carole van Hille et Olivier Certain ».
 
 ## Ce que contient le site
-Trois onglets : **Arbre** (Roue, Branches, Portraits, Métiers, Lignées, Constellation), **Carte**, **Anecdotes**.
+Trois onglets : **Arbre** (Roue, Branches, Portraits, Métiers, Lignées), **Carte**, **Anecdotes**.
 Sur téléphone : les trois pages en bas de l'écran, avec « Plus » ; la recherche toujours ouverte en haut ; les photos sur la roue dès l'ouverture.
 Toucher quelqu'un montre sa petite fiche, avec ses parents, son conjoint et ses enfants : un toucher sur l'un d'eux y mène. On pousse la petite
 fiche vers le haut pour tout lire, on la tire vers le bas pour la réduire à une ligne, encore une fois pour la fermer ; le panneau de la carte se tire aussi. On balaie une anecdote sur le côté pour lire la suivante.
@@ -40,7 +40,6 @@ passage ouvre la fiche au bon endroit.
   peuplement de chaque région et les arrivées de peuples estimées (badge « Estimation »).
 - **Portraits** : tous les visages connus, par génération, puis les ancêtres proches dont il manque une photo.
 - **Lignées** : les 7 familles principales et 61 familles alliées, du plus ancien ancêtre à Carole ou Olivier.
-- **Constellation** : les 165 personnes les plus proches en 3D.
 - **Métiers** (dans l'Arbre) : parmi ceux qui travaillaient, la part de chaque secteur (terre, textile, commerce…), son évolution d'un siècle à l'autre, branche par branche, la place des femmes, la transmission de père en fils et les charges (échevin, bailli…). Filtres : côté Carole ou Olivier, hommes ou femmes, ancêtres directs. Classement dans `lib/metiers.js`.
 - **Anecdotes** : les notices d'historien, avec leur fiabilité et des images (portraits des personnages, document ancien ou lieu ; toucher un document l'ouvre en grand) ; sur
   grand écran, une première anecdote tirée au hasard est ouverte ; « Anecdote précédente » et « Anecdote suivante » suivent l'ordre du temps,
@@ -141,7 +140,7 @@ remplie chaque nuit par la fonction Supabase `moissonneuse` (`supabase/functions
 
 ## Vue Arbre
 
-Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, « Les deux / Carole / Olivier » choisit le départ), Portraits, Lignées, Constellation.
+Barre de l'onglet Arbre : Roue (`components/Roue.js`), Branches (`components/Branches.js`, « Les deux / Carole / Olivier » choisit le départ), Portraits, Lignées.
 
 **Retour et liens** : le bouton « retour » du téléphone ferme la fiche, le menu ou l'image, puis revient à l'écran d'avant. L'adresse de la page peut être
 envoyée à quelqu'un : elle ouvre la même personne ou la même anecdote, même après la page du code.

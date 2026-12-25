@@ -779,16 +779,6 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .bar-legend { display: flex; gap: 14px; font-size: 13px; color: var(--mute); }
 .bar-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
 
-/* ---------- constellation ---------- */
-.ciel { position: absolute; inset: 0; background: #1B2C36; }
-.view-ciel .barre { background: var(--paper); }
-.ciel canvas { display: block; touch-action: none; }
-.ciel-intro { position: absolute; left: 20px; top: 76px; max-width: 340px; color: #DCE6EA; }
-.ciel-intro { transition: opacity 0.25s; pointer-events: none; }
-.ciel-intro.efface { opacity: 0; }
-.ciel-intro h2 { margin: 0; font: 700 30px var(--display); color: #fff; }
-.ciel-intro p { margin: 6px 0 0; font-size: 14px; color: #B4C4CC; }
-
 /* ---------- petits écrans ---------- */
 @media (max-width: 960px) {
   .top { grid-template-columns: auto 1fr auto; gap: 0 16px; padding: 0 16px 10px; }
@@ -818,8 +808,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
   .search input { height: 44px; font-size: 16px; }
   .results { position: fixed; top: 60px; left: 8px; right: 8px; max-height: calc(100dvh - 76px); }
   .results button { min-height: 44px; }
-  .a-sous :is(.lignees, .ciel, .metiers) { inset: 48px 0 0; }
-  .ciel-intro { top: 12px; }
+  .a-sous :is(.lignees, .metiers) { inset: 48px 0 0; }
   .wheel-tools { left: 8px; right: 8px; width: auto; gap: 8px; padding: 14px 16px; }
   .wheel-tools.closed { right: auto; }
   .wheel-tools.closed .tools-toggle { height: 44px; }
@@ -940,7 +929,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 }
 /* la fiche ouverte ne cache rien : la page se range à sa gauche (sur téléphone, elle passe par-dessus) */
 @media (min-width: 761px) {
-  .has-fiche :is(.recits, .metiers, .lignees, .map-view, .ciel) { right: var(--fiche, 410px); }
+  .has-fiche :is(.recits, .metiers, .lignees, .map-view) { right: var(--fiche, 410px); }
 }
 /* tablette et petit ordinateur : avec une fiche, le menu de la page laisse la place à son contenu */
 @media (min-width: 761px) and (max-width: 1100px) {
@@ -959,8 +948,6 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 @media (min-width: 761px) and (max-height: 500px) {
   .map-panel { top: 8px; left: 8px; max-height: calc(100% - 84px); padding: 10px 14px 12px; gap: 8px; }
   .map-dit .hint { display: none; }
-  .ciel-intro span { display: none; }
-  .ciel-intro { max-width: 250px; }
 }
 /* au doigt : de quoi toucher sans viser */
 @media (pointer: coarse) {
