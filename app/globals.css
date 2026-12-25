@@ -363,6 +363,25 @@ p .info-i, .tip .info-i { width: 17px; height: 17px; margin-top: -3px; font-size
 .row dd { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.35; }
 .row .linkbtn { font: inherit; text-align: left; }
 .details { display: grid; gap: 10px; margin: 0; }
+/* indice de fiabilité : une ligne sous les quatre repères, qui s'ouvre au toucher */
+.fiab { margin: -12px 4px 14px; }
+.fiab > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; list-style: none; }
+.fiab > summary::-webkit-details-marker { display: none; }
+.fiab-nom { color: var(--mute); font-size: 13px; }
+.fiab .fiab-note { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 3px 12px; font-size: 14px; white-space: nowrap; }
+.jauge { display: inline-flex; gap: 2px; }
+.jauge i { width: 8px; height: 10px; border-radius: 2px; background: currentColor; opacity: 0.22; }
+.jauge i.on { opacity: 1; }
+.fiab > summary .ico { flex: none; margin-left: -2px; color: var(--lien); transition: transform 0.2s; }
+.fiab[open] > summary .ico { transform: rotate(90deg); }
+.fiab-detail { padding: 2px 0 12px; font-size: 15px; }
+.fiab-detail p { margin: 0 0 8px; }
+.fiab-detail ul { margin: 0 0 10px; padding: 0; list-style: none; font-size: 14px; }
+.fiab-detail li { display: grid; grid-template-columns: 84px 1fr; padding: 4px 0; }
+.fiab-detail li > :first-child { color: var(--mute); }
+.fiab-detail li > :last-child { font-weight: 600; }
+.fiab-detail li > .fiab-1 { font-weight: 400; }
+.fiab-detail .arc-aide { margin: 0; }
 .vie-courte { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; }
 .sa-vie > p { margin: 0 0 10px; }
 .vie-suite { min-height: 32px; font-size: 15px; }
@@ -982,6 +1001,7 @@ button.met-bar:hover, .met-bar.on { background: var(--soft); }
 .conf-sur { background: #DBECE9; color: #1F5F57; }
 .conf-probable { background: #F8EDD0; color: #6B4F10; }
 .conf-averifier { background: #F8E0D8; color: #93351B; }
+.conf-confirmer { background: #E3ECEF; color: #46575F; }
 .archives .retirer { display: block; font-size: 13px; color: var(--mute); margin-top: 2px; }
 .retirer-form { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; font-size: 13px; }
 .retirer-form input { font-size: 13px; padding: 3px 6px; }

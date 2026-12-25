@@ -1115,7 +1115,7 @@ Il cite chaque acte, page par page, et les relevés du GGHSM (groupement généa
   (Octeville, 25 octobre 1707, vue 112 ; Fontaine-la-Mallet, 23 janvier 1734, vue 24).
 - **Relevés seulement, à contrôler** : mariages de 1670 (Certain-Pillette), 1676 (Certain-Pion) et 1717 (Certain-Maugis) ; Marie Lefebvre morte en mars 1676 à 57 ans ; Guion (1647), Ysabeau (1654, hors mariage), Marie (1672),
   Jean (1679), **François (23 mai 1681)**, Guillaume (1688), Jean et Anne morts en octobre 1693, Jeanne Tabare morte en mai 1704. Références des relevés : R-M-351-1 et R-BS-351-1.
-- **Mère de François, marié en 1701** : très probablement Jeanne Tabare (baptême de 1681, aucun autre François parmi les treize enfants de Guillaume). Le lien n'est **pas remis** : Nils l'avait retiré le 24 décembre, question posée à Roman.
+- **Mère de François, marié en 1701** : très probablement Jeanne Tabare (baptême de 1681, aucun autre François parmi les treize enfants de Guillaume). Le lien n'est **pas remis** : Roman suit l'avis de Nils (25 décembre 2026). À revoir si l'acte de 1681 ou un acte qui nomme sa mère est lu.
 - **Les deux François séparés** : au mariage de 1705, le rond barré est celui de l'oncle, la croix simple celle du « cousin ». Jeanne Maugis est la seconde femme de l'oncle (« veuf de Jeanne Pion » en 1717), pas du neveu. L'enterrement de 1726
   (17 août, et non 14) reste à attribuer.
 - **Robert**, qui signe de 1696 à 1705, est le fils de François et de Jeanne Pion. **Jean** (v. 1680-1738), veuf d'Étiennette Baril, est très probablement le fils de Guillaume né en novembre 1679.

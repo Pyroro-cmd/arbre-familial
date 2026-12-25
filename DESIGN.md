@@ -97,7 +97,7 @@ texte en 400. Tailles : 13, 14, 15, 17, 20, 24, 30 px (11 pour les légendes d'i
 - **L'essentiel d'abord** (Roman, 24 décembre 2026 : « imaginer un parcours utilisateur classique »). Chaque page répond à une question dans l'ordre où un cousin se la pose, et le
   détail s'ouvre au toucher. Une page = une idée en haut, un seul bouton foncé, le reste plus discret ; pas deux fois la même information.
   - **Fiche** (Roman, 25 décembre 2026 : « beaucoup d'informations partout, il faut les garder mais hiérarchiser »), trois niveaux :
-    1. **visible tout de suite** : qui (photo, nom d'usage, lien, dates et métier) ; né, mort, marié, enfants, sur deux colonnes ; sa vie, le premier paragraphe seulement, puis « Lire la suite » ;
+    1. **visible tout de suite** : qui (photo, nom d'usage, lien, dates et métier) ; né, mort, marié, enfants, sur deux colonnes ; la **fiabilité** en une ligne (quatre petits traits et un mot, le détail au toucher) ; sa vie, le premier paragraphe seulement, puis « Lire la suite » ;
        une anecdote ; « Ses ancêtres » et « Ses lieux » ;
     2. **replié, une ligne par partie** : une icône, un titre, et dessous ce qu'on y trouve (« 5 éléments, de 1854 à 1930 »). Archives et faits, sa famille (dans cet ordre, Nils), autres anecdotes,
        personnalités liées, images, distinctions, en savoir plus (nom complet, époque, sources) ;

@@ -256,6 +256,15 @@ async def simuler(ctx):
         return await route.fulfill(status=201,headers=c,json={'Key':'x','Id':'1'})
     await ctx.route('**/*supabase.co/**',r); await ctx.route('**/api/souvenirs',r); await ctx.route('**/api/photo-url',r)
     await ctx.route('**/api/souvenirs?**',lambda q:q.fulfill(json={'souvenirs':[]}))
+@parcours()
+async def fiabilite(s):
+    async def fiche(i):
+        await s.go('/'); await s.go('/#p='+i)
+        if s.tel and await s.vis('.carte-actions .plein'): await s.t('.carte-actions .plein')
+    await fiche('co_certaing'); s.ok('indice de fiabilité sur la fiche','bien prouvée' in (await s.tx('.fiab summary') or ''),await s.tx('.fiab summary'))
+    await s.t('.fiab summary',300); s.ok('le détail s\'ouvre',await s.vis('.fiab-detail li') and 'acte lu' in (await s.tx('.fiab-detail') or ''))
+    await fiche('fv_pollet1577'); await s.t('.fiab summary',300); await s.t('.fiab-detail .linkbtn'); s.ok('« Voir le doute » mène à l\'explication',await s.vis('.unc'))
+
 async def main():
     async with async_playwright() as p:
         b=await (p.webkit.launch() if ENG=='webkit' else p.chromium.launch(args=['--use-gl=swiftshader']))

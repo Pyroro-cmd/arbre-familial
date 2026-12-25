@@ -17,6 +17,7 @@ import Rond from './Rond';
 import Croix from './Croix';
 import { shortName, metierEcrit } from '@/lib/names';
 import { cleDe, deQui } from '@/lib/roue';
+import { fiabilite, explique, NIVEAUX } from '@/lib/fiabilite';
 
 // « Archives et faits » : une seule liste, du plus ancien au plus récent (demande de Nils, 23 décembre 2026). `d` est la date
 // de tri (AAAA, AAAA-MM ou AAAA-MM-JJ) ; sans date, à la fin. `pos` garde la place dans la base : « Retirer » s'en sert.
@@ -158,6 +159,29 @@ function Confiance({ conf }) {
   return <span className={'conf conf-' + cls} title={conf ? `Indice de confiance : ${conf} sur 100` : 'Information à vérifier'}>{label}</span>;
 }
 
+// Indice de fiabilité de toute la fiche (Roman, 25 décembre 2026) : quatre traits et un mot ; au toucher, d'où vient chaque information.
+function Fiabilite({ p, P, onDoute }) {
+  const f = useMemo(() => fiabilite(p, P), [p, P]);
+  const n = NIVEAUX[f.niveau] || { mot: 'connue de la famille', cls: 'confirmer' };
+  return (
+    <details className="fiab">
+      <summary>
+        <span className="fiab-nom">Fiabilité</span>
+        <span className={'conf fiab-note conf-' + n.cls}>
+          {f.niveau > 0 && <span className="jauge" aria-hidden="true">{[1, 2, 3, 4].map((i) => <i key={i} className={i <= f.niveau ? 'on' : undefined} />)}</span>}
+          {n.mot}
+        </span>
+        <Icone n="droite" t={18} />
+      </summary>
+      <div className="fiab-detail">
+        <p>{explique(f)}{f.doute && <> <button className="linkbtn" onClick={onDoute}>Voir le doute</button></>}</p>
+        {f.faits.length > 0 && <ul>{f.faits.map(([nom, v, mots]) => <li key={nom}><span>{nom}</span><span className={'fiab-' + v}>{mots}</span></li>)}</ul>}
+        {f.niveau > 0 && <p className="arc-aide">Indice calculé d'après les sources de cette fiche. Il monte quand un acte est ajouté.</p>}
+      </div>
+    </details>
+  );
+}
+
 // « Ce n'est pas la bonne personne » : retire l'élément (code de l'administrateur).
 function Retirer({ id, pos, texte, onDone }) {
   const [open, setOpen] = useState(false);
@@ -289,6 +313,11 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
     setOuverts((o) => ({ ...o, [k]: true }));
     setTimeout(() => { const e = document.getElementById(k); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 0);
   };
+  // l'explication d'un doute est à la fin de l'histoire : on la déplie et on y va
+  const voirDoute = () => {
+    setVieOuverte(true);
+    setTimeout(() => { const e = boite.current && boite.current.querySelector('.unc'); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 60);
+  };
   const volet = (k) => ({ id: k, ouvert: ouverts[k], onBascule: (v) => setOuverts((o) => (!!o[k] === v ? o : { ...o, [k]: v })) });
   const combien = (n, un, des) => (n ? `${n} ${n > 1 ? des : un}` : '');
   const annees = archives.map((x) => +x.d.slice(0, 4)).filter(Boolean);
@@ -324,6 +353,7 @@ export default function Fiche({ model, id, onOpen, onClose, onMap, onNotice, inW
         <Row label={p.sx === 'F' ? 'Mariée' : 'Marié'}>{p.sp || (p.spl.length > 0 && p.spl.map((x, i) => <span key={x.id}>{i > 0 && ', '}{P[x.id] ? <button className="linkbtn" onClick={() => onOpen(x.id)}>{shortName(P, x.id)}</button> : x.n}</span>))}</Row>
         <Row label="Enfants">{p.ch.length > 0 && <button className="linkbtn" onClick={() => aller('f-famille')}>{p.ch.length > 1 ? `${p.ch.length} connus` : p.ch[0].n && P[p.ch[0].id] ? shortName(P, p.ch[0].id) : 'un connu'}</button>}</Row>
       </dl>
+      <Fiabilite key={'fiab-' + id} p={p} P={P} onDoute={voirDoute} />
 
       <section id="f-vie" className="sa-vie">
         {/* Une seule histoire (Nils, 24 décembre 2026) : la synthèse quand il y en a une, sinon « À savoir » et la note. Les deux restent dans la base. */}

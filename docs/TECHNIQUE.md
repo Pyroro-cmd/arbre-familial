@@ -454,3 +454,13 @@ Dans `scripts/tests/` (Python, Playwright, moteurs WebKit = Safari et Chromium ;
 `parcours.py` (281 contrôles : un membre de la famille qui se promène), `audit.py` (boutons couverts, textes coupés, débordements, accessibilité, 9 tailles d'écran),
 `hasard.py` (touchers au hasard), `glisse.py` (pousser, tirer, balayer), `pannes.py` (base, carte ou images en panne). Ils visent `http://localhost:3111`, une copie du site **sans** `middleware.js`.
 
+## Indice de fiabilité d'une fiche (25 décembre 2026, Roman)
+
+- Une ligne sous l'essentiel de chaque fiche (`Fiabilite` dans `components/Fiche.js`), qui s'ouvre au toucher. Calcul : `lib/fiabilite.js`, dans le navigateur ; **rien dans la base**, donc rien à remplir : l'indice monte
+  quand on ajoute un élément daté dans « Archives et faits ».
+- Il juge ce qui est affiché, pas ce qui manque : naissance, parents (comptent double), mariage, décès. Chacun vaut 3 (acte lu, élément `conf` 80 et plus), 2 (relevé, index, table, presse, papier de famille, calcul d'après un acte)
+  ou 1 (arbre en ligne). La source est reconnue par son texte `s` et son adresse `u` (`valeurSource`) : **écrire « relevé », « index » ou « table » dans `s` quand l'acte lui-même n'a pas été lu**.
+- Un acte est rattaché à la bonne étape par son année `d` et ses mots (« Baptême », « enterré »…) ; un mariage doit citer la personne ; les parents sont prouvés si leur prénom est dans le texte de l'acte.
+- Niveaux : bien prouvée (85 % des points et plus), en partie prouvée (55 % et plus, ou un doute écrit dans « Incertain » : peut-être, probable, à prouver), à confirmer, douteuse (« Incertain » dit que les dates sont impossibles ou incohérentes).
+  « Connue de la famille » : personnes proches sans date de décès ni document (générations 0 et 1, ou nées depuis 1925). Jusqu'aux grands-parents de Carole et d'Olivier, les parents sont « connus de la famille ».
+- Le 25 décembre 2026 : 243 bien prouvées, 599 en partie, 2 570 à confirmer, 41 douteuses, 29 connues de la famille. Pas de `(?<!…)` dans les expressions : les iPhone d'avant iOS 16.4 ne les lisent pas.

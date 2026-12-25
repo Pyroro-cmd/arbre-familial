@@ -88,6 +88,9 @@ Tout est dans une seule liste, du plus ancien au plus récent (champ `d`, date d
 En haut de la fiche, une ligne courte entre parenthèses donne le métier et les mandats (champ `job`).
 Les ajouts sont tracés dans `scripts/archives/` (un fichier JSON lisible et le SQL appliqué, par date).
 
+Chaque fiche a un indice de fiabilité (« bien prouvée », « en partie prouvée », « à confirmer », « douteuse »), calculé d'après ses sources ; le toucher montre d'où viennent
+la naissance, les parents, le mariage et le décès (`lib/fiabilite.js`).
+
 Images d'archives et indice de confiance (plan `docs/PLAN-ARCHIVES.md`) : un élément peut porter
 `img` (chemin dans le compartiment public `documents`) et `conf` (0 à 100). La fiche montre alors
 l'image directement et un badge « sûr » (80 et plus), « probable » (50 à 79) ou « à vérifier ».
