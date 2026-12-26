@@ -100,7 +100,7 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N13 | Famille Certain, XIXe et XXe siècles : recensements par nom (FranceArchives, Paris 1926-1936), brevets et marques, prisonniers de 1914-1918. Les registres de Bléville sont suivis dans une autre discussion de Nils | foyers et adresses trouvés, ou recherche close | fait : Le Havre 1841-1861, Paris 1926-1936, Cormeilles 1911, brevets (Nils, 26 décembre) ; restent les prisonniers de 1914-1918 |
 | N14 | Recensements par nom (FranceArchives) hors Certain : Besnard, Vimont, Dodet, Cuginaud, Grivot, Fery, Pennehouat, Lepoutre, van Hille en France ; puis BelgicaPress (van Hille) et brevets de l'INPI (Wibaux, Lepoutre, Rabourdin) | foyers trouvés ou recherche close | en cours (Nils, 26 décembre) : Lepoutre, Fery, Besnard, INPI et Dodet faits ; restent Cuginaud (site coupé jusqu'au 27), Pennehouat, BelgicaPress |
 
-## Recherches en deux moitiés (proposé par Nils le 26 décembre 2026, réponse de Roman attendue)
+## Recherches en deux moitiés (proposé par Nils, accepté par Roman le 26 décembre 2026)
 
 Découpé par grands ensembles d'archives, pour ne jamais lire le même registre à deux. « À prolonger » = ancêtres jusqu'à la
 8e génération à qui il manque au moins un parent. Des ancêtres sont communs à plusieurs branches : les totaux ne s'ajoutent pas.
