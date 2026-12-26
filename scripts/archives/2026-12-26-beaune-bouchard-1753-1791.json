@@ -1,0 +1,684 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Beaune, 1753 à 1791 : neuf actes",
+ "fiches_creees": {
+  "merandon_an": {
+   "n": "Antoine Merandon",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Marthe Bonvoux",
+     "id": "fv_bonvoux1708"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicole Merandon",
+     "id": "merandon_n"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jpf"
+    }
+   ],
+   "unc": "Nommé « Antoine Merandon fils » en 1759, quand il est le parrain de son neveu Antoine Bouchard, puis présent à l’enterrement de sa sœur Nicole, en 1769. Sa mère est très probablement Marthe Bonvoux, la première femme de son père, car il signe déjà en 1753 ; sa naissance reste à trouver.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1753-02-26",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1753-1757, FRAD021EC 57/047, vue 27-28 ; lu le 26 décembre 2026",
+     "t": "Mariage de Joseph Bouchard, marchand, et de Nicole Merandon à Beaune, le 26 février 1753. Lui est majeur, fils de Michel Bouchard, marchand à Beaune, et de Marie Gaillard, tous deux présents. Elle est mineure, fille d’Antoine Merandon, marchand, et de Marthe Bonvoux, déjà morte. Son père est malade : il a donné son accord la veille devant le notaire Virely, et le marchand drapier Guillaume Boucheron le remplace. Une seule annonce a été faite à l’église, les deux autres sont dispensées. Témoins : le notaire Virely, un maître chirurgien, des marchands et un tailleur de pierre. Les mariés et Marie Gaillard signent, ainsi qu’Antoine et Jean Philibert Merandon, sans doute les frères de la mariée.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276537&vue=27",
+     "conf": 3
+    },
+    {
+     "d": "1769-02-12",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1769-1771, FRAD021EC 57/053, vue 77 ; lu le 26 décembre 2026",
+     "t": "Enterrement de Nicole Merandon, femme de Joseph Bouchard, négociant, à Beaune, le 12 février 1769. Elle est morte la veille, à environ 38 ans. Son fils Antoine est présent et signe « Antoine Joseph Bouchard » : il a neuf ans. Les deux frères de la morte, Antoine et Jean Philibert Merandon, marchands, sont là aussi.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276687&vue=77",
+     "conf": 3
+    }
+   ]
+  },
+  "merandon_jb": {
+   "n": "Jean Baptiste Merandon",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philibert Merandon",
+     "id": "fv_merandon1669"
+    },
+    {
+     "n": "Maurice Ruffier",
+     "id": "fv_ruffier0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ],
+   "unc": "Connu par l’enterrement de son père, en 1756. C’est peut-être le même homme que son frère « Jean Philibert », nommé seulement en 1731.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand à Autun",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1756-03-26",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1753-1757, FRAD021EC 57/047, vue 486 ; lu le 26 décembre 2026",
+     "t": "Enterrement de Philibert Merandon, marchand mercier, à Beaune, le 26 mars 1756, à environ 87 ans. Il a été « surpris par la mort », et n’a pu recevoir que l’extrême-onction. Quatre fils sont présents et signent : Antoine, Michel et Joseph, marchands à Beaune, et Jean Baptiste, marchand à Autun.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276537&vue=486",
+     "conf": 3
+    }
+   ]
+  },
+  "merandon_jpf": {
+   "n": "Jean Philibert Merandon",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Marthe Bonvoux",
+     "id": "fv_bonvoux1708"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicole Merandon",
+     "id": "merandon_n"
+    },
+    {
+     "n": "Antoine Merandon",
+     "id": "merandon_an"
+    }
+   ],
+   "unc": "Connu par l’enterrement de sa sœur Nicole, en 1769. Sa mère est très probablement Marthe Bonvoux, la première femme de son père, car il signe déjà en 1753 ; sa naissance reste à trouver. Ne pas le confondre avec son oncle, du même nom.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1753-02-26",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1753-1757, FRAD021EC 57/047, vue 27-28 ; lu le 26 décembre 2026",
+     "t": "Mariage de Joseph Bouchard, marchand, et de Nicole Merandon à Beaune, le 26 février 1753. Lui est majeur, fils de Michel Bouchard, marchand à Beaune, et de Marie Gaillard, tous deux présents. Elle est mineure, fille d’Antoine Merandon, marchand, et de Marthe Bonvoux, déjà morte. Son père est malade : il a donné son accord la veille devant le notaire Virely, et le marchand drapier Guillaume Boucheron le remplace. Une seule annonce a été faite à l’église, les deux autres sont dispensées. Témoins : le notaire Virely, un maître chirurgien, des marchands et un tailleur de pierre. Les mariés et Marie Gaillard signent, ainsi qu’Antoine et Jean Philibert Merandon, sans doute les frères de la mariée.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276537&vue=27",
+     "conf": 3
+    },
+    {
+     "d": "1769-02-12",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1769-1771, FRAD021EC 57/053, vue 77 ; lu le 26 décembre 2026",
+     "t": "Enterrement de Nicole Merandon, femme de Joseph Bouchard, négociant, à Beaune, le 12 février 1769. Elle est morte la veille, à environ 38 ans. Son fils Antoine est présent et signe « Antoine Joseph Bouchard » : il a neuf ans. Les deux frères de la morte, Antoine et Jean Philibert Merandon, marchands, sont là aussi.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276687&vue=77",
+     "conf": 3
+    }
+   ]
+  },
+  "morelot_je": {
+   "n": "Jeanne Étiennette Morelot",
+   "b": "10 octobre 1753, Beaune",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Denis Blaise Morelot",
+     "id": "fv_morelot1715"
+    },
+    {
+     "n": "Jeanne Goudelet",
+     "id": "fv_goudelet1715"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Simon Étienne Hugues Morelot",
+     "id": "morelot_s"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1753-10-10",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1753-1757, FRAD021EC 57/047, vue 70 ; lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Jeanne Étiennette Morelot, fille de Denis Morelot, maître chirurgien, et de Jeanne Goudelet, à Beaune, le 10 octobre 1753. Parrain : Étienne Morelot, prêtre qui dessert l’église Saint-Martin de Beaune ; marraine : Jeanne Cardeur. Le père et le parrain signent.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276537&vue=70",
+     "conf": 3
+    }
+   ]
+  }
+ },
+ "avant": {
+  "apj": {
+   "arc": [
+    {
+     "d": "1785",
+     "k": "fait",
+     "s": "Wikipédia (anglais)",
+     "t": "Sous sa direction, la maison prend le nom de Bouchard Père et Fils (1785 selon Wikipédia ; 1811 selon d'autres sources).",
+     "u": "https://en.wikipedia.org/wiki/Bouchard_P%C3%A8re_et_Fils"
+    },
+    {
+     "d": "1791",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1791, lors de la vente des biens nationaux, il acquiert la « Vigne de l'Enfant Jésus » (3,91 ha au cœur de Beaune Grèves), ancienne propriété des Carmélites, ainsi que des parcelles du Clos Saint-Landry et des Teurons.",
+     "u": "https://medias.bouchard-pereetfils.com/files/default/user-1/bpf-t2sheets-en-beaune-les-greves-vej-67507fa0f39b9405533061.pdf"
+    },
+    {
+     "d": "1782-10-22",
+     "k": "document",
+     "s": "Cercle généalogique de la Côte-d'Or, relevé, sur Filae",
+     "t": "Mariage d'Antoine Philibert Joseph Bouchard et de Rose Judith Dechaux à Savigny-lès-Beaune, le 22 octobre 1782. Parents : Joseph Bouchard et Nicole Merandon ; Bernard Dechaux et Théodorine Maufoux.",
+     "u": "https://www.filae.com/viewer?filaeDocId=DFA5C26A-C8CC-4510-9073-9E73A8C160AD&idActe=C09AFB15-ABDD-45DA-B86C-1AD4BB9EF49F&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1793-11-22",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1793, sur Filae",
+     "t": "François Théodore Bouchard, leur fils, meurt tout petit à Beaune en novembre 1793 ; acte daté du 22 novembre.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5C596E2A-D1D0-475D-AF40-CFB9363BCF01&idActe=5B3EE487-9782-4BB8-A221-7B5D507D1562&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1860-01-27",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Dechaux ; acte pas encore lu",
+     "t": "Il meurt à Beaune le 27 janvier 1860, à 100 ans. Sa famille l'appelle « le Centenaire ». Né sous Louis XV, il a connu la Révolution, où il est officier municipal en 1794, puis les deux Napoléon.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/08/19/10287845.html",
+     "conf": 75
+    },
+    {
+     "d": "1759-04-04",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1757-1760, FRAD021EC 57/048, vue 238 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Philibert Joseph Bouchard à Beaune, le 4 avril 1759 ; il est né la veille. Il est fils de Joseph Bouchard, marchand à Beaune, et de Nicole Merandon. Parrain : Antoine Merandon fils ; marraine : Philiberte Levesque, femme d’Antoine Merandon, marchand. Le père signe.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276562&vue=238",
+     "conf": 3
+    }
+   ]
+  },
+  "apj_sib0": {
+   "unc": "",
+   "arc": null,
+   "note": ""
+  },
+  "bernard": {
+   "arc": [
+    {
+     "d": "1820",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "En 1820, il devient propriétaire du château de Beaune, forteresse construite sur ordre de Louis XI ; la famille transforme ses galeries souterraines en caves de vieillissement.",
+     "u": "https://bouchard-pereetfils.com/en/le-domaine"
+    },
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "dechaux_b": {
+   "arc": [
+    {
+     "d": "1748-07-22",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Dechaux ; actes pas encore lus",
+     "t": "Docteur en médecine et fils d'un maître en chirurgie de Dijon, il épouse Théodorine Françoise Maufoux à Savigny-lès-Beaune le 22 juillet 1748. Il devient doyen du Collège de médecine de Dijon. L'un de leurs fils, François Théodore, est médecin à son tour ; un autre, Jean-Baptiste, avocat, traduit les œuvres du roi de Suède Gustave III.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/08/19/10287845.html",
+     "conf": 75
+    }
+   ]
+  },
+  "dechaux_r": {
+   "arc": [
+    {
+     "d": "1782-10-22",
+     "k": "document",
+     "s": "Cercle généalogique de la Côte-d'Or, relevé, sur Filae",
+     "t": "Mariage d'Antoine Philibert Joseph Bouchard et de Rose Judith Dechaux à Savigny-lès-Beaune, le 22 octobre 1782. Parents : Joseph Bouchard et Nicole Merandon ; Bernard Dechaux et Théodorine Maufoux.",
+     "u": "https://www.filae.com/viewer?filaeDocId=DFA5C26A-C8CC-4510-9073-9E73A8C160AD&idActe=C09AFB15-ABDD-45DA-B86C-1AD4BB9EF49F&baseType=2&withImage=false",
+     "conf": 80
+    },
+    {
+     "d": "1793-11-22",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1793, sur Filae",
+     "t": "François Théodore Bouchard, leur fils, meurt tout petit à Beaune en novembre 1793 ; acte daté du 22 novembre.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5C596E2A-D1D0-475D-AF40-CFB9363BCF01&idActe=5B3EE487-9782-4BB8-A221-7B5D507D1562&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1795-09-20",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, naissances an III, sur Filae",
+     "t": "Naissance d'Adolphe Bouchard à Beaune le 20 septembre 1795, fils d'Antoine Philibert Joseph Bouchard, 36 ans, et de Rose Judith Dechaux.",
+     "u": "https://www.filae.com/viewer?filaeDocId=5200D5D8-941A-42A2-BF27-183585BE2C87&idActe=263E0DFA-40B9-4B43-93BD-2F8F1606C16D&baseType=4&withImage=true",
+     "conf": 85
+    }
+   ]
+  },
+  "fv_bonvoux1708": {
+   "arc": [
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 11 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Antoine Merandon, marchand, et de Marthe Bonvoux à Beaune, le 9 janvier 1731. Lui est fils de Philibert Merandon, marchand, et de Maurice Ruffier. Elle est fille d’Antoine Bonvoux, marchand potier d’étain à Bagnols (Bagnols-sur-Cèze, Gard), et d’Élisabeth Germain. Son père n’est pas là : il a envoyé son accord écrit. Il est aussi le contrôleur de tous les ouvrages d’étain de Bagnols et de Pont-Saint-Esprit. Les papiers du marié viennent du diocèse de Tarentaise, en Savoie. Témoins : le père du marié, qui ne sait pas signer, et ses trois frères, Michel, marchand à Champagny « en Savoye », Jean Philibert et Joseph ; Nicolas Courtot, marchand, oncle de la mariée, Pierre Bonvoux et Jean Marashuel, ses parents.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=11",
+     "conf": 3
+    },
+    {
+     "d": "1731-11-07",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 50 ; lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Nicole Merandon, fille d’Antoine Merandon, marchand à Beaune, et de Marthe Bonvoux, à Beaune, le 7 novembre 1731. Parrain : Nicolas Courtot, marchand ; marraine : Nicole Ruffier, femme de Michel Merandon, marchand, remplacée ce jour-là par Sébastienne Bonvoux.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=50",
+     "conf": 3
+    }
+   ],
+   "ch": [
+    {
+     "id": "merandon_n",
+     "n": "Nicole Merandon"
+    }
+   ]
+  },
+  "fv_goudelet1715": {
+   "arc": [
+    {
+     "d": "1751-05-18",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1750-1752, FRAD021EC 57/046, vue 280 ; lu le 26 décembre 2026",
+     "t": "Baptême de Simon Étienne Hugues Morelot, fils d’un maître chirurgien de Beaune et de Jeanne Goudelet, à Beaune, le 18 mai 1751. Le parrain est un prêtre et curé de la famille Morelot ; la marraine est une dame Gillotte, veuve. L’encre a traversé la page : plusieurs mots sont difficiles à lire.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276512&vue=280",
+     "conf": 2
+    }
+   ],
+   "ch": [
+    {
+     "id": "morelot_s",
+     "n": "Simon Étienne Hugues Morelot"
+    }
+   ]
+  },
+  "fv_merandon1669": {
+   "d": "1756, Beaune",
+   "job": "Marchand",
+   "arc": [
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 11 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Antoine Merandon, marchand, et de Marthe Bonvoux à Beaune, le 9 janvier 1731. Lui est fils de Philibert Merandon, marchand, et de Maurice Ruffier. Elle est fille d’Antoine Bonvoux, marchand potier d’étain à Bagnols (Bagnols-sur-Cèze, Gard), et d’Élisabeth Germain. Son père n’est pas là : il a envoyé son accord écrit. Il est aussi le contrôleur de tous les ouvrages d’étain de Bagnols et de Pont-Saint-Esprit. Les papiers du marié viennent du diocèse de Tarentaise, en Savoie. Témoins : le père du marié, qui ne sait pas signer, et ses trois frères, Michel, marchand à Champagny « en Savoye », Jean Philibert et Joseph ; Nicolas Courtot, marchand, oncle de la mariée, Pierre Bonvoux et Jean Marashuel, ses parents.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=11",
+     "conf": 3
+    }
+   ],
+   "ch": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ]
+  },
+  "fv_merandon1700": {
+   "arc": [
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 11 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Antoine Merandon, marchand, et de Marthe Bonvoux à Beaune, le 9 janvier 1731. Lui est fils de Philibert Merandon, marchand, et de Maurice Ruffier. Elle est fille d’Antoine Bonvoux, marchand potier d’étain à Bagnols (Bagnols-sur-Cèze, Gard), et d’Élisabeth Germain. Son père n’est pas là : il a envoyé son accord écrit. Il est aussi le contrôleur de tous les ouvrages d’étain de Bagnols et de Pont-Saint-Esprit. Les papiers du marié viennent du diocèse de Tarentaise, en Savoie. Témoins : le père du marié, qui ne sait pas signer, et ses trois frères, Michel, marchand à Champagny « en Savoye », Jean Philibert et Joseph ; Nicolas Courtot, marchand, oncle de la mariée, Pierre Bonvoux et Jean Marashuel, ses parents.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=11",
+     "conf": 3
+    },
+    {
+     "d": "1731-11-07",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 50 ; lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Nicole Merandon, fille d’Antoine Merandon, marchand à Beaune, et de Marthe Bonvoux, à Beaune, le 7 novembre 1731. Parrain : Nicolas Courtot, marchand ; marraine : Nicole Ruffier, femme de Michel Merandon, marchand, remplacée ce jour-là par Sébastienne Bonvoux.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=50",
+     "conf": 3
+    }
+   ],
+   "ch": [
+    {
+     "id": "merandon_n",
+     "n": "Nicole Merandon"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ]
+  },
+  "fv_morelot1715": {
+   "arc": [
+    {
+     "d": "1751-05-18",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1750-1752, FRAD021EC 57/046, vue 280 ; lu le 26 décembre 2026",
+     "t": "Baptême de Simon Étienne Hugues Morelot, fils d’un maître chirurgien de Beaune et de Jeanne Goudelet, à Beaune, le 18 mai 1751. Le parrain est un prêtre et curé de la famille Morelot ; la marraine est une dame Gillotte, veuve. L’encre a traversé la page : plusieurs mots sont difficiles à lire.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276512&vue=280",
+     "conf": 2
+    }
+   ],
+   "ch": [
+    {
+     "id": "morelot_s",
+     "n": "Simon Étienne Hugues Morelot"
+    }
+   ]
+  },
+  "fv_ruffier0": {
+   "ch": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ]
+  },
+  "gaillard_m": {
+   "arc": null
+  },
+  "joseph1720": {
+   "arc": [
+    {
+     "d": "1775",
+     "k": "verifier",
+     "s": "Bouchard Père & Fils",
+     "t": "Ses premières vignes (1775) sont situées à Volnay, Les Caillerets, selon une page de la maison Bouchard, et à Pommard, Les Combes, selon une autre.",
+     "u": "https://bouchard-pereetfils.com/en/le-domaine"
+    },
+    {
+     "d": "1759-04-04",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1757-1760, FRAD021EC 57/048, vue 238 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Philibert Joseph Bouchard à Beaune, le 4 avril 1759 ; il est né la veille. Il est fils de Joseph Bouchard, marchand à Beaune, et de Nicole Merandon. Parrain : Antoine Merandon fils ; marraine : Philiberte Levesque, femme d’Antoine Merandon, marchand. Le père signe.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276562&vue=238",
+     "conf": 3
+    }
+   ],
+   "note": "Associé de son père en 1746, seul maître de l'affaire en 1750 ; premières vignes en 1775. Mariage en 1753."
+  },
+  "merandon_jo": {
+   "arc": [
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 11 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Antoine Merandon, marchand, et de Marthe Bonvoux à Beaune, le 9 janvier 1731. Lui est fils de Philibert Merandon, marchand, et de Maurice Ruffier. Elle est fille d’Antoine Bonvoux, marchand potier d’étain à Bagnols (Bagnols-sur-Cèze, Gard), et d’Élisabeth Germain. Son père n’est pas là : il a envoyé son accord écrit. Il est aussi le contrôleur de tous les ouvrages d’étain de Bagnols et de Pont-Saint-Esprit. Les papiers du marié viennent du diocèse de Tarentaise, en Savoie. Témoins : le père du marié, qui ne sait pas signer, et ses trois frères, Michel, marchand à Champagny « en Savoye », Jean Philibert et Joseph ; Nicolas Courtot, marchand, oncle de la mariée, Pierre Bonvoux et Jean Marashuel, ses parents.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=11",
+     "conf": 3
+    }
+   ],
+   "sib": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    }
+   ]
+  },
+  "merandon_jp": {
+   "sib": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Michel Merandon",
+     "id": "merandon_mi"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ]
+  },
+  "merandon_mi": {
+   "unc": "Connu par le mariage de son frère Antoine, en 1731 : il vit alors à Champagny, en Savoie. Un Michel Merandon, marchand, peut-être lui, est le mari de Nicole Ruffier, marraine de sa nièce la même année.",
+   "arc": [
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 11 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Antoine Merandon, marchand, et de Marthe Bonvoux à Beaune, le 9 janvier 1731. Lui est fils de Philibert Merandon, marchand, et de Maurice Ruffier. Elle est fille d’Antoine Bonvoux, marchand potier d’étain à Bagnols (Bagnols-sur-Cèze, Gard), et d’Élisabeth Germain. Son père n’est pas là : il a envoyé son accord écrit. Il est aussi le contrôleur de tous les ouvrages d’étain de Bagnols et de Pont-Saint-Esprit. Les papiers du marié viennent du diocèse de Tarentaise, en Savoie. Témoins : le père du marié, qui ne sait pas signer, et ses trois frères, Michel, marchand à Champagny « en Savoye », Jean Philibert et Joseph ; Nicolas Courtot, marchand, oncle de la mariée, Pierre Bonvoux et Jean Marashuel, ses parents.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=11",
+     "conf": 3
+    }
+   ],
+   "sib": [
+    {
+     "n": "Antoine Merandon",
+     "id": "fv_merandon1700"
+    },
+    {
+     "n": "Jean Philibert Merandon",
+     "id": "merandon_jp"
+    },
+    {
+     "n": "Joseph Merandon",
+     "id": "merandon_jo"
+    }
+   ]
+  },
+  "merandon_n": {
+   "arc": [
+    {
+     "d": "1731-11-07",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1731-1734, FRAD021EC 57/040, vue 50 ; lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Nicole Merandon, fille d’Antoine Merandon, marchand à Beaune, et de Marthe Bonvoux, à Beaune, le 7 novembre 1731. Parrain : Nicolas Courtot, marchand ; marraine : Nicole Ruffier, femme de Michel Merandon, marchand, remplacée ce jour-là par Sébastienne Bonvoux.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276374&vue=50",
+     "conf": 3
+    },
+    {
+     "d": "1759-04-04",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1757-1760, FRAD021EC 57/048, vue 238 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Philibert Joseph Bouchard à Beaune, le 4 avril 1759 ; il est né la veille. Il est fils de Joseph Bouchard, marchand à Beaune, et de Nicole Merandon. Parrain : Antoine Merandon fils ; marraine : Philiberte Levesque, femme d’Antoine Merandon, marchand. Le père signe.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276562&vue=238",
+     "conf": 3
+    }
+   ],
+   "sib": []
+  },
+  "michel1691": {
+   "arc": [
+    {
+     "d": "1731",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "Marchand de drap originaire du Dauphiné, il s'installe à Beaune en 1731 : c'est la date de fondation retenue pour Bouchard Père & Fils.",
+     "u": "https://bouchard-pereetfils.com/en/the-domaine"
+    },
+    {
+     "d": "1746",
+     "k": "fait",
+     "s": "Bouchard Père & Fils",
+     "t": "Il prend son fils Joseph comme associé en 1746 et lui cède toute l'affaire en 1750.",
+     "u": "https://bouchard-pereetfils.com/en/the-domaine"
+    },
+    {
+     "d": "1691",
+     "k": "verifier",
+     "s": "Bouchard Père & Fils",
+     "t": "Naissance en 1691 selon l'arbre, en 1692 selon la maison Bouchard.",
+     "u": "https://bouchard-pereetfils.com/en/the-domaine"
+    }
+   ]
+  },
+  "morelot_s": {
+   "arc": [
+    {
+     "d": "1829-05-23",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1829, acte n° 119, sur Filae, lu le 24 décembre 2026",
+     "t": "Acte de décès de Simon Étienne Hugues Morelot, docteur en médecine et chirurgien, né à Beaune le 17 mai 1751, mort chez lui à neuf heures du soir. L'acte est du 24 mai 1829, à midi. Il était veuf de Jeanne Moyne, puis de Louise Moyne. Son gendre, Bernard Bouchard, déclare la mort.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D29D4B29-A36E-4612-8678-E44C293D4E5C&idActe=789E356F-2E2B-49EF-A392-1C0CABCBD5FD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1751-05-18",
+     "k": "document",
+     "s": "Archives départementales de la Côte-d’Or, Beaune, paroisse Notre-Dame, registre 1750-1752, FRAD021EC 57/046, vue 280 ; lu le 26 décembre 2026",
+     "t": "Baptême de Simon Étienne Hugues Morelot, fils d’un maître chirurgien de Beaune et de Jeanne Goudelet, à Beaune, le 18 mai 1751. Le parrain est un prêtre et curé de la famille Morelot ; la marraine est une dame Gillotte, veuve. L’encre a traversé la page : plusieurs mots sont difficiles à lire.",
+     "u": "https://archives.cotedor.fr/v2/ad21/visualiseur/ir_ead_visu_lien.html?ir=26564&id=845276512&vue=280",
+     "conf": 2
+    }
+   ],
+   "sib": []
+  },
+  "morelot_t": {
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Julien Bouchard, négociant, 29 ans, né à Beaune le 7 avril 1833, et de Jeanne Clara Marguerite Cuginaud, 17 ans, née à Bordeaux le 1er octobre 1844, le 22 juillet 1862 à 1 h de l'après-midi à l'hôtel de ville de Bordeaux ; contrat signé la veille chez Me Loste. Les quatre parents sont présents. Témoins : Joseph Édouard Dagoty, 29 ans, rentier, oncle de la mariée ; Simon Étienne Théodore Bouchard, 50 ans, rentier à Paris, et Antonin Bouchard, 36 ans, négociant à Beaune, frères du marié ; Marc Joseph Dumont, 50 ans, rentier.",
+     "s": "Archives Bordeaux Métropole, mariages 1862, section 2, 2 E 219, acte n° 321 (vue 112) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadb187316eda42794/daogrp/0/112",
+     "conf": 95,
+     "d": "1862-07-22"
+    }
+   ]
+  },
+  "moyne_l": {
+   "arc": [
+    {
+     "d": "1829-05-23",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1829, acte n° 119, sur Filae, lu le 24 décembre 2026",
+     "t": "Acte de décès de Simon Étienne Hugues Morelot, docteur en médecine et chirurgien, né à Beaune le 17 mai 1751, mort chez lui à neuf heures du soir. L'acte est du 24 mai 1829, à midi. Il était veuf de Jeanne Moyne, puis de Louise Moyne. Son gendre, Bernard Bouchard, déclare la mort.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D29D4B29-A36E-4612-8678-E44C293D4E5C&idActe=789E356F-2E2B-49EF-A392-1C0CABCBD5FD&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
