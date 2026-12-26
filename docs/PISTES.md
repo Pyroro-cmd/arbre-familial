@@ -862,18 +862,16 @@ Jean Florin 1615 (`fv_florin1615`, `fv_florin1615_1`) : parents et épouses diff
 
 ## Génération 6, restes : Villenavotte, Brantôme, Bretagne, Maurecourt (24 décembre 2026, Roman)
 
-**Dodet, Villenavotte (Yonne)**. Registres sur https://archives.yonne.fr (`/ark:/56431/<registre>/daogrp/0/<vue>`) :
-- naissances an VIII-1825 `vta535c11db9599a` (table de chaque année à la fin de l'année), mariages `vta5362483c2c6d1`, paroisse 1722-1792 `vta534aed6defac4`
-  (1789 vue 206, 1790 vue 210, 1791 vue 215, 1792 vue 220), recensement de 1820 `vta547d39a897507` ;
-- **lu** : naissances de Marie Louise (1813), Sophie (1815) et Jean Baptiste Désiré (1816) ; recensement de 1820 ; paroisse, 1789 à mars 1792 ; tables de 1813 à 1816 ;
-- **pas trouvé** : baptême de Jean Baptiste (rien entre 1789 et mars 1792 ; un homonyme, fils de Nicolas, baptisé le 7 mars 1790) ; mariage Dodet-Ménard (pas à Villenavotte de 1813 à 1816) ;
-- **à lire** : baptêmes avant 1789 (femme de Savinien) ; naissances, mariages et décès 1793-an VII `vta5362483bbcb93` ; décès an VIII-1825 `vta535c11dbaa0aa` (Sophie, Savinien) ;
-  tables de mariages de l'arrondissement 1803-1812 `vta53bb67403e284` ; tables décennales `vta53529dc588e70` ;
-- autres Dodet du village, lien non prouvé : Étienne, vigneron, et Marguerite Pital (morte en mars 1790), leurs fils Genou, Jean et Jean Denis ; Nicolas et Geneviève Férien ;
-- **méthode** : le site bloque après trop de pages (écran noir ou erreur 429) : attendre une minute, puis avancer avec les flèches de la visionneuse. Reprendre à la vue 205 (1788) du registre paroissial, en remontant (écran noir le 24 décembre à 10 h).
+**Dodet, Villenavotte et Nailly (Yonne) : FAIT pour l'essentiel le 26 décembre 2026 (Nils)**. Lignée prouvée : Jean Baptiste (1792) ; Savinien (1753-1814) et Anne Férien (1754-1812) ; Jean « le jeune » et Jeanne Lebrun ; Nicolas Dodet et Madeleine Chatelu (morte en 1742). Femme : Marie Louise Ménard (Nailly 1791 - 1831), fille de Denis Ménard et de Marguerite Roblot, elle-même fille de Savinien Roblot et de Barbe Le Jaulne.
+Registres sur https://archives.yonne.fr (`/ark:/56431/<registre>/daogrp/0/<vue>`), recherche par commune : `/archive/resultats/etatcivil/n:157?RECH_comms=Nailly&type=etatcivil` ; recensements : `/archive/resultats/recensement/n:178?Rech_commune=…&rech_date_exacte=1836&type=recensement`.
+- Villenavotte : paroisse 1722-1792 `vta534aed6defac4` (1742 vue 37, 1753 vue 70, 1779 vue 162, 1788 vue 198, 1792 vue 220), 1793-an VII `vta5362483bbcb93`, décès an VIII-1825 `vta535c11dbaa0aa`, 1826-1850 `vta5362483c91f0c`, mariages 1826-1850 `vta5362483c45f01`, tables 1792-1892 `vta53529dc588e70`, recensement de 1836 `vta536237d3586e3`.
+- Nailly : paroisse 1783-1792 `vta53465cb54b6b3`, 1773-1782 `vta53465cb5346c7`, 1743-1752 `vta5346799775aba`, 1753-1762 `vta534679979d708`, 1713-1724 `vta5346799733524`, mariages an X-1825 `vta53465cb590d51`.
+- **À lire** : mariage de Denis Ménard et de Marguerite Roblot (avant janvier 1785 : Nailly 1783-1784, vues 6 à 14 et 19 à 26, puis 1773-1782) ; mariage de Simon Férien et d'Anne Simon (Nailly, 1747-1753) et baptême d'Anne Simon (Nailly, vers 1721-1722) ; mariage de Jean Dodet et de Jeanne Lebrun (1742-1745, sans doute dans le village de la femme) ; baptême de Jean Dodet (Villenavotte, à partir de 1722, sinon avant) ; mort de Jean Dodet et de Simon Férien ; premier mariage de Jean Baptiste avec Joséphine Férien (morte peut-être en décembre 1810) ; sa mort après 1836 (pas dans les tables de Villenavotte jusqu'en 1852).
+- **Méthode** : ouvrir une vue, puis demander les images directement (`…/FOND.TIF/pct:x,y,l,h/<largeur>,/0/default.jpg`, largeur jamais plus grande que la zone) : aucun blocage pour environ 170 images.
+- Homonyme : un autre Jean Baptiste Dodet, baptisé le 7 mars 1790, fils de Nicolas et de Geneviève Férien.
 
 **Brantôme (Cuginaud, Gueudet)** : décès de 1851 = 5 E 63/22 (24 images) aux Archives de la Dordogne. La visionneuse demande d'accepter des conditions de réutilisation :
-Claude ne les accepte pas à la place de la famille ; Roman ou Nils doit donner son accord.
+accord de Nils le 26 décembre 2026. **Site coupé pour les fêtes** (sécurité) du 24 décembre 18 h au 27 décembre 19 h, puis du 31 décembre 18 h au 3 janvier 19 h.
 **Lanrivain, Kerien (Pennehouat, Le Péron, Perrot, Riou)** : Généarmor n'a pas répondu (quatre essais, 24 décembre) ; à refaire.
 **Maurecourt (Becasseau, Lainé)** : Archives des Yvelines, à lire dans le Chrome de Roman (clic sur « Continue »).
 
@@ -1212,7 +1210,6 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - **Doublons : retirés le 25 décembre au soir** par la discussion qui les avait ajoutés ; base et `people.json` identiques. C'étaient les éléments dont le lien commence par `https://francearchives.gouv.fr/fr/basedenoms/`, remplacés par la page lue. `certain_flore` 1846 ; `certain_honorine` 1861 ; `certain_js` 1846, 1851, 1856, 1861 ; `fv_certain1769` et `fv_poret1773` 1841, 1846 ; `fv_certain1799` 1846, 1851, 1856 ; `fv_saintrequi1805` 1846, 1851, 1856, 1861. Et un des deux 1936 de `gabriel_c`. Erreurs de l'index : « 1846 » (vers 1854), « Stanislas Certain » (un ouvrier d'un autre nom), « employé » (apprenti maçon), « huit autres personnes » en 1856 (un seul ouvrier). À garder : Honorine Saint-Requier 1876, Joseph Henri 1931 et 1936.
 - **Suite, 25 décembre vers 23 h (hors Certain)** : Lepoutre à Autun (1911, 1921) et Fery à Saint-Nicolas-du-Pélem (1861 à 1906) mis sur sept fiches. **Léonie Féry vit peut-être encore en 1936** : une « Féry, Léonie » est au recensement de Saint-Nicolas-du-Pélem cette année-là (fiche `7faee60a9223bda1a3924853b4c697d59006eda5` ou `229d93ef8caae645f93781ea623090a3690575b9`, l'autre est de 1876 ; pas ouvertes). Sa mort, inconnue, serait donc après 1936 : à vérifier, puis chercher le décès (Saint-Nicolas-du-Pélem, 1936-1950).
 - Rien à Chécy (Grivot), au Boullay-les-Deux-Églises (Vimont), à Allainville (Besnard) ni pour André et Noël van Hille dans le Loiret et la Loire-Atlantique.
-- À trancher : Villenavotte 1836, un Jean Baptiste Dodet, 44 ans, marié, est noté avec Geneviève et Marie Saussois (`affdc1b4…`) : est-ce notre Jean Baptiste, mari de Marie Louise Ménard ?
 - **FranceArchives bloque (« Attack detected ») au bout d'une dizaine de fiches ouvertes à la suite** : en ouvrir quelques-unes, espacer, s'arrêter au premier blocage.
 - Une « Bonami-Wibaux, filature » (1925-1978) a ses statuts aux Archives nationales du monde du travail à Roubaix : https://recherche-anmt.culture.gouv.fr/ark:/60879/1379216 ; lien avec Bonami Wibaux à vérifier.
 - INPI : fait le 26 décembre 2026 (ci-dessous). BelgicaPress : ne s'ouvre pas dans le navigateur intégré (essais des 25 et 26 décembre).
@@ -1231,10 +1228,10 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - Adresse : https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/recensement-de-population/annotations-popp (8 millions de noms, lus par une machine, avec la rue). L'œil de chaque ligne ouvre la page : `/_recherche-api/redirect-fiche-principale/<n>` ; image : `/_recherche-images/show/<id>/image/<fichier>/<vue - 1>/full/full/0/default.jpg`. Très supérieur à FranceArchives pour Paris.
 - **Lus et mis sur les fiches** : Joseph Henri Certain (1926, 1931, 1936), Gabriel et Thérèse (1926), Maurice Rabourdin et Marie Certain (1926, 1931), Henri Pennehouat (1926). Images cadrées sans les enfants (peut-être vivants).
 - Pas identifiés : René van Hille, 14 rue Gay-Lussac (1936) ; François et Marguerite van Hille, 27 rue La Bruyère (1936) ; Étienne Trentesaux, 29 rue Asseline (1926 ; `tren_et` est mort en 1924) ; François Lepoutre, 7 rue Coëtlogon (1931). Gabriel Latombe, 52 avenue de Breteuil (1931).
-- **Brantôme** : l'index de 1836 donne à Nicolas Cuginaud et Christine Gueudet quatre autres enfants (Louis, 24 ans ; Léon ; Élisabeth ; Nicolas, 12 ans) ; en 1846, page 15, Édouard, 24 ans, Léon, 23, et Nicolas, 22, « fils » d'un même chef. **Fiches des frères et sœurs à créer quand la page sera lue** (Archives de la Dordogne : conditions à accepter par Nils). 255 Cuginaud dans FranceArchives.
-- **Cormeilles 1911** : 9 M 479, vue 57 probable, https://archives.valdoise.fr/ark:/18127/vta52027513288f3/daogrp/0/57 ; conditions du Val-d'Oise à accepter par Nils (réutilisation libre et gratuite, source à citer).
+- **Brantôme** : l'index de 1836 donne à Nicolas Cuginaud et Christine Gueudet quatre autres enfants (Louis, 24 ans ; Léon ; Élisabeth ; Nicolas, 12 ans) ; en 1846, page 15, Édouard, 24 ans, Léon, 23, et Nicolas, 22, « fils » d'un même chef. **Fiches des frères et sœurs à créer quand la page sera lue** (Archives de la Dordogne : accord de Nils le 26 décembre, site coupé jusqu'au 27 à 19 h). 255 Cuginaud dans FranceArchives.
+- **Cormeilles 1911** : lu le 26 décembre 2026, 9 M 479, vue 57 (conditions du Val-d'Oise acceptées avec l'accord de Nils : réutilisation libre et gratuite, source à citer).
 - **Pennehouat** : 51 réponses, surtout Lanrivain (1911-1931) et Magoar (1896, 1901). Louis, forgeron, né en 1886, à Lanrivain en 1921 avec sa femme Marie Anne et son frère Yves : sans doute un fils de Joseph Marie (`pen_jo63`, forgeron, marié en 1884), à prouver.
-- **Dodet, Villenavotte 1836** : la fiche de Jean Baptiste, 44 ans, mêle un autre foyer (Saussois) : lire la page (7 M 2 174, page 3) avant de conclure. 36 réponses de 1836 à 1921.
+- **Dodet, Villenavotte 1836** : lu. Le foyer est bien celui de Jean Baptiste, remarié en 1832 à Geneviève Saussois.
 - **Marcel Certain** : accord de Nils (26 décembre) pour écrire seulement « exempté en 1915 », sans la raison ni l'image ; ne rien ajouter d'autre tiré de ce registre.
 
 ## Programme à la reprise (26 décembre 2026, Nils)
@@ -1243,6 +1240,6 @@ La seconde discussion de Nils est fermée : une seule reprend tout, famille Cert
 1. Léonie Féry : elle vit encore en 1936 ; chercher son décès après cette date (le site des Archives des Côtes-d'Armor ne répondait pas le 26 décembre).
 2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
 3. Bléville 1796 et mort de Flore Certain : faits.
-4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel : fait. Paris 1926-1936 : fait. Restent Cormeilles 1911 (conditions à accepter) et les prisonniers de 1914-1918.
+4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel : fait. Paris 1926-1936 : fait. Cormeilles 1911 : fait. Restent les prisonniers de 1914-1918.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
-6. BelgicaPress (van Hille) quand le site s'ouvrira ; pages de Brantôme (Cuginaud), Villenavotte (Dodet), Lanrivain et Magoar (Pennehouat).
+6. BelgicaPress (van Hille) quand le site s'ouvrira ; pages de Brantôme (Cuginaud, dès le 27 décembre à 19 h), Lanrivain et Magoar (Pennehouat).

@@ -152,7 +152,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Claude in Chrome (Roman, 18 décembre 2026) : extension installée dans le Chrome de Roman ; à utiliser pour
   les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be,
   Mémoire des hommes, Archives des Yvelines et d'Eure-et-Loir après un clic de Roman sur « Continue », Archives de l'Oise dont Roman a
-  accepté les conditions de réutilisation le 20 décembre 2026). Nils a accepté celles des Archives des Côtes-d'Armor le 23 décembre 2026 et celles des Archives du Nord le 24 (citer « Archives départementales du Nord, cote »).
+  accepté les conditions de réutilisation le 20 décembre 2026). Nils a accepté celles du Val-d'Oise et de la Dordogne le 26 décembre 2026, celles des Archives des Côtes-d'Armor le 23 et celles des Archives du Nord le 24 (citer « Archives départementales du Nord, cote »).
 - Geneanet (choix de Roman, 10 décembre 2026) : Claude choisit lui-même les photos trouvées
   par la recherche assistée, sans attendre sa validation.
 - Supabase (Roman, 10 décembre 2026) : Claude peut faire les demandes Supabase sans lui
@@ -230,7 +230,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'une anecdote ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
 - Recherche (24 décembre 2026) : personnes, anecdotes et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026 ; nouveau dessin le 24, à jour chez Roman et chez Nils ; dates refaites le 24 après les recherches de Nils (celui de Roman peut reprendre les trois fichiers).
-- Arbre : 3 516 personnes (25 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
+- Arbre : 3 546 personnes (26 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 
@@ -241,7 +241,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - **Répartition (23 décembre 2026) : Roman s'occupe surtout du design, Nils surtout des recherches et du contenu, mais chacun peut tout
   modifier, code compris, sans demander à l'autre. Pour ne pas travailler en même temps sur le même fichier : lire `docs/REPARTITION.md`,
   y noter « en cours », et pousser avant de commencer.** Tâches D1 à D15 (design) faites le 23 décembre ; P3 à P8 faites aussi (P1 et P2 refusées par Roman) ; à relire par Roman et Nils sur le site.
-- **Conditions à accepter par Nils** (26 décembre 2026) : Archives du Val-d'Oise (Cormeilles 1911) et de la Dordogne (Brantôme 1836, frères et sœurs de Nicolas Jules Cuginaud).
+- **Brantôme 1836** (frères et sœurs de Nicolas Jules Cuginaud) : accord de Nils pour les conditions de la Dordogne ; site coupé pour les fêtes jusqu'au 27 décembre à 19 h, puis du 31 décembre au 3 janvier.
 - Branche Certain : actes et index Filae largement exploités (XVIIIe-XXe siècles) ; reste listé
   dans `docs/PISTES.md` (« Branche Certain, passe complète sur Filae »).
 - Images (plan `docs/PLAN-ARCHIVES.md`) : étapes A et B faites ; moissonneuse de nuit sur tout l'arbre
@@ -274,7 +274,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Lepoutre : Pierre-François fils (registres militaires), Josse Benjamin (dossier SHD), *Histoire
   de Linselles* (noms restant à regarder).
 - Liens directs : Archives de Paris faits (20 décembre 2026) ; restent surtout des éléments qui résument plusieurs actes ; méthodes AD76, Paris et Filae notées.
-- Dodet de Villenavotte : femme de Savinien, mariage Dodet-Ménard (avant août 1813), mort de Sophie ; Brantôme : registre repéré, conditions du site à accepter (`docs/PISTES.md`).
+- Dodet de Villenavotte : trois générations de plus le 26 décembre 2026 ; restent les parents de Denis Ménard, d'Anne Simon et de Jeanne Lebrun, à chercher à Nailly (`docs/PISTES.md`, « Dodet, Villenavotte et Nailly »).
 - Contrôle du 24 décembre 2026 : une vingtaine de dates impossibles avant 1620, trois doublons possibles (`docs/PISTES.md`).
 - Côté Certain dans la presse : fin de l'affaire Lépingle (1913), feu chez Henri Rabourdin (1906), Edmond et Benjamin Saint-Requier (`docs/PISTES.md`).
 - Roubaix, Lepoutre et Wibaux : jugement de 1885 contre Pierre-François Lepoutre, fils curé à Lomme en 1930, mort de Bonami Wibaux (1898), arbre des Pennehouat de sœur Geneviève (`docs/PISTES.md`, « Roubaix : Lepoutre et Wibaux »).
@@ -295,6 +295,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-26, Nils : **la famille Dodet remonte de trois générations** (Villenavotte et Nailly, Yonne) : trente fiches créées, dont onze ancêtres directs (Férien, Lebrun, Simon, Chatelu, Ménard, Roblot, Le Jaulne). Baptême de Jean Baptiste Dodet retrouvé (29 mars 1792) et ses trois mariages, dont celui de Nailly du 14 octobre 1812 ; son frère Savinien, soldat, meurt à Bordeaux en 1808. Trente actes lus, vingt et un en image. Erreur corrigée : sa fille Marie Louise n'est pas morte en 1820, elle se marie en 1835. Cormeilles 1911 lu (rue Pasteur). Brantôme : site coupé pour les fêtes. Trace : `scripts/archives/2026-12-26-dodet-menard-ferien.*`.
 - 2026-12-26, Nils : **recensements de Paris 1926, 1931 et 1936 lus page à page**, grâce à l'index par nom des Archives de Paris : adresses et métiers de Joseph Henri Certain, Gabriel et Thérèse, Maurice Rabourdin et Marie Certain, Henri Pennehouat, avec sept images (cadrées sans les enfants). Marcel Certain : « exempté en 1915 », sans plus (accord de Nils). À Brantôme, l'index donne à Nicolas Cuginaud quatre enfants inconnus, page à lire. Pas de fiches pour les ancêtres de Marie Anne Certain (Nils). Trace : `scripts/archives/2026-12-26-recensements-paris.*`.
 - 2026-12-26, Nils : **Stéphane Wibaux, fils de Willebaud, dépose deux brevets de métiers à tisser en 1879** (fiche de son père). Registre militaire de Marcel Certain lu, rien mis sur sa fiche : accord de Nils attendu. Trace : `scripts/archives/2026-12-26-stephane-wibaux.*`.
 - 2026-12-26, Nils : **deux nouvelles bases exploitées, brevets de l'INPI et soldats de Paris**. Registre militaire de Joseph Henri Certain lu (artillerie, 1893-1894 et 1914-1918), avec son image. **Mort de Flore Certain retrouvée** : 12 mai 1875 à Graville, avec l'acte en image et une histoire. Brevets : sept de Lepoutre-Pollet, trois de la maison Wibaux-Florin, une machine à vapeur de Pierre-Louis Dagoty (1811) ; deux de « François Lepoutre » à vérifier. Eugénie Besnard à Dreux en 1921, 1931 et 1936. BelgicaPress et les Archives des Côtes-d'Armor ne répondent pas. Trace : `scripts/archives/2026-12-26-flore-joseph-henri-brevets.*`.
@@ -304,4 +305,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-25, Nils : **Flore Certain, recensement de 1841 : page lue gardée** (Sanvic, Archives 76), avec son image ; l'élément tiré de l'index FranceArchives est retiré (demande de Nils). `people.json` remis à jour d'après la base pour les seize fiches Certain. Trace : `scripts/archives/2026-12-25-flore-1841.*`.
 - 2026-12-25, Nils : **recensements de 1836 à 1936 mis sur une trentaine de fiches** (Jollivet, Rabourdin, Dagoty, Cuginaud, Boncors, Auffret, Pennehouat, Certain à Paris), d'après l'index de FranceArchives lu par une machine : pages à vérifier. **Registre militaire de Gabriel Certain lu** (artillerie, juin 1917 à mai 1920), avec son image. **Henri Rabourdin n'est plus dit pharmacien** (confusion avec un homonyme d'Orléans, accord de Nils). Trois histoires complétées. Dix-huit doublons avec l'autre discussion de Nils retirés : les pages lues restent. Trace : `scripts/archives/2026-12-25-recensements-par-nom.*`.
 - 2026-12-25, Nils : **la famille Certain suivie de recensement en recensement (1841-1861), pages lues** : quinze fiches complétées, dix pages montrées en image. Joseph est maître ramoneur rue des Étoupières et loge ses ouvriers ; Joseph Désiré est apprenti maçon à 17 ans, puis ramoneur. **Louis Alphonse, perdu depuis sa naissance, est marin novice à 14 ans (1851) et encore à 16 ans.** Un registre du Havre classé en 1846 (6 M 73 bis) date en fait de 1853-1854 environ. Cormeilles 1911 et Versailles 1936 : index seulement. Histoires de Joseph et de Joseph Désiré mises à jour. Trace : `scripts/archives/2026-12-25-certain-recensements.*`.
-- 2026-12-25, Nils : **recensements par nom de FranceArchives : première récolte**, une quarantaine de foyers de la famille retrouvés de 1836 à 1936 (Le Havre, Conflans, Orléans, Dreux, Bordeaux, Rostrenen, Paris, Versailles), notés dans `docs/PISTES.md`, pas encore dans la base. Doute : le pharmacien Henri Rabourdin d'Orléans est un homonyme de l'ancêtre. Registre militaire de Gabriel Certain localisé, à lire.

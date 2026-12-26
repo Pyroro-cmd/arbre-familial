@@ -180,7 +180,7 @@
  "certain_jh": [
   "La vie de Joseph Henri est celle d'une remontée. Né au Havre en 1871, juste après la guerre et la Commune, il est fils de marchands de fruits. À 11 ans, il perd sa mère, morte à l'asile ; à 14 ans, son père l'envoie à Paris chez une grand-tante, avec sa sœur.",
   "Son tuteur, le drapier Auguste Besnier, le prend chez lui à 15 ans. Paris est alors la capitale du vêtement et du tissu. Il y fait toute sa carrière : employé en 1895, associé de la maison Latombe, 52 rue Étienne-Marcel, en 1913, à égalité en 1923, gérant ensuite avec son fils.",
-  "Son premier mariage le rattache à la famille de sa mère : sa femme descend du même couple de Conflans-Sainte-Honorine, dont Olivier descend donc deux fois. Veuf depuis 1911, il vit dans les années 1920 rue de l'Université, à Paris, avec une domestique. Il se remarie en 1932 avec Jeanne Martineau, fille d'un général, et s'installe square de La Tour-Maubourg.",
+  "Son premier mariage le rattache à la famille de sa mère : sa femme descend du même couple de Conflans-Sainte-Honorine, dont Olivier descend donc deux fois. En 1911, la famille s'installe rue Pasteur, à Cormeilles-en-Parisis ; sa femme y meurt au début d'avril. Veuf, il vit dans les années 1920 rue de l'Université, à Paris, avec une domestique. Il se remarie en 1932 avec Jeanne Martineau, fille d'un général, et s'installe square de La Tour-Maubourg.",
   "La guerre de 1914 le prend à 43 ans, dans l'artillerie. Il n'est libéré que le 19 décembre 1918, sous-officier, après plus de quatre ans. Son fils Marcel, 22 ans, meurt à Caen le 25 octobre 1918, au pire moment de la grippe espagnole : c'est elle qui l'a emporté, selon la famille.",
   "Très engagé dans les œuvres catholiques, il meurt à Paris en 1956, à 85 ans, et repose à Conflans. En une vie, la famille est passée de l'étal au négoce."
  ],
@@ -513,10 +513,11 @@
   "Sa propre origine et sa mort ne sont pas connues : beaucoup de registres parisiens ont brûlé en 1871."
  ],
  "fv_dodet0": [
-  "Jean Baptiste Dodet est laboureur à Villenavotte, un petit village de l'Yonne. Son père est adjoint au maire, un cousin marchand de bestiaux, et il a lui-même un domestique : il fait partie des paysans aisés du village.",
-  "Il a 22 ans environ quand naît son premier enfant, en 1813, au moment des grandes levées de soldats de Napoléon. Il est marié et chez lui : il semble avoir échappé au départ, sans que l'on sache comment.",
-  "Il a trois enfants. Une fille meurt à 6 ou 7 ans, en 1820 ; une autre, née en 1815, manque déjà au recensement de cette année-là.",
-  "Il sait écrire et signe « Dodet jean baptiste ». Son fils quittera la terre pour Paris et y deviendra propriétaire."
+  "Jean Baptiste Dodet est un paysan aisé de Villenavotte, un petit village de l'Yonne. Il naît le 29 mars 1792, dans la dernière année du registre de l'église. Son père est le greffier du village, puis l'adjoint au maire ; lui-même a un domestique et sait écrire.",
+  "Sa jeunesse est marquée par les deuils. Son frère Savinien, soldat de Napoléon, meurt à l'hôpital de Bordeaux en 1808. À 20 ans, il a déjà perdu sa première femme, Joséphine Férien, et il enterre sa mère en août 1812.",
+  "Sept semaines plus tard, il épouse Marie Louise Ménard, de Nailly, le village voisin. On est à la veille des grandes levées de soldats de 1813. Rien ne dit s'il se remarie si vite par besoin, ou pour éviter le départ : les hommes mariés étaient souvent épargnés.",
+  "Le couple a trois enfants connus. Sophie meurt à un mois. Marie Louise devient domestique à Paron et s'y marie. Jean-Baptiste Désiré part pour Paris, où il deviendra propriétaire.",
+  "En 1824 et 1825, il est très probablement le maire de Villenavotte. Veuf en 1831, il se remarie l'année suivante avec une domestique de 37 ans, et vit encore au village en 1836. On ne sait pas où ni quand il meurt."
  ],
  "fv_dujardin1766": [
   "Henriette a 3 ans quand son père, laboureur à Mouscron, meurt en laissant une veuve et cinq filles. Elle grandit donc sans homme pour tenir la ferme.",
@@ -812,5 +813,11 @@
   "Flore Certain naît en juin 1792, quand la France vient d'entrer en guerre et que la monarchie vit ses derniers mois. Elle n'a pas trois ans quand sa mère meurt en couches, et pas encore quatre quand son père se remarie.",
   "À 26 ans, journalière, elle épouse un domestique de Sainte-Adresse, Louis Stanislas Michaux. Fait encore rare pour une femme de son milieu, elle sait signer. Le couple vit à Sanvic, au bord du Havre qui grandit ; leurs fils Alphonse et Eugène sont maçons en 1851, comme beaucoup de jeunes gens de la région quand la ville se construit. Cette année-là, à 59 ans, elle travaille encore et garde un nourrisson.",
   "Elle meurt à 82 ans, en mai 1875, chez elle, à Graville. Son fils Eugène, l'ancien maçon, tient alors une épicerie, et un de ses petits-fils est employé de commerce : en deux générations, la famille est passée de la journée de travail à la boutique et au bureau."
+ ],
+ "dodet_sav": [
+  "Savinien Dodet passe toute sa vie à Villenavotte, un village de l'Yonne où presque tout le monde est cousin : les Dodet et les Férien s'y marient entre eux depuis des générations.",
+  "Il naît en 1753 et épouse Anne Férien en 1779. Vigneron, il sait signer, ce qui est rare autour de lui : à son mariage, ses frères ne le savent pas tous. C'est sans doute pourquoi la Révolution fait de lui le greffier de la commune, en 1791. Sous Napoléon, il est laboureur et adjoint au maire.",
+  "Il perd trois de ses quatre enfants connus : Anne à deux ans, un premier Savinien à la naissance, et le second, soldat au 86e régiment, à l'hôpital de Bordeaux à 20 ans. Seul Jean Baptiste, le dernier, lui survit.",
+  "Veuf en août 1812, il marie Jean Baptiste en octobre et déclare lui-même la naissance de sa petite-fille l'année suivante. Il meurt le 9 mars 1814, pendant que les armées ennemies traversent la région."
  ]
 }
