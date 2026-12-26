@@ -1,0 +1,1641 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Villenavotte, 1722 à 1795 : Jean Dodet, Jeanne Lebrun, Nicolas Dodet, Simon Férien et leurs familles",
+ "fiches_creees": {
+  "dodet_hi37": {
+   "n": "Hilaire Dodet",
+   "b": "octobre 1737, Villenavotte",
+   "d": "décembre 1738, Villenavotte",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    },
+    {
+     "n": "Jeanne Dodet",
+     "id": "dodet_jea"
+    }
+   ],
+   "unc": "Demi-frère : sa mère est Marie Dauge, première femme de Jean Dodet, morte à sa naissance.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1737-10-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 24, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Hilaire Dodet à Villenavotte, le 6 octobre 1737, fils de Jean Dodet, laboureur, et de sa première femme, Marie Dauge. Marraine : Madeleine Dauge.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/24",
+     "conf": 94
+    },
+    {
+     "d": "1737-10-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 24), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Dauge, première femme de Jean Dodet, à Villenavotte, le 7 octobre 1737, le lendemain du baptême de son fils. Elle avait 24 ans. Sont là son père Jean, sa sœur Madeleine et sa belle-mère, Madeleine Chatelu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/24",
+     "conf": 94
+    },
+    {
+     "d": "1738-12-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 27, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement d'Hilaire Dodet à Villenavotte, le 12 décembre 1738, à un peu plus d'un an, fils de Jean Dodet, laboureur, et de Marie Dauge, déjà morte.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/27",
+     "conf": 92
+    }
+   ]
+  },
+  "dodet_jea": {
+   "n": "Jeanne Dodet",
+   "b": "avant juillet 1746",
+   "d": "après le 3 janvier 1785",
+   "note": "",
+   "sp": "Edme Férien (23 juillet 1771, Villenavotte)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Jeanne Lebrun",
+     "id": "lebrun_j"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    },
+    {
+     "n": "Hilaire Dodet",
+     "id": "dodet_hi37"
+    }
+   ],
+   "unc": "« Fille majeure » à son mariage, en juillet 1771 : elle a donc au moins 25 ans.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1771-07-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 132), lu le 26 décembre 2026",
+     "t": "Mariage de Jeanne Dodet, « fille majeure de Jean Dodet, laboureur, et de Jeanne Lebrun », avec Edme Férien, veuf, de Villeperrot, à Villenavotte, le 23 juillet 1771. Son père et ses quatre frères sont là : Jean Baptiste, Nicolas, Étienne et Savinien, qui signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/132",
+     "conf": 96
+    },
+    {
+     "d": "1785-01-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 185, à droite), lu le 26 décembre 2026",
+     "t": "Mort de Jeanne Lebrun à Villenavotte, le 3 janvier 1785, à 73 ans, « femme de feu Jean Dodet, laboureur ». Elle est enterrée le lendemain. Ses six enfants sont là : Jean Baptiste, Nicolas, Étienne, Savinien, Jeanne et Marie, avec trois neveux Lebrun, qui signent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/185",
+     "conf": 97
+    }
+   ]
+  },
+  "dodet_mm25": {
+   "n": "Marie Madeleine Dodet",
+   "b": "v. 1717",
+   "d": "décembre 1725, Villenavotte",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    },
+    {
+     "n": "Madeleine Chatelu",
+     "id": "chatelu_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Catherine Dodet",
+     "id": "dodet_cath"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma24"
+    }
+   ],
+   "unc": "Née vers 1717 d'après son âge au décès, huit ans environ.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1725-12-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 13, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Madeleine Dodet à Villenavotte, le 5 décembre 1725, à huit ans environ, fille de Nicolas Dodet, laboureur, et de Marie Madeleine Chatelu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/13",
+     "conf": 93
+    }
+   ]
+  },
+  "dodet_pi23": {
+   "n": "Pierre Dodet",
+   "b": "v. 1680",
+   "d": "mai 1723, Villenavotte",
+   "note": "",
+   "sp": "Marguerite (nom difficile à lire)",
+   "spl": [],
+   "par": [],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    }
+   ],
+   "unc": "Né vers 1680 d'après son âge au décès, 43 ans environ. Le nom de famille de sa femme Marguerite se lit mal, peut-être Siméon.",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Vigneron",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1723-05-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 6, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Pierre Dodet, vigneron, à Villenavotte, le 15 mai 1723, à 43 ans environ. Sont là sa femme Marguerite, son frère Nicolas Dodet et un cousin germain, Balthazar Grillet.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/6",
+     "conf": 92
+    }
+   ]
+  }
+ },
+ "avant": {
+  "bertrand_ma": {
+   "arc": [
+    {
+     "d": "1730-01-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 59, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Jean Simon à Nailly, le 6 janvier 1730, fils de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/59",
+     "conf": 95
+    },
+    {
+     "d": "1732-04-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 79, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Simon à Nailly, le 24 avril 1732, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/79",
+     "conf": 94
+    },
+    {
+     "d": "1732-09-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 82, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la petite Marie Simon à Nailly, le 8 septembre 1732, à quatre mois et demi. Ses parents sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/82",
+     "conf": 94
+    },
+    {
+     "d": "1727-06-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Simon à Nailly, le 13 juin 1727, fils de Denis Simon et de Marie Bertrand, de la vallée des Ronces. Sa marraine s'appelle Madeleine Simon.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 93
+    },
+    {
+     "d": "1725-04-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 3, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Simon à Nailly, le 29 avril 1725, née la veille, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/3",
+     "conf": 93
+    },
+    {
+     "d": "1726-06-20",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'un enfant sans prénom de Denis Simon et de Marie Bertrand, né et mort le 20 juin 1726. L'acte dit où vit la famille : la vallée des Ronces, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 93
+    },
+    {
+     "d": "1742-05-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 92, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Denis Simon à Nailly, le 14 mai 1742 ; il est mort la veille, à 70 ans. Sa femme, Marie Bertrand, et sa fille Anne sont présentes.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/92",
+     "conf": 94
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    },
+    {
+     "d": "1734-01-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 9, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Simon à Nailly, le 10 janvier 1734, fille de Denis Simon et de Marie Bertrand. Son parrain, Savinien Mondemé, signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/9",
+     "conf": 95
+    },
+    {
+     "d": "1734-02-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 10, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Simon à Nailly, le 17 février 1734, à un peu plus de quatre semaines.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/10",
+     "conf": 94
+    },
+    {
+     "d": "1736-03-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 26, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Jacques Simon à Nailly, le 7 mars 1736, fils de Denis Simon et de Marie Bertrand. Sa marraine est Jeanne Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/26",
+     "conf": 95
+    }
+   ]
+  },
+  "chatelu_ma": {
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1735-11-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 23, à gauche), lu le 26 décembre 2026",
+     "t": "Fiançailles de Jean Dodet, « fils de feu Nicolas Dodet et de Madeleine Chatelu », de Villenavotte, avec Marie Dauge, à Nailly, le 15 novembre 1735. Ils reçoivent la permission de se marier dans l'église de Saint-Sérotin, le village voisin. Marie meurt moins de deux ans et demi plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23",
+     "conf": 95
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Catherine Dodet",
+     "id": "dodet_cath"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma24"
+    }
+   ]
+  },
+  "dodet_cath": {
+   "b": "",
+   "d": "après le 5 mai 1748",
+   "unc": "",
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1748-05-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 55, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Dodet, femme de Jacques Dodet, à Villenavotte au début de mai 1748 ; elle avait 24 ans environ. Son frère Jean et sa sœur Catherine, femme d'Edme Renard, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/55",
+     "conf": 85
+    }
+   ],
+   "sp": "Edme Renard (avant avril 1742)",
+   "sib": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma24"
+    }
+   ]
+  },
+  "dodet_et49": {
+   "d": "",
+   "arc": [
+    {
+     "d": "1749-08-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet à Villenavotte le 21 août 1749, fils de « Jean Dodet le jeune » et de sa femme, née Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/60",
+     "conf": 90
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    }
+   ],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ]
+  },
+  "dodet_jbon": {
+   "b": "",
+   "d": "après le 25 janvier 1779",
+   "unc": "Connu seulement par le mariage de son frère Savinien.",
+   "arc": [
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    }
+   ],
+   "sp": "",
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    }
+   ]
+  },
+  "dodet_jlj": {
+   "b": "",
+   "d": "",
+   "unc": "Appelé « Jean Dodet le jeune », pour le distinguer d'un autre Jean Dodet du village, « l'aîné », sans doute son parrain. Ses dates ne sont pas encore connues.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1745-04-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet à Villenavotte le 22 avril 1745, fils de Jean Dodet et de Jeanne Lebrun. Sa marraine est Marie Dodet, femme de Jacques Dodet, « tante paternelle dudit enfant ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/47",
+     "conf": 93
+    },
+    {
+     "d": "1747-04-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 51, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Dodet à Villenavotte le 8 avril 1747, fille de Jean Dodet et de « Marie » Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/51",
+     "conf": 92
+    },
+    {
+     "d": "1748-05-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 55, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Dodet, femme de Jacques Dodet, à Villenavotte au début de mai 1748 ; elle avait 24 ans environ. Son frère Jean et sa sœur Catherine, femme d'Edme Renard, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/55",
+     "conf": 85
+    },
+    {
+     "d": "1749-08-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet à Villenavotte le 21 août 1749, fils de « Jean Dodet le jeune » et de sa femme, née Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/60",
+     "conf": 90
+    },
+    {
+     "d": "1753-10-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 72, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Dodet à Villenavotte le 19 octobre 1753, fils de « Jean Dodet le jeune » et de « Marie » Lebrun. Parrain : Jean Bertrand ; marraine : Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/72",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1735-11-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 23, à gauche), lu le 26 décembre 2026",
+     "t": "Fiançailles de Jean Dodet, « fils de feu Nicolas Dodet et de Madeleine Chatelu », de Villenavotte, avec Marie Dauge, à Nailly, le 15 novembre 1735. Ils reçoivent la permission de se marier dans l'église de Saint-Sérotin, le village voisin. Marie meurt moins de deux ans et demi plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23",
+     "conf": 95
+    },
+    {
+     "d": "1738-02-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 42, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Dodet, veuf de Marie Dauge, de Villenavotte, et de Jeanne Lebrun, « fille majeure de feu Jean Baptiste Lebrun et d'Edmée Renard », à Nailly, le 17 février 1738. Sont présents les frères de Jeanne, Jean Baptiste et Louis Lebrun, son beau-frère Étienne Bréchot, son oncle Jean Bougault, et Jean Dodet, parrain du marié.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/42",
+     "conf": 96
+    },
+    {
+     "d": "1739-08-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 56, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement d'Étienne Bréchot, mari de Marie Lebrun, à Nailly, le 26 août 1739, à 38 ou 39 ans. Ses beaux-frères Jean Baptiste Lebrun, Louis Lebrun et Jean Dodet sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/56",
+     "conf": 95
+    }
+   ],
+   "ch": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Catherine Dodet",
+     "id": "dodet_cath"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma24"
+    }
+   ]
+  },
+  "dodet_ma24": {
+   "b": "v. 1724",
+   "unc": "Née vers 1724 d'après son âge au décès, 24 ans.",
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1745-04-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet à Villenavotte le 22 avril 1745, fils de Jean Dodet et de Jeanne Lebrun. Sa marraine est Marie Dodet, femme de Jacques Dodet, « tante paternelle dudit enfant ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/47",
+     "conf": 93
+    },
+    {
+     "d": "1748-05-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 55, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Dodet, femme de Jacques Dodet, à Villenavotte au début de mai 1748 ; elle avait 24 ans environ. Son frère Jean et sa sœur Catherine, femme d'Edme Renard, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/55",
+     "conf": 85
+    }
+   ],
+   "sib": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Catherine Dodet",
+     "id": "dodet_cath"
+    }
+   ]
+  },
+  "dodet_ma47": {
+   "d": "",
+   "unc": "La date de naissance est celle du baptême. Sans doute la femme de Jacques Férien, dont les enfants ont Savinien pour oncle : à vérifier.",
+   "arc": [
+    {
+     "d": "1747-04-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 51, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Dodet à Villenavotte le 8 avril 1747, fille de Jean Dodet et de « Marie » Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/51",
+     "conf": 92
+    }
+   ],
+   "sp": "",
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ]
+  },
+  "dodet_maf": {
+   "d": "avant le 27 juin 1741",
+   "unc": "Remariée sans doute à Étienne Bertrand, que son fils Simon appelle « beau-père » en 1741. Son lien avec les autres Dodet de Villenavotte n'est pas connu.",
+   "arc": [
+    {
+     "d": "1741-06-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 77, à gauche), lu le 26 décembre 2026",
+     "t": "Premier mariage de Simon Férien avec Élisabeth Grosset, à Nailly, le 27 juin 1741. Il est « fils majeur de feu Gilles Férien et de défunte Marie Dodet », de Villenavotte. Son frère Jean Férien et son beau-père Étienne Bertrand, qui signe, sont là. C'est cet acte qui donne ses parents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/77",
+     "conf": 96
+    }
+   ],
+   "sp": "Gilles Férien ; Étienne Bertrand (sans doute)"
+  },
+  "dodet_ni45": {
+   "d": "",
+   "arc": [
+    {
+     "d": "1745-04-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet à Villenavotte le 22 avril 1745, fils de Jean Dodet et de Jeanne Lebrun. Sa marraine est Marie Dodet, femme de Jacques Dodet, « tante paternelle dudit enfant ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/47",
+     "conf": 93
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    }
+   ],
+   "sib": [
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ]
+  },
+  "dodet_nico": {
+   "b": "",
+   "d": "avant le 15 novembre 1735",
+   "unc": "Père de Jean Dodet : le mariage de Jean, en 1735, le dit en toutes lettres.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1735-11-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 23, à gauche), lu le 26 décembre 2026",
+     "t": "Fiançailles de Jean Dodet, « fils de feu Nicolas Dodet et de Madeleine Chatelu », de Villenavotte, avec Marie Dauge, à Nailly, le 15 novembre 1735. Ils reçoivent la permission de se marier dans l'église de Saint-Sérotin, le village voisin. Marie meurt moins de deux ans et demi plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23",
+     "conf": 95
+    }
+   ],
+   "ch": [
+    {
+     "n": "Jean Dodet",
+     "id": "dodet_jlj"
+    },
+    {
+     "n": "Catherine Dodet",
+     "id": "dodet_cath"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma24"
+    }
+   ],
+   "sib": []
+  },
+  "dodet_sav": {
+   "arc": [
+    {
+     "d": "1791-03-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 216 et 218), lu le 24 décembre 2026",
+     "t": "Savinien Dodet est greffier de la municipalité de Villenavotte en 1791. Le 14 mars, il assiste à l'enterrement de Nicolas Bertrand, laboureur, trouvé noyé dans l'Yonne, et signe « Dodet greffier ». Le 5 juillet, il signe encore au mariage de Genou Dodet et d'Anne Vanneux.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/216",
+     "conf": 85
+    },
+    {
+     "d": "1813-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, naissances an VIII-1825, 2 E 458/3 (vue 41, à droite), lu le 24 décembre 2026",
+     "t": "Naissance de Marie Louise Dodet à Villenavotte, le 24 août 1813, vers 10 h. C'est son grand-père, Savinien Dodet, laboureur et adjoint au maire, qui la déclare : la mère, Marie Louise Ménard, est la femme de Jean Baptiste Dodet, laboureur, « son fils ». Témoins : Étienne Dodet et Louis Aupineau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11db9599a/daogrp/0/41",
+     "conf": 95
+    },
+    {
+     "d": "1753-10-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 72, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Dodet à Villenavotte le 19 octobre 1753, fils de « Jean Dodet le jeune » et de « Marie » Lebrun. Parrain : Jean Bertrand ; marraine : Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/72",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-05-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 172 et 179), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Dodet à Villenavotte le 17 mai 1781, fille de Savinien Dodet et d'Anne Férien. Elle meurt à deux ans, au début de juillet 1783.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/172",
+     "conf": 92
+    },
+    {
+     "d": "1785-02-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 186, à droite), lu le 26 décembre 2026",
+     "t": "Un premier fils appelé Savinien est baptisé à Villenavotte le 21 février 1785 et enterré le lendemain. Le père signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/186",
+     "conf": 93
+    },
+    {
+     "d": "1788-11-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 202, à gauche), lu le 26 décembre 2026",
+     "t": "Naissance et baptême du second Savinien Dodet à Villenavotte, le 18 novembre 1788, fils de Savinien Dodet, vigneron, et d'Anne Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/202",
+     "conf": 95
+    },
+    {
+     "d": "1792-03-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 223, à gauche), lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Jean Baptiste Dodet à Villenavotte, le 29 mars 1792, fils de Savinien Dodet, vigneron, et d'Anne Férien. L'acte, écrit en tout petit entre deux autres, est du vicaire de Pont-sur-Yonne. Parrain et marraine : ses cousins Jacques et Agnès Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/223",
+     "conf": 95
+    },
+    {
+     "d": "1808-12-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vue 32, à gauche), lu le 26 décembre 2026",
+     "t": "Mort de Savinien Dodet, le fils, à l'hôpital de Bordeaux, le 17 décembre 1808 à midi, un mois après ses 20 ans. Il était fusilier au 86e régiment de ligne. Le maire de Bordeaux envoie l'acte à Villenavotte, où il est recopié. C'est l'année où l'armée de Napoléon passe en Espagne ; l'acte ne donne pas la cause de la mort.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/32",
+     "conf": 92
+    },
+    {
+     "d": "1812-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vues 37 et 38), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Férien à Villenavotte le 24 août 1812 au matin, à 58 ans. Elle est « femme de Savinien Dodet, fille de défunt Simon Férien et de défunte Anne Simon ». Son mari, 59 ans, la déclare.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1812-10-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Nailly, mariages an X-1825, 2 E 274/7, acte n° 8 (vue 86, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Dodet et de Marie Jeanne Louise Ménard à Nailly, le 14 octobre 1812 à 11 h. Il a 20 ans et il est déjà veuf, de Joséphine Férien ; sa mère est morte sept semaines plus tôt. Le père de la mariée, Denis Ménard, est mort ; sa mère, Marguerite Roblot, est remariée à Étienne Robichon. Témoins : Savinien Dodet, père du marié ; Edme Dodet, son cousin germain ; Edme Roblot, oncle de la mariée.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb590d51/daogrp/0/86",
+     "conf": 95
+    },
+    {
+     "d": "1814-03-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vue 42, à gauche), lu le 26 décembre 2026",
+     "t": "Mort de Savinien Dodet à Villenavotte, chez lui, le 9 mars 1814 à 5 h du matin. L'acte le dit laboureur, âgé de 61 ans (il en avait 60). Il est déclaré par Genou Dodet, vigneron. C'est l'hiver de la campagne de France : les armées ennemies sont alors dans la région.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/42",
+     "conf": 95
+    },
+    {
+     "d": "1832-01-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, mariages 1826-1850, acte n° 1 de 1832 (vues 17 et 18), lu le 26 décembre 2026",
+     "t": "Troisième mariage de Jean Baptiste Dodet, cultivateur, 39 ans et 10 mois, avec Geneviève Saussois, 37 ans, domestique depuis des années chez un propriétaire de Brannay. L'acte rappelle ses parents, Savinien Dodet et Anne Férien, et sa femme morte neuf mois plus tôt, Marie Louise Ménard. Témoins : Edme Roblot, vigneron, 68 ans, et Michel Ménard, vigneron, 42 ans, tous deux de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5362483c45f01/daogrp/0/18",
+     "conf": 95
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    }
+   ],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ]
+  },
+  "ferien_an": {
+   "arc": [
+    {
+     "d": "1754-05-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 75, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Férien à Villenavotte le 10 mai 1754, fille de Simon Férien et d'Anne Simon. Parrain : Étienne Dodet ; marraine : Marguerite Pital.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/75",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-05-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 172 et 179), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Dodet à Villenavotte le 17 mai 1781, fille de Savinien Dodet et d'Anne Férien. Elle meurt à deux ans, au début de juillet 1783.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/172",
+     "conf": 92
+    },
+    {
+     "d": "1785-02-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 186, à droite), lu le 26 décembre 2026",
+     "t": "Un premier fils appelé Savinien est baptisé à Villenavotte le 21 février 1785 et enterré le lendemain. Le père signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/186",
+     "conf": 93
+    },
+    {
+     "d": "1788-11-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 202, à gauche), lu le 26 décembre 2026",
+     "t": "Naissance et baptême du second Savinien Dodet à Villenavotte, le 18 novembre 1788, fils de Savinien Dodet, vigneron, et d'Anne Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/202",
+     "conf": 95
+    },
+    {
+     "d": "1792-03-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 223, à gauche), lu le 26 décembre 2026",
+     "t": "Naissance et baptême de Jean Baptiste Dodet à Villenavotte, le 29 mars 1792, fils de Savinien Dodet, vigneron, et d'Anne Férien. L'acte, écrit en tout petit entre deux autres, est du vicaire de Pont-sur-Yonne. Parrain et marraine : ses cousins Jacques et Agnès Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/223",
+     "conf": 95
+    },
+    {
+     "d": "1808-12-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vue 32, à gauche), lu le 26 décembre 2026",
+     "t": "Mort de Savinien Dodet, le fils, à l'hôpital de Bordeaux, le 17 décembre 1808 à midi, un mois après ses 20 ans. Il était fusilier au 86e régiment de ligne. Le maire de Bordeaux envoie l'acte à Villenavotte, où il est recopié. C'est l'année où l'armée de Napoléon passe en Espagne ; l'acte ne donne pas la cause de la mort.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/32",
+     "conf": 92
+    },
+    {
+     "d": "1812-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vues 37 et 38), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Férien à Villenavotte le 24 août 1812 au matin, à 58 ans. Elle est « femme de Savinien Dodet, fille de défunt Simon Férien et de défunte Anne Simon ». Son mari, 59 ans, la déclare.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1812-10-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Nailly, mariages an X-1825, 2 E 274/7, acte n° 8 (vue 86, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Dodet et de Marie Jeanne Louise Ménard à Nailly, le 14 octobre 1812 à 11 h. Il a 20 ans et il est déjà veuf, de Joséphine Férien ; sa mère est morte sept semaines plus tôt. Le père de la mariée, Denis Ménard, est mort ; sa mère, Marguerite Roblot, est remariée à Étienne Robichon. Témoins : Savinien Dodet, père du marié ; Edme Dodet, son cousin germain ; Edme Roblot, oncle de la mariée.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb590d51/daogrp/0/86",
+     "conf": 95
+    },
+    {
+     "d": "1832-01-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, mariages 1826-1850, acte n° 1 de 1832 (vues 17 et 18), lu le 26 décembre 2026",
+     "t": "Troisième mariage de Jean Baptiste Dodet, cultivateur, 39 ans et 10 mois, avec Geneviève Saussois, 37 ans, domestique depuis des années chez un propriétaire de Brannay. L'acte rappelle ses parents, Savinien Dodet et Anne Férien, et sa femme morte neuf mois plus tôt, Marie Louise Ménard. Témoins : Edme Roblot, vigneron, 68 ans, et Michel Ménard, vigneron, 42 ans, tous deux de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5362483c45f01/daogrp/0/18",
+     "conf": 95
+    }
+   ]
+  },
+  "ferien_gi": {
+   "d": "avant le 27 juin 1741",
+   "unc": "Son nom est donné par le mariage de son fils Simon. À Villenavotte, un autre Gilles Férien, plus jeune, meurt à Nailly en 1736, à 28 ans environ.",
+   "arc": [
+    {
+     "d": "1741-06-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 77, à gauche), lu le 26 décembre 2026",
+     "t": "Premier mariage de Simon Férien avec Élisabeth Grosset, à Nailly, le 27 juin 1741. Il est « fils majeur de feu Gilles Férien et de défunte Marie Dodet », de Villenavotte. Son frère Jean Férien et son beau-père Étienne Bertrand, qui signe, sont là. C'est cet acte qui donne ses parents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/77",
+     "conf": 96
+    }
+   ]
+  },
+  "ferien_ja": {
+   "b": "",
+   "d": "après le 25 janvier 1779",
+   "unc": "On ne sait pas de quelle mère il est né : Élisabeth Grosset, morte en 1747, ou Anne Simon.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    }
+   ],
+   "sp": "",
+   "par": [
+    {
+     "n": "Simon Férien",
+     "id": "ferien_sim"
+    }
+   ]
+  },
+  "ferien_jf": {
+   "b": "",
+   "d": "après le 27 juin 1741",
+   "unc": "",
+   "job": "",
+   "arc": [
+    {
+     "d": "1741-06-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 77, à gauche), lu le 26 décembre 2026",
+     "t": "Premier mariage de Simon Férien avec Élisabeth Grosset, à Nailly, le 27 juin 1741. Il est « fils majeur de feu Gilles Férien et de défunte Marie Dodet », de Villenavotte. Son frère Jean Férien et son beau-père Étienne Bertrand, qui signe, sont là. C'est cet acte qui donne ses parents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/77",
+     "conf": 96
+    }
+   ],
+   "sp": ""
+  },
+  "ferien_sim": {
+   "b": "avant juillet 1716",
+   "d": "entre 1779 et 1801",
+   "unc": "« Fils majeur » en juin 1741 : il a donc au moins 25 ans. Vivant au mariage de sa fille, en janvier 1779 ; sa femme est veuve à sa mort, en février 1801.",
+   "arc": [
+    {
+     "d": "1747-04-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 38, 42, 44 et 51), lu le 26 décembre 2026",
+     "t": "Enterrement d'Élisabeth Grosset, première femme de Simon Férien, à Villenavotte le 12 avril 1747 ; elle avait 32 ans environ. Leurs enfants connus : Simon, baptisé le 19 avril 1742, Jean, baptisé en mai 1743 et mort le mois suivant, et Nicolas, baptisé en juin 1744. Simon se remarie ensuite avec Anne Simon, de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/51",
+     "conf": 90
+    },
+    {
+     "d": "1754-05-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 75, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Férien à Villenavotte le 10 mai 1754, fille de Simon Férien et d'Anne Simon. Parrain : Étienne Dodet ; marraine : Marguerite Pital.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/75",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1801-02-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vue 8, à gauche), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Simon à Villenavotte le 13 pluviôse an IX (2 février 1801), à 3 h de l'après-midi. Veuve de Simon Férien, vigneron, elle avait 79 ans et était née à la Friperie, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/8",
+     "conf": 93
+    },
+    {
+     "d": "1812-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vues 37 et 38), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Férien à Villenavotte le 24 août 1812 au matin, à 58 ans. Elle est « femme de Savinien Dodet, fille de défunt Simon Férien et de défunte Anne Simon ». Son mari, 59 ans, la déclare.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    },
+    {
+     "d": "1741-06-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 77, à gauche), lu le 26 décembre 2026",
+     "t": "Premier mariage de Simon Férien avec Élisabeth Grosset, à Nailly, le 27 juin 1741. Il est « fils majeur de feu Gilles Férien et de défunte Marie Dodet », de Villenavotte. Son frère Jean Férien et son beau-père Étienne Bertrand, qui signe, sont là. C'est cet acte qui donne ses parents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/77",
+     "conf": 96
+    }
+   ]
+  },
+  "lebrun_j": {
+   "b": "avant février 1713",
+   "d": "après le 25 juillet 1781",
+   "unc": "« Fille majeure » à son mariage, en février 1738 : elle a donc au moins 25 ans, et elle est née avant les registres conservés. Appelée Jeanne en général, Marie en 1747 et en 1753 : sans doute Marie Jeanne.",
+   "arc": [
+    {
+     "d": "1732-08-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 82, à gauche), lu le 26 décembre 2026",
+     "t": "Une Jeanne Lebrun, sans doute notre Jeanne, est marraine à Nailly en 1729, en 1730 et en 1732. Le 3 août 1732, elle porte au baptême Jeanne Mondemé. Une marraine de cet âge a en général plus de dix ans : cela va dans le sens d'une naissance avant 1718.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/82",
+     "conf": 75
+    },
+    {
+     "d": "1745-04-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet à Villenavotte le 22 avril 1745, fils de Jean Dodet et de Jeanne Lebrun. Sa marraine est Marie Dodet, femme de Jacques Dodet, « tante paternelle dudit enfant ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/47",
+     "conf": 93
+    },
+    {
+     "d": "1747-04-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 51, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Dodet à Villenavotte le 8 avril 1747, fille de Jean Dodet et de « Marie » Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/51",
+     "conf": 92
+    },
+    {
+     "d": "1749-08-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet à Villenavotte le 21 août 1749, fils de « Jean Dodet le jeune » et de sa femme, née Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/60",
+     "conf": 90
+    },
+    {
+     "d": "1753-10-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 72, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Dodet à Villenavotte le 19 octobre 1753, fils de « Jean Dodet le jeune » et de « Marie » Lebrun. Parrain : Jean Bertrand ; marraine : Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/72",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    },
+    {
+     "d": "1733-08-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 5, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Roblot à Nailly, le 19 août 1733, fille de Savinien Roblot et de Marguerite Tesson. Parrain et marraine : Jean Baptiste et Jeanne Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/5",
+     "conf": 95
+    },
+    {
+     "d": "1736-03-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 26, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Jacques Simon à Nailly, le 7 mars 1736, fils de Denis Simon et de Marie Bertrand. Sa marraine est Jeanne Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/26",
+     "conf": 95
+    },
+    {
+     "d": "1738-02-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 42, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Dodet, veuf de Marie Dauge, de Villenavotte, et de Jeanne Lebrun, « fille majeure de feu Jean Baptiste Lebrun et d'Edmée Renard », à Nailly, le 17 février 1738. Sont présents les frères de Jeanne, Jean Baptiste et Louis Lebrun, son beau-frère Étienne Bréchot, son oncle Jean Bougault, et Jean Dodet, parrain du marié.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/42",
+     "conf": 96
+    }
+   ],
+   "ch": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_ni45"
+    },
+    {
+     "n": "Marie Dodet",
+     "id": "dodet_ma47"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et49"
+    },
+    {
+     "n": "Savinien Dodet",
+     "id": "dodet_sav"
+    },
+    {
+     "n": "Jean Baptiste Dodet",
+     "id": "dodet_jbon"
+    }
+   ]
+  },
+  "lebrun_lo": {
+   "arc": [
+    {
+     "d": "1713-11-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 8, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Louis Lebrun à Nailly, le 3 novembre 1713, né la veille, fils de Baptiste Lebrun et d'Edmée Renard. Sa marraine est Marie Mondemé, fille de Louis Mondemé, déjà mort.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 97, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Louis Lebrun et d'Anne Vergé à Nailly, le 1er décembre 1742. Louis est fils de Jean Baptiste Lebrun, mort, et d'Edmée Renard. Sa mère et son frère Jean Baptiste sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/97",
+     "conf": 95
+    },
+    {
+     "d": "1743-06-11",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vues 7 et 8), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Lebrun, le fils, avec Marie Mercier, veuve de Pierre Gaubault, à Nailly, le 11 juin 1743. Son père est mort ; sa mère, Edmée Renard, est là, avec son frère Louis et son oncle Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/7",
+     "conf": 92
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    },
+    {
+     "d": "1737-10-04",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Roblot à Nailly, le 4 octobre 1737, « fille posthume » de Savinien Roblot : elle naît trois mois après la mort de son père. Son parrain est Louis Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1738-02-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 42, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Jean Dodet, veuf de Marie Dauge, de Villenavotte, et de Jeanne Lebrun, « fille majeure de feu Jean Baptiste Lebrun et d'Edmée Renard », à Nailly, le 17 février 1738. Sont présents les frères de Jeanne, Jean Baptiste et Louis Lebrun, son beau-frère Étienne Bréchot, son oncle Jean Bougault, et Jean Dodet, parrain du marié.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/42",
+     "conf": 96
+    },
+    {
+     "d": "1739-08-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 56, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement d'Étienne Bréchot, mari de Marie Lebrun, à Nailly, le 26 août 1739, à 38 ou 39 ans. Ses beaux-frères Jean Baptiste Lebrun, Louis Lebrun et Jean Dodet sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/56",
+     "conf": 95
+    }
+   ]
+  },
+  "menard_de0": {
+   "arc": [
+    {
+     "d": "1723-10-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 114, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Denis Ménard à Nailly, le dimanche 10 octobre 1723, né la veille, fils de Pierre Ménard et de Madeleine Lesseau. Parrain : Jean Goubault ; marraine : Catherine Chevalier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/114",
+     "conf": 96
+    },
+    {
+     "d": "1748-07-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 50, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage d'Étienne Ménard, fils de Pierre Ménard, mort, et de Madeleine Lesseau, avec Juliette Ferneux, à Nailly, le 2 juillet 1748. Sa mère et son frère Denis sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/50",
+     "conf": 94
+    },
+    {
+     "d": "1750-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 63, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marie Mondemé à Nailly, le 3 février 1750. Denis est fils de Pierre Ménard, mort, et de Madeleine Lesseau ; Marie est fille de Louis Mondemé et de Marie Hardouin, présents tous les deux. Les frères des mariés, Étienne Ménard et Savinien Mondemé, sont là. Louis et Savinien Mondemé signent, pas les mariés.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/63",
+     "conf": 96
+    },
+    {
+     "d": "1751-10-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 76, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Denis Ménard à Nailly, le 17 octobre 1751, né le jour même, fils de Denis Ménard et de Marie Mondemé. Parrain : Edme Ferneux ; marraine : Anne Bréchot.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/76",
+     "conf": 96
+    },
+    {
+     "d": "1754-02-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 13, à droite), lu le 26 décembre 2026",
+     "t": "Louis Mondemé est enterré le 10 février 1754 dans la chapelle Sainte-Geneviève de Nailly, et non au cimetière comme presque tous les habitants. Il est mort la veille, à 74 ans. Sa femme, Marie Hardouin, son fils Savinien, son petit-fils Louis et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/13",
+     "conf": 93
+    },
+    {
+     "d": "1755-02-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 22, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Ménard à Nailly, le 15 février 1755, né le jour même, fils de Denis Ménard et de Marie Mondemé.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/22",
+     "conf": 94
+    },
+    {
+     "d": "1759-01-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 59, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Hardouin à Nailly, le 21 janvier 1759 ; elle est morte la veille, à 65 ans, veuve de Louis Mondemé. Son gendre Denis Ménard est là, avec Savinien Mondemé, que l'acte appelle son fils : c'est en fait le fils de la première femme de Louis.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/59",
+     "conf": 94
+    },
+    {
+     "d": "1761-03-28",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 79, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Ménard à Nailly, le 28 mars 1761, né le jour même, fils de Denis Ménard et de Marie Mondemé.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/79",
+     "conf": 93
+    },
+    {
+     "d": "1780-01-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 81, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marguerite Roblot à Nailly, le 18 janvier 1780. Denis est fils de Denis Ménard, manœuvre, et de Marie Mondemé ; Marguerite est fille de Savinien Roblot, mort, et de Barbe Dejaune (l'acte écrit « Lejaulnes »). Autour d'eux : le père et le frère du marié, et trois frères de la mariée, Savinien, Louis et Edme. Denis signe, alors que son père ne savait pas le faire trente ans plus tôt.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/81",
+     "conf": 96
+    },
+    {
+     "d": "1781-09-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 99, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Mondemé à Nailly, le 23 septembre 1781 ; elle est morte la veille, vers 56 ans. Ses fils Denis, Pierre et Étienne sont présents, avec ses neveux Savinien, Louis et Jean Mondemé.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/99",
+     "conf": 94
+    },
+    {
+     "d": "1782-01-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 105, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Ménard avec Pierre Ménard, fils de Pierre Ménard, maréchal, et de Marguerite Bernicot, à Nailly, le 29 janvier 1782. Ils sont cousins éloignés et l'Église leur a donné une permission.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/105",
+     "conf": 92
+    },
+    {
+     "d": "1782-07-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 112, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement du petit Denis Ménard à Nailly, le 26 juillet 1782 ; il est mort la veille, à 20 mois. Il était fils de Denis Ménard et de Marguerite Roblot. Son grand-père Denis est là ; il meurt lui-même six semaines plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/112",
+     "conf": 93
+    },
+    {
+     "d": "1782-09-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 113, à droite), lu le 26 décembre 2026",
+     "t": "Denis Ménard, veuf de Marie Mondemé, se remarie à Nailly le 4 septembre 1782 avec Anne Saphré, veuve d'Étienne Tesson. Il meurt quatre jours après, le 8 septembre, à 59 ans, et il est enterré le lendemain. Les deux actes sont sur la même page. Ses fils Denis, Pierre et Étienne et son gendre Pierre Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/113",
+     "conf": 95
+    },
+    {
+     "d": "1783-07-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1783-1792, 4 E 275/E 16 (vues 8 et 9), lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Ménard, encore mineur, avec Marguerite Ménard, à Nailly, le 1er juillet 1783. Elle est la sœur du mari de sa propre sœur Marie. Ses parents sont morts : Jean Mondemé est son tuteur.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb54b6b3/daogrp/0/8",
+     "conf": 92
+    }
+   ]
+  },
+  "mondeme_sa": {
+   "d": "après le 21 janvier 1759",
+   "job": "",
+   "arc": [
+    {
+     "d": "1750-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 63, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marie Mondemé à Nailly, le 3 février 1750. Denis est fils de Pierre Ménard, mort, et de Madeleine Lesseau ; Marie est fille de Louis Mondemé et de Marie Hardouin, présents tous les deux. Les frères des mariés, Étienne Ménard et Savinien Mondemé, sont là. Louis et Savinien Mondemé signent, pas les mariés.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/63",
+     "conf": 96
+    },
+    {
+     "d": "1754-02-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 13, à droite), lu le 26 décembre 2026",
+     "t": "Louis Mondemé est enterré le 10 février 1754 dans la chapelle Sainte-Geneviève de Nailly, et non au cimetière comme presque tous les habitants. Il est mort la veille, à 74 ans. Sa femme, Marie Hardouin, son fils Savinien, son petit-fils Louis et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/13",
+     "conf": 93
+    },
+    {
+     "d": "1759-01-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 59, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Hardouin à Nailly, le 21 janvier 1759 ; elle est morte la veille, à 65 ans, veuve de Louis Mondemé. Son gendre Denis Ménard est là, avec Savinien Mondemé, que l'acte appelle son fils : c'est en fait le fils de la première femme de Louis.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/59",
+     "conf": 94
+    },
+    {
+     "d": "1735-11-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 23, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Mondemé et d'Ursule Lombard à Nailly, le 22 novembre 1735. Il est « fils de Louis Mondemé et de défunte Marie Brouard ». Son père et ses frères Louis et Pierre sont là. Louis et Savinien signent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23",
+     "conf": 96
+    }
+   ]
+  },
+  "simon_an": {
+   "b": "v. 1722, Nailly",
+   "unc": "Née vers 1722 d'après son âge au décès, 79 ans.",
+   "arc": [
+    {
+     "d": "1754-05-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 75, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Férien à Villenavotte le 10 mai 1754, fille de Simon Férien et d'Anne Simon. Parrain : Étienne Dodet ; marraine : Marguerite Pital.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/75",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1801-02-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vue 8, à gauche), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Simon à Villenavotte le 13 pluviôse an IX (2 février 1801), à 3 h de l'après-midi. Veuve de Simon Férien, vigneron, elle avait 79 ans et était née à la Friperie, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/8",
+     "conf": 93
+    },
+    {
+     "d": "1812-08-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, état civil de Villenavotte, décès an VIII-1825, 2 E 458/8 (vues 37 et 38), lu le 26 décembre 2026",
+     "t": "Mort d'Anne Férien à Villenavotte le 24 août 1812 au matin, à 58 ans. Elle est « femme de Savinien Dodet, fille de défunt Simon Férien et de défunte Anne Simon ». Son mari, 59 ans, la déclare.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta535c11dbaa0aa/daogrp/0/37",
+     "conf": 95
+    },
+    {
+     "d": "1742-05-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 92, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Denis Simon à Nailly, le 14 mai 1742 ; il est mort la veille, à 70 ans. Sa femme, Marie Bertrand, et sa fille Anne sont présentes.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/92",
+     "conf": 94
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Anne Férien",
+     "id": "ferien_an"
+    }
+   ]
+  },
+  "simon_de0": {
+   "arc": [
+    {
+     "d": "1730-01-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 59, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Jean Simon à Nailly, le 6 janvier 1730, fils de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/59",
+     "conf": 95
+    },
+    {
+     "d": "1732-04-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 79, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Simon à Nailly, le 24 avril 1732, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/79",
+     "conf": 94
+    },
+    {
+     "d": "1732-09-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 82, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la petite Marie Simon à Nailly, le 8 septembre 1732, à quatre mois et demi. Ses parents sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/82",
+     "conf": 94
+    },
+    {
+     "d": "1727-06-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Simon à Nailly, le 13 juin 1727, fils de Denis Simon et de Marie Bertrand, de la vallée des Ronces. Sa marraine s'appelle Madeleine Simon.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 93
+    },
+    {
+     "d": "1725-04-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 3, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Simon à Nailly, le 29 avril 1725, née la veille, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/3",
+     "conf": 93
+    },
+    {
+     "d": "1726-06-20",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'un enfant sans prénom de Denis Simon et de Marie Bertrand, né et mort le 20 juin 1726. L'acte dit où vit la famille : la vallée des Ronces, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 93
+    },
+    {
+     "d": "1742-05-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 92, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Denis Simon à Nailly, le 14 mai 1742 ; il est mort la veille, à 70 ans. Sa femme, Marie Bertrand, et sa fille Anne sont présentes.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/92",
+     "conf": 94
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    },
+    {
+     "d": "1734-01-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 9, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Simon à Nailly, le 10 janvier 1734, fille de Denis Simon et de Marie Bertrand. Son parrain, Savinien Mondemé, signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/9",
+     "conf": 95
+    },
+    {
+     "d": "1734-02-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 10, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Simon à Nailly, le 17 février 1734, à un peu plus de quatre semaines.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/10",
+     "conf": 94
+    },
+    {
+     "d": "1736-03-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 26, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Jacques Simon à Nailly, le 7 mars 1736, fils de Denis Simon et de Marie Bertrand. Sa marraine est Jeanne Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/26",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
