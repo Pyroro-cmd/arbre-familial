@@ -182,6 +182,18 @@ Ajouter ici le détail d'une nouvelle piste, et une ligne d'une phrase dans la s
   élevée (environ 80 %) : beaucoup d'ancêtres anciens n'ont pas de lieu dans la base ; ajouter
   des lieux de naissance la ferait baisser.
 
+## Moitié de Roman : Génicourt et Saint-Ségal (26 décembre 2026, Roman)
+
+- **Accès depuis le navigateur dans le cloud** : Finistère, Val-d'Oise et FranceArchives s'ouvrent. Yvelines, Eure-et-Loir et Loiret refusent (« Attack detected ») : il faut le Chrome de Roman.
+- **Val-d'Oise** : conditions acceptées par Roman, pour toujours. Liste par commune : `/archive/resultats/EtatCivilNumerise/n:419?RECH_Commune=Génicourt&type=EtatCivilNumerise`. Le site ne donne que quelques pages, puis demande d'attendre
+  (écran noir, erreur 429) : ouvrir une vue, avancer avec « Document suivant » par six ou sept pages, puis laisser quelques minutes.
+  Génicourt : 1552-1708 `vta51f908b83b4b1` (3 E 78 5, 118 vues), 1709-1732 `vta51f908b833063` (3 E 78 6), 1733-1757 `vta51f908b82a78a` (3 E 78 7).
+  **Lu : 1725 à 1732 (vues 38 à 58)**. À lire : mariage Subtil-Sevestre (vers 1720-1724), enterrement de Jean Subtil (1718), baptême de Marie Anne Sevestre (vers 1695), mariage Lepeuve-Subtil (1753 ?). Parrain de 1725 : Antoine Sevestre, de Montgeroult : la famille Sevestre vient de là.
+- **Saint-Ségal** : images directes, `iipsrv.fcgi?FIF=/data/files/ad29.diffusion/images/medias/collections/E/03E/3E330/3E330_0002/FRAD029_3E330_02_<vue sur 4 chiffres>.jpg&WID=3600&CVT=JPG` (le numéro du fichier est celui de la vue).
+  3 E 330/1 : 1715, 1724, 1727, 1745-1750 (129 vues) ; 3 E 330/2 : baptêmes et mariages 1751-1792 (560 vues) ; 3 E 330/3 : sépultures 1751-1792 (258 vues). Repères du n° 2 : 1759 vue 84, 1761 vue 103, 1779 vue 293, 1782 vue 348, 1784 vue 399.
+  **Pas en ligne : 1728 à 1744**, donc les mariages Guédès (1738) et Auffret-Guérec (10 février 1744) ne se lisent que dans les relevés du Centre généalogique du Finistère.
+- **Doute réglé** : le mariage de 1779 donne « Louise Prigent » pour mère de Jean Guédès ; son baptême (24 mars 1749) dit bien Louise Guédès.
+
 ## Archives de l'État en Belgique (AGATHA) : méthode et résultats (24 décembre 2026)
 
 - **Accès** : compte gratuit de Nils, navigateur intégré. Recherche par noms : https://agatha.arch.be/fr/search/analyses/ (jokers `*`, deux personnes à la fois ; penser aux variantes : Vanrenynghe, Vanreninghe). Lien direct d'un relevé : `https://agatha.arch.be/fr/data/acts/<ID>`.

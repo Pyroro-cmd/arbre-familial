@@ -1002,6 +1002,51 @@
    "b": "https://archives.yonne.fr/iiif/FRAD089_EC/FRAD089_5MI1051/FRAD089_5MI1051_0004/FRAD089_5MI1051_0004_0045.JPG",
    "z": "1990,285,1260,340",
    "l": "Archives de l'Yonne"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/103#1749-03-24": {
+   "f": "/images/actes/guedes-jean-1749.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/102#1749-02-20": {
+   "f": "/images/actes/auffret-marie-anne-1749.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84#1759-05-28": {
+   "f": "/images/actes/riou-jean-1759.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84#1759-06-26": {
+   "f": "/images/actes/auffret-herve-1759.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103#1761-02-19": {
+   "f": "/images/actes/riou-jeanne-1761.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/293#1779-10-27": {
+   "f": "/images/actes/guedes-brenner-1779.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/339#1781-09-18": {
+   "f": "/images/actes/guillamot-marie-louise-1781.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/344#1781-12-17": {
+   "f": "/images/actes/auffret-riou-1781.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350#1782-01-21": {
+   "f": "/images/actes/auffret-riou-1782.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/360#1782-10-02": {
+   "f": "/images/actes/guedes-louise-1782.jpg"
+  },
+  "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/402#1784-07-21": {
+   "f": "/images/actes/auffret-jerome-1784.jpg"
+  },
+  "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/39#1725-03-19": {
+   "f": "/images/actes/subtil-louise-1725.jpg",
+   "l": "Archives départementales du Val-d'Oise"
+  },
+  "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/49#1728-07-02": {
+   "f": "/images/actes/subtil-francoise-1728.jpg",
+   "l": "Archives départementales du Val-d'Oise"
+  },
+  "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/50#1728-09": {
+   "f": "/images/actes/rouland-barbe-1728.jpg",
+   "l": "Archives départementales du Val-d'Oise"
   }
  }
 }
