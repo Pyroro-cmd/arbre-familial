@@ -12,6 +12,7 @@ se lit que quand le sujet le demande :
 - `docs/JOURNAL.md` : journal complet depuis le 8 décembre 2026 ;
 - `docs/REPARTITION.md` : qui fait quoi (Roman, Nils), tâches et états ;
 - `docs/SOURCES.md`, `docs/PLAN-ARCHIVES.md` : sources à mobiliser, plan archives et images.
+- `docs/RECAP.md` : récapitulatif de fin de journée de chacun, à lire au premier message du jour ;
 - `DESIGN.md` : couleurs, tailles, place des boutons.
 
 ## Règles obligatoires (à chaque message, sans exception)
@@ -148,6 +149,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
   d'eux, l'accord de l'un ou de l'autre est valable (aucun ne remplace l'autre).
   **Nils peut modifier lui-même tout le site, code compris (`components/`, `app/`, `lib/`, base), et publier sans aucune confirmation de
   Roman (Roman, 23 décembre 2026).** Quand une règle demande un accord, le sien suffit. Le Claude de Nils ne renvoie donc rien à Roman.
+- **Recherches en autonomie** (Nils, 26 décembre 2026) : Claude choisit lui-même les pistes et les bases, enchaîne les lots pendant plusieurs heures sans demander entre deux, jusqu'à ce qu'on l'arrête, et publie après chaque lot ; le soir, récapitulatif dans `docs/RECAP.md`. Il demande encore avant de changer un parent déjà inscrit, de supprimer, d'accepter les conditions d'un site ; une question en attente ne bloque pas le reste.
 - Lots de Nils (Roman, 24 décembre 2026) : quand Nils laisse un lot prêt mais pas encore dans la base, le Claude de Roman l'applique d'office, après contrôle.
 - Claude in Chrome (Roman, 18 décembre 2026) : extension installée dans le Chrome de Roman ; à utiliser pour
   les sites qui refusent le navigateur cloud de Claude (Westhoek verbeeldt, historischekranten.be,
@@ -234,6 +236,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## En cours
 
+- **Recherches en deux moitiés** (Nils, 26 décembre 2026, réponse de Roman attendue) : Roman = van Hille, Jollivet, Rabourdin, Besnard, Auffret, Boncors ; Nils = Certain-Dodet, Nord, Bouchard, Pennehouat-Féry. Tableau et règles : `docs/REPARTITION.md`.
 - **Anecdotes, règle de création** (25 décembre 2026, réponse de Nils attendue) : proposée seulement pour une vraie histoire avec une source précise, publiée après l'accord de Nils ou de Roman.
 - **Zoom continu sur la roue** (Roman, 25 décembre 2026) : **à l'essai**, case à cocher éteinte au départ ; Roman dira s'il le garde, et s'il devient le réglage normal.
 - **Hébergement (24 décembre 2026, choix de Roman attendu)** : passer ou non chez alwaysdata (France, gratuit), et repasser ou non le dépôt en privé
@@ -295,6 +298,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 
 ## Journal (10 dernières lignes ; tout le journal dans `docs/JOURNAL.md`)
 
+- 2026-12-26, Nils : **recherches à partager en deux moitiés** (proposition envoyée à Roman, réponse attendue) : tableau par branche dans `docs/REPARTITION.md`. Claude cherche désormais en autonomie, pendant plusieurs heures. Nouveau `docs/RECAP.md` : un récapitulatif chaque soir pour l’autre. Outil commun `scripts/sync/fiches.py` : recopie de la base, contrôles et trace.
 - 2026-12-26, Nils : **mère de Savinien Mondemé corrigée** (accord de Nils) : Marie Brouard, première femme de Louis, et non Marie Hardouin, d’après son mariage de 1735. Fiche créée pour Marie Brouard (v. 1684-1720), reliée aussi à ses fils Louis, Pierre et Simon. Aucun ancêtre direct ne change. Trace : `scripts/archives/2026-12-26-mere-savinien-mondeme.*`.
 - 2026-12-26, Nils : **Nailly, 1733 à 1741 lu en entier, une génération de plus** : Gilles Férien et Marie Dodet, parents de Simon Férien. **Mariage de Jean Dodet et de Jeanne Lebrun enfin trouvé** (17 février 1738), et le premier de Jean, avec Marie Dauge (1735). Morts de Savinien Roblot (1737), de Marguerite Tesson et de Jean Dejaune (1741). Quatorze fiches créées, vingt-trois actes, tous en image. Journal de Roubaix : Édouard Lepoutre meurt le 6 septembre 1937, et Joseph Lepoutre est officier de la Légion d’honneur ; article sur la mort de Bonami Wibaux (1898). Question à Nils : mère de Savinien Mondemé. Trace : `scripts/archives/2026-12-26-nailly-1733-1741.*`.
 - 2026-12-26, Nils : **Bonami Wibaux, otage de 1918, confirmé par la liste de la Croix-Rouge** (n° 20), et médaillé de la Reconnaissance française en 1924 ; dates exactes ajoutées (17 décembre 1856 - 7 juillet 1938). Sa Légion d’honneur est peut-être celle de son fils Maurice. Édouard Lepoutre, curé d’Estaires : mort annoncée le 8 septembre 1937, et non le 25. Piste neuve : les archives de Willy van Hille, à l’université de Gand. Trace : `scripts/archives/2026-12-26-bonami-wibaux-edouard-lepoutre.*`.
@@ -304,4 +308,3 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - 2026-12-26, Nils : **Nailly, 1713 à 1728 lu en entier** : enterrement de Jean Baptiste Lebrun retrouvé (13 février 1718, à 40 ans environ) ; mariages de Marie Lebrun (1728), de Marie Ménard (1718), de Pierre et Jeanne Mondemé (1716, 1717) ; baptêmes de Marie Dejaune (1727) et Anne Roblot (1728). Sept fiches de frères et sœurs créées, onze actes lus, tous en image. Pas de nouvel ancêtre. Savinien Mondemé est très probablement né de Marie Brouard (écrit sur sa fiche). Trace : `scripts/archives/2026-12-26-nailly-1716-1728.*`.
 - 2026-12-26, Nils : **Nailly, jusqu'à la dixième génération** : registres de 1713 à 1726 lus page à page (sauf fin 1716 à 1719), vingt-six fiches créées, dont douze ancêtres directs (Étienne Ménard, mort en 1713, Colombe Gillot, morte en 1726, Urbain Lesseau, Thomas Hardouin, Edme Tesson…). Baptêmes retrouvés : Savinien Roblot et Denis Ménard (1723), Marie Mondemé (1725), Barbe Dejaune (1726) ; mariages de leurs parents (1715, 1721). Vingt-huit actes lus, tous en image. Trace : `scripts/archives/2026-12-26-nailly-1713-1726.*`.
 - 2026-12-26, Nils : **Nailly, une génération de plus** : trente-sept fiches créées, dont quatorze ancêtres directs (Ménard, Mondemé, Lesseau, Hardouin, Roblot, Tesson, Dejaune, Roy, Lebrun, Renard, Simon, Bertrand). Baptêmes de Denis Ménard (1751) et de Marguerite Roblot (1755), leur mariage (1780) et ceux de leurs parents retrouvés ; parents de Jeanne Lebrun et d'Anne Simon connus. Trente et un actes lus, vingt-neuf en image. « Barbe Le Jaulne » devient « Barbe Dejaune », comme dans les actes de son temps. Trace : `scripts/archives/2026-12-26-nailly-menard-roblot-lebrun-simon.*`.
-- 2026-12-26, Nils : **la famille Dodet remonte de trois générations** (Villenavotte et Nailly, Yonne) : trente fiches créées, dont onze ancêtres directs (Férien, Lebrun, Simon, Chatelu, Ménard, Roblot, Le Jaulne). Baptême de Jean Baptiste Dodet retrouvé (29 mars 1792) et ses trois mariages, dont celui de Nailly du 14 octobre 1812 ; son frère Savinien, soldat, meurt à Bordeaux en 1808. Trente actes lus, vingt et un en image. Erreur corrigée : sa fille Marie Louise n'est pas morte en 1820, elle se marie en 1835. Cormeilles 1911 lu (rue Pasteur). Brantôme : site coupé pour les fêtes. Trace : `scripts/archives/2026-12-26-dodet-menard-ferien.*`.

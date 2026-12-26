@@ -100,6 +100,30 @@ En plus (demande de Roman) : la roue s'ouvre **complète**, avec toutes les gén
 | N13 | Famille Certain, XIXe et XXe siècles : recensements par nom (FranceArchives, Paris 1926-1936), brevets et marques, prisonniers de 1914-1918. Les registres de Bléville sont suivis dans une autre discussion de Nils | foyers et adresses trouvés, ou recherche close | fait : Le Havre 1841-1861, Paris 1926-1936, Cormeilles 1911, brevets (Nils, 26 décembre) ; restent les prisonniers de 1914-1918 |
 | N14 | Recensements par nom (FranceArchives) hors Certain : Besnard, Vimont, Dodet, Cuginaud, Grivot, Fery, Pennehouat, Lepoutre, van Hille en France ; puis BelgicaPress (van Hille) et brevets de l'INPI (Wibaux, Lepoutre, Rabourdin) | foyers trouvés ou recherche close | en cours (Nils, 26 décembre) : Lepoutre, Fery, Besnard, INPI et Dodet faits ; restent Cuginaud (site coupé jusqu'au 27), Pennehouat, BelgicaPress |
 
+## Recherches en deux moitiés (proposé par Nils le 26 décembre 2026, réponse de Roman attendue)
+
+Découpé par grands ensembles d'archives, pour ne jamais lire le même registre à deux. « À prolonger » = ancêtres jusqu'à la
+8e génération à qui il manque au moins un parent. Des ancêtres sont communs à plusieurs branches : les totaux ne s'ajoutent pas.
+
+| Moitié | Branche (arrière-grand-parent de Carole ou d'Olivier) | Où chercher | Ancêtres | Avec un lien vers une source | À prolonger |
+|---|---|---|---|---|---|
+| **Roman** | William van Hille (Dixmude, Poperinge) | Westhoek verbeeldt, journaux flamands, AGATHA | 84 | 70 | 14 |
+| **Roman** | Émilie Jollivet (Conflans, Andrésy) | Yvelines, Val-d'Oise | 290 | 14 | 17 |
+| **Roman** | Henri Rabourdin (Orléans, Chécy, Beauce) | Loiret, Eure-et-Loir, Essonne | 83 | 19 | 12 |
+| **Roman** | Eugénie Besnard (Dreux, Villemeux, Broué) | Eure-et-Loir | 131 | 19 | 13 |
+| **Roman** | Gabriel Auffret (Saint-Ségal) | Finistère | 27 | 27 | 14 |
+| **Roman** | Marie Angèle Boncors (Rostrenen) | Côtes-d'Armor, Morbihan, Vosges | 33 | 31 | 17 |
+| **Nils** | Joseph Henri Certain, Dodet compris (Le Havre, Nailly) | Seine-Maritime, Yonne, Filae | 119 | 99 | 6 |
+| **Nils** | Piat, Leman, Trentesaux, Lepoutre (Tourcoing, Roubaix) | Nord, Bn-R, Hainaut par AGATHA | 461, 788, 399, 866 | 50, 71, 119, 26 | 22 |
+| **Nils** | Émilie Bouchard (Beaune, Bordeaux, Brantôme) | Côte-d'Or, Gironde, Dordogne | 165 | 34 | 11 |
+| **Nils** | Guillaume Pennehouat et Léonie Féry (Lanrivain, Athesans) | Côtes-d'Armor, Haute-Saône | 108, 25 | 11, 25 | 22 |
+
+Règles communes :
+- Une trouvaille sur une branche de l'autre : ne pas la mettre dans la base, l'écrire dans `docs/RECAP.md`.
+- Relire la fiche dans la base juste avant d'y écrire. Recopier avec `scripts/sync/fiches.py` (mode d'emploi en haut du fichier ;
+  conflit sur `people.json` : ne jamais le régler à la main).
+- Publier après chaque lot, plusieurs fois par jour ; le soir, un récapitulatif dans `docs/RECAP.md`.
+
 ## Demandes à l'autre
 
 Format : date, de qui, pour qui, quoi.
