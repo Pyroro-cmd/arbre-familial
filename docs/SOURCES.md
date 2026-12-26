@@ -37,7 +37,7 @@ https://francearchives.gouv.fr/article/38170
 | Roubaix (ville) | Bibliothèque numérique de Roubaix — https://www.bn-r.fr (presse locale, archives municipales, état civil 1792-1891 aux archives municipales) | Roubaix | C ? |
 | Yvelines (78) | https://archives.yvelines.fr (registres aussi sur Geneanet, déposés par les AD78) ; presse ancienne en ligne (31 titres) | Conflans, Andrésy | N→C |
 | Côtes-d'Armor (22) | https://archives.cotesdarmor.fr ; salle virtuelle (état civil, tables jusqu'en 1902, matricules) | Lanrivain, Kerien, Saint-Nicolas-du-Pélem | C (déjà utilisé) |
-| Côte-d'Or (21) | https://archives.cotedor.fr | Beaune, Dijon | N→C ? |
+| Côte-d'Or (21) | https://archives.cotedor.fr | Beaune, Dijon | N (gratuit, Licence ouverte, liens directs ; ouvert le 26 décembre 2026) |
 | Eure-et-Loir (28) | https://archives28.fr ; *Journal de Chartres* en ligne | Villemeux, Broué, Serville, Dreux | N→C ? |
 | Dordogne (24) | https://archives.dordogne.fr | Brantôme | N→C ? |
 | Seine-Maritime (76) | https://www.archivesdepartementales76.net | Le Havre, Bléville, Sainte-Adresse | C (méthode IIIF dans `CLAUDE.md`) |
