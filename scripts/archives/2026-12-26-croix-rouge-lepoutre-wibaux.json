@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Prisonniers et otages de 1914-1918 (Croix-Rouge) : François Lepoutre, Bonami Wibaux ; dates de ses frères",
+ "fiches_creees": {
+  "jos_sib4": {
+   "n": "Pierre Lepoutre",
+   "b": "18 octobre 1884, Roubaix",
+   "d": "29 juillet 1887, Roubaix",
+   "note": "Mort à deux ans.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre-François Lepoutre",
+     "id": "pf1851"
+    },
+    {
+     "n": "Jeanne Théodosie Florentine Wibaux",
+     "id": "wibaux_j"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Joseph Bonami Lepoutre",
+     "id": "joseph_l"
+    },
+    {
+     "n": "Jeanne Lepoutre",
+     "id": "jos_sib0"
+    },
+    {
+     "n": "François-Bonami Lepoutre",
+     "id": "jos_sib1"
+    },
+    {
+     "n": "Édouard Lepoutre",
+     "id": "jos_sib2"
+    },
+    {
+     "n": "Maurice Lepoutre",
+     "id": "jos_sib3"
+    }
+   ],
+   "unc": "Dates de l'arbre d'Eric Lepoutre ; les actes n'ont pas été lus.",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=pierre+bonami+felix+joseph"
+    ]
+   ],
+   "line": "lep",
+   "gen": 3,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": []
+  }
+ },
+ "avant": {
+  "jos_sib0": {
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ]
+  },
+  "jos_sib1": {
+   "b": "1876",
+   "d": "1965",
+   "job": "Horticulteur à Tourcoing",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ],
+    [
+     "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11)",
+     "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11"
+    ]
+   ],
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ],
+   "sp": "Lucie Bourlet",
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ],
+   "note": ""
+  },
+  "jos_sib2": {
+   "b": "1881",
+   "d": "1937",
+   "unc": "",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ]
+   ],
+   "arc": null,
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ]
+  },
+  "jos_sib3": {
+   "b": "1882",
+   "d": "1940",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, arbre d'E. Lepoutre",
+     "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&oc=0&p=joseph+adolphe+eugene"
+    ]
+   ],
+   "sp": "",
+   "sib": [
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    }
+   ],
+   "note": ""
+  },
+  "joseph_l": {
+   "sib": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ]
+  },
+  "noel_sib2": {
+   "arc": null
+  },
+  "pf1851": {
+   "ch": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ]
+  },
+  "wibaux_j": {
+   "arc": [
+    {
+     "d": "1854-05-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, naissances 1854, acte n° 615 (5 Mi 047 R 026, vue 179) ; consulté le 24 décembre 2026",
+     "t": "Acte de naissance du 10 mai 1854 à 15 h : née la veille, 9 mai, à 18 h, rue de la Fosse-aux-Chênes à Roubaix, fille de Bonami Joseph Wibaux, 30 ans, filateur et fabricant, et de Victorine Angélique Joséphine Bulteau, 33 ans, fabricante. Prénoms donnés : Jeanne Théodosie Florentine Marie Joseph. Témoins : Louis Désiré Joseph Montaigne, 68 ans, propriétaire à Roubaix, « cousin de l'enfant », et Théodore Louis Joseph Wibaux, 34 ans, professeur à l'institution de Marcq-en-Barœul, son oncle paternel (lu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/bkdtgph40m5c/ccf1b1fc-a03f-436f-a2fa-1dab7a9caa86",
+     "conf": 95
+    },
+    {
+     "d": "1904-01-12",
+     "k": "document",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1885-06-17",
+     "conf": 92,
+     "t": "Le 17 juin 1885 s'ouvre le livre de caisse de « Lepoutre-Wibaux », leur petite fabrique de fil à coudre, 50 rue du Général-Chanzy à Roubaix. Il est tenu au jour le jour jusqu'au 31 décembre 1904. On y lit la paie du samedi (151 francs au début, plus de 300 à la fin), le gaz, les clients, et l'argent « pris par Mme Lepoutre pour ménage ». La cheminée de la fabrique a été démolie en 2019.",
+     "s": "Médiathèque de Roubaix, Ms 345 (livre numérisé), et photos de la cheminée, lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+    },
+    {
+     "k": "document",
+     "d": "1899-04-29",
+     "conf": 92,
+     "t": "Son mari meurt le 26 avril 1899. Trois jours plus tard, un samedi, la paie de la fabrique est versée comme d'habitude, et le livre de caisse continue sans un mois d'arrêt. La force qui fait tourner les machines est louée à l'usine Wibaux-Florin, fondée par son grand-père.",
+     "s": "Médiathèque de Roubaix, Ms 345, pages 286 à 288, lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+    },
+    {
+     "k": "fait",
+     "d": "1930-10-17",
+     "conf": 90,
+     "t": "Elle meurt chez l'un de ses fils, curé de la paroisse de Lomme-Mont-à-Camp, à côté de Lille. Obsèques le mardi 21 octobre 1930 à 10 heures, dans l'église du Sacré-Cœur de Lomme. Le journal ne donne pas le prénom du curé : sans doute Édouard ou Maurice.",
+     "s": "Journal de Roubaix, 19 octobre 1930, page 5 (Bn-R), lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1930/PRA_JRX_19301019_005.pdf"
+    }
+   ],
+   "ch": [
+    {
+     "id": "jos_sib0",
+     "n": "Jeanne Lepoutre"
+    },
+    {
+     "id": "jos_sib1",
+     "n": "François-Bonami Lepoutre"
+    },
+    {
+     "id": "joseph_l",
+     "n": "Joseph Bonami Lepoutre"
+    },
+    {
+     "id": "jos_sib2",
+     "n": "Édouard Lepoutre"
+    },
+    {
+     "id": "jos_sib3",
+     "n": "Maurice Lepoutre"
+    }
+   ]
+  },
+  "wibj_sib3": {
+   "arc": [
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Le Grand écho du Nord du même jour",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés. La maison de Bonami Wibaux fils est prise entre les bâtiments en feu : on réussit à sortir ses meubles et son argenterie.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 88
+    }
+   ]
+  },
+  "wil_sib2": {
+   "arc": [
+    {
+     "d": "1909-04",
+     "k": "fait",
+     "s": "Historische kranten (journaux historiques de Flandre occidentale), Het Advertentieblad, 1er mai 1909, page 2",
+     "t": "Peut-être lui : un « Jules Van Hille, président du comice agricole de Dixmude » meurt fin avril 1909 (avis dans Het Advertentieblad du 1er mai 1909). Identification par le nom seulement, à confirmer.",
+     "u": "https://historischekranten.be/issue/HAB/1909-05-01/edition/null/page/2?query=HILLE",
+     "conf": 55
+    },
+    {
+     "d": "1890-08-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, mariages 1890, 1 Mi EC 512 R 080, acte n° 537 (vue 283) ; lu le 23 décembre 2026",
+     "t": "Mariage de William Jules Clément Louis van Hille, brasseur, 23 ans, qui vit à Capinghem près de Lille, et de Rose Clémentine Piat, 19 ans, le 9 août 1890 à 11 h 30 à Roubaix ; contrat devant Me Duthoit le 29 juillet. Les parents du marié, rentiers à Dixmude, sont présents ; la mère de la mariée est morte à Roubaix le 22 janvier 1887. Témoins : Paul Piat, 24 ans, employé de commerce, frère de la mariée ; François Dillies, 31 ans, filateur, son beau-frère ; Jules van Hille, 27 ans, frère du marié ; Achille van Renynghe, 42 ans, fabricant de papier à Marquette, son oncle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/gtxps1nd2v8r/2ab133b5-fb1e-4cfc-9711-9a9c0a51a083",
+     "conf": 95
+    },
+    {
+     "d": "1901-12-23",
+     "k": "document",
+     "s": "Archives de l'État en Belgique, état civil de Dixmude, décès 1901, acte n° 88, lu le 24 décembre 2026",
+     "t": "Mort d'Élise Justine van Renynghe à Dixmude, le 23 décembre 1901 à 7 h du matin, chez elle, dans la Weststraat (rue de l'Ouest). Veuve, 63 ans, propriétaire. La mort est déclarée par ses fils : Jules, propriétaire à Dixmude, 38 ans, et William, brasseur à Capinghem, 34 ans.",
+     "u": "https://agatha.arch.be/fr/data/images/513/513_9997_997_32003_038/0_0148",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
