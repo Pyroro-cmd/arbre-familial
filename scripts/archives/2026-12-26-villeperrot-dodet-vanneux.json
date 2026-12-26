@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Villeperrot et Villenavotte, 1666 à 1691 : parents de Nicolas Dodet, Étienne Dodet et Paquette Vanneux",
+ "fiches_creees": {
+  "dodet_et76": {
+   "n": "Étienne Dodet",
+   "b": "novembre 1676, Villenavotte",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_etj"
+    },
+    {
+     "n": "Paquette Vanneux",
+     "id": "vanneux_pa"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    },
+    {
+     "n": "Pierre Dodet",
+     "id": "dodet_pi23"
+    },
+    {
+     "n": "Madeleine Dodet",
+     "id": "dodet_md87"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1676-11-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 44, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet, le 3 novembre 1676, fils d'Étienne Dodet et de Paquette Vanneux. Parrain : Étienne Férien ; marraine : Marie Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/44",
+     "conf": 94
+    }
+   ]
+  },
+  "dodet_etj": {
+   "n": "Étienne Dodet",
+   "b": "",
+   "d": "après le 28 mai 1687",
+   "note": "",
+   "sp": "Paquette Vanneux (avant novembre 1676)",
+   "spl": [
+    {
+     "n": "Paquette Vanneux",
+     "id": "vanneux_pa"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    },
+    {
+     "n": "Pierre Dodet",
+     "id": "dodet_pi23"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et76"
+    },
+    {
+     "n": "Madeleine Dodet",
+     "id": "dodet_md87"
+    }
+   ],
+   "sib": [],
+   "unc": "Appelé « Étienne Dodet le jeune » en 1682, pour le distinguer d'un autre Étienne Dodet du village, mari de Louise Morel. Ses parents ne sont pas connus.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1676-11-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 44, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet, le 3 novembre 1676, fils d'Étienne Dodet et de Paquette Vanneux. Parrain : Étienne Férien ; marraine : Marie Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/44",
+     "conf": 94
+    },
+    {
+     "d": "1677-06-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 48, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la veuve de Jean Vanneux à Villenavotte, le 8 juin 1677 ; elle est morte la veille, à 70 ans. Le curé n'écrit pas son nom. Sont là Jean Vanneux, son fils, et trois gendres : Pierre Grandjean, Étienne Dodet et Victor Haguenier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/48",
+     "conf": 92
+    },
+    {
+     "d": "1680-02-04",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Dodet, le 4 février 1680, fils d'Étienne Dodet et de Paquette Vanneux. Il est né « le jour de la Chandeleur », le 2 février. Parrain : Pierre Vanneux, qui signe ; marraine : Marie Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/60",
+     "conf": 95
+    },
+    {
+     "d": "1682-12-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1675-1762, 2 E 465/1 (vue 23, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet, le 13 décembre 1682, « fils d'Étienne Dodet le jeune et de Paquette Vanneux ». Parrain : Nicolas Férien, qui signe ; marraine : Étiennette Leduc.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b27897/daogrp/0/23",
+     "conf": 96
+    },
+    {
+     "d": "1687-05-28",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1675-1762, 2 E 465/1 (vue 45, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Dodet, le 28 mai 1687, fille d'Étienne Dodet et de Paquette Vanneux. Marraine : Madeleine Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b27897/daogrp/0/45",
+     "conf": 94
+    }
+   ]
+  },
+  "dodet_md87": {
+   "n": "Madeleine Dodet",
+   "b": "mai 1687, Villenavotte",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_etj"
+    },
+    {
+     "n": "Paquette Vanneux",
+     "id": "vanneux_pa"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    },
+    {
+     "n": "Pierre Dodet",
+     "id": "dodet_pi23"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et76"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1687-05-28",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1675-1762, 2 E 465/1 (vue 45, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Dodet, le 28 mai 1687, fille d'Étienne Dodet et de Paquette Vanneux. Marraine : Madeleine Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b27897/daogrp/0/45",
+     "conf": 94
+    }
+   ]
+  },
+  "vanneux_je": {
+   "n": "Jean Vanneux",
+   "b": "",
+   "d": "après le 8 juin 1677",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Vanneux",
+     "id": "vanneux_je0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Paquette Vanneux",
+     "id": "vanneux_pa"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1677-06-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 48, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la veuve de Jean Vanneux à Villenavotte, le 8 juin 1677 ; elle est morte la veille, à 70 ans. Le curé n'écrit pas son nom. Sont là Jean Vanneux, son fils, et trois gendres : Pierre Grandjean, Étienne Dodet et Victor Haguenier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/48",
+     "conf": 92
+    }
+   ]
+  },
+  "vanneux_je0": {
+   "n": "Jean Vanneux",
+   "b": "",
+   "d": "avant le 7 juin 1677",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [],
+   "ch": [
+    {
+     "n": "Paquette Vanneux",
+     "id": "vanneux_pa"
+    },
+    {
+     "n": "Jean Vanneux",
+     "id": "vanneux_je"
+    }
+   ],
+   "sib": [],
+   "unc": "Connu par l'enterrement de sa veuve, en 1677. L'acte ne donne pas le nom de cette femme, née vers 1607.",
+   "src": [],
+   "line": "all",
+   "gen": 11,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1677-06-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 48, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la veuve de Jean Vanneux à Villenavotte, le 8 juin 1677 ; elle est morte la veille, à 70 ans. Le curé n'écrit pas son nom. Sont là Jean Vanneux, son fils, et trois gendres : Pierre Grandjean, Étienne Dodet et Victor Haguenier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/48",
+     "conf": 92
+    }
+   ]
+  },
+  "vanneux_pa": {
+   "n": "Paquette Vanneux",
+   "b": "",
+   "d": "après le 28 mai 1687",
+   "note": "",
+   "sp": "Étienne Dodet (avant novembre 1676)",
+   "spl": [
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_etj"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jean Vanneux",
+     "id": "vanneux_je0"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    },
+    {
+     "n": "Pierre Dodet",
+     "id": "dodet_pi23"
+    },
+    {
+     "n": "Étienne Dodet",
+     "id": "dodet_et76"
+    },
+    {
+     "n": "Madeleine Dodet",
+     "id": "dodet_md87"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Jean Vanneux",
+     "id": "vanneux_je"
+    }
+   ],
+   "unc": "Son père est connu par l'enterrement de sa mère, en 1677 : Étienne Dodet y est dit gendre de la veuve de Jean Vanneux. L'autre Étienne Dodet du village avait alors une autre femme.",
+   "src": [],
+   "line": "all",
+   "gen": 10,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1676-11-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 44, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet, le 3 novembre 1676, fils d'Étienne Dodet et de Paquette Vanneux. Parrain : Étienne Férien ; marraine : Marie Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/44",
+     "conf": 94
+    },
+    {
+     "d": "1677-06-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 48, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la veuve de Jean Vanneux à Villenavotte, le 8 juin 1677 ; elle est morte la veille, à 70 ans. Le curé n'écrit pas son nom. Sont là Jean Vanneux, son fils, et trois gendres : Pierre Grandjean, Étienne Dodet et Victor Haguenier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/48",
+     "conf": 92
+    },
+    {
+     "d": "1680-02-04",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1670-1719, 4 E 466/E 1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Dodet, le 4 février 1680, fils d'Étienne Dodet et de Paquette Vanneux. Il est né « le jour de la Chandeleur », le 2 février. Parrain : Pierre Vanneux, qui signe ; marraine : Marie Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b10971/daogrp/0/60",
+     "conf": 95
+    },
+    {
+     "d": "1682-12-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1675-1762, 2 E 465/1 (vue 23, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet, le 13 décembre 1682, « fils d'Étienne Dodet le jeune et de Paquette Vanneux ». Parrain : Nicolas Férien, qui signe ; marraine : Étiennette Leduc.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b27897/daogrp/0/23",
+     "conf": 96
+    },
+    {
+     "d": "1687-05-28",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villeperrot et son annexe Villenavotte, 1675-1762, 2 E 465/1 (vue 45, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Dodet, le 28 mai 1687, fille d'Étienne Dodet et de Paquette Vanneux. Marraine : Madeleine Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346ed1b27897/daogrp/0/45",
+     "conf": 94
+    }
+   ]
+  }
+ },
+ "avant": {
+  "dodet_nico": {
+   "b": "v. 1682",
+   "unc": "Né vers 1682 d'après son âge au décès, 53 ans environ. Enterré le 13 juillet 1735.",
+   "arc": [
+    {
+     "d": "1742-04-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Madeleine Chatelu, veuve de Nicolas Dodet, à Villenavotte le 19 avril 1742, « en présence de Jean Dodet son fils, de Catherine et Marie Dodet ses filles, d'Edme Renard son gendre ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1742-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 40, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Jacques Dodet, fils de Gilles Dodet et de Jeanne Férien, tous deux morts, avec Marie Dodet, encore mineure, fille de Nicolas Dodet et de Madeleine Chatelu, morts aussi. Autour d'elle : son frère Jean, sa sœur Catherine et son mari Edme Renard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/40",
+     "conf": 90
+    },
+    {
+     "d": "1735-11-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 23, à gauche), lu le 26 décembre 2026",
+     "t": "Fiançailles de Jean Dodet, « fils de feu Nicolas Dodet et de Madeleine Chatelu », de Villenavotte, avec Marie Dauge, à Nailly, le 15 novembre 1735. Ils reçoivent la permission de se marier dans l'église de Saint-Sérotin, le village voisin. Marie meurt moins de deux ans et demi plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23",
+     "conf": 95
+    },
+    {
+     "d": "1723-05-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 6, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Pierre Dodet, vigneron, à Villenavotte, le 15 mai 1723, à 43 ans environ. Sont là sa femme Marguerite, son frère Nicolas Dodet et un cousin germain, Balthazar Grillet.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/6",
+     "conf": 92
+    },
+    {
+     "d": "1725-08-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 12, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Dodet à Villenavotte, le dimanche 12 août 1725, fille de Nicolas Dodet, laboureur, et de Marie Madeleine Chatelu. Marraine : Marie Grandjean ; parrain : Jean Férien.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/12",
+     "conf": 92
+    },
+    {
+     "d": "1725-12-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 13, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Madeleine Dodet à Villenavotte, le 5 décembre 1725, à huit ans environ, fille de Nicolas Dodet, laboureur, et de Marie Madeleine Chatelu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/13",
+     "conf": 93
+    },
+    {
+     "d": "1735-07-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 19, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Nicolas Dodet à Villenavotte, le 13 juillet 1735, à 53 ans environ. Sont là Jean, son fils, Catherine et Marie, ses filles, et Edme Renard, son gendre.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/19",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "sib": [
+    {
+     "n": "Pierre Dodet",
+     "id": "dodet_pi23"
+    }
+   ]
+  },
+  "dodet_pi23": {
+   "b": "v. 1680",
+   "unc": "Né vers 1680 d'après son âge au décès, 43 ans environ. Le nom de famille de sa femme Marguerite se lit mal, peut-être Siméon.",
+   "arc": [
+    {
+     "d": "1723-05-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 6, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Pierre Dodet, vigneron, à Villenavotte, le 15 mai 1723, à 43 ans environ. Sont là sa femme Marguerite, son frère Nicolas Dodet et un cousin germain, Balthazar Grillet.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/6",
+     "conf": 92
+    }
+   ],
+   "par": [],
+   "sib": [
+    {
+     "n": "Nicolas Dodet",
+     "id": "dodet_nico"
+    }
+   ]
+  }
+ }
+}
