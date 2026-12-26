@@ -703,6 +703,13 @@ au début du registre, ou au début de la bobine suivante.
 **Fait** : 20 actes de Leers (Delreux, Decraene), 19 actes de mariage de Tourcoing lus, 54 autres mariages relevés dans la table (confiance 75 à 80, acte à lire).
 Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
 
+**Destombes-Dumortier (26 décembre 2026)** : Marie Bonne Destombes (`fv_destombes1754`) a ses parents et ses quatre grands-parents, par deux actes de mariage lus
+(1777, vue 852 ; 1744, vue 143 ; repères : 1777 = vues 846-860). Trace : `scripts/archives/2026-12-26-tourcoing-destombes-dumortier.*`.
+Table des baptêmes `3phxm28vwck9`, repères : 1710-1719 Destombes vues 63-64, Dumortier 68 ; 1720-1729 Destombes 120-122, Dumortier 125-126 ; 1737-1746 Destombes 240-242 ;
+1747-1756 Destombes 308-309. Les tables d'avant 1737 donnent le prénom du père et le nom de la mère. À lire : baptême de fin décembre 1752, mariages de 1707 et de 1710 (registre d'avant 1737, parents peut-être nommés), Destombes et Dumortier d'avant 1710.
+**Spriet-Bulteau (26 décembre 2026)** : parents de Jean Baptiste Spriet trouvés à Leers (baptême du 7 août 1725, vue 71). Lus sans autre enfant : baptêmes de mars 1724 à octobre 1726 (vues 66-76) ;
+mariages de 1715 à juillet 1722 (vues 154-159) : leur mariage n'y est pas. À voir : mariages dès la vue 160, puis Néchin, Leers-Nord et Templeuve. Trace : `scripts/archives/2026-12-26-leers-spriet-bulteau.*`.
+
 **Doutes ouverts** :
 - **Dervaux : corrigé le 24 décembre 2026 avec l'accord de Nils.** L'épouse d'Adrien Joseph Six (`fv_dervaux1733`) est fille de Jean François Dervaux (`to_dervauxjf`) et de
   Marie Françoise Delecourt (`to_delecourtmf`), mariés le 8 février 1729 ; preuves : baptême (8 mai 1733, n° 143), mariage (1755), décès (19 novembre 1769). L'ancienne filiation la confondait

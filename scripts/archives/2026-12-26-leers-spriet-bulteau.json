@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Leers 1725 : parents de Jean Baptiste Spriet",
+ "fiches_creees": {
+  "bulteau_cj": {
+   "n": "Catherine Josèphe Bulteau",
+   "b": "",
+   "d": "après le 7 août 1725",
+   "note": "",
+   "sp": "Pierre Joseph Spriet (avant août 1725)",
+   "spl": [
+    {
+     "n": "Pierre Joseph Spriet",
+     "id": "spriet_pj"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "fv_spriet1725"
+    }
+   ],
+   "sib": [],
+   "unc": "Un Jean Baptiste Bulteau, parrain de son fils, est sans doute de sa famille.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1725-08-07",
+     "k": "document",
+     "s": "Archives départementales du Nord, 1 Mi 338 R 000, Leers, baptêmes, mariages et sépultures 1700-1739 (vue 71, à gauche) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Spriet à Leers, le 7 août 1725, fils de Pierre Joseph Spriet et de Catherine Josèphe Bulteau. Parrain : Jean Baptiste Bulteau ; marraine : Marie Josèphe Spriet. L'acte est en latin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/30cba9f6-8cc1-4c2e-a0bb-f42cf0a4e4b2",
+     "conf": 85
+    }
+   ]
+  },
+  "spriet_pj": {
+   "n": "Pierre Joseph Spriet",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "Catherine Josèphe Bulteau (avant août 1725)",
+   "spl": [
+    {
+     "n": "Catherine Josèphe Bulteau",
+     "id": "bulteau_cj"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jean Baptiste Spriet",
+     "id": "fv_spriet1725"
+    }
+   ],
+   "sib": [],
+   "unc": "Son mariage n'est pas dans les registres de Leers entre 1715 et juillet 1722 : il s'est peut-être marié dans un village voisin.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1725-08-07",
+     "k": "document",
+     "s": "Archives départementales du Nord, 1 Mi 338 R 000, Leers, baptêmes, mariages et sépultures 1700-1739 (vue 71, à gauche) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Spriet à Leers, le 7 août 1725, fils de Pierre Joseph Spriet et de Catherine Josèphe Bulteau. Parrain : Jean Baptiste Bulteau ; marraine : Marie Josèphe Spriet. L'acte est en latin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dfpz1s92wq4j/30cba9f6-8cc1-4c2e-a0bb-f42cf0a4e4b2",
+     "conf": 85
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_spriet1725": {
+   "b": "1725, Leers",
+   "unc": "",
+   "arc": [
+    {
+     "k": "document",
+     "d": "1753-05-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0236_000_01070_000/0_0524",
+     "s": "Archives de l'État en Belgique, Néchin, paroisse Saint-Amand, mariages 1753, page 524",
+     "t": "Mariage de Jean Baptiste Spriet et de Jeanne Joseph Bracaval à Néchin, le 22 mai 1753, après une seule annonce au lieu de trois. Témoins : Jean François Prévost et Ferdinand Joseph Hespel.",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1759-02-22",
+     "u": "https://agatha.arch.be/fr/data/images/527/527_0277_000_01613_000/0_0003",
+     "s": "Archives de l'État en Belgique, Leers-Nord, paroisse Saint-Vaast, baptêmes 1759",
+     "t": "Baptême de Jean Baptiste Spriet à Leers-Nord, le 22 février 1759. Fils légitime de Jean Baptiste Spriet et de Marie Jeanne Bracaval. Parrain : Charles Alexandre Deffrenne ; marraine : Marie Joseph Despret.",
+     "conf": 95
+    }
+   ],
+   "par": []
+  }
+ }
+}

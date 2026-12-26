@@ -1,0 +1,982 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Tourcoing 1744 et 1777 : parents et grands-parents de Marie Bonne Destombes",
+ "fiches_creees": {
+  "defives_ma": {
+   "n": "Marguerite Defives",
+   "b": "",
+   "d": "avant novembre 1744",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Antoine Dumortier",
+     "id": "dumortier_ja10"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jacques André Dumortier",
+     "id": "dumortier_ja11"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "sib": [],
+   "unc": "Son nom est écrit « Defive », « Defève » ou « de Fève » selon les actes et les tables.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1710-05-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Mariage de Jacques Antoine Dumortier et de Marguerite Defives à Tourcoing, le 20 mai 1710.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44",
+     "conf": 85
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    }
+   ]
+  },
+  "destombes_jb14": {
+   "n": "Jean Baptiste Destombes",
+   "b": "1er février 1714, Tourcoing",
+   "d": "avant juin 1777",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "par": [
+    {
+     "n": "Pierre Destombes",
+     "id": "destombes_pi07"
+    },
+    {
+     "n": "Jeanne Tiberghien",
+     "id": "tiberghien_je07"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Pierre François Destombes",
+     "id": "destombes_pf45"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb46"
+    },
+    {
+     "n": "Marie Anne Joseph Destombes",
+     "id": "destombes_ma49"
+    },
+    {
+     "n": "Louis Joseph Destombes",
+     "id": "destombes_lj51"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Jeanne Destombes",
+     "id": "destombes_je10"
+    },
+    {
+     "n": "Marie Destombes",
+     "id": "destombes_ma18"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 135 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/1f79f4d8-858d-426d-aae9-28faecd7840c"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 852",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/107945d6-a08e-4d59-91a2-f301929e6582"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "Marchand",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1714-02-01",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Destombes, fils de Pierre Destombes et d’une Tiberghien, à Tourcoing, le 1er février 1714 (n° 28).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312",
+     "conf": 85
+    },
+    {
+     "d": "1736-05-22",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 135 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Premier mariage de Jean Baptiste Destombes, avec Marie Jeanne Honoré, à Tourcoing, le 22 mai 1736.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/1f79f4d8-858d-426d-aae9-28faecd7840c",
+     "conf": 85
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    },
+    {
+     "d": "1777-06-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 852 ; lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Antoine Ferdinand Joseph Leman, marchand, 25 ans, et de Marie Bonne Destombes, 23 ans, à Tourcoing, le 3 juin 1777, après trois annonces. Lui est fils de Pierre Antoine Ferdinand Joseph Leman et de Marie Anne Ferret ; elle est fille de Jean Baptiste Destombes, déjà mort, et de Marie Jeanne Dumortier. Tous deux signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/107945d6-a08e-4d59-91a2-f301929e6582",
+     "conf": 98
+    }
+   ]
+  },
+  "destombes_jb46": {
+   "n": "Jean Baptiste Destombes",
+   "b": "9 décembre 1746, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre François Destombes",
+     "id": "destombes_pf45"
+    },
+    {
+     "n": "Marie Anne Joseph Destombes",
+     "id": "destombes_ma49"
+    },
+    {
+     "n": "Louis Joseph Destombes",
+     "id": "destombes_lj51"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "unc": "La table des baptêmes ne donne que le nom de la mère, Dumortier. Un seul couple Destombes et Dumortier est connu à Tourcoing à ces dates ; l’acte reste à lire.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 241 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/5434b321-612a-4dd5-af70-dccb34633b7d"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1746-12-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 241 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Destombes, dont la mère est une Dumortier, à Tourcoing, le 9 décembre 1746.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/5434b321-612a-4dd5-af70-dccb34633b7d",
+     "conf": 80
+    }
+   ]
+  },
+  "destombes_je10": {
+   "n": "Jeanne Destombes",
+   "b": "8 mars 1710, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Destombes",
+     "id": "destombes_pi07"
+    },
+    {
+     "n": "Jeanne Tiberghien",
+     "id": "tiberghien_je07"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Destombes",
+     "id": "destombes_ma18"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1710-03-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Jeanne Destombes, fille de Pierre Destombes et d’une Tiberghien, à Tourcoing, le 8 mars 1710 (n° 22).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312",
+     "conf": 85
+    }
+   ]
+  },
+  "destombes_lj51": {
+   "n": "Louis Joseph Destombes",
+   "b": "8 mars 1751, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre François Destombes",
+     "id": "destombes_pf45"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb46"
+    },
+    {
+     "n": "Marie Anne Joseph Destombes",
+     "id": "destombes_ma49"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "unc": "La table des baptêmes ne donne que le nom de la mère, Dumortier. Un seul couple Destombes et Dumortier est connu à Tourcoing à ces dates ; l’acte reste à lire.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 308 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/22ad0c1a-ecd5-4747-8498-18039e9050ca"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1751-03-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 308 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Louis Joseph Destombes, dont la mère est une Dumortier, à Tourcoing, le 8 mars 1751.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/22ad0c1a-ecd5-4747-8498-18039e9050ca",
+     "conf": 80
+    }
+   ]
+  },
+  "destombes_ma18": {
+   "n": "Marie Destombes",
+   "b": "11 avril 1718, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Pierre Destombes",
+     "id": "destombes_pi07"
+    },
+    {
+     "n": "Jeanne Tiberghien",
+     "id": "tiberghien_je07"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jeanne Destombes",
+     "id": "destombes_je10"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1718-04-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 64 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Marie Destombes, fille de Pierre Destombes et d’une Tiberghien, à Tourcoing, le 11 avril 1718.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/c06772f7-4c65-4e52-9023-160fdcda2312",
+     "conf": 85
+    }
+   ]
+  },
+  "destombes_ma49": {
+   "n": "Marie Anne Joseph Destombes",
+   "b": "11 mars 1749, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre François Destombes",
+     "id": "destombes_pf45"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb46"
+    },
+    {
+     "n": "Louis Joseph Destombes",
+     "id": "destombes_lj51"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "unc": "La table des baptêmes ne donne que le nom de la mère, Dumortier. Un seul couple Destombes et Dumortier est connu à Tourcoing à ces dates ; l’acte reste à lire.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 309 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/9ec8e39b-7756-4f53-9c69-e0609a925647"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1749-03-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 309 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Marie Anne Joseph Destombes, dont la mère est une Dumortier, à Tourcoing, le 11 mars 1749.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/9ec8e39b-7756-4f53-9c69-e0609a925647",
+     "conf": 80
+    }
+   ]
+  },
+  "destombes_pf45": {
+   "n": "Pierre François Destombes",
+   "b": "3 janvier 1745, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb46"
+    },
+    {
+     "n": "Marie Anne Joseph Destombes",
+     "id": "destombes_ma49"
+    },
+    {
+     "n": "Louis Joseph Destombes",
+     "id": "destombes_lj51"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "unc": "La table des baptêmes ne donne que le nom de la mère, Dumortier. Un seul couple Destombes et Dumortier est connu à Tourcoing à ces dates ; l’acte reste à lire.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 241 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/5434b321-612a-4dd5-af70-dccb34633b7d"
+    ]
+   ],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1745-01-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 241 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Pierre François Destombes, dont la mère est une Dumortier, à Tourcoing, le 3 janvier 1745.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/5434b321-612a-4dd5-af70-dccb34633b7d",
+     "conf": 75
+    }
+   ]
+  },
+  "destombes_pi07": {
+   "n": "Pierre Destombes",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Tiberghien",
+     "id": "tiberghien_je07"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Destombes",
+     "id": "destombes_je10"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Destombes",
+     "id": "destombes_ma18"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 138 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/29f334c8-a079-4917-b663-9f8289119353"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1707-01-07",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 138 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Mariage de Pierre Destombes et de Jeanne Tiberghien à Tourcoing, le 7 janvier 1707.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/29f334c8-a079-4917-b663-9f8289119353",
+     "conf": 85
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    }
+   ]
+  },
+  "dumortier_ja10": {
+   "n": "Jacques Antoine Dumortier",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marguerite Defives",
+     "id": "defives_ma"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jacques André Dumortier",
+     "id": "dumortier_ja11"
+    },
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1710-05-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Mariage de Jacques Antoine Dumortier et de Marguerite Defives à Tourcoing, le 20 mai 1710.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44",
+     "conf": 85
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    }
+   ]
+  },
+  "dumortier_ja11": {
+   "n": "Jacques André Dumortier",
+   "b": "10 mars 1711, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Antoine Dumortier",
+     "id": "dumortier_ja10"
+    },
+    {
+     "n": "Marguerite Defives",
+     "id": "defives_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Dumortier",
+     "id": "dumortier_mj15"
+    }
+   ],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 68 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/7e1f4bd3-36b6-40bb-89a9-72d0c54cdd12"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1711-03-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 68 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Jacques Dumortier, fils de Jacques Dumortier et d’une Defives, à Tourcoing, le 10 mars 1711.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/7e1f4bd3-36b6-40bb-89a9-72d0c54cdd12",
+     "conf": 80
+    },
+    {
+     "d": "1745-09-27",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 164 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Mariage de Jacques André Dumortier, dont la mère s’appelle Defives, à Tourcoing, le 27 septembre 1745.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/80b444e1-d622-4851-8eee-7a68dfeb8f44",
+     "conf": 80
+    }
+   ]
+  },
+  "dumortier_mj15": {
+   "n": "Marie Jeanne Dumortier",
+   "b": "21 février 1715, Tourcoing",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    }
+   ],
+   "par": [
+    {
+     "n": "Jacques Antoine Dumortier",
+     "id": "dumortier_ja10"
+    },
+    {
+     "n": "Marguerite Defives",
+     "id": "defives_ma"
+    }
+   ],
+   "ch": [
+    {
+     "n": "Pierre François Destombes",
+     "id": "destombes_pf45"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb46"
+    },
+    {
+     "n": "Marie Anne Joseph Destombes",
+     "id": "destombes_ma49"
+    },
+    {
+     "n": "Louis Joseph Destombes",
+     "id": "destombes_lj51"
+    },
+    {
+     "n": "Marie Bonne Destombes",
+     "id": "fv_destombes1754"
+    }
+   ],
+   "sib": [
+    {
+     "n": "Jacques André Dumortier",
+     "id": "dumortier_ja11"
+    }
+   ],
+   "unc": "La table des baptêmes dit seulement « Marie » : c’est la seule fille Marie de ce couple qu’on y trouve entre 1710 et 1719.",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 68 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/7e1f4bd3-36b6-40bb-89a9-72d0c54cdd12"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 852",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/107945d6-a08e-4d59-91a2-f301929e6582"
+    ]
+   ],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1715-02-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des baptêmes 1710-1792, 1 Mi 333 R 003, vue 68 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Baptême de Marie Dumortier, fille de Jacques Dumortier et d’une Defives, à Tourcoing, le 21 février 1715. Marie Jeanne se dit âgée de 30 ans en novembre 1744.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/3phxm28vwck9/7e1f4bd3-36b6-40bb-89a9-72d0c54cdd12",
+     "conf": 75
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    },
+    {
+     "d": "1777-06-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 852 ; lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Antoine Ferdinand Joseph Leman, marchand, 25 ans, et de Marie Bonne Destombes, 23 ans, à Tourcoing, le 3 juin 1777, après trois annonces. Lui est fils de Pierre Antoine Ferdinand Joseph Leman et de Marie Anne Ferret ; elle est fille de Jean Baptiste Destombes, déjà mort, et de Marie Jeanne Dumortier. Tous deux signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/107945d6-a08e-4d59-91a2-f301929e6582",
+     "conf": 98
+    }
+   ]
+  },
+  "tiberghien_je07": {
+   "n": "Jeanne Tiberghien",
+   "b": "",
+   "d": "avant novembre 1744",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Pierre Destombes",
+     "id": "destombes_pi07"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Jeanne Destombes",
+     "id": "destombes_je10"
+    },
+    {
+     "n": "Jean Baptiste Destombes",
+     "id": "destombes_jb14"
+    },
+    {
+     "n": "Marie Destombes",
+     "id": "destombes_ma18"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [
+    [
+     "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 138 (table, acte non lu)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/29f334c8-a079-4917-b663-9f8289119353"
+    ],
+    [
+     "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0"
+    ]
+   ],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1707-01-07",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, table des mariages 1629-1792, 1 Mi 333 R 004, vue 138 (table, acte non lu) ; consultée le 26 décembre 2026",
+     "t": "Mariage de Pierre Destombes et de Jeanne Tiberghien à Tourcoing, le 7 janvier 1707.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/n5sm0jq378xc/29f334c8-a079-4917-b663-9f8289119353",
+     "conf": 85
+    },
+    {
+     "d": "1744-11-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Tourcoing, mariages 1737-1792, 5 Mi 049 R 086, vue 143 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Destombes, marchand, 30 ans, veuf de Marie Jeanne Honoré, et de Marie Jeanne Dumortier, 30 ans, à Tourcoing, le 26 novembre 1744, après une seule annonce : l'évêque de Tournai les a dispensés des deux autres. Lui est fils de Pierre Destombes et de Jeanne Tiberghien, déjà morte ; elle est fille de Jacques Antoine Dumortier et de Marguerite Defives, déjà morte. Il signe ; elle déclare ne pas savoir écrire.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/fgj3k1qwrsdh/b9e2af6a-9a08-491c-b3dd-a56066fc7ca0",
+     "conf": 97
+    }
+   ]
+  }
+ },
+ "avant": {
+  "fv_destombes1754": {
+   "b": "1754, Tourcoing",
+   "unc": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1868-10-19",
+     "k": "document",
+     "s": "Archives départementales du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 48 ans, né à Tourcoing le 24 juin 1820, et de Marie Élise Charlotte Joseph Lecomte, 24 ans, née à Bousbecque le 4 juin 1844, le 19 octobre 1868 à midi à Bousbecque. Les parents du marié sont morts à Tourcoing : Louis Joseph Leman le 16 février 1861, Angélique Joseph Fouant le 6 mars 1853. Ses grands-parents aussi : Pierre Antoine Ferdinand Joseph Leman le 7 avril 1800, Marie Bonne Destombes le 26 juin 1839, Jean-Baptiste Joseph Fouant le 18 janvier 1831, Rosalie Joseph Voreux le 30 mars 1844. Le père de la mariée, Charles Adolphe Auguste Lecomte, est mort à Bousbecque le 12 octobre 1848 ; sa mère, Sophie Joseph Catry, 63 ans, rentière, est présente. Témoins : Louis Leman, 44 ans, et Henri Leman, 42 ans, frères du marié ; Charles Lecomte, 35 ans, cultivateur à Comines, et Adolphe Lecomte, 33 ans, marchand brasseur, frères de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "sib": []
+  },
+  "fv_leman1752": {
+   "job": "",
+   "src": [
+    [
+     "Geneanet, J.-H. Favre, ascendance de Germaine Leman, sœur de Jeanne (liste, 14 générations)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=leman&oc=0&p=germaine&m=A&t=L&v=14"
+    ],
+    [
+     "Geneanet, J.-H. Favre, ascendances « génération par génération » (lieux de naissance et de décès, professions)",
+     "https://gw.geneanet.org/favrejhas?lang=fr&n=lepoutre&oc=0&p=germaine&m=A&t=G&v=14"
+    ],
+    [
+     "Archives du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241)",
+     "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1868-10-19",
+     "k": "document",
+     "s": "Archives départementales du Nord, Bousbecque, 1864-1875, 5 Mi 049 R 017, acte n° 148 de 1868 (vues 240 et 241) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Auguste Jean-Baptiste Ferdinand Leman, négociant, 48 ans, né à Tourcoing le 24 juin 1820, et de Marie Élise Charlotte Joseph Lecomte, 24 ans, née à Bousbecque le 4 juin 1844, le 19 octobre 1868 à midi à Bousbecque. Les parents du marié sont morts à Tourcoing : Louis Joseph Leman le 16 février 1861, Angélique Joseph Fouant le 6 mars 1853. Ses grands-parents aussi : Pierre Antoine Ferdinand Joseph Leman le 7 avril 1800, Marie Bonne Destombes le 26 juin 1839, Jean-Baptiste Joseph Fouant le 18 janvier 1831, Rosalie Joseph Voreux le 30 mars 1844. Le père de la mariée, Charles Adolphe Auguste Lecomte, est mort à Bousbecque le 12 octobre 1848 ; sa mère, Sophie Joseph Catry, 63 ans, rentière, est présente. Témoins : Louis Leman, 44 ans, et Henri Leman, 42 ans, frères du marié ; Charles Lecomte, 35 ans, cultivateur à Comines, et Adolphe Lecomte, 33 ans, marchand brasseur, frères de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rjch5zmnqx89/8e4b5b24-01da-4b35-8683-3e8947c829e6",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
