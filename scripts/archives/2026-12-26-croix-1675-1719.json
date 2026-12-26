@@ -1,0 +1,1456 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Croix 1675-1719 : parents de Martin Selosse, Marie Jeanne Caby et Marie Magdeleine Lecat",
+ "fiches_creees": {
+  "caby_an85": {
+   "n": "Antoine Caby",
+   "b": "6 février 1685, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Caby",
+     "id": "caby_et"
+    },
+    {
+     "n": "Agnès de le Croix",
+     "id": "delecroix_ag"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Caby",
+     "id": "caby_pi77"
+    },
+    {
+     "n": "Yves Caby",
+     "id": "caby_yv79"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Gilles Caby",
+     "id": "caby_gi84"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1685-02-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 202 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 février 1685. Parrain : Antoine Fremault ; marraine : Marie Agnès Selosse, dite Bergier (surnom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/1134ce6a-bf08-4a20-aff3-4ad8ea65abb9",
+     "conf": 3
+    }
+   ]
+  },
+  "caby_et": {
+   "n": "Étienne Caby",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Agnès de le Croix",
+     "id": "delecroix_ag"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Caby",
+     "id": "caby_pi77"
+    },
+    {
+     "n": "Yves Caby",
+     "id": "caby_yv79"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Gilles Caby",
+     "id": "caby_gi84"
+    },
+    {
+     "n": "Antoine Caby",
+     "id": "caby_an85"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1675-04-23",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 98 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Étienne Caby et d’Agnès de le Croix à Croix, le 23 avril 1675. Témoins : Gilles Caby et Pierre de le Croix.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b0c8ca3e-d919-49eb-b050-7fc67af8c102",
+     "conf": 3
+    },
+    {
+     "d": "1677-05-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 26 mai 1677. Parrain : Pierre de le Croix ; marraine : Jacqueline Selosse (prénom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    },
+    {
+     "d": "1679-11-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 193 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Yves Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 11 novembre 1679. Parrain : Jean Le Peers ; marraine : Marguerite Caby.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0a4ba32b-215d-430a-95fd-82d7b050677b",
+     "conf": 3
+    },
+    {
+     "d": "1681-10-13",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 196 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Jeanne Caby, fille d’Étienne Caby et d’Agnès de le Croix, à Croix, le 13 octobre 1681. Parrain : Jean de Grimonpont ; marraine : Marie Anne Le Peer.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/59457338-9a8a-45a7-8fc1-2f6bcf487c67",
+     "conf": 3
+    },
+    {
+     "d": "1684-01-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 200 ; lu le 26 décembre 2026",
+     "t": "Baptême de Gilles Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 janvier 1684. Le curé a ajouté qu’il est mort pendant les couches de sa mère. Parrain : Alexandre Caby ; marraine : Anne Bayart, femme de Pierre de le Croix.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0c2f8977-f549-454c-bbdd-5ad25dfc6348",
+     "conf": 3
+    },
+    {
+     "d": "1685-02-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 202 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 février 1685. Parrain : Antoine Fremault ; marraine : Marie Agnès Selosse, dite Bergier (surnom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/1134ce6a-bf08-4a20-aff3-4ad8ea65abb9",
+     "conf": 3
+    }
+   ]
+  },
+  "caby_gi84": {
+   "n": "Gilles Caby",
+   "b": "6 janvier 1684, Croix",
+   "d": "peu après sa naissance",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Caby",
+     "id": "caby_et"
+    },
+    {
+     "n": "Agnès de le Croix",
+     "id": "delecroix_ag"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Caby",
+     "id": "caby_pi77"
+    },
+    {
+     "n": "Yves Caby",
+     "id": "caby_yv79"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Antoine Caby",
+     "id": "caby_an85"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1684-01-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 200 ; lu le 26 décembre 2026",
+     "t": "Baptême de Gilles Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 janvier 1684. Le curé a ajouté qu’il est mort pendant les couches de sa mère. Parrain : Alexandre Caby ; marraine : Anne Bayart, femme de Pierre de le Croix.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0c2f8977-f549-454c-bbdd-5ad25dfc6348",
+     "conf": 3
+    }
+   ]
+  },
+  "caby_pi77": {
+   "n": "Pierre Caby",
+   "b": "26 mai 1677, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Caby",
+     "id": "caby_et"
+    },
+    {
+     "n": "Agnès de le Croix",
+     "id": "delecroix_ag"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Yves Caby",
+     "id": "caby_yv79"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Gilles Caby",
+     "id": "caby_gi84"
+    },
+    {
+     "n": "Antoine Caby",
+     "id": "caby_an85"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1677-05-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 26 mai 1677. Parrain : Pierre de le Croix ; marraine : Jacqueline Selosse (prénom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    }
+   ]
+  },
+  "caby_yv79": {
+   "n": "Yves Caby",
+   "b": "11 novembre 1679, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Étienne Caby",
+     "id": "caby_et"
+    },
+    {
+     "n": "Agnès de le Croix",
+     "id": "delecroix_ag"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Caby",
+     "id": "caby_pi77"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Gilles Caby",
+     "id": "caby_gi84"
+    },
+    {
+     "n": "Antoine Caby",
+     "id": "caby_an85"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1679-11-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 193 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Yves Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 11 novembre 1679. Parrain : Jean Le Peers ; marraine : Marguerite Caby.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0a4ba32b-215d-430a-95fd-82d7b050677b",
+     "conf": 3
+    }
+   ]
+  },
+  "delecroix_ag": {
+   "n": "Agnès de le Croix",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Étienne Caby",
+     "id": "caby_et"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Caby",
+     "id": "caby_pi77"
+    },
+    {
+     "n": "Yves Caby",
+     "id": "caby_yv79"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    },
+    {
+     "n": "Gilles Caby",
+     "id": "caby_gi84"
+    },
+    {
+     "n": "Antoine Caby",
+     "id": "caby_an85"
+    }
+   ],
+   "sib": [],
+   "unc": "Son nom est écrit « de le Croix ».",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1675-04-23",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 98 ; lu le 26 décembre 2026",
+     "t": "Mariage d’Étienne Caby et d’Agnès de le Croix à Croix, le 23 avril 1675. Témoins : Gilles Caby et Pierre de le Croix.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b0c8ca3e-d919-49eb-b050-7fc67af8c102",
+     "conf": 3
+    },
+    {
+     "d": "1677-05-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 26 mai 1677. Parrain : Pierre de le Croix ; marraine : Jacqueline Selosse (prénom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    },
+    {
+     "d": "1679-11-11",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 193 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Yves Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 11 novembre 1679. Parrain : Jean Le Peers ; marraine : Marguerite Caby.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0a4ba32b-215d-430a-95fd-82d7b050677b",
+     "conf": 3
+    },
+    {
+     "d": "1681-10-13",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 196 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Jeanne Caby, fille d’Étienne Caby et d’Agnès de le Croix, à Croix, le 13 octobre 1681. Parrain : Jean de Grimonpont ; marraine : Marie Anne Le Peer.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/59457338-9a8a-45a7-8fc1-2f6bcf487c67",
+     "conf": 3
+    },
+    {
+     "d": "1684-01-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 200 ; lu le 26 décembre 2026",
+     "t": "Baptême de Gilles Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 janvier 1684. Le curé a ajouté qu’il est mort pendant les couches de sa mère. Parrain : Alexandre Caby ; marraine : Anne Bayart, femme de Pierre de le Croix.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0c2f8977-f549-454c-bbdd-5ad25dfc6348",
+     "conf": 3
+    },
+    {
+     "d": "1685-02-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 202 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Antoine Caby, fils d’Étienne Caby et d’Agnès de le Croix, à Croix, le 6 février 1685. Parrain : Antoine Fremault ; marraine : Marie Agnès Selosse, dite Bergier (surnom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/1134ce6a-bf08-4a20-aff3-4ad8ea65abb9",
+     "conf": 3
+    }
+   ]
+  },
+  "lecat_pi": {
+   "n": "Pierre Lecat",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Antoinette Roussel",
+     "id": "roussel_an"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "sib": [],
+   "unc": "Son mariage n’est pas à Croix en 1695, 1697 et 1698.",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1699-03-30",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 255 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Magdeleine Lecat, fille de Pierre Lecat et d’Antoinette Roussel, à Croix, le 30 mars 1699. Parrain : Jean Roussel ; marraine : Yolente Destombes.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/81edaef3-ff9c-4800-9380-52ed65de3b01",
+     "conf": 3
+    }
+   ]
+  },
+  "leclercq_mg": {
+   "n": "Marguerite Le Clercq",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1677-08-16",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Selosse, fils de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 16 août 1677. Parrain : Jean de le Salle ; marraine : Josine Le Comte.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    },
+    {
+     "d": "1679-08-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 192 ; lu le 26 décembre 2026",
+     "t": "Baptême de Martin Selosse, fils de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 3 août 1679. Parrain : Martin Francqhomme ; marraine : Anne Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/9b7bd327-0930-46bc-84c2-6422cb1efd1f",
+     "conf": 3
+    },
+    {
+     "d": "1681-10-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 196 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 26 octobre 1681. Parrain : Pierre Le Clercq ; marraine : Marie Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/59457338-9a8a-45a7-8fc1-2f6bcf487c67",
+     "conf": 3
+    },
+    {
+     "d": "1684-03-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 201 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite Jeanne Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 18 mars 1684. Parrain : Pierre Selosse ; marraine : Agnès Le Clercq. En 1713, elle est sans doute la marraine de la fille aînée de son frère Martin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/e8ec63be-6f6b-46f8-a823-6475540664cf",
+     "conf": 3
+    },
+    {
+     "d": "1687-02-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 205 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Agnès Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 8 février 1687. Parrain : Mathieu Le Peer ; marraine : Marie Jeanne Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/8204f9bc-69fe-4bf9-9da5-012f4993fe65",
+     "conf": 3
+    },
+    {
+     "d": "1691-06-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 214 ; lu le 26 décembre 2026",
+     "t": "Baptême de Thérèse Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 6 juin 1691. Parrain : Martin Selosse, peut-être son frère, qui a 11 ans ; marraine : Marie Delsalle, de Tourcoing.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/c3f2bc29-fcd2-445b-8115-2fc49583211a",
+     "conf": 3
+    }
+   ]
+  },
+  "roussel_an": {
+   "n": "Antoinette Roussel",
+   "b": "",
+   "d": "après le 15 avril 1720",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Pierre Lecat",
+     "id": "lecat_pi"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1699-03-30",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 255 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Magdeleine Lecat, fille de Pierre Lecat et d’Antoinette Roussel, à Croix, le 30 mars 1699. Parrain : Jean Roussel ; marraine : Yolente Destombes.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/81edaef3-ff9c-4800-9380-52ed65de3b01",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_ag87": {
+   "n": "Marie Agnès Selosse",
+   "b": "8 février 1687, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    },
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1687-02-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 205 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Agnès Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 8 février 1687. Parrain : Mathieu Le Peer ; marraine : Marie Jeanne Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/8204f9bc-69fe-4bf9-9da5-012f4993fe65",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_mg84": {
+   "n": "Marguerite Jeanne Selosse",
+   "b": "18 mars 1684, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    },
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1684-03-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 201 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite Jeanne Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 18 mars 1684. Parrain : Pierre Selosse ; marraine : Agnès Le Clercq. En 1713, elle est sans doute la marraine de la fille aînée de son frère Martin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/e8ec63be-6f6b-46f8-a823-6475540664cf",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_mj81": {
+   "n": "Marie Josèphe Selosse",
+   "b": "26 octobre 1681, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    },
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1681-10-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 196 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 26 octobre 1681. Parrain : Pierre Le Clercq ; marraine : Marie Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/59457338-9a8a-45a7-8fc1-2f6bcf487c67",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_mt19": {
+   "n": "Marie Thérèse Selosse",
+   "b": "8 avril 1719, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1719-04-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 219 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 8 avril 1719. Parrain : Jacques Le Pers ; marraine : Marie Agnès Selosse, sans doute la sœur de Martin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/0b08c132-4331-49d3-ac75-803ccab1b4c1",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_ph77": {
+   "n": "Philippe Selosse",
+   "b": "16 août 1677, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    },
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1677-08-16",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Selosse, fils de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 16 août 1677. Parrain : Jean de le Salle ; marraine : Josine Le Comte.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_phi": {
+   "n": "Philippe Selosse",
+   "b": "",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    },
+    {
+     "n": "Thérèse Selosse",
+     "id": "selosse_th91"
+    }
+   ],
+   "sib": [],
+   "unc": "Son mariage n’est pas à Croix entre 1669 et juin 1677. Plusieurs Philippe Selosse vivent à Croix à la même époque.",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1677-08-16",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 189 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Selosse, fils de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 16 août 1677. Parrain : Jean de le Salle ; marraine : Josine Le Comte.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/b901cee1-b4d4-4003-8485-4c1a31ba0f10",
+     "conf": 3
+    },
+    {
+     "d": "1679-08-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 192 ; lu le 26 décembre 2026",
+     "t": "Baptême de Martin Selosse, fils de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 3 août 1679. Parrain : Martin Francqhomme ; marraine : Anne Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/9b7bd327-0930-46bc-84c2-6422cb1efd1f",
+     "conf": 3
+    },
+    {
+     "d": "1681-10-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 196 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 26 octobre 1681. Parrain : Pierre Le Clercq ; marraine : Marie Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/59457338-9a8a-45a7-8fc1-2f6bcf487c67",
+     "conf": 3
+    },
+    {
+     "d": "1684-03-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 201 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite Jeanne Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 18 mars 1684. Parrain : Pierre Selosse ; marraine : Agnès Le Clercq. En 1713, elle est sans doute la marraine de la fille aînée de son frère Martin.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/e8ec63be-6f6b-46f8-a823-6475540664cf",
+     "conf": 3
+    },
+    {
+     "d": "1687-02-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 205 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Agnès Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 8 février 1687. Parrain : Mathieu Le Peer ; marraine : Marie Jeanne Francqhomme.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/8204f9bc-69fe-4bf9-9da5-012f4993fe65",
+     "conf": 3
+    },
+    {
+     "d": "1691-06-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 214 ; lu le 26 décembre 2026",
+     "t": "Baptême de Thérèse Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 6 juin 1691. Parrain : Martin Selosse, peut-être son frère, qui a 11 ans ; marraine : Marie Delsalle, de Tourcoing.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/c3f2bc29-fcd2-445b-8115-2fc49583211a",
+     "conf": 3
+    }
+   ]
+  },
+  "selosse_th91": {
+   "n": "Thérèse Selosse",
+   "b": "6 juin 1691, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_phi"
+    },
+    {
+     "n": "Marguerite Le Clercq",
+     "id": "leclercq_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Philippe Selosse",
+     "id": "selosse_ph77"
+    },
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj81"
+    },
+    {
+     "n": "Marguerite Jeanne Selosse",
+     "id": "selosse_mg84"
+    },
+    {
+     "n": "Marie Agnès Selosse",
+     "id": "selosse_ag87"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1691-06-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 214 ; lu le 26 décembre 2026",
+     "t": "Baptême de Thérèse Selosse, fille de Philippe Selosse et de Marguerite Le Clercq, à Croix, le 6 juin 1691. Parrain : Martin Selosse, peut-être son frère, qui a 11 ans ; marraine : Marie Delsalle, de Tourcoing.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/c3f2bc29-fcd2-445b-8115-2fc49583211a",
+     "conf": 3
+    }
+   ]
+  }
+ },
+ "avant": {
+  "caby_mj": {
+   "b": "",
+   "unc": "Son nom est aussi écrit « Cabis ».",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1712-07-05",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 315 ; lu le 26 décembre 2026",
+     "t": "Mariage de Martin Selosse et de Marie Jeanne Caby à Croix, le 5 juillet 1712. Ils ont obtenu une dispense, car ils sont cousins au quatrième degré.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/45376768-4d91-43a5-9ee9-2347b8de8294",
+     "conf": 96
+    },
+    {
+     "d": "1713-11-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 318 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 novembre 1713. Parrain : Pierre Caby ; marraine : Marguerite Jeanne Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/975f8321-c6ca-40cb-b65a-32af03ff019e",
+     "conf": 95
+    },
+    {
+     "d": "1716-06-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 330 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Hélène Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 21 juin 1716. Parrain : Antoine Caby ; marraine : Marie Catherine Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/ca218c52-a124-4c5b-a33b-6d45273b1006",
+     "conf": 95
+    },
+    {
+     "d": "1720-06-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Joseph Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 10 juin 1720. Parrain : Jean Selosse ; marraine : Marie Jeanne Maton (nom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 95
+    },
+    {
+     "d": "1724-05-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 14 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Anne Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 mai 1724. Parrain : Martin Le Clercq ; marraine : Marie Josèphe Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/9fa26ca5-ae7a-4471-80e9-006345a27627",
+     "conf": 93
+    },
+    {
+     "d": "1729-01-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 23 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 8 janvier 1729. Parrain : Pierre Joseph Caby ; marraine : Marie Hélène Selosse, sans doute sa sœur, 12 ans.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/4f82ff64-94a5-450e-9335-04d2a193618a",
+     "conf": 96
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "sib": []
+  },
+  "lecat_mm": {
+   "b": "",
+   "unc": "",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1720-04-15",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Antoine Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 15 avril 1720. Parrain : Michel Gons ; marraine : Antoinette Roussel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 96
+    },
+    {
+     "d": "1723-01-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 11 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 janvier 1723. Parrain : Jean Le Pers ; marraine : Marie Anne Bonenfant.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/405cc392-1127-480b-a115-1ae51aa6d9ae",
+     "conf": 95
+    },
+    {
+     "d": "1726-06-02",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 18 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Joseph Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 2 juin 1726. Parrain : Jean Houzet ; marraine : Thérèse Delbecq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/5ce73402-65c5-4cad-bb40-7a09023ec35d",
+     "conf": 95
+    },
+    {
+     "d": "1729-11-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 24 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat (écrite « Descas »), à Croix, le 20 novembre 1729. Parrain : Pierre Antoine Gons ; marraine : Marguerite Jeanne Castel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/60fcb1d7-e9b2-45fb-bd5f-730da8b89198",
+     "conf": 93
+    },
+    {
+     "d": "1732-11-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 30 ; lu le 26 décembre 2026",
+     "t": "Baptême de Michel François Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 18 novembre 1732. Parrain : Gilles Gons ; marraine : Marie Josèphe Lecat.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/044b4ecf-9b3b-4fcf-a921-a0b968dd3f7e",
+     "conf": 96
+    },
+    {
+     "d": "1736-03-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 35 ; lu le 26 décembre 2026",
+     "t": "Baptême de Constance Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 mars 1736. Parrain : Michel Gons ; marraine : Marie Catherine Rousselle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/8b714f35-f19c-4532-8ba9-a843d09f4686",
+     "conf": 97
+    }
+   ],
+   "par": []
+  },
+  "selosse_at24": {
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ]
+  },
+  "selosse_jb": {
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    }
+   ]
+  },
+  "selosse_ma": {
+   "b": "",
+   "unc": "Son nom est écrit « Selos » dans les actes d’avant 1724.",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1712-07-05",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 315 ; lu le 26 décembre 2026",
+     "t": "Mariage de Martin Selosse et de Marie Jeanne Caby à Croix, le 5 juillet 1712. Ils ont obtenu une dispense, car ils sont cousins au quatrième degré.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/45376768-4d91-43a5-9ee9-2347b8de8294",
+     "conf": 96
+    },
+    {
+     "d": "1713-11-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 318 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 novembre 1713. Parrain : Pierre Caby ; marraine : Marguerite Jeanne Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/975f8321-c6ca-40cb-b65a-32af03ff019e",
+     "conf": 95
+    },
+    {
+     "d": "1716-06-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 330 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Hélène Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 21 juin 1716. Parrain : Antoine Caby ; marraine : Marie Catherine Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/ca218c52-a124-4c5b-a33b-6d45273b1006",
+     "conf": 95
+    },
+    {
+     "d": "1720-06-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Joseph Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 10 juin 1720. Parrain : Jean Selosse ; marraine : Marie Jeanne Maton (nom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 95
+    },
+    {
+     "d": "1724-05-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 14 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Anne Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 mai 1724. Parrain : Martin Le Clercq ; marraine : Marie Josèphe Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/9fa26ca5-ae7a-4471-80e9-006345a27627",
+     "conf": 93
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    },
+    {
+     "d": "1729-01-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 23 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 8 janvier 1729. Parrain : Pierre Joseph Caby ; marraine : Marie Hélène Selosse, sans doute sa sœur, 12 ans.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/4f82ff64-94a5-450e-9335-04d2a193618a",
+     "conf": 96
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "sib": []
+  },
+  "selosse_mh16": {
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ]
+  },
+  "selosse_mj13": {
+   "sib": [
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ]
+  },
+  "selosse_ph20": {
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ]
+  }
+ }
+}
