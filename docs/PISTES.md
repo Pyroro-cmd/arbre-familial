@@ -1213,3 +1213,12 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - Une « Bonami-Wibaux, filature » (1925-1978) a ses statuts aux Archives nationales du monde du travail à Roubaix : https://recherche-anmt.culture.gouv.fr/ark:/60879/1379216 ; lien avec Bonami Wibaux à vérifier.
 - INPI et BelgicaPress : pas encore interrogés (ordinateur de Nils déconnecté) ; l'accès aux deux sites est donné.
 
+## Programme à la reprise (26 décembre 2026, Nils)
+
+La seconde discussion de Nils est fermée : une seule reprend tout, famille Certain comprise. Il faut le navigateur de l'app Claude (ordinateur allumé, app ouverte). Dans l'ordre :
+1. Léonie Féry en 1936 (deux fiches FranceArchives à ouvrir, ci-dessus), puis son décès.
+2. Bléville : baptême de Pierre Certain vers 1740, mariage de Jean Certain et de Marie Le Boucher (Bléville ou Sanvic), pour savoir si cette famille se rattache à la nôtre.
+3. Bléville, mai 1796 : mariage Certain-Poret (registre des ans IV-V, ci-dessus). Le Havre, 1875 : mort de Flore Certain.
+4. Certain, XXe siècle : registre militaire de Joseph Henri (Archives de Paris, D4R1 656, n° 2896), recensements de Cormeilles 1911 et de Paris 1926-1936, page à page ; prisonniers de 1914-1918.
+5. Tables du Havre après 1668 : Gimay, Marie Morin.
+6. BelgicaPress (van Hille), INPI (« La Druidique » de Rabourdin, Wibaux, Lepoutre), puis Cuginaud, Dodet et Pennehouat dans les recensements.
