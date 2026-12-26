@@ -1,0 +1,1593 @@
+{
+ "titre": "2026-12-26, Roman : Saint-Ségal 1747-1766 et Génicourt : trente actes lus, treize ancêtres de plus",
+ "new": [
+  {
+   "id": "brenner_ch",
+   "name": "Charles Brenner",
+   "birth": "vers 1694",
+   "death": "16 août 1758, Saint-Ségal",
+   "note": "De Poulhi, à Saint-Ségal. Nom écrit aussi Le Brenner.",
+   "spouse_text": "",
+   "uncertain": "Année de naissance calculée d'après son âge au décès (environ 64 ans).",
+   "sex": "M",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "jardiner_j",
+   "name": "Jeanne Jardiner",
+   "birth": "vers 1699",
+   "death": "4 septembre 1759, Saint-Ségal",
+   "note": "De Poulhi, à Saint-Ségal. Nom écrit aussi Le Jardiner.",
+   "spouse_text": "",
+   "uncertain": "Année de naissance calculée d'après son âge au décès (environ 60 ans).",
+   "sex": "F",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "prigent_jac",
+   "name": "Jacques Prigent",
+   "birth": "",
+   "death": "entre le 10 février 1751 et le 3 février 1755",
+   "note": "De Quimerch.",
+   "spouse_text": "",
+   "uncertain": "Présent au mariage de sa fille en 1751, mort avant celui de son fils en 1755. Dates exactes inconnues.",
+   "sex": "M",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "riou_mgt",
+   "name": "Marguerite Riou",
+   "birth": "",
+   "death": "avant le 3 février 1755",
+   "note": "De Quimerch.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues.",
+   "sex": "F",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "riou_vin",
+   "name": "Vincent Riou",
+   "birth": "",
+   "death": "avant le 6 mai 1751",
+   "note": "",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues.",
+   "sex": "M",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "bradol_m",
+   "name": "Marie Bradol",
+   "birth": "",
+   "death": "avant le 6 mai 1751",
+   "note": "",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues.",
+   "sex": "F",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "denielou_ch",
+   "name": "Charles Dénielou",
+   "birth": "",
+   "death": "avant le 15 mai 1750",
+   "note": "Nom écrit aussi Daniélou.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues ; le 15 mai 1750, un juge décide pour sa fille, qui est orpheline et mineure.",
+   "sex": "M",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "helpin_mgt",
+   "name": "Marguerite Helpin",
+   "birth": "",
+   "death": "avant le 9 mai 1751",
+   "note": "Nom écrit aussi Helpain.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues.",
+   "sex": "F",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "guillamot_gab",
+   "name": "Gabriel Guillamot",
+   "birth": "vers 1700",
+   "death": "19 août 1759, Saint-Ségal",
+   "note": "",
+   "spouse_text": "Marie Cloarec (avant 1747)",
+   "uncertain": "Le Gabriel Guillamot mort au bourg en 1759 laisse une veuve, Marie Cloarec. Yves Guillamot signe l'acte : c'est sans doute son fils, né d'un premier mariage avec Louise Cévaër. À confirmer. Année de naissance calculée d'après son âge au décès (environ 59 ans).",
+   "sex": "M",
+   "job": "",
+   "gen": 7,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "cevaer_lou",
+   "name": "Louise Cévaër",
+   "birth": "",
+   "death": "avant le 24 novembre 1762",
+   "note": "",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues. Si son mari est bien celui qui a un enfant de Marie Cloarec en octobre 1747, elle est morte avant cette date.",
+   "sex": "F",
+   "job": "",
+   "gen": 7,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "riou_jos",
+   "name": "Joseph Riou",
+   "birth": "",
+   "death": "après le 20 février 1766",
+   "note": "De Campoul, à Saint-Ségal. Il ne sait pas signer.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues ; parrain de son petit-fils Joseph en 1766.",
+   "sex": "M",
+   "job": "",
+   "gen": 7,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "plassard_cat",
+   "name": "Catherine Plassard",
+   "birth": "",
+   "death": "après le 6 avril 1753",
+   "note": "De Campoul, à Saint-Ségal. Nom écrit aussi Plassart.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues.",
+   "sex": "F",
+   "job": "",
+   "gen": 7,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "guedes_fr",
+   "name": "François Guédès",
+   "birth": "",
+   "death": "après le 15 mai 1752",
+   "note": "Il ne sait pas signer.",
+   "spouse_text": "",
+   "uncertain": "Dates inconnues. Un arbre en ligne dit que sa femme est Marie Guennolé : acte pas en ligne.",
+   "sex": "M",
+   "job": "",
+   "gen": 8,
+   "direct": true,
+   "line": "all",
+   "anc": "o"
+  },
+  {
+   "id": "riou_josg",
+   "name": "Joseph Georges Riou",
+   "birth": "27 mars 1752, Saint-Ségal",
+   "death": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "M",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "riou_yv54",
+   "name": "Yves Riou",
+   "birth": "5 février 1754, Saint-Ségal",
+   "death": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "M",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "riou_mic",
+   "name": "Michel Riou",
+   "birth": "16 juillet 1755, Saint-Ségal",
+   "death": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "M",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "riou_je",
+   "name": "Jeanne Riou",
+   "birth": "1757 ou 1761, Saint-Ségal",
+   "death": "",
+   "note": "Sœur de Jeanne Marie Riou, femme d'Hervé Auffret.",
+   "spouse_text": "",
+   "uncertain": "Deux filles : « Jeanne Marie », née le 23 février 1757, et « Jeanne », née le 19 février 1761. L'une des deux épouse Hervé Auffret en 1782 ; on ne sait pas encore laquelle. Cette fiche est celle de l'autre.",
+   "sex": "F",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "riou_lfr",
+   "name": "Louis François Riou",
+   "birth": "5 avril 1753, Saint-Ségal",
+   "death": "",
+   "note": "Frère de Françoise Riou.",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "M",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "brenner_jac",
+   "name": "Jacquette Brenner",
+   "birth": "",
+   "death": "après le 17 février 1755",
+   "note": "Sœur d'Yves Brenner.",
+   "spouse_text": "Jean Riou (1755)",
+   "uncertain": "Dates inconnues.",
+   "sex": "F",
+   "job": "",
+   "gen": 7,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "prigent_ren",
+   "name": "René Prigent",
+   "birth": "",
+   "death": "après le 3 février 1755",
+   "note": "Frère de Marie Prigent. De Quimerch.",
+   "spouse_text": "Catherine Nicolas (1755)",
+   "uncertain": "Dates inconnues ; mineur à son mariage en 1755.",
+   "sex": "M",
+   "job": "",
+   "gen": 7,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "brenner_lou",
+   "name": "Louise Brenner",
+   "birth": "13 juillet 1763, Saint-Ségal",
+   "death": "",
+   "note": "Sœur de Marie Jeanne Brenner.",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "F",
+   "job": "",
+   "gen": 6,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  },
+  {
+   "id": "subtil_ma22",
+   "name": "Marie Anne Subtil",
+   "birth": "26 décembre 1722, Génicourt",
+   "death": "",
+   "note": "",
+   "spouse_text": "",
+   "uncertain": "Date de décès inconnue.",
+   "sex": "F",
+   "job": "",
+   "gen": 8,
+   "direct": false,
+   "line": "all",
+   "anc": ""
+  }
+ ],
+ "upd": [
+  {
+   "id": "brenner_yv",
+   "death": {
+    "avant": "avant le 27 octobre 1779",
+    "apres": "entre le 13 juillet 1763 et le 27 octobre 1779"
+   },
+   "note": {
+    "avant": "",
+    "apres": "De Poulhi, à Saint-Ségal. Il ne sait pas signer."
+   },
+   "uncertain": {
+    "avant": "Dates inconnues.",
+    "apres": "Date de naissance inconnue."
+   }
+  },
+  {
+   "id": "brenner_mj",
+   "birth": {
+    "avant": "vers 1755, Saint-Ségal",
+    "apres": "17 février 1755, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès inconnue."
+   }
+  },
+  {
+   "id": "prigent_m",
+   "note": {
+    "avant": "",
+    "apres": "De Quimerch, puis de Poulhi, à Saint-Ségal."
+   }
+  },
+  {
+   "id": "riou_hen",
+   "note": {
+    "avant": "",
+    "apres": "De Rodoc, à Saint-Ségal."
+   },
+   "uncertain": {
+    "avant": "Dates inconnues.",
+    "apres": "Date de naissance inconnue ; majeur à son mariage en 1751."
+   }
+  },
+  {
+   "id": "denielou_m",
+   "note": {
+    "avant": "",
+    "apres": "De Rodoc, à Saint-Ségal. Elle sait signer."
+   },
+   "death": {
+    "avant": "",
+    "apres": "après le 21 juillet 1784"
+   },
+   "uncertain": {
+    "avant": "Dates inconnues.",
+    "apres": "Date de naissance inconnue ; mineure et orpheline en 1750. Vivante en 1784 si elle est bien la marraine de son petit-fils Jérôme."
+   }
+  },
+  {
+   "id": "riou_jm",
+   "birth": {
+    "avant": "19 février 1761, Saint-Ségal",
+    "apres": "1757 ou 1761, Saint-Ségal"
+   },
+   "death": {
+    "avant": "1803",
+    "apres": "13 janvier 1803, Saint-Ségal"
+   },
+   "job": {
+    "avant": "",
+    "apres": "Cultivatrice"
+   },
+   "uncertain": {
+    "avant": "Date de décès (1803) d'après un arbre en ligne, acte à lire.",
+    "apres": "Deux baptêmes possibles : « Jeanne Marie », née le 23 février 1757, ou sa sœur « Jeanne », née le 19 février 1761. Le prénom va avec 1757, l'âge à son décès (40 ans) va mieux avec 1761. Aucun enterrement d'enfant trouvé entre les deux dates."
+   }
+  },
+  {
+   "id": "riou_fse",
+   "uncertain": {
+    "avant": "Date de naissance inconnue ; un arbre en ligne dit 1747, avec des parents trop jeunes : pas repris.",
+    "apres": "Date de naissance inconnue ; un arbre en ligne dit 1747, mais elle n'est pas dans le registre de cette année-là."
+   }
+  },
+  {
+   "id": "guillamot_yv",
+   "uncertain": {
+    "avant": "Date de naissance inconnue ; un arbre en ligne dit 1738, avec des parents trop jeunes : pas repris.",
+    "apres": "Date de naissance inconnue ; majeur à son mariage en 1762. Un arbre en ligne dit 1738."
+   },
+   "note": {
+    "avant": "De Campoul, à Saint-Ségal. Mort le 24 germinal an VII.",
+    "apres": "De Campoul, à Saint-Ségal. Mort le 24 germinal an VII. Il sait signer."
+   }
+  },
+  {
+   "id": "guillamot_jos",
+   "birth": {
+    "avant": "1766",
+    "apres": "20 février 1766, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès inconnue."
+   }
+  },
+  {
+   "id": "guedes_rene",
+   "death": {
+    "avant": "avant le 27 octobre 1779",
+    "apres": "entre le 24 mars 1749 et le 14 février 1752"
+   },
+   "uncertain": {
+    "avant": "Dates inconnues.",
+    "apres": "Date de naissance inconnue ; sa veuve se remarie en 1752."
+   }
+  },
+  {
+   "id": "guedes_lo38",
+   "spouse_text": {
+    "avant": "",
+    "apres": "Yves Denniélou (1752)"
+   },
+   "note": {
+    "avant": "Même nom de famille que son mari.",
+    "apres": "Même nom de famille que son premier mari."
+   },
+   "uncertain": {
+    "avant": "Dates inconnues.",
+    "apres": "Date de naissance inconnue."
+   }
+  },
+  {
+   "id": "guedes_mar",
+   "birth": {
+    "avant": "1747",
+    "apres": "30 juillet 1747, Saint-Ségal"
+   },
+   "death": {
+    "avant": "",
+    "apres": "4 décembre 1747, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": ""
+   }
+  },
+  {
+   "id": "auffret_ant",
+   "birth": {
+    "avant": "1747",
+    "apres": "4 janvier 1747, Saint-Ségal"
+   },
+   "death": {
+    "avant": "",
+    "apres": "après le 21 janvier 1782"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès inconnue."
+   }
+  },
+  {
+   "id": "auffret_jea",
+   "birth": {
+    "avant": "",
+    "apres": "25 janvier 1751, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès inconnue."
+   }
+  },
+  {
+   "id": "auffret_nic53",
+   "birth": {
+    "avant": "",
+    "apres": "6 mars 1753, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Année de décès d'après un arbre en ligne, acte à lire."
+   }
+  },
+  {
+   "id": "auffret_lo",
+   "birth": {
+    "avant": "1754",
+    "apres": "20 octobre 1754, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Année de décès d'après un arbre en ligne, acte à lire."
+   }
+  },
+  {
+   "id": "auffret_chr",
+   "birth": {
+    "avant": "1757",
+    "apres": "7 février 1757, Saint-Ségal"
+   },
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès inconnue."
+   }
+  },
+  {
+   "id": "auffret_jg",
+   "uncertain": {
+    "avant": "Dates d'après un arbre en ligne, acte à lire.",
+    "apres": "Date de décès d'après un arbre en ligne, acte à lire."
+   }
+  },
+  {
+   "id": "fv_subtil1652",
+   "death": {
+    "avant": "1718, Génicourt",
+    "apres": "9 octobre 1718, Génicourt"
+   }
+  }
+ ],
+ "rel": {
+  "parents": [
+   {
+    "id": "brenner_jac",
+    "n": "Charles Brenner",
+    "b": "brenner_ch"
+   },
+   {
+    "id": "brenner_jac",
+    "n": "Jeanne Jardiner",
+    "b": "jardiner_j"
+   },
+   {
+    "id": "brenner_lou",
+    "n": "Yves Brenner",
+    "b": "brenner_yv"
+   },
+   {
+    "id": "brenner_lou",
+    "n": "Marie Prigent",
+    "b": "prigent_m"
+   },
+   {
+    "id": "brenner_yv",
+    "n": "Charles Brenner",
+    "b": "brenner_ch"
+   },
+   {
+    "id": "brenner_yv",
+    "n": "Jeanne Jardiner",
+    "b": "jardiner_j"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Charles Dénielou",
+    "b": "denielou_ch"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Marguerite Helpin",
+    "b": "helpin_mgt"
+   },
+   {
+    "id": "guedes_lo38",
+    "n": "François Guédès",
+    "b": "guedes_fr"
+   },
+   {
+    "id": "guillamot_yv",
+    "n": "Gabriel Guillamot",
+    "b": "guillamot_gab"
+   },
+   {
+    "id": "guillamot_yv",
+    "n": "Louise Cévaër",
+    "b": "cevaer_lou"
+   },
+   {
+    "id": "prigent_m",
+    "n": "Jacques Prigent",
+    "b": "prigent_jac"
+   },
+   {
+    "id": "prigent_m",
+    "n": "Marguerite Riou",
+    "b": "riou_mgt"
+   },
+   {
+    "id": "prigent_ren",
+    "n": "Jacques Prigent",
+    "b": "prigent_jac"
+   },
+   {
+    "id": "prigent_ren",
+    "n": "Marguerite Riou",
+    "b": "riou_mgt"
+   },
+   {
+    "id": "riou_fse",
+    "n": "Joseph Riou",
+    "b": "riou_jos"
+   },
+   {
+    "id": "riou_fse",
+    "n": "Catherine Plassard",
+    "b": "plassard_cat"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Vincent Riou",
+    "b": "riou_vin"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Marie Bradol",
+    "b": "bradol_m"
+   },
+   {
+    "id": "riou_je",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "riou_je",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   },
+   {
+    "id": "riou_lfr",
+    "n": "Joseph Riou",
+    "b": "riou_jos"
+   },
+   {
+    "id": "riou_lfr",
+    "n": "Catherine Plassard",
+    "b": "plassard_cat"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   },
+   {
+    "id": "subtil_ma22",
+    "n": "Marie Anne Sevestre",
+    "b": "fv_sevestre1695"
+   },
+   {
+    "id": "subtil_ma22",
+    "n": "Toussaint Subtil",
+    "b": "fv_subtil0"
+   }
+  ],
+  "children": [
+   {
+    "id": "bradol_m",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   },
+   {
+    "id": "brenner_ch",
+    "n": "Yves Brenner",
+    "b": "brenner_yv"
+   },
+   {
+    "id": "brenner_ch",
+    "n": "Jacquette Brenner",
+    "b": "brenner_jac"
+   },
+   {
+    "id": "brenner_yv",
+    "n": "Louise Brenner",
+    "b": "brenner_lou"
+   },
+   {
+    "id": "cevaer_lou",
+    "n": "Yves Guillamot",
+    "b": "guillamot_yv"
+   },
+   {
+    "id": "denielou_ch",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "denielou_m",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "fv_sevestre1695",
+    "n": "Marie Anne Subtil",
+    "b": "subtil_ma22"
+   },
+   {
+    "id": "fv_subtil0",
+    "n": "Marie Anne Subtil",
+    "b": "subtil_ma22"
+   },
+   {
+    "id": "guedes_fr",
+    "n": "Louise Guédès",
+    "b": "guedes_lo38"
+   },
+   {
+    "id": "guillamot_gab",
+    "n": "Yves Guillamot",
+    "b": "guillamot_yv"
+   },
+   {
+    "id": "helpin_mgt",
+    "n": "Marie Dénielou",
+    "b": "denielou_m"
+   },
+   {
+    "id": "jardiner_j",
+    "n": "Yves Brenner",
+    "b": "brenner_yv"
+   },
+   {
+    "id": "jardiner_j",
+    "n": "Jacquette Brenner",
+    "b": "brenner_jac"
+   },
+   {
+    "id": "plassard_cat",
+    "n": "Françoise Riou",
+    "b": "riou_fse"
+   },
+   {
+    "id": "plassard_cat",
+    "n": "Louis François Riou",
+    "b": "riou_lfr"
+   },
+   {
+    "id": "prigent_jac",
+    "n": "Marie Prigent",
+    "b": "prigent_m"
+   },
+   {
+    "id": "prigent_jac",
+    "n": "René Prigent",
+    "b": "prigent_ren"
+   },
+   {
+    "id": "prigent_m",
+    "n": "Louise Brenner",
+    "b": "brenner_lou"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_hen",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "riou_jos",
+    "n": "Françoise Riou",
+    "b": "riou_fse"
+   },
+   {
+    "id": "riou_jos",
+    "n": "Louis François Riou",
+    "b": "riou_lfr"
+   },
+   {
+    "id": "riou_mgt",
+    "n": "Marie Prigent",
+    "b": "prigent_m"
+   },
+   {
+    "id": "riou_mgt",
+    "n": "René Prigent",
+    "b": "prigent_ren"
+   },
+   {
+    "id": "riou_vin",
+    "n": "Henry Riou",
+    "b": "riou_hen"
+   }
+  ],
+  "siblings": [
+   {
+    "id": "brenner_lou",
+    "n": "Marie Jeanne Brenner",
+    "b": "brenner_mj"
+   },
+   {
+    "id": "brenner_mj",
+    "n": "Louise Brenner",
+    "b": "brenner_lou"
+   },
+   {
+    "id": "fv_subtil1725",
+    "n": "Marie Anne Subtil",
+    "b": "subtil_ma22"
+   },
+   {
+    "id": "riou_je",
+    "n": "Jean Riou",
+    "b": "riou_jean"
+   },
+   {
+    "id": "riou_je",
+    "n": "Jeanne Marie Riou",
+    "b": "riou_jm"
+   },
+   {
+    "id": "riou_je",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_je",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_je",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_jean",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_jean",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_jean",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_jean",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "riou_jm",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_jm",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_jm",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_jm",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Jean Riou",
+    "b": "riou_jean"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Jeanne Marie Riou",
+    "b": "riou_jm"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_josg",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Jean Riou",
+    "b": "riou_jean"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Jeanne Marie Riou",
+    "b": "riou_jm"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Yves Riou",
+    "b": "riou_yv54"
+   },
+   {
+    "id": "riou_mic",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Jean Riou",
+    "b": "riou_jean"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Jeanne Marie Riou",
+    "b": "riou_jm"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Joseph Georges Riou",
+    "b": "riou_josg"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Michel Riou",
+    "b": "riou_mic"
+   },
+   {
+    "id": "riou_yv54",
+    "n": "Jeanne Riou",
+    "b": "riou_je"
+   },
+   {
+    "id": "subtil_fse28",
+    "n": "Marie Anne Subtil",
+    "b": "subtil_ma22"
+   },
+   {
+    "id": "subtil_ma22",
+    "n": "Louise Marie Subtil",
+    "b": "fv_subtil1725"
+   },
+   {
+    "id": "subtil_ma22",
+    "n": "Françoise Subtil",
+    "b": "subtil_fse28"
+   }
+  ],
+  "spouses": [
+   {
+    "id": "bradol_m",
+    "n": "Vincent Riou",
+    "b": "riou_vin"
+   },
+   {
+    "id": "brenner_ch",
+    "n": "Jeanne Jardiner",
+    "b": "jardiner_j"
+   },
+   {
+    "id": "cevaer_lou",
+    "n": "Gabriel Guillamot",
+    "b": "guillamot_gab"
+   },
+   {
+    "id": "denielou_ch",
+    "n": "Marguerite Helpin",
+    "b": "helpin_mgt"
+   },
+   {
+    "id": "guillamot_gab",
+    "n": "Louise Cévaër",
+    "b": "cevaer_lou"
+   },
+   {
+    "id": "helpin_mgt",
+    "n": "Charles Dénielou",
+    "b": "denielou_ch"
+   },
+   {
+    "id": "jardiner_j",
+    "n": "Charles Brenner",
+    "b": "brenner_ch"
+   },
+   {
+    "id": "plassard_cat",
+    "n": "Joseph Riou",
+    "b": "riou_jos"
+   },
+   {
+    "id": "prigent_jac",
+    "n": "Marguerite Riou",
+    "b": "riou_mgt"
+   },
+   {
+    "id": "riou_jos",
+    "n": "Catherine Plassard",
+    "b": "plassard_cat"
+   },
+   {
+    "id": "riou_mgt",
+    "n": "Jacques Prigent",
+    "b": "prigent_jac"
+   },
+   {
+    "id": "riou_vin",
+    "n": "Marie Bradol",
+    "b": "bradol_m"
+   }
+  ]
+ },
+ "acts": [
+  {
+   "ids": [
+    "subtil_ma22",
+    "fv_subtil0",
+    "fv_sevestre1695"
+   ],
+   "x": {
+    "d": "1722-12-27",
+    "k": "document",
+    "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 31) ; lu le 26 décembre 2026",
+    "t": "Baptême de Marie Anne Subtil à Génicourt le 27 décembre 1722, née la veille, fille de Toussaint Subtil et de Marie Anne Sevestre. Parrain : Théodore Subtil. Marraine : Marie Jeanne Sevestre, de Montgeroult.",
+    "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/31",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "fv_subtil1652",
+    "fv_rolland0"
+   ],
+   "x": {
+    "d": "1718-10-10",
+    "k": "document",
+    "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 22) ; lu le 26 décembre 2026",
+    "t": "Enterrement de Jean Subtil dans l'église de Génicourt le 10 octobre 1718. Il est mort la veille, à environ 66 ans, après avoir reçu les sacrements.",
+    "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/22",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_ant",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1747-01-07",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 62) ; lu le 26 décembre 2026",
+    "t": "Baptême d'Antoine Auffret à Saint-Ségal le 7 janvier 1747, né le 4 janvier, fils de Nicolas Auffret et de Jeanne Guérec. Parrain : Joseph Auffret. Marraine : Jacquette Guérec.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/62",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guedes_mar",
+    "guedes_rene",
+    "guedes_lo38"
+   ],
+   "x": {
+    "d": "1747-07-30",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 69) ; lu le 26 décembre 2026",
+    "t": "Baptême de Marguerite Guédès à Saint-Ségal le 30 juillet 1747, née le jour même, fille de René Guédès et de Louise Guédès. Parrain : Charles Guédès. Marraine : Marguerite Melin.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/69",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guillamot_gab"
+   ],
+   "x": {
+    "d": "1747-10-03",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 71) ; lu le 26 décembre 2026",
+    "t": "Un enfant de Gabriel Guillamot et de Marie Cloarec, baptisé à la maison, meurt à Saint-Sébastien le 2 octobre 1747. Il est enterré le lendemain à Saint-Ségal, en présence de son père.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/71",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guedes_mar",
+    "guedes_rene",
+    "guedes_lo38",
+    "guedes_fr"
+   ],
+   "x": {
+    "d": "1747-12-05",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 74) ; lu le 26 décembre 2026",
+    "t": "Enterrement de Marguerite Guédès à Saint-Ségal le 5 décembre 1747. Elle est morte la veille à Kergréac'h, à quatre mois. Sont présents ses parents, René et Louise Guédès, et François Guédès.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/74",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_jea",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1751-01-27",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 2) ; lu le 26 décembre 2026",
+    "t": "Baptême de Jeanne Auffret à Saint-Ségal le 27 janvier 1751, née le 25 janvier, fille de Nicolas Auffret et de Jeanne Guérec. Parrain : Noël Floch. Marraine : Claire Auffret.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/2",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "brenner_yv",
+    "prigent_m",
+    "brenner_ch",
+    "jardiner_j",
+    "prigent_jac",
+    "riou_mgt"
+   ],
+   "x": {
+    "d": "1751-02-10",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 3) ; lu le 26 décembre 2026",
+    "t": "Mariage d'Yves Brenner et de Marie Prigent à Saint-Ségal le 10 février 1751. Lui : fils de Charles Brenner et de Jeanne Jardiner, de Saint-Ségal. Elle : fille de Jacques Prigent et de Marguerite Riou, de Quimerch. Les deux pères sont présents ; ils ne savent pas signer.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/3",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_hen",
+    "denielou_m",
+    "riou_vin",
+    "bradol_m",
+    "denielou_ch",
+    "helpin_mgt"
+   ],
+   "x": {
+    "d": "1751-05-06",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 5) ; lu le 26 décembre 2026",
+    "t": "Fiançailles d'Henry Riou et de Marie Dénielou à Saint-Ségal le 6 mai 1751. Lui : majeur, fils de défunts Vincent Riou et Marie Bradol. Elle : mineure, fille de défunts Charles Dénielou et Marguerite Helpin ; le juge de la baronnie de Trésiguidy a donné son accord le 15 mai 1750. Elle signe « marie danielou ».",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/5",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1751-06-21",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 7) ; lu le 26 décembre 2026",
+    "t": "Mariage d'Henry Riou et de Marie Dénielou le 21 juin 1751, dans la chapelle Saint-Nicolas, au Port-Launay (Saint-Ségal), avec la permission de l'évêque de Quimper. Elle signe, avec Yves Riou et plusieurs membres de la famille Vaudry.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/7",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_josg",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1752-03-27",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 16) ; lu le 26 décembre 2026",
+    "t": "Baptême de Joseph Georges Riou à Saint-Ségal le 27 mars 1752, né le jour même, fils d'Henry Riou et de Marie Dénielou. Parrain : Joseph Riou. Marraine : Étiennette Malbé, veuve Vaudry, qui signe.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/16",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guedes_lo38",
+    "guedes_rene",
+    "guedes_fr"
+   ],
+   "x": {
+    "d": "1752-05-15",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 17) ; lu le 26 décembre 2026",
+    "t": "Second mariage de Louise Guédès, veuve de René Guédès, avec Yves Denniélou, de Châteaulin, à Saint-Ségal le 15 mai 1752. Son père, François Guédès, est présent. Les fiançailles sont du 14 février.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/17",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_nic53",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1753-03-07",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 25) ; lu le 26 décembre 2026",
+    "t": "Baptême de Nicolas Auffret à Saint-Ségal le 7 mars 1753, né la veille à Morduc, fils de Nicolas Auffret et de Jeanne Guérec. Parrain : Jean Galun (nom à vérifier), qui signe. Marraine : Marie Bescon.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/25",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_lfr",
+    "riou_jos",
+    "plassard_cat"
+   ],
+   "x": {
+    "d": "1753-04-06",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 25) ; lu le 26 décembre 2026",
+    "t": "Baptême de Louis François Riou à Saint-Ségal le 6 avril 1753, né la veille à Campoul, fils de Joseph Riou et de Catherine Plassard. Parrain : Louis Riou. Marraine : Marie Le Menez, qui signe.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/25",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_yv54",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1754-02-05",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 34) ; lu le 26 décembre 2026",
+    "t": "Baptême d'Yves Riou à Saint-Ségal le 5 février 1754, né le jour même à Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Michel Le Mignon. Marraine : Marie Riou.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/34",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_lo",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1754-10-20",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 39) ; lu le 26 décembre 2026",
+    "t": "Baptême de Louise Auffret à Saint-Ségal le 20 octobre 1754, née le jour même à Morduc, fille de Nicolas Auffret et de Jeanne Guérec. Parrain : Denis Goasguen, qui signe. Marraine : Marie Auffret.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/39",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "brenner_jac",
+    "brenner_ch",
+    "jardiner_j"
+   ],
+   "x": {
+    "d": "1755-01-29",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 44) ; lu le 26 décembre 2026",
+    "t": "Mariage de Jacquette Brenner et de Jean Riou à Saint-Ségal le 29 janvier 1755. Elle : fille de Charles Brenner, présent, et de Jeanne Jardiner. Lui : mineur, fils de feu Guillaume Riou et de Marguerite Le Menez.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/44",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "prigent_ren",
+    "prigent_jac",
+    "riou_mgt"
+   ],
+   "x": {
+    "d": "1755-02-03",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 45) ; lu le 26 décembre 2026",
+    "t": "Mariage de René Prigent et de Catherine Nicolas à Saint-Ségal le 3 février 1755. Lui : mineur, fils de défunts Jacques Prigent et Marguerite Riou, de Quimerch ; le juge du Faou a donné son accord. Elle : fille de défunts Germain Nicolas et Marie Ollivier.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/45",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "brenner_mj",
+    "brenner_yv",
+    "prigent_m",
+    "brenner_jac"
+   ],
+   "x": {
+    "d": "1755-02-17",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 46) ; lu le 26 décembre 2026",
+    "t": "Baptême de Marie Jeanne Brenner à Saint-Ségal le 17 février 1755, née le jour même à Poulhi, fille d'Yves Brenner et de Marie Prigent. Parrain : Yves Miossec. Marraine : Jacquette Brenner.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/46",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_mic",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1755-07-17",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 49) ; lu le 26 décembre 2026",
+    "t": "Baptême de Michel Riou à Saint-Ségal le 17 juillet 1755, né la veille à Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Michel Marie Georges Vaudry, « noble homme », qui signe. Marraine : Marie Riou.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/49",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_chr",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1757-02-08",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 62) ; lu le 26 décembre 2026",
+    "t": "Baptême de Christine Michèle Auffret à Saint-Ségal le 8 février 1757, née la veille à Morduc, fille de Nicolas Auffret et de Jeanne Guérec. Parrain : maître Michel Le Scanff. Marraine : demoiselle Marie Catherine Collin. Les deux signent.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/62",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_jm",
+    "riou_je",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1757-02-24",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 62) ; lu le 26 décembre 2026",
+    "t": "Baptême de Jeanne Marie Riou à Saint-Ségal le 24 février 1757, née la veille à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Gilles Boulouard. Marraine : Jeanne Riou.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/62",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "brenner_ch",
+    "jardiner_j",
+    "brenner_yv"
+   ],
+   "x": {
+    "d": "1758-08-17",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 43) ; lu le 26 décembre 2026",
+    "t": "Enterrement de Charles Brenner à Saint-Ségal le 17 août 1758. Il est mort la veille à Poulhi, à environ 64 ans. Sont présents sa femme, Jeanne Jardiner, et Yves Brenner.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/43",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guillamot_gab",
+    "guillamot_yv"
+   ],
+   "x": {
+    "d": "1759-08-20",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 48) ; lu le 26 décembre 2026",
+    "t": "Enterrement de Gabriel Guillamot, mari de Marie Cloarec, à Saint-Ségal le 20 août 1759. Il est mort la veille au bourg, à environ 59 ans. Yves Guillamot est présent et signe.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/48",
+    "conf": 90
+   }
+  },
+  {
+   "ids": [
+    "jardiner_j",
+    "brenner_ch",
+    "brenner_yv"
+   ],
+   "x": {
+    "d": "1759-09-05",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 48) ; lu le 26 décembre 2026",
+    "t": "Enterrement de Jeanne Jardiner, veuve de Charles Brenner, à Saint-Ségal le 5 septembre 1759. Elle est morte la veille à Poulhi, à environ 60 ans. Yves Brenner est présent.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/48",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "auffret_jg",
+    "auffret_nic",
+    "guerec_j"
+   ],
+   "x": {
+    "d": "1762-08-29",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 117) ; lu le 26 décembre 2026",
+    "t": "Baptême de Jérôme Guénolé Auffret à Saint-Ségal le 29 août 1762, né la veille à Morduc, fils de Nicolas Auffret et de Jeanne Guérec. Parrain : Guénolé Poulmarch. Marraine : demoiselle Jeanne Ozanne. Les deux signent.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/117",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guillamot_yv",
+    "riou_fse",
+    "guillamot_gab",
+    "cevaer_lou",
+    "riou_jos",
+    "plassard_cat"
+   ],
+   "x": {
+    "d": "1762-11-24",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 118) ; lu le 26 décembre 2026",
+    "t": "Mariage d'Yves Guillamot et de Françoise Riou à Saint-Ségal le 24 novembre 1762. Lui : majeur, fils de défunts Gabriel Guillamot et Louise Cévaër. Elle : fille de Joseph Riou, présent, et de Catherine Plassard. Témoins : Urbain Plassard, Yves Riou et Michel Guédal, qui signent.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/118",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "brenner_lou",
+    "brenner_yv",
+    "prigent_m"
+   ],
+   "x": {
+    "d": "1763-07-13",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 126) ; lu le 26 décembre 2026",
+    "t": "Baptême de Louise Brenner à Saint-Ségal le 13 juillet 1763, née le jour même à Poulhi, fille d'Yves Brenner et de Marie Prigent. Parrain : Yves Mocaër. Marraine : Jeanne Largent.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/126",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "guillamot_jos",
+    "guillamot_yv",
+    "riou_fse",
+    "riou_jos"
+   ],
+   "x": {
+    "d": "1766-02-20",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 149) ; lu le 26 décembre 2026",
+    "t": "Baptême de Joseph Guillamot à Saint-Ségal le 20 février 1766, né le jour même à Campoul, fils d'Yves Guillamot, qui signe, et de Françoise Riou. Parrain : Joseph Riou. Marraine : Anne Cévaër.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/149",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_jm",
+    "auffret_hv",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "x": {
+    "d": "1803-01-13",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, décès an XI-1812, 3 E 330/23 (vue 4) ; lu le 26 décembre 2026",
+    "t": "Décès de Jeanne Marie Riou, cultivatrice à Morduc, à Saint-Ségal le 23 nivôse an XI (13 janvier 1803), à une heure du soir. Elle a 40 ans d'après l'acte. Femme d'Hervé Auffret, fille d'Henry Riou et de Marie Dénielou. Déclarants : Yves Auffret, son neveu, et Louis Riou, maréchal, son voisin.",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046356.1638651/daoloc/0/4",
+    "conf": 95
+   }
+  },
+  {
+   "ids": [
+    "riou_je"
+   ],
+   "x": {
+    "d": "1761-02-19",
+    "k": "document",
+    "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 103) ; lu le 26 décembre 2026",
+    "t": "Baptême de Jeanne Riou à Saint-Ségal le 19 février 1761, née le jour même à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Jean Riou. Marraine : Jeanne Quélennec. L'acte dit seulement « Jeanne ».",
+    "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103",
+    "conf": 95
+   }
+  }
+ ],
+ "rep": [
+  {
+   "ids": [
+    "riou_jm",
+    "riou_hen",
+    "denielou_m"
+   ],
+   "avant": "L'acte dit seulement « Jeanne » ; elle est « Jeanne Marie » à son mariage.",
+   "apres": "L'acte dit seulement « Jeanne »."
+  }
+ ]
+}
