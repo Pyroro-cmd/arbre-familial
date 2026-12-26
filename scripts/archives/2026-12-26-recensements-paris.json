@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Recensements de Paris 1926-1936 lus page à page, Marcel Certain exempté, Cuginaud à Brantôme",
+ "fiches_creees": {},
+ "avant": {
+  "certain_jh": {
+   "arc": [
+    {
+     "d": "1871-07-17",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), naissances du Havre 1871, acte n° 1433",
+     "t": "Acte de naissance du Havre daté du 17 juillet 1871 dans l'index (déclaration ; l'acte de mariage et l'acte de décès le disent né le 15 juillet 1871), fils de Joseph Désiré Certain et d'Angélique Désirée Dodet.",
+     "u": "https://www.filae.com/viewer?filaeDocId=912AE6BC-D94B-4412-A8AD-84EE050AF1DA&idActe=F5C0E9FB-4ADE-426C-AA34-D6B2B7B24847&baseType=4&withImage=true",
+     "conf": 90
+    },
+    {
+     "d": "1895-06-15",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, mariages 1895, registre V4E 8036, acte n° 278 (image 3 sur 26), relu le 25 décembre 2026",
+     "t": "Mariage à la mairie du 1er arrondissement le 15 juin 1895 à 11 heures avec Marie Geneviève Émilie Jollivet, née à Paris le 7 avril 1870, fille de Marcellin Désiré Jollivet et de Louise Éléonore Lepeuve. Il est employé de commerce, né au Havre le 15 juillet 1871, « fils majeur de Joseph Désiré Certain et de Angélique Désirée Dodet, époux décédés ». Il habite 21 rue Singer. Contrat de mariage signé le 9 juin chez Me Lefrançois, notaire à Conflans-Sainte-Honorine. Témoins : Joseph Félix Charlet, son cousin, rentier ; Georges Latombe, négociant, 47 ans, 6 rue du Caire ; Louis Félix Armand Jollivet, oncle de la mariée ; Désiré Marie Jollivet, son frère.",
+     "u": "https://archives.paris.fr/_recherche-images/show/397869/image/274990/2/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1956-10-23",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), décès de Paris 7e, 1956",
+     "t": "Mort à Paris 7e le 23 octobre 1956, négociant, né au Havre le 15 juillet 1871, fils de Joseph Désiré Certain et d'Angélique Désirée Dodet, époux en premières noces de Marie Geneviève Émilie Jollivet et en secondes noces de Jeanne Odette Martineau.",
+     "u": "https://www.filae.com/viewer?filaeDocId=3E6E3BF3-AC5D-4E74-8212-AC1AD7DB8ADB&idActe=CB6CDAEA-E81A-4501-B89C-2A7B67D76158&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1901-06-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, décès 1901, acte n° 548 (image consultée sur Filae)",
+     "t": "Un garçon mort-né le 10 juin 1901 à 11 heures du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 548 du 11 juin, déclaré par le père et par Camille Dugardin (lecture probable), 27 ans, vicaire de Conflans-Sainte-Honorine.",
+     "u": "https://www.filae.com/viewer?filaeDocId=AA73E4BB-2865-4F49-B1D8-71C6BFD43F89&idActe=FEC46E28-60FE-4FFF-AF10-21B76D22EAEF&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1980-12-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 7e arrondissement, décès 1980 (index Filae)",
+     "t": "Sa seconde femme, Jeanne Odette Martineau, est née à Lille le 8 mai 1894, fille de Hector Armand Roger Martineau et de Jeanne Suzanne Champeaux ; elle meurt à Paris 7e le 10 décembre 1980.",
+     "u": "https://www.filae.com/viewer?filaeDocId=9F8F2C3C-7AB1-4EAD-BAA0-5934CED87DB0&idActe=C53626BB-A3C9-4C24-BD3B-04AB85A9350F&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1896",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896, 1897, 1898 et décès 1901 (images consultées sur Filae)",
+     "t": "De 1896 à 1901 au moins, le couple habite 18 rue Montmartre (Paris 1er) ; Joseph Henri y est déclaré employé de commerce.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1881-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1881, canton sud, quartier de l'Arsenal, 6 M 301, vue 203 (ménage 673), lu le 23 décembre 2026",
+     "t": "Au recensement de décembre 1881, le foyer habite 40 rue d'Albanie, au Havre : Joseph Désiré Certain, 48 ans, et Angélique Désirée Dodet, 34 ans, tous deux marchands de fruits ; leurs enfants Joseph Henri (11 ans) et Marie Joséphine (âge peu lisible, 5 ou 6 ans) ; et la mère de Joseph Désiré, Honorine Saint-Requier, veuve Certain, marchande de marée. Les âges sont ceux du registre, parfois plus élevés d'un an ou deux que les âges réels.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/b1b341fe115ad2dfd213c753fef1b697/dao/0/203",
+     "conf": 95
+    },
+    {
+     "d": "1876",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1876, canton sud, quartier Notre-Dame, rue Saint-Jacques, 6 M 253, vue 280 (ménage 55), lu le 23 décembre 2026",
+     "t": "Au recensement de 1876, le foyer habite rue Saint-Jacques, au Havre : Joseph Désiré Certain, 43 ans, employé des postes, né à Sainte-Adresse ; Angélique Désirée Dodet, 29 ans, marchande de fruits, née à Paris ; leur fils Joseph Henri, 5 ans ; et une domestique, Marie Louise Lecoq, 20 ans. Il travaille donc déjà à la poste, et c'est elle qui tient le commerce de fruits.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a1d380d9495959138221b57e32e21e9b/dao/0/280",
+     "conf": 95
+    },
+    {
+     "d": "1913-05-22",
+     "k": "fait",
+     "s": "Le Courrier, 6 février 1913 ; Archives commerciales de la France, 21 mai 1913 ; Le Droit, 22 mai 1913 ; extraits lus sur Geneanet",
+     "t": "Il devient l'associé de Jean-Gabriel Latombe dans la société « Latombe Fils et Certain », quand Latombe père se retire. Le capital est de 300 000 francs : Latombe fils en a 60 centièmes, lui 40.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 93
+    },
+    {
+     "d": "1923-02-22",
+     "k": "fait",
+     "s": "Le Droit, 22 février 1923 ; Archives commerciales de la France, 3 mars 1923 ; extraits lus sur Geneanet",
+     "t": "Latombe lui cède un sixième de ses droits : les deux associés ont maintenant chacun la moitié de la société, qui s'appelle « Latombe et Certain ».",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1926-10-19",
+     "k": "fait",
+     "s": "La Journée industrielle, 19 octobre 1926 ; Le Droit, 9 octobre 1926 ; extraits lus sur Geneanet",
+     "t": "La maison Latombe et Certain devient une société à responsabilité limitée. Ses deux gérants sont Jean-Gabriel Latombe et lui.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1935-03-04",
+     "k": "fait",
+     "s": "Le Droit, 4 mars 1935 ; extrait lu sur Geneanet",
+     "t": "La société a quatre gérants : Jean Latombe, Joseph Certain, son fils Gabriel Certain et Jacques Naudin.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 92
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Cormeilles-en-Parisis, page 57 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, la famille vit à Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Gabriel, Marcel et Marie. Marie Geneviève Jollivet y meurt le 6 avril de la même année.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+     "conf": 80
+    },
+    {
+     "d": "1931",
+     "k": "document",
+     "s": "Recensement de 1931, Paris 7e, quartier du Gros-Caillou, D2M8 382, page 786 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1931, un Joseph Certain, négociant, vit à Paris dans le quartier du Gros-Caillou (7e). C'est très probablement lui.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/1c04f1adb13980d9f69fb6add6bba54faa85237b",
+     "conf": 65
+    },
+    {
+     "d": "1936",
+     "k": "document",
+     "s": "Recensement de 1936, Paris 7e, quartier du Gros-Caillou, D2M8 569, page 511 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1936, Joseph Certain, commerçant en tissus, vit à Paris dans le quartier du Gros-Caillou (7e) avec sa seconde femme Jeanne et leur fille.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/aea34a8aa583831f9f994b1bb046eb560943521c",
+     "conf": 80
+    },
+    {
+     "d": "1893-11-11",
+     "k": "document",
+     "s": "Archives de Paris, D4R1 656, registre matricule, classe 1891, 2e bureau, n° 2896, page lue le 26 décembre 2026",
+     "t": "Registre militaire de Joseph Henri. À 20 ans, il est employé de commerce et habite rue Jean-de-Bologne, à Paris (16e). Ajourné d'un an, puis reconnu bon, il ne fait qu'un service court, parce qu'il est l'aîné d'une famille d'orphelins : du 11 novembre 1893 à la fin de septembre 1894, au 31e régiment d'artillerie, où il devient brigadier. De juin à novembre 1901, il est employé des télégraphes. En mars 1911, il s'installe au 5 rue Pasteur, à Cormeilles-en-Parisis. Rappelé le 15 août 1914, à 43 ans, il passe d'avril à août 1915 au bureau des archives du ministère de la Guerre, devient maréchal des logis en novembre 1915 et n'est libéré que le 19 décembre 1918.",
+     "u": "https://archives.paris.fr/_recherche-images/show/1848619/image/10400270/0/full/full/0/default.jpg",
+     "conf": 95
+    }
+   ]
+  },
+  "certain_marcel": {
+   "arc": [
+    {
+     "d": "1896-03-23",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896 (image consultée sur Filae)",
+     "t": "Né le 23 mars 1896 à 8 heures et demie du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte du 25 mars (n° 293, lecture probable). Son père, 24 ans, est employé de commerce.",
+     "u": "https://www.filae.com/viewer?filaeDocId=685A1657-E8C0-481A-8F84-F821923C2DEB&idActe=6B72AC1A-021C-4706-A5E1-12252722AC96&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1918-10-25",
+     "k": "document",
+     "s": "Archives du Calvados, état civil de Caen, décès 1918, acte n° 1903 (image consultée sur Filae)",
+     "t": "Mort le 25 octobre 1918 à 16 h 45 à Caen, 93 rue Caponière (adresse du Bon-Sauveur), célibataire, sans profession, domicilié au Chesnay (Seine-et-Oise) ; acte n° 1903 du 26 octobre, déclaré par deux personnes demeurant rue Caponière.",
+     "u": "https://www.filae.com/viewer?filaeDocId=42C0AE0D-47C8-44DC-90D4-FF6530589587&idActe=0E337D99-4DEF-4B0D-A009-92C4943A3166&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Cormeilles-en-Parisis, page 57 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, la famille vit à Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Gabriel, Marcel et Marie. Marie Geneviève Jollivet y meurt le 6 avril de la même année.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+     "conf": 80
+    }
+   ]
+  },
+  "certain_marie97": {
+   "arc": [
+    {
+     "d": "1897-06-16",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1897, acte n° 884 (image consultée sur Filae)",
+     "t": "Née le 16 juin 1897 à 2 heures du matin chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 884 du 17 juin. Son père, 26 ans, est employé de commerce, sa mère, 26 ans, sans profession.",
+     "u": "https://www.filae.com/viewer?filaeDocId=73CD9041-ADD0-4D67-A701-C550D5F9315B&idActe=E31A1EAF-B69E-4374-950A-BA23E710C9F1&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1922-03-23",
+     "k": "verifier",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1897, acte n° 884, mention marginale",
+     "t": "Mention en marge de l'acte de naissance : mariée à la mairie du 7e arrondissement de Paris le 23 mars 1922 avec Maurice Michel Rabourdin. L'arbre donnait le 25 mars (peut-être la date du mariage religieux).",
+     "u": "https://www.filae.com/viewer?filaeDocId=73CD9041-ADD0-4D67-A701-C550D5F9315B&idActe=E31A1EAF-B69E-4374-950A-BA23E710C9F1&baseType=4&withImage=true",
+     "conf": 90
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Cormeilles-en-Parisis, page 57 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, la famille vit à Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Gabriel, Marcel et Marie. Marie Geneviève Jollivet y meurt le 6 avril de la même année.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+     "conf": 80
+    }
+   ]
+  },
+  "cuginaud_n": {
+   "arc": [
+    {
+     "d": "1807-05-23",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Gueudet ; acte pas encore lu",
+     "t": "Mariage de Nicolas Cuginaud, 20 ans, commis négociant, et de Christine Gueudet, à Bordeaux, le 23 mai 1807. Elle a 14 ans : la loi ne permet le mariage des filles qu'à partir de 15 ans, il a donc fallu une dispense, ou une des dates est fausse. Acte à lire.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971553.html",
+     "conf": 70
+    }
+   ]
+  },
+  "gabriel_c": {
+   "arc": [
+    {
+     "d": "1898-07-19",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1898, acte n° 541 (image consultée sur Filae)",
+     "t": "Né le 19 juillet 1898 à 7 heures du matin chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 541 du 21 juillet. Mentions en marge : mariage à Dreux (Eure-et-Loir) le 15 juin 1921 avec Thérèse Juliette Rabourdin (l'arbre donnait le 16 juin, peut-être le mariage religieux) ; décès à Versailles le 30 décembre 1987.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1935-03-04",
+     "k": "fait",
+     "s": "Le Droit, 4 mars 1935 ; extrait lu sur Geneanet",
+     "t": "La société a quatre gérants : Jean Latombe, Joseph Certain, son fils Gabriel Certain et Jacques Naudin.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 92
+    },
+    {
+     "d": "1930-10-28",
+     "k": "fait",
+     "s": "Le Droit, 21 août 1928 et 28 octobre 1930 ; extraits lus sur Geneanet",
+     "t": "En 1928 et en 1930, il est négociant en draperies et habite rue du Maréchal-Joffre à Versailles.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=CERTAIN&prenom=Gabriel&size=100&q=Versailles",
+     "conf": 92
+    },
+    {
+     "d": "1930-02-23",
+     "k": "fait",
+     "s": "Le Petit Démocrate, 23 février 1930, 11 août 1931, 27 mai et 1er juillet 1934, 1er juin et 22 décembre 1935, 17 janvier 1937 ; extraits lus sur Geneanet",
+     "t": "De 1930 à 1937, « Gabriel Certain, Versailles » figure dans des listes de noms publiées par Le Petit Démocrate, un journal démocrate-chrétien, sans doute celles des lecteurs qui le soutiennent. Son engagement commence donc bien avant son élection de 1947.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=CERTAIN&prenom=Gabriel&size=100&q=Versailles",
+     "conf": 85
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Cormeilles-en-Parisis, page 57 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, la famille vit à Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Gabriel, Marcel et Marie. Marie Geneviève Jollivet y meurt le 6 avril de la même année.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+     "conf": 80
+    },
+    {
+     "d": "1917-06-15",
+     "k": "document",
+     "s": "Archives des Yvelines, 1R/RM 571, registre matricule de Versailles, classe 1918, n° 18, lu le 25 décembre 2026",
+     "t": "Registre militaire. En 1917, Gabriel habite Le Chesnay ; « étudiant en lettres » est barré et remplacé par « employé de commerce ». Il mesure 1,80 m, a les cheveux châtains et les yeux marron clair. Appelé en avril 1917, il rejoint le 11e régiment d'artillerie le 15 juin, à 18 ans. Il est canonnier conducteur en mars 1918, passe dans un régiment d'artillerie de campagne au printemps et devient brigadier en juillet. Il finit son service à l'état-major et rentre chez lui le 28 mai 1920, avec un certificat de bonne conduite. Le registre donne aussi ses adresses : rue Léon-Vaudoyer à Paris (7e) en 1923, 35 rue du Maréchal-Joffre à Versailles en décembre 1926, puis 16 rue Magenta à Versailles à la fin des années 1930.",
+     "u": "http://archives.yvelines.fr/ark:/36937/s0053cee21413b86/53cee2145214e",
+     "conf": 95
+    },
+    {
+     "d": "1936",
+     "k": "document",
+     "s": "FranceArchives, base de noms, index du recensement de Versailles de 1936, page 3461 (lecture automatique ; la page elle-même n'a pas été lue)",
+     "t": "Au recensement de 1936, Gabriel Certain, négociant en tissus, vit à Versailles avec sa femme Thérèse Rabourdin et leurs enfants. La famille y est inscrite deux fois, à deux pages différentes : peut-être un déménagement ou une double inscription.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/91d99ac3a398b1f37b46f8f25604b4820d4f9a75",
+     "conf": 80
+    }
+   ]
+  },
+  "gueudet_c": {
+   "arc": [
+    {
+     "d": "1807-05-23",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Gueudet ; acte pas encore lu",
+     "t": "Mariage de Nicolas Cuginaud, 20 ans, commis négociant, et de Christine Gueudet, à Bordeaux, le 23 mai 1807. Elle a 14 ans : la loi ne permet le mariage des filles qu'à partir de 15 ans, il a donc fallu une dispense, ou une des dates est fausse. Acte à lire.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/07/19/9971553.html",
+     "conf": 70
+    }
+   ]
+  },
+  "pen_p_sib0": {
+   "job": "",
+   "arc": [
+    {
+     "d": "1890-01-15",
+     "k": "document",
+     "s": "Son acte (naissance, Lanrivain), sur Filae ; les autres dates viennent de l'index Généarmor, lu le 23 décembre 2026",
+     "t": "Mariage de Guillaume Marie Pennehouat et de Léonie Anne Marie Féry à Lanrivain, le 15 janvier 1890. Enfants nés à Lanrivain : Henri Louis Marie (20 octobre 1890), Maria Pauline Suzanne Joséphine (19 avril 1892), Paul Louis Léon Marie (28 mars 1893) et Lucie Augustine Yvonne Marie (18 mai 1896). Une « Louise Augustine » de la même famille meurt le 25 janvier 1898 : sans doute Lucie.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C8C372BA-7375-44A9-91B4-0D8185CE95CF&idActe=E6B93E9B-96B2-44F4-8B6F-72EDAA673055&baseType=4&withImage=true",
+     "conf": 80
+    },
+    {
+     "d": "1890-10-20",
+     "k": "document",
+     "s": "État civil de Lanrivain (Côtes-d'Armor), naissances 1890, acte 47, sur Filae ; lu le 23 décembre 2026",
+     "t": "Naissance d'Henri Louis Marie Pennehouat à Lanrivain, le 20 octobre 1890 à quatre heures du matin. Son père Guillaume Marie est maréchal-ferrant, sa mère Léonie Féry est institutrice. Dans la marge : il s'est marié à Rostrenen avec Anna Clotilde Marie Yvonne Cojean, et il est mort à Lourdes le 9 août 1979.",
+     "u": "https://www.filae.com/viewer?filaeDocId=C8C372BA-7375-44A9-91B4-0D8185CE95CF&idActe=E6B93E9B-96B2-44F4-8B6F-72EDAA673055&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  },
+  "rb_th_sib1": {
+   "arc": null
+  },
+  "rb_therese": {
+   "arc": [
+    {
+     "d": "1936",
+     "k": "document",
+     "s": "Recensement de 1936, Versailles, page 2597 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1936, Gabriel Certain, négociant, vit à Versailles avec sa femme Thérèse et leurs enfants.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/53e266709aec429a3b4bf99bdbd03e26c70e3153",
+     "conf": 80
+    },
+    {
+     "d": "1921",
+     "k": "document",
+     "s": "Recensement de 1921, Dreux, 2 MI 94, page 78 : index de FranceArchives, lu par une machine, consulté le 26 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1921, Eugénie Besnard, veuve Rabourdin, est chef de famille à Dreux. Ses enfants Maurice et Thérèse vivent avec elle. L'index, lu par une machine, écrit « Eugène » et « Frérèse ».",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/8ab9be6eb114714da89a41a1e247382d907101ed",
+     "conf": 75
+    }
+   ]
+  }
+ }
+}

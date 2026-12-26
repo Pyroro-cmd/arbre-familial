@@ -1172,7 +1172,7 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - Après une vingtaine de vues d'affilée, le site n'affiche plus les images pendant une dizaine de minutes : attendre, ne pas insister.
 - **Jean Certain et Marie Le Boucher : réglé (26 décembre 2026)**. Mariés à Bléville le 22 novembre 1734 (4 E 2739, 1730-1734, vues 67-68) : lui fils de Jean et de feue Étiennette Baril, elle d'Étienne et de feue Marguerite Voisy ou Coisy. Le père, Jean (v. 1680-1738), est très probablement le fils de Guillaume baptisé en 1679 (`co_certje79`) : Marie Anne Certain et son mari Jean-Baptiste François descendent donc tous deux de Guillaume, à la quatrième génération. Seul point non prouvé par un acte : l'identité de ce Jean (âge et village concordent).
   Enfants : Jean-Baptiste (14 septembre 1735, 1735-1739, vue 13), Jean-Baptiste Pierre (juin 1740, vue 8). Le Jean mort le 20 janvier 1751 à 45 ans, devant Jean et Jean-Baptiste, est peut-être le mari, pas prouvé. Étienne Michel, fils de Jean père et de Marie Heuzé : baptisé en avril 1734 (vue 59), mort en juillet (vue 60).
-  Lus aussi : Sanvic (4 E 2995), octobre 1732 à septembre 1735, aucun Certain ; Bléville, 1735 à mars 1736. Pas de fiches créées pour cette branche (règle des collatéraux) : à proposer à Nils.
+  Lus aussi : Sanvic (4 E 2995), octobre 1732 à septembre 1735, aucun Certain ; Bléville, 1735 à mars 1736. Pas de fiches pour cette branche (choix de Nils, 26 décembre 2026).
 - **Mariage Certain-Poret de mai 1796 : lu** (4 E 8004, vues 30-32), jour effacé (peut-être le 7 prairial ; la fiche dit 27 mai, soit le 8). Un petit mot est ajouté au-dessus d'« instituteur » (« avant » ?).
 - **Méthode rapide** : ouvrir directement l'image, sans la visionneuse (`…/iiif/<chemin>/<fichier>.jpg/120,60,2980,2540/1200,/0/default.jpg`), deux pages doubles par capture ; pas de blocage après une soixantaine d'images.
 
@@ -1226,12 +1226,23 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - **Archives de Paris, soldats des classes 1859 à 1921** : index par nom avec l'image de la page (page « Listes du contingent et registres matricules »). Joseph Henri Certain est le seul des nôtres ; rien pour Pennehouat, Dagoty, Cuginaud, ni parmi les Rabourdin, Lepoutre, Dodet, Jollivet (100 premiers noms regardés sur 254).
 - **FranceArchives, recensements** : Eugénie Besnard à Dreux en 1921, 1931 et 1936. Van Hille : sept réponses, aucune de la famille parmi les deux ouvertes (Charles, journalier né à Loos ; Blanche, née à Lugy) ; restent René (Paris, 1936), Albert (Dunkerque, 1906), Liévin (Pas-de-Calais, 1926-1931).
 
+## Recensements de Paris 1926, 1931, 1936 : index par nom avec la page (26 décembre 2026, Nils)
+
+- Adresse : https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/recensement-de-population/annotations-popp (8 millions de noms, lus par une machine, avec la rue). L'œil de chaque ligne ouvre la page : `/_recherche-api/redirect-fiche-principale/<n>` ; image : `/_recherche-images/show/<id>/image/<fichier>/<vue - 1>/full/full/0/default.jpg`. Très supérieur à FranceArchives pour Paris.
+- **Lus et mis sur les fiches** : Joseph Henri Certain (1926, 1931, 1936), Gabriel et Thérèse (1926), Maurice Rabourdin et Marie Certain (1926, 1931), Henri Pennehouat (1926). Images cadrées sans les enfants (peut-être vivants).
+- Pas identifiés : René van Hille, 14 rue Gay-Lussac (1936) ; François et Marguerite van Hille, 27 rue La Bruyère (1936) ; Étienne Trentesaux, 29 rue Asseline (1926 ; `tren_et` est mort en 1924) ; François Lepoutre, 7 rue Coëtlogon (1931). Gabriel Latombe, 52 avenue de Breteuil (1931).
+- **Brantôme** : l'index de 1836 donne à Nicolas Cuginaud et Christine Gueudet quatre autres enfants (Louis, 24 ans ; Léon ; Élisabeth ; Nicolas, 12 ans) ; en 1846, page 15, Édouard, 24 ans, Léon, 23, et Nicolas, 22, « fils » d'un même chef. **Fiches des frères et sœurs à créer quand la page sera lue** (Archives de la Dordogne : conditions à accepter par Nils). 255 Cuginaud dans FranceArchives.
+- **Cormeilles 1911** : 9 M 479, vue 57 probable, https://archives.valdoise.fr/ark:/18127/vta52027513288f3/daogrp/0/57 ; conditions du Val-d'Oise à accepter par Nils (réutilisation libre et gratuite, source à citer).
+- **Pennehouat** : 51 réponses, surtout Lanrivain (1911-1931) et Magoar (1896, 1901). Louis, forgeron, né en 1886, à Lanrivain en 1921 avec sa femme Marie Anne et son frère Yves : sans doute un fils de Joseph Marie (`pen_jo63`, forgeron, marié en 1884), à prouver.
+- **Dodet, Villenavotte 1836** : la fiche de Jean Baptiste, 44 ans, mêle un autre foyer (Saussois) : lire la page (7 M 2 174, page 3) avant de conclure. 36 réponses de 1836 à 1921.
+- **Marcel Certain** : accord de Nils (26 décembre) pour écrire seulement « exempté en 1915 », sans la raison ni l'image ; ne rien ajouter d'autre tiré de ce registre.
+
 ## Programme à la reprise (26 décembre 2026, Nils)
 
 La seconde discussion de Nils est fermée : une seule reprend tout, famille Certain comprise. Il faut le navigateur de l'app Claude (ordinateur allumé, app ouverte). Dans l'ordre :
 1. Léonie Féry : elle vit encore en 1936 ; chercher son décès après cette date (le site des Archives des Côtes-d'Armor ne répondait pas le 26 décembre).
 2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
 3. Bléville 1796 et mort de Flore Certain : faits.
-4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel est lu (Versailles, 1916) : **rien mis sur sa fiche, accord de Nils attendu**. Restent Cormeilles 1911 et Paris 1926-1936 page à page, prisonniers de 1914-1918.
+4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel : fait. Paris 1926-1936 : fait. Restent Cormeilles 1911 (conditions à accepter) et les prisonniers de 1914-1918.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
-6. BelgicaPress (van Hille) quand le site s'ouvrira ; Cuginaud, Dodet et Pennehouat dans les recensements.
+6. BelgicaPress (van Hille) quand le site s'ouvrira ; pages de Brantôme (Cuginaud), Villenavotte (Dodet), Lanrivain et Magoar (Pennehouat).
