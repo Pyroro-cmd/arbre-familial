@@ -710,6 +710,12 @@ Trace : `scripts/archives/2026-12-24-leers-tourcoing-mariages.*`.
 (1777, vue 852 ; 1744, vue 143 ; repères : 1777 = vues 846-860). Trace : `scripts/archives/2026-12-26-tourcoing-destombes-dumortier.*`.
 Table des baptêmes `3phxm28vwck9`, repères : 1710-1719 Destombes vues 63-64, Dumortier 68 ; 1720-1729 Destombes 120-122, Dumortier 125-126 ; 1737-1746 Destombes 240-242 ;
 1747-1756 Destombes 308-309. Les tables d'avant 1737 donnent le prénom du père et le nom de la mère. À lire : baptême de fin décembre 1752, mariages de 1707 et de 1710 (registre d'avant 1737, parents peut-être nommés), Destombes et Dumortier d'avant 1710.
+**Selosse-Gons, Croix (26 décembre 2026)** : quatorze actes lus, **lot prêt mais pas encore dans la base** (`scripts/archives/2026-12-26-croix-selosse-gons.sql`, attendre la réponse de Nils). Jean Baptiste Selosse et Constance Gons
+se marient à Croix le 31 août 1762, et non à Roubaix le 26 (registre de Roubaix lu du 25 au 31 août : rien). Ses parents : Martin Selosse et Marie Jeanne Caby, mariés le 5 juillet 1712, cousins au quatrième degré ; les siens : Jacques Philippe Gons et Marie Magdeleine Lecat.
+Registres : Croix 1615-1792 `svqz58n3xhp4` (1686 = vue 205, 1692 = 215, 1712 = 312-315, 1713 = 316-319, 1716 = 328-331, 1717 au début de 1719 = 332-336, 1744 = 400, 1762 = 602-613) et 1719-1736 `rtf89wg13c6n` (baptêmes 5-36, confirmés de 1728 37-39, mariages 40-47 ; vue 36 et sépultures 48-57 à lire).
+Roubaix : 1588-1694 `v98lm0pndtk5`, 1694-1747 `1p6r4jkbxfv5`, 1748-1760 `bm4vj3xf5tr7`, 1761-1775 `6jc93ksm18nq` (février 1762 = vue 79, août 1762 = 119), baptêmes 1776-1792 `s7dvkq360cg8`, mariages et sépultures 1776-1792 `m5169sgj4pxz`.
+Suite : baptêmes des quatre parents à Croix vers 1680-1700 (vues 195 à 270) ; mariage Gons-Lecat, peut-être entre mars et juillet 1719 (mois manquants) ; Agache-Leroy à Roubaix vers 1754.
+**Trouver un registre du Nord** : `/search/results?formUuid=dc4e871d-0b62-41fb-9921-5ded573781b8&sort=date_asc&mode=list&facet_media=image&0-controlledAccessGeographicName%5B%5D=<COMMUNE EN CAPITALES>&2-date=&3-date_begin=1690&3-date_end=1792`.
 **Spriet-Bulteau (26 décembre 2026)** : parents de Jean Baptiste Spriet trouvés à Leers (baptême du 7 août 1725, vue 71). Lus sans autre enfant : baptêmes de mars 1724 à octobre 1726 (vues 66-76) ;
 mariages de 1715 à juillet 1722 (vues 154-159) : leur mariage n'y est pas. À voir : mariages dès la vue 160, puis Néchin, Leers-Nord et Templeuve. Trace : `scripts/archives/2026-12-26-leers-spriet-bulteau.*`.
 
