@@ -1,0 +1,1728 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Nailly, registre de 1729 à 1732 lu en entier",
+ "fiches_creees": {
+  "dejaune_mg31": {
+   "n": "Marguerite Dejaune",
+   "b": "juillet 1731, Nailly",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_je0"
+    },
+    {
+     "n": "Marguerite Roy",
+     "id": "roy_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    },
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    },
+    {
+     "n": "Pierre Dejaune",
+     "id": "dejaune_pi32"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1731-07-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 73, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite à Nailly, le 5 juillet 1731, fille de Jean « de Jaulne » et de Marguerite « Reine » (Roy).",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/73",
+     "conf": 94
+    }
+   ]
+  },
+  "dejaune_pi32": {
+   "n": "Pierre Dejaune",
+   "b": "décembre 1732, Nailly",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_je0"
+    },
+    {
+     "n": "Marguerite Roy",
+     "id": "roy_mg"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    },
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    },
+    {
+     "n": "Marguerite Dejaune",
+     "id": "dejaune_mg31"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1732-12-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 84, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre à Nailly, le 17 décembre 1732, fils de Jean « de Jaulne » et de Marguerite Roy.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/84",
+     "conf": 94
+    }
+   ]
+  },
+  "lesseau_la": {
+   "n": "Laurent Lesseau",
+   "b": "",
+   "d": "après le 9 janvier 1731",
+   "note": "",
+   "sp": "Madeleine Maillard (1er mars 1729, Nailly)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Urbain Lesseau",
+     "id": "lesseau_ur"
+    },
+    {
+     "n": "Marie Goubault",
+     "id": "goubault_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Madeleine Lesseau",
+     "id": "lesseau_ma"
+    },
+    {
+     "n": "Edme Lesseau",
+     "id": "lesseau_ed"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 9,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1729-03-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 53, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Laurent Lesseau avec Madeleine Maillard à Nailly, le 1er mars 1729. Il est fils d'Urbain Lesseau, présent, et de Marie Goubault, morte. Son frère Edme et son beau-frère Pierre Ménard sont là aussi.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/53",
+     "conf": 95
+    },
+    {
+     "d": "1730-11-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 66, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement d'Urbain Lesseau, veuf de Marie Goubault, à Nailly, le 5 novembre 1730, à 70 ans environ. Ses fils Edme et Laurent sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/66",
+     "conf": 95
+    },
+    {
+     "d": "1731-01-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 68, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Pierre Ménard à Nailly, le mardi 9 janvier 1731, à 36 ans environ. Son frère Edme et ses beaux-frères Edme et Laurent Lesseau sont présents. Son fils Denis a sept ans.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/68",
+     "conf": 95
+    }
+   ]
+  },
+  "mondeme_et31": {
+   "n": "Étienne Mondemé",
+   "b": "13 avril 1731, Nailly",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo"
+    },
+    {
+     "n": "Marie Hardouin",
+     "id": "hardouin_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    },
+    {
+     "n": "Jeanne Mondemé",
+     "id": "mondeme_je32"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1731-04-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 72, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Mondemé à Nailly, le dimanche 15 avril 1731, né le 13, fils de Louis Mondemé et de Marie Hardouin.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/72",
+     "conf": 95
+    }
+   ]
+  },
+  "mondeme_je32": {
+   "n": "Jeanne Mondemé",
+   "b": "août 1732, Nailly",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo"
+    },
+    {
+     "n": "Marie Hardouin",
+     "id": "hardouin_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    },
+    {
+     "n": "Étienne Mondemé",
+     "id": "mondeme_et31"
+    }
+   ],
+   "unc": "Sans doute l'enfant de quatre mois enterré le 6 décembre 1732, que l'acte appelle Jean.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1732-08-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 82, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Mondemé à Nailly, le 3 août 1732, fille de Louis Mondemé et de Marie Hardouin. Sa marraine est Jeanne Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/82",
+     "conf": 94
+    },
+    {
+     "d": "1732-12-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 84, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement à Nailly, le 6 décembre 1732, d'un enfant de quatre mois de Louis Mondemé et de Marie Hardouin. L'acte écrit « Jean », mais l'âge est celui de Jeanne, baptisée le 3 août : c'est sans doute elle.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/84",
+     "conf": 80
+    }
+   ]
+  },
+  "simon_ma32": {
+   "n": "Marie Simon",
+   "b": "avril 1732, Nailly",
+   "d": "septembre 1732, Nailly",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Denis Simon",
+     "id": "simon_de0"
+    },
+    {
+     "n": "Marie Bertrand",
+     "id": "bertrand_ma"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1732-04-24",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 79, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Simon à Nailly, le 24 avril 1732, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/79",
+     "conf": 94
+    },
+    {
+     "d": "1732-09-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 82, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de la petite Marie Simon à Nailly, le 8 septembre 1732, à quatre mois et demi. Ses parents sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/82",
+     "conf": 94
+    }
+   ]
+  }
+ },
+ "avant": {
+  "dejaune_ma": {
+   "sib": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    }
+   ]
+  },
+  "lejaulne_ba": {
+   "sib": [
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    }
+   ]
+  },
+  "mondeme_ro23": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "mondeme_sa": {
+   "sib": [
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "mondeme_si19": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "simon_et27": {
+   "sib": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "simon_md25": {
+   "sib": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "lesseau_ed": {
+   "arc": [
+    {
+     "d": "1723-01-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 109, à droite), lu le 26 décembre 2026",
+     "t": "Mariage d'Edme Lesseau avec Jeanne Tesson à Nailly, le 12 janvier 1723. Il est fils d'Urbain Lesseau, présent, et de Marie Goubault, morte.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/109",
+     "conf": 94
+    }
+   ],
+   "sib": [
+    {
+     "n": "Madeleine Lesseau",
+     "id": "lesseau_ma"
+    }
+   ]
+  },
+  "menard_pi0": {
+   "b": "",
+   "d": "avant le 2 juillet 1748",
+   "unc": "",
+   "arc": [
+    {
+     "d": "1718-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 57, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Ménard avec Antoine Hopineau à Nailly, à la fin de février 1718. Elle est fille d'Étienne Ménard et d'Anne Tesson, morts tous les deux. Son frère Pierre Ménard est présent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/57",
+     "conf": 93
+    },
+    {
+     "d": "1728-12-28",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 50, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Ménard à Nailly, le 28 décembre 1728, fille de Pierre Ménard, laboureur, et de Madeleine Lesseau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/50",
+     "conf": 95
+    },
+    {
+     "d": "1713-09-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 8, à gauche), lu le 26 décembre 2026",
+     "t": "Étienne Ménard meurt à Nailly le samedi 23 septembre 1713, à 64 ans environ. Il est enterré le lendemain dans l'église, en présence de ses fils Étienne, Pierre et Edme.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1721-02-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 93, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Ménard et de Madeleine Lesseau à Nailly, le mardi 18 février 1721. Il est fils d'Étienne Ménard et d'Anne Tesson, morts tous les deux ; elle est fille d'Urbain Lesseau et de Marie Goubault, morte. Les oncles du marié, Jean Tesson et Simon Durand, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/93",
+     "conf": 96
+    },
+    {
+     "d": "1722-01-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 102, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Ménard à Nailly, le 23 janvier 1722, née le jour même, fille de Pierre Ménard et de Madeleine Lesseau. C'est leur premier enfant connu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/102",
+     "conf": 94
+    },
+    {
+     "d": "1722-03-05",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 104, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Ménard, femme d'Antoine Hopineau, dans l'église de Nailly, au début de mars 1722. Elle avait 30 ans environ. Son frère Pierre Ménard et son oncle Jean Tesson sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/104",
+     "conf": 90
+    },
+    {
+     "d": "1723-01-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 110, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage d'Edme Ménard, fils d'Étienne Ménard et d'Anne Tesson, avec Marguerite Gaudaire, à Nailly, le 19 janvier 1723. Pierre Ménard est présent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/110",
+     "conf": 94
+    },
+    {
+     "d": "1723-10-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 114, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Denis Ménard à Nailly, le dimanche 10 octobre 1723, né la veille, fils de Pierre Ménard et de Madeleine Lesseau. Parrain : Jean Goubault ; marraine : Catherine Chevalier.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/114",
+     "conf": 96
+    },
+    {
+     "d": "1726-09-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 19, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Ménard à Nailly, le lundi 2 septembre 1726, fils de Pierre Ménard et de Madeleine Lesseau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/19",
+     "conf": 94
+    },
+    {
+     "d": "1748-07-02",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 50, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage d'Étienne Ménard, fils de Pierre Ménard, mort, et de Madeleine Lesseau, avec Juliette Ferneux, à Nailly, le 2 juillet 1748. Sa mère et son frère Denis sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/50",
+     "conf": 94
+    },
+    {
+     "d": "1750-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 63, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marie Mondemé à Nailly, le 3 février 1750. Denis est fils de Pierre Ménard, mort, et de Madeleine Lesseau ; Marie est fille de Louis Mondemé et de Marie Hardouin, présents tous les deux. Les frères des mariés, Étienne Ménard et Savinien Mondemé, sont là. Louis et Savinien Mondemé signent, pas les mariés.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/63",
+     "conf": 96
+    }
+   ]
+  },
+  "simon_de": {
+   "sib": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "hardouin_ma": {
+   "arc": [
+    {
+     "d": "1721-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 98, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Louis Mondemé, veuf de Marie Brouard, avec Marie Hardouin, à Nailly, en juillet 1721. Elle est fille de Thomas Hardouin, mort, et de Marguerite Drouard. Ses frères Guillaume et Étienne portent un autre nom, Ponteau : ce sont sans doute des demi-frères. L'acte est écrit sur un bout de papier collé dans le registre. Louis signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/98",
+     "conf": 93
+    },
+    {
+     "d": "1723-01-16",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 109, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Robert Mondemé à Nailly, le 16 janvier 1723, né le jour même, fils de Louis Mondemé ; le curé a laissé en blanc le nom de la mère. L'enfant est enterré le lendemain.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/109",
+     "conf": 90
+    },
+    {
+     "d": "1724-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 118, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Catherine Mondemé à Nailly, en mars 1724, fille de Louis Mondemé et de Marie Hardouin.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/118",
+     "conf": 92
+    },
+    {
+     "d": "1725-04-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 2, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Mondemé à Nailly, au début d'avril 1725, fille de Louis Mondemé et de Marie Hardouin. Parrain : Jean Goubault. La page est tachée : le jour exact se lit mal.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/2",
+     "conf": 93
+    },
+    {
+     "d": "1750-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 63, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marie Mondemé à Nailly, le 3 février 1750. Denis est fils de Pierre Ménard, mort, et de Madeleine Lesseau ; Marie est fille de Louis Mondemé et de Marie Hardouin, présents tous les deux. Les frères des mariés, Étienne Ménard et Savinien Mondemé, sont là. Louis et Savinien Mondemé signent, pas les mariés.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/63",
+     "conf": 96
+    },
+    {
+     "d": "1754-02-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 13, à droite), lu le 26 décembre 2026",
+     "t": "Louis Mondemé est enterré le 10 février 1754 dans la chapelle Sainte-Geneviève de Nailly, et non au cimetière comme presque tous les habitants. Il est mort la veille, à 74 ans. Sa femme, Marie Hardouin, son fils Savinien, son petit-fils Louis et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/13",
+     "conf": 93
+    },
+    {
+     "d": "1759-01-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 59, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Hardouin à Nailly, le 21 janvier 1759 ; elle est morte la veille, à 65 ans, veuve de Louis Mondemé. Son fils Savinien et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/59",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "menard_ed9": {
+   "arc": [
+    {
+     "d": "1713-09-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 8, à gauche), lu le 26 décembre 2026",
+     "t": "Étienne Ménard meurt à Nailly le samedi 23 septembre 1713, à 64 ans environ. Il est enterré le lendemain dans l'église, en présence de ses fils Étienne, Pierre et Edme.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/8",
+     "conf": 95
+    },
+    {
+     "d": "1723-01-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 110, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage d'Edme Ménard, fils d'Étienne Ménard et d'Anne Tesson, avec Marguerite Gaudaire, à Nailly, le 19 janvier 1723. Pierre Ménard est présent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/110",
+     "conf": 94
+    }
+   ]
+  },
+  "roblot_sav0": {
+   "arc": [
+    {
+     "d": "1718-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 56, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Baptiste Lebrun dans l'église de Nailly, le dimanche 13 février 1718, à 40 ans environ. Ses beaux-frères Savinien Roblot et Edme Renard sont présents. Il laisse au moins cinq enfants : Louis a quatre ans et Geneviève deux ans et demi.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/56",
+     "conf": 94
+    },
+    {
+     "d": "1728-02-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 38, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Lebrun avec Étienne Bréchot à Nailly, le 9 février 1728. Elle est fille de Jean Baptiste Lebrun, mort, et d'Edmée Renard. Son oncle Edme Renard et Savinien Roblot sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/38",
+     "conf": 95
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Roblot à Nailly, le 9 octobre 1728, fille de Savinien Roblot et de Marguerite Tesson. L'acte est d'un religieux du couvent de Sens, qui remplace le curé.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/47",
+     "conf": 95
+    },
+    {
+     "d": "1714-09-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 15, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Louis Mondemé à Nailly, le 17 septembre 1714, né la veille, fils de Louis Mondemé et de sa première femme, Marie Brouard. Son parrain est Savinien Roblot, dont le père, appelé Savinien aussi, est déjà mort.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/15",
+     "conf": 94
+    },
+    {
+     "d": "1715-11-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vues 28 et 29), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Marguerite Tesson à Nailly, le mardi 26 novembre 1715. Il est fils de Savinien Roblot, mort, et de Marguerite Rolier ; elle est fille d'Edme Tesson et de Marguerite Cornet, morts tous les deux. Les oncles du marié, Edme et Jean Roblot, sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/28",
+     "conf": 93
+    },
+    {
+     "d": "1716-09-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 41, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite Roblot à Nailly, à la fin de septembre 1716, fille de Savinien Roblot et de Marguerite Tesson. C'est leur premier enfant connu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/41",
+     "conf": 92
+    },
+    {
+     "d": "1720-01-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 81, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Madeleine Roblot à Nailly, le 14 janvier 1720, née la veille, fille de Savinien Roblot et de Marguerite Tesson. Sa marraine est Madeleine Lesseau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/81",
+     "conf": 93
+    },
+    {
+     "d": "1721-10-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 99, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Roblot à Nailly, le 3 octobre 1721, née le jour même, fille de Savinien Roblot et de Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/99",
+     "conf": 94
+    },
+    {
+     "d": "1722-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 102, à droite), lu le 26 décembre 2026",
+     "t": "Deux sœurs se marient le même jour à Nailly, le 3 février 1722. Marie Mondemé épouse Edme Roblot, veuf de Colombe Prêt ; Marguerite Mondemé épouse Pierre Lesseau. Elles sont filles de Louis Mondemé, mort, et de Colombe Gillot. Leur frère Louis signe. Savinien Roblot, de la famille du premier marié, est là aussi.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/102",
+     "conf": 94
+    },
+    {
+     "d": "1723-09-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 114, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Roblot à Nailly, le 18 septembre 1723, né le 16, fils de Savinien Roblot et de Marguerite Tesson. Parrain : Louis Trouin ; marraine : Marie Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/114",
+     "conf": 96
+    },
+    {
+     "d": "1724-09-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 121, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de la petite Marie Roblot à Nailly, le 12 septembre 1724, à trois ans environ. Son père et sa mère sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/121",
+     "conf": 93
+    },
+    {
+     "d": "1726-05-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Roblot à Nailly, le 13 mai 1726, né le jour même vers 5 heures du matin, fils de Savinien Roblot et de Marguerite Tesson. Une note en marge dit qu'il est enterré le 2 juin de la même année.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 94
+    },
+    {
+     "d": "1742-04-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 90, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'Anne Roblot à Nailly, le 15 avril 1742 ; elle est morte la veille, à 13 ans. Ses parents, Savinien Roblot et Marguerite Tesson, sont déjà morts tous les deux. Sont là son tuteur, Edme Renard, sa sœur Marguerite et Savinien Roblot.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/90",
+     "conf": 93
+    },
+    {
+     "d": "1746-11-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 33, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Barbe Dejaune à Nailly, le 22 novembre 1746. Savinien est encore mineur et orphelin : il est fils de Savinien Roblot et de Marguerite Tesson, morts tous les deux, et son tuteur, Edme Renard, l'accompagne. Barbe est fille de Jean Dejaune, mort, et de Marguerite Roy, présente. Les mariés ne savent pas signer.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/33",
+     "conf": 96
+    },
+    {
+     "d": "1749-07-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 57, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Roblot, mineure, fille de Savinien Roblot et de Marguerite Tesson, morts, avec Pierre Doge, à Nailly, le 1er juillet 1749. Son frère Savinien et son beau-frère François Louis Trouin l'accompagnent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/57",
+     "conf": 94
+    }
+   ]
+  },
+  "tesson_mg": {
+   "arc": [
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Anne Roblot à Nailly, le 9 octobre 1728, fille de Savinien Roblot et de Marguerite Tesson. L'acte est d'un religieux du couvent de Sens, qui remplace le curé.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/47",
+     "conf": 95
+    },
+    {
+     "d": "1715-11-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vues 28 et 29), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Marguerite Tesson à Nailly, le mardi 26 novembre 1715. Il est fils de Savinien Roblot, mort, et de Marguerite Rolier ; elle est fille d'Edme Tesson et de Marguerite Cornet, morts tous les deux. Les oncles du marié, Edme et Jean Roblot, sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/28",
+     "conf": 93
+    },
+    {
+     "d": "1716-09-27",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 41, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marguerite Roblot à Nailly, à la fin de septembre 1716, fille de Savinien Roblot et de Marguerite Tesson. C'est leur premier enfant connu.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/41",
+     "conf": 92
+    },
+    {
+     "d": "1720-01-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 81, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Madeleine Roblot à Nailly, le 14 janvier 1720, née la veille, fille de Savinien Roblot et de Marguerite Tesson. Sa marraine est Madeleine Lesseau.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/81",
+     "conf": 93
+    },
+    {
+     "d": "1721-10-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 99, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Roblot à Nailly, le 3 octobre 1721, née le jour même, fille de Savinien Roblot et de Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/99",
+     "conf": 94
+    },
+    {
+     "d": "1723-09-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 114, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Roblot à Nailly, le 18 septembre 1723, né le 16, fils de Savinien Roblot et de Marguerite Tesson. Parrain : Louis Trouin ; marraine : Marie Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/114",
+     "conf": 96
+    },
+    {
+     "d": "1724-09-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 121, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de la petite Marie Roblot à Nailly, le 12 septembre 1724, à trois ans environ. Son père et sa mère sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/121",
+     "conf": 93
+    },
+    {
+     "d": "1726-05-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Roblot à Nailly, le 13 mai 1726, né le jour même vers 5 heures du matin, fils de Savinien Roblot et de Marguerite Tesson. Une note en marge dit qu'il est enterré le 2 juin de la même année.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 94
+    },
+    {
+     "d": "1742-04-15",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 90, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'Anne Roblot à Nailly, le 15 avril 1742 ; elle est morte la veille, à 13 ans. Ses parents, Savinien Roblot et Marguerite Tesson, sont déjà morts tous les deux. Sont là son tuteur, Edme Renard, sa sœur Marguerite et Savinien Roblot.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/90",
+     "conf": 93
+    },
+    {
+     "d": "1746-11-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 33, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Barbe Dejaune à Nailly, le 22 novembre 1746. Savinien est encore mineur et orphelin : il est fils de Savinien Roblot et de Marguerite Tesson, morts tous les deux, et son tuteur, Edme Renard, l'accompagne. Barbe est fille de Jean Dejaune, mort, et de Marguerite Roy, présente. Les mariés ne savent pas signer.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/33",
+     "conf": 96
+    },
+    {
+     "d": "1749-07-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 57, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Roblot, mineure, fille de Savinien Roblot et de Marguerite Tesson, morts, avec Pierre Doge, à Nailly, le 1er juillet 1749. Son frère Savinien et son beau-frère François Louis Trouin l'accompagnent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/57",
+     "conf": 94
+    }
+   ]
+  },
+  "lebrun_j": {
+   "arc": [
+    {
+     "d": "1745-04-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 47, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Nicolas Dodet à Villenavotte le 22 avril 1745, fils de Jean Dodet et de Jeanne Lebrun. Sa marraine est Marie Dodet, femme de Jacques Dodet, « tante paternelle dudit enfant ».",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/47",
+     "conf": 93
+    },
+    {
+     "d": "1747-04-08",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 51, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Dodet à Villenavotte le 8 avril 1747, fille de Jean Dodet et de « Marie » Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/51",
+     "conf": 92
+    },
+    {
+     "d": "1749-08-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 60, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Dodet à Villenavotte le 21 août 1749, fils de « Jean Dodet le jeune » et de sa femme, née Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/60",
+     "conf": 90
+    },
+    {
+     "d": "1753-10-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vue 72, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Savinien Dodet à Villenavotte le 19 octobre 1753, fils de « Jean Dodet le jeune » et de « Marie » Lebrun. Parrain : Jean Bertrand ; marraine : Marguerite Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/72",
+     "conf": 95
+    },
+    {
+     "d": "1779-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Villenavotte, 1722-1792, 2 E 458/1 (vues 163 et 164), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Dodet et d'Anne Férien à Villenavotte, le 25 janvier 1779. Le curé a oublié d'écrire le nom du père du marié. Sont présents : Jeanne Lebrun, sa mère ; Jean Baptiste, Nicolas et Étienne Dodet, ses frères ; Simon Férien et Anne Simon, parents de la mariée ; Jacques, Nicolas et Simon Férien, ses frères. Savinien signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534aed6defac4/daogrp/0/163",
+     "conf": 95
+    },
+    {
+     "d": "1781-07-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1773-1782, 4 E 275/E 15 (vue 97, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Geneviève Lebrun à Nailly, le 25 juillet 1781 ; elle est morte la veille, à 66 ans. Elle est « fille de défunt Jean Baptiste Lebrun et de défunte Edmée Renard ». Son frère Louis et sa sœur Jeanne Lebrun sont là, avec les fils de Jeanne : Savinien, qui signe, Nicolas et Étienne Dodet. C'est cet acte qui donne les parents de Jeanne.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53465cb5346c7/daogrp/0/97",
+     "conf": 95
+    }
+   ]
+  },
+  "simon_an": {
+   "sib": [
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "lesseau_ma": {
+   "sib": [
+    {
+     "n": "Edme Lesseau",
+     "id": "lesseau_ed"
+    }
+   ]
+  },
+  "mondeme_ca24": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "mondeme_lo14": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "mondeme_ma": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    }
+   ]
+  },
+  "mondeme_pi17": {
+   "sib": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "bertrand_ma": {
+   "arc": [
+    {
+     "d": "1727-06-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Simon à Nailly, le 13 juin 1727, fils de Denis Simon et de Marie Bertrand, de la vallée des Ronces. Sa marraine s'appelle Madeleine Simon.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 93
+    },
+    {
+     "d": "1725-04-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 3, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Simon à Nailly, le 29 avril 1725, née la veille, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/3",
+     "conf": 93
+    },
+    {
+     "d": "1726-06-20",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'un enfant sans prénom de Denis Simon et de Marie Bertrand, né et mort le 20 juin 1726. L'acte dit où vit la famille : la vallée des Ronces, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 93
+    },
+    {
+     "d": "1742-05-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 92, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Denis Simon à Nailly, le 14 mai 1742 ; il est mort la veille, à 70 ans. Sa femme, Marie Bertrand, et sa fille Anne sont présentes.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/92",
+     "conf": 94
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "dejaune_je0": {
+   "arc": [
+    {
+     "d": "1727-05-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie à Nailly, le 23 mai 1727, née la veille vers trois heures de l'après-midi, fille de Jean « Le Jaune » et de Marguerite Roy. Son parrain est Jean Baptiste Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 94
+    },
+    {
+     "d": "1726-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 11, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Barbe à Nailly, le 25 janvier 1726, née le jour même vers 11 heures, fille de Jean « Le Jaune » et de Marguerite « Reine » (Roy). Sa marraine est Barbe Rouif, femme du maréchal Laurent Masson, qui signe ; son parrain est Nicolas Le Jaune.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/11",
+     "conf": 94
+    },
+    {
+     "d": "1746-11-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 33, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Barbe Dejaune à Nailly, le 22 novembre 1746. Savinien est encore mineur et orphelin : il est fils de Savinien Roblot et de Marguerite Tesson, morts tous les deux, et son tuteur, Edme Renard, l'accompagne. Barbe est fille de Jean Dejaune, mort, et de Marguerite Roy, présente. Les mariés ne savent pas signer.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/33",
+     "conf": 96
+    },
+    {
+     "d": "1750-03-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 65, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marguerite Roy à Nailly, le 19 mars 1750, à 50 ans ; elle était veuve de Jean Dejaune. Sont là son fils Jean, ses filles Barbe et Marie, et ses gendres Savinien Roblot et Jean Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/65",
+     "conf": 93
+    }
+   ],
+   "ch": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    }
+   ]
+  },
+  "dejaune_jn": {
+   "b": "",
+   "unc": "Connu par l'enterrement de sa mère, en 1750.",
+   "arc": [
+    {
+     "d": "1750-03-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 65, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marguerite Roy à Nailly, le 19 mars 1750, à 50 ans ; elle était veuve de Jean Dejaune. Sont là son fils Jean, ses filles Barbe et Marie, et ses gendres Savinien Roblot et Jean Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/65",
+     "conf": 93
+    }
+   ],
+   "sib": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    }
+   ]
+  },
+  "goubault_ma": {
+   "arc": [
+    {
+     "d": "1721-02-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 93, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Ménard et de Madeleine Lesseau à Nailly, le mardi 18 février 1721. Il est fils d'Étienne Ménard et d'Anne Tesson, morts tous les deux ; elle est fille d'Urbain Lesseau et de Marie Goubault, morte. Les oncles du marié, Jean Tesson et Simon Durand, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/93",
+     "conf": 96
+    },
+    {
+     "d": "1723-01-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 109, à droite), lu le 26 décembre 2026",
+     "t": "Mariage d'Edme Lesseau avec Jeanne Tesson à Nailly, le 12 janvier 1723. Il est fils d'Urbain Lesseau, présent, et de Marie Goubault, morte.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/109",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Madeleine Lesseau",
+     "id": "lesseau_ma"
+    },
+    {
+     "n": "Edme Lesseau",
+     "id": "lesseau_ed"
+    }
+   ]
+  },
+  "lesseau_ur": {
+   "b": "",
+   "d": "après le 12 janvier 1723",
+   "unc": "Le nom est aussi écrit Laisseau.",
+   "arc": [
+    {
+     "d": "1721-02-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 93, à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Ménard et de Madeleine Lesseau à Nailly, le mardi 18 février 1721. Il est fils d'Étienne Ménard et d'Anne Tesson, morts tous les deux ; elle est fille d'Urbain Lesseau et de Marie Goubault, morte. Les oncles du marié, Jean Tesson et Simon Durand, sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/93",
+     "conf": 96
+    },
+    {
+     "d": "1723-01-12",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 109, à droite), lu le 26 décembre 2026",
+     "t": "Mariage d'Edme Lesseau avec Jeanne Tesson à Nailly, le 12 janvier 1723. Il est fils d'Urbain Lesseau, présent, et de Marie Goubault, morte.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/109",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Madeleine Lesseau",
+     "id": "lesseau_ma"
+    },
+    {
+     "n": "Edme Lesseau",
+     "id": "lesseau_ed"
+    }
+   ]
+  },
+  "mondeme_lo": {
+   "arc": [
+    {
+     "d": "1716-12-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 43, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Pierre Mondemé, fils de Louis Mondemé, mort, et de Colombe Gillot, avec Marie Tesson, à Nailly, le mardi 1er décembre 1716. Son frère Louis est présent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/43",
+     "conf": 94
+    },
+    {
+     "d": "1717-01-26",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 46, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Jeanne Mondemé, fille de Louis Mondemé, mort, et de Colombe Gillot, avec Claude Villefeu, veuf, à Nailly, le mardi 26 janvier 1717. Ses frères Louis et Pierre sont présents ; Louis signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/46",
+     "conf": 95
+    },
+    {
+     "d": "1717-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 51, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Mondemé à Nailly, en juin 1717, né la veille, fils de Louis Mondemé et de sa première femme, Marie Brouard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/51",
+     "conf": 93
+    },
+    {
+     "d": "1719-09-18",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 77, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Simon Mondemé à Nailly, le 18 septembre 1719, né le jour même, fils de Louis Mondemé et de Marie Brouard. Sa mère meurt neuf mois plus tard.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/77",
+     "conf": 95
+    },
+    {
+     "d": "1714-09-17",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 15, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Louis Mondemé à Nailly, le 17 septembre 1714, né la veille, fils de Louis Mondemé et de sa première femme, Marie Brouard. Son parrain est Savinien Roblot, dont le père, appelé Savinien aussi, est déjà mort.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/15",
+     "conf": 94
+    },
+    {
+     "d": "1720-06",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 87, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Brouard, première femme de Louis Mondemé, dans l'église de Nailly, en juin 1720. Elle avait 36 ans environ.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/87",
+     "conf": 94
+    },
+    {
+     "d": "1721-07",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 98, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Louis Mondemé, veuf de Marie Brouard, avec Marie Hardouin, à Nailly, en juillet 1721. Elle est fille de Thomas Hardouin, mort, et de Marguerite Drouard. Ses frères Guillaume et Étienne portent un autre nom, Ponteau : ce sont sans doute des demi-frères. L'acte est écrit sur un bout de papier collé dans le registre. Louis signe.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/98",
+     "conf": 93
+    },
+    {
+     "d": "1722-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 102, à droite), lu le 26 décembre 2026",
+     "t": "Deux sœurs se marient le même jour à Nailly, le 3 février 1722. Marie Mondemé épouse Edme Roblot, veuf de Colombe Prêt ; Marguerite Mondemé épouse Pierre Lesseau. Elles sont filles de Louis Mondemé, mort, et de Colombe Gillot. Leur frère Louis signe. Savinien Roblot, de la famille du premier marié, est là aussi.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/102",
+     "conf": 94
+    },
+    {
+     "d": "1723-01-16",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 109, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Robert Mondemé à Nailly, le 16 janvier 1723, né le jour même, fils de Louis Mondemé ; le curé a laissé en blanc le nom de la mère. L'enfant est enterré le lendemain.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/109",
+     "conf": 90
+    },
+    {
+     "d": "1724-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1713-1724, 4 E 275/E 9 (vue 118, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Catherine Mondemé à Nailly, en mars 1724, fille de Louis Mondemé et de Marie Hardouin.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799733524/daogrp/0/118",
+     "conf": 92
+    },
+    {
+     "d": "1725-04-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 2, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Marie Mondemé à Nailly, au début d'avril 1725, fille de Louis Mondemé et de Marie Hardouin. Parrain : Jean Goubault. La page est tachée : le jour exact se lit mal.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/2",
+     "conf": 93
+    },
+    {
+     "d": "1726-08-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 18, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Colombe Gillot, veuve de Louis Mondemé, le 14 août 1726. Elle avait 75 ans environ. Elle est enterrée dans l'église de Nailly, dans la chapelle Notre-Dame-de-Pitié. Son fils Louis et ses gendres Pierre Lesseau et Edme Roblot sont présents.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/18",
+     "conf": 95
+    },
+    {
+     "d": "1750-02-03",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 63, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Denis Ménard et de Marie Mondemé à Nailly, le 3 février 1750. Denis est fils de Pierre Ménard, mort, et de Madeleine Lesseau ; Marie est fille de Louis Mondemé et de Marie Hardouin, présents tous les deux. Les frères des mariés, Étienne Ménard et Savinien Mondemé, sont là. Louis et Savinien Mondemé signent, pas les mariés.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/63",
+     "conf": 96
+    },
+    {
+     "d": "1754-02-10",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 13, à droite), lu le 26 décembre 2026",
+     "t": "Louis Mondemé est enterré le 10 février 1754 dans la chapelle Sainte-Geneviève de Nailly, et non au cimetière comme presque tous les habitants. Il est mort la veille, à 74 ans. Sa femme, Marie Hardouin, son fils Savinien, son petit-fils Louis et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/13",
+     "conf": 93
+    },
+    {
+     "d": "1759-01-21",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1753-1762, 4 E 275/E 13 (vue 59, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marie Hardouin à Nailly, le 21 janvier 1759 ; elle est morte la veille, à 65 ans, veuve de Louis Mondemé. Son fils Savinien et son gendre Denis Ménard sont là.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679979d708/daogrp/0/59",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Savinien Mondemé",
+     "id": "mondeme_sa"
+    },
+    {
+     "n": "Louis Mondemé",
+     "id": "mondeme_lo14"
+    },
+    {
+     "n": "Pierre Mondemé",
+     "id": "mondeme_pi17"
+    },
+    {
+     "n": "Simon Mondemé",
+     "id": "mondeme_si19"
+    },
+    {
+     "n": "Robert Mondemé",
+     "id": "mondeme_ro23"
+    },
+    {
+     "n": "Catherine Mondemé",
+     "id": "mondeme_ca24"
+    },
+    {
+     "n": "Marie Mondemé",
+     "id": "mondeme_ma"
+    }
+   ]
+  },
+  "roblot_ma": {
+   "b": "",
+   "arc": [
+    {
+     "d": "1749-07-01",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 57, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Marie Roblot, mineure, fille de Savinien Roblot et de Marguerite Tesson, morts, avec Pierre Doge, à Nailly, le 1er juillet 1749. Son frère Savinien et son beau-frère François Louis Trouin l'accompagnent.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/57",
+     "conf": 94
+    }
+   ]
+  },
+  "roy_mg": {
+   "arc": [
+    {
+     "d": "1727-05-23",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Marie à Nailly, le 23 mai 1727, née la veille vers trois heures de l'après-midi, fille de Jean « Le Jaune » et de Marguerite Roy. Son parrain est Jean Baptiste Lebrun.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 94
+    },
+    {
+     "d": "1726-01-25",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 11, à droite), lu le 26 décembre 2026",
+     "t": "Baptême de Barbe à Nailly, le 25 janvier 1726, née le jour même vers 11 heures, fille de Jean « Le Jaune » et de Marguerite « Reine » (Roy). Sa marraine est Barbe Rouif, femme du maréchal Laurent Masson, qui signe ; son parrain est Nicolas Le Jaune.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/11",
+     "conf": 94
+    },
+    {
+     "d": "1746-11-22",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 33, à gauche), lu le 26 décembre 2026",
+     "t": "Mariage de Savinien Roblot et de Barbe Dejaune à Nailly, le 22 novembre 1746. Savinien est encore mineur et orphelin : il est fils de Savinien Roblot et de Marguerite Tesson, morts tous les deux, et son tuteur, Edme Renard, l'accompagne. Barbe est fille de Jean Dejaune, mort, et de Marguerite Roy, présente. Les mariés ne savent pas signer.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/33",
+     "conf": 96
+    },
+    {
+     "d": "1750-03-19",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 65, à gauche), lu le 26 décembre 2026",
+     "t": "Enterrement de Marguerite Roy à Nailly, le 19 mars 1750, à 50 ans ; elle était veuve de Jean Dejaune. Sont là son fils Jean, ses filles Barbe et Marie, et ses gendres Savinien Roblot et Jean Tesson.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/65",
+     "conf": 93
+    }
+   ],
+   "ch": [
+    {
+     "n": "Barbe Dejaune",
+     "id": "lejaulne_ba"
+    },
+    {
+     "n": "Jean Dejaune",
+     "id": "dejaune_jn"
+    },
+    {
+     "n": "Marie Dejaune",
+     "id": "dejaune_ma"
+    }
+   ]
+  },
+  "simon_de0": {
+   "arc": [
+    {
+     "d": "1727-06-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 31, à droite), lu le 26 décembre 2026",
+     "t": "Baptême d'Étienne Simon à Nailly, le 13 juin 1727, fils de Denis Simon et de Marie Bertrand, de la vallée des Ronces. Sa marraine s'appelle Madeleine Simon.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/31",
+     "conf": 93
+    },
+    {
+     "d": "1725-04-29",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 3, à gauche), lu le 26 décembre 2026",
+     "t": "Baptême de Madeleine Simon à Nailly, le 29 avril 1725, née la veille, fille de Denis Simon et de Marie Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/3",
+     "conf": 93
+    },
+    {
+     "d": "1726-06-20",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1725-1732, 4 E 275/E 10 (vue 16, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement d'un enfant sans prénom de Denis Simon et de Marie Bertrand, né et mort le 20 juin 1726. L'acte dit où vit la famille : la vallée des Ronces, un hameau de Nailly.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta53467997401af/daogrp/0/16",
+     "conf": 93
+    },
+    {
+     "d": "1742-05-14",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1733-1742, 4 E 275/E 11 (vue 92, à droite), lu le 26 décembre 2026",
+     "t": "Enterrement de Denis Simon à Nailly, le 14 mai 1742 ; il est mort la veille, à 70 ans. Sa femme, Marie Bertrand, et sa fille Anne sont présentes.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/92",
+     "conf": 94
+    },
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    }
+   ],
+   "ch": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    },
+    {
+     "n": "Jean Simon",
+     "id": "simon_je"
+    }
+   ]
+  },
+  "simon_je": {
+   "b": "",
+   "unc": "Connu par le mariage de sa sœur Anne.",
+   "arc": [
+    {
+     "d": "1748-02-13",
+     "k": "document",
+     "s": "Archives de l'Yonne, paroisse de Nailly, 1743-1752, 4 E 275/E 12 (vue 45, à gauche et à droite), lu le 26 décembre 2026",
+     "t": "Mariage de Simon Férien et d'Anne Simon à Nailly, le 13 février 1748. Simon, de Villenavotte, est veuf d'Élisabeth Grosset depuis dix mois ; son frère Jean est là. Anne est fille de Denis Simon, mort, et de Marie Bertrand. Ses frères Denis et Jean Simon sont présents, avec des parents de sa mère, Pierre, Étienne et Nicolas Bertrand.",
+     "u": "https://archives.yonne.fr/ark:/56431/vta5346799775aba/daogrp/0/45",
+     "conf": 94
+    }
+   ],
+   "sib": [
+    {
+     "n": "Anne Simon",
+     "id": "simon_an"
+    },
+    {
+     "n": "Madeleine Simon",
+     "id": "simon_md25"
+    },
+    {
+     "n": "Étienne Simon",
+     "id": "simon_et27"
+    },
+    {
+     "n": "Denis Simon",
+     "id": "simon_de"
+    }
+   ]
+  }
+ }
+}
