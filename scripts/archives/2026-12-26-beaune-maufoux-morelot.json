@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Beaune : baptêmes de Théodorine Maufoux (1728) et de Simon Morelot (1751)",
+ "fiches_creees": {},
+ "avant": {
+  "fv_couturier1699": {
+   "arc": null
+  },
+  "fv_gauvenet0": {
+   "unc": "",
+   "arc": null
+  },
+  "fv_goudelet1715": {
+   "arc": null
+  },
+  "fv_maufoux1691": {
+   "arc": null
+  },
+  "fv_morelot1715": {
+   "arc": null
+  },
+  "maufoux_t": {
+   "arc": [
+    {
+     "d": "1827-02-02",
+     "k": "fait",
+     "s": "Généalogie Garrigue, famille Dechaux ; acte pas encore lu",
+     "t": "Elle meurt à Dijon le 2 février 1827, à 98 ans, veuve depuis plus de trente-six ans.",
+     "u": "https://famillegarrigue.canalblog.com/archives/2008/08/19/10287845.html",
+     "conf": 75
+    }
+   ]
+  },
+  "morelot_s": {
+   "arc": [
+    {
+     "d": "1829-05-23",
+     "k": "document",
+     "s": "Archives de Côte-d'Or, état civil de Beaune, décès 1829, acte n° 119, sur Filae, lu le 24 décembre 2026",
+     "t": "Acte de décès de Simon Étienne Hugues Morelot, docteur en médecine et chirurgien, né à Beaune le 17 mai 1751, mort chez lui à neuf heures du soir. L'acte est du 24 mai 1829, à midi. Il était veuf de Jeanne Moyne, puis de Louise Moyne. Son gendre, Bernard Bouchard, déclare la mort.",
+     "u": "https://www.filae.com/viewer?filaeDocId=D29D4B29-A36E-4612-8678-E44C293D4E5C&idActe=789E356F-2E2B-49EF-A392-1C0CABCBD5FD&baseType=4&withImage=true",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
