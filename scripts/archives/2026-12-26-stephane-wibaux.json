@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Brevets de Stéphane Wibaux, 1879",
+ "fiches_creees": {},
+ "avant": {
+  "wibb_will": {
+   "arc": [
+    {
+     "d": "1844-11-27",
+     "k": "fait",
+     "s": "Arbres de Pierre Dumont et de patber33 (Geneanet)",
+     "t": "Mariage avec Stéphanie Camille Augustine Motte (1823-1882), fille de Philippe Motte, maire de Tourcoing, à Tourcoing le 27 novembre 1844. Onze enfants, dont Théodore (1849-1882), Stéphane (1850-1926) et Léon François (1858-1910).",
+     "u": "https://gw.geneanet.org/pierredumont?lang=fr&n=wibaux&oc=0&p=willebaud+etienne+desire+marie",
+     "conf": 70
+    },
+    {
+     "d": "1866-12-08",
+     "k": "fait",
+     "s": "Arbre de Pierre Dumont (Geneanet) ; C. du Coëtlosquet, « Theodore Wibaux, Pontifical Zouave and Jesuit »",
+     "t": "Son fils Théodore, 17 ans, s'engage chez les zouaves pontificaux, les volontaires qui défendent le pape à Rome. Il devient ensuite jésuite et meurt à Jersey le 10 juin 1882, à 33 ans. Sa vie a été racontée dans un livre, traduit en anglais.",
+     "u": "https://gw.geneanet.org/pierredumont?lang=fr&n=wibaux&oc=0&p=theodore+francois+marie+joseph",
+     "conf": 75
+    },
+    {
+     "d": "1885-04-27",
+     "k": "fait",
+     "s": "Journal de Roubaix, 28 avril 1885, page 2 (Bn-R)",
+     "t": "Dans la nuit du 26 au 27 avril 1885, vers deux heures et demie, un incendie détruit une partie de l'usine Wibaux-Motte, dans la Grande-Rue à Roubaix : environ 200 000 francs de dégâts, trois blessés. Son fils Stéphane est prévenu par des voisins. Des gymnastes qui rentraient d'Arras sortent deux chevaux de l'écurie.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1885/PRA_JRX_18850428_002.pdf",
+     "conf": 88
+    },
+    {
+     "d": "1931-01-03",
+     "k": "fait",
+     "s": "Journal de Roubaix, 6 janvier 1931, page 1 (Bn-R) ; Wikipédia, « Chapelle Saint-Roch de Montgenèvre » et « Blancheporte »",
+     "t": "Le 3 janvier 1931, son petit-fils Théodore Wibaux, 47 ans, patron de La Blanche Porte (aujourd'hui Blancheporte), meurt dans une avalanche au col du Chenaillet, près de Montgenèvre, avec ses fils André, 19 ans, et Raymond, 18 ans, et trois autres skieurs.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1931/PRA_JRX_19310106_001.pdf",
+     "conf": 93
+    },
+    {
+     "k": "fait",
+     "d": "1844",
+     "conf": 90,
+     "t": "Après des études au collège Saint-Bertin, il passe le baccalauréat en même temps que Gustave Nadaud, le futur chansonnier : d'après le journal, ce seraient les deux premiers bacheliers de Roubaix. Il débute chez son père, puis fonde sa propre maison en 1844.",
+     "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+    },
+    {
+     "k": "fait",
+     "d": "1864",
+     "conf": 90,
+     "t": "De 1864 à 1870, il organise à Roubaix le recrutement des zouaves pontificaux, les volontaires qui défendent le pape à Rome. Trois de ses enfants entrent en religion.",
+     "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+    },
+    {
+     "k": "fait",
+     "d": "1897-06-13",
+     "conf": 95,
+     "t": "Il meurt un dimanche matin, à 78 ans. Quelques jours plus tôt, il se croyait guéri et assistait à une fête pour un employé médaillé : il porte un toast et embrasse son ancien ouvrier, toute la salle applaudit. Le soir même, il retombe malade.",
+     "s": "Journal de Roubaix, 16 juin 1897, page 2 (Bn-R), lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1897/PRA_JRX_18970616_002.pdf"
+    }
+   ]
+  }
+ }
+}

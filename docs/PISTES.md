@@ -1221,7 +1221,7 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 
 - **Brevets de l'INPI, 1791-1901** (https://archives.inpi.fr/brevets) : recherche par nom, lien direct `/brevets?detail=<id>`, dossier lisible en entier (`/_recherche-images/show/<id>/image/<fichier>/<page>?size=!1300,1300`). Souvent le nom seul, sans prénom : ouvrir le dossier (page 2) pour le prénom.
   Trouvé : Lepoutre-Pollet (sept brevets, 1865-1893, `pf51_sib1`) ; François Lepoutre, 1877 et 1882 (peut-être `pf1851`, à prouver : une autre source sur un François Lepoutre filateur à Roubaix) ; Désiré Wibaux-Florin (1873, 1879) ; Pierre-Louis Dagoty (1811).
-  Pas des nôtres ou pas prouvé : Félix Lepoutre, de Tourcoing (1863-1866) ; Rabourdin, pharmacien, 67 rue Royale à Orléans (1854 : l'homonyme déjà connu) ; Wibaux, manufacturier (1861), et Wibaux avec Mahieu (1879) : prénom à lire ; Lepoutre, 35 rue Pellart (1900) ; Cordonnier-Wibaux (1891) ; Destombes et Cie. Rien pour van Hille, Pennehouat, Cuginaud, Trentesaux.
+  Pas des nôtres ou pas prouvé : Félix Lepoutre, de Tourcoing (1863-1866) ; Rabourdin, pharmacien, 67 rue Royale à Orléans (1854 : l'homonyme déjà connu) ; « Amand » Wibaux, manufacturier (1861 ; peut-être Amédée, `wibb_amedee`, à prouver) ; Lepoutre, 35 rue Pellart (1900) ; Cordonnier-Wibaux (1891) ; Destombes et Cie. Rien pour van Hille, Pennehouat, Cuginaud, Trentesaux.
 - **Marques de l'INPI, 1857-1920** : registres d'images par métier, sans recherche par nom (500 à 700 images chacun) : « La Druidique » serait à chercher dans les vins et spiritueux vers 1892-1913, long.
 - **Archives de Paris, soldats des classes 1859 à 1921** : index par nom avec l'image de la page (page « Listes du contingent et registres matricules »). Joseph Henri Certain est le seul des nôtres ; rien pour Pennehouat, Dagoty, Cuginaud, ni parmi les Rabourdin, Lepoutre, Dodet, Jollivet (100 premiers noms regardés sur 254).
 - **FranceArchives, recensements** : Eugénie Besnard à Dreux en 1921, 1931 et 1936. Van Hille : sept réponses, aucune de la famille parmi les deux ouvertes (Charles, journalier né à Loos ; Blanche, née à Lugy) ; restent René (Paris, 1936), Albert (Dunkerque, 1906), Liévin (Pas-de-Calais, 1926-1931).
@@ -1232,6 +1232,6 @@ La seconde discussion de Nils est fermée : une seule reprend tout, famille Cert
 1. Léonie Féry : elle vit encore en 1936 ; chercher son décès après cette date (le site des Archives des Côtes-d'Armor ne répondait pas le 26 décembre).
 2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
 3. Bléville 1796 et mort de Flore Certain : faits.
-4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Restent celui de Marcel (classe 1916, sans doute Versailles), Cormeilles 1911 et Paris 1926-1936 page à page, prisonniers de 1914-1918.
+4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel est lu (Versailles, 1916) : **rien mis sur sa fiche, accord de Nils attendu**. Restent Cormeilles 1911 et Paris 1926-1936 page à page, prisonniers de 1914-1918.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
 6. BelgicaPress (van Hille) quand le site s'ouvrira ; Cuginaud, Dodet et Pennehouat dans les recensements.
