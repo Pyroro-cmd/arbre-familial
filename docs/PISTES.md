@@ -1168,9 +1168,13 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 
 - Prouvé par quatre actes de Bléville : mariage du 7 novembre 1791 (4 E 2741, vues 38-39), baptême de Flore le 4 juin 1792 (4 E 7996, vue 9), mort de Marie Anne Certain le 17 avril 1795 (4 E 8004, vue 11), mariage de Flore avec Louis Stanislas Michaux le 18 septembre 1818 (4 E 8007, vues 25-26). Le grand-père y a 75 ans en 1818, l'âge exact de Jean-Baptiste François né en 1743.
 - **Registres de Bléville** (`/ark:/50278/<id>/dao/0/<vue>`) : 1790-1791 `124a884e4e3518e1d5db7dee9dd72b74` ; 1792 `3ff17fc691fd109dd55b8be5dd9f9dc2` ; 1793-1794 `0a7a9efadacd612b85b916f57e8973b3` ; an III décès `ac92c87d8204a25865e9f55be6c0f1d2`, mariages `117992fd701e6d68afd1f2e2c47bde49`, naissances `c2e3738752ef79e2c0e343466eddf7ad` ; ans IV-V `d6daabf770703bedfe766013d306cdf8` (mariage Certain-Poret de mai 1796) ; an VI `fd5f27b85cd3dc66be045c2613a25ed9`.
-- À chercher : d'où vient Jean Certain, mari de Marie Le Boucher, morts tous deux avant novembre 1762 (père de Jean-Baptiste Pierre, voir plus bas ; même famille que la nôtre ou non) ; autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants ; mariage de mai 1796.
+- À chercher : autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants.
 - Après une vingtaine de vues d'affilée, le site n'affiche plus les images pendant une dizaine de minutes : attendre, ne pas insister.
-- **Jean Certain et Marie Le Boucher** (acte du 18 novembre 1762) : leur fils Pierre, dit aussi Jean-Baptiste Pierre, a 22 ans, donc né vers 1740 ; cousin Jean-Baptiste Le Boucher, marchand à Sanvic. Ce Jean est peut-être celui qui meurt le 20 janvier 1751 à 45 ans (1750-1754, `a67743dfece8eb31d7be52c037e64d87`, vue 19, devant Jean et Jean-Baptiste Certain) : pas prouvé, l'acte ne nomme pas sa femme. À chercher : leur mariage avant 1740 (Bléville ou Sanvic), le baptême de Pierre vers 1740, les parents de Jean.
+- **Jean Certain et Marie Le Boucher : réglé (26 décembre 2026)**. Mariés à Bléville le 22 novembre 1734 (4 E 2739, 1730-1734, vues 67-68) : lui fils de Jean et de feue Étiennette Baril, elle d'Étienne et de feue Marguerite Voisy ou Coisy. Le père, Jean (v. 1680-1738), est très probablement le fils de Guillaume baptisé en 1679 (`co_certje79`) : Marie Anne Certain et son mari Jean-Baptiste François descendent donc tous deux de Guillaume, à la quatrième génération. Seul point non prouvé par un acte : l'identité de ce Jean (âge et village concordent).
+  Enfants : Jean-Baptiste (14 septembre 1735, 1735-1739, vue 13), Jean-Baptiste Pierre (juin 1740, vue 8). Le Jean mort le 20 janvier 1751 à 45 ans, devant Jean et Jean-Baptiste, est peut-être le mari, pas prouvé. Étienne Michel, fils de Jean père et de Marie Heuzé : baptisé en avril 1734 (vue 59), mort en juillet (vue 60).
+  Lus aussi : Sanvic (4 E 2995), octobre 1732 à septembre 1735, aucun Certain ; Bléville, 1735 à mars 1736. Pas de fiches créées pour cette branche (règle des collatéraux) : à proposer à Nils.
+- **Mariage Certain-Poret de mai 1796 : lu** (4 E 8004, vues 30-32), jour effacé (peut-être le 7 prairial ; la fiche dit 27 mai, soit le 8). Un petit mot est ajouté au-dessus d'« instituteur » (« avant » ?).
+- **Méthode rapide** : ouvrir directement l'image, sans la visionneuse (`…/iiif/<chemin>/<fichier>.jpg/120,60,2980,2540/1200,/0/default.jpg`), deux pages doubles par capture ; pas de blocage après une soixantaine d'images.
 
 ## FranceArchives : le portail de toutes les archives de France (25 décembre 2026, Nils)
 
@@ -1216,9 +1220,9 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 ## Programme à la reprise (26 décembre 2026, Nils)
 
 La seconde discussion de Nils est fermée : une seule reprend tout, famille Certain comprise. Il faut le navigateur de l'app Claude (ordinateur allumé, app ouverte). Dans l'ordre :
-1. Léonie Féry en 1936 (deux fiches FranceArchives à ouvrir, ci-dessus), puis son décès.
-2. Bléville : baptême de Pierre Certain vers 1740, mariage de Jean Certain et de Marie Le Boucher (Bléville ou Sanvic), pour savoir si cette famille se rattache à la nôtre.
-3. Bléville, mai 1796 : mariage Certain-Poret (registre des ans IV-V, ci-dessus). Le Havre, 1875 : mort de Flore Certain.
+1. Léonie Féry : elle vit encore en 1936 (fait le 26 décembre) ; chercher son décès après cette date.
+2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
+3. Bléville, mai 1796 : fait. Reste Le Havre, 1875 : mort de Flore Certain.
 4. Certain, XXe siècle : registre militaire de Joseph Henri (Archives de Paris, D4R1 656, n° 2896), recensements de Cormeilles 1911 et de Paris 1926-1936, page à page ; prisonniers de 1914-1918.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
 6. BelgicaPress (van Hille), INPI (« La Druidique » de Rabourdin, Wibaux, Lepoutre), puis Cuginaud, Dodet et Pennehouat dans les recensements.
