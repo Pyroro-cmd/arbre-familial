@@ -211,6 +211,14 @@
   "https://www.archivesdepartementales76.net/ark:/50278/d6daabf770703bedfe766013d306cdf8/dao/0/31#1796-05-27": {
    "b": "https://www.archivesdepartementales76.net/iiif/serie_E_etat_civil/havre_le/bleville/fonds_departemental_nmd/1795-09-23_1797-09-21/AD76_EC_5MI1161_01_0065.jpg",
    "z": "100,20,3000,2060"
+  },
+  "https://www.archivesdepartementales76.net/ark:/50278/732b5b6e88eaebe82a360ba909453fc9/dao/0/54#1875-05-12": {
+   "b": "https://www.archivesdepartementales76.net/iiif/serie_E_etat_civil/havre_le/graville-sainte-honorine/fonds_departemental_nmd/1875/AD76_EC_5MI1254_03_0197.jpg",
+   "z": "100,60,1870,2200"
+  },
+  "https://archives.paris.fr/_recherche-images/show/1848619/image/10400270/0/full/full/0/default.jpg#1893-11-11": {
+   "b": "https://archives.paris.fr/_recherche-images/show/1848619/image/10400270/0",
+   "z": "100,130,1780,2990"
   }
  }
 }

@@ -1168,7 +1168,7 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 
 - Prouvé par quatre actes de Bléville : mariage du 7 novembre 1791 (4 E 2741, vues 38-39), baptême de Flore le 4 juin 1792 (4 E 7996, vue 9), mort de Marie Anne Certain le 17 avril 1795 (4 E 8004, vue 11), mariage de Flore avec Louis Stanislas Michaux le 18 septembre 1818 (4 E 8007, vues 25-26). Le grand-père y a 75 ans en 1818, l'âge exact de Jean-Baptiste François né en 1743.
 - **Registres de Bléville** (`/ark:/50278/<id>/dao/0/<vue>`) : 1790-1791 `124a884e4e3518e1d5db7dee9dd72b74` ; 1792 `3ff17fc691fd109dd55b8be5dd9f9dc2` ; 1793-1794 `0a7a9efadacd612b85b916f57e8973b3` ; an III décès `ac92c87d8204a25865e9f55be6c0f1d2`, mariages `117992fd701e6d68afd1f2e2c47bde49`, naissances `c2e3738752ef79e2c0e343466eddf7ad` ; ans IV-V `d6daabf770703bedfe766013d306cdf8` (mariage Certain-Poret de mai 1796) ; an VI `fd5f27b85cd3dc66be045c2613a25ed9`.
-- À chercher : autres enfants du couple entre 1792 et 1795 ; mort de Flore (Le Havre, 1875) et ses enfants.
+- À chercher : autres enfants du couple entre 1792 et 1795 ; enfants de Flore. **Mort de Flore : lue** (Graville-Sainte-Honorine, 12 mai 1875, acte 89, `732b5b6e88eaebe82a360ba909453fc9`, vue 54). Au Havre, la table décennale classe les femmes mariées au nom du mari ; les communes rattachées ont leur propre table à la fin du registre de l'année.
 - Après une vingtaine de vues d'affilée, le site n'affiche plus les images pendant une dizaine de minutes : attendre, ne pas insister.
 - **Jean Certain et Marie Le Boucher : réglé (26 décembre 2026)**. Mariés à Bléville le 22 novembre 1734 (4 E 2739, 1730-1734, vues 67-68) : lui fils de Jean et de feue Étiennette Baril, elle d'Étienne et de feue Marguerite Voisy ou Coisy. Le père, Jean (v. 1680-1738), est très probablement le fils de Guillaume baptisé en 1679 (`co_certje79`) : Marie Anne Certain et son mari Jean-Baptiste François descendent donc tous deux de Guillaume, à la quatrième génération. Seul point non prouvé par un acte : l'identité de ce Jean (âge et village concordent).
   Enfants : Jean-Baptiste (14 septembre 1735, 1735-1739, vue 13), Jean-Baptiste Pierre (juin 1740, vue 8). Le Jean mort le 20 janvier 1751 à 45 ans, devant Jean et Jean-Baptiste, est peut-être le mari, pas prouvé. Étienne Michel, fils de Jean père et de Marie Heuzé : baptisé en avril 1734 (vue 59), mort en juillet (vue 60).
@@ -1215,14 +1215,23 @@ Contrôle de tous les liens d'« Archives et faits » (2 356 éléments) : presq
 - À trancher : Villenavotte 1836, un Jean Baptiste Dodet, 44 ans, marié, est noté avec Geneviève et Marie Saussois (`affdc1b4…`) : est-ce notre Jean Baptiste, mari de Marie Louise Ménard ?
 - **FranceArchives bloque (« Attack detected ») au bout d'une dizaine de fiches ouvertes à la suite** : en ouvrir quelques-unes, espacer, s'arrêter au premier blocage.
 - Une « Bonami-Wibaux, filature » (1925-1978) a ses statuts aux Archives nationales du monde du travail à Roubaix : https://recherche-anmt.culture.gouv.fr/ark:/60879/1379216 ; lien avec Bonami Wibaux à vérifier.
-- INPI et BelgicaPress : pas encore interrogés (ordinateur de Nils déconnecté) ; l'accès aux deux sites est donné.
+- INPI : fait le 26 décembre 2026 (ci-dessous). BelgicaPress : ne s'ouvre pas dans le navigateur intégré (essais des 25 et 26 décembre).
+
+## INPI et registres militaires de Paris (26 décembre 2026, Nils)
+
+- **Brevets de l'INPI, 1791-1901** (https://archives.inpi.fr/brevets) : recherche par nom, lien direct `/brevets?detail=<id>`, dossier lisible en entier (`/_recherche-images/show/<id>/image/<fichier>/<page>?size=!1300,1300`). Souvent le nom seul, sans prénom : ouvrir le dossier (page 2) pour le prénom.
+  Trouvé : Lepoutre-Pollet (sept brevets, 1865-1893, `pf51_sib1`) ; François Lepoutre, 1877 et 1882 (peut-être `pf1851`, à prouver : une autre source sur un François Lepoutre filateur à Roubaix) ; Désiré Wibaux-Florin (1873, 1879) ; Pierre-Louis Dagoty (1811).
+  Pas des nôtres ou pas prouvé : Félix Lepoutre, de Tourcoing (1863-1866) ; Rabourdin, pharmacien, 67 rue Royale à Orléans (1854 : l'homonyme déjà connu) ; Wibaux, manufacturier (1861), et Wibaux avec Mahieu (1879) : prénom à lire ; Lepoutre, 35 rue Pellart (1900) ; Cordonnier-Wibaux (1891) ; Destombes et Cie. Rien pour van Hille, Pennehouat, Cuginaud, Trentesaux.
+- **Marques de l'INPI, 1857-1920** : registres d'images par métier, sans recherche par nom (500 à 700 images chacun) : « La Druidique » serait à chercher dans les vins et spiritueux vers 1892-1913, long.
+- **Archives de Paris, soldats des classes 1859 à 1921** : index par nom avec l'image de la page (page « Listes du contingent et registres matricules »). Joseph Henri Certain est le seul des nôtres ; rien pour Pennehouat, Dagoty, Cuginaud, ni parmi les Rabourdin, Lepoutre, Dodet, Jollivet (100 premiers noms regardés sur 254).
+- **FranceArchives, recensements** : Eugénie Besnard à Dreux en 1921, 1931 et 1936. Van Hille : sept réponses, aucune de la famille parmi les deux ouvertes (Charles, journalier né à Loos ; Blanche, née à Lugy) ; restent René (Paris, 1936), Albert (Dunkerque, 1906), Liévin (Pas-de-Calais, 1926-1931).
 
 ## Programme à la reprise (26 décembre 2026, Nils)
 
 La seconde discussion de Nils est fermée : une seule reprend tout, famille Certain comprise. Il faut le navigateur de l'app Claude (ordinateur allumé, app ouverte). Dans l'ordre :
-1. Léonie Féry : elle vit encore en 1936 (fait le 26 décembre) ; chercher son décès après cette date.
+1. Léonie Féry : elle vit encore en 1936 ; chercher son décès après cette date (le site des Archives des Côtes-d'Armor ne répondait pas le 26 décembre).
 2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
-3. Bléville, mai 1796 : fait. Reste Le Havre, 1875 : mort de Flore Certain.
-4. Certain, XXe siècle : registre militaire de Joseph Henri (Archives de Paris, D4R1 656, n° 2896), recensements de Cormeilles 1911 et de Paris 1926-1936, page à page ; prisonniers de 1914-1918.
+3. Bléville 1796 et mort de Flore Certain : faits.
+4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Restent celui de Marcel (classe 1916, sans doute Versailles), Cormeilles 1911 et Paris 1926-1936 page à page, prisonniers de 1914-1918.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
-6. BelgicaPress (van Hille), INPI (« La Druidique » de Rabourdin, Wibaux, Lepoutre), puis Cuginaud, Dodet et Pennehouat dans les recensements.
+6. BelgicaPress (van Hille) quand le site s'ouvrira ; Cuginaud, Dodet et Pennehouat dans les recensements.

@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Décès de Flore Certain, registre militaire de Joseph Henri, brevets de l'INPI, Eugénie Besnard à Dreux",
+ "fiches_creees": {},
+ "avant": {
+  "benard_e": {
+   "arc": [
+    {
+     "d": "1871-11-21",
+     "k": "document",
+     "s": "Archives d'Eure-et-Loir, Dreux, 1869-1872, 3 E 134/046, naissances de 1871, acte n° 119 (vue 264) ; lu le 23 décembre 2026",
+     "t": "Naissance d'Eugénie Marie Hortense Besnard à Dreux, rue de la Bonde, le 21 novembre 1871 à 9 h du soir ; fille d'Eugène Étienne Besnard, propriétaire, membre du conseil municipal, 42 ans, et de Céleste Hortense Vimont, 38 ans. Témoin : Jacques Augustin Chrysostome Hoddé, 56 ans, ancien notaire, cousin de la mère. En marge : morte à Versailles le 19 octobre 1954.",
+     "u": "https://archives28.fr/ark:66007/s005303205fcb1ec/53032f50c414e",
+     "conf": 95
+    },
+    {
+     "d": "1892-05-28",
+     "k": "document",
+     "s": "Archives d'Eure-et-Loir, Dreux, 1890-1892, 3 E 134/055, mariages de 1892, acte n° 31 (vue 470) ; lu le 23 décembre 2026",
+     "t": "Mariage d'Henri Michel Adrien Rabourdin, négociant en vins, 4 place du Palais à Dreux, né à Orléans le 30 novembre 1862, et d'Eugénie Marie Hortense Besnard, 20 ans, le samedi 28 mai 1892 à 11 h à Dreux ; le contrat est du 25 mai, chez Me Dupont. Le père du marié est maire d'Orléans, 6 quai du Châtelet. Témoins : le grand-père du marié, Antoine Alexandre Rabourdin, propriétaire à Saint-Jean-de-Braye, et son frère Jules Alfred, 35 ans, négociant, 7 rue Bannier à Orléans ; deux oncles de la mariée, Mathurin Auguste Besnard, 65 ans, propriétaire, 92 rue Saint-Martin à Dreux, et Joseph Éléonore Besnard, 63 ans, cultivateur à Pierres.",
+     "u": "https://archives28.fr/ark:66007/s005303205fd25fe/53032f5fce874",
+     "conf": 95
+    },
+    {
+     "d": "1901",
+     "k": "document",
+     "s": "Recensement de 1901, Dreux, 6 Mi 47, page 29 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1901, Henri Rabourdin et Eugénie Besnard vivent à Dreux avec leurs trois enfants, Pierre, Maurice et Thérèse, et deux domestiques.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/c09989b4d74e82b9b3d10619c53903efa76b1f47",
+     "conf": 80
+    },
+    {
+     "d": "1906",
+     "k": "document",
+     "s": "Recensement de 1906, Dreux, 2 MI 94, page 29 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1906, le couple vit toujours à Dreux avec Pierre, Maurice et Thérèse.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/48f538832974e8c1275ffc84850f4006fdd2c5b3",
+     "conf": 80
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Dreux, 2 MI 94, page 28 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, à Dreux, Eugénie est notée chef de famille, avec sa fille Thérèse. Son mari Henri, qui meurt à Paris deux ans plus tard, ne figure pas dans l'index de ce foyer ; on ne sait pas pourquoi.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/436615a73157c9b5ff8f7d032664f92c4caa4d3c",
+     "conf": 70
+    }
+   ]
+  },
+  "certain_flore": {
+   "d": "1875, Le Havre",
+   "arc": [
+    {
+     "d": "1792-06-04",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 7996, Bléville, registre paroissial 1792, vue 9, lu le 25 décembre 2026",
+     "t": "Baptême de Flore à Bléville le 4 juin 1792, le jour de sa naissance : fille de Jean-Baptiste François Certain, cordonnier, et de Marie Anne Certain. Parrain : Jean-Baptiste François Certain, clerc, son grand-père paternel, qui signe. Marraine : Marie Marguerite Julie Certain, femme Maugendre, sa tante maternelle.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/3ff17fc691fd109dd55b8be5dd9f9dc2/dao/0/9",
+     "conf": 95
+    },
+    {
+     "d": "1818-09-18",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, 4 E 8007, Bléville, état civil 1818-1819, vues 25 et 26, lu le 25 décembre 2026",
+     "t": "Mariage à Bléville le 18 septembre 1818 de Flore Certain, journalière, 26 ans, avec Louis Stanislas Michaux, domestique, 22 ans, né à Saint-Jouin et qui vit à Sainte-Adresse. Elle est « fille majeure de Jean-Baptiste François Certain, cordonnier, et de feue Marie Anne Certain ». Présents : son père et son grand-père paternel, Jean-Baptiste François Certain, 75 ans. Flore signe.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/21cbfc9498c8c914315664d4642f7761/dao/0/26",
+     "conf": 95
+    },
+    {
+     "d": "1875",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), décès du Havre 1875 ; lien : son acte de mariage, 1818",
+     "t": "Morte au Havre en 1875, selon l'index : l'acte lui-même n'a pas été lu.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/21cbfc9498c8c914315664d4642f7761/dao/0/26",
+     "conf": 70
+    },
+    {
+     "d": "1846",
+     "k": "document",
+     "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1846, 6 M 69, vue 55 (ménage 579), lu le 25 décembre 2026",
+     "t": "Au recensement de 1846, Flore Certain, 54 ans, vit à Sanvic avec son mari Louis Michaux, journalier, 49 ans, et leurs enfants Alphonse, 18 ans, Eugène, 13 ans, et Louise, 10 ans.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/5c62f62fce5ab6903dffd7c2b5dae84b/dao/0/55",
+     "conf": 95
+    },
+    {
+     "d": "1851",
+     "k": "document",
+     "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1851, 6 M 88, vue 78 (ménage 346), lu le 25 décembre 2026",
+     "t": "Au recensement de 1851, Flore Certain, femme Michaux, journalière, 59 ans, vit 8 rue d'Alger, à Sanvic (nom de la rue probable), avec ses fils Adolphe, 23 ans, et Eugène, 19 ans, tous deux maçons. Elle garde un nourrisson de 6 mois. Son mari n'est pas dans le foyer ce jour-là.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/6a4e674a9af58eff64e869a364651f9d/dao/0/78",
+     "conf": 95
+    },
+    {
+     "d": "1841",
+     "k": "document",
+     "s": "Archives départementales de la Seine-Maritime, recensement de Sanvic de 1841, 6 M 28, vue 100 (ménage 660), lu le 25 décembre 2026",
+     "t": "Au recensement de 1841, Flore Certain vit à Sanvic, quartier des Quatre-Chemins, avec son mari Louis Michaux, journalier, et quatre de leurs enfants : Alphonse, Eugène, Delphine et Louise. Delphine n'est plus dans le foyer en 1846.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/8ca3b23ebc1268d3c488e0233d738786/dao/0/100",
+     "conf": 95
+    }
+   ]
+  },
+  "certain_jh": {
+   "arc": [
+    {
+     "d": "1871-07-17",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), naissances du Havre 1871, acte n° 1433",
+     "t": "Acte de naissance du Havre daté du 17 juillet 1871 dans l'index (déclaration ; l'acte de mariage et l'acte de décès le disent né le 15 juillet 1871), fils de Joseph Désiré Certain et d'Angélique Désirée Dodet.",
+     "u": "https://www.filae.com/viewer?filaeDocId=912AE6BC-D94B-4412-A8AD-84EE050AF1DA&idActe=F5C0E9FB-4ADE-426C-AA34-D6B2B7B24847&baseType=4&withImage=true",
+     "conf": 90
+    },
+    {
+     "d": "1895-06-15",
+     "k": "document",
+     "s": "Archives de Paris, état civil du 1er arrondissement, mariages 1895, registre V4E 8036, acte n° 278 (image 3 sur 26), relu le 25 décembre 2026",
+     "t": "Mariage à la mairie du 1er arrondissement le 15 juin 1895 à 11 heures avec Marie Geneviève Émilie Jollivet, née à Paris le 7 avril 1870, fille de Marcellin Désiré Jollivet et de Louise Éléonore Lepeuve. Il est employé de commerce, né au Havre le 15 juillet 1871, « fils majeur de Joseph Désiré Certain et de Angélique Désirée Dodet, époux décédés ». Il habite 21 rue Singer. Contrat de mariage signé le 9 juin chez Me Lefrançois, notaire à Conflans-Sainte-Honorine. Témoins : Joseph Félix Charlet, son cousin, rentier ; Georges Latombe, négociant, 47 ans, 6 rue du Caire ; Louis Félix Armand Jollivet, oncle de la mariée ; Désiré Marie Jollivet, son frère.",
+     "u": "https://archives.paris.fr/_recherche-images/show/397869/image/274990/2/full/full/0/default.jpg",
+     "conf": 95
+    },
+    {
+     "d": "1956-10-23",
+     "k": "document",
+     "s": "Filae, index de l'état civil des Archives de Seine-Maritime et de Paris (abonnement), décès de Paris 7e, 1956",
+     "t": "Mort à Paris 7e le 23 octobre 1956, négociant, né au Havre le 15 juillet 1871, fils de Joseph Désiré Certain et d'Angélique Désirée Dodet, époux en premières noces de Marie Geneviève Émilie Jollivet et en secondes noces de Jeanne Odette Martineau.",
+     "u": "https://www.filae.com/viewer?filaeDocId=3E6E3BF3-AC5D-4E74-8212-AC1AD7DB8ADB&idActe=CB6CDAEA-E81A-4501-B89C-2A7B67D76158&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1901-06-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, décès 1901, acte n° 548 (image consultée sur Filae)",
+     "t": "Un garçon mort-né le 10 juin 1901 à 11 heures du soir chez ses parents, 18 rue Montmartre (Paris 1er) ; acte n° 548 du 11 juin, déclaré par le père et par Camille Dugardin (lecture probable), 27 ans, vicaire de Conflans-Sainte-Honorine.",
+     "u": "https://www.filae.com/viewer?filaeDocId=AA73E4BB-2865-4F49-B1D8-71C6BFD43F89&idActe=FEC46E28-60FE-4FFF-AF10-21B76D22EAEF&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1980-12-10",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 7e arrondissement, décès 1980 (index Filae)",
+     "t": "Sa seconde femme, Jeanne Odette Martineau, est née à Lille le 8 mai 1894, fille de Hector Armand Roger Martineau et de Jeanne Suzanne Champeaux ; elle meurt à Paris 7e le 10 décembre 1980.",
+     "u": "https://www.filae.com/viewer?filaeDocId=9F8F2C3C-7AB1-4EAD-BAA0-5934CED87DB0&idActe=C53626BB-A3C9-4C24-BD3B-04AB85A9350F&baseType=4&withImage=true",
+     "conf": 85
+    },
+    {
+     "d": "1896",
+     "k": "fait",
+     "s": "Archives de Paris, état civil du 1er arrondissement, naissances 1896, 1897, 1898 et décès 1901 (images consultées sur Filae)",
+     "t": "De 1896 à 1901 au moins, le couple habite 18 rue Montmartre (Paris 1er) ; Joseph Henri y est déclaré employé de commerce.",
+     "u": "https://www.filae.com/viewer?filaeDocId=1E09F60A-4654-4217-9E3F-91146542FBCD&idActe=5793E673-71E5-4F79-86BD-2E657A8624AD&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1881-12",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1881, canton sud, quartier de l'Arsenal, 6 M 301, vue 203 (ménage 673), lu le 23 décembre 2026",
+     "t": "Au recensement de décembre 1881, le foyer habite 40 rue d'Albanie, au Havre : Joseph Désiré Certain, 48 ans, et Angélique Désirée Dodet, 34 ans, tous deux marchands de fruits ; leurs enfants Joseph Henri (11 ans) et Marie Joséphine (âge peu lisible, 5 ou 6 ans) ; et la mère de Joseph Désiré, Honorine Saint-Requier, veuve Certain, marchande de marée. Les âges sont ceux du registre, parfois plus élevés d'un an ou deux que les âges réels.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/b1b341fe115ad2dfd213c753fef1b697/dao/0/203",
+     "conf": 95
+    },
+    {
+     "d": "1876",
+     "k": "document",
+     "s": "Archives de la Seine-Maritime, recensement du Havre de 1876, canton sud, quartier Notre-Dame, rue Saint-Jacques, 6 M 253, vue 280 (ménage 55), lu le 23 décembre 2026",
+     "t": "Au recensement de 1876, le foyer habite rue Saint-Jacques, au Havre : Joseph Désiré Certain, 43 ans, employé des postes, né à Sainte-Adresse ; Angélique Désirée Dodet, 29 ans, marchande de fruits, née à Paris ; leur fils Joseph Henri, 5 ans ; et une domestique, Marie Louise Lecoq, 20 ans. Il travaille donc déjà à la poste, et c'est elle qui tient le commerce de fruits.",
+     "u": "https://www.archivesdepartementales76.net/ark:/50278/a1d380d9495959138221b57e32e21e9b/dao/0/280",
+     "conf": 95
+    },
+    {
+     "d": "1913-05-22",
+     "k": "fait",
+     "s": "Le Courrier, 6 février 1913 ; Archives commerciales de la France, 21 mai 1913 ; Le Droit, 22 mai 1913 ; extraits lus sur Geneanet",
+     "t": "Il devient l'associé de Jean-Gabriel Latombe dans la société « Latombe Fils et Certain », quand Latombe père se retire. Le capital est de 300 000 francs : Latombe fils en a 60 centièmes, lui 40.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 93
+    },
+    {
+     "d": "1923-02-22",
+     "k": "fait",
+     "s": "Le Droit, 22 février 1923 ; Archives commerciales de la France, 3 mars 1923 ; extraits lus sur Geneanet",
+     "t": "Latombe lui cède un sixième de ses droits : les deux associés ont maintenant chacun la moitié de la société, qui s'appelle « Latombe et Certain ».",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1926-10-19",
+     "k": "fait",
+     "s": "La Journée industrielle, 19 octobre 1926 ; Le Droit, 9 octobre 1926 ; extraits lus sur Geneanet",
+     "t": "La maison Latombe et Certain devient une société à responsabilité limitée. Ses deux gérants sont Jean-Gabriel Latombe et lui.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 90
+    },
+    {
+     "d": "1935-03-04",
+     "k": "fait",
+     "s": "Le Droit, 4 mars 1935 ; extrait lu sur Geneanet",
+     "t": "La société a quatre gérants : Jean Latombe, Joseph Certain, son fils Gabriel Certain et Jacques Naudin.",
+     "u": "https://www.geneanet.org/fonds/bibliotheque/?go=1&nom=LATOMBE&size=100&q=Certain",
+     "conf": 92
+    },
+    {
+     "d": "1911",
+     "k": "document",
+     "s": "Recensement de 1911, Cormeilles-en-Parisis, page 57 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1911, la famille vit à Cormeilles-en-Parisis : Joseph Henri Certain, employé de commerce, sa femme et leurs trois enfants, Gabriel, Marcel et Marie. Marie Geneviève Jollivet y meurt le 6 avril de la même année.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/abc8267690dc30a2917d6270d1a2f5a1d55b201a",
+     "conf": 80
+    },
+    {
+     "d": "1931",
+     "k": "document",
+     "s": "Recensement de 1931, Paris 7e, quartier du Gros-Caillou, D2M8 382, page 786 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1931, un Joseph Certain, négociant, vit à Paris dans le quartier du Gros-Caillou (7e). C'est très probablement lui.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/1c04f1adb13980d9f69fb6add6bba54faa85237b",
+     "conf": 65
+    },
+    {
+     "d": "1936",
+     "k": "document",
+     "s": "Recensement de 1936, Paris 7e, quartier du Gros-Caillou, D2M8 569, page 511 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1936, Joseph Certain, commerçant en tissus, vit à Paris dans le quartier du Gros-Caillou (7e) avec sa seconde femme Jeanne et leur fille.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/aea34a8aa583831f9f994b1bb046eb560943521c",
+     "conf": 80
+    },
+    {
+     "d": "1891",
+     "k": "document",
+     "s": "Archives de Paris, D4R1 656, registre matricule, classe 1891, 2e bureau, n° 2896 : index de FranceArchives, 25 décembre 2026, page pas encore lue",
+     "t": "Son registre militaire est conservé aux Archives de Paris, sous le numéro 2896 de la classe 1891.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/1fe79c762534db5a8c6b91e2515fe50937d5f26d",
+     "conf": 80
+    }
+   ]
+  },
+  "edo_sib1": {
+   "arc": [
+    {
+     "k": "oeuvre",
+     "d": "1770",
+     "t": "Il grave le portrait de l'écrivaine Françoise de Graffigny, en 1770.",
+     "s": "Musée Carnavalet, sur Wikimedia Commons",
+     "u": "https://commons.wikimedia.org/wiki/File:Mme._de_Grafigny_1694_-_1758,_G.12578_(2_of_2).jpg",
+     "conf": 90
+    },
+    {
+     "k": "oeuvre",
+     "d": "1772",
+     "t": "Pour la « Galerie universelle » de 1772, il peint d'après nature le roi Louis XV et le chancelier Maupeou.",
+     "s": "Institut national d'histoire de l'art",
+     "u": "https://www.inha.fr/actualites/dhenri-iv-a-louis-xvi-trois-estampes-rarissimes-du-chevalier-dagoty-2/",
+     "conf": 90
+    },
+    {
+     "d": "1775",
+     "k": "oeuvre",
+     "s": "Wikipédia (anglais)",
+     "t": "Portrait en pied de Marie-Antoinette, 1775, huile sur toile de 160 × 128 cm, conservé au château de Versailles. La reine l'avait commandé pour sa mère, l'impératrice Marie-Thérèse.",
+     "u": "https://en.wikipedia.org/wiki/Portrait_of_Marie_Antoinette_(Gautier-Dagoty)"
+    },
+    {
+     "d": "1777",
+     "k": "oeuvre",
+     "s": "Google Arts & Culture",
+     "t": "Estampe en couleurs de Jean-François Janinet d'après son portrait de la reine (1777), au British Museum.",
+     "u": "https://artsandculture.google.com/asset/AQGXZnZVI83JuQ"
+    },
+    {
+     "d": "",
+     "k": "titre",
+     "s": "Wikipédia (anglais)",
+     "t": "Chevalier de l'ordre de Saint-Jean-de-Latran, d'où son surnom de « Chevalier Dagoty ».",
+     "u": "https://en.wikipedia.org/wiki/Jean-Baptiste_Andr%C3%A9_Gautier-Dagoty"
+    },
+    {
+     "d": "",
+     "k": "oeuvre",
+     "s": "Google Arts & Culture",
+     "t": "Gouache montrant la reine dans sa chambre, entourée de chanteurs, au château de Versailles.",
+     "u": "https://artsandculture.google.com/asset/cAF3-5s0Re6PTg"
+    }
+   ]
+  },
+  "pf1851": {
+   "arc": [
+    {
+     "d": "1851-03-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, naissances 1851, acte n° 399 (5 Mi 047 R 024, vue 842) ; consulté le 24 décembre 2026",
+     "t": "Acte de naissance du 31 mars 1851 à 15 h : né la veille au soir, rue de la Fosse-aux-Chênes à Roubaix, fils de François Benjamin Adolphe Joseph Lepoutre, 39 ans, fabricant, et de Pauline Justine Parent (prénoms dans cet ordre), 36 ans, fabricante. Prénoms donnés : Pierre-François-Joseph. Témoins : Adrien Dazin, employé au bureau de la manufacture, et Auguste Alexandre Jourdeuil, 25 ans, employé de la mairie. Le père signe « Lepoutre Parent » (relu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/lpfgtw07qjsc/53e5cfec-383b-47ce-875e-f662ccb7f5a6",
+     "conf": 95
+    },
+    {
+     "k": "document",
+     "d": "1885-06-17",
+     "conf": 92,
+     "t": "Le 17 juin 1885 s'ouvre le livre de caisse de « Lepoutre-Wibaux », leur petite fabrique de fil à coudre, 50 rue du Général-Chanzy à Roubaix. Il est tenu au jour le jour jusqu'au 31 décembre 1904. On y lit la paie du samedi (151 francs au début, plus de 300 à la fin), le gaz, les clients, et l'argent « pris par Mme Lepoutre pour ménage ». La cheminée de la fabrique a été démolie en 2019.",
+     "s": "Médiathèque de Roubaix, Ms 345 (livre numérisé), et photos de la cheminée, lu le 24 décembre 2026",
+     "u": "https://www.bn-r.fr/ark:/20179/BNR129052"
+    }
+   ]
+  },
+  "pf51_sib1": {
+   "job": "",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de Joseph Adolphe Eugène Lepoutre, sous-lieutenant au 14e bataillon de chasseurs alpins à Grenoble, 24 ans, et d'Émilie Bouchard, 22 ans, le 12 janvier 1904 à 4 h du soir à l'hôtel de ville de Bordeaux ; contrat signé le même jour. L'armée a donné son autorisation le 13 décembre. La mère du marié et les parents de la mariée sont présents. Témoins : Adolphe Lepoutre-Pollet, 64 ans, représentant d'affaires à Roubaix, oncle du marié ; François Lepoutre, 27 ans, horticulteur à Tourcoing, son frère ; Bernard Bouchard, 40 ans, négociant, frère de la mariée ; Joseph Bouchard, 41 ans, négociant à Beaune, son cousin.",
+     "s": "Archives Bordeaux Métropole, mariages 1904, section 2, 2 E 363, acte n° 20 (vue 11) ; lu le 23 décembre 2026",
+     "u": "https://archives.bordeaux-metropole.fr/ark:/75241/vta994ca929813fb058/daogrp/0/11",
+     "conf": 95,
+     "d": "1904-01-12"
+    }
+   ]
+  },
+  "rb_therese": {
+   "arc": [
+    {
+     "d": "1936",
+     "k": "document",
+     "s": "Recensement de 1936, Versailles, page 2597 : index de FranceArchives, lu par une machine, consulté le 25 décembre 2026 (page du registre pas lue)",
+     "t": "Au recensement de 1936, Gabriel Certain, négociant, vit à Versailles avec sa femme Thérèse et leurs enfants.",
+     "u": "https://francearchives.gouv.fr/fr/basedenoms/53e266709aec429a3b4bf99bdbd03e26c70e3153",
+     "conf": 80
+    }
+   ]
+  },
+  "wibaux_b": {
+   "arc": [
+    {
+     "d": "1824-05-03",
+     "k": "document",
+     "s": "Archives départementales du Nord, Roubaix, naissances 1824, acte n° 255 (5 Mi 047 R 017, vue 87) ; consulté le 24 décembre 2026",
+     "t": "Acte de naissance du 3 mai 1824 à 15 h : né le même jour à 8 h du matin, fils de Hippolyte Désiré Joseph Wibaux, 37 ans, fabricant, né et domicilié à Roubaix, et de « Félicité Joseph Florin », son épouse (la fiche la nomme Félicité Hyacinthe). Témoins : Constant Duvergé, 30 ans, marchand, et Jean-Baptiste Joseph Leconte, 46 ans, agent de police (relu le 20 décembre 2026).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/dzxgkn60pjtm/f4f1784d-e961-4b08-97b5-8e9f10f0cda0",
+     "conf": 95
+    },
+    {
+     "d": "1847-10-24",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), mariages 1847, vue 965, sur Filae ; lu le 23 décembre 2026",
+     "t": "Mariage de Bonami Wibaux, 23 ans, et de Victorine Bulteau, 26 ans, à Pont-à-Marcq, le 24 octobre 1847. Elle est fille de Victor Ernest Joseph Bulteau, propriétaire et brasseur. La mère du marié, Félicité Florin, est morte moins de deux mois plus tôt, le 31 août.",
+     "u": "https://www.filae.com/viewer?filaeDocId=ED2BD7BB-149C-4984-A247-792098B038DA&idActe=738B58EE-8342-4C74-9783-0CF5AF2D5748&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1857-10-22",
+     "k": "document",
+     "s": "État civil de Pont-à-Marcq (Nord), décès 1857, acte 32, sur Filae ; lu le 23 décembre 2026",
+     "t": "Décès de Victorine Bulteau, 36 ans, à Pont-à-Marcq, le 22 octobre 1857 à deux heures du matin, dans la maison de ses parents, Grande Rue. Elle vivait à Roubaix. Son père, brasseur, et son frère Florian, 23 ans, déclarent sa mort. (La Victorine Bulteau morte à Roubaix en 1864 est une autre personne : une ouvrière belge de 25 ans.)",
+     "u": "https://www.filae.com/viewer?filaeDocId=48EC6214-6965-47D3-88BC-369FF24D35A9&idActe=33AF8901-626B-4F5E-9516-BA253E465AC3&baseType=4&withImage=true",
+     "conf": 95
+    },
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Archives nationales, BB/18, rapport du 2 décembre 1891",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 92
+    },
+    {
+     "d": "1859-07-18",
+     "k": "fait",
+     "s": "Geneanet, arbre de P. Dumont (contrat, témoins) et arbre dunkerque5 (dates de Sophie Olivier) ; actes pas encore lus",
+     "t": "Second mariage de Bonami Wibaux avec Sophie Henriette Eugénie Olivier, à Lille, le 18 juillet 1859. Il est veuf depuis moins de deux ans, avec cinq enfants. Elle est née à Lille le 31 août 1820 et avait épousé Paul Urbain Nollet en 1847 ; le divorce était alors interdit en France, elle est donc sans doute veuve. Leur contrat est signé quatre jours plus tôt, le 14 juillet, chez le notaire Jules Défontaine. Deux témoins sont des frères de Bonami, Henri et Achille Wibaux. Le couple n'a pas d'enfant connu. Elle meurt le 3 septembre 1890, à Heyst-sur-Mer, en Belgique.",
+     "u": "https://gw.geneanet.org/pierredumont?lang=en&n=wibaux&p=bonami+desire+joseph",
+     "conf": 75
+    },
+    {
+     "d": "1898-12-06",
+     "k": "document",
+     "s": "Archives départementales du Nord, 1 Mi EC 512 R 109, Roubaix, décès 1898, volume 2, acte n° 2459 (vue 281) ; lu le 25 décembre 2026",
+     "t": "Mort dans la nuit du 6 au 7 décembre 1898, à minuit, dans sa maison de la rue de la Fosse-aux-Chênes à Roubaix, à 74 ans, 7 mois et 3 jours. L'acte est dressé le 7 au matin : il le dit fabricant, veuf de Victorine Bulteau puis de Sophie Olivier, morte à Heyst-sur-Mer, en Belgique. Son gendre Jean Defrenne, négociant, 54 ans, et son neveu René Wibaux, industriel, 37 ans, déclarent sa mort.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/4rtl1jnfs023/226eb100-0b20-491e-a8ff-052effdba972",
+     "conf": 95
+    }
+   ]
+  }
+ }
+}
