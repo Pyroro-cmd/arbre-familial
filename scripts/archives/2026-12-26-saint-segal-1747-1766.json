@@ -1,0 +1,1990 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Roman",
+ "tache": "Saint-Ségal 1747-1766 : trente actes lus, treize ancêtres de plus",
+ "fiches_creees": {
+  "bradol_m": {
+   "n": "Marie Bradol",
+   "b": "",
+   "d": "avant le 6 mai 1751",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Vincent Riou",
+     "id": "riou_vin"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-05-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 5) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Henry Riou et de Marie Dénielou à Saint-Ségal le 6 mai 1751. Lui : majeur, fils de défunts Vincent Riou et Marie Bradol. Elle : mineure, fille de défunts Charles Dénielou et Marguerite Helpin ; le juge de la baronnie de Trésiguidy a donné son accord le 15 mai 1750. Elle signe « marie danielou ».",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/5",
+     "conf": 95
+    }
+   ]
+  },
+  "brenner_ch": {
+   "n": "Charles Brenner",
+   "b": "vers 1694",
+   "d": "16 août 1758, Saint-Ségal",
+   "note": "De Poulhi, à Saint-Ségal. Nom écrit aussi Le Brenner.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jeanne Jardiner",
+     "id": "jardiner_j"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Yves Brenner",
+     "id": "brenner_yv"
+    },
+    {
+     "n": "Jacquette Brenner",
+     "id": "brenner_jac"
+    }
+   ],
+   "sib": [],
+   "unc": "Année de naissance calculée d'après son âge au décès (environ 64 ans).",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-02-10",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 3) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Brenner et de Marie Prigent à Saint-Ségal le 10 février 1751. Lui : fils de Charles Brenner et de Jeanne Jardiner, de Saint-Ségal. Elle : fille de Jacques Prigent et de Marguerite Riou, de Quimerch. Les deux pères sont présents ; ils ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/3",
+     "conf": 95
+    },
+    {
+     "d": "1755-01-29",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 44) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jacquette Brenner et de Jean Riou à Saint-Ségal le 29 janvier 1755. Elle : fille de Charles Brenner, présent, et de Jeanne Jardiner. Lui : mineur, fils de feu Guillaume Riou et de Marguerite Le Menez.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/44",
+     "conf": 95
+    },
+    {
+     "d": "1758-08-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 43) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Charles Brenner à Saint-Ségal le 17 août 1758. Il est mort la veille à Poulhi, à environ 64 ans. Sont présents sa femme, Jeanne Jardiner, et Yves Brenner.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/43",
+     "conf": 95
+    },
+    {
+     "d": "1759-09-05",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 48) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Jeanne Jardiner, veuve de Charles Brenner, à Saint-Ségal le 5 septembre 1759. Elle est morte la veille à Poulhi, à environ 60 ans. Yves Brenner est présent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/48",
+     "conf": 95
+    }
+   ]
+  },
+  "brenner_jac": {
+   "n": "Jacquette Brenner",
+   "b": "",
+   "d": "après le 17 février 1755",
+   "note": "Sœur d'Yves Brenner.",
+   "sp": "Jean Riou (1755)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Charles Brenner",
+     "id": "brenner_ch"
+    },
+    {
+     "n": "Jeanne Jardiner",
+     "id": "jardiner_j"
+    }
+   ],
+   "ch": [],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1755-01-29",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 44) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jacquette Brenner et de Jean Riou à Saint-Ségal le 29 janvier 1755. Elle : fille de Charles Brenner, présent, et de Jeanne Jardiner. Lui : mineur, fils de feu Guillaume Riou et de Marguerite Le Menez.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/44",
+     "conf": 95
+    },
+    {
+     "d": "1755-02-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 46) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Jeanne Brenner à Saint-Ségal le 17 février 1755, née le jour même à Poulhi, fille d'Yves Brenner et de Marie Prigent. Parrain : Yves Miossec. Marraine : Jacquette Brenner.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/46",
+     "conf": 95
+    }
+   ]
+  },
+  "brenner_lou": {
+   "n": "Louise Brenner",
+   "b": "13 juillet 1763, Saint-Ségal",
+   "d": "",
+   "note": "Sœur de Marie Jeanne Brenner.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Yves Brenner",
+     "id": "brenner_yv"
+    },
+    {
+     "n": "Marie Prigent",
+     "id": "prigent_m"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Jeanne Brenner",
+     "id": "brenner_mj"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1763-07-13",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 126) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louise Brenner à Saint-Ségal le 13 juillet 1763, née le jour même à Poulhi, fille d'Yves Brenner et de Marie Prigent. Parrain : Yves Mocaër. Marraine : Jeanne Largent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/126",
+     "conf": 95
+    }
+   ]
+  },
+  "cevaer_lou": {
+   "n": "Louise Cévaër",
+   "b": "",
+   "d": "avant le 24 novembre 1762",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Gabriel Guillamot",
+     "id": "guillamot_gab"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Yves Guillamot",
+     "id": "guillamot_yv"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues. Si son mari est bien celui qui a un enfant de Marie Cloarec en octobre 1747, elle est morte avant cette date.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1762-11-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 118) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Guillamot et de Françoise Riou à Saint-Ségal le 24 novembre 1762. Lui : majeur, fils de défunts Gabriel Guillamot et Louise Cévaër. Elle : fille de Joseph Riou, présent, et de Catherine Plassard. Témoins : Urbain Plassard, Yves Riou et Michel Guédal, qui signent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/118",
+     "conf": 95
+    }
+   ]
+  },
+  "denielou_ch": {
+   "n": "Charles Dénielou",
+   "b": "",
+   "d": "avant le 15 mai 1750",
+   "note": "Nom écrit aussi Daniélou.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marguerite Helpin",
+     "id": "helpin_mgt"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues ; le 15 mai 1750, un juge décide pour sa fille, qui est orpheline et mineure.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-05-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 5) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Henry Riou et de Marie Dénielou à Saint-Ségal le 6 mai 1751. Lui : majeur, fils de défunts Vincent Riou et Marie Bradol. Elle : mineure, fille de défunts Charles Dénielou et Marguerite Helpin ; le juge de la baronnie de Trésiguidy a donné son accord le 15 mai 1750. Elle signe « marie danielou ».",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/5",
+     "conf": 95
+    }
+   ]
+  },
+  "guedes_fr": {
+   "n": "François Guédès",
+   "b": "",
+   "d": "après le 15 mai 1752",
+   "note": "Il ne sait pas signer.",
+   "sp": "",
+   "spl": [],
+   "par": [],
+   "ch": [
+    {
+     "n": "Louise Guédès",
+     "id": "guedes_lo38"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues. Un arbre en ligne dit que sa femme est Marie Guennolé : acte pas en ligne.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1747-12-05",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 74) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Marguerite Guédès à Saint-Ségal le 5 décembre 1747. Elle est morte la veille à Kergréac'h, à quatre mois. Sont présents ses parents, René et Louise Guédès, et François Guédès.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/74",
+     "conf": 95
+    },
+    {
+     "d": "1752-05-15",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 17) ; lu le 26 décembre 2026",
+     "t": "Second mariage de Louise Guédès, veuve de René Guédès, avec Yves Denniélou, de Châteaulin, à Saint-Ségal le 15 mai 1752. Son père, François Guédès, est présent. Les fiançailles sont du 14 février.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/17",
+     "conf": 95
+    }
+   ]
+  },
+  "guillamot_gab": {
+   "n": "Gabriel Guillamot",
+   "b": "vers 1700",
+   "d": "19 août 1759, Saint-Ségal",
+   "note": "",
+   "sp": "Marie Cloarec (avant 1747)",
+   "spl": [
+    {
+     "n": "Louise Cévaër",
+     "id": "cevaer_lou"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Yves Guillamot",
+     "id": "guillamot_yv"
+    }
+   ],
+   "sib": [],
+   "unc": "Le Gabriel Guillamot mort au bourg en 1759 laisse une veuve, Marie Cloarec. Yves Guillamot signe l'acte : c'est sans doute son fils, né d'un premier mariage avec Louise Cévaër. À confirmer. Année de naissance calculée d'après son âge au décès (environ 59 ans).",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1747-10-03",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 71) ; lu le 26 décembre 2026",
+     "t": "Un enfant de Gabriel Guillamot et de Marie Cloarec, baptisé à la maison, meurt à Saint-Sébastien le 2 octobre 1747. Il est enterré le lendemain à Saint-Ségal, en présence de son père.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/71",
+     "conf": 95
+    },
+    {
+     "d": "1759-08-20",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 48) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Gabriel Guillamot, mari de Marie Cloarec, à Saint-Ségal le 20 août 1759. Il est mort la veille au bourg, à environ 59 ans. Yves Guillamot est présent et signe.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/48",
+     "conf": 90
+    },
+    {
+     "d": "1762-11-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 118) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Guillamot et de Françoise Riou à Saint-Ségal le 24 novembre 1762. Lui : majeur, fils de défunts Gabriel Guillamot et Louise Cévaër. Elle : fille de Joseph Riou, présent, et de Catherine Plassard. Témoins : Urbain Plassard, Yves Riou et Michel Guédal, qui signent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/118",
+     "conf": 95
+    }
+   ]
+  },
+  "helpin_mgt": {
+   "n": "Marguerite Helpin",
+   "b": "",
+   "d": "avant le 9 mai 1751",
+   "note": "Nom écrit aussi Helpain.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Charles Dénielou",
+     "id": "denielou_ch"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-05-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 5) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Henry Riou et de Marie Dénielou à Saint-Ségal le 6 mai 1751. Lui : majeur, fils de défunts Vincent Riou et Marie Bradol. Elle : mineure, fille de défunts Charles Dénielou et Marguerite Helpin ; le juge de la baronnie de Trésiguidy a donné son accord le 15 mai 1750. Elle signe « marie danielou ».",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/5",
+     "conf": 95
+    }
+   ]
+  },
+  "jardiner_j": {
+   "n": "Jeanne Jardiner",
+   "b": "vers 1699",
+   "d": "4 septembre 1759, Saint-Ségal",
+   "note": "De Poulhi, à Saint-Ségal. Nom écrit aussi Le Jardiner.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Charles Brenner",
+     "id": "brenner_ch"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Yves Brenner",
+     "id": "brenner_yv"
+    },
+    {
+     "n": "Jacquette Brenner",
+     "id": "brenner_jac"
+    }
+   ],
+   "sib": [],
+   "unc": "Année de naissance calculée d'après son âge au décès (environ 60 ans).",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-02-10",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 3) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Brenner et de Marie Prigent à Saint-Ségal le 10 février 1751. Lui : fils de Charles Brenner et de Jeanne Jardiner, de Saint-Ségal. Elle : fille de Jacques Prigent et de Marguerite Riou, de Quimerch. Les deux pères sont présents ; ils ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/3",
+     "conf": 95
+    },
+    {
+     "d": "1755-01-29",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 44) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jacquette Brenner et de Jean Riou à Saint-Ségal le 29 janvier 1755. Elle : fille de Charles Brenner, présent, et de Jeanne Jardiner. Lui : mineur, fils de feu Guillaume Riou et de Marguerite Le Menez.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/44",
+     "conf": 95
+    },
+    {
+     "d": "1758-08-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 43) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Charles Brenner à Saint-Ségal le 17 août 1758. Il est mort la veille à Poulhi, à environ 64 ans. Sont présents sa femme, Jeanne Jardiner, et Yves Brenner.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/43",
+     "conf": 95
+    },
+    {
+     "d": "1759-09-05",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, sépultures 1751-1792, 3 E 330/3 (vue 48) ; lu le 26 décembre 2026",
+     "t": "Enterrement de Jeanne Jardiner, veuve de Charles Brenner, à Saint-Ségal le 5 septembre 1759. Elle est morte la veille à Poulhi, à environ 60 ans. Yves Brenner est présent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046336.1638542/daoloc/0/48",
+     "conf": 95
+    }
+   ]
+  },
+  "plassard_cat": {
+   "n": "Catherine Plassard",
+   "b": "",
+   "d": "après le 6 avril 1753",
+   "note": "De Campoul, à Saint-Ségal. Nom écrit aussi Plassart.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Joseph Riou",
+     "id": "riou_jos"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Françoise Riou",
+     "id": "riou_fse"
+    },
+    {
+     "n": "Louis François Riou",
+     "id": "riou_lfr"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1753-04-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 25) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louis François Riou à Saint-Ségal le 6 avril 1753, né la veille à Campoul, fils de Joseph Riou et de Catherine Plassard. Parrain : Louis Riou. Marraine : Marie Le Menez, qui signe.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/25",
+     "conf": 95
+    },
+    {
+     "d": "1762-11-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 118) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Guillamot et de Françoise Riou à Saint-Ségal le 24 novembre 1762. Lui : majeur, fils de défunts Gabriel Guillamot et Louise Cévaër. Elle : fille de Joseph Riou, présent, et de Catherine Plassard. Témoins : Urbain Plassard, Yves Riou et Michel Guédal, qui signent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/118",
+     "conf": 95
+    }
+   ]
+  },
+  "prigent_jac": {
+   "n": "Jacques Prigent",
+   "b": "",
+   "d": "entre le 10 février 1751 et le 3 février 1755",
+   "note": "De Quimerch.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marguerite Riou",
+     "id": "riou_mgt"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Prigent",
+     "id": "prigent_m"
+    },
+    {
+     "n": "René Prigent",
+     "id": "prigent_ren"
+    }
+   ],
+   "sib": [],
+   "unc": "Présent au mariage de sa fille en 1751, mort avant celui de son fils en 1755. Dates exactes inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-02-10",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 3) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Brenner et de Marie Prigent à Saint-Ségal le 10 février 1751. Lui : fils de Charles Brenner et de Jeanne Jardiner, de Saint-Ségal. Elle : fille de Jacques Prigent et de Marguerite Riou, de Quimerch. Les deux pères sont présents ; ils ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/3",
+     "conf": 95
+    },
+    {
+     "d": "1755-02-03",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 45) ; lu le 26 décembre 2026",
+     "t": "Mariage de René Prigent et de Catherine Nicolas à Saint-Ségal le 3 février 1755. Lui : mineur, fils de défunts Jacques Prigent et Marguerite Riou, de Quimerch ; le juge du Faou a donné son accord. Elle : fille de défunts Germain Nicolas et Marie Ollivier.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/45",
+     "conf": 95
+    }
+   ]
+  },
+  "prigent_ren": {
+   "n": "René Prigent",
+   "b": "",
+   "d": "après le 3 février 1755",
+   "note": "Frère de Marie Prigent. De Quimerch.",
+   "sp": "Catherine Nicolas (1755)",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Prigent",
+     "id": "prigent_jac"
+    },
+    {
+     "n": "Marguerite Riou",
+     "id": "riou_mgt"
+    }
+   ],
+   "ch": [],
+   "sib": [],
+   "unc": "Dates inconnues ; mineur à son mariage en 1755.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1755-02-03",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 45) ; lu le 26 décembre 2026",
+     "t": "Mariage de René Prigent et de Catherine Nicolas à Saint-Ségal le 3 février 1755. Lui : mineur, fils de défunts Jacques Prigent et Marguerite Riou, de Quimerch ; le juge du Faou a donné son accord. Elle : fille de défunts Germain Nicolas et Marie Ollivier.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/45",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_je": {
+   "n": "Jeanne Riou",
+   "b": "1757 ou 1761, Saint-Ségal",
+   "d": "",
+   "note": "Sœur de Jeanne Marie Riou, femme d'Hervé Auffret.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    },
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Riou",
+     "id": "riou_jean"
+    },
+    {
+     "n": "Jeanne Marie Riou",
+     "id": "riou_jm"
+    },
+    {
+     "n": "Joseph Georges Riou",
+     "id": "riou_josg"
+    },
+    {
+     "n": "Yves Riou",
+     "id": "riou_yv54"
+    },
+    {
+     "n": "Michel Riou",
+     "id": "riou_mic"
+    }
+   ],
+   "unc": "Deux filles : « Jeanne Marie », née le 23 février 1757, et « Jeanne », née le 19 février 1761. L'une des deux épouse Hervé Auffret en 1782 ; on ne sait pas encore laquelle. Cette fiche est celle de l'autre.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1757-02-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 62) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Marie Riou à Saint-Ségal le 24 février 1757, née la veille à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Gilles Boulouard. Marraine : Jeanne Riou.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/62",
+     "conf": 95
+    },
+    {
+     "d": "1761-02-19",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Riou à Saint-Ségal le 19 février 1761, née le jour même à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Jean Riou. Marraine : Jeanne Quélennec. L'acte dit seulement « Jeanne ».",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_jos": {
+   "n": "Joseph Riou",
+   "b": "",
+   "d": "après le 20 février 1766",
+   "note": "De Campoul, à Saint-Ségal. Il ne sait pas signer.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Catherine Plassard",
+     "id": "plassard_cat"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Françoise Riou",
+     "id": "riou_fse"
+    },
+    {
+     "n": "Louis François Riou",
+     "id": "riou_lfr"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues ; parrain de son petit-fils Joseph en 1766.",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1753-04-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 25) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louis François Riou à Saint-Ségal le 6 avril 1753, né la veille à Campoul, fils de Joseph Riou et de Catherine Plassard. Parrain : Louis Riou. Marraine : Marie Le Menez, qui signe.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/25",
+     "conf": 95
+    },
+    {
+     "d": "1762-11-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 118) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Guillamot et de Françoise Riou à Saint-Ségal le 24 novembre 1762. Lui : majeur, fils de défunts Gabriel Guillamot et Louise Cévaër. Elle : fille de Joseph Riou, présent, et de Catherine Plassard. Témoins : Urbain Plassard, Yves Riou et Michel Guédal, qui signent.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/118",
+     "conf": 95
+    },
+    {
+     "d": "1766-02-20",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 149) ; lu le 26 décembre 2026",
+     "t": "Baptême de Joseph Guillamot à Saint-Ségal le 20 février 1766, né le jour même à Campoul, fils d'Yves Guillamot, qui signe, et de Françoise Riou. Parrain : Joseph Riou. Marraine : Anne Cévaër.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/149",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_josg": {
+   "n": "Joseph Georges Riou",
+   "b": "27 mars 1752, Saint-Ségal",
+   "d": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    },
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Riou",
+     "id": "riou_jean"
+    },
+    {
+     "n": "Jeanne Marie Riou",
+     "id": "riou_jm"
+    },
+    {
+     "n": "Yves Riou",
+     "id": "riou_yv54"
+    },
+    {
+     "n": "Michel Riou",
+     "id": "riou_mic"
+    },
+    {
+     "n": "Jeanne Riou",
+     "id": "riou_je"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1752-03-27",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 16) ; lu le 26 décembre 2026",
+     "t": "Baptême de Joseph Georges Riou à Saint-Ségal le 27 mars 1752, né le jour même, fils d'Henry Riou et de Marie Dénielou. Parrain : Joseph Riou. Marraine : Étiennette Malbé, veuve Vaudry, qui signe.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/16",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_lfr": {
+   "n": "Louis François Riou",
+   "b": "5 avril 1753, Saint-Ségal",
+   "d": "",
+   "note": "Frère de Françoise Riou.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Joseph Riou",
+     "id": "riou_jos"
+    },
+    {
+     "n": "Catherine Plassard",
+     "id": "plassard_cat"
+    }
+   ],
+   "ch": [],
+   "sib": [],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1753-04-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 25) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louis François Riou à Saint-Ségal le 6 avril 1753, né la veille à Campoul, fils de Joseph Riou et de Catherine Plassard. Parrain : Louis Riou. Marraine : Marie Le Menez, qui signe.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/25",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_mgt": {
+   "n": "Marguerite Riou",
+   "b": "",
+   "d": "avant le 3 février 1755",
+   "note": "De Quimerch.",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Prigent",
+     "id": "prigent_jac"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Prigent",
+     "id": "prigent_m"
+    },
+    {
+     "n": "René Prigent",
+     "id": "prigent_ren"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-02-10",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 3) ; lu le 26 décembre 2026",
+     "t": "Mariage d'Yves Brenner et de Marie Prigent à Saint-Ségal le 10 février 1751. Lui : fils de Charles Brenner et de Jeanne Jardiner, de Saint-Ségal. Elle : fille de Jacques Prigent et de Marguerite Riou, de Quimerch. Les deux pères sont présents ; ils ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/3",
+     "conf": 95
+    },
+    {
+     "d": "1755-02-03",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 45) ; lu le 26 décembre 2026",
+     "t": "Mariage de René Prigent et de Catherine Nicolas à Saint-Ségal le 3 février 1755. Lui : mineur, fils de défunts Jacques Prigent et Marguerite Riou, de Quimerch ; le juge du Faou a donné son accord. Elle : fille de défunts Germain Nicolas et Marie Ollivier.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/45",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_mic": {
+   "n": "Michel Riou",
+   "b": "16 juillet 1755, Saint-Ségal",
+   "d": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    },
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Riou",
+     "id": "riou_jean"
+    },
+    {
+     "n": "Jeanne Marie Riou",
+     "id": "riou_jm"
+    },
+    {
+     "n": "Joseph Georges Riou",
+     "id": "riou_josg"
+    },
+    {
+     "n": "Yves Riou",
+     "id": "riou_yv54"
+    },
+    {
+     "n": "Jeanne Riou",
+     "id": "riou_je"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1755-07-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 49) ; lu le 26 décembre 2026",
+     "t": "Baptême de Michel Riou à Saint-Ségal le 17 juillet 1755, né la veille à Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Michel Marie Georges Vaudry, « noble homme », qui signe. Marraine : Marie Riou.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/49",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_vin": {
+   "n": "Vincent Riou",
+   "b": "",
+   "d": "avant le 6 mai 1751",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Bradol",
+     "id": "bradol_m"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "sib": [],
+   "unc": "Dates inconnues.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "o",
+   "arc": [
+    {
+     "d": "1751-05-06",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 5) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Henry Riou et de Marie Dénielou à Saint-Ségal le 6 mai 1751. Lui : majeur, fils de défunts Vincent Riou et Marie Bradol. Elle : mineure, fille de défunts Charles Dénielou et Marguerite Helpin ; le juge de la baronnie de Trésiguidy a donné son accord le 15 mai 1750. Elle signe « marie danielou ».",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/5",
+     "conf": 95
+    }
+   ]
+  },
+  "riou_yv54": {
+   "n": "Yves Riou",
+   "b": "5 février 1754, Saint-Ségal",
+   "d": "",
+   "note": "Frère de Jeanne Marie Riou.",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marie Dénielou",
+     "id": "denielou_m"
+    },
+    {
+     "n": "Henry Riou",
+     "id": "riou_hen"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Riou",
+     "id": "riou_jean"
+    },
+    {
+     "n": "Jeanne Marie Riou",
+     "id": "riou_jm"
+    },
+    {
+     "n": "Joseph Georges Riou",
+     "id": "riou_josg"
+    },
+    {
+     "n": "Michel Riou",
+     "id": "riou_mic"
+    },
+    {
+     "n": "Jeanne Riou",
+     "id": "riou_je"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 6,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1754-02-05",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 34) ; lu le 26 décembre 2026",
+     "t": "Baptême d'Yves Riou à Saint-Ségal le 5 février 1754, né le jour même à Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Michel Le Mignon. Marraine : Marie Riou.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/34",
+     "conf": 95
+    }
+   ]
+  },
+  "subtil_ma22": {
+   "n": "Marie Anne Subtil",
+   "b": "26 décembre 1722, Génicourt",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Marie Anne Sevestre",
+     "id": "fv_sevestre1695"
+    },
+    {
+     "n": "Toussaint Subtil",
+     "id": "fv_subtil0"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Louise Marie Subtil",
+     "id": "fv_subtil1725"
+    },
+    {
+     "n": "Françoise Subtil",
+     "id": "subtil_fse28"
+    }
+   ],
+   "unc": "Date de décès inconnue.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1722-12-27",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 31) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Anne Subtil à Génicourt le 27 décembre 1722, née la veille, fille de Toussaint Subtil et de Marie Anne Sevestre. Parrain : Théodore Subtil. Marraine : Marie Jeanne Sevestre, de Montgeroult.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/31",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "auffret_ant": {
+   "b": "1747",
+   "d": "",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "auffret_chr": {
+   "b": "1757",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "auffret_hv": {
+   "arc": [
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1806-01-07",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, mariages an XI-1812, 3 E 330/14 (vue 31) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jérôme Auffret, cultivateur à Morduc, né à Saint-Ségal le 21 juillet 1784, et de Louise Guédès, cultivatrice, née à Saint-Ségal le 1er décembre 1782, le 7 janvier 1806 à Saint-Ségal. Lui : fils d'Hervé Auffret et de feue Jeanne Marie Riou. Elle : fille de feu Jean Guédès et de Marie Jeanne Brenner, présente. Témoins : Bernard Riou, beau-frère de la mariée, Jérôme Auffret, meunier, oncle du marié, et François Mazé, menuisier, son oncle.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046347.1638602/daoloc/0/31",
+     "conf": 95
+    },
+    {
+     "d": "1806-06-03",
+     "k": "document",
+     "s": "Geneanet, arbre gwalarnkornog, fiche d'Hervé Auffret ; lu le 23 décembre 2026",
+     "t": "Hervé Auffret, cultivateur, né le 26 juin 1759, mort à Morduc (Saint-Ségal) le 3 juin 1806. Sa femme Jeanne Marie Riou : 1761-1803. Ses parents : Nicolas Auffret (1722 - Morduc, 2 décembre 1770) et Jeanne Guérec (vers 1726 - avant 1782), mariés à Saint-Ségal le 10 février 1744.",
+     "u": "https://gw.geneanet.org/gwalarnkornog?lang=fr&n=auffret&p=herve",
+     "conf": 70
+    },
+    {
+     "d": "1759-06-26",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 84) ; lu le 26 décembre 2026",
+     "t": "Baptême d'Hervé Auffret à Saint-Ségal le 26 juin 1759, né la veille au village de Morduc, fils de Nicolas Auffret et de Jeanne Guérec. Le curé avait oublié son prénom : il l'a ajouté au-dessus de la ligne. Marraine : Barbe Moreau.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84",
+     "conf": 95
+    },
+    {
+     "d": "1781-12-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 344) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Hervé Auffret et de Jeanne Marie Riou à Saint-Ségal le 17 décembre 1781. Hervé est orphelin et mineur : le juge de la baronnie de Trésiguidy a donné son accord le 13 décembre. Sont présents son curateur Joseph Auffret, de Quimerch, qui signe, son frère Jérôme et le père de la fiancée.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/344",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    },
+    {
+     "d": "1784-07-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 402) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jérôme Auffret à Saint-Ségal le 21 juillet 1784, né le jour même à Morduc, fils d'Hervé Auffret et de Jeanne Marie Riou. Parrain : Jérôme Auffret, sans doute son oncle. Marraine : Marie Dénielou, sans doute sa grand-mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/402",
+     "conf": 95
+    }
+   ]
+  },
+  "auffret_jea": {
+   "b": "",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "auffret_jg": {
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "auffret_lo": {
+   "b": "1754",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "auffret_nic": {
+   "arc": [
+    {
+     "d": "1806-06-03",
+     "k": "document",
+     "s": "Geneanet, arbre gwalarnkornog, fiche d'Hervé Auffret ; lu le 23 décembre 2026",
+     "t": "Hervé Auffret, cultivateur, né le 26 juin 1759, mort à Morduc (Saint-Ségal) le 3 juin 1806. Sa femme Jeanne Marie Riou : 1761-1803. Ses parents : Nicolas Auffret (1722 - Morduc, 2 décembre 1770) et Jeanne Guérec (vers 1726 - avant 1782), mariés à Saint-Ségal le 10 février 1744.",
+     "u": "https://gw.geneanet.org/gwalarnkornog?lang=fr&n=auffret&p=herve",
+     "conf": 70
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1744",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70
+    },
+    {
+     "d": "1749-02-20",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 102) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Anne Auffret à Saint-Ségal le 20 février 1749, née la veille, fille de Nicolas Auffret et de Jeanne Guérec. Parrain : Nicolas Moreau. Marraine : Anne Guérec, de la famille de la mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/102",
+     "conf": 95
+    },
+    {
+     "d": "1759-06-26",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 84) ; lu le 26 décembre 2026",
+     "t": "Baptême d'Hervé Auffret à Saint-Ségal le 26 juin 1759, né la veille au village de Morduc, fils de Nicolas Auffret et de Jeanne Guérec. Le curé avait oublié son prénom : il l'a ajouté au-dessus de la ligne. Marraine : Barbe Moreau.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    }
+   ]
+  },
+  "auffret_nic53": {
+   "b": "",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70,
+     "d": "1744"
+    }
+   ]
+  },
+  "brenner_mj": {
+   "b": "vers 1755, Saint-Ségal",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Marie Jeanne Brenner, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner, mineure, le 27 octobre 1779 à Saint-Ségal ; les deux signent. Lui : fils de feu René Guédès et de feue Louise Guédès. Elle : fille de feu Yves Brenner et de Marie Prigent. Deux filles connues : Louise et Marie Louise (1781-1832).",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=brenner&p=marie+jeanne",
+     "conf": 75
+    },
+    {
+     "d": "1806-01-07",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, mariages an XI-1812, 3 E 330/14 (vue 31) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jérôme Auffret, cultivateur à Morduc, né à Saint-Ségal le 21 juillet 1784, et de Louise Guédès, cultivatrice, née à Saint-Ségal le 1er décembre 1782, le 7 janvier 1806 à Saint-Ségal. Lui : fils d'Hervé Auffret et de feue Jeanne Marie Riou. Elle : fille de feu Jean Guédès et de Marie Jeanne Brenner, présente. Témoins : Bernard Riou, beau-frère de la mariée, Jérôme Auffret, meunier, oncle du marié, et François Mazé, menuisier, son oncle.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046347.1638602/daoloc/0/31",
+     "conf": 95
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 293 et 294) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner à Saint-Ségal le 27 octobre 1779. Ils sont orphelins de père tous les deux. Elle est mineure : le juge de Trésiguidy donne son accord, et sa mère Marie Prigent, qui est aussi sa tutrice, est présente. Lui signe, elle ne sait pas signer. L'acte appelle la mère du marié « Louise Prigent » au lieu de Louise Guédès : sans doute une erreur du curé, qui a répété le nom de l'autre mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/293",
+     "conf": 95
+    },
+    {
+     "d": "1782-10-02",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 360) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louise Guédès à Saint-Ségal le 2 octobre 1782, née la veille à Poulhi, fille de Jean Guédès, qui signe, et de Marie Jeanne Brenner. Parrain : Louis Miossec. Marraine : Louise Guédès.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/360",
+     "conf": 95
+    }
+   ],
+   "sib": []
+  },
+  "brenner_yv": {
+   "d": "avant le 27 octobre 1779",
+   "unc": "Dates inconnues.",
+   "arc": [
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Marie Jeanne Brenner, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner, mineure, le 27 octobre 1779 à Saint-Ségal ; les deux signent. Lui : fils de feu René Guédès et de feue Louise Guédès. Elle : fille de feu Yves Brenner et de Marie Prigent. Deux filles connues : Louise et Marie Louise (1781-1832).",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=brenner&p=marie+jeanne",
+     "conf": 75
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 293 et 294) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner à Saint-Ségal le 27 octobre 1779. Ils sont orphelins de père tous les deux. Elle est mineure : le juge de Trésiguidy donne son accord, et sa mère Marie Prigent, qui est aussi sa tutrice, est présente. Lui signe, elle ne sait pas signer. L'acte appelle la mère du marié « Louise Prigent » au lieu de Louise Guédès : sans doute une erreur du curé, qui a répété le nom de l'autre mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/293",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "brenner_mj",
+     "n": "Marie Jeanne Brenner"
+    }
+   ],
+   "note": ""
+  },
+  "denielou_m": {
+   "d": "",
+   "unc": "Dates inconnues.",
+   "arc": [
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1759-05-28",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 84) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Riou à Saint-Ségal le 28 mai 1759, né le jour même au village de Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Jean Bodolec, qui signe. Marraine : Françoise Dénielou.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84",
+     "conf": 95
+    },
+    {
+     "d": "1761-02-19",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Riou à Saint-Ségal le 19 février 1761, née le jour même à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Jean Riou. Marraine : Jeanne Quélennec. L'acte dit seulement « Jeanne » ; elle est « Jeanne Marie » à son mariage.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103",
+     "conf": 95
+    },
+    {
+     "d": "1781-12-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 344) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Hervé Auffret et de Jeanne Marie Riou à Saint-Ségal le 17 décembre 1781. Hervé est orphelin et mineur : le juge de la baronnie de Trésiguidy a donné son accord le 13 décembre. Sont présents son curateur Joseph Auffret, de Quimerch, qui signe, son frère Jérôme et le père de la fiancée.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/344",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "riou_jm",
+     "n": "Jeanne Marie Riou"
+    },
+    {
+     "id": "riou_jean",
+     "n": "Jean Riou"
+    }
+   ],
+   "note": ""
+  },
+  "fv_rolland0": {
+   "arc": [
+    {
+     "d": "1728-09",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (bas de la vue 49 et haut de la vue 50) ; lu le 26 décembre 2026",
+     "t": "Barbe « Rouland », veuve de Jean Subtil, est enterrée dans l'église de Génicourt un lundi de septembre 1728 (sans doute le 27, l'encre est pâle). Elle est morte la veille, à 66 ans environ, après s'être confessée.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/50",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_sevestre1695": {
+   "arc": [
+    {
+     "d": "1725-03-19",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 39) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louise Subtil à Génicourt le 19 mars 1725, fille de Toussaint Subtil et de Marie Anne Sevestre. Parrain : Antoine Sevestre, de la paroisse de Montgeroult. Marraine : Louise Castin.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/39",
+     "conf": 95
+    },
+    {
+     "d": "1728-07-02",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 49) ; lu le 26 décembre 2026",
+     "t": "Baptême de Françoise Subtil à Génicourt le 2 juillet 1728, fille de Toussaint Subtil, laboureur, et de Marie Anne Sevestre. Parrain : Jean Charlier (nom à vérifier). Marraine : Françoise Bourdillon.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/49",
+     "conf": 95
+    }
+   ],
+   "ch": [
+    {
+     "n": "Louise Marie Subtil",
+     "id": "fv_subtil1725"
+    },
+    {
+     "n": "Françoise Subtil",
+     "id": "subtil_fse28"
+    }
+   ]
+  },
+  "fv_subtil0": {
+   "arc": [
+    {
+     "d": "1725-03-19",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 39) ; lu le 26 décembre 2026",
+     "t": "Baptême de Louise Subtil à Génicourt le 19 mars 1725, fille de Toussaint Subtil et de Marie Anne Sevestre. Parrain : Antoine Sevestre, de la paroisse de Montgeroult. Marraine : Louise Castin.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/39",
+     "conf": 95
+    },
+    {
+     "d": "1728-07-02",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (vue 49) ; lu le 26 décembre 2026",
+     "t": "Baptême de Françoise Subtil à Génicourt le 2 juillet 1728, fille de Toussaint Subtil, laboureur, et de Marie Anne Sevestre. Parrain : Jean Charlier (nom à vérifier). Marraine : Françoise Bourdillon.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/49",
+     "conf": 95
+    }
+   ],
+   "ch": [
+    {
+     "n": "Louise Marie Subtil",
+     "id": "fv_subtil1725"
+    },
+    {
+     "n": "Françoise Subtil",
+     "id": "subtil_fse28"
+    }
+   ]
+  },
+  "fv_subtil1652": {
+   "d": "1718, Génicourt",
+   "arc": [
+    {
+     "d": "1728-09",
+     "k": "document",
+     "s": "Archives départementales du Val-d'Oise, Génicourt, registre paroissial 1709-1732, 3 E 78 6 (bas de la vue 49 et haut de la vue 50) ; lu le 26 décembre 2026",
+     "t": "Barbe « Rouland », veuve de Jean Subtil, est enterrée dans l'église de Génicourt un lundi de septembre 1728 (sans doute le 27, l'encre est pâle). Elle est morte la veille, à 66 ans environ, après s'être confessée.",
+     "u": "https://archives.valdoise.fr/ark:/18127/vta51f908b833063/daogrp/0/50",
+     "conf": 95
+    }
+   ]
+  },
+  "fv_subtil1725": {
+   "sib": [
+    {
+     "n": "Françoise Subtil",
+     "id": "subtil_fse28"
+    }
+   ]
+  },
+  "guedes_lo38": {
+   "unc": "Dates inconnues.",
+   "arc": [
+    {
+     "d": "1738-02-12",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Louise Guédès, mariée en 1738 ; lu le 23 décembre 2026",
+     "t": "Mariage de René Guédès, fils de Marc Guédès et d'Isabelle Piriou, et de Louise Guédès, fille de François Guédès et de Marie Guennolé, le 12 février 1738 à Saint-Ségal. Enfants : Isabelle (1740), Louise (1744), Marguerite (1747), Jean (1749) et Marie.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=guedes&p=louise&oc=1",
+     "conf": 75
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Marie Jeanne Brenner, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner, mineure, le 27 octobre 1779 à Saint-Ségal ; les deux signent. Lui : fils de feu René Guédès et de feue Louise Guédès. Elle : fille de feu Yves Brenner et de Marie Prigent. Deux filles connues : Louise et Marie Louise (1781-1832).",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=brenner&p=marie+jeanne",
+     "conf": 75
+    },
+    {
+     "d": "1749-03-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Guédès à Saint-Ségal le 24 mars 1749, né la veille au village de Kergréac'h. Son père René est « grand fabrique » : il gère l'argent et les biens de l'église. Il signe en lettres capitales. Parrain : Nicolas Guédès. Marraine : Marguerite Le Page.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/103",
+     "conf": 95
+    }
+   ],
+   "sp": "",
+   "par": [],
+   "note": "Même nom de famille que son mari."
+  },
+  "guedes_mar": {
+   "b": "1747",
+   "d": "",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Mariage de René Guédès, fils de Marc Guédès et d'Isabelle Piriou, et de Louise Guédès, fille de François Guédès et de Marie Guennolé, le 12 février 1738 à Saint-Ségal. Enfants : Isabelle (1740), Louise (1744), Marguerite (1747), Jean (1749) et Marie.",
+     "s": "Geneanet, arbre catdrev, fiche de Louise Guédès, mariée en 1738 ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=guedes&p=louise&oc=1",
+     "conf": 75,
+     "d": "1738-02-12"
+    }
+   ]
+  },
+  "guedes_rene": {
+   "d": "avant le 27 octobre 1779",
+   "unc": "Dates inconnues.",
+   "arc": [
+    {
+     "d": "1738-02-12",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Louise Guédès, mariée en 1738 ; lu le 23 décembre 2026",
+     "t": "Mariage de René Guédès, fils de Marc Guédès et d'Isabelle Piriou, et de Louise Guédès, fille de François Guédès et de Marie Guennolé, le 12 février 1738 à Saint-Ségal. Enfants : Isabelle (1740), Louise (1744), Marguerite (1747), Jean (1749) et Marie.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=guedes&p=louise&oc=1",
+     "conf": 75
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Marie Jeanne Brenner, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner, mineure, le 27 octobre 1779 à Saint-Ségal ; les deux signent. Lui : fils de feu René Guédès et de feue Louise Guédès. Elle : fille de feu Yves Brenner et de Marie Prigent. Deux filles connues : Louise et Marie Louise (1781-1832).",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=brenner&p=marie+jeanne",
+     "conf": 75
+    },
+    {
+     "d": "1749-03-24",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Guédès à Saint-Ségal le 24 mars 1749, né la veille au village de Kergréac'h. Son père René est « grand fabrique » : il gère l'argent et les biens de l'église. Il signe en lettres capitales. Parrain : Nicolas Guédès. Marraine : Marguerite Le Page.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/103",
+     "conf": 95
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 293 et 294) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner à Saint-Ségal le 27 octobre 1779. Ils sont orphelins de père tous les deux. Elle est mineure : le juge de Trésiguidy donne son accord, et sa mère Marie Prigent, qui est aussi sa tutrice, est présente. Lui signe, elle ne sait pas signer. L'acte appelle la mère du marié « Louise Prigent » au lieu de Louise Guédès : sans doute une erreur du curé, qui a répété le nom de l'autre mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/293",
+     "conf": 95
+    }
+   ]
+  },
+  "guerec_j": {
+   "arc": [
+    {
+     "d": "1806-06-03",
+     "k": "document",
+     "s": "Geneanet, arbre gwalarnkornog, fiche d'Hervé Auffret ; lu le 23 décembre 2026",
+     "t": "Hervé Auffret, cultivateur, né le 26 juin 1759, mort à Morduc (Saint-Ségal) le 3 juin 1806. Sa femme Jeanne Marie Riou : 1761-1803. Ses parents : Nicolas Auffret (1722 - Morduc, 2 décembre 1770) et Jeanne Guérec (vers 1726 - avant 1782), mariés à Saint-Ségal le 10 février 1744.",
+     "u": "https://gw.geneanet.org/gwalarnkornog?lang=fr&n=auffret&p=herve",
+     "conf": 70
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1744",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jérôme Guénolé Auffret, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Enfants connus de Nicolas Auffret et de Jeanne Guérec : Marie Jeanne (1744), Antoine (1747), Marie Anne (1749), Nicolas (mort en 1753), Louise (1754-1766), Christine Michèle (1757), Hervé (1759), Jérôme Guénolé (Morduc, 28 août 1762 - 31 mars 1808), meunier, et Jeanne.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=auffret&p=jerome+guenole",
+     "conf": 70
+    },
+    {
+     "d": "1749-02-20",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes, mariages et sépultures 1745-1750, 3 E 330/1 (vue 102) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Anne Auffret à Saint-Ségal le 20 février 1749, née la veille, fille de Nicolas Auffret et de Jeanne Guérec. Parrain : Nicolas Moreau. Marraine : Anne Guérec, de la famille de la mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046334.1638538/daoloc/0/102",
+     "conf": 95
+    },
+    {
+     "d": "1759-06-26",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 84) ; lu le 26 décembre 2026",
+     "t": "Baptême d'Hervé Auffret à Saint-Ségal le 26 juin 1759, né la veille au village de Morduc, fils de Nicolas Auffret et de Jeanne Guérec. Le curé avait oublié son prénom : il l'a ajouté au-dessus de la ligne. Marraine : Barbe Moreau.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    }
+   ]
+  },
+  "guillamot_jos": {
+   "b": "1766",
+   "unc": "Dates d'après un arbre en ligne, acte à lire.",
+   "arc": [
+    {
+     "k": "document",
+     "t": "Enfants d'Yves Guillamot et de Françoise Riou : Joseph (1766), Françoise (1768), Yves (1771-1804), Jeanne Marie (1774), Catherine (1778-1845), Jean (1780), Marie Louise (1781), Marie Anne (1784-1840), Marie (1787-1788), Alain (1791-1869) et Anne (1793).",
+     "s": "Geneanet, arbre fazery, fiche de Marie Louise Guillamot ; lu le 23 décembre 2026",
+     "u": "https://gw.geneanet.org/fazery?lang=fr&n=guillamot&p=marie+louise",
+     "conf": 70,
+     "d": "1766"
+    }
+   ]
+  },
+  "guillamot_yv": {
+   "unc": "Date de naissance inconnue ; un arbre en ligne dit 1738, avec des parents trop jeunes : pas repris.",
+   "arc": [
+    {
+     "d": "1809-09-15",
+     "k": "document",
+     "s": "Archives du Finistère, Quimerch, mariages 1809, 3 E 277/14/16, acte n° 23 (vues 12 et 13) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Louis Cévaër, cultivateur, né au Costy (Quimerch) le 23 juin 1790, et de Marie Louise Guillamot, cultivatrice, née à Campoul (Saint-Ségal) le 17 septembre 1781, le 15 septembre 1809 à Quimerch. Lui : 19 ans, fils de Jean Cévaër et de Marie Autret, cultivateurs, présents. Elle : 28 ans, fille de feu Yves Guillamot, mort le 24 germinal an VII (13 avril 1799), et de Françoise Riou, présente. Témoins : Yves Cévaër, oncle du marié, Sébastien et Jean Cévaër, ses cousins.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1356505/daogrp/0/12",
+     "conf": 95
+    },
+    {
+     "d": "1766",
+     "k": "document",
+     "s": "Geneanet, arbre fazery, fiche de Marie Louise Guillamot ; lu le 23 décembre 2026",
+     "t": "Enfants d'Yves Guillamot et de Françoise Riou : Joseph (1766), Françoise (1768), Yves (1771-1804), Jeanne Marie (1774), Catherine (1778-1845), Jean (1780), Marie Louise (1781), Marie Anne (1784-1840), Marie (1787-1788), Alain (1791-1869) et Anne (1793).",
+     "u": "https://gw.geneanet.org/fazery?lang=fr&n=guillamot&p=marie+louise",
+     "conf": 70
+    },
+    {
+     "d": "1781-09-18",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 339) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Louise Guillamot à Saint-Ségal le 18 septembre 1781, née la veille à Campoul, fille d'Yves Guillamot, qui signe, et de Françoise Riou. Parrain : François Guillamot. Marraine : Louise Milin.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/339",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "note": "De Campoul, à Saint-Ségal. Mort le 24 germinal an VII."
+  },
+  "prigent_m": {
+   "arc": [
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Marie Jeanne Brenner, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner, mineure, le 27 octobre 1779 à Saint-Ségal ; les deux signent. Lui : fils de feu René Guédès et de feue Louise Guédès. Elle : fille de feu Yves Brenner et de Marie Prigent. Deux filles connues : Louise et Marie Louise (1781-1832).",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=brenner&p=marie+jeanne",
+     "conf": 75
+    },
+    {
+     "d": "1779-10-27",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 293 et 294) ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Guédès et de Marie Jeanne Brenner à Saint-Ségal le 27 octobre 1779. Ils sont orphelins de père tous les deux. Elle est mineure : le juge de Trésiguidy donne son accord, et sa mère Marie Prigent, qui est aussi sa tutrice, est présente. Lui signe, elle ne sait pas signer. L'acte appelle la mère du marié « Louise Prigent » au lieu de Louise Guédès : sans doute une erreur du curé, qui a répété le nom de l'autre mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/293",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "brenner_mj",
+     "n": "Marie Jeanne Brenner"
+    }
+   ],
+   "note": ""
+  },
+  "riou_fse": {
+   "unc": "Date de naissance inconnue ; un arbre en ligne dit 1747, avec des parents trop jeunes : pas repris.",
+   "arc": [
+    {
+     "d": "1809-09-15",
+     "k": "document",
+     "s": "Archives du Finistère, Quimerch, mariages 1809, 3 E 277/14/16, acte n° 23 (vues 12 et 13) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jean Louis Cévaër, cultivateur, né au Costy (Quimerch) le 23 juin 1790, et de Marie Louise Guillamot, cultivatrice, née à Campoul (Saint-Ségal) le 17 septembre 1781, le 15 septembre 1809 à Quimerch. Lui : 19 ans, fils de Jean Cévaër et de Marie Autret, cultivateurs, présents. Elle : 28 ans, fille de feu Yves Guillamot, mort le 24 germinal an VII (13 avril 1799), et de Françoise Riou, présente. Témoins : Yves Cévaër, oncle du marié, Sébastien et Jean Cévaër, ses cousins.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1356505/daogrp/0/12",
+     "conf": 95
+    },
+    {
+     "d": "1766",
+     "k": "document",
+     "s": "Geneanet, arbre fazery, fiche de Marie Louise Guillamot ; lu le 23 décembre 2026",
+     "t": "Enfants d'Yves Guillamot et de Françoise Riou : Joseph (1766), Françoise (1768), Yves (1771-1804), Jeanne Marie (1774), Catherine (1778-1845), Jean (1780), Marie Louise (1781), Marie Anne (1784-1840), Marie (1787-1788), Alain (1791-1869) et Anne (1793).",
+     "u": "https://gw.geneanet.org/fazery?lang=fr&n=guillamot&p=marie+louise",
+     "conf": 70
+    },
+    {
+     "d": "1781-09-18",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 339) ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Louise Guillamot à Saint-Ségal le 18 septembre 1781, née la veille à Campoul, fille d'Yves Guillamot, qui signe, et de Françoise Riou. Parrain : François Guillamot. Marraine : Louise Milin.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/339",
+     "conf": 95
+    }
+   ],
+   "par": []
+  },
+  "riou_hen": {
+   "unc": "Dates inconnues.",
+   "arc": [
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1759-05-28",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 84) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Riou à Saint-Ségal le 28 mai 1759, né le jour même au village de Rodoc, fils d'Henry Riou et de Marie Dénielou. Parrain : Jean Bodolec, qui signe. Marraine : Françoise Dénielou.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/84",
+     "conf": 95
+    },
+    {
+     "d": "1761-02-19",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Riou à Saint-Ségal le 19 février 1761, née le jour même à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Jean Riou. Marraine : Jeanne Quélennec. L'acte dit seulement « Jeanne » ; elle est « Jeanne Marie » à son mariage.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103",
+     "conf": 95
+    },
+    {
+     "d": "1781-12-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 344) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Hervé Auffret et de Jeanne Marie Riou à Saint-Ségal le 17 décembre 1781. Hervé est orphelin et mineur : le juge de la baronnie de Trésiguidy a donné son accord le 13 décembre. Sont présents son curateur Joseph Auffret, de Quimerch, qui signe, son frère Jérôme et le père de la fiancée.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/344",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "id": "riou_jm",
+     "n": "Jeanne Marie Riou"
+    },
+    {
+     "id": "riou_jean",
+     "n": "Jean Riou"
+    }
+   ],
+   "note": ""
+  },
+  "riou_jean": {
+   "sib": [
+    {
+     "id": "riou_jm",
+     "n": "Jeanne Marie Riou"
+    }
+   ]
+  },
+  "riou_jm": {
+   "b": "19 février 1761, Saint-Ségal",
+   "d": "1803",
+   "unc": "Date de décès (1803) d'après un arbre en ligne, acte à lire.",
+   "job": "",
+   "arc": [
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Geneanet, arbre catdrev, fiche de Jeanne Marie Riou, d'après les relevés du Centre généalogique du Finistère ; lu le 23 décembre 2026",
+     "t": "Mariage d'Hervé Auffret, né à Quimerch, et de Jeanne Marie Riou, née à Saint-Ségal, le 21 janvier 1782 à Saint-Ségal, après des fiançailles le 17 décembre 1781. Lui : mineur, orphelin de Nicolas Auffret et de Jeanne Guérec ; son oncle Joseph Auffret est son curateur. Elle : fille d'Henry Riou, présent, et de Marie Dénielou. Un frère de la mariée est connu : Jean.",
+     "u": "https://gw.geneanet.org/catdrev?lang=fr&n=riou&p=jeanne+marie",
+     "conf": 75
+    },
+    {
+     "d": "1806-01-07",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, mariages an XI-1812, 3 E 330/14 (vue 31) ; lu le 23 décembre 2026",
+     "t": "Mariage de Jérôme Auffret, cultivateur à Morduc, né à Saint-Ségal le 21 juillet 1784, et de Louise Guédès, cultivatrice, née à Saint-Ségal le 1er décembre 1782, le 7 janvier 1806 à Saint-Ségal. Lui : fils d'Hervé Auffret et de feue Jeanne Marie Riou. Elle : fille de feu Jean Guédès et de Marie Jeanne Brenner, présente. Témoins : Bernard Riou, beau-frère de la mariée, Jérôme Auffret, meunier, oncle du marié, et François Mazé, menuisier, son oncle.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046347.1638602/daoloc/0/31",
+     "conf": 95
+    },
+    {
+     "d": "1806-06-03",
+     "k": "document",
+     "s": "Geneanet, arbre gwalarnkornog, fiche d'Hervé Auffret ; lu le 23 décembre 2026",
+     "t": "Hervé Auffret, cultivateur, né le 26 juin 1759, mort à Morduc (Saint-Ségal) le 3 juin 1806. Sa femme Jeanne Marie Riou : 1761-1803. Ses parents : Nicolas Auffret (1722 - Morduc, 2 décembre 1770) et Jeanne Guérec (vers 1726 - avant 1782), mariés à Saint-Ségal le 10 février 1744.",
+     "u": "https://gw.geneanet.org/gwalarnkornog?lang=fr&n=auffret&p=herve",
+     "conf": 70
+    },
+    {
+     "d": "1761-02-19",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 103) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jeanne Riou à Saint-Ségal le 19 février 1761, née le jour même à Rodoc, fille d'Henry Riou et de Marie Dénielou. Parrain : Jean Riou. Marraine : Jeanne Quélennec. L'acte dit seulement « Jeanne » ; elle est « Jeanne Marie » à son mariage.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/103",
+     "conf": 95
+    },
+    {
+     "d": "1781-12-17",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 344) ; lu le 26 décembre 2026",
+     "t": "Fiançailles d'Hervé Auffret et de Jeanne Marie Riou à Saint-Ségal le 17 décembre 1781. Hervé est orphelin et mineur : le juge de la baronnie de Trésiguidy a donné son accord le 13 décembre. Sont présents son curateur Joseph Auffret, de Quimerch, qui signe, son frère Jérôme et le père de la fiancée.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/344",
+     "conf": 95
+    },
+    {
+     "d": "1782-01-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vues 350 et 351) ; lu le 26 décembre 2026",
+     "t": "Acte de mariage d'Hervé Auffret et de Jeanne Marie Riou, à Saint-Ségal, le 21 janvier 1782. Il est né à Saint-Ségal et y vit ; il dépend de Quimerch « de droit », parce que son curateur Joseph Auffret y habite. Témoins : Henry Riou, père de la mariée, et Jérôme et Antoine Auffret. Les mariés ne savent pas signer.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/350",
+     "conf": 95
+    },
+    {
+     "d": "1784-07-21",
+     "k": "document",
+     "s": "Archives du Finistère, Saint-Ségal, baptêmes et mariages 1751-1792, 3 E 330/2 (vue 402) ; lu le 26 décembre 2026",
+     "t": "Baptême de Jérôme Auffret à Saint-Ségal le 21 juillet 1784, né le jour même à Morduc, fils d'Hervé Auffret et de Jeanne Marie Riou. Parrain : Jérôme Auffret, sans doute son oncle. Marraine : Marie Dénielou, sans doute sa grand-mère.",
+     "u": "https://recherche.archives.finistere.fr/ark:/72506/1046335.1638540/daoloc/0/402",
+     "conf": 95
+    }
+   ],
+   "sib": [
+    {
+     "id": "riou_jean",
+     "n": "Jean Riou"
+    }
+   ]
+  },
+  "subtil_fse28": {
+   "sib": [
+    {
+     "n": "Louise Marie Subtil",
+     "id": "fv_subtil1725"
+    }
+   ]
+  }
+ }
+}
