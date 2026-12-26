@@ -767,6 +767,121 @@
    "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0007/FRAD089_5MI0616_0007_0084/FOND.TIF",
    "z": "130,1330,1620,440",
    "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/4#1733-03-05": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0004/FOND.TIF",
+   "z": "103,500,1647,590",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/5#1733-04-17": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0005/FOND.TIF",
+   "z": "103,110,1647,390",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/5#1733-08-19": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0005/FOND.TIF",
+   "z": "1665,1745,1716,450",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/9#1734-01-10": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0009/FOND.TIF",
+   "z": "1665,1560,1716,410",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/10#1734-01-30": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0010/FOND.TIF",
+   "z": "103,1870,1647,420",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/10#1734-02-17": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0010/FOND.TIF",
+   "z": "1665,1375,1716,330",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/10#1734-02-01": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0010/FOND.TIF",
+   "z": "1682,123,1613,887",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/13#1734-07-12": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0013/FOND.TIF",
+   "z": "103,172,1613,419",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/20#1735-04-27": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0020/FOND.TIF",
+   "z": "1665,930,1716,430",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23#1735-11-15": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0023/FOND.TIF",
+   "z": "103,419,1613,845",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/23#1735-11-22": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0023/FOND.TIF",
+   "z": "103,1270,1613,740",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/26#1736-03-07": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0026/FOND.TIF",
+   "z": "103,1630,1647,390",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/30#1736-11-17": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0030/FOND.TIF",
+   "z": "1665,650,1716,345",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/37#1737-07-04": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0037/FOND.TIF",
+   "z": "1682,197,1613,444",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/38#1737-10-04": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0038/FOND.TIF",
+   "z": "1682,1257,1613,395",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/42#1738-02-17": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0042/FOND.TIF",
+   "z": "103,1165,1613,955",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/52#1739-03-28": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0052/FOND.TIF",
+   "z": "1682,650,1613,380",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/52#1739-04-03": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0052/FOND.TIF",
+   "z": "1665,1262,1716,350",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/56#1739-08-26": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0056/FOND.TIF",
+   "z": "103,123,1613,838",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/68#1740-12-04": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0068/FOND.TIF",
+   "z": "1716,1183,1613,520",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/72#1741-02-22": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0072/FOND.TIF",
+   "z": "103,838,1613,530",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/74#1741-04-26": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0074/FOND.TIF",
+   "z": "103,1626,1613,640",
+   "l": "Archives de l'Yonne"
+  },
+  "https://archives.yonne.fr/ark:/56431/vta534679974b6bd/daogrp/0/77#1741-06-27": {
+   "b": "https://archives.yonne.fr/iiif/mnt/disk3/cache/ad89_diffusion/FRAD089_EC/FRAD089_5MI0616/FRAD089_5MI0616_0008/FRAD089_5MI0616_0008_0077/FOND.TIF",
+   "z": "103,123,1613,1450",
+   "l": "Archives de l'Yonne"
   }
  }
 }
