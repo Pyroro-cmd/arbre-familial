@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Bonami Wibaux, otage en 1915 et en 1918 (Journal officiel du 10 février 1924)",
+ "fiches_creees": {},
+ "avant": {
+  "wibj_sib3": {
+   "arc": [
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Le Grand écho du Nord du même jour",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés. La maison de Bonami Wibaux fils est prise entre les bâtiments en feu : on réussit à sortir ses meubles et son argenterie.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 88
+    },
+    {
+     "d": "1918-01",
+     "k": "document",
+     "s": "Croix-Rouge internationale (CICR), fiches de civils de 1914-1918, Bonami Wibaux ; lues le 26 décembre 2026",
+     "t": "En janvier 1918, les Allemands prennent Bonami Wibaux en otage à Roubaix et l'emmènent « en Russie occupée ». Il a 61 ans et habite rue d'Alsace. Maurice Vanhaeck, un Français interné à Lausanne, demande de ses nouvelles à la Croix-Rouge en février. C'est sans doute un neveu : Victorine, la sœur de Bonami, avait épousé Gustave Vanhaeck.",
+     "u": "https://grandeguerre.icrc.org/fr/File/Details/2531077/6/1/",
+     "conf": 92
+    },
+    {
+     "d": "1918-01-12",
+     "k": "fait",
+     "s": "Julien Gueslin, « Les otages français de représailles en Lituanie (1918) », Cahiers lituaniens, n° 20, 2021",
+     "t": "Cette « Russie occupée » est très probablement la Lituanie. En 1918, plus de six cents Français du Nord et des Ardennes, surtout des notables, y sont déportés. L'Allemagne répond ainsi à l'internement en France d'Alsaciens-Lorrains depuis 1914. Les hommes sont répartis entre trois lieux, Milejgany, Jewie et Roon ; on ne sait pas où était Bonami.",
+     "u": "https://www.cahiers-lituaniens.org/GUESLIN-Otages-n-20-2021.pdf",
+     "conf": 85
+    },
+    {
+     "d": "1918-01-13",
+     "k": "fait",
+     "s": "Relevé de la liste des otages de la Croix-Rouge, par le blog « Les civils du Valenciennois dans la Grande Guerre » (2023)",
+     "t": "Son nom est dans la liste des otages de 1918 gardée par la Croix-Rouge : « Wibaux Bonami, Roubaix », numéro 20. Le relevé compte 596 hommes envoyés en Lituanie et 396 femmes envoyées au camp de Holzminden, en Allemagne.",
+     "u": "https://civils19141918.canalblog.com/archives/2023/11/14/40105655.html",
+     "conf": 88
+    },
+    {
+     "d": "1924-02-10",
+     "k": "fait",
+     "s": "Relevé du Journal officiel du 10 février 1924, page 1438, par le blog « Les civils du Valenciennois dans la Grande Guerre » ; journal pas lu directement",
+     "t": "Il reçoit la médaille de la Reconnaissance française, comme otage. Cette médaille récompense des civils pour leur conduite pendant la guerre.",
+     "u": "https://civils19141918.canalblog.com/archives/2013/07/09/27606375.html",
+     "conf": 85
+    }
+   ],
+   "note": "Otage des Allemands en 1918. Enfants d'après les arbres en ligne : Maria (1885), Maurice (1887-1963), Agnès (1888-1975), Antoinette (vers 1895), Georges (1897-1965) et Eugène (1899)."
+  }
+ }
+}
