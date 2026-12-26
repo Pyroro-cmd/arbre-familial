@@ -119,9 +119,9 @@ https://francearchives.gouv.fr/article/38170
 - Questions aux plus anciens à Noël (dates, lieux, surnoms, métiers).
 - Tests ADN (MyHeritage, Geneanet) : cousins inconnus ; à décider en famille.
 
-## 10. Bases publiques repérées le 25 décembre 2026 (Nils), pas encore interrogées
+## 10. Bases publiques repérées le 25 décembre 2026 (Nils)
 
-Dans l'ordre d'intérêt pour l'arbre. « Vu » = existence vérifiée en ligne ; aucune recherche de nom n'a encore été faite.
+Dans l'ordre d'intérêt pour l'arbre. « Vu » = existence vérifiée en ligne ; état au 26 décembre 2026 : FranceArchives, Paris et INPI faits en grande partie, Croix-Rouge et Navigocorpus en partie ; BelgicaPress et Prize Papers ne répondaient pas. Détail : fin de `docs/PISTES.md`.
 
 | Base | Ce qu'elle apporterait | Limites |
 |---|---|---|

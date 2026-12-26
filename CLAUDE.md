@@ -230,7 +230,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Bouton « retour » (24 décembre 2026) : ferme ce qui est ouvert, puis revient à l'écran d'avant, sans quitter le site ; l'adresse d'une anecdote ou d'une personne s'envoie telle quelle. Règle : `lib/retour.js` et `docs/TECHNIQUE.md`. Tests du site : `scripts/tests/`, à relancer après un changement d'écran.
 - Recherche (24 décembre 2026) : personnes, anecdotes et passages des fiches, en trois groupes ; toucher un passage ouvre la fiche au bon endroit (`lib/recherche.js`).
 - Widget « La famille, chaque jour » : dossier `widget-du-jour/` ; créé chez Roman et chez Nils le 23 décembre 2026 ; nouveau dessin le 24, à jour chez Roman et chez Nils ; dates refaites le 24 après les recherches de Nils (celui de Roman peut reprendre les trois fichiers).
-- Arbre : 3 622 personnes (26 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
+- Arbre : 3 623 personnes (26 décembre 2026), aucun lien cassé, copie de secours identique à la base. Moissonneuse : 1 753 personnes passées, sans erreur.
 
 ## En cours
 
@@ -287,7 +287,7 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 - Second mariage de Marie Catherine Félicienne Charlet avec Baptiste Charles Laurent (mort à Conflans le 20 novembre 1851,
   né à Nogent-les-Vierges, Oise) : entre 1832 et 1851, ni à Conflans, ni à Andrésy, ni à Nogent (tables lues) ;
   reste la table d'arrondissement de Versailles, les communes voisines, Paris. Naissance de Jeanne Wibaux trouvée (20 décembre 2026).
-- **Recensements par nom (FranceArchives)** : Le Havre (Certain) lu page par page ; ailleurs, index mis sur une trentaine de fiches, pages à lire ; reste d'autres familles à chercher (fin de `docs/PISTES.md`). **INPI fait le 26 décembre 2026** ; BelgicaPress ne s'ouvre pas encore ; `docs/SOURCES.md`, partie 10.
+- **Recensements par nom (FranceArchives)** : Le Havre (Certain) lu page par page ; ailleurs, index mis sur une trentaine de fiches, pages à lire ; reste d'autres familles à chercher (fin de `docs/PISTES.md`). **INPI fait le 26 décembre 2026** ; **Croix-Rouge 1914-1918 et Navigocorpus : faits en partie** ; BelgicaPress et les Archives nationales britanniques ne s'ouvrent pas encore ; `docs/SOURCES.md`, partie 10.
 - Idées peu coûteuses (13 décembre 2026) : scanner les albums, interroger les anciens à Noël,
   photographier les papiers de famille, faire relire l'arbre, écrire au cousin Eric Lepoutre,
   courriels aux AD76.

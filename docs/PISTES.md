@@ -1243,6 +1243,16 @@ La seconde discussion de Nils est fermée : une seule reprend tout, famille Cert
 1. Léonie Féry : elle vit encore en 1936 ; chercher son décès après cette date (le site des Archives des Côtes-d'Armor ne répondait pas le 26 décembre).
 2. Bléville, Jean Certain et Marie Le Boucher : fait le 26 décembre ; les deux familles Certain n'en font très probablement qu'une.
 3. Bléville 1796 et mort de Flore Certain : faits.
-4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel : fait. Paris 1926-1936 : fait. Cormeilles 1911 : fait. Restent les prisonniers de 1914-1918.
+4. Certain, XXe siècle : registre militaire de Joseph Henri lu. Celui de Marcel : fait. Paris 1926-1936 : fait. Cormeilles 1911 : fait. Prisonniers de 1914-1918 : fait en partie, voir « Croix-Rouge » ci-dessous.
 5. Tables du Havre après 1668 : Gimay, Marie Morin.
 6. BelgicaPress (van Hille) quand le site s'ouvrira ; pages de Brantôme (Cuginaud, dès le 27 décembre à 19 h), Lanrivain et Magoar (Pennehouat).
+
+## Croix-Rouge, prisonniers et civils de 1914-1918 (26 décembre 2026, Nils)
+
+Site : https://grandeguerre.icrc.org (gratuit, sans compte). **Trouvé** : François Lepoutre (`jos_sib1`), prisonnier de 1914 à 1918, identité prouvée par sa date de naissance ; Bonami Wibaux (`wibj_sib3`), otage en janvier 1918 ; peut-être Jules et William van Hille (1917, prénoms seulement).
+- **Méthode** : recherche `/fr/File/Search/#/6/2/246/0/Français ou Belge/Militaire/<NOM>` (militaires) ou `/6/1/221/0/…/Civil/<NOM>` (civils), choisir le tiroir le plus proche (N et U sont mélangés, donc BON avec BOU, PEN avec PEU). Fiche seule : `/fr/File/Details/<n>/6/2/` (militaire) ou `/6/1/` (civil). Une cote « P 57865 » s'ouvre par `/fr/List/<n° de fiche>/731/57865/` : ces listes allemandes donnent souvent la date de naissance et l'adresse de la famille.
+- **Regardé sans résultat** : militaires Pennehouat, Trentesaux, van Hille (Pierre, William, André), Rabourdin (le « Maurice Rabourdin » du 59e chasseurs est un Parisien de la classe 1914, un autre homme), Certain de la lettre M à la fin. **Pas fini** : Certain de A à L, Auffret, Boncors, Leman, Bouchard.
+- **À éclaircir** : « Cecyl van Hille », 37 rue aux Saules à Dixmude, recherchée en juin 1915 par un Oscar van Hille (fiche 4574354 ; notre Oscar est mort en 1909) ; Adolphe Lepoutre, commerçant à Roubaix, né en 1864, interné à Güstrow : peut-être un fils d'Adolphe Lepoutre-Pollet (`pf51_sib1`) ; Auguste, Louis et André Lepoutre, frères, fabricants à Roubaix, aussi à Güstrow : autre branche ? Listes de civils 1686 et 1687 à lire.
+- Images : conditions de reprise pas trouvées, donc liens seulement.
+
+**Autres sites essayés le même jour** : Navigocorpus (capitaines) : ni Dagoty, ni Vimont, ni Certain, ni Jollivet, ni van Hille ; seulement « Ferrand, Jacques » et « Ferrant, Étienne », sans lien visible. Portic : pas encore ouvert. Archives nationales britanniques (La Dorade) : erreur 503. BelgicaPress et Archives des Côtes-d'Armor : ne s'ouvrent pas.
