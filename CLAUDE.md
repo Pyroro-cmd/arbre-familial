@@ -237,7 +237,6 @@ empêchent de terminer si `CLAUDE.md` n'est pas à jour ou si le push n'est pas 
 ## En cours
 
 - **Recherches en deux moitiés** (proposé par Nils, **accepté par Roman** le 26 décembre 2026) : Roman = van Hille, Jollivet, Rabourdin, Besnard, Auffret, Boncors ; Nils = Certain-Dodet, Nord, Bouchard, Pennehouat-Féry. Tableau et règles : `docs/REPARTITION.md`.
-- **Croix, familles Selosse et Gons (26 décembre 2026)** : lot prêt, **ne pas l’appliquer avant la réponse de Nils** (la base a posé une question restée sans réponse) ; `scripts/archives/2026-12-26-croix-selosse-gons.sql`, treize fiches.
 - **Anecdotes, règle de création** (25 décembre 2026, réponse de Nils attendue) : proposée seulement pour une vraie histoire avec une source précise, publiée après l'accord de Nils ou de Roman.
 - **Zoom continu sur la roue** (Roman, 25 décembre 2026) : **à l'essai**, case à cocher éteinte au départ ; Roman dira s'il le garde, et s'il devient le réglage normal.
 - **Hébergement (24 décembre 2026, choix de Roman attendu)** : passer ou non chez alwaysdata (France, gratuit), et repasser ou non le dépôt en privé
