@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Bonami Wibaux : dates, liste des otages, médaille de 1924 ; Édouard Lepoutre : mort annoncée le 8 septembre 1937",
+ "fiches_creees": {},
+ "avant": {
+  "jos_sib2": {
+   "d": "25 septembre 1937",
+   "unc": "Lieu de décès inconnu, peut-être Estaires (Nord).",
+   "arc": [
+    {
+     "d": "1930-10-17",
+     "k": "fait",
+     "s": "Journal de Roubaix, 19 octobre 1930, page 5 (Bn-R), et Geneanet, arbre d'Eric Lepoutre",
+     "t": "Il est très probablement le curé de Lomme-Mont-à-Camp, près de Lille, chez qui sa mère meurt en octobre 1930. Le journal ne donne pas le prénom du curé, mais Édouard est le seul prêtre de la fratrie dans l'arbre d'Eric Lepoutre.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1930/PRA_JRX_19301019_005.pdf",
+     "conf": 80
+    },
+    {
+     "d": "1937",
+     "k": "fait",
+     "s": "Geneanet, arbre d'Eric Lepoutre (madrier)",
+     "t": "Il a été directeur au grand séminaire de Lille et curé d'Estaires, dans le Nord. L'arbre ne donne pas les dates.",
+     "u": "https://gw.geneanet.org/madrier?lang=fr&n=lepoutre&p=edouard+auguste+marie+joseph",
+     "conf": 70
+    }
+   ]
+  },
+  "wibj_sib3": {
+   "b": "1856",
+   "d": "1938",
+   "unc": "Aucun dossier à son nom dans la base Léonore (recherche de décembre 2026) : la Légion d'honneur indiquée par l'arbre reste à vérifier.",
+   "job": "",
+   "src": [
+    [
+     "Geneanet, D. Mamet, Bonami Willebaud Wibaux (grands-parents Wibaux, Florin, Bulteau, Caigny)",
+     "https://gw.geneanet.org/bmamet?lang=en&n=wibaux&nz=mamet&ocz=0&p=bonami+willebaud+jean&pz=dominique"
+    ],
+    [
+     "Geneanet, patber33, branches Wibaux",
+     "https://gw.geneanet.org/patber33?lang=en&m=N&v=wibaux"
+    ],
+    [
+     "Base Léonore (Archives nationales) : recherche par nom, décembre 2026",
+     "https://www.leonore.archives-nationales.culture.gouv.fr/ui/"
+    ]
+   ],
+   "arc": [
+    {
+     "d": "1891-12-01",
+     "k": "fait",
+     "s": "Journal de Roubaix, 3 décembre 1891, page 2 (Bn-R) ; Le Grand écho du Nord du même jour",
+     "t": "Mardi 1er décembre 1891, vers sept heures du soir, un grand incendie détruit les magasins, les bureaux et le tissage de l'usine Désiré Wibaux-Florin, à Roubaix. Cinq pompiers sont blessés, personne ne meurt, la filature est sauvée. Les dégâts sont estimés à environ 1 500 000 francs ; 400 ouvriers travaillaient dans les bâtiments brûlés. La maison de Bonami Wibaux fils est prise entre les bâtiments en feu : on réussit à sortir ses meubles et son argenterie.",
+     "u": "https://www.bn-r.fr/presse/pdf/PRA_JRX/PDF/1891/PRA_JRX_18911203_002.pdf",
+     "conf": 88
+    },
+    {
+     "d": "1918-01",
+     "k": "document",
+     "s": "Croix-Rouge internationale (CICR), fiches de civils de 1914-1918, Bonami Wibaux ; lues le 26 décembre 2026",
+     "t": "En janvier 1918, les Allemands prennent Bonami Wibaux en otage à Roubaix et l'emmènent « en Russie occupée ». Il a 61 ou 62 ans et habite rue d'Alsace. Maurice Vanhaeck, un Français interné à Lausanne, demande de ses nouvelles à la Croix-Rouge en février. C'est sans doute un neveu : Victorine, la sœur de Bonami, avait épousé Gustave Vanhaeck.",
+     "u": "https://grandeguerre.icrc.org/fr/File/Details/2531077/6/1/",
+     "conf": 92
+    },
+    {
+     "d": "1918-01-12",
+     "k": "fait",
+     "s": "Julien Gueslin, « Les otages français de représailles en Lituanie (1918) », Cahiers lituaniens, n° 20, 2021",
+     "t": "Cette « Russie occupée » est très probablement la Lituanie. En 1918, plus de six cents Français du Nord et des Ardennes, surtout des notables, y sont déportés. L'Allemagne répond ainsi à l'internement en France d'Alsaciens-Lorrains depuis 1914. Le camp de Bonami n'est pas connu.",
+     "u": "https://www.cahiers-lituaniens.org/GUESLIN-Otages-n-20-2021.pdf",
+     "conf": 85
+    }
+   ],
+   "sp": "Marie-Justine Motte (1885)",
+   "note": "Chevalier de la Légion d'honneur."
+  }
+ }
+}
