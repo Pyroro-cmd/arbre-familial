@@ -1,0 +1,1108 @@
+{
+ "date": "2026-12-26",
+ "auteur": "Nils",
+ "tache": "Croix 1712-1762 : parents de Jean Baptiste Selosse et de Constance Gons",
+ "fiches_creees": {
+  "caby_mj": {
+   "n": "Marie Jeanne Caby",
+   "b": "",
+   "d": "avant le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "sib": [],
+   "unc": "Son nom est aussi écrit « Cabis ».",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1712-07-05",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 315 ; lu le 26 décembre 2026",
+     "t": "Mariage de Martin Selosse et de Marie Jeanne Caby à Croix, le 5 juillet 1712. Ils ont obtenu une dispense, car ils sont cousins au quatrième degré.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/45376768-4d91-43a5-9ee9-2347b8de8294",
+     "conf": 96
+    },
+    {
+     "d": "1713-11-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 318 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 novembre 1713. Parrain : Pierre Caby ; marraine : Marguerite Jeanne Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/975f8321-c6ca-40cb-b65a-32af03ff019e",
+     "conf": 95
+    },
+    {
+     "d": "1716-06-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 330 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Hélène Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 21 juin 1716. Parrain : Antoine Caby ; marraine : Marie Catherine Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/ca218c52-a124-4c5b-a33b-6d45273b1006",
+     "conf": 95
+    },
+    {
+     "d": "1720-06-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Joseph Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 10 juin 1720. Parrain : Jean Selosse ; marraine : Marie Jeanne Maton (nom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 95
+    },
+    {
+     "d": "1724-05-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 14 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Anne Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 mai 1724. Parrain : Martin Le Clercq ; marraine : Marie Josèphe Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/9fa26ca5-ae7a-4471-80e9-006345a27627",
+     "conf": 93
+    },
+    {
+     "d": "1729-01-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 23 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 8 janvier 1729. Parrain : Pierre Joseph Caby ; marraine : Marie Hélène Selosse, sans doute sa sœur, 12 ans.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/4f82ff64-94a5-450e-9335-04d2a193618a",
+     "conf": 96
+    }
+   ]
+  },
+  "gons_jb23": {
+   "n": "Jean Baptiste Gons",
+   "b": "4 janvier 1723, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    },
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1723-01-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 11 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 janvier 1723. Parrain : Jean Le Pers ; marraine : Marie Anne Bonenfant.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/405cc392-1127-480b-a115-1ae51aa6d9ae",
+     "conf": 95
+    }
+   ]
+  },
+  "gons_jj26": {
+   "n": "Jean Joseph Gons",
+   "b": "2 juin 1726, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    },
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1726-06-02",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 18 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Joseph Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 2 juin 1726. Parrain : Jean Houzet ; marraine : Thérèse Delbecq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/5ce73402-65c5-4cad-bb40-7a09023ec35d",
+     "conf": 95
+    }
+   ]
+  },
+  "gons_jp": {
+   "n": "Jacques Philippe Gons",
+   "b": "",
+   "d": "avant le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "sib": [],
+   "unc": "Son nom est aussi écrit « Gonse » ou « Gonze ». Son mariage n’est pas à Croix entre 1712 et février 1719 ; les mois de mars à juillet 1719 manquent.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    },
+    {
+     "d": "1720-04-15",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Antoine Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 15 avril 1720. Parrain : Michel Gons ; marraine : Antoinette Roussel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 96
+    },
+    {
+     "d": "1723-01-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 11 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 janvier 1723. Parrain : Jean Le Pers ; marraine : Marie Anne Bonenfant.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/405cc392-1127-480b-a115-1ae51aa6d9ae",
+     "conf": 95
+    },
+    {
+     "d": "1726-06-02",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 18 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Joseph Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 2 juin 1726. Parrain : Jean Houzet ; marraine : Thérèse Delbecq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/5ce73402-65c5-4cad-bb40-7a09023ec35d",
+     "conf": 95
+    },
+    {
+     "d": "1729-11-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 24 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat (écrite « Descas »), à Croix, le 20 novembre 1729. Parrain : Pierre Antoine Gons ; marraine : Marguerite Jeanne Castel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/60fcb1d7-e9b2-45fb-bd5f-730da8b89198",
+     "conf": 93
+    },
+    {
+     "d": "1732-11-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 30 ; lu le 26 décembre 2026",
+     "t": "Baptême de Michel François Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 18 novembre 1732. Parrain : Gilles Gons ; marraine : Marie Josèphe Lecat.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/044b4ecf-9b3b-4fcf-a921-a0b968dd3f7e",
+     "conf": 96
+    },
+    {
+     "d": "1736-03-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 35 ; lu le 26 décembre 2026",
+     "t": "Baptême de Constance Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 mars 1736. Parrain : Michel Gons ; marraine : Marie Catherine Rousselle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/8b714f35-f19c-4532-8ba9-a843d09f4686",
+     "conf": 97
+    }
+   ]
+  },
+  "gons_mf32": {
+   "n": "Michel François Gons",
+   "b": "18 novembre 1732, Croix",
+   "d": "après le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    },
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1732-11-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 30 ; lu le 26 décembre 2026",
+     "t": "Baptême de Michel François Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 18 novembre 1732. Parrain : Gilles Gons ; marraine : Marie Josèphe Lecat.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/044b4ecf-9b3b-4fcf-a921-a0b968dd3f7e",
+     "conf": 96
+    }
+   ]
+  },
+  "gons_mj29": {
+   "n": "Marie Josèphe Gons",
+   "b": "20 novembre 1729, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    },
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1729-11-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 24 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat (écrite « Descas »), à Croix, le 20 novembre 1729. Parrain : Pierre Antoine Gons ; marraine : Marguerite Jeanne Castel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/60fcb1d7-e9b2-45fb-bd5f-730da8b89198",
+     "conf": 93
+    }
+   ]
+  },
+  "gons_pa20": {
+   "n": "Pierre Antoine Gons",
+   "b": "15 avril 1720, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    },
+    {
+     "n": "Marie Magdeleine Lecat",
+     "id": "lecat_mm"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    },
+    {
+     "d": "1720-04-15",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Antoine Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 15 avril 1720. Parrain : Michel Gons ; marraine : Antoinette Roussel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 96
+    }
+   ]
+  },
+  "lecat_mm": {
+   "n": "Marie Magdeleine Lecat",
+   "b": "",
+   "d": "avant le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Jacques Philippe Gons",
+     "id": "gons_jp"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Pierre Antoine Gons",
+     "id": "gons_pa20"
+    },
+    {
+     "n": "Jean Baptiste Gons",
+     "id": "gons_jb23"
+    },
+    {
+     "n": "Jean Joseph Gons",
+     "id": "gons_jj26"
+    },
+    {
+     "n": "Marie Josèphe Gons",
+     "id": "gons_mj29"
+    },
+    {
+     "n": "Michel François Gons",
+     "id": "gons_mf32"
+    },
+    {
+     "n": "Constance Josèphe Gons",
+     "id": "gons_cj"
+    }
+   ],
+   "sib": [],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1720-04-15",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Pierre Antoine Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 15 avril 1720. Parrain : Michel Gons ; marraine : Antoinette Roussel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 96
+    },
+    {
+     "d": "1723-01-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 11 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 janvier 1723. Parrain : Jean Le Pers ; marraine : Marie Anne Bonenfant.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/405cc392-1127-480b-a115-1ae51aa6d9ae",
+     "conf": 95
+    },
+    {
+     "d": "1726-06-02",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 18 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Joseph Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 2 juin 1726. Parrain : Jean Houzet ; marraine : Thérèse Delbecq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/5ce73402-65c5-4cad-bb40-7a09023ec35d",
+     "conf": 95
+    },
+    {
+     "d": "1729-11-20",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 24 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat (écrite « Descas »), à Croix, le 20 novembre 1729. Parrain : Pierre Antoine Gons ; marraine : Marguerite Jeanne Castel.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/60fcb1d7-e9b2-45fb-bd5f-730da8b89198",
+     "conf": 93
+    },
+    {
+     "d": "1732-11-18",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 30 ; lu le 26 décembre 2026",
+     "t": "Baptême de Michel François Gons, fils de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 18 novembre 1732. Parrain : Gilles Gons ; marraine : Marie Josèphe Lecat.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/044b4ecf-9b3b-4fcf-a921-a0b968dd3f7e",
+     "conf": 96
+    },
+    {
+     "d": "1736-03-04",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 35 ; lu le 26 décembre 2026",
+     "t": "Baptême de Constance Gons, fille de Jacques Philippe Gons et de Marie Magdeleine Lecat, à Croix, le 4 mars 1736. Parrain : Michel Gons ; marraine : Marie Catherine Rousselle.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/8b714f35-f19c-4532-8ba9-a843d09f4686",
+     "conf": 97
+    }
+   ]
+  },
+  "selosse_at24": {
+   "n": "Anne Thérèse Selosse",
+   "b": "12 mai 1724, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1724-05-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 14 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Anne Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 mai 1724. Parrain : Martin Le Clercq ; marraine : Marie Josèphe Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/9fa26ca5-ae7a-4471-80e9-006345a27627",
+     "conf": 93
+    }
+   ]
+  },
+  "selosse_ma": {
+   "n": "Martin Selosse",
+   "b": "",
+   "d": "avant le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "par": [],
+   "ch": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "sib": [],
+   "unc": "Son nom est écrit « Selos » dans les actes d’avant 1724.",
+   "src": [],
+   "line": "all",
+   "gen": 8,
+   "direct": true,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "c",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1712-07-05",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 315 ; lu le 26 décembre 2026",
+     "t": "Mariage de Martin Selosse et de Marie Jeanne Caby à Croix, le 5 juillet 1712. Ils ont obtenu une dispense, car ils sont cousins au quatrième degré.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/45376768-4d91-43a5-9ee9-2347b8de8294",
+     "conf": 96
+    },
+    {
+     "d": "1713-11-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 318 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 novembre 1713. Parrain : Pierre Caby ; marraine : Marguerite Jeanne Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/975f8321-c6ca-40cb-b65a-32af03ff019e",
+     "conf": 95
+    },
+    {
+     "d": "1716-06-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 330 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Hélène Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 21 juin 1716. Parrain : Antoine Caby ; marraine : Marie Catherine Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/ca218c52-a124-4c5b-a33b-6d45273b1006",
+     "conf": 95
+    },
+    {
+     "d": "1720-06-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Joseph Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 10 juin 1720. Parrain : Jean Selosse ; marraine : Marie Jeanne Maton (nom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 95
+    },
+    {
+     "d": "1724-05-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 14 ; lu le 26 décembre 2026",
+     "t": "Baptême d’Anne Thérèse Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 mai 1724. Parrain : Martin Le Clercq ; marraine : Marie Josèphe Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/9fa26ca5-ae7a-4471-80e9-006345a27627",
+     "conf": 93
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    },
+    {
+     "d": "1729-01-08",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 23 ; lu le 26 décembre 2026",
+     "t": "Baptême de Jean Baptiste Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 8 janvier 1729. Parrain : Pierre Joseph Caby ; marraine : Marie Hélène Selosse, sans doute sa sœur, 12 ans.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/4f82ff64-94a5-450e-9335-04d2a193618a",
+     "conf": 96
+    }
+   ]
+  },
+  "selosse_mh16": {
+   "n": "Marie Hélène Selosse",
+   "b": "21 juin 1716, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1716-06-21",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 330 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Hélène Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 21 juin 1716. Parrain : Antoine Caby ; marraine : Marie Catherine Le Clercq.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/ca218c52-a124-4c5b-a33b-6d45273b1006",
+     "conf": 95
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    }
+   ]
+  },
+  "selosse_mj13": {
+   "n": "Marie Josèphe Selosse",
+   "b": "12 novembre 1713, Croix",
+   "d": "",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Philippe Joseph Selosse",
+     "id": "selosse_ph20"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "F",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1713-11-12",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 318 ; lu le 26 décembre 2026",
+     "t": "Baptême de Marie Josèphe Selosse, fille de Martin Selosse et de Marie Jeanne Caby, à Croix, le 12 novembre 1713. Parrain : Pierre Caby ; marraine : Marguerite Jeanne Selosse.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/975f8321-c6ca-40cb-b65a-32af03ff019e",
+     "conf": 95
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    }
+   ]
+  },
+  "selosse_ph20": {
+   "n": "Philippe Joseph Selosse",
+   "b": "10 juin 1720, Croix",
+   "d": "après le 31 août 1762",
+   "note": "",
+   "sp": "",
+   "spl": [],
+   "par": [
+    {
+     "n": "Martin Selosse",
+     "id": "selosse_ma"
+    },
+    {
+     "n": "Marie Jeanne Caby",
+     "id": "caby_mj"
+    }
+   ],
+   "ch": [],
+   "sib": [
+    {
+     "n": "Marie Josèphe Selosse",
+     "id": "selosse_mj13"
+    },
+    {
+     "n": "Marie Hélène Selosse",
+     "id": "selosse_mh16"
+    },
+    {
+     "n": "Anne Thérèse Selosse",
+     "id": "selosse_at24"
+    },
+    {
+     "n": "Jean Baptiste Selosse",
+     "id": "selosse_jb"
+    }
+   ],
+   "unc": "",
+   "src": [],
+   "line": "all",
+   "gen": 7,
+   "direct": false,
+   "ph": false,
+   "an": "",
+   "imp": false,
+   "sx": "M",
+   "dec": [],
+   "job": "",
+   "anc": "",
+   "arc": [
+    {
+     "d": "1762-08-31",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1615-1792, 5 Mi 047 R 001, vue 610 ; lu le 26 décembre 2026",
+     "t": "Mariage de Jean Baptiste Selosse, 33 ans, et de Constance Gons, 26 ans, tous deux nés à Croix et y habitant, le 31 août 1762 à Croix, après une seule annonce : l'évêque de Tournai les a dispensés des autres. Lui est fils de Martin Selosse et de Marie Jeanne Caby ; elle est fille de Jacques Philippe Gons et de Marie Magdeleine Lecat ; les quatre parents sont déjà morts. Témoins : Philippe Joseph Selosse, frère du marié, Michel François Gons, frère de la mariée, Jean Baptiste Florin et Jean Baptiste Joseph Gons. Tous signent.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/svqz58n3xhp4/2552685c-f48b-43e0-a2f8-f3e3060246b0",
+     "conf": 98
+    },
+    {
+     "d": "1720-06-10",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 6 ; lu le 26 décembre 2026",
+     "t": "Baptême de Philippe Joseph Selosse, fils de Martin Selosse et de Marie Jeanne Caby, à Croix, le 10 juin 1720. Parrain : Jean Selosse ; marraine : Marie Jeanne Maton (nom difficile à lire).",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/85664af1-84f0-4a7e-9573-9d2e8eb7e628",
+     "conf": 95
+    },
+    {
+     "d": "1728-10-09",
+     "k": "document",
+     "s": "Archives départementales du Nord, Croix, baptêmes, mariages et sépultures 1719-1736, 1 Mi 305 R 001, vue 38 ; lu le 26 décembre 2026",
+     "t": "Confirmés par l’évêque le 9 octobre 1728, parmi les habitants de Croix : Marie Josèphe, Marie Hélène et Philippe Joseph, enfants de Martin Selosse, et Pierre Antoine, fils de Jacques Philippe Gons.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/rtf89wg13c6n/1647d456-7699-4205-a345-952b816b3a01",
+     "conf": 95
+    }
+   ]
+  }
+ },
+ "avant": {
+  "gons_cj": {
+   "b": "",
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "arc": [
+    {
+     "d": "1797-09-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, 5 Mi 047 R 002, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "d": "1762-08-26",
+     "k": "fait",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ],
+   "par": [],
+   "sib": []
+  },
+  "selosse_jb": {
+   "b": "",
+   "unc": "Dates et lieux de naissance et de décès inconnus.",
+   "arc": [
+    {
+     "d": "1797-09-26",
+     "k": "document",
+     "s": "Archives départementales du Nord, 5 Mi 047 R 002, Croix, mariages an VI, premier acte (vue 251) ; lu le 23 décembre 2026",
+     "t": "Mariage de Pierre François Agache, cultivateur à Roubaix, 39 ans, et de Catherine Josèphe Selosse, cultivatrice, 30 ans, née à Croix, le 5 vendémiaire an VI (26 septembre 1797) à Croix. Lui : fils de Guillaume Agache, déjà mort, et de Marie Rufine Leroy, cultivatrice à Roubaix. Elle : fille de Jean Baptiste Selosse et de Constance Josèphe Gons, de Croix, tous deux déjà morts. Parmi les témoins : Michel Gons, beau-frère du marié, et Jean Baptiste Selosse, 24 ans, frère de la mariée.",
+     "u": "https://archivesdepartementales.lenord.fr/ark:/33518/6vkjln8tw42c/03b9ba80-1335-4516-8c63-ac64b496fa63",
+     "conf": 95
+    },
+    {
+     "d": "1762-08-26",
+     "k": "fait",
+     "s": "Familles du fichier Patrice Selosse, page 652 (lue dans un résultat de recherche) ; lu le 23 décembre 2026",
+     "t": "Famille mariée à Roubaix le 26 août 1762. Enfants nés à Croix : Marie Rose Josèphe (15 décembre 1763), Marie Catherine (2 décembre 1766), femme de Pierre François Agache, Jean Baptiste (7 décembre 1773 - Croix, 22 août 1825), mari de Constance Desbucquoy, et Pierre Joseph (23 septembre 1779).",
+     "u": "http://lille.genealogie.free.fr/selosse/familles/a652.htm",
+     "conf": 70
+    }
+   ],
+   "par": [],
+   "sib": []
+  }
+ }
+}
